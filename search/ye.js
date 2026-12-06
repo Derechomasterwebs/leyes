@@ -297,6 +297,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title8",
       "art-230",
       "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "yemeda": [

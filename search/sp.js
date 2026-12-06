@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "spreader": [

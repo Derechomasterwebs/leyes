@@ -373,6 +373,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-109",
+      "Artículo 109. Instalaciones portuarias con actividad pe"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-163",
+      "Artículo 163. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-182",
+      "Artículo 182. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "municipal": [
@@ -9099,6 +9135,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "muladares": [
@@ -9385,6 +9457,78 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-2",
+      "Artículo 422-2. Nulidad de disposiciones testamentarias"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-15",
+      "Artículo 423-15. Cumplimiento de la condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-11",
+      "Artículo 425-11. Concurrencia de sustituciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-26",
+      "Artículo 431-26. Responsabilidad del heredero por las d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-28",
+      "Artículo 431-28. Efectos del heredamiento en la apertur"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-3",
+      "Artículo 451-3. Legítima de los descendientes y derecho"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-26",
+      "Artículo 451-26. Renuncia a la legítima futura."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-13",
+      "Artículo 461-13. Derecho de transmisión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-186",
+      "Artículo 186. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-11",
+      "Artículo 546-11. Edificaciones en mal estado y árboles "
     ]
   ],
   "muestreo": [
@@ -22679,6 +22823,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos técnicos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
     ]
   ],
   "multilaterales": [
@@ -25121,6 +25277,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-24",
       "Artículo 24. Informaciones policiales."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title5",
+      "art-66",
+      "Artículo 66. Intercambio de información."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "mutua": [
@@ -28705,6 +28873,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Instrumentos de aseguramiento de las renta"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
     ]
   ],
   "mutualidad": [
@@ -31425,6 +31599,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-110",
       "Artículo 110. Adición de un capítulo XXVI al título XXV"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "mutilacion": [
@@ -34875,6 +35055,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-36",
+      "Artículo 36. Colaboración y cooperación internacionales"
     ]
   ],
   "multidisciplinariedad": [
@@ -35403,6 +35589,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-72",
       "Artículo 72. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-8",
+      "Artículo 522-8. Adquisición de buena fe de bienes muebl"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-4",
+      "Artículo 531-4. Clases de tradición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-19",
+      "Artículo 542-19. Utilización de materiales ajenos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-29",
+      "Artículo 568-29. Duración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-3",
+      "Artículo 569-3. Concepto de derecho de retención."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-7",
+      "Artículo 569-7. Realización del valor del bien mueble r"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-10",
+      "Artículo 569-10. Retención de bienes muebles de poco va"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-13",
+      "Artículo 569-13. Requisitos de constitución."
     ]
   ],
   "mutualista": [
@@ -37635,6 +37881,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-388",
       "Artículo 388."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "multiplicada": [
@@ -38877,6 +39135,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-3",
+      "Artículo 555-3. Características."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-5",
+      "Artículo 555-5. Gastos."
     ]
   ],
   "muelle": [
@@ -39383,6 +39653,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-39",
       "Artículo 39. Medidas de control."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-163",
+      "Artículo 163. Cuota tributaria."
     ]
   ],
   "multiplicacion": [
@@ -40069,6 +40363,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-104",
       "Artículo 104. Modificación del capítulo X del título XX"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ],
   "multiplicados": [
@@ -41825,6 +42125,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "multidimensional": [
@@ -43357,6 +43663,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ],
   "multidivisa": [
@@ -43421,6 +43739,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios de colaboración interadministra"
     ]
   ],
   "multidonantes": [
@@ -44627,6 +44951,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-13",
       "Artículo 13. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
     ]
   ],
   "mucho": [
@@ -45479,6 +45809,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-57",
       "Artículo 57. Modificación del Decreto legislativo 1/200"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-153",
+      "Artículo 153. Efectos del sistema de expropiación sobre"
     ]
   ],
   "mutilado": [
@@ -46297,6 +46633,126 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-237-10",
       "Artículo 237-10. Cumplimiento de la obligación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-13",
+      "Artículo 423-13. Eficacia de la institución bajo condic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-3",
+      "Artículo 424-3. Falta de elección o distribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425",
+      "Artículo 425-1. Supuestos de sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-13",
+      "Artículo 427-13. Condición y plazo resolutorios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-13",
+      "Artículo 431-13. Revocación por indignidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-22",
+      "Artículo 431-22. Reserva para disponer y asignaciones a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-28",
+      "Artículo 431-28. Efectos del heredamiento en la apertur"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-5",
+      "Artículo 432-5. Ineficacia de las donaciones por causa "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441",
+      "Artículo 441-1. Apertura de la sucesión intestada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-3",
+      "Artículo 442-3. Sucesión del cónyuge viudo y del conviv"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-8",
+      "Artículo 442-8. Delación a los progenitores y ascendien"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-9",
+      "Artículo 442-9. Delación a los colaterales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-25",
+      "Artículo 451-25. Causas de extinción de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-13",
+      "Artículo 461-13. Derecho de transmisión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-31",
+      "Artículo 565-31. La titularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-32",
+      "Artículo 565-32. Pago de la pensión."
     ]
   ],
   "multiculturalidad": [
@@ -46403,6 +46859,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-1",
       "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-16",
+      "Artículo 16. Los servicios sociales básicos."
     ]
   ],
   "mucosas": [
@@ -47263,6 +47725,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "multinivel": [
@@ -47531,6 +47999,84 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-632-29",
       "Artículo 632-29. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-4",
+      "Artículo 425-4. Efectos de la sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-5",
+      "Artículo 425-5. Designación de sustituto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-6",
+      "Artículo 425-6. Naturaleza de la sustitución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-14",
+      "Artículo 426-14. Interpretación restrictiva."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-15",
+      "Artículo 426-15. Presunción de condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-6",
+      "Artículo 427-6. Sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-14",
+      "Artículo 427-14. Delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-30",
+      "Artículo 427-30. Legados de alimentos y de pensiones pe"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
     ]
   ],
   "multidisciplinaria": [
@@ -47609,6 +48155,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title25",
       "art-814",
       "Artículo 814."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-11",
+      "Artículo 424-11. Institución de heredero o legatario de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-15",
+      "Artículo 424-15. Ineficacia de las disposiciones de con"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-37",
+      "Artículo 426-37. Disposición de bienes con autorización"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-6",
+      "Artículo 428-6. Prohibiciones de disponer en el testame"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-16",
+      "Artículo 531-16. Donación condicional y a plazo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-31",
+      "Artículo 565-31. La titularidad del derecho de censo."
     ]
   ],
   "mugrones": [
@@ -48353,6 +48941,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-30",
       "Artículo 30. Requisitos de las nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "multirriesgos": [
@@ -48905,6 +49499,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-153",
       "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo General de Participación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-11",
+      "Artículo 11. Uso de medios técnicos."
+    ],
+    [
+      "BOE-A-2006-12066",
+      "title4",
+      "art-14",
+      "Artículo 14. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "multidosis": [
@@ -49159,6 +49789,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
+    ]
+  ],
+  "multidisciplinarios": [
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ]
 };

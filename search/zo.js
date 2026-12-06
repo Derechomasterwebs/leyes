@@ -2223,6 +2223,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-25",
       "Artículo 25. Áreas urbanas."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "zonificacion": [
@@ -2519,6 +2525,54 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-48",
+      "Artículo 48. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-51",
+      "Artículo 51. Contenido."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58",
+      "Artículo 58. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-65",
+      "Artículo 65. Planes parciales urbanísticos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-98",
+      "Artículo 98. Modificación de los sistemas urbanísticos "
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-21",
+      "Artículo 21. Procedimiento de tramitación del régimen d"
     ]
   ],
   "zonificaran": [
@@ -2861,6 +2915,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "zootecnica": [
@@ -4099,6 +4159,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-38",
       "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-46",
+      "Artículo 46. Competencias de los Cabildos."
     ]
   ],
   "zoologico": [
@@ -4895,6 +4961,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-24",
       "Artículo 24. Tipología de usos."
+    ]
+  ],
+  "zonificar": [
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-50",
+      "Artículo 50. Objeto y ámbito."
     ]
   ]
 };

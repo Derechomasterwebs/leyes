@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-116",
+      "Artículo 116. Ejecución."
     ]
   ],
   "iran": [
@@ -3149,6 +3155,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-237-12",
       "Artículo 237-12. Características del derecho a los alim"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad y ejercicio de la competencia."
     ]
   ],
   "irretroactividad": [
@@ -3211,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-312-3",
       "Artículo 312-3. Principio de irretroactividad."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title9",
+      "art-102",
+      "Artículo 102. Principios de la potestad sancionadora."
     ]
   ],
   "irregulares": [
@@ -3477,6 +3495,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-104",
       "Artículo 104. La función docente."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-15",
+      "Artículo 15. Cooperación institucional y sociedad civil"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-21",
+      "Artículo 21. Resultado de las actuaciones."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-45",
+      "Artículo 45. Retirada o pérdida de la condición de técn"
     ]
   ],
   "irregularidades": [
@@ -4489,6 +4537,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-58",
       "Artículo 58. Caducidad y revocación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-4",
+      "Artículo 412-4. Reconciliación y perdón."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-7",
+      "Artículo 424-7. Forma de la elección o la distribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-19",
+      "Artículo 451-19. Reconciliación y perdón."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461",
+      "Artículo 461-1. Ejercicio de la delación."
     ]
   ],
   "irrevocabilidad": [
@@ -4587,6 +4665,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-235-51",
       "Artículo 235-51. Irrevocabilidad e impugnación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-8",
+      "Artículo 531-8. Irrevocabilidad."
     ]
   ],
   "irregularidad": [
@@ -5249,6 +5333,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-43",
+      "Artículo 43. Informes de fiscalización puntuales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-8",
+      "Artículo 8. Penalizaciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
     ]
   ],
   "irrevocable": [
@@ -5677,6 +5785,66 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-331-4",
       "Artículo 331-4. Carta fundacional."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-2",
+      "Artículo 424-2. Forma de la elección o la distribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-25",
+      "Artículo 427-25. Legado alternativo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-18",
+      "Artículo 431-18. Concepto de heredamiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-24",
+      "Artículo 431-24. Transmisibilidad de la calidad de here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-30",
+      "Artículo 431-30. Efectos de las atribuciones particular"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-8",
+      "Artículo 451-8. Imputación de donaciones y atribuciones"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-8",
+      "Artículo 531-8. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title5",
+      "art-19",
+      "Artículo 19. Formulación y aprobación de las cuentas an"
     ]
   ],
   "irse": [
@@ -5703,6 +5871,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-62",
       "Artículo 62. Modificación de la Ley 10/1997."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de concesión directa mediant"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
     ]
   ],
   "irrigacion": [
@@ -5863,6 +6049,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "irrelevante": [
@@ -6711,6 +6909,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-32",
       "Artículo 32. Espacios incluidos en el área de mejora am"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-16",
+      "Artículo 16. Agua."
     ]
   ],
   "irrogarian": [
@@ -6845,6 +7049,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title18",
       "art-566",
       "Artículo 566. Suspensión, sobreseimiento y reanudación "
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "irreivindicable": [
@@ -7103,6 +7313,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-12",
       "Artículo 12. Responsables de los puntos de medida."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-9",
+      "Artículo 121-9. Irrepetibilidad."
     ]
   ],
   "irradiacion": [
@@ -7291,6 +7507,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title11",
       "art-522",
       "Artículo 522. Irreivindicabilidad del conocimiento y ac"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-465-2",
+      "Artículo 465-2. Régimen jurídico del heredero aparente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-2",
+      "Artículo 544-2. Efectos."
     ]
   ],
   "irpf": [
@@ -7717,6 +7945,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-116",
+      "Artículo 116. Ejecución."
     ]
   ],
   "irrecuperable": [
@@ -8411,6 +8645,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title25",
       "art-1086",
       "Artículo 1086."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-2",
+      "Artículo 565-2. Clases de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-30",
+      "Artículo 565-30. Irredimibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-38",
+      "Artículo 569-38. Hipoteca en garantía de pensiones peri"
     ]
   ],
   "irresistible": [
@@ -8901,6 +9153,44 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-184",
       "Artículo 184. Planes Viarios."
+    ]
+  ],
+  "irreductible": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-6",
+      "Artículo 421-6. Interpretación de las disposiciones tes"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-10",
+      "Artículo 10. Reglas de interpretación del planeamiento "
+    ]
+  ],
+  "irrisorias": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-16",
+      "Artículo 423-16. Condiciones imposibles, irrisorias y p"
+    ]
+  ],
+  "irsc": [
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ]
+  ],
+  "irredimibilidad": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-30",
+      "Artículo 565-30. Irredimibilidad."
     ]
   ]
 };

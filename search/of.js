@@ -6401,6 +6401,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-23",
       "Artículo 23. Recursos y servicios."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Servicios proactivos y personalizados."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "oficiales": [
@@ -10575,6 +10587,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-128",
       "Artículo 128. Modificación de la Ley 21/2005."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-23",
+      "Artículo 23. Eficiencia en la realización del llamamien"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de protección de mujeres víctimas "
     ]
   ],
   "oficina": [
@@ -12725,6 +12755,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-45",
       "Artículo 45. Programas y servicios de atención a las fa"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Servicios proactivos y personalizados."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title7",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ofertadas": [
@@ -13345,6 +13387,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-21",
       "Artículo 21. Responsabilidad de los operadores postales"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-5",
+      "Artículo 5. Fomento del acceso al empleo público fijo d"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-43",
+      "Artículo 43. Cobertura extraordinaria de empleo público"
     ]
   ],
   "ofertada": [
@@ -14761,6 +14815,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-262-4",
       "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-22",
+      "Artículo 542-22. Hallazgos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-14",
+      "Artículo 568-14. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-11",
+      "Artículo 569-11. Sustitución del bien retenido."
     ]
   ],
   "ofensas": [
@@ -18241,6 +18319,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-12",
       "Artículo 12. Educación no universitaria."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
     ]
   ],
   "ofertado": [
@@ -18633,6 +18717,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-33",
       "Artículo 33. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-32",
+      "Artículo 32. Constitución de listas de empleo ordinaria"
     ]
   ],
   "ofreceran": [
@@ -19091,6 +19187,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-77",
       "Artículo 77. Promoción de la igualdad en la Negociación"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-22",
+      "Art. 22. Concepto de biblioteca pública."
     ]
   ],
   "ofreciera": [
@@ -19907,6 +20009,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-62",
       "Artículo 62. Publicaciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "oficinales": [
@@ -20295,6 +20409,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-43",
       "Artículo 43. Requisitos para la obtención de las autori"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-23",
+      "Artículo 23. Eficiencia en la realización del llamamien"
     ]
   ],
   "ofendida": [
@@ -22979,6 +23099,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "off": [
@@ -23029,6 +23155,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "ofertantes": [
@@ -23689,6 +23821,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-49",
       "Artículo 49. Mínima lesividad en la participación en el"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
     ]
   ],
   "ofensa": [
@@ -24001,6 +24139,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-42",
+      "Artículo 42. Listas complementarias derivadas de proces"
     ]
   ],
   "ofensor": [
@@ -24489,6 +24633,20 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ]
+  ],
+  "oficializacion": [
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ]
 };

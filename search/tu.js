@@ -871,6 +871,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-54",
+      "Artículo 54. Otorgamiento y formalización de la concesi"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-9",
+      "Artículo 566-9. Servidumbre de acueducto."
     ]
   ],
   "turismo": [
@@ -3409,6 +3427,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-106",
       "Artículo 106. Procedimiento de desamparo."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-42",
+      "Artículo 42. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-160",
+      "Artículo 160. Patrimonios públicos de suelo y de vivien"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-167",
+      "Artículo 167. Cesión gratuita y enajenación onerosa por"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-26",
+      "Artículo 531-26. Suspensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-39",
+      "Artículo 569-39. Hipoteca por razón de tutela o adminis"
     ]
   ],
   "tuviere": [
@@ -7323,6 +7371,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-134",
       "Artículo 134. Derechos de los niños y los adolescentes "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-39",
+      "Artículo 569-39. Hipoteca por razón de tutela o adminis"
     ]
   ],
   "tutor": [
@@ -10829,6 +10883,84 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "articulo-decimo-proteccion-de-la-maternidad",
       "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de las sesiones y de las delibe"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-24",
+      "Artículo 24. Otras condiciones de prestación de los ser"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-551-2",
+      "Artículo 551-2. Regulación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554",
+      "Artículo 554-1. Definición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-2",
+      "Artículo 554-2. Objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-4",
+      "Artículo 554-4. Establecimiento del régimen."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-5",
+      "Artículo 554-5. Título de constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-6",
+      "Artículo 554-6. Legitimación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-7",
+      "Artículo 554-7. Constancia registral."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-8",
+      "Artículo 554-8. Extinción del régimen."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-11",
+      "Artículo 554-11. Gastos generales y contribución de los"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-12",
+      "Artículo 554-12. Régimen supletorio."
     ]
   ],
   "tuviese": [
@@ -15327,6 +15459,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title11",
       "art-334",
       "Artículo 334-1. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-8",
+      "Artículo 522-8. Adquisición de buena fe de bienes muebl"
     ]
   ],
   "tutelado": [
@@ -17559,6 +17697,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-34",
       "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "turisticas": [
@@ -18149,6 +18293,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo General de Participación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-105",
+      "Artículo 105. Régimen de los puntos de amarre y las pla"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación del número de licencias."
     ]
   ],
   "tumbas": [
@@ -20161,6 +20341,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-208",
       "Artículo 208. Modificación de la Ley 13/2002 (turismo)."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
     ]
   ],
   "tuberia": [
@@ -20625,6 +20811,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
     ]
   ],
   "tutorias": [
@@ -21099,6 +21291,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-74",
       "Artículo 74. Modificación del título XVI del texto refu"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
     ]
   ],
   "turba": [
@@ -23315,6 +23513,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-38",
       "Artículo 38. Guías de turismo."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-25",
+      "Artículo 25. Turismo."
     ]
   ],
   "tundido": [
@@ -24105,6 +24315,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-222-54",
       "Artículo 222-54. Consejo de tutela."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "tubulares": [
@@ -24845,6 +25061,46 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ]
+  ],
+  "tuc": [
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-7",
+      "Artículo 7. Tramas urbanas consolidadas (TUC)."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de las tramas urbanas consolid"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización y ordenación del uso comercial"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-17",
+      "Artículo 17. Objeto y órgano competente."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-19",
+      "Artículo 19. Objeto y órgano competente."
+    ]
+  ],
+  "tuados": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-36",
+      "Artículo 561-36. Derechos de los usufructuarios."
     ]
   ]
 };

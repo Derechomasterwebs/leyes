@@ -8617,6 +8617,78 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-143",
       "Artículo 143. Petición de excusas y reparación de los d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-24",
+      "Artículo 421-24. Designación de la persona encargada de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-4",
+      "Artículo 428-4. Garantías de cumplimiento del modo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-24",
+      "Artículo 461-24. Administración de bienes adquiridos po"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-174",
+      "Artículo 174. Ejercicio de los derechos de tanteo y de "
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-20",
+      "Artículo 20. Información pública."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe municipal."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title4",
+      "art-52",
+      "Artículo 52. Formalización de la comunicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación de los pliegos de condiciones"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificaciones de los reglamentos de las d"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-18",
+      "Artículo 542-18. Unión voluntaria."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "quality": [
@@ -9145,6 +9217,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-179",
       "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de las figuras de planeamien"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-20",
+      "Artículo 20. Industria, servicios y comercio."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-43",
+      "Artículo 43. Informe preceptivo en materia de prevenció"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Recargos por depósitos de fianzas fuer"
     ]
   ],
   "quorum": [
@@ -10023,6 +10119,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-324",
       "Artículo 324-1. Adopción de los acuerdos de modificació"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-8",
+      "Artículo 8. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen de las convocatorias y constitució"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de las sesiones y de las delibe"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
     ]
   ],
   "quejas": [
@@ -13989,6 +14109,72 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-32",
+      "Artículo 32. El Comité de Expertos sobre el Cambio Clim"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-9",
+      "Artículo 9. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-11",
+      "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-7",
+      "Artículo 7. El director o directora."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Asesor de Protección de Datos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-11",
+      "Artículo 552-11. Procedimiento de la división."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-60",
+      "Artículo 553-59. Extinción voluntaria."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo General."
     ]
   ],
   "queja": [
@@ -17163,6 +17349,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-334",
       "Artículo 334-1. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-20",
+      "Artículo 20. Industria, servicios y comercio."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "quebrantos": [
@@ -17559,6 +17787,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
     ]
   ],
   "quedado": [
@@ -19057,6 +19291,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
     ]
   ],
   "quimicos": [
@@ -21933,6 +22179,72 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425",
+      "Artículo 425-1. Supuestos de sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-7",
+      "Artículo 426-7. Sustitución vulgar en fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-60",
+      "Artículo 60. Informe urbanístico."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de variedades de uva para vi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "quisiera": [
@@ -25665,6 +25977,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-24",
       "Artículo 24. Causas de extinción de los contratos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "quieres": [
@@ -26055,6 +26379,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-201",
       "Artículo 201. Sanciones en materia de producción integr"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanciones administrativas y criterios para"
     ]
   ],
   "quincena": [
@@ -27143,6 +27473,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
     ]
   ],
   "quedare": [
@@ -27783,6 +28119,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-127",
       "Artículo 127. Acogimiento en familia extensa y acogimie"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-7",
+      "Artículo 424-7. Forma de la elección o la distribución."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-66-bis",
+      "Artículo 66 bis. Participación de los ciudadanos en la "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-68",
+      "Artículo 68. Comunicación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-20",
+      "Artículo 20. Información pública."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-18",
+      "Artículo 542-18. Unión voluntaria."
     ]
   ],
   "quemador": [
@@ -27897,6 +28269,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Admisión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
     ]
   ],
   "quirurgico": [
@@ -28001,6 +28379,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de indicación y prioridad clínica"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-31",
+      "Artículo 31. Asistencia sanitaria especializada."
     ]
   ],
   "quedaria": [
@@ -28099,6 +28483,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-50",
       "Artículo 50. Modificación de la Ley 53/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "quemar": [
@@ -28499,6 +28889,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-76",
       "Artículo 76. El Fondo de solidaridad urbana."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
     ]
   ],
   "quinquenio": [
@@ -29095,6 +29491,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-73",
       "Artículo 73. Objetivo de solidaridad urbana."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
     ]
   ],
   "quedasen": [
@@ -29211,6 +29613,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-16",
       "Artículo 16. Suelo no urbanizable de protección."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-12",
+      "Artículo 12. Lista adicional de personas aprobadas en l"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-32",
+      "Artículo 32. Constitución de listas de empleo ordinaria"
     ]
   ],
   "queso": [
@@ -29487,6 +29901,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-39",
+      "Artículo 39. Aprobación y compromiso de gasto."
     ]
   ],
   "quo": [
@@ -29849,6 +30269,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
     ]
   ],
   "quebrado": [
@@ -30701,6 +31127,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
     ]
   ],
   "quebraren": [
@@ -31311,6 +31743,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-10",
       "Artículo 10. Fomento de la construcción de viviendas su"
+    ]
+  ],
+  "qualificada": [
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación para la tramitación del régi"
     ]
   ]
 };

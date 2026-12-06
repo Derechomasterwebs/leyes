@@ -5761,6 +5761,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-46",
       "Artículo 46. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-7",
+      "Artículo 566-7. Servidumbre de paso."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-8",
+      "Artículo 566-8. Servidumbre de acceso a una red general"
     ]
   ],
   "bellas": [
@@ -6629,6 +6641,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-150",
       "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-8",
+      "Artículo 531-8. Irrevocabilidad."
     ]
   ],
   "benefico": [
@@ -6841,6 +6859,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-101",
+      "Artículo 101. Centros integrantes y adscritos funcional"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-12",
+      "Artículo 531-12. Forma."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-17",
+      "Artículo 531-17. Donación remuneratoria."
     ]
   ],
   "becas": [
@@ -8453,6 +8489,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-104",
       "Artículo 104. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-140",
+      "Artículo 140. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-146",
+      "Artículo 146. Sujeto pasivo."
     ]
   ],
   "bebidas": [
@@ -11011,6 +11059,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "beneficencia": [
@@ -11103,6 +11157,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title6",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "bebida": [
@@ -11703,6 +11763,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-44",
       "Artículo 44. Requisitos para proceder al pago."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-19",
+      "Artículo 464-19. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-13",
+      "Artículo 121-13. Alegación de la interrupción."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-19",
+      "Artículo 121-19. Alegación y efectos de la suspensión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-114",
+      "Artículo 114. Concepto de tasas portuarias."
     ]
   ],
   "becada": [
@@ -12025,6 +12109,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-129",
       "Artículo 129. Formalización del acogimiento."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title3",
+      "art-15",
+      "Artículo 15. El Fondo forestal de los bosques privados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-3",
+      "Artículo 422-3. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-10",
+      "Artículo 431-10. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-19",
+      "Artículo 464-19. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
     ]
   ],
   "benefician": [
@@ -12207,6 +12327,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-2",
+      "Artículo 462-2. Efectos del derecho de acrecer."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-7",
+      "Artículo 121-7. Sucesión en la prescripción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-114",
+      "Artículo 114. Concepto de tasas portuarias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-44",
+      "Artículo 553-43. Elementos comunes de uso exclusivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-45",
+      "Artículo 553-44. Conservación y mantenimiento de los el"
     ]
   ],
   "beneficiara": [
@@ -12683,6 +12833,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-109",
+      "Artículo 109. Legitimación de las expropiaciones."
     ]
   ],
   "benefactores": [
@@ -12757,6 +12913,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
     ]
   ],
   "beneficos": [
@@ -13917,6 +14079,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-128",
       "Artículo 128. Modificación de la Ley 21/2005."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-50",
+      "Artículo 50. Destino de los productos sometidos a inmov"
     ]
   ],
   "belicismo": [
@@ -15809,6 +15977,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "benissanet": [

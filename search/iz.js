@@ -659,6 +659,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title4",
       "art-32",
       "Artículo 32. Izado y arriado de estandartes e insignias"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
     ]
   ],
   "izada": [
@@ -741,6 +747,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
     ]
   ],
   "izhan": [

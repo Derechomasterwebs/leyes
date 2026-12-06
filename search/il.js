@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos técnicos."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-18",
+      "Artículo 18. Estudio de impacto ambiental."
     ]
   ],
   "ilicitas": [
@@ -909,6 +915,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-335",
       "Artículo 335-1. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-17",
+      "Artículo 423-17. Condiciones ilícitas."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-73",
+      "Artículo 73. Clasificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "ilegal": [
@@ -2571,6 +2601,48 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-58",
       "Artículo 58. La publicidad y su carácter vinculante."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-17",
+      "Artículo 423-17. Condiciones ilícitas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-227",
+      "Artículo 227. Prescripción de infracciones y de sancion"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del director o directora."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-25",
+      "Artículo 25. Requerimientos de adecuación y potestad de"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ilicito": [
@@ -3715,6 +3787,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-22",
       "Artículo 22. Reparación jurídica de las víctimas de la "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
     ]
   ],
   "ilimitada": [
@@ -4117,6 +4195,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-13",
       "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-108",
+      "Artículo 108. Edificios y usos fuera de ordenación o co"
     ]
   ],
   "ilicitos": [
@@ -4599,6 +4689,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-34",
       "Artículo 34. Familia y protección del menor o la menor "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-11",
+      "Artículo 423-11. Motivos ilícitos o erróneos en la inst"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-88",
+      "Artículo 88. Protección portuaria."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
     ]
   ],
   "ilustrisima": [
@@ -6243,6 +6351,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-37",
       "Artículo 37. Obras ilegales."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-12",
+      "Artículo 12. Acción pública."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-206",
+      "Artículo 206. Restauración de la realidad física altera"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Inicio de actuaciones."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "ilegitimamente": [
@@ -6317,6 +6461,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-312-11",
       "Artículo 312-11. Legitimación para la impugnación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-32",
+      "Artículo 553-31. Impugnación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-41",
+      "Artículo 553-40. Prohibiciones y restricciones de uso d"
     ]
   ],
   "ilicitud": [
@@ -6493,6 +6649,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-335-4",
       "Artículo 335-4. Causas de disolución."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "ilegitimos": [
@@ -6543,6 +6705,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "ilustrado": [
@@ -7111,6 +7279,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones en el ámbito del sector público d"
     ]
   ],
   "ilimitado": [
@@ -7363,6 +7537,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-54",
       "Artículo 54. Deber general de colaboración en la defens"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "ilmo": [
@@ -7579,6 +7759,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-30",
       "Artículo 30. Determinaciones legales."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-4",
+      "Artículo 544-4. Legitimación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "ilegitimidad": [
@@ -7587,6 +7785,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-5",
       "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-6",
+      "Artículo 544-6. Contenido."
     ]
   ],
   "ilustres": [
@@ -8279,6 +8483,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "ilegalizables": [
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-205",
+      "Artículo 205. Órdenes de suspensión de obras y requerim"
     ]
   ]
 };

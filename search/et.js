@@ -10633,6 +10633,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-15",
       "Artículo 15. Igualdad."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-7",
+      "Artículo 7. Situaciones con necesidad de atención espec"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-9",
+      "Artículo 9. Derecho de acceso a los servicios sociales."
     ]
   ],
   "etnicos": [

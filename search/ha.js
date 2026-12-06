@@ -12923,6 +12923,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-65",
       "Artículo 65. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-22",
+      "Artículo 542-22. Hallazgos."
     ]
   ],
   "halle": [
@@ -17651,6 +17657,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-333-5",
       "Artículo 333-5. Cierre o cese de la actividad de la emp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-2",
+      "Artículo 411-2. Apertura de la sucesión."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-110",
+      "Artículo 110. Naves de comercialización de productos pe"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-21",
+      "Artículo 553-21. Convocatorias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-19",
+      "Artículo 569-19. Posesión del bien empeñado."
     ]
   ],
   "haciendo": [
@@ -23985,6 +24033,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-155",
       "Artículo 155. Fincas de titularidad desconocida."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-44",
+      "Artículo 553-43. Elementos comunes de uso exclusivo."
     ]
   ],
   "habilitadas": [
@@ -26571,6 +26625,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-17",
+      "Artículo 17. Biodiversidad."
     ]
   ],
   "habitadas": [
@@ -28419,6 +28485,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-333-9",
       "Artículo 333-9. Aprobación y presentación de las cuenta"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho al uso de los medios electrónicos."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Derecho de acceso y utilización de dat"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-39",
+      "Artículo 39. Inscripciones de oficio."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-45",
+      "Artículo 45. Sistemas de firma electrónica."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-57",
+      "Artículo 57. Requisitos técnicos del medio electrónico "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-38",
+      "Artículo 38. Órganos ambientales municipales y comarcal"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones a desarrollar y limitaciones."
     ]
   ],
   "hardware": [
@@ -31201,6 +31309,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-162",
       "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20",
+      "Artículo 20. Licencias y limitaciones en el aprovechami"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-212",
+      "Artículo 212. Actuaciones que vulneran el ordenamiento "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen de utilización del sistema portuar"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen administrativo."
     ]
   ],
   "habilita": [
@@ -32225,6 +32357,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
     ]
   ],
   "haberla": [
@@ -32569,6 +32707,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas de protección contra la discrimina"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-15",
+      "Artículo 424-15. Ineficacia de las disposiciones de con"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-25",
+      "Artículo 451-25. Causas de extinción de la legítima."
     ]
   ],
   "habil": [
@@ -34259,6 +34409,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-34",
       "Artículo 34. Derecho general de información y regreso d"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos adicionales para el acceso al e"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-42",
+      "Artículo 42. Interconexión y colaboración entre registr"
     ]
   ],
   "hacersele": [
@@ -38047,6 +38221,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-20",
       "Artículo 20. Publicidad formal, instrumental y continua"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "haberle": [
@@ -38205,6 +38385,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-23",
+      "Artículo 23. Eficiencia en la realización del llamamien"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuación de la Administración de la Gener"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-68-quater",
+      "Artículo 68 quáter. Actuación administrativa relativa a"
     ]
   ],
   "habitantes": [
@@ -40169,6 +40367,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-31",
+      "Artículo 565-31. La titularidad del derecho de censo."
     ]
   ],
   "hallados": [
@@ -41957,6 +42161,78 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-24",
+      "Artículo 24. Intervención administrativa de prevención "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562",
+      "Artículo 562-1. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-2",
+      "Artículo 562-2. Carácter presumiblemente vitalicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-3",
+      "Artículo 562-3. Diversidad de titulares."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-4",
+      "Artículo 562-4. Indisponibilidad del derecho."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-5",
+      "Artículo 562-5. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-9",
+      "Artículo 562-9. Contenido."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-10",
+      "Artículo 562-10. Titular."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-11",
+      "Artículo 562-11. Gastos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-33",
+      "Artículo 565-33. El disfrute de la finca gravada."
     ]
   ],
   "habilitarse": [
@@ -42309,6 +42585,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-66-quater",
       "Artículo 66 quater. Arrendamiento de habitaciones en zo"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-2",
+      "Artículo 2. Inscripción."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-3",
+      "Artículo 3. Depósito de fianzas de contratos de alquile"
     ]
   ],
   "haciendas": [
@@ -43855,6 +44143,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-110",
       "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-27",
+      "Artículo 427-27. Legados de dinero y demás activos fina"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-6",
+      "Artículo 452-6. Extinción de la cuarta viudal."
     ]
   ],
   "hallarse": [
@@ -47271,6 +47577,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-25",
+      "Artículo 25. Período de prueba."
     ]
   ],
   "hacerlas": [
@@ -47453,6 +47765,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-322-15",
       "Artículo 322-15. Deberes de elaboración de las cuentas "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-3",
+      "Artículo 424-3. Falta de elección o distribución."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-94",
+      "Artículo 94. Adopción de las medidas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-40",
+      "Artículo 553-39. Restricciones y servidumbres forzosas."
     ]
   ],
   "habersela": [
@@ -48593,6 +48923,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-13",
+      "Artículo 542-13. Construcción con materiales ajenos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-19",
+      "Artículo 542-19. Utilización de materiales ajenos."
     ]
   ],
   "habrian": [
@@ -48931,6 +49273,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-20",
       "Artículo 20. Información periódica."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-9",
+      "Artículo 423-9. Institución a favor de los parientes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-15",
+      "Artículo 424-15. Ineficacia de las disposiciones de con"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-8",
+      "Artículo 451-8. Imputación de donaciones y atribuciones"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-46",
+      "Artículo 46. Pago de las sanciones."
     ]
   ],
   "habida": [
@@ -50219,6 +50591,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-16",
+      "Artículo 16. Los servicios sociales básicos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-22",
+      "Artículo 22. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-15",
+      "Artículo 15. Transmisión de olivos monumentales."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-28",
+      "Artículo 28. Situaciones de suspensión voluntaria en la"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-123",
+      "Artículo 123. Aplazamientos y fraccionamiento."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-21",
+      "Artículo 542-21. Hallazgo de objetos de valor extraordi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-8",
+      "Artículo 546-8. Márgenes entre fincas en cotas diferent"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-7",
+      "Art. 7. Definición."
     ]
   ],
   "hayanse": [
@@ -50899,6 +51319,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-18",
       "Artículo 18. Empresas turísticas."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "habiendolos": [
@@ -52195,6 +52621,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-331-3",
       "Artículo 331-3. Infracciones en materia de transaccione"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-2",
+      "Artículo 422-2. Nulidad de disposiciones testamentarias"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-5",
+      "Artículo 422-5. Nulidad parcial."
     ]
   ],
   "habitante": [
@@ -52581,6 +53019,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-220",
       "Artículo 220. Tarifa."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
     ]
   ],
   "hallada": [
@@ -53467,6 +53911,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "habilitando": [
@@ -54629,6 +55079,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-32",
       "Artículo 32. La familia en el ámbito de la escuela."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "habeas": [
@@ -55875,6 +56337,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "habite": [
@@ -56535,6 +57003,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-331-8",
       "Artículo 331-8. Fundaciones temporales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-7",
+      "Artículo 424-7. Forma de la elección o la distribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-4",
+      "Artículo 464-4. Partición por el causante."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-7",
+      "Artículo 464-7. Partición arbitral o judicial."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title6",
+      "art-54",
+      "Artículo 54. La Intervención."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-150",
+      "Artículo 150. Declaración de incumplimiento de la oblig"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-167",
+      "Artículo 167. Cesión gratuita y enajenación onerosa por"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-170",
+      "Artículo 170. Condiciones resolutorias a las que deben "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-215",
+      "Artículo 215. Exigibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-41",
+      "Artículo 553-40. Prohibiciones y restricciones de uso d"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-3",
+      "Artículo 564-3. Constitución."
     ]
   ],
   "hablantes": [
@@ -56857,6 +57385,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza de las prestaciones y ámbito de "
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de información."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-16",
+      "Artículo 16. El Plan de protección civil de Cataluña."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-18",
+      "Artículo 553-18. Administración."
     ]
   ],
   "haberlas": [
@@ -57115,6 +57661,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-22",
+      "Artículo 431-22. Reserva para disponer y asignaciones a"
     ]
   ],
   "habia": [
@@ -57459,6 +58011,78 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-30",
       "Artículo 30. Decisiones familiares que vulneran los der"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-8",
+      "Artículo 412-8. Efectos de la indignidad y la inhabilid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-2",
+      "Artículo 422-2. Nulidad de disposiciones testamentarias"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425",
+      "Artículo 425-1. Supuestos de sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-5",
+      "Artículo 428-5. Modo imposible o ilícito."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-21",
+      "Artículo 451-21. Desheredación injusta."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-145",
+      "Artículo 145. Sistema de actuación urbanística y ámbito"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-59",
+      "Artículo 59. Intervención administrativa en las modific"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title3",
+      "art-11",
+      "Artículo 11. Compatibilidad con el ejercicio de la doce"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-37",
+      "Artículo 553-36. Uso y disfrute de los elementos privat"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-23",
+      "Artículo 561-23. Disposición en caso de necesidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-2",
+      "Artículo 568-2. Constitución y eficacia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
     ]
   ],
   "habitacional": [
@@ -57909,6 +58533,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-65",
       "Artículo 65. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-22",
+      "Artículo 542-22. Hallazgos."
     ]
   ],
   "hallarsele": [
@@ -58081,6 +58711,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Supresión del Instituto para la Promoción y"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-4",
+      "Artículo 425-4. Efectos de la sustitución vulgar."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-182",
+      "Artículo 182. Consecuencias del incumplimiento de la ob"
     ]
   ],
   "habitando": [
@@ -58429,6 +59071,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-39",
+      "Artículo 39. Incumplimiento de las obligaciones de los "
     ]
   ],
   "hallazgo": [
@@ -58653,6 +59301,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-65",
       "Artículo 65. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-21",
+      "Artículo 542-21. Hallazgo de objetos de valor extraordi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-22",
+      "Artículo 542-22. Hallazgos."
     ]
   ],
   "hablen": [
@@ -58871,6 +59531,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title21",
       "art-491",
       "Artículo 491."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-5",
+      "Artículo 542-5. Plantaciones en suelo ajeno."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-2",
+      "Artículo 568-2. Constitución y eficacia."
     ]
   ],
   "haciendoles": [
@@ -59001,6 +59673,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-641-6",
       "Artículo 641-5 bis. Tipo de gravamen reducido en la adq"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hac": [
@@ -59125,6 +59803,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones y ayudas públicas inembargable"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-105",
+      "Artículo 105. Régimen de los puntos de amarre y las pla"
     ]
   ],
   "hacerlos": [
@@ -59307,6 +59991,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-41",
+      "Artículo 553-40. Prohibiciones y restricciones de uso d"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "habilitarla": [
@@ -60577,6 +61273,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
     ]
   ],
   "habitaculos": [
@@ -61163,6 +61865,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Cédula de habitabilidad."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57-quater",
+      "Artículo 57 quater. Inventario de edificaciones en suel"
     ]
   ],
   "haces": [
@@ -61349,6 +62057,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "hacemos": [
@@ -61689,6 +62403,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-22",
       "Artículo 22. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "hablare": [
@@ -62117,6 +62837,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ]
 };

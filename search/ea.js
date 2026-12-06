@@ -273,6 +273,12 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "eafi": [
@@ -303,6 +309,14 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title1",
       "art-4",
       "Artículo 4. Datos en las listas de votación."
+    ]
+  ],
+  "eamg": [
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-21",
+      "Artículo 21. Procedimiento de tramitación del régimen d"
     ]
   ]
 };

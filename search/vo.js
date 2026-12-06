@@ -13033,6 +13033,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-13",
+      "Artículo 13. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-237",
+      "Artículo 237. Responsables."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-28",
+      "Artículo 553-27. Acta."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-32",
+      "Artículo 553-31. Impugnación."
     ]
   ],
   "vote": [
@@ -15445,6 +15475,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-632-3",
       "Artículo 632-3. Requisitos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-3",
+      "Artículo 411-3. Fundamentos de la vocación."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Acceso, utilización e integración de l"
     ]
   ],
   "volcanicas": [
@@ -18227,6 +18275,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-332-13",
       "Artículo 332-13. Declaración responsable."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-24",
+      "Artículo 553-24. Derecho de voto."
     ]
   ],
   "votarse": [
@@ -18929,6 +18983,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "volantes": [
@@ -20571,6 +20631,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-9",
       "Artículo 9. Grado alcohólico."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vocalia": [
@@ -21197,6 +21263,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-25",
       "Artículo 25. Composición del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Administración."
     ]
   ],
   "voluminosos": [
@@ -21739,6 +21817,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-222-2",
       "Artículo 222-2. Poder en previsión de pérdida sobreveni"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-10",
+      "Artículo 411-10. Voluntades digitales en caso de muerte"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-2",
+      "Artículo 421-2. Contenido del testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-24",
+      "Artículo 421-24. Designación de la persona encargada de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428",
+      "Artículo 428-1. Modo sucesorio."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
     ]
   ],
   "volviesen": [
@@ -21809,6 +21917,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Obras y división horizontal admitidas "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-70",
+      "Artículo 70. Planes de mejora urbana."
     ]
   ],
   "vota": [
@@ -22101,6 +22221,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-121",
       "Artículo 121. Requisitos de las cámaras acorazadas y de"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "volverse": [
@@ -22157,6 +22283,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-263-2",
       "Artículo 263-2. Evaluación de la solvencia de la person"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-15",
+      "Artículo 423-15. Cumplimiento de la condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-7",
+      "Artículo 424-7. Forma de la elección o la distribución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-15",
+      "Artículo 569-15. Pluralidad de prendas e indivisibilida"
     ]
   ],
   "volframio": [
@@ -22283,6 +22427,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-10",
       "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos y secreto de las deli"
     ]
   ],
   "votasen": [
@@ -22455,6 +22605,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-17",
       "Artículo 17. Los planes especiales de núcleos urbanos d"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-14",
+      "Artículo 14. Plan director urbanístico portuario."
     ]
   ],
   "voladizos": [
@@ -22489,6 +22645,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-18",
+      "Artículo 18. Los planes especiales."
     ]
   ],
   "voluminoso": [
@@ -22713,6 +22875,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de las sesiones y de las delibe"
     ]
   ],
   "volar": [
@@ -23271,6 +23439,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ]
+  ],
+  "voladizo": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
     ]
   ]
 };

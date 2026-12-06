@@ -487,6 +487,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-11",
+      "Artículo 11. Zona de servicio portuaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-150",
+      "Artículo 150. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-186",
+      "Artículo 186. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-230",
+      "Artículo 230. Abandono de buques, embarcaciones, vehícu"
     ]
   ],
   "fondeados": [
@@ -13701,6 +13743,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-226-3",
       "Artículo 226-3. Designación notarial por la propia pers"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-51",
+      "Artículo 553-50. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-59",
+      "Artículo 553-58. Constancia registral."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-5",
+      "Artículo 556-5. Inscripción."
     ]
   ],
   "formulados": [
@@ -14279,6 +14339,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-12",
+      "Artículo 423-12. Perdurabilidad de la institución de he"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias y funciones de los municipios"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-21",
+      "Artículo 21. Resultado de las actuaciones."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-11",
+      "Artículo 11. El Registro de Protección de Datos de Cata"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-71",
+      "Artículo 71. Consejo Asesor."
     ]
   ],
   "formativas": [
@@ -17383,6 +17473,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "fondo": [
@@ -26825,6 +26921,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-74",
       "Artículo 74. Definición de bibliotecas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
     ]
   ],
   "formados": [
@@ -27355,6 +27457,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-242",
       "Artículo 242."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen de las convocatorias y constitució"
     ]
   ],
   "foro": [
@@ -45561,6 +45669,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-231",
       "Artículo 231-1. La heterogeneidad del hecho familiar."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-5",
+      "Artículo 5. Zonas de Alto Riesgo de Incendios o de Prot"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-60",
+      "Artículo 60. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "formal": [
@@ -46999,6 +47125,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-335",
       "Artículo 335-1. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-39",
+      "Artículo 39. Formalización."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-232",
+      "Artículo 232. Negativa a la entrada y a la prestación d"
     ]
   ],
   "formularan": [
@@ -48107,6 +48251,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-61",
       "Artículo 61. Modificación del capítulo XIV del título X"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-52",
+      "Artículo 52. Información pública."
     ]
   ],
   "fomente": [
@@ -48319,6 +48469,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
     ]
   ],
   "formalizados": [
@@ -49041,6 +49197,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-332-10",
       "Artículo 332-10. Gratuidad de los cargos."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title8",
+      "art-224",
+      "Artículo 224. Comunicación."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios generales."
     ]
   ],
   "foral": [
@@ -52711,6 +52891,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-24",
       "Artículo 24. Curso selectivo."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "foros": [
@@ -57085,6 +57271,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-216",
       "Artículo 216. Modificación de la Ley 7/2011."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-3",
+      "Artículo 3. Depósito de fianzas de contratos de alquile"
     ]
   ],
   "formalizaran": [
@@ -58441,6 +58639,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-7",
       "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
     ]
   ],
   "formularse": [
@@ -59411,6 +59615,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title5",
+      "art-24",
+      "Artículo 24. Financiación de la protección y la gestión"
     ]
   ],
   "fortuitas": [
@@ -59771,6 +59981,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura del registro."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-9",
+      "Artículo 553-9. Escritura de constitución y constancia "
     ]
   ],
   "fotograficos": [
@@ -62301,6 +62517,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-126",
       "Artículo 126. Medidas para proteger a las víctimas de l"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-31",
+      "Artículo 31. Atribución temporal de funciones vinculada"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-120",
+      "Artículo 120. Gastos de urbanización a cargo de las per"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "fotocopias": [
@@ -62525,6 +62759,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-49",
       "Artículo 49. Modificación del título X del texto refund"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
     ]
   ],
   "formaciones": [
@@ -63367,6 +63607,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-47",
       "Artículo 47. Modificación del capítulo IV del título IX"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las entidades fiscalizadas."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "forzado": [
@@ -64179,6 +64431,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "forzada": [
@@ -64421,6 +64685,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-9",
+      "Artículo 9. Base de datos de afectados."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title5",
+      "art-11",
+      "Artículo 11. Oficina de la Víctima de la Desaparición F"
     ]
   ],
   "forenses": [
@@ -65269,6 +65581,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-87",
       "Artículo 87. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a las garantías de no repetición."
     ]
   ],
   "formasen": [
@@ -65549,6 +65873,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-14",
       "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "formalizando": [
@@ -66773,6 +67109,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "formulo": [
@@ -68889,6 +69243,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-152",
       "Artículo 152. Creación del Instituto Cartográfico y Geo"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-179",
+      "Artículo 179. Consecuencias de la inscripción en el reg"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-180",
+      "Artículo 180. Efectos de la enajenación o sustitución f"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-181",
+      "Artículo 181. Obligaciones de las personas beneficiaria"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-182",
+      "Artículo 182. Consecuencias del incumplimiento de la ob"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-183",
+      "Artículo 183. Requisitos para enajenar inmuebles inscri"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-184",
+      "Artículo 184. Obligación de garantizar el cumplimiento "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-40",
+      "Artículo 553-39. Restricciones y servidumbres forzosas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-10",
+      "Artículo 566-10. Indemnizaciones por el establecimiento"
     ]
   ],
   "fotovoltaicas": [
@@ -69029,6 +69431,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-57",
       "Artículo 57. Modificación del capítulo IX del título XI"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-10",
+      "Artículo 10. Ponencia de energías renovables."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-20",
+      "Artículo 20. Autorización de explotación de los parques"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificaciones de parques eólicos y planta"
     ]
   ],
   "fotovoltaico": [
@@ -69049,6 +69499,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-78",
       "Artículo 78. Planes de actuación energética para la red"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "fotovoltaica": [
@@ -69213,6 +69669,96 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Coordinación de procedimientos para instal"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Especificidades de los proyectos de ac"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-13",
+      "Artículo 13. Capacidad de la persona solicitante."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14",
+      "Artículo 14. Solicitud de autorización administrativa p"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-15",
+      "Artículo 15. Suficiencia e idoneidad, información públi"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-18",
+      "Artículo 18. Otorgamiento de la autorización sustantiva"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantía de restitución de los terrenos a "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-20",
+      "Artículo 20. Autorización de explotación de los parques"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-21",
+      "Artículo 21. Transmisión de la autorización en materia "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-22",
+      "Artículo 22. Caducidad y revocación de la autorización "
     ]
   ],
   "fortuita": [
@@ -69269,6 +69815,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-513",
       "Artículo 513. Solicitud."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-5",
+      "Artículo 522-5. Deterioro o pérdida."
     ]
   ],
   "formaliza": [
@@ -69541,6 +70093,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-332-13",
       "Artículo 332-13. Declaración responsable."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-10",
+      "Artículo 10. Encargo de gestión."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-13",
+      "Artículo 565-13. La redención del censo."
     ]
   ],
   "forestalmente": [
@@ -69815,6 +70385,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-171",
       "Artículo 171. Situación legal de ruina."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-11",
+      "Artículo 568-11. Pérdida del objeto."
     ]
   ],
   "forjado": [
@@ -70667,6 +71243,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-39",
+      "Artículo 39. Creación de impuestos ambientales."
     ]
   ],
   "fosiles": [
@@ -70975,6 +71557,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-65",
       "Artículo 65. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-22",
+      "Artículo 22. Residuos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
     ]
   ],
   "formador": [
@@ -72063,6 +72675,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación del artículo 73 del texto ref"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-19-ter",
+      "Artículo 19 ter. Contaminación histórica y contaminació"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Eliminación de productos libres no acu"
     ]
   ],
   "fortaleciendo": [
@@ -72203,6 +72827,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -72265,6 +72901,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-322-6",
       "Artículo 322-6. Los informes de la inspección."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-8",
+      "Artículo 554-8. Extinción del régimen."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-13",
+      "Artículo 561-13. Usufructo de finca hipotecada."
     ]
   ],
   "foliado": [
@@ -72369,6 +73017,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-101",
+      "Artículo 101. Servicio de recepción de desechos."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title8",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "foliados": [
@@ -72567,6 +73227,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-34",
       "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
     ]
   ],
   "focal": [
@@ -72783,6 +73461,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de la Generalidad."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuación de la Administración de la Gener"
     ]
   ],
   "forestadas": [
@@ -73883,6 +74567,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-97",
+      "Artículo 97. Justificación de la modificación de las fi"
     ]
   ],
   "focit": [
@@ -75529,6 +76219,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Rendición anual de cuentas de las entidades"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-101",
+      "Artículo 101. Iniciativa privada en la formulación de p"
     ]
   ],
   "foliacion": [
@@ -75537,6 +76233,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-49",
       "Artículo 49. Instructor y secretario."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-46",
+      "Artículo 46. Expediente administrativo."
     ]
   ],
   "formalizarla": [
@@ -75691,6 +76393,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
     ]
   ],
   "formalizandose": [
@@ -76369,6 +77077,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-73",
       "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "forppa": [
@@ -76833,6 +77547,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-262",
       "Artículo 262-1. Transparencia con relación a los contra"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-33",
+      "Artículo 33. Dirección de programas para la gestión de "
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-90",
+      "Artículo 90. Valor probatorio."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-59",
+      "Artículo 59. Documentación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-131",
+      "Artículo 131. Liberación de obligaciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-227",
+      "Artículo 227. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de control."
     ]
   ],
   "fogasa": [
@@ -77285,6 +78035,46 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-32",
       "Artículo 32. La familia en el ámbito de la escuela."
+    ]
+  ],
+  "forestas": [
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis."
+    ]
+  ],
+  "fomentarla": [
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-11",
+      "Artículo 11. Recogida selectiva."
+    ]
+  ],
+  "foundation": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ]
+  ],
+  "fondean": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ]
+  ],
+  "fotoelectrico": [
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
     ]
   ]
 };

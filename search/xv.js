@@ -701,6 +701,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-82",
       "Artículo 82. Adición de un capítulo IV al título XVIII "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43",
+      "Artículo 43. Exenciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
     ]
   ]
 };

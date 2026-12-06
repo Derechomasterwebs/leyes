@@ -6707,6 +6707,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8",
       "Artículo 8. Abono y régimen fiscal de las prestaciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-104",
+      "Artículo 104. Régimen patrimonial."
     ]
   ],
   "ostentaria": [
@@ -7319,6 +7325,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-6",
       "Artículo 6. Uniforme profesional."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "ostentarse": [
@@ -7933,6 +7945,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
     ]
   ],
   "oscuras": [
@@ -7959,6 +7977,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-6",
+      "Artículo 421-6. Interpretación de las disposiciones tes"
     ]
   ],
   "ostomia": [
@@ -8213,6 +8237,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title11",
       "art-334",
       "Artículo 334-1. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "osce": [

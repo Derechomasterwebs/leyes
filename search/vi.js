@@ -8203,6 +8203,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-27",
+      "Artículo 27. Servicios urbanísticos básicos."
     ]
   ],
   "vigilar": [
@@ -23623,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Derecho de acceso y utilización de dat"
     ]
   ],
   "virtual": [
@@ -24773,6 +24785,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-123-6",
       "Artículo 123-6. Conformidad de los bienes y servicios."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "virtuales": [
@@ -25117,6 +25135,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-45",
       "Artículo 45. Sanciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "viabilidad": [
@@ -27205,6 +27229,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-206",
       "Artículo 206. Modificación de la Ley 13/2006 (prestacio"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-24",
+      "Artículo 426-24. Fideicomisarios no nacidos ni concebid"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-16",
+      "Artículo 16. Los servicios sociales básicos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-29",
+      "Artículo 565-29. El censo vitalicio."
     ]
   ],
   "viceversa": [
@@ -27831,6 +27873,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-81",
       "Artículo 81. Adición de un capítulo III al título XVIII"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-24",
+      "Artículo 565-24. El ejercicio del derecho de fadiga."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "vinculos": [
@@ -36627,6 +36681,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-10",
+      "Artículo 461-10. Nulidad por falta de capacidad o vicio"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-38",
+      "Artículo 38. Nombramientos desde una lista de empleo ad"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-44",
+      "Artículo 553-43. Elementos comunes de uso exclusivo."
     ]
   ],
   "videoconferencias": [
@@ -41097,6 +41175,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-153",
       "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title2",
+      "art-6",
+      "Artículo 6. La Presidencia y las vicepresidencias."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-9",
+      "Artículo 9. Las vicepresidencias."
     ]
   ],
   "vigilara": [
@@ -42091,6 +42187,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-50",
+      "Artículo 50. Reglas para el nombramiento o la contratac"
     ]
   ],
   "videoconferencia": [
@@ -42561,6 +42663,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-312-5",
       "Artículo 312-5. Reunión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-22",
+      "Artículo 553-22. Asistencia."
     ]
   ],
   "viajeros": [
@@ -44315,6 +44423,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-41",
+      "Artículo 41. Los registros administrativos."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libre elección de médico y cen"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-15",
+      "Artículo 569-15. Pluralidad de prendas e indivisibilida"
     ]
   ],
   "vial": [
@@ -46585,6 +46723,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-50",
       "Artículo 50. Procedimientos específicos en casos de res"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-5",
+      "Artículo 5. Afectaciones de los créditos y nivel de vin"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones generales de las personas o em"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-31",
+      "Artículo 553-30. Vinculación de los acuerdos."
     ]
   ],
   "viviendas": [
@@ -50057,6 +50231,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Impacto ambiental y transformación del ter"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-56",
+      "Artículo 56. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-33",
+      "Artículo 33. Dirección de programas para la gestión de "
     ]
   ],
   "viniendo": [
@@ -50373,6 +50559,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
     ]
   ],
   "vitalicia": [
@@ -50705,6 +50897,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-682-12",
       "Artículo 682-12. Fraccionamiento de la liquidación por "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-4",
+      "Artículo 423-4. Institución vitalicia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-17",
+      "Artículo 427-17. Transmisión del derecho al legado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-38",
+      "Artículo 569-38. Hipoteca en garantía de pensiones peri"
     ]
   ],
   "vincula": [
@@ -50989,6 +51199,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización de la Agencia de Calidad y Eva"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-12",
+      "Artículo 121-12. Requisitos de la interrupción."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-14",
+      "Artículo 121-14. Efectos de la interrupción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565",
+      "Artículo 565-1. El censo."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo General."
     ]
   ],
   "vital": [
@@ -54587,6 +54827,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-211-6",
       "Artículo 211-6. Requisitos formales de la documentación"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-11",
+      "Artículo 11. Instrumentos de planificación y programaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vincular": [
@@ -54829,6 +55081,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57",
+      "Artículo 57. Planes de ordenación urbanística municipal"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-111",
+      "Artículo 111. Liberación de determinados bienes de las "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-44",
+      "Artículo 553-43. Elementos comunes de uso exclusivo."
     ]
   ],
   "violentamente": [
@@ -55243,6 +55519,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-55",
       "Artículo 55. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-56",
+      "Artículo 56. Planes directores urbanísticos."
     ]
   ],
   "visitas": [
@@ -57729,6 +58011,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-138",
       "Artículo 138. Modificación de la Ley 6/2012 (estabilida"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-160",
+      "Artículo 160. Patrimonios públicos de suelo y de vivien"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-53",
+      "Artículo 53. Prórroga del plazo de la concesión."
     ]
   ],
   "vivas": [
@@ -58031,6 +58325,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-3",
+      "Artículo 562-3. Diversidad de titulares."
     ]
   ],
   "viaductos": [
@@ -59507,6 +59819,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-179",
       "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-191",
+      "Artículo 191. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-11",
+      "Artículo 11. Zona de servicio portuaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-125",
+      "Artículo 125. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-51",
+      "Artículo 553-50. Constitución."
     ]
   ],
   "viajero": [
@@ -60579,6 +60921,126 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de la ordenación vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-9",
+      "Artículo 9. Catálogo de variedades de uva de vinificaci"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos de la ordenación de la vinicultu"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito y disposiciones específicas de las "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-25",
+      "Artículo 25. Pliego de condiciones de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-31",
+      "Artículo 31. Vinos de finca calificada."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-32",
+      "Artículo 32. Vinos con término tradicional."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-42",
+      "Artículo 42. Autoridad competente."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ],
   "vino": [
@@ -61885,6 +62347,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-207",
       "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización y ordenación del uso comercial"
     ]
   ],
   "visuales": [
@@ -62319,6 +62793,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-33",
       "Artículo 33. Autorización de obras de mejora o ampliaci"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vistos": [
@@ -64965,6 +65445,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Abstención."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-3",
+      "Artículo 441-3. Parentesco."
     ]
   ],
   "viajen": [
@@ -65645,6 +66131,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-152",
       "Artículo 152. Programas de apoyo a la emancipación y a "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
     ]
   ],
   "violencias": [
@@ -66181,6 +66679,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "vizcaya": [
@@ -66373,6 +66877,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "vigila": [
@@ -66629,6 +67139,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-134",
       "Artículo 134. Informe del perito tercero."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-10",
+      "Artículo 431-10. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-10",
+      "Artículo 461-10. Nulidad por falta de capacidad o vicio"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-11",
+      "Artículo 464-11. Garantía de conformidad."
     ]
   ],
   "viva": [
@@ -67195,6 +67723,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-78",
       "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424",
+      "Artículo 424-1. Designación de heredero por el cónyuge "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-32",
+      "Artículo 565-32. Pago de la pensión."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title6",
+      "art-39-bis",
+      "Artículo 39 bis."
     ]
   ],
   "vinieren": [
@@ -68029,6 +68581,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-84",
       "Artículo 84. Proyectos de innovación pedagógica."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-5",
+      "Artículo 5. Afectaciones de los créditos y nivel de vin"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-9",
+      "Artículo 553-9. Escritura de constitución y constancia "
     ]
   ],
   "vinculandose": [
@@ -68513,6 +69077,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-70",
       "Artículo 70. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-21",
+      "Artículo 21. Efectos."
     ]
   ],
   "viese": [
@@ -68897,6 +69467,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento para la concesión de las pre"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "violentos": [
@@ -69229,6 +69811,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-90",
       "Artículo 90. Protección en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-7",
+      "Artículo 7. Situaciones con necesidad de atención espec"
     ]
   ],
   "virus": [
@@ -71023,6 +71611,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-55",
       "Artículo 55. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-35",
+      "Artículo 35. Compatibilidad entre sistemas urbanísticos"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-210",
+      "Artículo 210. Actos nulos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-213",
+      "Artículo 213. Infracciones urbanísticas muy graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-214",
+      "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-227",
+      "Artículo 227. Prescripción de infracciones y de sancion"
     ]
   ],
   "vialidad": [
@@ -71681,6 +72305,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-11",
+      "Artículo 11. Autoridad Aeroportuaria de Cataluña."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de reducción de emisiones de gase"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-10",
+      "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-13",
+      "Artículo 13. Área privada."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-14",
+      "Artículo 14. Directorio de empresas, establecimientos y"
     ]
   ],
   "vicesecretaria": [
@@ -72285,6 +72939,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-227-4",
       "Artículo 227-4. Administración del patrimonio protegido"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
     ]
   ],
   "videos": [
@@ -73463,6 +74123,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-15",
       "Artículo 15. Constitución y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
     ]
   ],
   "vicepresidenta": [
@@ -73723,6 +74389,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-156",
       "Artículo 156. Modificación de la denominación y la regu"
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo General de Participación."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-8",
+      "Artículo 8. La Presidencia."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-9",
+      "Artículo 9. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-60",
+      "Artículo 60. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title6",
+      "art-75",
+      "Artículo 75. Fin de la vía administrativa."
+    ],
+    [
+      "BOE-A-2006-12066",
+      "title4",
+      "art-11",
+      "Artículo 11. El Consejo de Administración."
     ]
   ],
   "vicerrectoras": [
@@ -73857,6 +74583,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-128",
+      "Artículo 128. Obligaciones de las personas o entidades "
     ]
   ],
   "vierte": [
@@ -74447,6 +75179,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-9",
+      "Artículo 531-9. Modalidades."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-3",
+      "Artículo 561-3. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-14",
+      "Artículo 561-14. Cotitularidad en el usufructo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-2",
+      "Artículo 562-2. Carácter presumiblemente vitalicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-2",
+      "Artículo 565-2. Clases de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-8",
+      "Artículo 565-8. La pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-29",
+      "Artículo 565-29. El censo vitalicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-30",
+      "Artículo 565-30. Irredimibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-33",
+      "Artículo 565-33. El disfrute de la finca gravada."
     ]
   ],
   "videollamada": [
@@ -74567,6 +75353,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-32",
+      "Artículo 565-32. Pago de la pensión."
     ]
   ],
   "vivieran": [
@@ -74845,6 +75637,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-10",
       "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "visada": [
@@ -75695,6 +76493,84 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-612-3",
       "Artículo 612-3. Deducción por alquiler de la vivienda h"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-2",
+      "Artículo 441-2. Llamamientos legales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442",
+      "Artículo 442-1. Delación a los hijos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-3",
+      "Artículo 442-3. Sucesión del cónyuge viudo y del conviv"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-4",
+      "Artículo 442-4. Usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-5",
+      "Artículo 442-5. Conmutación del usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-6",
+      "Artículo 442-6. Falta de derecho a suceder."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-7",
+      "Artículo 442-7. Atribución expresa en la declaración de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452",
+      "Artículo 452-1. Derecho a la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-2",
+      "Artículo 452-2. Exclusión del derecho a la cuarta viuda"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-3",
+      "Artículo 452-3. Cómputo de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-4",
+      "Artículo 452-4. Reclamación y pago de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-5",
+      "Artículo 452-5. Reducción o supresión de legados y dona"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-6",
+      "Artículo 452-6. Extinción de la cuarta viudal."
     ]
   ],
   "viuda": [
@@ -76539,6 +77415,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos y espacios abiertos al pú"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
     ]
   ],
   "vispera": [
@@ -76837,6 +77719,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-8",
+      "Artículo 8. Distribución de competencias sectoriales en"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe municipal."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido de la autorización ambiental."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title4",
+      "art-52",
+      "Artículo 52. Formalización de la comunicación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-73",
+      "Artículo 73. Régimen de los controles periódicos."
     ]
   ],
   "vientos": [
@@ -77211,6 +78135,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-54",
       "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
     ]
   ],
   "vitaminas": [
@@ -77387,6 +78317,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Control oficial, coordinación y régimen san"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "viajar": [
@@ -77685,6 +78621,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-8",
+      "Artículo 8. Promoción de los productos derivados de los"
     ]
   ],
   "vivero": [
@@ -78413,6 +79355,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2-ter",
       "Artículo 2 ter. Compensaciones por tala de arbolado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-28",
+      "Artículo 561-28. Árboles o arbustos que se renuevan o r"
     ]
   ],
   "vid": [
@@ -78679,6 +79627,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Duración de la protección."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de la ordenación vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
     ]
   ],
   "visitados": [
@@ -79117,6 +80089,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-15",
+      "Artículo 15. Transmisión de olivos monumentales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-209",
+      "Artículo 209. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-12",
+      "Artículo 12. Material vegetal."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
     ]
   ],
   "visitan": [
@@ -80109,6 +81111,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "violento": [
@@ -80937,6 +81945,120 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-6",
       "Artículo 6. Registro de variedades comerciales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de la ordenación vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-14",
+      "Artículo 14. Declaración de cosecha y declaraciones de "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro vitivinícola de Cataluña."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-40",
+      "Artículo 40. Menciones de las variedades de uva en la p"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-52",
+      "Artículo 52. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-69",
+      "Artículo 69. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-71",
+      "Artículo 71. Consejo Asesor."
     ]
   ],
   "vinedos": [
@@ -81361,6 +82483,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de la ordenación vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la ordenación vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencia y procedimiento sancionador."
     ]
   ],
   "viticolas": [
@@ -81423,6 +82593,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la ordenación vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-42",
+      "Artículo 42. Autoridad competente."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "vides": [
@@ -81515,6 +82721,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-12",
+      "Artículo 12. Material vegetal."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ],
   "vitivinicolas": [
@@ -81661,6 +82879,90 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-18",
+      "Artículo 18. Elaboración de productos vitivinícolas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-24",
+      "Artículo 24. Reconocimiento de la denominación de orige"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-31",
+      "Artículo 31. Vinos de finca calificada."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-41",
+      "Artículo 41. Control en materia de calidad y conformida"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
     ]
   ],
   "vigiladas": [
@@ -83033,6 +84335,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-9",
+      "Artículo 9. Catálogo de variedades de uva de vinificaci"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de variedades de uva para vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-11",
+      "Artículo 11. Inclusión o supresión de variedades admiti"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-14",
+      "Artículo 14. Declaración de cosecha y declaraciones de "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-41",
+      "Artículo 41. Control en materia de calidad y conformida"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "viticultora": [
@@ -83157,6 +84519,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la norma de comercialización."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro vitivinícola de Cataluña."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "vinicola": [
@@ -83189,6 +84575,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencia y procedimiento sancionador."
     ]
   ],
   "vinas": [
@@ -83245,6 +84637,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-6",
+      "Artículo 6. Plantaciones de viñas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-23",
+      "Artículo 23. Titularidad, uso y gestión de las denomina"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-25",
+      "Artículo 25. Pliego de condiciones de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglamentos de las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-34",
+      "Artículo 34. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
     ]
   ],
   "vinilos": [
@@ -83519,6 +84983,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-12",
+      "Artículo 12. Proyecciones climáticas."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-27",
+      "Artículo 561-27. Conjuntos de árboles que no son bosque"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "viticultoras": [
@@ -83643,6 +85131,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la norma de comercialización."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la ordenación vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro vitivinícola de Cataluña."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-24",
+      "Artículo 24. Reconocimiento de la denominación de orige"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ],
   "vitivinicultura": [
@@ -83813,6 +85337,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de variedades de uva para vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos de la ordenación de la vinicultu"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-24",
+      "Artículo 24. Reconocimiento de la denominación de orige"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación de los reglamentos de las deno"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificaciones de los reglamentos de las d"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-31",
+      "Artículo 31. Vinos de finca calificada."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
     ]
   ],
   "viejas": [
@@ -83901,6 +85473,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Actuaciones Inspectoras."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-42",
+      "Artículo 42. Autoridad competente."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
     ]
   ],
   "vinico": [
@@ -83915,6 +85505,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-89",
       "Artículo 89. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "violen": [
@@ -84205,6 +85807,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-124",
       "Artículo 124. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-10",
+      "Artículo 461-10. Nulidad por falta de capacidad o vicio"
     ]
   ],
   "visitadores": [
@@ -86127,6 +87735,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-66",
       "Artículo 66. De la iniciación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-64",
+      "Artículo 64. Memorias."
     ]
   ],
   "vibrotactiles": [
@@ -87219,6 +88833,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-178",
       "Artículo 178. Catálogo de caminos públicos."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de los catálogos del paisaje."
     ]
   ],
   "vinalopo": [
@@ -87737,6 +89357,270 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-6",
+      "Artículo 6. Plantaciones de viñas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de variedades de uva para vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-12",
+      "Artículo 12. Material vegetal."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro vitivinícola de Cataluña."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito y disposiciones específicas de las "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-24",
+      "Artículo 24. Reconocimiento de la denominación de orige"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación de los pliegos de condiciones"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación de los reglamentos de las deno"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificaciones de los reglamentos de las d"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-31",
+      "Artículo 31. Vinos de finca calificada."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-34",
+      "Artículo 34. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-36",
+      "Artículo 36. Auditorías."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-37",
+      "Artículo 37. Tutela."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-38",
+      "Artículo 38. Información complementaria."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-39",
+      "Artículo 39. Incumplimiento de las obligaciones de los "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-42",
+      "Artículo 42. Autoridad competente."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-43",
+      "Artículo 43. Verificación del cumplimiento del pliego d"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-44",
+      "Artículo 44. Delegación de las tareas de verificación d"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-45",
+      "Artículo 45. Obligaciones de las entidades de certifica"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y sanciones de las entidades "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencia y procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-64",
+      "Artículo 64. Naturaleza del Instituto Catalán de la Viñ"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-66",
+      "Artículo 66. Órganos de gobierno del Instituto Catalán "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-67",
+      "Artículo 67. El presidente."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-68",
+      "Artículo 68. Consejo Rector."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-69",
+      "Artículo 69. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-70",
+      "Artículo 70. El director."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-71",
+      "Artículo 71. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-72",
+      "Artículo 72. Régimen económico y de contratación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-73",
+      "Artículo 73. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ],
   "victorias": [
@@ -87863,6 +89747,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
     ]
   ],
   "vigilantes": [
@@ -88363,6 +90259,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-25-bis",
       "Artículo 25 bis. Registro de las policías locales de Ca"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "virtudes": [
@@ -88767,6 +90693,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Autoridades en materia de seguridad."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "viral": [
@@ -88857,6 +90807,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-59",
+      "Artículo 59. Definición."
     ]
   ],
   "viroides": [
@@ -89017,6 +90973,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452",
+      "Artículo 452-1. Derecho a la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-2",
+      "Artículo 452-2. Exclusión del derecho a la cuarta viuda"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-3",
+      "Artículo 452-3. Cómputo de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-4",
+      "Artículo 452-4. Reclamación y pago de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-5",
+      "Artículo 452-5. Reducción o supresión de legados y dona"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-6",
+      "Artículo 452-6. Extinción de la cuarta viudal."
     ]
   ],
   "victimizar": [
@@ -89209,6 +91201,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
     ]
   ],
   "viniferas": [
@@ -89217,6 +91221,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-36",
       "Artículo 36. Prohibición de plantaciones con variedades"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ],
   "vigesimasegunda": [
@@ -89393,6 +91403,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-104",
       "Artículo 104. Mandamiento de anotación de embargo de bi"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-10",
+      "Artículo 427-10. Eficacia del legado."
     ]
   ],
   "vigna": [
@@ -89431,6 +91447,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-26",
       "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-4",
+      "Artículo 423-4. Institución vitalicia."
     ]
   ],
   "villamediana": [
@@ -89511,6 +91533,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-63",
       "Artículo 63. Modificación de la Ley 2/2004."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title1",
+      "art-8",
+      "Artículo 8. Finalidades de las actuaciones sobre el pai"
     ]
   ],
   "virica": [
@@ -90423,6 +92451,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-31",
+      "Artículo 31. Atribución temporal de funciones vinculada"
     ]
   ],
   "virologia": [
@@ -90919,6 +92953,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ],
   "vidaoaladeseguros": [
@@ -91667,6 +93707,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, adscripción y denominación."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-29",
+      "Artículo 29. Gestión de los fondos europeos mediante pr"
     ]
   ],
   "vinculandoles": [
@@ -91857,6 +93903,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos de la ordenación de la vinicultu"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-32",
+      "Artículo 32. Vinos con término tradicional."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
     ]
   ],
   "viticultura": [
@@ -91907,6 +93989,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-42",
+      "Artículo 42. Autoridad competente."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
     ]
   ],
   "visbreaking": [
@@ -91971,6 +94095,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-329",
       "Artículo 329. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "viciadas": [
@@ -92789,6 +94919,88 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-127",
       "Artículo 127. Igualdad de género en el desarrollo rural"
+    ]
+  ],
+  "vivientes": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ]
+  ],
+  "vinculandola": [
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-44",
+      "Artículo 44. Deberes de los propietarios de suelo urban"
+    ]
+  ],
+  "viajeras": [
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-59",
+      "Artículo 59. Documentación de los planes de ordenación "
+    ]
+  ],
+  "vincularlos": [
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ]
+  ],
+  "vinificar": [
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-9",
+      "Artículo 9. Catálogo de variedades de uva de vinificaci"
+    ]
+  ],
+  "vinicultura": [
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos de la ordenación de la vinicultu"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-24",
+      "Artículo 24. Reconocimiento de la denominación de orige"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-42",
+      "Artículo 42. Autoridad competente."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ]
+  ],
+  "vinica": [
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ]
+  ],
+  "vinicultores": [
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ]
 };

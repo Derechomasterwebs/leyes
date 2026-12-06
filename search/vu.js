@@ -457,6 +457,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-100",
+      "Artículo 100. Infracciones y sanciones."
     ]
   ],
   "vulnerar": [
@@ -765,6 +777,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-13",
+      "Artículo 13. Jerarquía normativa y coherencia del plane"
     ]
   ],
   "vulnerado": [
@@ -929,6 +959,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-2",
+      "Artículo 2. Alcance de las competencias urbanísticas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-199",
+      "Artículo 199. Procedimientos de protección de la legali"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-222",
+      "Artículo 222. Órganos competentes para resolver en los "
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title4",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "vuelva": [
@@ -1291,6 +1363,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-27",
       "Artículo 27. Adquisición de bienes y derechos por trasp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-15",
+      "Artículo 464-15. Adición de la partición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-11",
+      "Artículo 566-11. Causas de extinción de la servidumbre."
     ]
   ],
   "vulnera": [
@@ -1371,6 +1461,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-31",
       "Artículo 31. Traslado de niños y adolescentes a otros p"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
     ]
   ],
   "vulneracion": [
@@ -2395,6 +2491,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-24",
       "Artículo 24. Tutela administrativa y judicial y medidas"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-200",
+      "Artículo 200. Órganos competentes y legislación aplicab"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
     ]
   ],
   "vulnerables": [
@@ -4121,6 +4229,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-63-bis",
+      "Artículo 63 bis. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title6",
+      "art-54",
+      "Artículo 54. Derechos de los usuarios."
     ]
   ],
   "vuelo": [
@@ -5115,6 +5241,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-30",
       "Artículo 30. Decisiones familiares que vulneran los der"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9",
+      "Artículo 9. Directrices para el planeamiento urbanístic"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-212",
+      "Artículo 212. Actuaciones que vulneran el ordenamiento "
     ]
   ],
   "vuelta": [
@@ -5687,6 +5825,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-46",
       "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "vulnerabilidad": [
@@ -6717,6 +6861,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-231-31",
       "Artículo 231-31. Año de viudedad."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-14",
+      "Artículo 121-14. Efectos de la interrupción."
     ]
   ],
   "vulnerada": [
@@ -6977,6 +7127,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-30",
       "Artículo 30. Decisiones familiares que vulneran los der"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-10",
+      "Artículo 10. Derecho a la información en el ámbito de l"
     ]
   ],
   "vuelvan": [
@@ -8143,6 +8299,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-77",
       "Artículo 77. Informe de la Realidad Social de la Juvent"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
     ]
   ],
   "vuelven": [
@@ -8175,6 +8337,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-641-11",
       "Artículo 641-10. Bonificación por la transmisión de viv"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "vulneraren": [
@@ -8343,6 +8511,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-84",
       "Artículo 84. Prohibición de sobreprecio."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-212",
+      "Artículo 212. Actuaciones que vulneran el ordenamiento "
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "vuelto": [
@@ -8451,6 +8631,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-49",
       "Artículo 49. Definición amplia y sucesión testamentaria"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-2",
+      "Artículo 425-2. Pluralidad de sustitutos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
     ]
   ],
   "vueltas": [
@@ -8651,6 +8867,132 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-26",
       "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425",
+      "Artículo 425-1. Supuestos de sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-3",
+      "Artículo 425-3. Sustitución vulgar expresa y tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-4",
+      "Artículo 425-4. Efectos de la sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-8",
+      "Artículo 425-8. Sustitución pupilar tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-7",
+      "Artículo 426-7. Sustitución vulgar en fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-8",
+      "Artículo 426-8. Sustitución vulgar implícita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-12",
+      "Artículo 426-12. Extinción del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-14",
+      "Artículo 426-14. Interpretación restrictiva."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-19",
+      "Artículo 426-19. Alcance del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-6",
+      "Artículo 427-6. Sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-2",
+      "Artículo 432-2. Derecho aplicable."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-2",
+      "Artículo 461-2. Requisitos para la aceptación y repudia"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462",
+      "Artículo 462-1. Derecho de acrecer entre coherederos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-2",
+      "Artículo 462-2. Efectos del derecho de acrecer."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-3",
+      "Artículo 462-3. Derecho de acrecer en los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-4",
+      "Artículo 462-4. Derecho de acrecer en los fideicomisos."
     ]
   ],
   "vuela": [

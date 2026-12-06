@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-4",
+      "Artículo 4. Identificación y seguimiento de los crédito"
     ]
   ],
   "bda": [

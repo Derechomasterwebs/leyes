@@ -889,6 +889,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title8",
+      "art-80",
+      "Artículo 80. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de olivo monumental."
     ]
   ],
   "hecha": [
@@ -5599,6 +5611,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-198",
       "Artículo 198. Financiación del Consejo Catalán de la Pr"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-11",
+      "Artículo 425-11. Concurrencia de sustituciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-9",
+      "Artículo 461-9. Capacidad para aceptar y repudiar la he"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-16",
+      "Artículo 461-16. Beneficio legal de inventario."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-59",
+      "Artículo 59. Fuentes de la financiación."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad y recursos económicos del fondo d"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-14",
+      "Art. 14. Consejo Rector: composición y funciones."
     ]
   ],
   "helipuertos": [
@@ -6081,6 +6129,96 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-151",
       "Artículo 151. Modificación de la Ley 14/2009 (Aeropuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de elaboración, tramitación y"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación de los planos."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-28",
+      "Artículo 28. Establecimiento de aeropuertos y aeródromo"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-35",
+      "Artículo 35. Clasificación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorización."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-37",
+      "Artículo 37. Solicitud."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-38",
+      "Artículo 38. Resolución."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-41",
+      "Artículo 41. Cierre de helipuertos permanentes y campos"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-42",
+      "Artículo 42. Aeródromos eventuales, incluidos helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización y ordenación del uso comercial"
     ]
   ],
   "hemerotecas": [
@@ -8725,6 +8863,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-25",
       "Artículo 25. Sistema de información y gestión en infanc"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-7",
+      "Artículo 7. Deberes en el marco del modelo de relación "
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-12",
+      "Artículo 12. Portal único para las actividades económic"
     ]
   ],
   "herencia": [
@@ -10875,6 +11031,60 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-132",
       "Artículo 132. Adopción de la medida de acogimiento en c"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-7",
+      "Artículo 425-7. Principio de troncalidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-8",
+      "Artículo 425-8. Sustitución pupilar tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-21",
+      "Artículo 426-21. Prestación de garantía."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-10",
+      "Artículo 442-10. Hermanos e hijos de hermanos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-11",
+      "Artículo 442-11. Llamamiento a los demás colaterales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-443-4",
+      "Artículo 443-4. Sucesión de los hermanos por naturaleza"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-14",
+      "Artículo 561-14. Cotitularidad en el usufructo."
     ]
   ],
   "hepatitis": [
@@ -11315,6 +11525,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-47",
       "Artículo 47. Criterios de prioridad en el acceso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-5",
+      "Artículo 412-5. Inhabilidad sucesoria."
     ]
   ],
   "heligoland": [
@@ -11487,6 +11703,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-66",
       "Artículo 66. Impuesto sobre el Alcohol y Bebidas Deriva"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-31",
+      "Artículo 31. Vinos de finca calificada."
     ]
   ],
   "hectolitro": [
@@ -12627,6 +12855,108 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411",
+      "Artículo 411-1. Universalidad de la sucesión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-6",
+      "Artículo 423-6. Institución conjunta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-46",
+      "Artículo 426-46. Responsabilidad del fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-47",
+      "Artículo 426-47. Deberes de liquidación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-4",
+      "Artículo 427-4. Legado a favor de varios legatarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-36",
+      "Artículo 427-36. Legado de parte alícuota."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-9",
+      "Artículo 429-9. Albaceazgo universal de realización de "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-10",
+      "Artículo 429-10. Albaceazgo universal de entrega direct"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-18",
+      "Artículo 461-18. Efectos de la aceptación pura y simple"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-19",
+      "Artículo 461-19. Cargas hereditarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-20",
+      "Artículo 461-20. Efectos de la aceptación de la herenci"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-2",
+      "Artículo 462-2. Efectos del derecho de acrecer."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463",
+      "Artículo 463-1. Concurrencia de una pluralidad de hered"
     ]
   ],
   "hereditaria": [
@@ -12851,6 +13181,132 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-8",
+      "Artículo 411-8. Inexistencia de reservas y reversiones "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-8",
+      "Artículo 423-8. Alcance de la institución hereditaria a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-39",
+      "Artículo 427-39. Reducción o supresión de legados exces"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-40",
+      "Artículo 427-40. Derecho a cuarta falcidia o cuota here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-41",
+      "Artículo 427-41. Cálculo de la cuarta falcidia o cuota "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-42",
+      "Artículo 427-42. Legados reducibles."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-44",
+      "Artículo 427-44. Extinción de la cuarta falcidia o cuot"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-45",
+      "Artículo 427-45. Orden y práctica de la reducción."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-6",
+      "Artículo 441-6. Sucesión por grados y órdenes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451",
+      "Artículo 451-1. Derecho a la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462",
+      "Artículo 462-1. Derecho de acrecer entre coherederos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-3",
+      "Artículo 463-3. Facultades de uso y disfrute."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-5",
+      "Artículo 463-5. Disposición de bienes hereditarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-6",
+      "Artículo 463-6. Disposición de la cuota hereditaria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-13",
+      "Artículo 464-13. Rescisión por lesión de la partición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-20",
+      "Artículo 464-20. Valoración de las atribuciones colacio"
     ]
   ],
   "hereditario": [
@@ -13225,6 +13681,96 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-233-19",
       "Artículo 233-19. Extinción del derecho a prestación com"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-10",
+      "Artículo 411-10. Voluntades digitales en caso de muerte"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-12",
+      "Artículo 424-12. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-36",
+      "Artículo 427-36. Legado de parte alícuota."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-40",
+      "Artículo 427-40. Derecho a cuarta falcidia o cuota here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-41",
+      "Artículo 427-41. Cálculo de la cuarta falcidia o cuota "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-5",
+      "Artículo 429-5. Retribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-5",
+      "Artículo 442-5. Conmutación del usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452",
+      "Artículo 452-1. Derecho a la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-3",
+      "Artículo 452-3. Cómputo de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-5",
+      "Artículo 452-5. Reducción o supresión de legados y dona"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-21",
+      "Artículo 461-21. Administración de la herencia benefici"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-23",
+      "Artículo 461-23. Beneficio de separación de patrimonios"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463",
+      "Artículo 463-1. Concurrencia de una pluralidad de hered"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-4",
+      "Artículo 463-4. Administración de la herencia."
     ]
   ],
   "heredera": [
@@ -13329,6 +13875,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-66",
       "Artículo 66. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-7",
+      "Artículo 412-7. Caducidad de la acción."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-19",
+      "Artículo 431-19. Heredamiento simple y cumulativo."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-2",
+      "Artículo 121-2. Pretensiones no prescriptibles."
     ]
   ],
   "helvetica": [
@@ -13699,6 +14263,66 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-50",
       "Artículo 50. Mantenimiento de la variedad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-4",
+      "Artículo 424-4. Administración de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-49",
+      "Artículo 426-49. Reclamación de la cuarta trebeliánica "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-36",
+      "Artículo 427-36. Legado de parte alícuota."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-7",
+      "Artículo 429-7. Albacea universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-8",
+      "Artículo 429-8. Facultades del albacea universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-10",
+      "Artículo 429-10. Albaceazgo universal de entrega direct"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-2",
+      "Artículo 432-2. Derecho aplicable."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-20",
+      "Artículo 461-20. Efectos de la aceptación de la herenci"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-21",
+      "Artículo 461-21. Administración de la herencia benefici"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-5",
+      "Artículo 463-5. Disposición de bienes hereditarios."
     ]
   ],
   "hermanas": [
@@ -14807,6 +15431,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de ingreso en el Colegio."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "helipuerto": [
@@ -14887,6 +15517,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-37",
+      "Artículo 37. Solicitud."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-38",
+      "Artículo 38. Resolución."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-39",
+      "Artículo 39. Puesta en funcionamiento."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-40",
+      "Artículo 40. Cambio de titularidad."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-42",
+      "Artículo 42. Aeródromos eventuales, incluidos helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "helicopteros": [
@@ -15039,6 +15717,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-93",
       "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hemoterapia": [
@@ -16641,6 +17325,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-80",
       "Artículo 80. Efectos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-59",
+      "Artículo 59. Fuentes de la financiación."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-17",
+      "Artículo 121-17. Suspensión con respecto a la herencia "
     ]
   ],
   "hermetica": [
@@ -17165,6 +17861,132 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-232-25",
       "Artículo 232-25. Régimen."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-3",
+      "Artículo 411-3. Fundamentos de la vocación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-20",
+      "Artículo 421-20. Codicilo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-2",
+      "Artículo 424-2. Forma de la elección o la distribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-12",
+      "Artículo 429-12. Albacea particular."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-13",
+      "Artículo 429-13. Cumplimiento del encargo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-3",
+      "Artículo 431-3. Terceras personas no otorgantes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-8",
+      "Artículo 431-8. Publicidad de los pactos sucesorios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-18",
+      "Artículo 431-18. Concepto de heredamiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-19",
+      "Artículo 431-19. Heredamiento simple y cumulativo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-21",
+      "Artículo 431-21. Heredamiento preventivo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-22",
+      "Artículo 431-22. Reserva para disponer y asignaciones a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-23",
+      "Artículo 431-23. Eficacia revocatoria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-24",
+      "Artículo 431-24. Transmisibilidad de la calidad de here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-26",
+      "Artículo 431-26. Responsabilidad del heredero por las d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-27",
+      "Artículo 431-27. Pacto reversional."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-28",
+      "Artículo 431-28. Efectos del heredamiento en la apertur"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-5",
+      "Artículo 432-5. Ineficacia de las donaciones por causa "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441",
+      "Artículo 441-1. Apertura de la sucesión intestada."
     ]
   ],
   "heredamientos": [
@@ -17191,6 +18013,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-67",
       "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-4",
+      "Artículo 411-4. Momento de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-5",
+      "Artículo 431-5. Objeto del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-8",
+      "Artículo 431-8. Publicidad de los pactos sucesorios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-17",
+      "Artículo 431-17. Incidencia de crisis matrimoniales o d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
     ]
   ],
   "heredades": [
@@ -17405,6 +18257,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title28",
       "art-1419",
       "Artículo 1419."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-13",
+      "Artículo 442-13. Destinación de los bienes."
     ]
   ],
   "heredado": [
@@ -18163,6 +19027,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
     ]
   ],
   "hebilla": [
@@ -18653,6 +19523,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-231-16",
       "Artículo 231-16. Incompatibilidad con el heredamiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-18",
+      "Artículo 431-18. Concepto de heredamiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-19",
+      "Artículo 431-19. Heredamiento simple y cumulativo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-22",
+      "Artículo 431-22. Reserva para disponer y asignaciones a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-24",
+      "Artículo 431-24. Transmisibilidad de la calidad de here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-26",
+      "Artículo 431-26. Responsabilidad del heredero por las d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-27",
+      "Artículo 431-27. Pacto reversional."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-28",
+      "Artículo 431-28. Efectos del heredamiento en la apertur"
     ]
   ]
 };

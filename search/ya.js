@@ -541,6 +541,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas de acción positiva a favor de las "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48",
+      "Artículo 48. Procedimiento para la aprobación de proyec"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para la aprobación de determ"
     ]
   ],
   "yacentes": [
@@ -755,6 +767,24 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-105",
       "Artículo 105. Requisitos comunes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-19",
+      "Artículo 461-19. Cargas hereditarias."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-17",
+      "Artículo 121-17. Suspensión con respecto a la herencia "
     ]
   ],
   "yacimiento": [

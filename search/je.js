@@ -2411,6 +2411,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-33",
       "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-61",
+      "Artículo 61. Direcciones Generales del Servicio."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "jerarquicamente": [
@@ -2983,6 +2995,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-53",
       "Artículo 53. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad y ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-7",
+      "Artículo 7. Dirección y supervisión."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-8",
+      "Artículo 8. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-9",
+      "Artículo 9. Avocación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-12",
+      "Artículo 12. Decisiones sobre la competencia."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-28",
+      "Artículo 28. Recursos y reclamaciones administrativas."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "jerarquico": [
@@ -6027,6 +6081,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones generales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "jefa": [
@@ -6155,6 +6215,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-9",
       "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "jergas": [
@@ -7013,6 +7079,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title6",
+      "art-79",
+      "Artículo 79. Sustitución de los recursos administrativo"
     ]
   ],
   "jeringuillas": [
@@ -7071,6 +7143,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Plan de prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "jers": [

@@ -8129,6 +8129,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-141",
       "Artículo 141. Modificación de la Ley de la Función Públ"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad y recursos económicos del fondo d"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización y funciones de los servicios "
     ]
   ],
   "eco": [
@@ -8317,6 +8329,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-162",
       "Artículo 162. Cuota."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title3",
+      "art-11",
+      "Artículo 11. Especialidades en la tramitación de subven"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-532-2",
+      "Artículo 532-2. Pérdida del bien."
     ]
   ],
   "ecologicas": [
@@ -10897,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "economato": [
@@ -11075,6 +11105,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-30",
+      "Artículo 30. Composición y régimen de funcionamiento."
     ]
   ],
   "ecodiseno": [
@@ -11161,6 +11197,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-57",
       "Artículo 57. Mitigación en el sector residuos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-20",
+      "Artículo 20. Industria, servicios y comercio."
     ]
   ],
   "eci": [
@@ -11421,6 +11469,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Unificación de Colegios y Consejos Autonómi"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
     ]
   ],
   "ecosistemicos": [
@@ -11489,6 +11543,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "ecoinnovacion": [
@@ -12421,6 +12481,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoque ecosistémico."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-72",
+      "Artículo 72. Preparación, adjudicación y formalización "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-563",
+      "Artículo 563-1. Concepto y régimen jurídico."
     ]
   ],
   "ecr": [
@@ -14015,6 +14099,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-50",
       "Artículo 50. Fomento de la ecogestión y ecoauditoría."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-62",
+      "Artículo 62. Revisión de la autorización y de la licenc"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-63",
+      "Artículo 63. Procedimiento y alcance de la revisión."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-68-ter",
+      "Artículo 68 ter. El Programa de inspección ambiental in"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-71",
+      "Artículo 71. Actuaciones de control ambiental periódico"
     ]
   ],
   "ecogestion": [
@@ -14029,6 +14137,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-62",
+      "Artículo 62. Revisión de la autorización y de la licenc"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-63",
+      "Artículo 63. Procedimiento y alcance de la revisión."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-68-ter",
+      "Artículo 68 ter. El Programa de inspección ambiental in"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-71",
+      "Artículo 71. Actuaciones de control ambiental periódico"
     ]
   ],
   "ecc": [
@@ -14175,6 +14307,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
     ]
   ],
   "ecm": [
@@ -14683,6 +14821,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
     ]
   ],
   "ecus": [
@@ -15173,6 +15317,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación para la tramitación del régi"
     ]
   ],
   "ecoarqueologicas": [
@@ -15213,6 +15363,22 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-75",
       "Artículo 75. Autorización e inscripción en el Registro."
+    ]
+  ],
+  "ecoeducativos": [
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-10",
+      "Artículo 10. Conocimiento de los olivos monumentales y "
+    ]
+  ],
+  "ecofisiologicos": [
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
     ]
   ]
 };

@@ -36867,6 +36867,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Información estadística."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Criterios generales."
     ]
   ],
   "fijan": [
@@ -45697,6 +45703,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
     ]
   ],
   "fiel": [
@@ -49095,6 +49107,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de promoción."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración interadministrativa en materi"
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-11",
+      "Artículo 11. Sesión de avenencia."
     ]
   ],
   "firmado": [
@@ -56581,6 +56605,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-93",
       "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-17",
+      "Artículo 17. Especialidades de la tramitación de los co"
     ]
   ],
   "finalizadas": [
@@ -57249,6 +57285,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Otorgamiento de la autorización administra"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-20",
+      "Artículo 20. Intervención municipal."
     ]
   ],
   "finiquito": [
@@ -57775,6 +57817,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-55",
       "Artículo 55. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title3",
+      "art-13",
+      "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-170",
+      "Artículo 170. Condiciones resolutorias a las que deben "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-39",
+      "Artículo 39. Creación de impuestos ambientales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-40",
+      "Artículo 40. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-23",
+      "Artículo 23. Recursos."
     ]
   ],
   "finalizo": [
@@ -59353,6 +59437,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones generales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-15",
+      "Artículo 429-15. Finalización del encargo."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-18",
+      "Artículo 121-18. Suspensión por razón de la mediación"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-23",
+      "Artículo 121-23. Cómputo del plazo."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-122-5",
+      "Artículo 122-5. Cómputo del plazo y preclusión."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-46",
+      "Artículo 46. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-48",
+      "Artículo 48. Resolución de la solicitud de autorización"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-43",
+      "Artículo 43. Verificación del cumplimiento del pliego d"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "fijando": [
@@ -63741,6 +63873,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-104",
       "Artículo 104. Supuestos en que no se aplican los proced"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración interadministrativa en materi"
     ]
   ],
   "fiscalizacion": [
@@ -65253,6 +65391,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-29",
+      "Artículo 29. Gestión de los fondos europeos mediante pr"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-33",
+      "Artículo 33. Participación de la Administración local e"
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento."
     ]
   ],
   "financie": [
@@ -65525,6 +65681,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-21",
       "Artículo 21. Prestaciones económicas complementarias a "
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-17",
+      "Artículo 17. Presupuesto."
     ]
   ],
   "firmara": [
@@ -66249,6 +66411,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-11",
       "Artículo 11. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "fiscalizadora": [
@@ -66401,6 +66569,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-237",
       "Artículo 237."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencia para la resolución del procedi"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-27",
+      "Artículo 27. Los departamentos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-36",
+      "Artículo 36. Función fiscalizadora e informes."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-51",
+      "Artículo 51. Agrupación de funcionarios de carrera."
     ]
   ],
   "filosoficas": [
@@ -66693,6 +66897,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-37",
+      "Artículo 37. Objetivo de la fiscalidad ambiental."
     ]
   ],
   "figuras": [
@@ -69309,6 +69519,78 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Fianza."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-1",
+      "Artículo 1. Registro de Fianzas de los Contratos de Alq"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-2",
+      "Artículo 2. Inscripción."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-3",
+      "Artículo 3. Depósito de fianzas de contratos de alquile"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-4",
+      "Artículo 4. Depósito de fianzas de contratos de suminis"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecutividad."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-7",
+      "Artículo 7. Destino del importe de las fianzas."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-9",
+      "Artículo 9. Graduación de las multas."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de control y sancionador."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Recargos por depósitos de fianzas fuer"
     ]
   ],
   "firman": [
@@ -69811,6 +70093,372 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-331-6",
       "Artículo 331-6. Aportación de la dotación."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title3",
+      "art-16",
+      "Artículo 16. Presupuesto."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen presupuestario, de fiscalización y"
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title3",
+      "art-14",
+      "Artículo 14. Presupuesto, contabilidad y control económ"
+    ],
+    [
+      "BOE-A-2008-757",
+      "title4",
+      "art-16",
+      "Artículo 16. Contrato-programa."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-4",
+      "Artículo 4. Identificación y seguimiento de los crédito"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Restitución de créditos."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-7",
+      "Artículo 7. Compromisos de gasto con cargo a presupuest"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de seguimiento."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title6",
+      "art-27",
+      "Artículo 27. Control de las actuaciones por parte de la"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-62",
+      "Artículo 62. Atribuciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-70",
+      "Artículo 70. Control de auditorías."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-39",
+      "Artículo 39. Informe anual sobre la Cuenta general de l"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-41",
+      "Artículo 41. Informe anual sobre la Cuenta general de l"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicidad de los informes."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-59",
+      "Artículo 59. Documentación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-61",
+      "Artículo 61. Documentación de los programas de actuació"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-66",
+      "Artículo 66. Documentación de los planes parciales urba"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-34",
+      "Artículo 34. Planificación general, compensación territ"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-47",
+      "Artículo 47. Padrón."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-11",
+      "Artículo 11. Zona de servicio portuaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-18",
+      "Artículo 18. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen presupuestario y de contabilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-47",
+      "Artículo 47. Devolución de las garantías."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-116",
+      "Artículo 116. Importe de las tasas portuarias."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con el Gobierno y los entes loc"
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen económico y de contratación."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title3",
+      "art-14",
+      "Artículo 14. Contrato-programa con el Servicio Catalán "
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-26",
+      "Artículo 26. Presupuesto."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen contable."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-28",
+      "Artículo 28. Control financiero."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title4",
+      "art-14",
+      "Artículo 14. Registros."
+    ],
+    [
+      "BOE-A-2006-12066",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato programa."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilidad y control financiero del Ente"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-17",
+      "Artículo 17. Presupuesto."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y normativa aplicable."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-2",
+      "Artículo 2. Patrimonio."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-3",
+      "Artículo 3. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos de financiación."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones concertadas y operaciones de de"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de inversión y gestión directa "
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-7",
+      "Artículo 7. Reglas especiales de gestión y de las parti"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones a desarrollar y limitaciones."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title4",
+      "art-15",
+      "Artículo 15. El Consejero Delegado o Consejera Delegada"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title4",
+      "art-17",
+      "Artículo 17. Transparencia y buen gobierno."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title5",
+      "art-18",
+      "Artículo 18. Recursos económicos para ejecutar sus func"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title5",
+      "art-19",
+      "Artículo 19. Formulación y aprobación de las cuentas an"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title7",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title7",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title10",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "financiarlas": [
@@ -71751,6 +72399,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-195",
       "Artículo 195. Actos de edificación o uso del suelo ya f"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-32",
+      "Artículo 32. Constitución de listas de empleo ordinaria"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title9",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "fiabilidad": [
@@ -74361,6 +75021,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-46",
       "Artículo 46. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-62",
+      "Artículo 62. Financiación de los servicios sociales bás"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title6",
+      "art-76",
+      "Artículo 76. Subvenciones a entidades de iniciativa soc"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title6",
+      "art-77",
+      "Artículo 77. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-250",
+      "Artículo 250. Restitución de los bienes y reposición de"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-11",
+      "Artículo 11. Inclusión o supresión de variedades admiti"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-3",
+      "Artículo 568-3. Objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-29",
+      "Artículo 568-29. Duración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-9",
+      "Artículo 9. Graduación de las multas."
     ]
   ],
   "financiado": [
@@ -75239,6 +75959,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-29",
       "Artículo 29. Modalidades de financiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-29",
+      "Artículo 426-29. Mejoras e incorporaciones."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-17",
+      "Artículo 17. Especialidades de la tramitación de los co"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones a desarrollar y limitaciones."
     ]
   ],
   "figurando": [
@@ -75529,6 +76267,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrucción y resolución del procedimiento "
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-42",
+      "Artículo 42. Listas complementarias derivadas de proces"
     ]
   ],
   "fidelizacion": [
@@ -75831,6 +76575,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "fincas": [
@@ -76891,6 +77659,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Solicitudes, plazos y documentación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-41",
+      "Artículo 41. Los registros administrativos."
     ]
   ],
   "fisicamente": [
@@ -77379,6 +78153,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-59",
       "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-44",
+      "Artículo 44. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58",
+      "Artículo 58. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-118",
+      "Artículo 118. Polígonos de actuación urbanística."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-56",
+      "Artículo 56. Modificaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-9",
+      "Artículo 542-9. Construcción en suelo ajeno con valor s"
     ]
   ],
   "financien": [
@@ -81389,6 +82199,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-80",
       "Artículo 80. Promoción de viviendas de protección ofici"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de subvención."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación subjetivo de la Sindica"
     ]
   ],
   "finca": [
@@ -84115,6 +84937,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-35",
       "Artículo 35. Adaptación de los compromisos por pensione"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-37",
+      "Artículo 37. Objetivo de la fiscalidad ambiental."
     ]
   ],
   "firmadas": [
@@ -84993,6 +85821,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-312-8",
       "Artículo 312-8. Documentación de los acuerdos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-21",
+      "Artículo 421-21. Memorias testamentarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-13",
+      "Artículo 424-13. Revelación de la confianza."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-28",
+      "Artículo 28. Autoridad sanitaria y agentes de la autori"
     ]
   ],
   "filatelico": [
@@ -85063,6 +85909,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Artes y aparejos."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "filosofia": [
@@ -85379,6 +86231,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación obligatoria de tribunales calif"
     ]
   ],
   "finalizada": [
@@ -88321,6 +89179,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "ficticios": [
@@ -89119,6 +89989,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones a desarrollar y limitaciones."
     ]
   ],
   "fiscalizar": [
@@ -89265,6 +90141,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencia para la resolución del procedi"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-46",
+      "Artículo 46. Contratación externa de especialistas."
     ]
   ],
   "finalizaran": [
@@ -89405,6 +90299,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-54",
+      "Artículo 54. Del procedimiento de control financiero."
     ]
   ],
   "fijase": [
@@ -90411,6 +91311,354 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Procesos relativos a la determinación de d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426",
+      "Artículo 426-1. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-3",
+      "Artículo 426-3. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-7",
+      "Artículo 426-7. Sustitución vulgar en fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-12",
+      "Artículo 426-12. Extinción del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-13",
+      "Artículo 426-13. Forma expresa y tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-14",
+      "Artículo 426-14. Interpretación restrictiva."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-15",
+      "Artículo 426-15. Presunción de condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-19",
+      "Artículo 426-19. Alcance del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-21",
+      "Artículo 426-21. Prestación de garantía."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-23",
+      "Artículo 426-23. Protección del derecho de los fideicom"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-24",
+      "Artículo 426-24. Fideicomisarios no nacidos ni concebid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-26",
+      "Artículo 426-26. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-28",
+      "Artículo 426-28. Conservación y administración."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-29",
+      "Artículo 426-29. Mejoras e incorporaciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-30",
+      "Artículo 426-30. Ejercicio de acciones y eficacia de se"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-33",
+      "Artículo 426-33. Detracción de la cuarta trebeliánica o"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-35",
+      "Artículo 426-35. Facultades del fideicomisario sobre su"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-36",
+      "Artículo 426-36. Principio general."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-37",
+      "Artículo 426-37. Disposición de bienes con autorización"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-39",
+      "Artículo 426-39. Disposición de bienes bajo propia resp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-43",
+      "Artículo 426-43. Ejecución forzosa de bienes fideicomis"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-45",
+      "Artículo 426-45. Entrega de la posesión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-46",
+      "Artículo 426-46. Responsabilidad del fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-47",
+      "Artículo 426-47. Deberes de liquidación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-49",
+      "Artículo 426-49. Reclamación de la cuarta trebeliánica "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-51",
+      "Artículo 426-51. Fideicomiso de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-52",
+      "Artículo 426-52. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-53",
+      "Artículo 426-53. Interpretación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-55",
+      "Artículo 426-55. Buena fe del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-56",
+      "Artículo 426-56. Subrogación real."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-57",
+      "Artículo 426-57. Imputación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-58",
+      "Artículo 426-58. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-34",
+      "Artículo 427-34. Legado de usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-4",
+      "Artículo 428-4. Garantías de cumplimiento del modo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-9",
+      "Artículo 451-9. Intangibilidad de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-2",
+      "Artículo 462-2. Efectos del derecho de acrecer."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-4",
+      "Artículo 462-4. Derecho de acrecer en los fideicomisos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-3",
+      "Artículo 547-3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "figurados": [
@@ -90859,6 +92107,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-59",
+      "Artículo 59. Fuentes de la financiación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-51",
+      "Artículo 51. Fondo Climático."
     ]
   ],
   "finalizando": [
@@ -91279,6 +92539,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-2",
+      "Artículo 546-2. Vallas no medianeras entre fincas."
     ]
   ],
   "fiscalizados": [
@@ -91377,6 +92649,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-245",
       "Artículo 245."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-47",
+      "Artículo 47. Relaciones con el Tribunal de Cuentas."
     ]
   ],
   "fiscalizaciones": [
@@ -91435,6 +92713,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-57",
       "Artículo 57. Ejecución del presupuesto."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las entidades fiscalizadas."
     ]
   ],
   "filtro": [
@@ -91769,6 +93053,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-19",
       "Artículo 19. Comunicaciones y suministro de información"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "finas": [
@@ -91911,6 +93201,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-46",
       "Artículo 46. Consejo de Cuentas."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "finado": [
@@ -92625,6 +93921,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
     ]
   ],
   "figurativos": [
@@ -94011,6 +95313,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-59",
+      "Artículo 59. Fuentes de la financiación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho a servicios públicos de calidad."
     ]
   ],
   "fisionables": [
@@ -94295,6 +95609,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-81",
+      "Artículo 81. Competencias de los ayuntamientos."
     ]
   ],
   "fiscalizado": [
@@ -94369,6 +95689,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-12",
       "Artículo 12. Remanentes."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-38",
+      "Artículo 38. Elaboración de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-40",
+      "Artículo 40. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-42",
+      "Artículo 42. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicidad de los informes."
     ]
   ],
   "fideicomisos": [
@@ -94467,6 +95829,264 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-4",
+      "Artículo 411-4. Momento de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-2",
+      "Artículo 426-2. Ordenación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-4",
+      "Artículo 426-4. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-12",
+      "Artículo 426-12. Extinción del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-21",
+      "Artículo 426-21. Prestación de garantía."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-23",
+      "Artículo 426-23. Protección del derecho de los fideicom"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-26",
+      "Artículo 426-26. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-28",
+      "Artículo 426-28. Conservación y administración."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-29",
+      "Artículo 426-29. Mejoras e incorporaciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-30",
+      "Artículo 426-30. Ejercicio de acciones y eficacia de se"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-35",
+      "Artículo 426-35. Facultades del fideicomisario sobre su"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-36",
+      "Artículo 426-36. Principio general."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-37",
+      "Artículo 426-37. Disposición de bienes con autorización"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-39",
+      "Artículo 426-39. Disposición de bienes bajo propia resp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-43",
+      "Artículo 426-43. Ejecución forzosa de bienes fideicomis"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-45",
+      "Artículo 426-45. Entrega de la posesión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-48",
+      "Artículo 426-48. Derecho de retención del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-51",
+      "Artículo 426-51. Fideicomiso de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-52",
+      "Artículo 426-52. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-56",
+      "Artículo 426-56. Subrogación real."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-57",
+      "Artículo 426-57. Imputación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-58",
+      "Artículo 426-58. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-13",
+      "Artículo 429-13. Cumplimiento del encargo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-5",
+      "Artículo 431-5. Objeto del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-2",
+      "Artículo 432-2. Derecho aplicable."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-11",
+      "Artículo 461-11. Pluralidad de llamamientos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-4",
+      "Artículo 462-4. Derecho de acrecer en los fideicomisos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "fiduciario": [
@@ -94619,6 +96239,336 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-128",
       "Artículo 128. Ocupación y disposición de bienes y ejecu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-4",
+      "Artículo 423-4. Institución vitalicia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-5",
+      "Artículo 423-5. Institución en usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426",
+      "Artículo 426-1. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-3",
+      "Artículo 426-3. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-4",
+      "Artículo 426-4. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-8",
+      "Artículo 426-8. Sustitución vulgar implícita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-14",
+      "Artículo 426-14. Interpretación restrictiva."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-15",
+      "Artículo 426-15. Presunción de condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-16",
+      "Artículo 426-16. Condición de no tener hijos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-18",
+      "Artículo 426-18. Condición de no otorgar testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-21",
+      "Artículo 426-21. Prestación de garantía."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-23",
+      "Artículo 426-23. Protección del derecho de los fideicom"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-25",
+      "Artículo 426-25. Responsabilidad del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-26",
+      "Artículo 426-26. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-28",
+      "Artículo 426-28. Conservación y administración."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-29",
+      "Artículo 426-29. Mejoras e incorporaciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-30",
+      "Artículo 426-30. Ejercicio de acciones y eficacia de se"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-32",
+      "Artículo 426-32. Cálculo de la cuarta trebeliánica o cu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-33",
+      "Artículo 426-33. Detracción de la cuarta trebeliánica o"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-34",
+      "Artículo 426-34. Extinción de la cuarta trebeliánica o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-36",
+      "Artículo 426-36. Principio general."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-37",
+      "Artículo 426-37. Disposición de bienes con autorización"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-39",
+      "Artículo 426-39. Disposición de bienes bajo propia resp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-43",
+      "Artículo 426-43. Ejecución forzosa de bienes fideicomis"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-45",
+      "Artículo 426-45. Entrega de la posesión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-46",
+      "Artículo 426-46. Responsabilidad del fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-47",
+      "Artículo 426-47. Deberes de liquidación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-48",
+      "Artículo 426-48. Derecho de retención del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-49",
+      "Artículo 426-49. Reclamación de la cuarta trebeliánica "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-51",
+      "Artículo 426-51. Fideicomiso de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-52",
+      "Artículo 426-52. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-54",
+      "Artículo 426-54. Disposición en caso de necesidad o con"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-55",
+      "Artículo 426-55. Buena fe del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-56",
+      "Artículo 426-56. Subrogación real."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-57",
+      "Artículo 426-57. Imputación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-13",
+      "Artículo 427-13. Condición y plazo resolutorios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-124",
+      "Artículo 124. Objeto de la reparcelación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-127",
+      "Artículo 127. Efectos de la aprobación de los proyectos"
     ]
   ],
   "fideicomitente": [
@@ -94657,6 +96607,156 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426",
+      "Artículo 426-1. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-3",
+      "Artículo 426-3. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-4",
+      "Artículo 426-4. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-15",
+      "Artículo 426-15. Presunción de condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-16",
+      "Artículo 426-16. Condición de no tener hijos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-18",
+      "Artículo 426-18. Condición de no otorgar testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-21",
+      "Artículo 426-21. Prestación de garantía."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-24",
+      "Artículo 426-24. Fideicomisarios no nacidos ni concebid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-36",
+      "Artículo 426-36. Principio general."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-37",
+      "Artículo 426-37. Disposición de bienes con autorización"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-39",
+      "Artículo 426-39. Disposición de bienes bajo propia resp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-43",
+      "Artículo 426-43. Ejecución forzosa de bienes fideicomis"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-47",
+      "Artículo 426-47. Deberes de liquidación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-51",
+      "Artículo 426-51. Fideicomiso de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-54",
+      "Artículo 426-54. Disposición en caso de necesidad o con"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-58",
+      "Artículo 426-58. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
     ]
   ],
   "fiducias": [
@@ -94869,6 +96969,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-123-10",
       "Artículo 123-10. Créditos o préstamos hipotecarios sobr"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-9",
+      "Artículo 421-9. Intervención de facultativos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-12",
+      "Artículo 421-12. Idioma del testamento."
     ]
   ],
   "fitosanitarios": [
@@ -96085,6 +98197,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ],
   "fiae": [
@@ -97135,6 +99259,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-94",
       "Artículo 94. Actividades relacionadas con la gestión de"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-132",
+      "Artículo 132. Potestades de las juntas de compensación "
     ]
   ],
   "fidedigno": [
@@ -97259,6 +99389,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-247",
       "Artículo 247. Celebración y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
     ]
   ],
   "fijarlas": [
@@ -97279,6 +99415,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Nivel de remuneración."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-249",
+      "Artículo 249. Multas coercitivas."
     ]
   ],
   "firmandola": [
@@ -98661,6 +100803,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas de apoyo y protección."
     ]
   ],
   "fideicomisaria": [
@@ -98723,6 +100871,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Revocación de las sustituciones y otras in"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-5",
+      "Artículo 423-5. Institución en usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-3",
+      "Artículo 425-3. Sustitución vulgar expresa y tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-14",
+      "Artículo 426-14. Interpretación restrictiva."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-18",
+      "Artículo 426-18. Condición de no otorgar testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "fisiologicos": [
@@ -99061,6 +101257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-61",
       "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fiiapp": [
@@ -99683,6 +101885,186 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426",
+      "Artículo 426-1. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-12",
+      "Artículo 426-12. Extinción del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-21",
+      "Artículo 426-21. Prestación de garantía."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-23",
+      "Artículo 426-23. Protección del derecho de los fideicom"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-24",
+      "Artículo 426-24. Fideicomisarios no nacidos ni concebid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-26",
+      "Artículo 426-26. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-30",
+      "Artículo 426-30. Ejercicio de acciones y eficacia de se"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-33",
+      "Artículo 426-33. Detracción de la cuarta trebeliánica o"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-36",
+      "Artículo 426-36. Principio general."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-39",
+      "Artículo 426-39. Disposición de bienes bajo propia resp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-43",
+      "Artículo 426-43. Ejecución forzosa de bienes fideicomis"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-49",
+      "Artículo 426-49. Reclamación de la cuarta trebeliánica "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-55",
+      "Artículo 426-55. Buena fe del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-4",
+      "Artículo 462-4. Derecho de acrecer en los fideicomisos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "fidelizar": [
@@ -100389,6 +102771,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-60",
       "Artículo 60. Personas instituidas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-13",
+      "Artículo 427-13. Condición y plazo resolutorios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-15",
+      "Artículo 561-15. Usufructos sucesivos."
     ]
   ],
   "fideicomisario": [
@@ -100409,6 +102803,162 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-42",
       "Artículo 42. Pasivos obligatoriamente excluidos de la r"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-4",
+      "Artículo 423-4. Institución vitalicia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-5",
+      "Artículo 423-5. Institución en usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426",
+      "Artículo 426-1. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-4",
+      "Artículo 426-4. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-7",
+      "Artículo 426-7. Sustitución vulgar en fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-8",
+      "Artículo 426-8. Sustitución vulgar implícita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-12",
+      "Artículo 426-12. Extinción del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-23",
+      "Artículo 426-23. Protección del derecho de los fideicom"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-34",
+      "Artículo 426-34. Extinción de la cuarta trebeliánica o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-35",
+      "Artículo 426-35. Facultades del fideicomisario sobre su"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-45",
+      "Artículo 426-45. Entrega de la posesión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-46",
+      "Artículo 426-46. Responsabilidad del fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-47",
+      "Artículo 426-47. Deberes de liquidación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-48",
+      "Artículo 426-48. Derecho de retención del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-49",
+      "Artículo 426-49. Reclamación de la cuarta trebeliánica "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-51",
+      "Artículo 426-51. Fideicomiso de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-58",
+      "Artículo 426-58. Régimen jurídico."
     ]
   ],
   "fijandola": [
@@ -100953,6 +103503,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-233-17",
       "Artículo 233-17. Pago de la prestación compensatoria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-6",
+      "Artículo 568-6. Contenido del título de constitución."
     ]
   ],
   "financiare": [
@@ -101149,6 +103705,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de masa madre inactiva."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
     ]
   ],
   "fisicoquimicos": [
@@ -101569,6 +104131,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-208",
       "Artículo 208. Modificación de la Ley 13/2002 (turismo)."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-13",
+      "Artículo 13. Deberes con relación a los servicios socia"
     ]
   ],
   "fitoplancton": [
@@ -101629,6 +104197,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-91",
       "Artículo 91. Contenido del proyecto."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-72",
+      "Artículo 72. Preparación, adjudicación y formalización "
     ]
   ],
   "filtrados": [
@@ -101911,6 +104485,90 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-70",
       "Artículo 70."
+    ]
+  ],
+  "fijarles": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ]
+  ],
+  "fideicomisa": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-28",
+      "Artículo 426-28. Conservación y administración."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-32",
+      "Artículo 426-32. Cálculo de la cuarta trebeliánica o cu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-34",
+      "Artículo 426-34. Extinción de la cuarta trebeliánica o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-27",
+      "Artículo 431-27. Pacto reversional."
+    ]
+  ],
+  "fieren": [
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ]
+  ],
+  "filtrajes": [
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-39",
+      "Artículo 39. Instalaciones de eliminación de los residu"
+    ]
+  ],
+  "fijarlos": [
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-100",
+      "Artículo 100. Servicio de amarre."
+    ]
+  ],
+  "fisicodeportivas": [
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencias de los Ayuntamientos."
     ]
   ]
 };

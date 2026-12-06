@@ -12125,6 +12125,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatutos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-20",
+      "Artículo 20. Industria, servicios y comercio."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-29-bis",
+      "Artículo 29 bis."
     ]
   ],
   "vayan": [
@@ -14815,6 +14833,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-104",
       "Artículo 104. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-6",
+      "Artículo 6. Fomento de la participación del personal al"
     ]
   ],
   "validaciones": [
@@ -15083,6 +15107,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-139",
+      "Artículo 139. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546",
+      "Artículo 546-1. Vallas medianeras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-2",
+      "Artículo 546-2. Vallas no medianeras entre fincas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
     ]
   ],
   "valores": [
@@ -16059,6 +16137,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-62",
+      "Artículo 62. Revisión de la autorización y de la licenc"
     ]
   ],
   "validez": [
@@ -19363,6 +19447,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Prestaciones de urgencia social."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title5",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-52",
+      "Artículo 52. Información pública."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-20",
+      "Artículo 20. Información pública."
     ]
   ],
   "variables": [
@@ -23657,6 +23759,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-341-5",
       "Artículo 341-5. Prueba."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-28",
+      "Artículo 28. Situaciones de suspensión voluntaria en la"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title6",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "valoraciones": [
@@ -26093,6 +26207,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-83",
       "Artículo 83. Planes de colaboración y protocolos de pro"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title5",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación de los planos."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "valorando": [
@@ -28969,6 +29101,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-69",
       "Artículo 69. Objeto y ámbito de la educación de adultos"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Técnica para la Protección de los "
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-13",
+      "Artículo 13. Área privada."
     ]
   ],
   "valorado": [
@@ -29595,6 +29739,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-681-3",
       "Artículo 681-3. Acuerdos de valoración previa vinculant"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-46",
+      "Artículo 46. Procedimiento para la cobertura mediante p"
     ]
   ],
   "valoren": [
@@ -29825,6 +29975,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-32",
       "Artículo 32. La familia en el ámbito de la escuela."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-17",
+      "Artículo 17. Especialidades de la tramitación de los co"
     ]
   ],
   "variar": [
@@ -30481,6 +30637,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-331-2",
       "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-105",
+      "Artículo 105. Régimen de los puntos de amarre y las pla"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "valorativas": [
@@ -31675,6 +31843,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Excedencia voluntaria para cuidar de famili"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-18",
+      "Artículo 421-18. Adveración."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-39",
+      "Artículo 427-39. Reducción o supresión de legados exces"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-13",
+      "Artículo 431-13. Revocación por indignidad."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-8",
+      "Artículo 111-8. Actos propios."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-5",
+      "Artículo 121-5. Legitimación."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-10",
+      "Artículo 121-10. Renuncia."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-11",
+      "Artículo 121-11. Causas de interrupción."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-91",
+      "Artículo 91. Silencio administrativo positivo en la apr"
     ]
   ],
   "varien": [
@@ -33719,6 +33941,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-26",
       "Artículo 26. Construcción y explotación de las instalac"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-5",
+      "Artículo 5. Planes estratégicos de subvenciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-34",
+      "Artículo 34. Planificación general, compensación territ"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de otorgamiento de las licencias de"
     ]
   ],
   "valorados": [
@@ -38893,6 +39139,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-30",
+      "Artículo 30. Preferencia en la cobertura de puestos vac"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-47",
+      "Artículo 47. Delimitación de la duración máxima del nom"
     ]
   ],
   "valora": [
@@ -39057,6 +39315,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento de defensa de los derechos e"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-2",
+      "Artículo 567-2. Constitución."
     ]
   ],
   "vacacional": [
@@ -39403,6 +39673,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-332-10",
       "Artículo 332-10. Gratuidad de los cargos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
     ]
   ],
   "variabilidad": [
@@ -39669,6 +39951,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "valuable": [
@@ -40215,6 +40503,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-35",
       "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
     ]
   ],
   "variara": [
@@ -40597,6 +40891,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-110",
       "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47-bis",
+      "Artículo 47 bis. Vecindarios rurales tradicionales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "variado": [
@@ -42671,6 +42977,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
     ]
   ],
   "variadas": [
@@ -43055,6 +43367,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-16",
+      "Artículo 565-16. Las excepciones al devengo del laudemi"
     ]
   ],
   "vallado": [
@@ -43309,6 +43627,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-59",
       "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "valorizar": [
@@ -43353,6 +43677,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
       "Artículo primero. Modificación de la Ley 10/1998, de 21"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias y funciones de los municipios"
     ]
   ],
   "vainilla": [
@@ -43703,6 +44033,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas para garantizar la función social d"
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-9",
+      "Artículo 9. Plazos."
     ]
   ],
   "varian": [
@@ -44427,6 +44769,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9. Gestión de aceites usados mediante regenera"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios de la acción de valorización."
     ]
   ],
   "valorizables": [
@@ -44495,6 +44843,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-204",
       "Artículo 204. Exenciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-28",
+      "Artículo 28. Operaciones de valorización de los residuo"
     ]
   ],
   "valoricen": [
@@ -44521,6 +44881,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Valorización energética de aceites usados."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de las personas gestoras de r"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-28",
+      "Artículo 28. Operaciones de valorización de los residuo"
     ]
   ],
   "variedad": [
@@ -45503,6 +45875,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-41",
       "Artículo 41. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "varietal": [
@@ -45601,6 +45979,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-25",
       "Artículo 25. Material vegetal de reproducción."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-40",
+      "Artículo 40. Menciones de las variedades de uva en la p"
     ]
   ],
   "vacacion": [
@@ -46155,6 +46545,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-6",
       "Artículo 6. Modelos únicos."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-19",
+      "Artículo 19. Proactividad de la Administración."
     ]
   ],
   "vatios": [
@@ -47583,6 +47979,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-13",
       "Artículo 13. Regulación del Centro de Alto Rendimiento "
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "valorativos": [
@@ -47773,6 +48175,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-115",
+      "Artículo 115. Clases de tasas portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "validen": [
@@ -48253,6 +48667,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-143",
       "Artículo 143. Selección y nombramiento del director o d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-8",
+      "Artículo 451-8. Imputación de donaciones y atribuciones"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
     ]
   ],
   "varilla": [
@@ -48485,6 +48911,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-6",
+      "Artículo 422-6. Conversión del testamento nulo o inefic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425",
+      "Artículo 425-1. Supuestos de sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-6",
+      "Artículo 425-6. Naturaleza de la sustitución."
     ]
   ],
   "vanguardia": [
@@ -49031,6 +49475,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Suelo alterado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "valles": [
@@ -49277,6 +49733,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
     ]
   ],
   "valverde": [
@@ -49823,6 +50285,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-139",
+      "Artículo 139. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-145",
+      "Artículo 145. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-146",
+      "Artículo 146. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-147",
+      "Artículo 147. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-148",
+      "Artículo 148. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-149",
+      "Artículo 149. Cuota tributaria."
     ]
   ],
   "vanos": [
@@ -51349,6 +51847,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
     ]
   ],
   "valvula": [
@@ -51813,6 +52317,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546",
+      "Artículo 546-1. Vallas medianeras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555",
+      "Artículo 555-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "valdecanas": [
@@ -52977,6 +53511,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "vamente": [
@@ -53735,6 +54275,46 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-253",
       "Artículo 253."
+    ]
+  ],
+  "valen": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-21",
+      "Artículo 421-21. Memorias testamentarias."
+    ]
+  ],
+  "valorizarlos": [
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-29",
+      "Artículo 29. Servicio público de valorización."
+    ]
+  ],
+  "valorizandolos": [
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de funcionamiento de "
+    ]
+  ],
+  "varietalmente": [
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-11",
+      "Artículo 11. Inclusión o supresión de variedades admiti"
+    ]
+  ],
+  "vallarlas": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-2",
+      "Artículo 546-2. Vallas no medianeras entre fincas."
     ]
   ]
 };

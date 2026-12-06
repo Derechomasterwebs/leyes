@@ -955,6 +955,60 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-71",
+      "Artículo 71. Catálogos de bienes protegidos y ordenanza"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546",
+      "Artículo 546-1. Vallas medianeras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-11",
+      "Artículo 553-11. Estatutos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-42",
+      "Artículo 553-41. Elementos comunes."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-44",
+      "Artículo 553-43. Elementos comunes de uso exclusivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "jazz": [
@@ -1207,6 +1261,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-136",
       "Artículo 136. Exenciones."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-15",
+      "Artículo 15. Transmisión de olivos monumentales."
     ]
   ],
   "jardineria": [
@@ -1545,6 +1605,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-38",
       "Artículo 38. Cuantía y determinación de las cuotas."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-15",
+      "Artículo 15. Transmisión de olivos monumentales."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-6",
+      "Artículo 546-6. Ramas y raíces provenientes de fincas v"
     ]
   ],
   "jaen": [

@@ -2791,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-251-2",
       "Artículo 251-2. Clasificación de servicios."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
     ]
   ],
   "velar": [
@@ -15859,6 +15865,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterios generales de ordenación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-65",
+      "Artículo 65. Planes parciales urbanísticos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-98",
+      "Artículo 98. Modificación de los sistemas urbanísticos "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-35",
+      "Artículo 35. Contratación verde."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
     ]
   ],
   "verificado": [
@@ -18075,6 +18117,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Verificación de los datos de emisiones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-52",
+      "Artículo 52. Régimen de comercio de derechos de emisión"
     ]
   ],
   "verificaciones": [
@@ -20199,6 +20247,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-71",
       "Artículo 71. Actividad de ejecución: Contenido y formas"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-19",
+      "Artículo 19. Conductores."
     ]
   ],
   "veracidad": [
@@ -21649,6 +21703,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Obligación de oferta de alquiler socia"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-101",
+      "Artículo 101. Centros integrantes y adscritos funcional"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-102",
+      "Artículo 102. Personal."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-41",
+      "Artículo 41. Información pública."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-63",
+      "Artículo 63. Procedimiento y alcance de la revisión."
     ]
   ],
   "velaran": [
@@ -22685,6 +22763,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-50",
       "Artículo 50. Prescripción."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripción."
     ]
   ],
   "vecindad": [
@@ -23227,6 +23311,54 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-3",
+      "Artículo 111-3. Territorialidad."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-9",
+      "Artículo 9. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-545-3",
+      "Artículo 545-3. Restricciones en interés privado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-12",
+      "Artículo 553-12. Reglamento de régimen interior."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-22",
+      "Artículo 568-22. Titularidad."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "ventura": [
@@ -32325,6 +32457,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-17",
       "Artículo 17. Información previa de seguridad a las pers"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-12",
+      "Artículo 531-12. Forma."
     ]
   ],
   "veintiuno": [
@@ -35579,6 +35723,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-150",
       "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
     ]
   ],
   "veintisiete": [
@@ -37961,6 +38117,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
     ]
   ],
   "vecinales": [
@@ -38203,6 +38365,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-49",
+      "Artículo 49. Previsiones urbanísticas y de equipamiento"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-20",
+      "Artículo 20. Consejo Canario de la Salud."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-80",
+      "Artículo 80. Composición."
     ]
   ],
   "veguerias": [
@@ -38303,6 +38483,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-142",
       "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "veraz": [
@@ -39043,6 +39229,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-32",
       "Artículo 32. Acceso a la información."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-10",
+      "Artículo 10. Derecho a la información en el ámbito de l"
     ]
   ],
   "vela": [
@@ -39771,6 +39963,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
     ]
   ],
   "version": [
@@ -41515,6 +41713,66 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-545-3",
+      "Artículo 545-3. Restricciones en interés privado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-14",
+      "Artículo 546-14. Inmisiones legítimas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-3",
+      "Artículo 555-3. Características."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-4",
+      "Artículo 555-4. Derecho de carga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-7",
+      "Artículo 566-7. Servidumbre de paso."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-8",
+      "Artículo 566-8. Servidumbre de acceso a una red general"
     ]
   ],
   "vegueria": [
@@ -42511,6 +42769,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-9",
+      "Artículo 9. Derecho de acceso a los servicios sociales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "verificable": [
@@ -44895,6 +45165,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-231-4",
       "Artículo 231-4. Obligaciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-6",
+      "Artículo 421-6. Interpretación de las disposiciones tes"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-66",
+      "Artículo 66. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-198",
+      "Artículo 198. Declaración de estado ruinoso."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la reparación."
     ]
   ],
   "vencimientos": [
@@ -45383,6 +45695,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-9",
+      "Artículo 565-9. Procedimiento judicial sumario."
     ]
   ],
   "veran": [
@@ -47437,6 +47755,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-123-6",
       "Artículo 123-6. Conformidad de los bienes y servicios."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-38",
+      "Artículo 569-38. Hipoteca en garantía de pensiones peri"
     ]
   ],
   "ventajosa": [
@@ -47787,6 +48123,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-24",
       "Artículo 24. Contratos de gestión de servicios públicos"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-36",
+      "Artículo 36. Gastos subvencionables."
     ]
   ],
   "venga": [
@@ -50385,6 +50727,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-40",
       "Artículo 40. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-53",
+      "Artículo 553-52. Comunidades y subcomunidades para gara"
     ]
   ],
   "verbalmente": [
@@ -51217,6 +51565,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-262-4",
       "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-4",
+      "Artículo 553-4. Créditos y deudas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-5",
+      "Artículo 553-5. Afección real."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "verifique": [
@@ -52265,6 +52631,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "verifiquen": [
@@ -53261,6 +53633,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-133",
       "Artículo 133. Centros o unidades de educación intensiva"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-26",
+      "Artículo 26. Personal."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-10",
+      "Artículo 10. Catálogos del paisaje."
     ]
   ],
   "verificarse": [
@@ -54055,6 +54445,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-74",
       "Artículo 74. Fomento de la composición equilibrada del "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-43",
+      "Artículo 43. Verificación del cumplimiento del pliego d"
     ]
   ],
   "ventajosas": [
@@ -55849,6 +56245,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-62",
       "Artículo 62. Modificación de la Ley 10/1997."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-49",
+      "Artículo 426-49. Reclamación de la cuarta trebeliánica "
     ]
   ],
   "vencidas": [
@@ -56367,6 +56769,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-32",
       "Artículo 32. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-32",
+      "Artículo 553-31. Impugnación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-11",
+      "Artículo 556-11. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-8",
+      "Artículo 565-8. La pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-9",
+      "Artículo 565-9. Procedimiento judicial sumario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-32",
+      "Artículo 565-32. Pago de la pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-36",
+      "Artículo 569-36. Hipoteca en garantía de pensiones comp"
     ]
   ],
   "venzan": [
@@ -56593,6 +57031,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-3",
+      "Artículo 428-3. Disposiciones por sufragios y obras pía"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vegetales": [
@@ -58075,6 +58525,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección del Menor."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "vendidos": [
@@ -58713,6 +59169,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-44",
       "Artículo 44. Actuaciones para evitar las situaciones de"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-15",
+      "Artículo 15. Transmisión de olivos monumentales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-178",
+      "Artículo 178. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-181",
+      "Artículo 181. Elementos de cuantificación de la tasa."
     ]
   ],
   "veterinario": [
@@ -60691,6 +61171,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-42",
+      "Artículo 553-41. Elementos comunes."
     ]
   ],
   "verano": [
@@ -61489,6 +61975,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-6",
+      "Artículo 546-6. Ramas y raíces provenientes de fincas v"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-8",
+      "Artículo 546-8. Márgenes entre fincas en cotas diferent"
     ]
   ],
   "vertederos": [
@@ -61989,6 +62493,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-57",
       "Artículo 57. Mitigación en el sector residuos."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-42",
+      "Artículo 42. Vertederos, vías de comunicación y conducc"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title8",
+      "art-74",
+      "Artículo 74. Tipificación."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-22",
+      "Artículo 22. Residuos."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14-bis",
+      "Artículo 14 bis. Tramitación de urgencia."
     ]
   ],
   "veintinueve": [
@@ -63657,6 +64191,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-167",
       "Artículo 167. Diligencias informativas."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Inicio de actuaciones."
     ]
   ],
   "venida": [
@@ -64023,6 +64563,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "versaran": [
@@ -65563,6 +66121,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-91",
       "Artículo 91. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-13",
+      "Artículo 427-13. Condición y plazo resolutorios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-2",
+      "Artículo 464-2. Suspensión de la partición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-9",
+      "Artículo 547-9. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-18",
+      "Artículo 569-18. Principio de subrogación real."
     ]
   ],
   "vecindario": [
@@ -65625,6 +66219,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-105",
       "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47-bis",
+      "Artículo 47 bis. Vecindarios rurales tradicionales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "vecinal": [
@@ -65747,6 +66353,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-28",
       "Artículo 28. Delimitación de servicios."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-48",
+      "Artículo 48. Los canales de participación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-31",
+      "Artículo 31. La Mesa Social del Cambio Climático."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-20",
+      "Artículo 20. Información pública."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-37",
+      "Artículo 37. Trámites."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-41",
+      "Artículo 41. Información pública."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title6",
+      "art-57",
+      "Artículo 57. Régimen de intervención ambiental en proye"
     ]
   ],
   "vecino": [
@@ -65875,6 +66517,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-4",
+      "Artículo 555-4. Derecho de carga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-5",
+      "Artículo 555-5. Gastos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-6",
+      "Artículo 555-6. Pago."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-7",
+      "Artículo 555-7. Derecho de derribo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "ventanilla": [
@@ -66971,6 +67655,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-17",
       "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-24",
+      "Artículo 24. Impulso de proyectos empresariales estraté"
     ]
   ],
   "velando": [
@@ -68091,6 +68781,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-195",
       "Artículo 195. Protección de los términos referidos a la"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
     ]
   ],
   "verificando": [
@@ -68545,6 +69241,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-39",
       "Artículo 39. Información."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-13",
+      "Artículo 13. Deberes con relación a los servicios socia"
     ]
   ],
   "vendida": [
@@ -68985,6 +69687,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-29",
+      "Artículo 568-29. Duración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-31",
+      "Artículo 568-31. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-32",
+      "Artículo 568-32. Adquisición por el redimente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
     ]
   ],
   "venderse": [
@@ -69221,6 +69947,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-21",
       "Artículo 21. Instrumentación de nuevas formas de contra"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-18",
+      "Artículo 542-18. Unión voluntaria."
     ]
   ],
   "vegetacion": [
@@ -69709,6 +70441,66 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de Influencia Forestal."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-32",
+      "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-35",
+      "Artículo 35. Instrumentos de gestión."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-ter",
+      "Artículo 187 ter. Actos no sujetos a intervención media"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-188",
+      "Artículo 188. Régimen jurídico de las licencias urbanís"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "verter": [
@@ -70581,6 +71373,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
     ]
   ],
   "vendido": [
@@ -70907,6 +71711,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-16",
       "Artículo 16. Material de una variedad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568",
+      "Artículo 568-1. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-28",
+      "Artículo 568-28. Concepto y régimen jurídico"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-29",
+      "Artículo 568-29. Duración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-10",
+      "Artículo 569-10. Retención de bienes muebles de poco va"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
     ]
   ],
   "veleros": [
@@ -71309,6 +72143,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
     ]
   ],
   "verazmente": [
@@ -71489,6 +72335,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-4",
+      "Artículo 426-4. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-14",
+      "Artículo 427-14. Delación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-6",
+      "Artículo 567-6. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-15",
+      "Artículo 568-15. Conversión del tanteo en retracto."
     ]
   ],
   "venciera": [
@@ -71891,6 +72761,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-67",
       "Artículo 67. Compatibilidad del Programa Nacional para "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-18",
+      "Artículo 18. Técnicas e instrumentos de actuación."
     ]
   ],
   "vertida": [
@@ -72189,6 +73065,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-5",
+      "Artículo 461-5. Aceptación tácita de la herencia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-22",
+      "Artículo 542-22. Hallazgos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-11",
+      "Artículo 552-11. Procedimiento de la división."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-13",
+      "Artículo 561-13. Usufructo de finca hipotecada."
     ]
   ],
   "ventanillas": [
@@ -72457,6 +73363,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "ventanas": [
@@ -72675,6 +73587,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-50",
       "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-5",
+      "Artículo 566-5. Servidumbres de luces y vistas."
     ]
   ],
   "verdes": [
@@ -73235,6 +74171,54 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-65",
+      "Artículo 65. Planes parciales urbanísticos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-96",
+      "Artículo 96. Modificación de las figuras del planeamien"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-97",
+      "Artículo 97. Justificación de la modificación de las fi"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-98",
+      "Artículo 98. Modificación de los sistemas urbanísticos "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de las figuras de planeamien"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-125",
+      "Artículo 125. Hecho imponible."
     ]
   ],
   "vertedero": [
@@ -74763,6 +75747,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-49",
       "Artículo 49. Utilización de la denominación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ],
   "vegetativos": [
@@ -75651,6 +76641,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-69",
       "Artículo 69. Adaptación en materia de salud y sectores "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-23",
+      "Artículo 23. Salud."
     ]
   ],
   "venciese": [
@@ -76161,6 +77157,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Beneficiarios de las compensaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-30",
+      "Artículo 568-30. Indivisibilidad."
     ]
   ],
   "venteada": [
@@ -76331,6 +77333,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-212",
       "Artículo 212-1. Derecho a la información sobre la salud"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title5",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "verifican": [
@@ -76905,6 +77919,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-36",
       "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "veri": [
@@ -77071,6 +78091,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del director o directora gerente"
     ]
   ],
   "vertidas": [
@@ -77145,6 +78177,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-25",
+      "Artículo 25. Período de prueba."
     ]
   ],
   "vedas": [
@@ -77513,6 +78551,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Visado."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-70",
+      "Artículo 70. Acta de control ambiental inicial."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-73",
+      "Artículo 73. Régimen de los controles periódicos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-51",
+      "Artículo 51. Multas coercitivas."
     ]
   ],
   "venciendo": [
@@ -77607,6 +78663,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-18",
       "Artículo 18. Fomento de la conservación y la rehabilita"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-181",
+      "Artículo 181. Elementos de cuantificación de la tasa."
     ]
   ],
   "vertices": [
@@ -78045,6 +79113,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-37",
       "Artículo 37. Restricciones para vinos con DOP."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-19",
+      "Artículo 19. Prácticas enológicas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ],
   "velocidades": [
@@ -80601,6 +81687,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-aprobacion-del-procedimiento-de-resolucion-de",
       "Artículo único. Aprobación del procedimiento de resoluc"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-26",
+      "Artículo 26. Valorización de los residuos en el origen "
     ]
   ],
   "ventilados": [
@@ -80777,6 +81869,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-88",
+      "Artículo 88. Finalidad."
     ]
   ],
   "vestigio": [
@@ -80915,6 +82013,90 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-2",
+      "Artículo 546-2. Vallas no medianeras entre fincas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-6",
+      "Artículo 546-6. Ramas y raíces provenientes de fincas v"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-7",
+      "Artículo 546-7. Distancias de piscinas, excavaciones y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-9",
+      "Artículo 546-9. Paso del agua."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-11",
+      "Artículo 546-11. Edificaciones en mal estado y árboles "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-14",
+      "Artículo 546-14. Inmisiones legítimas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-4",
+      "Artículo 555-4. Derecho de carga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-5",
+      "Artículo 555-5. Gastos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-6",
+      "Artículo 555-6. Pago."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-7",
+      "Artículo 555-7. Derecho de derribo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "veal316": [
@@ -81175,6 +82357,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-41",
       "Artículo 41. Detección de utilizaciones y situaciones a"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vegas": [
@@ -81357,6 +82545,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
     ]
   ],
   "ventiladas": [
@@ -81781,6 +82975,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-30",
       "Artículo 30. Prestaciones de urgencia social."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-30",
+      "Artículo 427-30. Legados de alimentos y de pensiones pe"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-24",
+      "Artículo 24. La Cartera de servicios sociales."
     ]
   ],
   "vendiere": [
@@ -82219,6 +83425,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-11",
       "Artículo 11. Actitud en el uso del uniforme."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "verificabilidad": [
@@ -82691,6 +83903,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Artículo 11. Autorización de clasificadores de canales "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
     ]
   ],
   "vendibles": [
@@ -82917,6 +84135,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-36",
       "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "vendavales": [
@@ -83041,6 +84265,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-85",
       "Artículo 85. Obligación de someter los actos y contrato"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-102",
+      "Artículo 102. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-34",
+      "Artículo 569-34. Hipoteca del derecho de superficie."
     ]
   ],
   "vertebradores": [
@@ -83055,6 +84303,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-172",
       "Artículo 172. Clasificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-87",
+      "Artículo 87. Informe de las comisiones territoriales de"
     ]
   ],
   "ventajosos": [
@@ -83295,6 +84549,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-36",
       "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "vernacula": [
@@ -83333,6 +84593,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-207",
       "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de las tramas urbanas consolid"
+    ]
+  ],
+  "vedar": [
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "vedadas": [
+    [
+      "BOE-A-1988-10913",
+      "title6",
+      "art-74",
+      "Artículo 74."
+    ]
+  ],
+  "vecindarios": [
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47-bis",
+      "Artículo 47 bis. Vecindarios rurales tradicionales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-67",
+      "Artículo 67. Planes especiales urbanísticos de desarrol"
     ]
   ]
 };

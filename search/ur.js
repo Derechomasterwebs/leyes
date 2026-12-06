@@ -12101,6 +12101,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-4",
       "Artículo 4. Declaración de urgencia residencial."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-29",
+      "Artículo 29. Concepto de solar."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-46",
+      "Artículo 46. Condiciones de la cesión de suelo con apro"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
     ]
   ],
   "url": [
@@ -12525,6 +12543,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-37",
+      "Artículo 37. Otras actuaciones."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-53",
+      "Artículo 53. Objeto."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-55",
+      "Artículo 55. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-60",
+      "Artículo 60. Programas de actuación urbanística municip"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-214",
+      "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
     ]
   ],
   "urbanas": [
@@ -13875,6 +13929,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-30",
       "Artículo 30. Centro de atención y gestión de emergencia"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-7",
+      "Artículo 7. Situaciones con necesidad de atención espec"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-30",
+      "Artículo 30. Atención primaria de la salud."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-31",
+      "Artículo 31. Asistencia sanitaria especializada."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-32",
+      "Artículo 32. Atención sanitaria de urgencia."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-86",
+      "Artículo 86. Director Gerente."
     ]
   ],
   "urbanizado": [
@@ -14285,6 +14369,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-136",
+      "Artículo 136. Formalización y publicidad de la iniciati"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-142",
+      "Artículo 142. Concepto e iniciativa."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-160",
+      "Artículo 160. Patrimonios públicos de suelo y de vivien"
     ]
   ],
   "urbanizables": [
@@ -14413,6 +14515,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-32",
+      "Artículo 32. Concepto de suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14-bis",
+      "Artículo 14 bis. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "urbanisticamente": [
@@ -14709,6 +14853,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-85",
       "Artículo 85. El Plan de Vivienda de Navarra."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-107",
+      "Artículo 107. Publicación de la aprobación definitiva d"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-150",
+      "Artículo 150. Declaración de incumplimiento de la oblig"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-157",
+      "Artículo 157. Áreas residenciales estratégicas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-186",
+      "Artículo 186. Incumplimiento de la obligación de urbani"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-42",
+      "Artículo 569-42. Hipoteca en garantía de la obligación "
     ]
   ],
   "urbanizador": [
@@ -14883,6 +15057,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-128",
       "Artículo 128. Ocupación y disposición de bienes y ejecu"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-130",
+      "Artículo 130. Iniciativa y obligaciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-151",
+      "Artículo 151. Efectos de la declaración de incumplimien"
     ]
   ],
   "urgentemente": [
@@ -15139,6 +15325,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-9",
       "Artículo 9. Proyectos Estratégicos para Vivienda Asequi"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-56",
+      "Artículo 56. Planes directores urbanísticos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-122",
+      "Artículo 122. Obligación de pago de los gastos de urban"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-142",
+      "Artículo 142. Concepto e iniciativa."
     ]
   ],
   "urgel": [

@@ -5827,6 +5827,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-27",
       "Artículo 27. Convenios."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equidad": [
@@ -7005,6 +7011,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-331-4",
       "Artículo 331-4. Infracciones en materia de normalizació"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-27",
+      "Artículo 531-27. Plazos."
     ]
   ],
   "eqar": [
@@ -8355,6 +8367,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-52",
       "Artículo 52. Igualdad en las políticas de desarrollo y "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-443",
+      "Artículo 443-1. Principio de equiparación."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-89",
+      "Artículo 89. Equiparación al beneficio."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "equivalentes": [
@@ -10191,6 +10221,72 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-14",
       "Artículo 14. Daños materiales."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-89",
+      "Artículo 89. Concepto, clases y régimen jurídico de los"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-199",
+      "Artículo 199. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-201",
+      "Artículo 201. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title7",
+      "art-218",
+      "Artículo 218. Servicios de transporte de personas."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title8",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "equipamiento": [
@@ -11545,6 +11641,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-34",
       "Artículo 34. Familia y protección del menor o la menor "
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Determinaciones del plan de ordenación"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "equilibrio": [
@@ -12509,6 +12623,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-312-9",
       "Artículo 312-9. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-5",
+      "Artículo 423-5. Institución en usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
     ]
   ],
   "equipararan": [
@@ -13539,6 +13665,54 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-27",
       "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-7",
+      "Artículo 7. Reparto equitativo de beneficios y cargas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-42",
+      "Artículo 42. Derechos y deberes de los propietarios o p"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de las figuras de planeamien"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-117",
+      "Artículo 117. Gestión urbanística integrada y gestión u"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-118",
+      "Artículo 118. Polígonos de actuación urbanística."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-124",
+      "Artículo 124. Objeto de la reparcelación."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title3",
+      "art-14",
+      "Artículo 14. Contrato-programa con el Servicio Catalán "
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-19",
+      "Artículo 19. Personal."
     ]
   ],
   "equiparada": [
@@ -13657,6 +13831,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-127",
       "Artículo 127. Provisión de puestos de trabajo no docent"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-9",
+      "Artículo 9. Protección y promoción del paisaje de olivo"
     ]
   ],
   "equipado": [
@@ -13851,6 +14031,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-4",
+      "Artículo 554-4. Establecimiento del régimen."
     ]
   ],
   "equivalent": [
@@ -15867,6 +16053,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-38-bis",
       "Artículo 38 bis. Concurrencia y acceso a la ocupación d"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-117",
+      "Artículo 117. Modulación de la cuota líquida de las tas"
     ]
   ],
   "equitativos": [
@@ -16621,6 +16813,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaración de equivalencia."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "equipare": [
@@ -17069,6 +17267,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "equipan": [
@@ -17361,6 +17577,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title4",
+      "art-32",
+      "Artículo 32. Taxímetro."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-2",
+      "Artículo 554-2. Objeto."
     ]
   ],
   "equipar": [
@@ -18283,6 +18511,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-15",
       "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "equivalga": [
@@ -18397,6 +18631,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-89",
       "Artículo 89. Presupuestos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-118",
+      "Artículo 118. Polígonos de actuación urbanística."
     ]
   ],
   "equivalen": [
@@ -18917,6 +19157,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-48",
       "Artículo 48. Definición."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equiparse": [
@@ -19785,6 +20031,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-45",
       "Artículo 45. Contribución al levantamiento de las carga"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-44",
+      "Artículo 44. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-117",
+      "Artículo 117. Gestión urbanística integrada y gestión u"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-124",
+      "Artículo 124. Objeto de la reparcelación."
     ]
   ],
   "equitacion": [

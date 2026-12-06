@@ -2501,6 +2501,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
     ]
   ],
   "lugares": [
@@ -5615,6 +5627,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-50",
+      "Artículo 50. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "lugano": [
@@ -6045,6 +6075,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-324-3",
       "Artículo 324-3. Fusión, escisión y transformación."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title2",
+      "art-5",
+      "Artículo 5. Deber de lealtad."
     ]
   ],
   "lubricantes": [
@@ -6185,6 +6221,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
     ]
   ],
   "lubrificantes": [
@@ -7145,6 +7187,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-5",
+      "Artículo 566-5. Servidumbres de luces y vistas."
     ]
   ],
   "lucrativas": [
@@ -7393,6 +7459,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-21",
+      "Artículo 21. Régimen de garantías y pagos a cuenta o an"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-127",
+      "Artículo 127. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-141",
+      "Artículo 141. Exenciones."
     ]
   ],
   "luminica": [
@@ -7879,6 +7963,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-5",
+      "Artículo 566-5. Servidumbres de luces y vistas."
     ]
   ],
   "lucernarios": [
@@ -8143,6 +8239,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-43",
       "Artículo 43. Actividades juveniles."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ludicas": [
@@ -8169,6 +8271,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-66",
       "Artículo 66. Clasificación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-27",
+      "Artículo 27. Ejecución de obras."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación del número de licencias."
     ]
   ],
   "lujo": [
@@ -8853,6 +8979,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-3",
       "Artículo 3. Prohibición de podas drásticas e indiscrimi"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title4",
+      "art-52",
+      "Artículo 52. Formalización de la comunicación."
     ]
   ],
   "luto": [
@@ -9817,6 +9949,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-37",
       "Artículo 37. Centro de Memoria Histórica y Documentació"
+    ]
+  ],
+  "lucidez": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-9",
+      "Artículo 421-9. Intervención de facultativos."
+    ]
+  ],
+  "lucido": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-9",
+      "Artículo 421-9. Intervención de facultativos."
+    ]
+  ],
+  "luminosidades": [
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-73",
+      "Artículo 73. Régimen de los controles periódicos."
     ]
   ]
 };

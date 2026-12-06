@@ -6031,6 +6031,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-2",
+      "Art. 2. Concepto de biblioteca."
     ]
   ],
   "gravemente": [
@@ -9477,6 +9495,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-332-10",
       "Artículo 332-10. Gratuidad de los cargos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-62",
+      "Artículo 62. Financiación de los servicios sociales bás"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-65",
+      "Artículo 65. Obligaciones de la Administración."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
     ]
   ],
   "gratuita": [
@@ -11379,6 +11421,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-22",
       "Artículo 22. Calidad del parque inmobiliario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556",
+      "Artículo 556-1. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-4",
+      "Artículo 556-4. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-6",
+      "Artículo 556-6. Facultades del propietario material."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-11",
+      "Artículo 556-11. Extinción."
     ]
   ],
   "grafica": [
@@ -12319,6 +12385,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-3",
+      "Artículo 555-3. Características."
     ]
   ],
   "grabar": [
@@ -12519,6 +12597,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-16",
       "Artículo 16. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-58",
+      "Artículo 58. Naturaleza."
     ]
   ],
   "grabacion": [
@@ -18491,6 +18575,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-312-4",
       "Artículo 312-4. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-69",
+      "Artículo 69. Desarrollo reglamentario del régimen de in"
     ]
   ],
   "gravedad": [
@@ -19533,6 +19623,60 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-60",
       "Artículo 60. Graduación."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-220",
+      "Artículo 220. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-242",
+      "Artículo 242. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-35",
+      "Artículo 35. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-85",
+      "Artículo 85. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-31",
+      "Artículo 31. Sanciones."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "graduaran": [
@@ -19847,6 +19991,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-65",
+      "Artículo 65. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -20847,6 +20997,60 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-31",
       "Artículo 31. Traslado de niños y adolescentes a otros p"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-7",
+      "Artículo 7. Delimitación de las funciones."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-15",
+      "Artículo 15. Cooperación institucional y sociedad civil"
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración con otras instituciones."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title3",
+      "art-13",
+      "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title3",
+      "art-14",
+      "Artículo 14. Relaciones entre la Autoridad Catalana de "
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title4",
+      "art-14",
+      "Artículo 14. Registros."
     ]
   ],
   "gravamen": [
@@ -22011,6 +22215,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-15",
       "Artículo 15. Exposición y donación de los trabajos de l"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "granel": [
@@ -23155,6 +23371,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-82",
       "Artículo 82. Formas de transmisión y de cesión de uso d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-18",
+      "Artículo 565-18. El devengo del laudemio en casos espec"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568",
+      "Artículo 568-1. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-29",
+      "Artículo 568-29. Duración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-30",
+      "Artículo 568-30. Indivisibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-31",
+      "Artículo 568-31. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-32",
+      "Artículo 568-32. Adquisición por el redimente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
     ]
   ],
   "grava": [
@@ -23481,6 +23745,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del artículo 3 de la Ley 8/200"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-28",
+      "Artículo 427-28. Legado de cosa gravada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-30",
+      "Artículo 431-30. Efectos de las atribuciones particular"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación de los cánones."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Ámbito de aplicación y finalidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-532-3",
+      "Artículo 532-3. Consolidación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566",
+      "Artículo 566-1. Concepto."
     ]
   ],
   "gratuitas": [
@@ -24125,6 +24437,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-66",
+      "Artículo 66. Participación del usuario o usuaria en la "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-106",
+      "Artículo 106. Financiación del Servicio Canario de la S"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-14",
+      "Artículo 568-14. Ejercicio."
     ]
   ],
   "graficos": [
@@ -24927,6 +25257,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-56",
       "Artículo 56. Naturaleza y realización del depósito."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-6",
+      "Artículo 428-6. Prohibiciones de disponer en el testame"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-4",
+      "Artículo 567-4. Transmisibilidad."
     ]
   ],
   "gramos": [
@@ -25385,6 +25727,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Infracciones muy graves específicas en"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gratuitamente": [
@@ -26463,6 +26817,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-333",
       "Artículo 333-1. Actos de disposición."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-38",
+      "Artículo 38. Gestión, liquidación y recaudación de las "
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-2",
+      "Art. 2. Concepto de biblioteca."
     ]
   ],
   "gravados": [
@@ -27251,6 +27635,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-62",
+      "Artículo 62. Devengo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-5",
+      "Artículo 428-5. Modo imposible o ilícito."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-17",
+      "Artículo 569-17. Sustitución del bien empeñado."
     ]
   ],
   "grasas": [
@@ -28583,6 +29009,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-158",
       "Artículo 158."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-6",
+      "Artículo 565-6. La división del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-7",
+      "Artículo 565-7. La inscripción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-7",
+      "Artículo 566-7. Servidumbre de paso."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-8",
+      "Artículo 566-8. Servidumbre de acceso a una red general"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-9",
+      "Artículo 566-9. Servidumbre de acueducto."
     ]
   ],
   "gravado": [
@@ -28837,6 +29305,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-25",
       "Artículo 25. Mutuo disenso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-18",
+      "Artículo 427-18. Cumplimiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-22",
+      "Artículo 427-22. Acciones del legatario y toma de poses"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-44",
+      "Artículo 427-44. Extinción de la cuarta falcidia o cuot"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-2",
+      "Artículo 428-2. Cumplimiento del modo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-4",
+      "Artículo 428-4. Garantías de cumplimiento del modo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-2",
+      "Artículo 561-2. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-3",
+      "Artículo 561-3. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567",
+      "Artículo 567-1. Concepto."
     ]
   ],
   "graven": [
@@ -29463,6 +29991,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-241",
       "Artículo 241-1. Información en la oferta para la venta "
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-146",
+      "Artículo 146. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-180",
+      "Artículo 180. Efectos de la enajenación o sustitución f"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-122",
+      "Artículo 122. Garantías de la deuda tributaria."
     ]
   ],
   "granalla": [
@@ -30121,6 +30673,288 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-632-22",
       "Artículo 632-22. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-3",
+      "Artículo 427-3. Designación del beneficiario del legado"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-4",
+      "Artículo 427-4. Legado a favor de varios legatarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-10",
+      "Artículo 427-10. Eficacia del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-15",
+      "Artículo 427-15. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-18",
+      "Artículo 427-18. Cumplimiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-19",
+      "Artículo 427-19. Riesgos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-20",
+      "Artículo 427-20. Frutos de la cosa legada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-22",
+      "Artículo 427-22. Acciones del legatario y toma de poses"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-23",
+      "Artículo 427-23. Garantías del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-25",
+      "Artículo 427-25. Legado alternativo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-26",
+      "Artículo 427-26. Legado de cosa genérica."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-28",
+      "Artículo 427-28. Legado de cosa gravada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-29",
+      "Artículo 427-29. Legado de universalidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-32",
+      "Artículo 427-32. Legado de constitución de un derecho r"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-39",
+      "Artículo 427-39. Reducción o supresión de legados exces"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-3",
+      "Artículo 428-3. Disposiciones por sufragios y obras pía"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-4",
+      "Artículo 428-4. Garantías de cumplimiento del modo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-5",
+      "Artículo 428-5. Modo imposible o ilícito."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-6",
+      "Artículo 428-6. Prohibiciones de disponer en el testame"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-3",
+      "Artículo 462-3. Derecho de acrecer en los legados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-563-2",
+      "Artículo 563-2. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-563-3",
+      "Artículo 563-3. Redención."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-563-4",
+      "Artículo 563-4. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-3",
+      "Artículo 564-3. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-4",
+      "Artículo 564-4. Régimen jurídico voluntario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-6",
+      "Artículo 564-6. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-5",
+      "Artículo 565-5. La transmisibilidad de la finca y del c"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-6",
+      "Artículo 565-6. La división del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-9",
+      "Artículo 565-9. Procedimiento judicial sumario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-23",
+      "Artículo 565-23. El derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-25",
+      "Artículo 565-25. Intransmisibilidad del derecho de fadi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-31",
+      "Artículo 565-31. La titularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-33",
+      "Artículo 565-33. El disfrute de la finca gravada."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-31",
+      "Artículo 568-31. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-32",
+      "Artículo 568-32. Adquisición por el redimente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-25",
+      "Artículo 569-25. Régimen."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
     ]
   ],
   "grandeza": [
@@ -30359,6 +31193,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-222-18",
       "Artículo 222-18. Excusas para no ejercer cargos tutelar"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-9",
+      "Artículo 546-9. Paso del agua."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-4",
+      "Artículo 566-4. Contenido general del derecho de servid"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-12",
+      "Artículo 566-12. Modificaciones de las fincas y extinci"
     ]
   ],
   "grabara": [
@@ -31667,6 +32519,96 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-35",
+      "Artículo 426-35. Facultades del fideicomisario sobre su"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-36",
+      "Artículo 426-36. Principio general."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-37",
+      "Artículo 426-37. Disposición de bienes con autorización"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-52",
+      "Artículo 426-52. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-37",
+      "Artículo 37. Objetivo de la fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-40",
+      "Artículo 40. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-18",
+      "Artículo 18. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-53",
+      "Artículo 53. Consejero competente en materia de sanidad"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-38",
+      "Artículo 553-37. Disposición de los elementos privativo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-4",
+      "Artículo 562-4. Indisponibilidad del derecho."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Ente de Abastecimiento de Agua"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-2",
+      "Artículo 2. Patrimonio."
     ]
   ],
   "gravimetrica": [
@@ -32453,6 +33395,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
     ]
   ],
   "gravan": [
@@ -32575,6 +33523,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del artículo 3 de la Ley 8/200"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación de los cánones."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Ámbito de aplicación y finalidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-9",
+      "Artículo 547-9. Extinción."
     ]
   ],
   "grad": [
@@ -32839,6 +33817,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-32",
       "Artículo 32. La expropiación o la ocupación temporal en"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-40",
+      "Artículo 553-39. Restricciones y servidumbres forzosas."
     ]
   ],
   "gravosas": [
@@ -34431,6 +35415,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-207",
       "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58",
+      "Artículo 58. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-65",
+      "Artículo 65. Planes parciales urbanísticos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-73",
+      "Artículo 73. Suspensión de tramitaciones y de licencias"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de las tramas urbanas consolid"
     ]
   ],
   "granallas": [
@@ -36083,6 +37091,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-66",
       "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-34",
+      "Artículo 569-34. Hipoteca del derecho de superficie."
     ]
   ],
   "gradualidad": [
@@ -36263,6 +37283,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-46",
       "Artículo 46. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas accesorias."
     ]
   ],
   "grifos": [
@@ -36475,6 +37507,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-44",
       "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-57",
+      "Artículo 57. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "grabo": [
@@ -37893,6 +38943,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la resolución y reintegro."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-85",
+      "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title10",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "grgs": [
@@ -38161,6 +39229,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "grafitacion": [
@@ -38479,6 +39553,46 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ]
+  ],
+  "gravarlas": [
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-9",
+      "Artículo 451-9. Intangibilidad de la legítima."
+    ]
+  ],
+  "green": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ]
+  ],
+  "gremio": [
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
+    ]
+  ],
+  "gravarlo": [
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-3",
+      "Artículo 552-3. Disposición."
+    ]
+  ],
+  "gravables": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-4",
+      "Artículo 567-4. Transmisibilidad."
     ]
   ]
 };

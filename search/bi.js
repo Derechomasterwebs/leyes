@@ -5297,6 +5297,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-54",
       "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title5",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title6",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
     ]
   ],
   "biologica": [
@@ -6151,6 +6169,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Permiso por maternidad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "bilaterales": [
@@ -8461,6 +8491,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title8",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "billetes": [
@@ -9255,6 +9291,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title8",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "bienal": [
@@ -9761,6 +9809,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-57",
       "Artículo 57. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-9",
+      "Artículo 9. Programa de gestión de residuos municipales"
     ]
   ],
   "biblioteca": [
@@ -12725,6 +12779,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-81",
       "Artículo 81. Sistema Archivístico Valenciano y Sistema "
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-1",
+      "Art. 1. Objeto de esta Ley."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-5",
+      "Art. 5. Sistema Bibliotecario de Cataluña."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-6",
+      "Art. 6. Acceso a la información bibliográfica."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-29",
+      "Art. 29. Personal de las bibliotecas del Sistema de Lec"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-33",
+      "Art. 33. Bibliotecas centrales urbanas."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title4",
+      "art-43",
+      "Art. 43. Bibliotecas universitarias."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title4",
+      "art-45",
+      "Art. 45. Bibliotecas especializadas."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title5",
+      "art-46",
+      "Art. 46. Composición y funciones."
     ]
   ],
   "bibliografico": [
@@ -13063,6 +13171,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-72",
       "Artículo 72. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-10",
+      "Artículo 10. Conocimiento de los olivos monumentales y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-11",
+      "Artículo 552-11. Procedimiento de la división."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-7",
+      "Art. 7. Definición."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-10",
+      "Art. 10. Coordinación con otros centros."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-15",
+      "Art. 15. El director o directora."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-19",
+      "Art. 19. Efectos de la declaración de fondos de interés"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-20",
+      "Art. 20. Patrimonio bibliográfico de las bibliotecas pú"
     ]
   ],
   "bibliograficos": [
@@ -13227,6 +13383,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-80",
       "Artículo 80. Archivos y bibliotecas."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-2",
+      "Art. 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-18",
+      "Art. 18. Declaración de fondos de interés nacional."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title4",
+      "art-43",
+      "Art. 43. Bibliotecas universitarias."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title5",
+      "art-46",
+      "Art. 46. Composición y funciones."
     ]
   ],
   "biometricos": [
@@ -15539,6 +15719,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-7",
       "Artículo 7. Bibliografía de la Memoria Democrática de l"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "bibliotecaria": [
@@ -15703,6 +15889,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-15",
       "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-37",
+      "Art. 37. Servicios de apoyo a la lectura pública."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-41",
+      "Art. 41. Competencias de la Administración de la Genera"
     ]
   ],
   "bibliotecarias": [
@@ -15839,6 +16037,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-79",
       "Artículo 79. Inclusión en el Inventario General del Pat"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-7",
+      "Art. 7. Definición."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "bibliotecarios": [
@@ -16069,6 +16279,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-5",
+      "Art. 5. Sistema Bibliotecario de Cataluña."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-14",
+      "Art. 14. Consejo Rector: composición y funciones."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-22",
+      "Art. 22. Concepto de biblioteca pública."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-28",
+      "Art. 28. Mapa de la Lectura Pública de Cataluña."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-31",
+      "Art. 31. Estructura del Sistema de Lectura Pública."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-33",
+      "Art. 33. Bibliotecas centrales urbanas."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-36",
+      "Art. 36. Servicios bibliotecarios móviles."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-40",
+      "Art. 40. Competencias de las comarcas."
     ]
   ],
   "bicentenario": [
@@ -17061,6 +17319,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-35",
       "Artículo 35. Gases renovables y combustibles alternativ"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Especificidades de los proyectos de ac"
     ]
   ],
   "biodegradable": [
@@ -17159,6 +17429,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-10",
+      "Artículo 10. Acción de reducción de la producción de lo"
     ]
   ],
   "biocarburante": [
@@ -17773,6 +18049,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
     ]
   ],
   "biorresiduos": [
@@ -19989,6 +20271,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-42",
       "Artículo 42. Inspección educativa."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-39",
+      "Artículo 39. Instalaciones de eliminación de los residu"
     ]
   ],
   "bioetica": [
@@ -20901,6 +21189,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-60",
+      "Artículo 60. Informe urbanístico."
     ]
   ],
   "bicicletas": [
@@ -22019,6 +22313,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-15",
       "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-6",
+      "Art. 6. Acceso a la información bibliográfica."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-7",
+      "Art. 7. Definición."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-37",
+      "Art. 37. Servicios de apoyo a la lectura pública."
     ]
   ],
   "bibliometria": [
@@ -23121,6 +23433,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
     ]
   ],
   "bici": [
@@ -23889,6 +24207,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-29",
+      "Art. 29. Personal de las bibliotecas del Sistema de Lec"
     ]
   ],
   "binomial": [
@@ -25473,6 +25797,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ]
+  ],
+  "biofisica": [
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
+    ]
+  ],
+  "biodinamica": [
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "biblioteconomico": [
+    [
+      "BOE-A-1993-10384",
+      "title1",
+      "art-3",
+      "Art. 3. Concepto de colección."
+    ]
+  ],
+  "bibloteca": [
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-17",
+      "Art. 17. Régimen económico."
     ]
   ]
 };

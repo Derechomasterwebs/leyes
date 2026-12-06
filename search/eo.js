@@ -151,6 +151,42 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-31",
       "Artículo 31. Energía eólica."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
     ]
   ],
   "eolicidad": [
@@ -283,6 +319,60 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-57",
       "Artículo 57. Modificación del capítulo IX del título XI"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-8",
+      "Artículo 8. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-10",
+      "Artículo 10. Ponencia de energías renovables."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-20",
+      "Artículo 20. Autorización de explotación de los parques"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificaciones de parques eólicos y planta"
     ]
   ],
   "eolicas": [
@@ -375,6 +465,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-57",
       "Artículo 57. Modificación del capítulo IX del título XI"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title2",
+      "art-4",
+      "Artículo 4. Implantación de instalaciones de energías r"
     ]
   ],
   "eod": [
@@ -445,6 +547,78 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Especificidades de los proyectos de ac"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-13",
+      "Artículo 13. Capacidad de la persona solicitante."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14",
+      "Artículo 14. Solicitud de autorización administrativa p"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-15",
+      "Artículo 15. Suficiencia e idoneidad, información públi"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-18",
+      "Artículo 18. Otorgamiento de la autorización sustantiva"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantía de restitución de los terrenos a "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-20",
+      "Artículo 20. Autorización de explotación de los parques"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-21",
+      "Artículo 21. Transmisión de la autorización en materia "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-22",
+      "Artículo 22. Caducidad y revocación de la autorización "
     ]
   ],
   "eot": [

@@ -679,6 +679,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-138",
       "Artículo 138. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "psicologicos": [
@@ -1517,6 +1523,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-97",
       "Artículo 97. Atención prioritaria de los niños y los ad"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "psiquiatricos": [
@@ -2349,6 +2367,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-23",
       "Artículo 23. Medidas de conciliación de la vida familia"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-7",
+      "Artículo 7. Situaciones con necesidad de atención espec"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-10",
+      "Artículo 10. Derecho a la información en el ámbito de l"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-28",
+      "Artículo 28. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los ciudadanos."
     ]
   ],
   "psicologos": [
@@ -2995,6 +3049,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-43",
       "Artículo 43. Drogadicción y demás conductas que generan"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "psiquico": [
@@ -3291,6 +3357,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-91",
       "Artículo 91. Acción popular."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "psiquicamente": [
@@ -3547,6 +3619,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-61",
       "Artículo 61. Concepto integral de la salud laboral."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas de apoyo y protección."
     ]
   ],
   "psiquicas": [
@@ -3795,6 +3873,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-44",
       "Artículo 44. Derecho a la prevención, la protección y l"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "psiquicos": [
@@ -4183,6 +4273,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-94",
       "Artículo 94. Régimen general."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "ps40": [
@@ -4891,6 +4993,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "psicofisicas": [
@@ -7419,6 +7527,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-22",
       "Artículo 22. Cumplimiento en establecimiento o unidad p"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title5",
+      "art-109",
+      "Artículo 109. Coordinación de la educación con la sanid"
     ]
   ],
   "psiquiatria": [
@@ -8163,6 +8283,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los laboratorios farmacéuti"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "psilas": [
@@ -8277,6 +8403,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-13",
       "Artículo 13. Equipo de Observación y Tratamiento."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libre elección de médico y cen"
     ]
   ],
   "psicoterapeutico": [
@@ -8339,6 +8471,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-104",
       "Artículo 104. Medidas de atención social y educativa an"
+    ]
+  ],
+  "pseudonimizacion": [
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ]
+  ],
+  "pseudonimitzacion": [
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-40-quater",
+      "Artículo 40 quater. Intercambio y uso compartido de dat"
     ]
   ]
 };

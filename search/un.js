@@ -2249,6 +2249,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-67",
       "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-14",
+      "Artículo 431-14. Revocación por voluntad unilateral."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-21",
+      "Artículo 431-21. Heredamiento preventivo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-27",
+      "Artículo 431-27. Pacto reversional."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-30",
+      "Artículo 569-30. Hipoteca constituida por los cónyuges."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-42",
+      "Artículo 569-42. Hipoteca en garantía de la obligación "
     ]
   ],
   "uniformes": [
@@ -2743,6 +2779,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-25",
       "Artículo 25. Coordinación de las policías locales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "unicamente": [
@@ -4765,6 +4813,96 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-46",
       "Artículo 46. Concepto y régimen jurídico de las estacio"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho a una buena administración."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-9",
+      "Artículo 9. Misión."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-10",
+      "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-16",
+      "Artículo 16. Estandarización de datos."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-18",
+      "Artículo 18. Tramitación unificada."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina de Gestión Empresarial."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-29",
+      "Artículo 29. Régimen general de la intervención adminis"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-32",
+      "Artículo 32. Comunicación de inicio de la actividad en "
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-37",
+      "Artículo 37. Pago de las tasas."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-39",
+      "Artículo 39. Recaudación de las tasas de la Administrac"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-15",
+      "Artículo 15. Oficinas de gestión ambiental unificadas."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Decisión previa sobre el sometimiento "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-38",
+      "Artículo 38. Órganos ambientales municipales y comarcal"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-42",
+      "Artículo 42. Informes preceptivos en materia de medio a"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-30",
+      "Art. 30. Catálogo Colectivo de la Lectura Pública."
     ]
   ],
   "universal": [
@@ -14551,6 +14689,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-45",
       "Artículo 45. Igualdad en el acceso y la ocupación de la"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-14",
+      "Artículo 431-14. Revocación por voluntad unilateral."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-15",
+      "Artículo 431-15. Ejercicio de la facultad de revocación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-21",
+      "Artículo 431-21. Heredamiento preventivo."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-54",
+      "Artículo 54. Procedimiento para la autorización de usos"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-532-4",
+      "Artículo 532-4. Renuncia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-9",
+      "Artículo 553-9. Escritura de constitución y constancia "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-12",
+      "Artículo 565-12. La redimibilidad del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-6",
+      "Artículo 568-6. Contenido del título de constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-39",
+      "Artículo 569-39. Hipoteca por razón de tutela o adminis"
     ]
   ],
   "unilaterales": [
@@ -14619,6 +14811,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-26",
+      "Artículo 451-26. Renuncia a la legítima futura."
     ]
   ],
   "unitariamente": [
@@ -14893,6 +15091,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-8",
+      "Artículo 464-8. Reglas de adjudicación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-77",
+      "Artículo 77. Formulación de figuras del planeamiento ur"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-119",
+      "Artículo 119. Tramitación de los instrumentos de gestió"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-9",
+      "Artículo 552-9. Disolución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-3",
+      "Artículo 553-3. Cuota."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-14",
+      "Artículo 553-14. Extinción del régimen."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-44",
+      "Artículo 553-43. Elementos comunes de uso exclusivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-8",
+      "Artículo 554-8. Extinción del régimen."
     ]
   ],
   "uniendose": [
@@ -15973,6 +16225,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-2",
+      "Artículo 463-2. Duración de la comunidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-6",
+      "Artículo 464-6. Partición por los coherederos."
     ]
   ],
   "uniprovinciales": [
@@ -17527,6 +17791,78 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-312-5",
       "Artículo 312-5. Reunión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-5",
+      "Artículo 463-5. Disposición de bienes hereditarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-6",
+      "Artículo 464-6. Partición por los coherederos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-11",
+      "Artículo 11. Orden del día."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de sesiones y toma de acuerdos."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-17",
+      "Artículo 17. Régimen de las convocatorias y constitució"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-7",
+      "Artículo 552-7. Administración y régimen de adopción de"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-10",
+      "Artículo 552-10. Facultad de pedir la división."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-20",
+      "Artículo 553-20. Reuniones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-3",
+      "Artículo 567-3. Legitimación."
     ]
   ],
   "unidas": [
@@ -19495,6 +19831,66 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-132-2",
       "Artículo 132-2. Principios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411",
+      "Artículo 411-1. Universalidad de la sucesión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-3",
+      "Artículo 426-3. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-29",
+      "Artículo 427-29. Legado de universalidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-7",
+      "Artículo 429-7. Albacea universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-465",
+      "Artículo 465-1. La acción de petición de herencia."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-62",
+      "Artículo 62. Financiación de los servicios sociales bás"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-94",
+      "Artículo 94. Derechos, deberes y obligaciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-11",
+      "Artículo 531-11. Objeto."
     ]
   ],
   "unificacion": [
@@ -19989,6 +20385,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-35",
       "Artículo 35. Atención a los ciudadanos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-41",
+      "Artículo 41. Unificación de los títulos habilitantes."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "unitario": [
@@ -22873,6 +23293,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-9",
       "Artículo 9. Áreas de transporte."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-7",
+      "Artículo 7. Tramas urbanas consolidadas (TUC)."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "unida": [
@@ -23897,6 +24329,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-251-2",
       "Artículo 251-2. Clasificación de servicios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-21",
+      "Artículo 427-21. Extensión del legado."
     ]
   ],
   "unipersonales": [
@@ -24733,6 +25171,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-312-10",
       "Artículo 312-10. Ineficacia de acuerdos, decisiones y a"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-54",
+      "Artículo 54. Enumeración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-15",
+      "Artículo 553-15. Organización de la comunidad."
     ]
   ],
   "unspsc": [
@@ -26191,6 +26641,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-25",
       "Artículo 25. Coordinación de las policías locales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito y disposiciones específicas de las "
     ]
   ],
   "univoca": [
@@ -26247,6 +26709,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-20",
       "Artículo 20. Plataformas de validación de certificados "
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de olivos y olivares monumentales."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión integral de los datos."
     ]
   ],
   "undecimo": [
@@ -26591,6 +27065,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Concurrencia del Reino de España al undécim"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios generales."
     ]
   ],
   "unifamiliares": [
@@ -26935,6 +27415,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-68",
       "Artículo 68. Exenciones objetivas."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-7",
+      "Artículo 7. Tramas urbanas consolidadas (TUC)."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-2",
+      "Artículo 554-2. Objeto."
     ]
   ],
   "unir": [
@@ -27075,6 +27573,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-22",
       "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-6",
+      "Artículo 521-6. Continuidad en la posesión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-24",
+      "Artículo 531-24. Posesión para usucapir."
     ]
   ],
   "undecies": [
@@ -27191,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-167-undecies",
       "Artículo 167 undecies. Procedimiento sancionador y pres"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-undecies",
+      "Artículo 16 undecies. Exenciones."
     ]
   ],
   "unvicies": [
@@ -27743,6 +28259,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-30",
       "Artículo 30. Centro de atención y gestión de emergencia"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-58",
+      "Artículo 58. Competencias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-41",
+      "Artículo 41. Unificación de los títulos habilitantes."
     ]
   ],
   "unit": [
@@ -28859,6 +29387,72 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-34",
       "Artículo 34. Familia y protección del menor o la menor "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-3",
+      "Artículo 423-3. Institución de heredero en cosa cierta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-14",
+      "Artículo 424-14. Facultades dispositivas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429",
+      "Artículo 429-1. Nombramiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-5",
+      "Artículo 429-5. Retribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-7",
+      "Artículo 429-7. Albacea universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-8",
+      "Artículo 429-8. Facultades del albacea universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-13",
+      "Artículo 429-13. Cumplimiento del encargo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-15",
+      "Artículo 429-15. Finalización del encargo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-18",
+      "Artículo 431-18. Concepto de heredamiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-2",
+      "Artículo 432-2. Derecho aplicable."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "uniran": [
@@ -30925,6 +31519,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-96",
       "Artículo 96. Autonomía pedagógica y organizativa de los"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-68-quater",
+      "Artículo 68 quáter. Actuación administrativa relativa a"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "unificar": [
@@ -32245,6 +32851,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-16",
       "Artículo 16. Autorización para la adquisición de accion"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-18",
+      "Artículo 542-18. Unión voluntaria."
     ]
   ],
   "unificadas": [
@@ -32319,6 +32931,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-43",
       "Artículo 43. Especialidades en la recaudación de los tr"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-15",
+      "Artículo 15. Oficinas de gestión ambiental unificadas."
     ]
   ],
   "uniprovincial": [
@@ -33155,6 +33773,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-33",
       "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con el Gobierno y los entes loc"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-65",
+      "Artículo 65. Enumeración."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-68",
+      "Artículo 68. Director del Área."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-78",
+      "Artículo 78. Director de la Zona Básica de Salud."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-85",
+      "Artículo 85. Organización."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización del Ente de Abastecimiento de "
     ]
   ],
   "unifican": [
@@ -33187,6 +33841,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-23",
       "Artículo 23. Procedimientos simplificados de autorizaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-42",
+      "Artículo 42. Informes preceptivos en materia de medio a"
     ]
   ],
   "unirse": [
@@ -33447,6 +34107,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-29",
       "Artículo 29. Servicios unificados y de gestión conjunta"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "unitarias": [
@@ -34079,6 +34745,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-18",
+      "Artículo 542-18. Unión voluntaria."
     ]
   ],
   "unicliente": [
@@ -34279,6 +34951,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-25",
       "Artículo 25. Coordinación de las policías locales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "unirlos": [
@@ -34415,6 +35093,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "unid": [
@@ -34451,6 +35135,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title12",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-41",
+      "Artículo 41. Unificación de los títulos habilitantes."
     ]
   ],
   "unidireccionales": [
@@ -34509,6 +35199,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-23",
       "Artículo 23. Procedimientos simplificados de autorizaci"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-12",
+      "Artículo 12. Portal único para las actividades económic"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "undimotriz": [
@@ -35229,6 +35931,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-144",
       "Artículo 144. Modificación de la Ley 3/1995 (Universita"
+    ]
+  ],
+  "univocas": [
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de olivos y olivares monumentales."
+    ]
+  ],
+  "unificables": [
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-41",
+      "Artículo 41. Unificación de los títulos habilitantes."
+    ]
+  ],
+  "unitizada": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ]
 };

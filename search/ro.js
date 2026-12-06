@@ -403,6 +403,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-127",
+      "Artículo 127. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-141",
+      "Artículo 141. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-153",
+      "Artículo 153. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-160",
+      "Artículo 160. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-167",
+      "Artículo 167. Exenciones."
     ]
   ],
   "rol": [
@@ -1753,6 +1783,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-46",
+      "Artículo 46. Procedimiento para la cobertura mediante p"
     ]
   ],
   "roles": [
@@ -2247,6 +2283,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "robos": [
@@ -2267,6 +2309,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "rotulaciones": [
@@ -3057,6 +3105,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-21",
+      "Artículo 421-21. Memorias testamentarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-21",
+      "Artículo 427-21. Extensión del legado."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
     ]
   ],
   "ropas": [
@@ -3591,6 +3657,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones del titular del aparcamiento."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-15",
+      "Artículo 553-15. Organización de la comunidad."
     ]
   ],
   "rotulacion": [
@@ -3701,6 +3779,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-211-5",
       "Artículo 211-5. Requisitos lingüísticos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "roca": [
@@ -4119,6 +4203,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificaciones de parques eólicos y planta"
     ]
   ],
   "rodaje": [
@@ -4283,6 +4373,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "rogado": [
@@ -4825,6 +4921,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Técnica para la Protección de los "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-139",
+      "Artículo 139. Supuestos de no sujeción."
     ]
   ],
   "rodadura": [
@@ -5701,6 +5809,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-172",
       "Artículo 172. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
     ]
   ],
   "rotulo": [
@@ -6169,6 +6283,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-30",
       "Artículo 30. Determinaciones legales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones."
     ]
   ],
   "rodea": [
@@ -6237,6 +6363,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-103",
       "Artículo 103. Intervención de los servicios sociales."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
     ]
   ],
   "romanos": [
@@ -6999,6 +7137,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-231",
       "Artículo 231. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-132",
+      "Artículo 132. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-139",
+      "Artículo 139. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-164",
+      "Artículo 164. Hecho imponible."
     ]
   ],
   "ropax": [
@@ -7119,6 +7281,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerario de inserción sociolaboral realiz"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "rombica": [
@@ -7935,6 +8103,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "romfea": [
@@ -9277,6 +9457,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Vehículos robados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-8",
+      "Artículo 522-8. Adquisición de buena fe de bienes muebl"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-27",
+      "Artículo 531-27. Plazos."
     ]
   ],
   "robustez": [
@@ -9637,6 +9829,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rostochiensis": [
@@ -10119,6 +10317,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "romafobia": [
@@ -10127,6 +10337,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "rogados": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-11",
+      "Artículo 421-11. Idoneidad de los testigos."
+    ]
+  ],
+  "rotterdam": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ]
+  ],
+  "roepmv": [
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ]
 };

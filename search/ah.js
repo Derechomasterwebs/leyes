@@ -1749,6 +1749,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title7",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-59",
+      "Artículo 59. Fuentes de la financiación."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-61",
+      "Artículo 61. Financiación de equipamientos públicos de "
     ]
   ],
   "ahorradores": [
@@ -1881,6 +1893,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-57",
       "Artículo 57. Mitigación en el sector residuos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-22",
+      "Artículo 22. Residuos."
     ]
   ],
   "ahorradoras": [

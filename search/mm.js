@@ -142,5 +142,13 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
     ]
+  ],
+  "mmx": [
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
+    ]
   ]
 };

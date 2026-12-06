@@ -385,6 +385,78 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-200",
       "Artículo 200."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-32",
+      "Artículo 32. Concepto de suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57",
+      "Artículo 57. Planes de ordenación urbanística municipal"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-210",
+      "Artículo 210. Actos nulos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-213",
+      "Artículo 213. Infracciones urbanísticas muy graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-214",
+      "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-227",
+      "Artículo 227. Prescripción de infracciones y de sancion"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión para la Facilitación de la Activi"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-24",
+      "Artículo 24. Impulso de proyectos empresariales estraté"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de variedades de uva para vi"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "clasificacion": [
@@ -16683,6 +16755,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Inscripción."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
     ]
   ],
   "climatica": [
@@ -17063,6 +17141,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-66",
       "Artículo 66. Jóvenes, medio ambiente y ecología."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Especificidades de los proyectos de ac"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-31",
+      "Artículo 31. La Mesa Social del Cambio Climático."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-54",
+      "Artículo 54. Participación pública en planes y programa"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "claramente": [
@@ -19695,6 +19803,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-262-3",
       "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-10",
+      "Artículo 10. Información ambiental."
     ]
   ],
   "clasificaciones": [
@@ -20291,6 +20405,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-200",
       "Artículo 200."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Acceso, utilización e integración de l"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "clemencia": [
@@ -22515,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-19",
       "Artículo 19. Catálogo de playas de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "claros": [
@@ -23839,6 +23989,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-236-17",
       "Artículo 236-17. Relaciones entre padres e hijos."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho a una buena administración."
     ]
   ],
   "clinicos": [
@@ -27813,6 +27969,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-52",
       "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones del Instituto son las siguien"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-12",
+      "Artículo 12. Proyecciones climáticas."
     ]
   ],
   "clientela": [
@@ -29219,6 +29399,96 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Directrices para el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-11",
+      "Artículo 11. Instrumentos de planificación y programaci"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-12",
+      "Artículo 12. Proyecciones climáticas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-16",
+      "Artículo 16. Agua."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-28",
+      "Artículo 28. El Gobierno."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-30",
+      "Artículo 30. La Comisión Interdepartamental del Cambio "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-31",
+      "Artículo 31. La Mesa Social del Cambio Climático."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-33",
+      "Artículo 33. Participación de la Administración local e"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-36",
+      "Artículo 36. Colaboración y cooperación internacionales"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-54",
+      "Artículo 54. Participación pública en planes y programa"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-72",
+      "Artículo 72. Preparación, adjudicación y formalización "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-9",
+      "Artículo 9. Valores límite de emisión y prescripciones "
     ]
   ],
   "climaticamente": [
@@ -29873,6 +30143,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-20",
       "Artículo 20. Gestión integrada de plagas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
     ]
   ],
   "clasifica": [
@@ -30061,6 +30337,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-27",
+      "Artículo 27. Servicios urbanísticos básicos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-210",
+      "Artículo 210. Actos nulos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-213",
+      "Artículo 213. Infracciones urbanísticas muy graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-214",
+      "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-227",
+      "Artículo 227. Prescripción de infracciones y de sancion"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-186",
+      "Artículo 186. Elementos de cuantificación de la tasa."
     ]
   ],
   "clasifiquen": [
@@ -30401,6 +30719,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Eficacia y eficiencia en materia urbaní"
     ]
   ],
   "climaticos": [
@@ -30859,6 +31183,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-18",
+      "Artículo 18. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito y disposiciones específicas de las "
     ]
   ],
   "cloro": [
@@ -31399,6 +31747,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos hídricos."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "clarificar": [
@@ -31463,6 +31817,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
     ]
   ],
   "clasica": [
@@ -32071,6 +32431,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-2",
+      "Artículo 521-2. Adquisición de la posesión."
     ]
   ],
   "clausurar": [
@@ -32097,6 +32463,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-323",
       "Artículo 323-1. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-65",
+      "Artículo 65. Clausura de actividades."
     ]
   ],
   "clasicos": [
@@ -32237,6 +32609,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
     ]
   ],
   "cl2020m": [
@@ -32397,6 +32775,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "clasificandolas": [
@@ -33935,6 +34319,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-16",
       "Artículo 16. Medios de comunicación social y sociedad d"
+    ]
+  ],
+  "claraboyas": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-5",
+      "Artículo 566-5. Servidumbres de luces y vistas."
     ]
   ]
 };

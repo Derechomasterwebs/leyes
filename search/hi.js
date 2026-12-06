@@ -613,6 +613,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-23",
       "Artículo 23. Inembargabilidad de la instalación y const"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-57",
+      "Artículo 57. Constitución de derechos reales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-11",
+      "Artículo 565-11. La extinción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-31",
+      "Artículo 569-31. Hipoteca sobre la vivienda familiar o "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-35",
+      "Artículo 569-35. Hipoteca sobre los derechos de adquisi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "historico": [
@@ -2547,6 +2577,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-21",
       "Artículo 21. Entidades de dinero electrónico híbridas."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
     ]
   ],
   "hibrida": [
@@ -5323,6 +5359,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-94",
       "Artículo 94. Promoción del ejercicio de derechos de con"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-28",
+      "Artículo 28. Situaciones de suspensión voluntaria en la"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de protección de mujeres víctimas "
     ]
   ],
   "hijos": [
@@ -8187,6 +8235,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-37",
       "Artículo 37. Centro de Memoria Histórica y Documentació"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-19-ter",
+      "Artículo 19 ter. Contaminación histórica y contaminació"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "historicos": [
@@ -9493,6 +9559,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-20",
       "Artículo 20. Regiones policiales."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de olivos y olivares monumentales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Obras y división horizontal admitidas "
     ]
   ],
   "hidraulicos": [
@@ -10209,6 +10299,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-123",
       "Artículo 123. Normas excepcionales de utilización de re"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-50",
+      "Artículo 50. Competencias y funciones de la Entidad Met"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-52",
+      "Artículo 52. Servicio de desechería."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-81",
+      "Artículo 81. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "hierbas": [
@@ -10421,6 +10541,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. Libertad de ordenación de pastos, hierbas "
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "higiene": [
@@ -15035,6 +15161,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58",
+      "Artículo 58. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-16",
+      "Artículo 16. Agua."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-120",
+      "Artículo 120. Reglas especiales de gestión en materia t"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Ente de Abastecimiento de Agu"
     ]
   ],
   "hidraulico": [
@@ -17705,6 +17873,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. La Oficina de cambio climático de Navarra."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "hipotecarios": [
@@ -19715,6 +19889,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "hipotecaria": [
@@ -22777,6 +22957,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-36",
+      "Artículo 569-36. Hipoteca en garantía de pensiones comp"
     ]
   ],
   "historial": [
@@ -23735,6 +23921,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-31",
       "Artículo 31. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-6",
+      "Artículo 547-6. Facultades del propietario temporal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-7",
+      "Artículo 547-7. Facultades del titular sucesivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-6",
+      "Artículo 556-6. Facultades del propietario material."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-8",
+      "Artículo 556-8. Facultades del propietario formal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-29",
+      "Artículo 569-29. Capacidad y legitimación para constitu"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
     ]
   ],
   "hipotecables": [
@@ -23779,6 +24001,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-4",
+      "Artículo 567-4. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-27",
+      "Artículo 569-27. Bienes y derechos hipotecables."
     ]
   ],
   "hipotecada": [
@@ -23943,6 +24177,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-28",
+      "Artículo 427-28. Legado de cosa gravada."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-13",
+      "Artículo 561-13. Usufructo de finca hipotecada."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-38",
+      "Artículo 569-38. Hipoteca en garantía de pensiones peri"
     ]
   ],
   "hiciere": [
@@ -25051,6 +25309,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-131-3",
       "Artículo 131-3. Sistemas extrajudiciales de resolución "
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-204",
+      "Artículo 204. Colaboración del Registro de la Propiedad"
     ]
   ],
   "hipotecado": [
@@ -25245,6 +25515,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-28",
+      "Artículo 569-28. Obligaciones garantizadas por una hipo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
     ]
   ],
   "hipotecante": [
@@ -26305,6 +26587,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-35",
       "Artículo 35. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligados al reintegro."
     ]
   ],
   "hitos": [
@@ -27081,6 +27369,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
     ]
   ],
   "hidroelectricos": [
@@ -27919,6 +28213,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-21",
       "Artículo 21. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación."
     ]
   ],
   "hipocarbonicos": [
@@ -28381,6 +28681,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-333-8",
       "Artículo 333-8. Rectificaciones públicas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-174",
+      "Artículo 174. Ejercicio de los derechos de tanteo y de "
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
     ]
   ],
   "higienicas": [
@@ -28611,6 +28935,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-44",
       "Artículo 44. Paquetes y encargos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
     ]
   ],
   "hidrologico": [
@@ -30587,6 +30917,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-29",
       "Artículo 29. Aguas subterráneas."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hidro": [
@@ -30885,6 +31221,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-16",
+      "Artículo 16. Agua."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-9",
+      "Artículo 566-9. Servidumbre de acueducto."
     ]
   ],
   "hidrogeologicas": [
@@ -32153,6 +32507,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-13",
+      "Artículo 561-13. Usufructo de finca hipotecada."
     ]
   ],
   "hiciesen": [
@@ -32247,6 +32607,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones avícolas"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
     ]
   ],
   "hipervinculo": [
@@ -32845,6 +33217,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-99",
+      "Artículo 99. Sanciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-24",
+      "Artículo 24. Intervención administrativa de prevención "
     ]
   ],
   "hibridada": [
@@ -32859,6 +33249,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 1955/2000, de"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14",
+      "Artículo 14. Solicitud de autorización administrativa p"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-15",
+      "Artículo 15. Suficiencia e idoneidad, información públi"
     ]
   ],
   "hidrofluorocarburos": [
@@ -33005,6 +33407,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-28",
       "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
     ]
   ],
   "hibridas": [
@@ -33735,6 +34143,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
     ]
   ],
   "hibridaciones": [
@@ -33883,6 +34297,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-27",
       "Artículo 27. Hibridación de instalaciones de generación"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
     ]
   ],
   "hierro": [
@@ -35271,6 +35691,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-31",
+      "Artículo 553-30. Vinculación de los acuerdos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-43",
+      "Artículo 553-42. Uso y disfrute de los elementos comune"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-44",
+      "Artículo 553-43. Elementos comunes de uso exclusivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-45",
+      "Artículo 553-44. Conservación y mantenimiento de los el"
     ]
   ],
   "hidromorfologicas": [
@@ -36291,6 +36753,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-179",
       "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "hilados": [
@@ -37885,6 +38353,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-26",
       "Artículo 26. Caudales ambientales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-16",
+      "Artículo 16. Agua."
     ]
   ],
   "hidronivel": [
@@ -38363,6 +38837,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-27",
+      "Artículo 569-27. Bienes y derechos hipotecables."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-34",
+      "Artículo 569-34. Hipoteca del derecho de superficie."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-35",
+      "Artículo 569-35. Hipoteca sobre los derechos de adquisi"
     ]
   ],
   "hipotequen": [
@@ -39423,6 +39921,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "hiperbarico": [
@@ -40261,6 +40765,44 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-72",
       "Artículo 72. Espacios colectivos diurnos."
+    ]
+  ],
+  "hidropuertos": [
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "hidropuerto": [
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "hipote": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-7",
+      "Artículo 565-7. La inscripción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-21",
+      "Artículo 565-21. La garantía del laudemio."
+    ]
+  ],
+  "hipotecable": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-32",
+      "Artículo 569-32. Hipoteca del usufructo universal."
     ]
   ]
 };

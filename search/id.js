@@ -10775,6 +10775,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-335",
       "Artículo 335-1. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "idioma": [
@@ -16075,6 +16081,54 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-16",
+      "Artículo 421-16. Apertura del testamento cerrado."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-10",
+      "Artículo 10. Encargo de gestión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-90",
+      "Artículo 90. Prestación de los servicios portuarios gen"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-19",
+      "Artículo 19. Verificación formal y suficiencia del estu"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "identica": [
@@ -17651,6 +17705,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-7",
       "Artículo 7. Exclusiones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-42",
+      "Artículo 42. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y sanciones de las entidades "
     ]
   ],
   "identificativa": [
@@ -18819,6 +18885,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-242-2",
       "Artículo 242-2. Garantías."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-25",
+      "Artículo 25. Mecanismos complementarios a la intervenci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-40",
+      "Artículo 40. Verificación formal y suficiencia del proy"
     ]
   ],
   "ideologicas": [
@@ -20085,6 +20163,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-336-4",
       "Artículo 336-4. Intervención judicial."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-32",
+      "Artículo 32. Medidas provisionales."
     ]
   ],
   "identifique": [
@@ -22935,6 +23025,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-131",
       "Artículo 131. Suministro de información sobre el otorga"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro de licencias."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "identificador": [
@@ -23471,6 +23579,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-14",
+      "Artículo 14. Directorio de empresas, establecimientos y"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-17",
+      "Artículo 17. Identificador único del establecimiento."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-21",
+      "Artículo 21. Contratación del servicio."
     ]
   ],
   "identificables": [
@@ -23881,6 +24007,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-20",
       "Artículo 20. Ámbito y naturaleza de la información."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-2",
+      "Artículo 554-2. Objeto."
     ]
   ],
   "ida": [
@@ -26319,6 +26451,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-54",
       "Artículo 54. La prestación personal."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación."
     ]
   ],
   "ideales": [
@@ -26701,6 +26845,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-311-7",
       "Artículo 311-7. Uso indebido de la denominación del tip"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-8",
+      "Artículo 8. Categorías de puertos deportivos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-10",
+      "Artículo 10. Catálogos del paisaje."
     ]
   ],
   "identification": [
@@ -27225,6 +27387,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-9",
+      "Artículo 9. Derecho de acceso a los servicios sociales."
     ]
   ],
   "identificarlas": [
@@ -27245,6 +27413,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Catálogo de carreteras."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-211",
+      "Artículo 211. Clasificación de las infracciones urbanís"
     ]
   ],
   "identificarlo": [
@@ -27399,6 +27573,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Finalización del procedimiento de declarac"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "ideacion": [
@@ -28083,6 +28263,22 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. Integración del enfoque de interseccionali"
+    ]
+  ],
+  "identitaria": [
+    [
+      "BOE-A-2005-11753",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ]
+  ],
+  "idescat": [
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ]
 };

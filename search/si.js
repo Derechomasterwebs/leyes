@@ -5123,6 +5123,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-41",
       "Artículo 41. Supuestos especiales de la línea de edific"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de las figuras de planeamien"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitud."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title4",
+      "art-52",
+      "Artículo 52. Formalización de la comunicación."
     ]
   ],
   "situadas": [
@@ -16503,6 +16533,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de las figuras de planeamien"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-124",
+      "Artículo 124. Objeto de la reparcelación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-157",
+      "Artículo 157. Áreas residenciales estratégicas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
     ]
   ],
   "significar": [
@@ -17023,6 +17095,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-45",
       "Artículo 45. Igualdad en el acceso y la ocupación de la"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "signos": [
@@ -18313,6 +18397,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-255",
       "Artículo 255. Registro de Montes Ordenados de Extremadu"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "simbolos": [
@@ -19811,6 +19901,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-20",
       "Artículo 20. Regiones policiales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de las figuras de planeamien"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-157-bis",
+      "Artículo 157 bis. Sectores de interés supramunicipal."
     ]
   ],
   "sitio": [
@@ -21647,6 +21749,186 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-51",
       "Artículo 51. Sindicatura de Greuges."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-11",
+      "Artículo 11. Orden del día."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos y secreto de las deli"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-13",
+      "Artículo 13. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de sesiones y toma de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de no incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-23",
+      "Artículo 23. Recusación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-24",
+      "Artículo 24. Suspensión."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-25",
+      "Artículo 25. Cese."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-26",
+      "Artículo 26. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-27",
+      "Artículo 27. Los departamentos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-28",
+      "Artículo 28. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-30",
+      "Artículo 30. Suplencia."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-31",
+      "Artículo 31. El secretario o secretaria general."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-40",
+      "Artículo 40. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-45",
+      "Artículo 45. Colaboración con la Sindicatura."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-46",
+      "Artículo 46. Contratación externa de especialistas."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-51",
+      "Artículo 51. Agrupación de funcionarios de carrera."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title6",
+      "art-53",
+      "Artículo 53. Anteproyecto de presupuesto."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title7",
+      "art-56",
+      "Artículo 56. Comisión parlamentaria."
     ]
   ],
   "silvestre": [
@@ -28173,6 +28455,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-31",
       "Artículo 31. Vigencia y contenido de la autorización ad"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-52",
+      "Artículo 52. Estructura del Consejo General de Servicio"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-60",
+      "Artículo 60. Programas de actuación urbanística municip"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-116",
+      "Artículo 116. Importe de las tasas portuarias."
     ]
   ],
   "sincronicas": [
@@ -30287,6 +30587,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-17",
+      "Artículo 17. Órganos competentes."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización y funciones de los servicios "
     ]
   ],
   "simultaneidad": [
@@ -30553,6 +30877,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-16",
       "Artículo 16. Difusión de los derechos de los niños y lo"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-24",
+      "Artículo 24. Simultaneidad en la solicitud de los infor"
     ]
   ],
   "significativa": [
@@ -31585,6 +31915,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos técnicos."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-32",
+      "Artículo 32. Fondo económico."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
     ]
   ],
   "similar": [
@@ -32789,6 +33131,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-40",
       "Artículo 40. Determinaciones sobre las zonas urbanístic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-7",
+      "Artículo 451-7. Atribución a título de herencia o de le"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
     ]
   ],
   "sindicato": [
@@ -33529,6 +33895,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-8",
+      "Artículo 8. El director o directora."
     ]
   ],
   "sindicacion": [
@@ -34223,6 +34595,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-81",
       "Artículo 81. Personal inspector."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de protección de mujeres víctimas "
     ]
   ],
   "simultanearse": [
@@ -34905,6 +35283,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-12",
       "Artículo 12. El Plan territorial sectorial de vivienda."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-52",
+      "Artículo 52. Información pública."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-42",
+      "Artículo 42. Extinción."
     ]
   ],
   "siniestros": [
@@ -39579,6 +39969,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-24",
       "Artículo 24. Contratos de gestión de servicios públicos"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
     ]
   ],
   "simplicidad": [
@@ -40039,6 +40441,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivo y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-29",
+      "Artículo 29. Reordenación de la lista de empleo por inc"
     ]
   ],
   "similares": [
@@ -42163,6 +42571,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-95",
       "Artículo 95. Requisitos de los solicitantes."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-33",
+      "Artículo 33. Participación de la Administración local e"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "situa": [
@@ -42839,6 +43259,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-73-quater",
       "Artículo 73 quáter. Estructura y régimen de los equipam"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-4",
+      "Artículo 4. Catalogación de los olivos y olivares monum"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
     ]
   ],
   "sirva": [
@@ -48249,6 +48681,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación funcional."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-27",
+      "Artículo 27. Ejecución de obras."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-75",
+      "Artículo 75. Equipo de atención primaria."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-78",
+      "Artículo 78. Director de la Zona Básica de Salud."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-3",
+      "Artículo 553-3. Cuota."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-3",
+      "Artículo 554-3. El turno."
     ]
   ],
   "simbolico": [
@@ -48489,6 +48963,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "sindic": [
@@ -48587,6 +49073,60 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-31",
       "Artículo 31. Traslado de niños y adolescentes a otros p"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-7",
+      "Artículo 7. Delimitación de las funciones."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-15",
+      "Artículo 15. Cooperación institucional y sociedad civil"
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración con otras instituciones."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title3",
+      "art-13",
+      "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title3",
+      "art-14",
+      "Artículo 14. Relaciones entre la Autoridad Catalana de "
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title4",
+      "art-14",
+      "Artículo 14. Registros."
     ]
   ],
   "sindica": [
@@ -48619,6 +49159,192 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-29",
       "Artículo 29. El defensor o defensora de los derechos de"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-11",
+      "Artículo 11. Orden del día."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos y secreto de las deli"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-13",
+      "Artículo 13. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de sesiones y toma de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de no incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-23",
+      "Artículo 23. Recusación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-24",
+      "Artículo 24. Suspensión."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-25",
+      "Artículo 25. Cese."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-26",
+      "Artículo 26. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-27",
+      "Artículo 27. Los departamentos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-28",
+      "Artículo 28. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-30",
+      "Artículo 30. Suplencia."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-31",
+      "Artículo 31. El secretario o secretaria general."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-40",
+      "Artículo 40. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-45",
+      "Artículo 45. Colaboración con la Sindicatura."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-46",
+      "Artículo 46. Contratación externa de especialistas."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-51",
+      "Artículo 51. Agrupación de funcionarios de carrera."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title6",
+      "art-53",
+      "Artículo 53. Anteproyecto de presupuesto."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title7",
+      "art-56",
+      "Artículo 56. Comisión parlamentaria."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen sancionador."
     ]
   ],
   "sindicatura": [
@@ -48711,6 +49437,288 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación subjetivo de la Sindica"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las entidades fiscalizadas."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones de terceros con la Sindicatura."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos y secreto de las deli"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de no incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-27",
+      "Artículo 27. Los departamentos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-31",
+      "Artículo 31. El secretario o secretaria general."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-33",
+      "Artículo 33. Unidades de apoyo."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-34",
+      "Artículo 34. El Registro general."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-36",
+      "Artículo 36. Función fiscalizadora e informes."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-37",
+      "Artículo 37. Programa anual de actividades."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-38",
+      "Artículo 38. Elaboración de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-39",
+      "Artículo 39. Informe anual sobre la Cuenta general de l"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-40",
+      "Artículo 40. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-41",
+      "Artículo 41. Informe anual sobre la Cuenta general de l"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-42",
+      "Artículo 42. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-43",
+      "Artículo 43. Informes de fiscalización puntuales."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicidad de los informes."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-45",
+      "Artículo 45. Colaboración con la Sindicatura."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-46",
+      "Artículo 46. Contratación externa de especialistas."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-47",
+      "Artículo 47. Relaciones con el Tribunal de Cuentas."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-48",
+      "Artículo 48. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-49",
+      "Artículo 49. Principios rectores especiales de la funci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-50",
+      "Artículo 50. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-51",
+      "Artículo 51. Agrupación de funcionarios de carrera."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-52",
+      "Artículo 52. Representación del personal y negociación "
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title6",
+      "art-53",
+      "Artículo 53. Anteproyecto de presupuesto."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title6",
+      "art-54",
+      "Artículo 54. La Intervención."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title6",
+      "art-55",
+      "Artículo 55. Fiscalización externa de las cuentas de la"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title7",
+      "art-56",
+      "Artículo 56. Comisión parlamentaria."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title7",
+      "art-57",
+      "Artículo 57. Memoria anual de actividades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-7",
+      "Artículo 7. Delimitación de las funciones."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-15",
+      "Artículo 15. Cooperación institucional y sociedad civil"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilidad y control financiero del Ente"
     ]
   ],
   "sindicos": [
@@ -48791,6 +49799,132 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-322",
       "Artículo 322. Responsables."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-9",
+      "Artículo 9. Constitución."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-11",
+      "Artículo 11. Orden del día."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos y secreto de las deli"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de sesiones y toma de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-18",
+      "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de no incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-23",
+      "Artículo 23. Recusación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-25",
+      "Artículo 25. Cese."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-26",
+      "Artículo 26. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-27",
+      "Artículo 27. Los departamentos."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-28",
+      "Artículo 28. Nombramiento."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-51",
+      "Artículo 51. Agrupación de funcionarios de carrera."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración con otras instituciones."
     ]
   ],
   "silvicultura": [
@@ -49081,6 +50215,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "siquiera": [
@@ -49461,6 +50619,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-6",
+      "Artículo 552-6. Uso y disfrute."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-25",
+      "Artículo 568-25. Limitaciones."
     ]
   ],
   "simplificados": [
@@ -49883,6 +51053,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-235",
       "Artículo 235."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimientos de reclamación."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "significativos": [
@@ -55911,6 +57093,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-44",
       "Artículo 44. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-6",
+      "Artículo 421-6. Interpretación de las disposiciones tes"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-66",
+      "Artículo 66. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
     ]
   ],
   "simples": [
@@ -56693,6 +57899,60 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-112",
       "Artículo 112. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-3",
+      "Artículo 423-3. Institución de heredero en cosa cierta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-6",
+      "Artículo 428-6. Prohibiciones de disponer en el testame"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title6",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-53",
+      "Artículo 53. Obligación de resolver."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión integral de los datos."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-36",
+      "Artículo 36. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "sirvieron": [
@@ -57319,6 +58579,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-55",
       "Artículo 55. Prórroga de la vigencia del informe de imp"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-112",
+      "Artículo 112. Resolución."
     ]
   ],
   "siga": [
@@ -58547,6 +59813,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "signifiquen": [
@@ -58627,6 +59917,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "sistemicos": [
@@ -59055,6 +60351,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "siembra": [
@@ -59665,6 +60973,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-50",
       "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "silla": [
@@ -60253,6 +61579,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-8",
+      "Artículo 111-8. Actos propios."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-8",
+      "Artículo 8. Criterios específicos para la implantación "
     ]
   ],
   "simbologia": [
@@ -61181,6 +62519,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-111-2",
       "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-3",
+      "Artículo 566-3. Servidumbre sobre finca propia."
     ]
   ],
   "signifique": [
@@ -61261,6 +62605,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "sitos": [
@@ -61669,6 +63037,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-37",
       "Artículo 37. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-10",
+      "Artículo 10. Información ambiental."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "singularizados": [
@@ -61931,6 +63311,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-114",
+      "Artículo 114. Naturaleza y contenido de los estatutos."
     ]
   ],
   "sistematicamente": [
@@ -62179,6 +63571,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-18",
       "Artículo 18. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de olivos y olivares monumentales."
     ]
   ],
   "situen": [
@@ -62493,6 +63891,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47-bis",
+      "Artículo 47 bis. Vecindarios rurales tradicionales."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title6",
+      "art-56",
+      "Artículo 56. Régimen de intervención ambiental en espec"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-17",
+      "Artículo 17. Objeto y órgano competente."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-19",
+      "Artículo 19. Objeto y órgano competente."
     ]
   ],
   "simplificada": [
@@ -63317,6 +64745,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-322-15",
       "Artículo 322-15. Deberes de elaboración de las cuentas "
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-143",
+      "Artículo 143. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
     ]
   ],
   "sindrome": [
@@ -63575,6 +65027,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-18",
+      "Artículo 18. Los planes especiales."
     ]
   ],
   "sismicidad": [
@@ -65415,6 +66873,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de olivos y olivares monumentales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-41",
+      "Artículo 41. Control en materia de calidad y conformida"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Criterios generales."
     ]
   ],
   "simplificara": [
@@ -65695,6 +67171,72 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen urbanístico del subsuelo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566",
+      "Artículo 566-1. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-2",
+      "Artículo 566-2. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-3",
+      "Artículo 566-3. Servidumbre sobre finca propia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-4",
+      "Artículo 566-4. Contenido general del derecho de servid"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-5",
+      "Artículo 566-5. Servidumbres de luces y vistas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-6",
+      "Artículo 566-6. Contenido accesorio de la servidumbre."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-10",
+      "Artículo 566-10. Indemnizaciones por el establecimiento"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-11",
+      "Artículo 566-11. Causas de extinción de la servidumbre."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-12",
+      "Artículo 566-12. Modificaciones de las fincas y extinci"
     ]
   ],
   "sinteticas": [
@@ -66143,6 +67685,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Límites a la tenencia, comunicación de par"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-25",
+      "Artículo 25. Período de prueba."
     ]
   ],
   "simulada": [
@@ -67133,6 +68681,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-632-25",
       "Artículo 632-25. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-41",
+      "Artículo 41. Derecho de edificación en suelo urbano."
     ]
   ],
   "sintesis": [
@@ -67453,6 +69007,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
     ]
   ],
   "sips": [
@@ -67671,6 +69231,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Excepción en beneficio del agricultor."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-59",
+      "Artículo 59. Documentación de los planes de ordenación "
     ]
   ],
   "sito": [
@@ -67877,6 +69443,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-35",
       "Artículo 35. Gases renovables y combustibles alternativ"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "silvicola": [
@@ -68213,6 +69785,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "simplificadas": [
@@ -69561,6 +71151,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "simplifiquen": [
@@ -71607,6 +73203,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-26",
       "Artículo 26. Obligaciones específicas de las comunidade"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "siguiera": [
@@ -71937,6 +73539,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de los contratos tipo."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-104",
+      "Artículo 104. Publicidad y obligaciones de los convenio"
     ]
   ],
   "situaran": [
@@ -73281,6 +74889,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. El Servicio de Intervención Rápida."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho y deber de colaboración."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido de los planes."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-35",
+      "Artículo 35. Preparación de la población."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-56",
+      "Artículo 56. El Estatuto del voluntariado de protección"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "sidere": [
@@ -73681,6 +75319,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-19",
       "Artículo 19. Formación del personal, actualización del "
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-36",
+      "Artículo 36. Formación escolar."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "sitas": [
@@ -73763,6 +75413,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios del Sistema."
     ]
   ],
   "site": [
@@ -74331,6 +75987,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-107",
       "Artículo 107. Concepto de limitaciones a la propiedad y"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-4",
+      "Artículo 566-4. Contenido general del derecho de servid"
     ]
   ],
   "sirde": [
@@ -75289,6 +76951,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-74",
       "Artículo 74. Formación impartida por las Escuelas ofici"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
     ]
   ],
   "simetricamente": [
@@ -75365,6 +77033,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
     ]
   ],
   "silvicultores": [
@@ -75391,6 +77065,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "sistematizadas": [
@@ -76325,6 +78005,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-53",
       "Artículo 53. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Perímetros de protección prioritaria, "
     ]
   ],
   "simule": [
@@ -76423,6 +78109,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-36",
+      "Artículo 426-36. Principio general."
     ]
   ],
   "simulare": [
@@ -77367,6 +79059,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión integral de los datos."
     ]
   ],
   "sintacticos": [
@@ -77635,6 +79333,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Inviolabilidad de los envíos postales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
     ]
   ],
   "sinfonica": [
@@ -77967,6 +79671,38 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ]
+  ],
+  "silvo": [
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ]
+  ],
+  "similitudes": [
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación de los pliegos de condiciones"
+    ]
+  ],
+  "sidos": [
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-22",
+      "Artículo 22. Inicio de los servicios interurbanos de ta"
+    ]
+  ],
+  "sincronica": [
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-22",
+      "Artículo 553-22. Asistencia."
     ]
   ]
 };

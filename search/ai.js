@@ -3031,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-18",
+      "Artículo 18. Financiación de las actividades subvencion"
     ]
   ],
   "aislada": [
@@ -4571,6 +4577,42 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-53",
+      "Artículo 53. Objeto."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Régimen de intervención administrativa"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-112",
+      "Artículo 112. Tramitación de la expropiación forzosa en"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-116",
+      "Artículo 116. Concepto de ejecución urbanística. Partic"
     ]
   ],
   "aislando": [
@@ -5303,6 +5345,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-2",
+      "Artículo 2. Incendios forestales."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "aires": [

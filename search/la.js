@@ -7699,6 +7699,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-331-6",
       "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-14",
+      "Artículo 121-14. Efectos de la interrupción."
     ]
   ],
   "laudos": [
@@ -9761,6 +9767,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-37",
       "Artículo 37. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-155",
+      "Artículo 155. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-162",
+      "Artículo 162. Elementos de cuantificación de la tasa."
     ]
   ],
   "labores": [
@@ -11241,6 +11259,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title7",
+      "art-218",
+      "Artículo 218. Servicios de transporte de personas."
     ]
   ],
   "lagunas": [
@@ -11603,6 +11627,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Base reguladora."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-109",
+      "Artículo 109. Régimen jurídico."
     ]
   ],
   "laboratorio": [
@@ -14185,6 +14215,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-232",
+      "Artículo 232. Negativa a la entrada y a la prestación d"
     ]
   ],
   "lateral": [
@@ -15301,6 +15343,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-211-11",
       "Artículo 211-11. Reducción en el precio de los bienes o"
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-89",
+      "Artículo 89. Concepto, clases y régimen jurídico de los"
     ]
   ],
   "largas": [
@@ -15773,6 +15827,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-46",
       "Artículo 46. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
     ]
   ],
   "lapso": [
@@ -15989,6 +16049,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-113",
       "Artículo 113. Multas coercitivas no sancionadoras."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-102",
+      "Artículo 102. Ejecución de las sanciones."
     ]
   ],
   "laboratoriales": [
@@ -17791,6 +17857,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-59",
       "Artículo 59. Racionalización del número de entidades."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-81",
+      "Artículo 81. Instalaciones especiales."
     ]
   ],
   "largar": [
@@ -20199,6 +20271,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ladrillo": [
@@ -20407,6 +20485,90 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title32",
       "art-1646",
       "Artículo 1646."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-7",
+      "Artículo 565-7. La inscripción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-9",
+      "Artículo 565-9. Procedimiento judicial sumario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-13",
+      "Artículo 565-13. La redención del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-14",
+      "Artículo 565-14. El censo enfitéutico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-15",
+      "Artículo 565-15. El devengo del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-16",
+      "Artículo 565-16. Las excepciones al devengo del laudemi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-17",
+      "Artículo 565-17. La cuota del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-18",
+      "Artículo 565-18. El devengo del laudemio en casos espec"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-19",
+      "Artículo 565-19. La restitución del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-20",
+      "Artículo 565-20. La prescripción del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-21",
+      "Artículo 565-21. La garantía del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-22",
+      "Artículo 565-22. El pago del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-27",
+      "Artículo 565-27. Pérdida del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-31",
+      "Artículo 568-31. Ejercicio."
     ]
   ],
   "labial": [
@@ -20625,6 +20787,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-44",
+      "Artículo 44. Cobertura de necesidades."
     ]
   ],
   "lavadero": [
@@ -22057,6 +22225,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-50",
       "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "lavaix": [
@@ -22065,6 +22239,34 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ]
+  ],
+  "laudes": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-30",
+      "Artículo 426-30. Ejercicio de acciones y eficacia de se"
+    ]
+  ],
+  "laudemios": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-8",
+      "Artículo 565-8. La pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-9",
+      "Artículo 565-9. Procedimiento judicial sumario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-21",
+      "Artículo 565-21. La garantía del laudemio."
     ]
   ]
 };

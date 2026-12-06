@@ -3145,6 +3145,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-38",
       "Artículo 38. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title9",
+      "art-102",
+      "Artículo 102. Principios de la potestad sancionadora."
     ]
   ],
   "duplicidades": [
@@ -3483,6 +3489,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "duplo": [
@@ -6175,6 +6199,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-116",
       "Artículo 116. Modificación del título XXVII del texto r"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-37",
+      "Art. 37. Servicios de apoyo a la lectura pública."
     ]
   ],
   "duda": [
@@ -6837,6 +6867,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-35",
       "Artículo 35. Vigencia de la autorización de empresa fer"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-6",
+      "Artículo 421-6. Interpretación de las disposiciones tes"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-14",
+      "Artículo 426-14. Interpretación restrictiva."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-4",
+      "Artículo 427-4. Legado a favor de varios legatarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-31",
+      "Artículo 427-31. Legados de crédito y de deuda."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428",
+      "Artículo 428-1. Modo sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-7",
+      "Artículo 429-7. Albacea universal."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
     ]
   ],
   "duren": [
@@ -9211,6 +9289,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "articulo-duodecimo-duracion-de-la-obligacion-de-cotizar",
       "Artículo duodécimo. Duración de la obligación de cotiza"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios generales."
     ]
   ],
   "duraran": [
@@ -10003,6 +10087,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "duplicada": [
@@ -10517,6 +10607,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title11",
       "art-331-2",
       "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-15",
+      "Artículo 542-15. Concepto."
     ]
   ],
   "dudar": [
@@ -11759,6 +11855,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-36",
+      "Artículo 427-36. Legado de parte alícuota."
     ]
   ],
   "dudosa": [
@@ -11827,6 +11929,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-58",
       "Artículo 58. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-11",
+      "Artículo 544-11. Criterios de delimitación."
     ]
   ],
   "dudoso": [
@@ -12041,6 +12149,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-63",
       "Artículo 63. Actuaciones arqueológicas o paleontológica"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-74",
+      "Artículo 74. Plazo de suspensión de tramitaciones y de "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "dura": [
@@ -12145,6 +12283,60 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-116",
       "Artículo 116. Suspensión de la inscripción en el regist"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-26",
+      "Artículo 426-26. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-6",
+      "Artículo 428-6. Prohibiciones de disponer en el testame"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-12",
+      "Artículo 464-12. Adjudicación de créditos y rentas."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-16",
+      "Artículo 121-16. Suspensión por razones personales o fa"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-8",
+      "Artículo 521-8. Finalización de la posesión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-26",
+      "Artículo 531-26. Suspensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-3",
+      "Artículo 552-3. Disposición."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "durabilidad": [
@@ -12395,6 +12587,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-2",
+      "Artículo 547-2. Objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-2",
+      "Artículo 556-2. Objeto."
     ]
   ],
   "duales": [
@@ -13009,6 +13213,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-235-4",
       "Artículo 235-4. Período legal de concepción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-5",
+      "Artículo 521-5. Coposesión."
     ]
   ],
   "dulces": [
@@ -13307,6 +13517,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-15",
+      "Artículo 553-15. Organización de la comunidad."
     ]
   ],
   "due": [
@@ -13935,6 +14151,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-21",
       "Artículo 21. Planes de fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "duraste": [
@@ -14213,6 +14435,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "dup": [
@@ -14319,6 +14553,22 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-26",
       "Artículo 26. De los avales."
+    ]
+  ],
+  "dudaba": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-31",
+      "Artículo 427-31. Legados de crédito y de deuda."
+    ]
+  ],
+  "dun": [
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ]
 };

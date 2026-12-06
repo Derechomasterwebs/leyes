@@ -5393,6 +5393,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-62",
       "Artículo 62. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
     ]
   ],
   "necesario": [
@@ -11125,6 +11143,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-14",
+      "Artículo 429-14. Cese."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -11823,6 +11853,120 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-238",
+      "Artículo 238. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-6",
+      "Artículo 569-6. Posesión del bien retenido."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-19",
+      "Artículo 569-19. Posesión del bien empeñado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-25",
+      "Artículo 569-25. Régimen."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title10",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "negra": [
@@ -18183,6 +18327,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo de Seguridad de Cataluña."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-21",
+      "Artículo 426-21. Prestación de garantía."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las entidades fiscalizadas."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-46",
+      "Artículo 46. Contratación externa de especialistas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-62",
+      "Artículo 62. Situaciones jurídicas particulares y respo"
     ]
   ],
   "negociar": [
@@ -22769,6 +22937,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-247",
       "Artículo 247. Celebración y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-17",
+      "Artículo 17. Especialidades de la tramitación de los co"
     ]
   ],
   "negociaran": [
@@ -30533,6 +30707,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Persona en situación de dependencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-9",
+      "Artículo 461-9. Capacidad para aceptar y repudiar la he"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-6",
+      "Artículo 6. Titulares del derecho a acceder a los servi"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-89",
+      "Artículo 89. Actividades sometidas a control."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-9",
+      "Artículo 9. Protección y promoción del paisaje de olivo"
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-7",
+      "Artículo 7. Regímenes de intervención administrativa."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title8",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "negar": [
@@ -30769,6 +30991,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -31597,6 +31831,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-26",
+      "Artículo 26. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-45",
+      "Artículo 45. Colaboración con la Sindicatura."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-162",
+      "Artículo 162. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-24",
+      "Artículo 531-24. Posesión para usucapir."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-6",
+      "Artículo 556-6. Facultades del propietario material."
     ]
   ],
   "negros": [
@@ -31937,6 +32207,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-29",
       "Artículo 29. Causas generales de revocación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "negrita": [
@@ -31971,6 +32247,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de las personas gestoras de r"
     ]
   ],
   "negociantes": [
@@ -32285,6 +32567,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de reducción de emisiones de gase"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
     ]
   ],
   "nervio": [
@@ -33453,6 +33747,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-117",
       "Artículo 117. Envejecimiento activo."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negandoles": [
@@ -33691,6 +33991,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-72",
       "Artículo 72. Obligaciones y movilización de recursos de"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-20",
+      "Artículo 20. Industria, servicios y comercio."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-36",
+      "Artículo 36. Colaboración y cooperación internacionales"
     ]
   ],
   "neutrales": [
@@ -34149,6 +34467,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-37",
+      "Artículo 37. Residuos no admisibles en depósito control"
     ]
   ],
   "network": [
@@ -34245,6 +34569,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-20",
       "Artículo 20. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "neonatales": [
@@ -35397,6 +35727,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-61-bis",
       "Artículo 61 bis. Normas en materia de conexión de causa"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-4",
+      "Artículo 544-4. Legitimación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-5",
+      "Artículo 544-5. Exclusión de la acción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-6",
+      "Artículo 544-6. Contenido."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-7",
+      "Artículo 544-7. Prescripción."
     ]
   ],
   "nectar": [
@@ -36347,6 +36701,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-24",
       "Artículo 24. Necesidaddeautorización."
+    ]
+  ],
+  "nentes": [
+    [
+      "BOE-A-2006-11130",
+      "title2",
+      "art-511-2",
+      "Artículo 511-2. Bienes inmuebles y muebles."
     ]
   ]
 };

@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title6",
       "art-56",
       "Artículo 56. Prohibición de determinados productos de p"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-10",
+      "Artículo 10. Acción de reducción de la producción de lo"
     ]
   ],
   "oxidacion": [
@@ -375,6 +381,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
     ]
   ],
   "oxido": [
@@ -959,6 +971,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-37",
+      "Artículo 37. Residuos no admisibles en depósito control"
     ]
   ],
   "oxigenoterapia": [

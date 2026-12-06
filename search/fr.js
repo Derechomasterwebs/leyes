@@ -229,6 +229,84 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-292",
       "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-115",
+      "Artículo 115. Clases de tasas portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-139",
+      "Artículo 139. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-151",
+      "Artículo 151. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-158",
+      "Artículo 158. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-165",
+      "Artículo 165. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-178",
+      "Artículo 178. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-179",
+      "Artículo 179. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-180",
+      "Artículo 180. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-181",
+      "Artículo 181. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7705",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de la tasa de la pesca fresca."
     ]
   ],
   "frecuencias": [
@@ -2647,6 +2725,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-66",
       "Artículo 66. Productos comercializados para el uso o el"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de Influencia Forestal."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Régimen de intervención administrativa"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "fresco": [
@@ -4029,6 +4131,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-192",
       "Artículo 192. Definición de la producción integrada."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "frontera": [
@@ -6489,6 +6597,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-14",
       "Artículo 14. Permiso por lactancia."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones específicas."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-16",
+      "Artículo 16. Eliminación de los residuos."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-53",
+      "Artículo 53. Recogida selectiva de residuos municipales"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
     ]
   ],
   "fraccionada": [
@@ -6683,6 +6821,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-252-4",
       "Artículo 252-4. Servicios básicos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-8",
+      "Artículo 565-8. La pensión."
     ]
   ],
   "fraccionaria": [
@@ -7331,6 +7475,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-65",
+      "Artículo 65. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "francas": [
@@ -8075,6 +8231,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. El número de identificación personal."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Inicio de actuaciones."
     ]
   ],
   "fraudes": [
@@ -8281,6 +8449,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-18",
       "Artículo 18. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "frecuencia": [
@@ -9541,6 +9715,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Normas comunes a la remisión de datos y a s"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-123",
+      "Artículo 123. Aplazamientos y fraccionamiento."
     ]
   ],
   "fraccionarse": [
@@ -9783,6 +9963,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-63",
+      "Artículo 63. Gestión tributaria."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-33",
+      "Artículo 33. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-123",
+      "Artículo 123. Aplazamientos y fraccionamiento."
     ]
   ],
   "frecuentes": [
@@ -11917,6 +12115,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Aplicación del recurso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
     ]
   ],
   "frutos": [
@@ -13037,6 +13241,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-66-ter",
       "Artículo 66 ter. Arrendamiento de habitaciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-47",
+      "Artículo 47. La finalidad y los objetivos de la partici"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48",
+      "Artículo 48. Procedimiento para la aprobación de proyec"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-17",
+      "Artículo 17. Biodiversidad."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-2",
+      "Artículo 2. Inscripción."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-3",
+      "Artículo 3. Depósito de fianzas de contratos de alquile"
     ]
   ],
   "frutas": [
@@ -15943,6 +16183,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-333-2",
       "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-21",
+      "Artículo 461-21. Administración de la herencia benefici"
     ]
   ],
   "fronterizas": [
@@ -17497,6 +17743,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-211-3",
       "Artículo 211-3. Publicidad e información."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-37",
+      "Artículo 37. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-40",
+      "Artículo 40. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-122",
+      "Artículo 122. Obligación de pago de los gastos de urban"
     ]
   ],
   "frustrado": [
@@ -17583,6 +17847,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-54",
       "Artículo 54. Retención de pagos."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-41",
+      "Artículo 41. Retención de pagos."
     ]
   ],
   "fraccionado": [
@@ -18173,6 +18443,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
       "Artículo primero. Impuesto sobre el Valor de la Producc"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-241",
+      "Artículo 241. Sanciones principales y accesorias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-32",
+      "Artículo 565-32. Pago de la pensión."
     ]
   ],
   "franjas": [
@@ -18601,6 +18883,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-64",
       "Artículo 64. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "frustrar": [
@@ -19849,6 +20137,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-122",
+      "Artículo 122. Obligación de pago de los gastos de urban"
     ]
   ],
   "fraccionamientos": [
@@ -21029,6 +21323,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-33",
       "Artículo 33. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
     ]
   ],
   "frutales": [
@@ -21151,6 +21457,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "fructificaciones": [
@@ -21609,6 +21921,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-211-13",
       "Artículo 211-13. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fracturacion": [
@@ -21635,6 +21953,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Escala de gravamen."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
     ]
   ],
   "frer": [
@@ -22927,6 +23251,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
     ]
   ],
   "fracasado": [
@@ -23725,6 +24055,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "fraccionandose": [
@@ -24873,6 +25209,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-7",
+      "Artículo 7. Tramas urbanas consolidadas (TUC)."
     ]
   ],
   "freatica": [
@@ -25337,6 +25679,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-23",
       "Artículo 23. Formación profesional."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de olivo monumental."
     ]
   ],
   "frrin": [
@@ -25927,6 +26275,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "fractura": [
@@ -26395,6 +26749,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-213",
       "Artículo 213. Características del buque."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-4",
+      "Artículo 425-4. Efectos de la sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-6",
+      "Artículo 427-6. Sustitución vulgar."
     ]
   ],
   "frrom": [
@@ -26639,6 +27005,62 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "fructifera": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-20",
+      "Artículo 427-20. Frutos de la cosa legada."
+    ]
+  ],
+  "frustran": [
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-10",
+      "Artículo 442-10. Hermanos e hijos de hermanos."
+    ]
+  ],
+  "frustra": [
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-10",
+      "Artículo 442-10. Hermanos e hijos de hermanos."
+    ]
+  ],
+  "fructificacion": [
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-14",
+      "Artículo 14. Trabajos de mejora de la explotación."
+    ]
+  ],
+  "fracking": [
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ]
+  ],
+  "frustrada": [
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-32",
+      "Artículo 32. Medidas provisionales."
+    ]
+  ],
+  "fructifero": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-23",
+      "Artículo 569-23. Concepto de derecho de anticresis."
     ]
   ]
 };

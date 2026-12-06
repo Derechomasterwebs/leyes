@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["aw"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "award": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ]
   ]
 };

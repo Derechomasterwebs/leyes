@@ -250,5 +250,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-3",
       "Articulo 3. Definiciones."
     ]
+  ],
+  "lncumplir": [
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ]
   ]
 };

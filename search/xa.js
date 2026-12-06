@@ -8,5 +8,19 @@ window.BOE_SEARCH_SHARDS["xa"] = {
       "art-5",
       "Artículo 5. Amortización de Notarías."
     ]
+  ],
+  "xarxa": [
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ]
   ]
 };

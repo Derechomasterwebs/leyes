@@ -2447,6 +2447,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "bloqueada": [
@@ -3389,6 +3395,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-25",
       "Artículo 25. Cancelación parcial de imágenes y sonidos."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-19",
+      "Artículo 19. Base de Datos de Subvenciones de la Comuni"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "bloque": [

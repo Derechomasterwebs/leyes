@@ -3922,5 +3922,13 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
     ]
+  ],
+  "charter": [
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-106",
+      "Artículo 106. Chárter náutico."
+    ]
   ]
 };

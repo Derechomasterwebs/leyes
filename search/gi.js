@@ -597,6 +597,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-35",
+      "Artículo 35. Responsabilidad y personas a las que es ex"
     ]
   ],
   "girar": [
@@ -1079,6 +1085,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-48",
       "Artículo 48. Recaudación de ingresos."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-26",
+      "Artículo 26. Gestión."
     ]
   ],
   "girarse": [
@@ -2317,6 +2329,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-6",
       "Artículo 6. Titularidad de las carreteras."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones técnicas de los aeropuertos."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-20",
+      "Art. 20. Patrimonio bibliográfico de las bibliotecas pú"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-33",
+      "Art. 33. Bibliotecas centrales urbanas."
     ]
   ],
   "giran": [
@@ -3349,6 +3379,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "gitanos": [
@@ -3411,6 +3447,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "gira": [
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ]
 };

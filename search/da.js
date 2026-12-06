@@ -6877,6 +6877,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-105",
       "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title5",
+      "art-69",
+      "Artículo 69. Convenios."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-22",
+      "Artículo 22. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-123",
+      "Artículo 123. Vía de apremio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "dato": [
@@ -12375,6 +12399,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-252-3",
       "Artículo 252-3. Servicio sobre los bienes."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-33",
+      "Artículo 33. Medida de cierre de establecimientos en si"
     ]
   ],
   "danoso": [
@@ -13499,6 +13529,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimiento a seguir respecto de los obj"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-97",
+      "Artículo 97. Supuesto especial de vigencia."
     ]
   ],
   "dados": [
@@ -14377,6 +14413,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-104",
       "Artículo 104. Supuestos en que no se aplican los proced"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-2",
+      "Artículo 432-2. Derecho aplicable."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-4",
+      "Artículo 432-4. Adquisición por el donatario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-5",
+      "Artículo 432-5. Ineficacia de las donaciones por causa "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
     ]
   ],
   "darles": [
@@ -14577,6 +14637,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-231-3",
       "Artículo 231-3. Asesoramiento."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-27",
+      "Artículo 27. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2006-12066",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "dacion": [
@@ -14855,6 +14933,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-6",
+      "Artículo 463-6. Disposición de la cuota hereditaria."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-18",
+      "Artículo 568-18. Requisitos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-23",
+      "Artículo 568-23. Requisitos."
     ]
   ],
   "danosa": [
@@ -14967,6 +15069,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-14",
+      "Artículo 546-14. Inmisiones legítimas."
     ]
   ],
   "dane": [
@@ -15331,6 +15439,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-11",
+      "Artículo 11. Prohibición de actuaciones contra los oliv"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-64",
+      "Artículo 64. Otorgamiento de la licencia."
     ]
   ],
   "danando": [
@@ -16157,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-23",
+      "Artículo 426-23. Protección del derecho de los fideicom"
     ]
   ],
   "dandoseles": [
@@ -16473,6 +16605,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-40",
       "Artículo 40. Incumplimiento de la ejecución y caducidad"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title2",
+      "art-6",
+      "Artículo 6. Deber de abstención."
     ]
   ],
   "danen": [
@@ -16541,6 +16679,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-57",
       "Artículo 57. Responsabilidad penal y civil."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-41",
+      "Artículo 553-40. Prohibiciones y restricciones de uso d"
     ]
   ],
   "danada": [
@@ -16731,6 +16875,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-2-bis",
       "Artículo 2 bis. Excepciones a la prohibición de tala."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-34",
+      "Artículo 34. Restauración de infraestructuras, servicio"
     ]
   ],
   "damasquinados": [
@@ -17477,6 +17627,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-235-41",
       "Artículo 235-41. Asentimiento a la adopción."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-17",
+      "Artículo 17. Identificador único del establecimiento."
     ]
   ],
   "davis": [
@@ -17667,6 +17823,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "daimiel": [
@@ -17875,6 +18043,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "dativos": [
@@ -17895,6 +18069,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-71",
       "Artículo 71. Resolución y nombramiento de representante"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-15",
+      "Artículo 429-15. Finalización del encargo."
     ]
   ],
   "dativa": [
@@ -18997,6 +19177,22 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-286",
       "Artículo 286. Supuestos de rescisión de los contratos e"
+    ]
+  ],
+  "danarla": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ]
+  ],
+  "daba": [
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-55",
+      "Artículo 55."
     ]
   ]
 };

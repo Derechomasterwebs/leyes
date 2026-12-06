@@ -10837,6 +10837,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de expedición del título."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del director o directora gerente"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-20",
+      "Artículo 20. Cargos directivos."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "geograficos": [
@@ -11649,6 +11667,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Áreas básicas policiales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "generar": [
@@ -17037,6 +17067,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Aprobación y efectos."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-18",
+      "Artículo 18. Los planes especiales."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-19",
+      "Artículo 19. Los planes de autoprotección."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación en las plusvalías."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-124",
+      "Artículo 124. Objeto de la reparcelación."
     ]
   ],
   "geografico": [
@@ -18127,6 +18181,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-30",
+      "Artículo 30. Operaciones de disposición del desperdicio"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-18",
+      "Artículo 18. Tramitación unificada."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos de financiación."
     ]
   ],
   "gestionan": [
@@ -18783,6 +18861,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-22",
       "Artículo 22. Coordinación."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-8",
+      "Artículo 8. Garantía de los derechos y libertades funda"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-91",
+      "Artículo 91. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-41",
+      "Artículo 41. Tarifas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-166",
+      "Artículo 166. Normas generales para la transmisión de b"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-167",
+      "Artículo 167. Cesión gratuita y enajenación onerosa por"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-104",
+      "Artículo 104. Cesión de elementos portuarios."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Administración."
     ]
   ],
   "genitales": [
@@ -19399,6 +19537,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-30",
       "Artículo 30. Derecho a la identidad, al nombre, a la na"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
     ]
   ],
   "genetica": [
@@ -21957,6 +22101,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-39",
       "Artículo 39. Medidas y servicios adecuados a las famili"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de comunicación."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-60",
+      "Artículo 60. Exoneración del pago."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-22",
+      "Artículo 22. Sobre las personas productoras y poseedora"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-54",
+      "Artículo 54. Gestión de los residuos comerciales."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-41",
+      "Artículo 41. Informe anual sobre la Cuenta general de l"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-215",
+      "Artículo 215. Exigibilidad."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-49",
+      "Artículo 49. Contenido de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title2",
+      "art-6",
+      "Artículo 6. Deber de abstención."
     ]
   ],
   "generador": [
@@ -22385,6 +22583,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de las políticas de servicios soc"
     ]
   ],
   "generalista": [
@@ -22839,6 +23043,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-75",
       "Artículo 75. Denominación de los centros públicos."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-43",
+      "Artículo 43. Cobertura extraordinaria de empleo público"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Servicios proactivos y personalizados."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-28",
+      "Artículo 28. El Gobierno."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-20",
+      "Artículo 20. Vehículos."
     ]
   ],
   "gestionado": [
@@ -24235,6 +24463,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-43",
       "Artículo 43. Drogadicción y demás conductas que generan"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-12",
+      "Artículo 12. Acciones de formación y concienciación."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios de actuación."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-39",
+      "Artículo 39. Instalaciones de eliminación de los residu"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-57",
+      "Artículo 57. Funciones generales."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-66-bis",
+      "Artículo 66 bis. Participación de los ciudadanos en la "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-39",
+      "Artículo 39. Creación de impuestos ambientales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-104",
+      "Artículo 104. Cesión de elementos portuarios."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-58",
+      "Artículo 58. Efectos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-14",
+      "Artículo 14. Declaración de cosecha y declaraciones de "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-34",
+      "Artículo 561-34. El usufructo de participaciones en fon"
     ]
   ],
   "geolocalizacion": [
@@ -26345,6 +26645,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Dosis impartidas y niveles de radiación."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "generalizada": [
@@ -26853,6 +27159,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-332-4",
       "Artículo 332-4. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
     ]
   ],
   "generada": [
@@ -30039,6 +30351,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-3",
+      "Artículo 441-3. Parentesco."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-4",
+      "Artículo 441-4. Cómputo del parentesco."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-10",
+      "Artículo 10. Conocimiento de los olivos monumentales y "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de desarrollo urbanístico sostenib"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-23",
+      "Artículo 568-23. Requisitos."
     ]
   ],
   "generaus": [
@@ -30931,6 +31273,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-40",
       "Artículo 40. Examen técnico."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gestoras": [
@@ -33243,6 +33591,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-84",
       "Artículo 84. Inspecciones de eficiencia energética."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-35",
+      "Artículo 35. Preparación de la población."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Comunidad Autónoma."
     ]
   ],
   "generadora": [
@@ -33449,6 +33809,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-54",
+      "Artículo 54. Gestión de los residuos comerciales."
     ]
   ],
   "gestiones": [
@@ -34105,6 +34471,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-110",
       "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Administración."
     ]
   ],
   "generica": [
@@ -34905,6 +35277,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-26",
+      "Artículo 427-26. Legado de cosa genérica."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-43",
+      "Artículo 43. Cobertura extraordinaria de empleo público"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-54",
+      "Artículo 54. Unidades administrativas temporales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-46",
+      "Artículo 46. Condiciones de la cesión de suelo con apro"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57",
+      "Artículo 57. Planes de ordenación urbanística municipal"
     ]
   ],
   "generalmente": [
@@ -36697,6 +37105,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-35",
+      "Artículo 35. Clasificación de los depósitos controlados"
     ]
   ],
   "generico": [
@@ -37485,6 +37905,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5. Formulación y gestión de los Proyectos Estr"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-31",
+      "Artículo 427-31. Legados de crédito y de deuda."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-16",
+      "Artículo 451-16. Preterición de legitimarios."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
     ]
   ],
   "geotecnico": [
@@ -38529,6 +38967,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-28",
+      "Artículo 28. El Gobierno."
     ]
   ],
   "gerencia": [
@@ -40929,6 +41373,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-105",
       "Artículo 105. Cuantía y devengo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-19",
+      "Artículo 427-19. Riesgos."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-103",
+      "Artículo 103. Publicidad de los instrumentos de planeam"
     ]
   ],
   "gestacion": [
@@ -41815,6 +42283,90 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-24",
       "Artículo 24. Informaciones policiales."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title6",
+      "art-55",
+      "Artículo 55. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-32",
+      "Artículo 32. Retribuciones variables por objetivos o re"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-47",
+      "Artículo 47. Padrón."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina de Gestión Empresarial."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento de defensa de los derechos e"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen de utilización del sistema portuar"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-88",
+      "Artículo 88. Protección portuaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-104",
+      "Artículo 104. Cesión de elementos portuarios."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-105",
+      "Artículo 105. Régimen de los puntos de amarre y las pla"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-230",
+      "Artículo 230. Abandono de buques, embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-34",
+      "Artículo 34. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-18",
+      "Artículo 553-18. Administración."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-30",
+      "Art. 30. Catálogo Colectivo de la Lectura Pública."
     ]
   ],
   "geograficamente": [
@@ -41997,6 +42549,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-176",
       "Artículo 176. Zonas educativas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
     ]
   ],
   "genital": [
@@ -43403,6 +43961,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-14",
+      "Artículo 14. Ejercicio de las competencias urbanísticas"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización de los centros, servicios y e"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title4",
+      "art-17",
+      "Artículo 17. Régimen de impugnación de los actos."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-21",
+      "Artículo 21. Personal con funciones de mando."
     ]
   ],
   "gestionaran": [
@@ -43849,6 +44431,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. De los registros."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-43",
+      "Artículo 43. Composición de los residuos municipales."
     ]
   ],
   "gestoria": [
@@ -44397,6 +44985,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "genericamente": [
@@ -44549,6 +45143,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Convivencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-3",
+      "Artículo 426-3. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-20",
+      "Artículo 427-20. Frutos de la cosa legada."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-32",
+      "Artículo 32. Subvenciones de concesión directa por razo"
     ]
   ],
   "geoportal": [
@@ -45571,6 +46195,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-112",
       "Artículo 112. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-10",
+      "Artículo 10. La Dirección."
     ]
   ],
   "geologicas": [
@@ -46163,6 +46793,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-59",
       "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48",
+      "Artículo 48. Procedimiento para la aprobación de proyec"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para la aprobación de determ"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-51",
+      "Artículo 51. Directrices para las licencias de edificac"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-87",
+      "Artículo 87. Informe de las comisiones territoriales de"
     ]
   ],
   "geologico": [
@@ -46675,6 +47329,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-152",
       "Artículo 152. Creación del Instituto Cartográfico y Geo"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-48",
+      "Artículo 48. Procedimiento para la aprobación de proyec"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "generaran": [
@@ -48129,6 +48795,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-206",
+      "Artículo 206. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-20",
+      "Artículo 20. Información pública."
     ]
   ],
   "germenes": [
@@ -48681,6 +49365,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-31",
+      "Artículo 31. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias y funciones de los municipios"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de funcionamiento de "
     ]
   ],
   "generalist": [
@@ -49855,6 +50563,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
     ]
   ],
   "gerontologica": [
@@ -50817,6 +51531,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-279",
       "Artículo 279. Materiales forestales de reproducción."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Técnica para la Protección de los "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
     ]
   ],
   "geoespaciales": [
@@ -51391,6 +52117,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title2",
+      "art-8",
+      "Artículo 8. Inventario de emisiones a la atmósfera y de"
     ]
   ],
   "genuina": [
@@ -52435,6 +53173,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-101-bis",
       "Artículo 101 bis. Adjudicación de viviendas con protecc"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-10",
+      "Artículo 10. Encargo de gestión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen de utilización del sistema portuar"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Creación del Registro de ficheros esta"
     ]
   ],
   "gelida": [
@@ -54553,6 +55309,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-24",
+      "Artículo 24. La Cartera de servicios sociales."
     ]
   ],
   "gemelas": [
@@ -54599,6 +55361,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "geografos": [
@@ -55229,6 +55997,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-222-2",
       "Artículo 222-2. Poder en previsión de pérdida sobreveni"
+    ]
+  ],
+  "gec": [
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
+    ]
+  ],
+  "gect": [
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
     ]
   ]
 };

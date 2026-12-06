@@ -2039,6 +2039,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-68",
       "Artículo 68. Adición de un capítulo IV al título XIII d"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción de las licencias de taxi."
     ]
   ],
   "xiphias": [

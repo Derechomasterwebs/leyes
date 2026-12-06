@@ -1179,6 +1179,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-99",
       "Artículo 99. Servicios sociales comunitarios básicos y "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-15",
+      "Artículo 15. Determinación del número de autorizaciones"
     ]
   ],
   "fletes": [
@@ -1699,6 +1711,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-2",
       "Artículo 2. Embarcaciones de recreo o deportivas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-98",
+      "Artículo 98. Servicio de practicaje."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-101",
+      "Artículo 101. Servicio de recepción de desechos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-209",
+      "Artículo 209. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "flote": [
@@ -2977,6 +3019,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "flexibilidad": [
@@ -3837,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-23",
       "Artículo 23. Medidas de conciliación de la vida familia"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios del Sistema."
     ]
   ],
   "flexible": [
@@ -4493,6 +4547,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-62",
       "Artículo 62. Formación profesional."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "flora": [
@@ -5685,6 +5745,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-341-4",
       "Artículo 341-4. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-103-bis",
+      "Artículo 103 bis. Procedimiento abreviado"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Principio de confianza y derecho de la"
     ]
   ],
   "fluvial": [
@@ -6239,6 +6311,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-204",
+      "Artículo 204. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "flujo": [
@@ -7503,6 +7593,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-16",
+      "Artículo 16. Agua."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title8",
+      "art-224",
+      "Artículo 224. Comunicación."
     ]
   ],
   "fletamento": [
@@ -9049,6 +9157,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-94",
       "Artículo 94. Promoción del ejercicio de derechos de con"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title3",
+      "art-11",
+      "Artículo 11. Especialidades en la tramitación de subven"
     ]
   ],
   "flexibles": [
@@ -9351,6 +9465,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-93",
       "Artículo 93. Organización de espacios y horarios y crea"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Derecho de las personas a no ser perju"
     ]
   ],
   "fluye": [
@@ -10707,6 +10827,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-123-10",
       "Artículo 123-10. Créditos o préstamos hipotecarios sobr"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fluctuacion": [
@@ -11007,6 +11133,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-252-8",
       "Artículo 252-8. Servicios de las empresas concesionaria"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "flamenco": [
@@ -12507,6 +12639,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-94",
+      "Artículo 94. Adopción de las medidas."
     ]
   ],
   "flama": [
@@ -13223,6 +13361,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-decies",
+      "Artículo 16 decies. Cuota íntegra."
     ]
   ],
   "fld": [

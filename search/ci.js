@@ -16641,6 +16641,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-57",
+      "Artículo 57. Requisitos técnicos del medio electrónico "
     ]
   ],
   "ciclos": [
@@ -18205,6 +18211,84 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de información."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho de participación."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho y deber de colaboración."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujeción a instrucciones."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-54",
+      "Artículo 54. Colaboración voluntaria."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones leves."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones del Instituto son las siguien"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-15",
+      "Artículo 15. Cooperación institucional y sociedad civil"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-24",
+      "Artículo 24. Regulación sobre comunidades energéticas."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
     ]
   ],
   "ciclo": [
@@ -22577,6 +22661,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-170-bis",
       "Artículo 170 bis. Bonificaciones potestativas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-230",
+      "Artículo 230. Abandono de buques, embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-11",
+      "Artículo 531-11. Objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547",
+      "Artículo 547-1. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-4",
+      "Artículo 547-4. Adquisición y duración."
     ]
   ],
   "citara": [
@@ -24039,6 +24147,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-3",
+      "Artículo 423-3. Institución de heredero en cosa cierta."
     ]
   ],
   "circunscrita": [
@@ -25017,6 +25131,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-331-6",
       "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-53",
+      "Artículo 53. Del personal controlador."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-21",
+      "Artículo 553-21. Convocatorias."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "ciencia": [
@@ -30347,6 +30479,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-54",
       "Artículo 54. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-48",
+      "Artículo 48. Los canales de participación."
     ]
   ],
   "civica": [
@@ -30511,6 +30649,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Espacios de participación política, cívica "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de elaboración y de aprobaci"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-48",
+      "Artículo 48. Los canales de participación."
     ]
   ],
   "cinegeticos": [
@@ -31505,6 +31661,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
     ]
   ],
   "circular": [
@@ -33637,6 +33805,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "citacion": [
@@ -34637,6 +34811,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
     ]
   ],
   "citan": [
@@ -36835,6 +37015,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-17",
       "Artículo 17. Adición de un apartado 12 al artículo 71 d"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-10",
+      "Artículo 10. Conocimiento de los olivos monumentales y "
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "cigarrillos": [
@@ -39917,6 +40109,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-235-29",
       "Artículo 235-29. Impugnación de la maternidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-3",
+      "Artículo 423-3. Institución de heredero en cosa cierta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-5",
+      "Artículo 423-5. Institución en usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
     ]
   ],
   "circos": [
@@ -42485,6 +42701,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title9",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "cincos": [
@@ -42975,6 +43197,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "cifrada": [
@@ -46223,6 +46451,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-7",
+      "Artículo 546-7. Distancias de piscinas, excavaciones y "
     ]
   ],
   "cisterna": [
@@ -47469,6 +47709,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-322-3",
       "Artículo 322-3. Deberes de las personas inspeccionadas."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-21",
+      "Artículo 21. Derecho a la no-discriminación y a una ate"
     ]
   ],
   "cite": [
@@ -47703,6 +47949,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-322-3",
       "Artículo 322-3. Deberes de las personas inspeccionadas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-102",
+      "Artículo 102. Especificidades de los planes urbanístico"
     ]
   ],
   "citando": [
@@ -47873,6 +48125,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-120",
       "Artículo 120. Anulabilidad de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-7",
+      "Artículo 561-7. Inventario, caución, determinación de l"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Canales de difusión."
     ]
   ],
   "circula": [
@@ -50239,6 +50503,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-27",
+      "Artículo 427-27. Legados de dinero y demás activos fina"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "cierres": [
@@ -50481,6 +50757,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-37",
       "Artículo 37. Utilización de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-25",
+      "Artículo 25. Intervención administrativa de protección "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-60",
+      "Artículo 60. Atribuciones."
     ]
   ],
   "ciemat": [
@@ -50775,6 +51075,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-40",
       "Artículo 40. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
     ]
   ],
   "cil": [
@@ -51359,6 +51665,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "ciclistas": [
@@ -51987,6 +52299,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de Influencia Forestal."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido."
     ]
   ],
   "cinematograficos": [
@@ -52787,6 +53111,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-33",
       "Artículo 33. Composición."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ciprian": [
@@ -53315,6 +53645,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "cibrao": [
@@ -53463,6 +53799,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cistierna": [
@@ -53779,6 +54121,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-114",
+      "Artículo 114. Iniciación de un expediente expropiatorio"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ciclismo": [
@@ -56259,6 +56613,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de las personas gestoras de r"
     ]
   ],
   "cinematografo": [
@@ -56319,6 +56679,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y sanciones de las entidades "
     ]
   ],
   "circunde": [

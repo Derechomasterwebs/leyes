@@ -12339,6 +12339,78 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-19",
       "Artículo 19. Establecimiento de instalaciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-31",
+      "Artículo 31. Garantía de las actuaciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-127",
+      "Artículo 127. Atribuciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejecutividad y obligatoriedad del planeam"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-116",
+      "Artículo 116. Concepto de ejecución urbanística. Partic"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-205",
+      "Artículo 205. Órdenes de suspensión de obras y requerim"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-218",
+      "Artículo 218. Operaciones que tengan por objeto la cons"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-208",
+      "Artículo 208. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-28",
+      "Artículo 28. Actos de inspección."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2006-12066",
+      "title4",
+      "art-11",
+      "Artículo 11. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-17",
+      "Artículo 531-17. Donación remuneratoria."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "efectuara": [
@@ -17939,6 +18011,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "efectue": [
@@ -19047,6 +19125,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "efectuadas": [
@@ -23283,6 +23367,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-231-12",
       "Artículo 231-12. Presunción de donación."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-24",
+      "Artículo 24. Instrucción."
     ]
   ],
   "eficazmente": [
@@ -23867,6 +23957,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-36",
       "Artículo 36. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
     ]
   ],
   "eficientes": [
@@ -24595,6 +24697,48 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones del Instituto son las siguien"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-53",
+      "Artículo 53. Recogida selectiva de residuos municipales"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-38",
+      "Artículo 38. Coordinación entre administraciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-51",
+      "Artículo 51. Fondo Climático."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "efectuando": [
@@ -25101,6 +25245,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-332-6",
       "Artículo 332-6. Falta de miembros del patronato."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "efectuarlas": [
@@ -25809,6 +25959,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-227-2",
       "Artículo 227-2. Patrimonio protegido."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-174",
+      "Artículo 174. Ejercicio de los derechos de tanteo y de "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-238",
+      "Artículo 238. Infracciones administrativas."
     ]
   ],
   "efluente": [
@@ -26203,6 +26365,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "efectuarle": [
@@ -26969,6 +27137,22 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ]
+  ],
+  "efimeros": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ]
+  ],
+  "efectuaba": [
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-56",
+      "Artículo 56."
     ]
   ]
 };

@@ -1503,6 +1503,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación del accionariado de la Compañía "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-133",
+      "Artículo 133. Sujeto pasivo."
     ]
   ],
   "lograr": [
@@ -2749,6 +2761,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-23",
       "Artículo 23. Cooperación y asistencia."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-11",
+      "Artículo 11. Zona de servicio portuaria."
     ]
   ],
   "localizada": [
@@ -4887,6 +4917,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Cobertura de la responsabilidad civil por d"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-17",
+      "Artículo 17. Órganos competentes."
     ]
   ],
   "lomo": [
@@ -5985,6 +6027,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lomos": [
@@ -7835,6 +7883,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-11",
       "Artículo 11. Subdirección General de Tecnologías de la "
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Servicios proactivos y personalizados."
     ]
   ],
   "logicos": [
@@ -7999,6 +8053,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Locales y medios materiales."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-19",
+      "Artículo 19. Potestad de inspección."
     ]
   ],
   "logico": [
@@ -10577,6 +10643,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Regiones policiales."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido de los planes."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title5",
+      "art-67",
+      "Artículo 67. Asistencia y auxilio."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-166",
+      "Artículo 166. Sujeto pasivo."
     ]
   ],
   "localizarse": [
@@ -10875,6 +10965,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-16",
       "Artículo 16. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-127",
+      "Artículo 127. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-181",
+      "Artículo 181. Elementos de cuantificación de la tasa."
     ]
   ],
   "localizados": [
@@ -11177,6 +11285,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-51",
       "Artículo 51. Domicilio durante las salidas y permisos."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-2",
+      "Artículo 2. Incendios forestales."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-32",
+      "Artículo 32. Constitución de listas de empleo ordinaria"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "localizadas": [
@@ -11941,6 +12067,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-171",
+      "Artículo 171. Derecho de superficie."
     ]
   ],
   "logren": [
@@ -12009,6 +12147,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
     ]
   ],
   "loterias": [
@@ -15845,6 +15989,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-21",
+      "Artículo 21. Procedimiento de tramitación del régimen d"
     ]
   ],
   "losas": [
@@ -16863,6 +17013,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la política de desarrollo ru"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-50",
+      "Artículo 50. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57",
+      "Artículo 57. Planes de ordenación urbanística municipal"
     ]
   ],
   "logo": [
@@ -17445,6 +17607,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-178",
+      "Artículo 178. Sujeto pasivo."
     ]
   ],
   "logrono": [
@@ -20175,6 +20355,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-684-2",
       "Artículo 684-2. Obligación de suministro de datos por p"
+    ]
+  ],
+  "logisticamente": [
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones específicas."
     ]
   ]
 };

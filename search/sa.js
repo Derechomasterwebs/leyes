@@ -13085,6 +13085,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-333",
       "Artículo 333. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-34",
+      "Artículo 426-34. Extinción de la cuarta trebeliánica o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-39",
+      "Artículo 427-39. Reducción o supresión de legados exces"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-44",
+      "Artículo 427-44. Extinción de la cuarta falcidia o cuot"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
     ]
   ],
   "salido": [
@@ -13453,6 +13477,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-35",
       "Artículo 35. Efectos de la revocación respecto a los bi"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias."
     ]
   ],
   "salvaguardar": [
@@ -36335,6 +36365,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-12",
       "Artículo 12. Respeto y apoyo a las responsabilidades pa"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-53",
+      "Artículo 53. Prórroga del plazo de la concesión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-128",
+      "Artículo 128. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-13",
+      "Artículo 565-13. La redención del censo."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "sancionarse": [
@@ -36625,6 +36679,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-44",
       "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-99",
+      "Artículo 99. Sanciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-48",
+      "Artículo 48. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -40973,6 +41045,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-132-4",
       "Artículo 132-4. Créditos o préstamos hipotecarios"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de funcionamiento de "
     ]
   ],
   "salvaguardando": [
@@ -41301,6 +41379,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-30-bis",
       "Artículo 30 bis. Tasa por el uso de las carreteras por "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-24",
+      "Artículo 561-24. Régimen de la contraprestación."
     ]
   ],
   "sana": [
@@ -43577,6 +43661,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-44",
       "Artículo 44. Fondo de garantía de pensiones alimenticia"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-12",
+      "Artículo 561-12. Gastos del usufructo."
     ]
   ],
   "satisfactoriamente": [
@@ -44385,6 +44475,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-109",
       "Artículo 109. Adición de un capítulo XXV al título XXV "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-30",
+      "Artículo 568-30. Indivisibilidad."
     ]
   ],
   "satisfagan": [
@@ -46153,6 +46249,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
     ]
   ],
   "salgan": [
@@ -46581,6 +46683,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-98",
+      "Artículo 98. Servicio de practicaje."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "sake": [
@@ -48145,6 +48259,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-274",
       "Artículo 274. Zonas de actuación urgente."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "sano": [
@@ -48743,6 +48863,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo General."
     ]
   ],
   "salvoconductos": [
@@ -50973,6 +51105,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-29",
       "Artículo 29. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-79",
+      "Artículo 79. Medios para prevenir y regular las emision"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-87",
+      "Artículo 87. Concurrencia de sanciones."
     ]
   ],
   "saliente": [
@@ -51353,6 +51497,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-67",
       "Artículo 67. Causas de convocatoria de elecciones y com"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
     ]
   ],
   "salientes": [
@@ -51529,6 +51679,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-22",
       "Artículo 22. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "salvaguardia": [
@@ -52353,6 +52509,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-240",
+      "Artículo 240. Principios generales."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-18",
+      "Artículo 18. Confidencialidad de las investigaciones y "
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "salubridad": [
@@ -52763,6 +52937,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-51",
       "Artículo 51. Conservación de inmuebles."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-51",
+      "Artículo 51. Directrices para las licencias de edificac"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-108",
+      "Artículo 108. Edificios y usos fuera de ordenación o co"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-229",
+      "Artículo 229. Órdenes individuales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-11",
+      "Artículo 546-11. Edificaciones en mal estado y árboles "
     ]
   ],
   "salvaguardarse": [
@@ -53067,6 +53283,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-57",
+      "Artículo 57. Concepto de infracción."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones sancionables."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-244",
+      "Artículo 244. Multas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-245",
+      "Artículo 245. Multas."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones."
     ]
   ],
   "salvado": [
@@ -53291,6 +53537,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-59",
+      "Artículo 59. Supuestos de exención de responsabilidad."
     ]
   ],
   "saneen": [
@@ -54885,6 +55143,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-44",
       "Artículo 44. Derecho a la prevención, la protección y l"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "sancionen": [
@@ -55019,6 +55289,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-318",
       "Artículo 318. Criterios de graduación y compatibilidad "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
     ]
   ],
   "sad": [
@@ -55685,6 +55961,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-67",
       "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "santander": [
@@ -56519,6 +56801,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-329",
       "Artículo 329. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -56745,6 +57033,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación del artículo 77.4 del texto r"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "sabe": [
@@ -56873,6 +57185,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-10",
+      "Artículo 421-10. Testigos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-13",
+      "Artículo 421-13. Redacción y autorización del testament"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-15",
+      "Artículo 421-15. Autorización del testamento cerrado."
     ]
   ],
   "satisfacerlos": [
@@ -57103,6 +57439,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-7",
+      "Artículo 521-7. Posesión de buena y mala fe."
     ]
   ],
   "sacarla": [
@@ -57837,6 +58185,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-45",
       "Artículo 45. Sanciones."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-75",
+      "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-100",
+      "Artículo 100. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-219",
+      "Artículo 219. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y sanciones de las entidades "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-59",
+      "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title5",
+      "art-18",
+      "Artículo 18. Sanciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title10",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "sanos": [
@@ -58381,6 +58783,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-56",
+      "Artículo 56. Planes directores urbanísticos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-59",
+      "Artículo 59. Documentación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-8",
+      "Artículo 544-8. Cierre de fincas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-2",
+      "Artículo 561-2. Concepto."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "sanitariamente": [
@@ -58473,6 +58911,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a programas y actuaciones especiale"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-25",
+      "Artículo 25. Intervención administrativa de protección "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-60",
+      "Artículo 60. Atribuciones."
     ]
   ],
   "satisfacen": [
@@ -58907,6 +59369,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-314-7",
       "Artículo 314-7. Cesión global del activo y el pasivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-31",
+      "Artículo 553-30. Vinculación de los acuerdos."
     ]
   ],
   "salvadas": [
@@ -59551,6 +60019,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-61",
       "Artículo 61. Modificación de la Ley 17/1999, de 18 de m"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "sat": [
@@ -60603,6 +61101,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones técnicas de los aeropuertos."
     ]
   ],
   "santiago": [
@@ -61703,6 +62207,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-223-8",
       "Artículo 223-8. Falta de complemento de capacidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-4",
+      "Artículo 441-4. Cómputo del parentesco."
     ]
   ],
   "sahara": [
@@ -62051,6 +62561,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-13",
       "Artículo 13. Regulación del Centro de Alto Rendimiento "
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-12",
+      "Artículo 12. Domicilio y ámbito territorial de actuació"
     ]
   ],
   "sahagun": [
@@ -62413,6 +62929,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencias de los Ayuntamientos."
     ]
   ],
   "saturados": [
@@ -64095,6 +64617,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-13",
+      "Artículo 531-13. Garantía de conformidad."
     ]
   ],
   "sante": [
@@ -64537,6 +65065,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Exclusiones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-17",
+      "Artículo 421-17. Requisitos de validez."
     ]
   ],
   "sacrifican": [
@@ -66291,6 +66825,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-34",
       "Artículo 34. Saludos entre buques de la Armada y plazas"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "sarraceno": [
@@ -67075,6 +67615,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido de los proyectos."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
     ]
   ],
   "sah": [
@@ -67279,6 +67825,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-27",
+      "Artículo 561-27. Conjuntos de árboles que no son bosque"
     ]
   ],
   "salus": [
@@ -67957,6 +68509,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-66",
       "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422",
+      "Artículo 422-1. Nulidad del testamento."
     ]
   ],
   "salobral": [
@@ -68029,6 +68587,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ]
+  ],
+  "sabiendolo": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ]
+  ],
+  "sarmiento": [
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

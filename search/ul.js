@@ -5877,6 +5877,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-58",
       "Artículo 58. La publicidad y su carácter vinculante."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-27",
+      "Artículo 427-27. Legados de dinero y demás activos fina"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-141",
+      "Artículo 141. Posibilidad de concesión de la gestión ur"
     ]
   ],
   "ultimacion": [
@@ -8063,6 +8075,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-4",
       "Artículo 4. Marcas de nacionalidad y matrícula."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ulla": [

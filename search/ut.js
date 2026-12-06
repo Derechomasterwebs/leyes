@@ -5617,6 +5617,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "utiles": [
@@ -12435,6 +12441,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Supresión del Instituto para la Promoción y"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
     ]
   ],
   "utilizadas": [
@@ -15509,6 +15521,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-15",
       "Artículo 15. Clasificación de los transportes públicos "
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-11",
+      "Artículo 11. Zona de servicio portuaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "utensilios": [
@@ -15763,6 +15793,48 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-232-32",
       "Artículo 232-32. Bienes privativos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-21",
+      "Artículo 427-21. Extensión del legado."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento y efectos de la extinción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "utilizo": [
@@ -16157,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Canales de difusión."
     ]
   ],
   "utiliza": [
@@ -17273,6 +17351,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title6",
+      "art-39-bis",
+      "Artículo 39 bis."
     ]
   ],
   "utilidades": [
@@ -17455,6 +17539,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-11",
       "Artículo 11. Objetivos en el ámbito de la producción fo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-2",
+      "Artículo 561-2. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-3",
+      "Artículo 561-3. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-6",
+      "Artículo 561-6. Frutos y mejoras."
     ]
   ],
   "utilizable": [

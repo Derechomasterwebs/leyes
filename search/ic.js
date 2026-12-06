@@ -2646,5 +2646,13 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-162",
       "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
     ]
+  ],
+  "icaen": [
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ]
   ]
 };

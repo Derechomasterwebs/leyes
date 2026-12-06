@@ -3543,6 +3543,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-32",
+      "Artículo 32. Atención sanitaria de urgencia."
     ]
   ],
   "evaluar": [
@@ -10519,6 +10525,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1988, de 29 de ju"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-27",
+      "Artículo 27. Activación de los planes de protección civ"
     ]
   ],
   "evento": [
@@ -11277,6 +11289,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-211-2",
       "Artículo 211-2. Conmoriencia y muerte consecutiva deriv"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evaluado": [
@@ -13295,6 +13319,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title7",
+      "art-81",
+      "Artículo 81. Principios generales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "evidencia": [
@@ -14071,6 +14107,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-89",
       "Artículo 89. Servicios digitales y telemáticos a dispos"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión."
     ]
   ],
   "evaluaran": [
@@ -16291,6 +16333,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de funcionamiento de "
     ]
   ],
   "evaluada": [
@@ -16731,6 +16779,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-262-6",
       "Artículo 262-6. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title3",
+      "art-15",
+      "Artículo 15. Patrimonio."
     ]
   ],
   "evita": [
@@ -17103,6 +17157,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-137",
       "Artículo 137. Modificación de la ley de finanzas públic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas para la adaptación de las infraest"
     ]
   ],
   "evaluarse": [
@@ -17345,6 +17411,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Aprobación y efectos."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho a servicios públicos de calidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-82",
+      "Artículo 82. Prevención y control de la contaminación a"
     ]
   ],
   "evacuar": [
@@ -17791,6 +17869,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-106",
       "Artículo 106. Procedimiento de desamparo."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de emergencia para la población."
     ]
   ],
   "evaluadas": [
@@ -18207,6 +18291,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. El interés superior del niño o el adolescen"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-24",
+      "Artículo 24. Instrucción."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "evaluables": [
@@ -18467,6 +18563,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-331",
       "Artículo 331-1. Conceptos y principios."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
     ]
   ],
   "evacuados": [
@@ -19385,6 +19487,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-9",
+      "Artículo 427-9. Objeto del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-2",
+      "Artículo 429-2. Pluralidad de albaceas."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title7",
+      "art-218",
+      "Artículo 218. Servicios de transporte de personas."
     ]
   ],
   "evaporada": [
@@ -20357,6 +20483,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de seguridad extraordinarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-14",
+      "Artículo 464-14. Rectificación de la partición."
     ]
   ],
   "evacuaran": [
@@ -21257,6 +21389,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de desarrollo urbanístico sostenib"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-9",
+      "Artículo 9. Valores límite de emisión y prescripciones "
     ]
   ],
   "evitarse": [
@@ -21529,6 +21685,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-59",
       "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-9",
+      "Artículo 9. Protección y promoción del paisaje de olivo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-14",
+      "Artículo 546-14. Inmisiones legítimas."
     ]
   ],
   "evaluarle": [
@@ -23053,6 +23221,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-29",
       "Artículo 29. Colaboración entre instituciones públicas."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-18",
+      "Artículo 18. Tramitación unificada."
     ]
   ],
   "evolucionar": [
@@ -23201,6 +23375,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-10",
       "Artículo 10. Suspensión de intervenciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "evasivas": [
@@ -23229,6 +23409,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-309",
       "Artículo 309. Interrogatorio de persona jurídica o de e"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones de los sujetos privados."
     ]
   ],
   "evitacion": [
@@ -23753,6 +23939,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-13",
       "Artículo 13. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto."
     ]
   ],
   "evacuen": [
@@ -24593,6 +24785,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-51",
       "Artículo 51. Competencias de los jefes de los departame"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-7",
+      "Artículo 561-7. Inventario, caución, determinación de l"
     ]
   ],
   "evacuarlo": [
@@ -24681,6 +24879,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-19",
       "Artículo 19. Libertad religiosa."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "evitan": [
@@ -25009,6 +25219,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Cancillería de la Orden."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title2",
+      "art-3",
+      "Artículo 3. Uso del coque de petróleo y carbón para uso"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "evacue": [
@@ -25089,6 +25311,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-163",
       "Artículo 163. Actos no sujetos a título habilitantes de"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-25",
+      "Artículo 25. Período de prueba."
     ]
   ],
   "evitados": [
@@ -25501,6 +25729,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-170",
       "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-50",
+      "Artículo 50. Reconstrucción o rehabilitación de determi"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-25",
+      "Artículo 25. Turismo."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-59",
+      "Artículo 59. Intervención administrativa en las modific"
     ]
   ],
   "evaluadoras": [
@@ -26165,6 +26411,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-55",
       "Artículo 55. Modificación de la Ley 16/2001, de 21 de n"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-27",
+      "Artículo 431-27. Pacto reversional."
     ]
   ],
   "evacuarse": [
@@ -26369,6 +26621,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-63",
       "Artículo 63. Seguimiento de las declaraciones ambiental"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-35",
+      "Artículo 35. Instrumentos de gestión."
     ]
   ],
   "evacuada": [
@@ -26505,6 +26763,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-83",
       "Artículo 83. Apoyo a la implantación de Planes de igual"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "evidenciase": [
@@ -26999,6 +27263,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-64",
+      "Artículo 64. Memorias."
     ]
   ],
   "evisceracion": [
@@ -27395,6 +27665,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-37",
       "Artículo 37. Cancelación, devolución y ejecución de gar"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-64",
+      "Artículo 64. Memorias."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización y funciones de los servicios "
     ]
   ],
   "evidenciales": [
@@ -28309,6 +28591,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis. Áreas prioritarias de reactivación ind"
     ]
   ],
   "evaluandose": [
@@ -28637,6 +28925,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Presupuestos de carbono."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title2",
+      "art-7",
+      "Artículo 7. Presupuestos de carbono."
     ]
   ]
 };

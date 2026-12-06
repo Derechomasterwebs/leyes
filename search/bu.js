@@ -3657,6 +3657,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-14",
       "Artículo 14. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de los servicios sociales básico"
     ]
   ],
   "buenas": [
@@ -7667,6 +7673,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-37",
       "Artículo 37. Establecimiento de un derecho de superfici"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "buscador": [
@@ -8849,6 +8861,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-12",
       "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "butlleti": [
@@ -8917,6 +8935,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-13",
       "Artículo 13. Modificación y cancelación de la inscripci"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicidad de los informes."
     ]
   ],
   "busquedas": [
@@ -9561,6 +9585,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-40",
       "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "buscando": [
@@ -9761,6 +9791,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-103",
       "Artículo 103. Intervención de los servicios sociales."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
     ]
   ],
   "buscaran": [
@@ -9917,6 +9953,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "buger": [
@@ -10975,6 +11017,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-29",
       "Artículo 29. Notificaciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-57",
+      "Artículo 57. Requisitos técnicos del medio electrónico "
     ]
   ],
   "buscadores": [
@@ -11309,6 +11363,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-238",
       "Artículo 238. Expedientes de doble demanialidad en los "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-44",
+      "Artículo 44. Cobertura de necesidades."
     ]
   ],
   "buhardilla": [
@@ -11389,6 +11449,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "bufete": [
@@ -11553,6 +11619,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-10",
+      "Artículo 569-10. Retención de bienes muebles de poco va"
     ]
   ],
   "bucal": [
@@ -11983,6 +12055,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejercicio como titular de un despacho."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bufalas": [
@@ -12299,6 +12377,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-331-6",
       "Artículo 331-6. Otras infracciones."
+    ]
+  ],
+  "built": [
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificaciones de parques eólicos y planta"
     ]
   ]
 };

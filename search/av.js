@@ -261,6 +261,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-102",
+      "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-209",
+      "Artículo 209. Cuota tributaria."
     ]
   ],
   "avales": [
@@ -4131,6 +4161,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-74",
       "Artículo 74. De la avocación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad y ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-9",
+      "Artículo 9. Avocación."
     ]
   ],
   "avocado": [
@@ -4145,6 +4187,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-74",
       "Artículo 74. De la avocación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-9",
+      "Artículo 9. Avocación."
     ]
   ],
   "avocar": [
@@ -4279,6 +4327,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-74",
       "Artículo 74. De la avocación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-9",
+      "Artículo 9. Avocación."
     ]
   ],
   "avalada": [
@@ -5689,6 +5743,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-211-7",
       "Artículo 211-7. Pago por avanzado."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-6",
+      "Artículo 6. Plantaciones de viñas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-8",
+      "Artículo 565-8. La pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-32",
+      "Artículo 565-32. Pago de la pensión."
     ]
   ],
   "avalista": [
@@ -7585,6 +7663,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
     ]
   ],
   "aviones": [
@@ -8129,6 +8213,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-9",
       "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aviacion": [
@@ -9495,6 +9585,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación del capítulo II del título IX"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-191",
+      "Artículo 191. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-8",
+      "Artículo 552-8. Participación en los gastos."
     ]
   ],
   "avanzar": [
@@ -9833,6 +9953,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-25",
       "Artículo 25. Planes territoriales de conciliación horar"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
     ]
   ],
   "averiguacion": [
@@ -11657,6 +11795,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-175",
       "Artículo 175. Modificación de la Ley 31/2010 (área metr"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de elaboración, tramitación y"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-75",
+      "Artículo 75. Consulta previa al desarrollo del suelo ur"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-86-bis",
+      "Artículo 86 bis. Procedimiento de evaluación ambiental "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-93",
+      "Artículo 93. Desarrollo de los sectores urbanísticos en"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-136",
+      "Artículo 136. Formalización y publicidad de la iniciati"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title9",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "avanzados": [
@@ -12135,6 +12309,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-45",
       "Artículo 45. Obligación de aviso."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-76",
+      "Artículo 76. Facultades del personal inspector."
     ]
   ],
   "avenencia": [
@@ -12275,6 +12455,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-177",
       "Artículo 177. Devengo."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-10",
+      "Artículo 10. Sesiones."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-11",
+      "Artículo 11. Sesión de avenencia."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-12",
+      "Artículo 12. Acuerdo de justiprecio."
     ]
   ],
   "avenamiento": [
@@ -13867,6 +14071,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-44",
       "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de comunicación."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-15",
+      "Artículo 15. Clases de planes y homologación."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-27",
+      "Artículo 27. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-13",
+      "Artículo 13. Área privada."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "avisado": [
@@ -14801,6 +15041,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-20",
+      "Artículo 20. Vehículos."
     ]
   ],
   "avanzaran": [
@@ -16263,6 +16509,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines de la Agencia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-35",
+      "Artículo 569-35. Hipoteca sobre los derechos de adquisi"
     ]
   ],
   "avituallarse": [
@@ -18051,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-7",
+      "Artículo 7. Criterios generales para la implantación de"
     ]
   ],
   "aviar": [
@@ -18507,6 +18765,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-33",
       "Artículo 33. Declaración de inhabitabilidad."
+    ]
+  ],
+  "avienen": [
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la reparación."
     ]
   ]
 };

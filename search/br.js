@@ -5659,6 +5659,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-8",
       "Artículo 8. Crecimiento de las retribuciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-36",
+      "Artículo 36. Inclusión de sistemas urbanísticos en sect"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58",
+      "Artículo 58. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-7",
+      "Artículo 7. Tramas urbanas consolidadas (TUC)."
     ]
   ],
   "brinda": [
@@ -5771,6 +5789,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-21",
+      "Artículo 121-21. Prescripción trienal."
     ]
   ],
   "brillo": [
@@ -6295,6 +6319,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-142",
       "Artículo 142. Importe de los trienios del personal esta"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title3",
+      "art-9",
+      "Artículo 9. Compatibilidad con actividades publicas."
     ]
   ],
   "brazoladas": [
@@ -6513,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-122",
       "Artículo 122-1. Obligación general."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
     ]
   ],
   "brea": [

@@ -487,6 +487,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-28",
+      "Artículo 561-28. Árboles o arbustos que se renuevan o r"
     ]
   ],
   "rias": [
@@ -3145,6 +3151,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-14",
       "Artículo 14. Disposiciones comunes a la modificación te"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-22",
+      "Artículo 22. Concurrencia de procesos selectivos de tur"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "rinones": [
@@ -4447,6 +4471,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-184",
       "Artículo 184. Principios."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-45",
+      "Artículo 45. Retirada o pérdida de la condición de técn"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones."
     ]
   ],
   "ritmo": [
@@ -4797,6 +4833,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios que orientan la organización ped"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-40",
+      "Artículo 40. Pago de la subvención."
     ]
   ],
   "rigen": [
@@ -7305,6 +7347,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-35",
       "Artículo 35. El Consejo de la Juventud de Navarra."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title6",
+      "art-75",
+      "Artículo 75. Régimen de actuación de las entidades de i"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title6",
+      "art-27",
+      "Artículo 27. Control de las actuaciones por parte de la"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-6",
+      "Artículo 6. Fomento de la participación del personal al"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-32",
+      "Artículo 32. Constitución de listas de empleo ordinaria"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-41",
+      "Art. 41. Competencias de la Administración de la Genera"
     ]
   ],
   "riego": [
@@ -8751,6 +8823,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Ley aplicable."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-4",
+      "Artículo 422-4. Consecuencias de la nulidad y la caduci"
     ]
   ],
   "rite": [
@@ -9403,6 +9481,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "rigiendo": [
@@ -9701,6 +9785,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-76",
       "Artículo 76. Objetividad y calidad de la información y "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title5",
+      "art-110",
+      "Artículo 110. Principios generales."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión."
     ]
   ],
   "riqueza": [
@@ -10219,6 +10315,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-143",
       "Artículo 143. Gestión del impuesto"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "riadas": [
@@ -10471,6 +10573,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Compromisos."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido de la autorización ambiental."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "riberas": [
@@ -10587,6 +10701,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "rio": [
@@ -11539,6 +11659,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "rigurosos": [
@@ -11743,6 +11869,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Consumo y venta de bebidas alcohólicas y de"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-37",
+      "Artículo 37. Aprovechamiento urbanístico."
     ]
   ],
   "rigido": [
@@ -12319,6 +12451,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-19",
       "Artículo 19. Conocimiento riguroso y divulgación de la "
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-6",
+      "Artículo 556-6. Facultades del propietario material."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "ritmos": [
@@ -13071,6 +13221,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-25",
       "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-41",
+      "Artículo 41. Informe anual sobre la Cuenta general de l"
     ]
   ],
   "rigurosamente": [
@@ -14891,6 +15047,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "riaza": [
@@ -15201,6 +15363,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-8",
+      "Artículo 546-8. Márgenes entre fincas en cotas diferent"
     ]
   ],
   "rigio": [
@@ -15689,6 +15857,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-16",
+      "Artículo 565-16. Las excepciones al devengo del laudemi"
     ]
   ],
   "riudoms": [
@@ -15817,6 +15991,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la disposición adicional s"
+    ]
+  ],
+  "rizaciones": [
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ]
 };

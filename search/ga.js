@@ -6345,6 +6345,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Hidrocarburos gaseosos. Régimen económico."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-77",
+      "Artículo 77. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "garantizan": [
@@ -7091,6 +7121,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de servicios sociales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad y participación en los procesos "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido de la autorización ambiental."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Canales de difusión."
     ]
   ],
   "garantizara": [
@@ -20701,6 +20773,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ganaderia": [
@@ -25983,6 +26061,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-252-10",
       "Artículo 252-10. Garantía de los viajes combinados."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title3",
+      "art-14",
+      "Artículo 14. Contrato-programa con el Servicio Catalán "
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones a desarrollar y limitaciones."
     ]
   ],
   "garantes": [
@@ -26171,6 +26267,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-65",
       "Artículo 65. Documentación que es preciso entregar a lo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-24",
+      "Artículo 569-24. Constitución."
     ]
   ],
   "gaciones": [
@@ -27539,6 +27641,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-77",
       "Artículo 77. Definición de vivienda con protección ofic"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-53",
+      "Artículo 553-52. Comunidades y subcomunidades para gara"
     ]
   ],
   "galvanicos": [
@@ -28759,6 +28867,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-46",
       "Artículo 46. Concepto y régimen jurídico de las estacio"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-53",
+      "Artículo 553-52. Comunidades y subcomunidades para gara"
     ]
   ],
   "gaseosas": [
@@ -28779,6 +28893,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "galenicas": [
@@ -30913,6 +31033,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title9",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "gananciales": [
@@ -31845,6 +31977,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-125",
+      "Artículo 125. Derechos de los trabajadores y trabajador"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "gasolina": [
@@ -32177,6 +32321,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gasoleo": [
@@ -35173,6 +35329,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-207",
       "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "garantir": [
@@ -36781,6 +36943,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-24",
+      "Artículo 24. Impulso de proyectos empresariales estraté"
     ]
   ],
   "ganaderias": [
@@ -37497,6 +37665,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "galardonadas": [
@@ -38135,6 +38309,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-14",
+      "Artículo 569-14. Obligaciones garantizables con prenda."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-25",
+      "Artículo 569-25. Régimen."
     ]
   ],
   "gallopavo": [
@@ -38555,6 +38741,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-90",
       "Artículo 90."
+    ]
+  ],
+  "garantizadora": [
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ]
 };

@@ -12417,6 +12417,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-121",
       "Artículo 121. Instrucción de causa penal."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-51",
+      "Artículo 51. Las comisiones locales de protección civil"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-58",
+      "Artículo 58. Responsables."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-214",
+      "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-216",
+      "Artículo 216. Infracciones urbanísticas leves por legal"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "tiempos": [
@@ -13765,6 +13795,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-312-12",
       "Artículo 312-12. Principio pro persona consumidora."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-81",
+      "Artículo 81. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -15535,6 +15595,66 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title8",
+      "art-74",
+      "Artículo 74. Tipificación."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-108",
+      "Artículo 108. Pliego de cargos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-233",
+      "Artículo 233. Tipificación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-79",
+      "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-81",
+      "Artículo 81. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-82",
+      "Artículo 82. Tipificación de las infracciones con relac"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipificación de las infracciones."
     ]
   ],
   "tipicidad": [
@@ -15627,6 +15747,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-312-4",
       "Artículo 312-4. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title9",
+      "art-102",
+      "Artículo 102. Principios de la potestad sancionadora."
     ]
   ],
   "tipificar": [
@@ -15731,6 +15857,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-323-7",
       "Artículo 323-7. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-73",
+      "Artículo 73. Clasificación."
     ]
   ],
   "tir": [
@@ -16987,6 +17119,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-135",
       "Artículo 135."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "ticu": [
@@ -17621,6 +17759,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-26",
       "Artículo 26. Anteproyecto de construcción y explotación"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-29",
+      "Artículo 29. Proyectos de aeropuertos y aeródromos de t"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-30",
+      "Artículo 30. Autorización de construcción, modificación"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-157",
+      "Artículo 157. Áreas residenciales estratégicas."
     ]
   ],
   "tipologia": [
@@ -19297,6 +19453,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-202",
       "Artículo 202. Condiciones especiales de ejecución del c"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-96",
+      "Artículo 96. Infracciones leves."
     ]
   ],
   "titulizar": [
@@ -21575,6 +21737,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-538",
       "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-12",
+      "Artículo 461-12. Delación e interpelación al llamado."
     ]
   ],
   "tiradas": [
@@ -24613,6 +24781,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-175",
       "Artículo 175. Modificación de la Ley 31/2010 (área metr"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-67",
+      "Artículo 67. Planes especiales urbanísticos de desarrol"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "tipologicas": [
@@ -24809,6 +24995,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-12",
       "Artículo 12. Conductas contrarias a las normas de convi"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-91",
+      "Artículo 91. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-111",
+      "Artículo 111. Propuesta de sanción."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-218",
+      "Artículo 218. Operaciones que tengan por objeto la cons"
     ]
   ],
   "titularidades": [
@@ -25321,6 +25525,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-232-4",
       "Artículo 232-4. Titularidades dudosas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-532-3",
+      "Artículo 532-3. Consolidación."
     ]
   ],
   "tireostatico": [
@@ -25399,6 +25609,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-251-3",
       "Artículo 251-3. Obligaciones comunes para todo tipo de "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-191",
+      "Artículo 191. Acreditación y exigibilidad."
     ]
   ],
   "tickets": [
@@ -26783,6 +26999,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-57",
       "Artículo 57. Modificación del Decreto legislativo 1/200"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-117",
+      "Artículo 117. Apreciación de delito o falta."
     ]
   ],
   "tiva": [
@@ -27037,6 +27259,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-167-2",
       "Artículo 167 nonies. Infracciones de las entidades priv"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-73",
+      "Artículo 73. Clasificación."
     ]
   ],
   "tiflotecnico": [
@@ -27493,6 +27721,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-154",
       "Artículo 154. Modificación de la Ley 9/2007 (Centro de "
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-68",
+      "Artículo 68. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-90",
+      "Artículo 90. Infracciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-91",
+      "Artículo 91. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-94",
+      "Artículo 94. Prescripción de las infracciones y sancion"
     ]
   ],
   "tirfaa": [

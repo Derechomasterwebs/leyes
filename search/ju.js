@@ -24799,6 +24799,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-123-2",
       "Artículo 123-2. Protección contra los abusos contractua"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-26",
+      "Artículo 451-26. Renuncia a la legítima futura."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-36",
+      "Artículo 36. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-110",
+      "Artículo 110. Supuestos legitimadores de las expropiaci"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-131",
+      "Artículo 131. Liberación de obligaciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-156",
+      "Artículo 156. Definición, tramitación y efectos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-122",
+      "Artículo 122. Garantías de la deuda tributaria."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-12",
+      "Artículo 12. Acuerdo de justiprecio."
     ]
   ],
   "justifican": [
@@ -29353,6 +29413,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-98",
+      "Artículo 98. Suspensión y pérdida de la habilitación."
     ]
   ],
   "justificado": [
@@ -30785,6 +30851,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-67",
       "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title3",
+      "art-9",
+      "Artículo 9. Compatibilidad con actividades publicas."
     ]
   ],
   "juntas": [
@@ -36527,6 +36605,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-126-16",
       "Artículo 126-16. Estudios y encuestas sobre hábitos de "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-116",
+      "Artículo 116. Ejecución."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-108",
+      "Artículo 108. Características generales."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-17",
+      "Artículo 531-17. Donación remuneratoria."
     ]
   ],
   "jueces": [
@@ -39125,6 +39239,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-190",
       "Artículo 190. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-58",
+      "Artículo 58. Competencias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-86",
+      "Artículo 86. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-76",
+      "Artículo 76. Facultades del personal inspector."
     ]
   ],
   "juvenil": [
@@ -43153,6 +43285,90 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-175",
       "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-109",
+      "Artículo 109. Legitimación de las expropiaciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-113",
+      "Artículo 113. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-114",
+      "Artículo 114. Iniciación de un expediente expropiatorio"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-156",
+      "Artículo 156. Definición, tramitación y efectos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-179",
+      "Artículo 179. Consecuencias de la inscripción en el reg"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-19",
+      "Artículo 561-19. Expropiación forzosa de los bienes usu"
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-8",
+      "Artículo 8. Pleno."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-10",
+      "Artículo 10. Sesiones."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-11",
+      "Artículo 11. Sesión de avenencia."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-12",
+      "Artículo 12. Acuerdo de justiprecio."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-13",
+      "Artículo 13. Efectos de los acuerdos."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-15",
+      "Artículo 15. Expedientes expropiatorios por ministerio "
     ]
   ],
   "judicialmente": [
@@ -44943,6 +45159,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-25",
       "Artículo 25. Convocatoria de las prestaciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-59",
+      "Artículo 59. Documentación de los planes de ordenación "
     ]
   ],
   "jurada": [
@@ -47577,6 +47799,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-99",
       "Artículo 99. Cupos especiales de reserva."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-44",
+      "Artículo 44. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para la aprobación de determ"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-53",
+      "Artículo 53. Usos y obras de carácter provisional."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-72",
+      "Artículo 72. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-83",
+      "Artículo 83. Tramitación de los planes directores urban"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-241",
+      "Artículo 241. Sanciones principales y accesorias."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "jurado": [
@@ -48053,6 +48329,114 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-222-44",
       "Artículo 222-44. Autorización judicial."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-113",
+      "Artículo 113. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-114",
+      "Artículo 114. Iniciación de un expediente expropiatorio"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-146",
+      "Artículo 146. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura territorial."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-5",
+      "Artículo 5. Incompatibilidades y causas de abstención."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-6",
+      "Artículo 6. Soporte administrativo."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-8",
+      "Artículo 8. Pleno."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-11",
+      "Artículo 11. Sesión de avenencia."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-12",
+      "Artículo 12. Acuerdo de justiprecio."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-13",
+      "Artículo 13. Efectos de los acuerdos."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligación de resolver."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-15",
+      "Artículo 15. Expedientes expropiatorios por ministerio "
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-16",
+      "Artículo 16. Organización administrativa del jurado."
     ]
   ],
   "justifica": [
@@ -48727,6 +49111,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-70",
       "Artículo 70. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-45",
+      "Artículo 45. Colaboración con la Sindicatura."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-67",
+      "Artículo 67. Planes especiales urbanísticos de desarrol"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-142",
+      "Artículo 142. Concepto e iniciativa."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-167",
+      "Artículo 167. Cesión gratuita y enajenación onerosa por"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-41",
+      "Artículo 41. Control posterior de las actividades."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-61",
+      "Artículo 61. Caducidad de la autorización y de la licen"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-9",
+      "Artículo 9. Vigencia y suspensión de las licencias."
     ]
   ],
   "justificaciones": [
@@ -49515,6 +49947,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-167",
       "Artículo 167. Modificación de la Ley de Urbanismo."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-45",
+      "Artículo 45. Colaboración con la Sindicatura."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-205",
+      "Artículo 205. Órdenes de suspensión de obras y requerim"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-46",
+      "Artículo 46. Audiencia a las partes interesadas."
     ]
   ],
   "justificase": [
@@ -50567,6 +51017,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-323",
       "Artículo 323-1. Adquisición de la condición de asociado"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-7",
+      "Artículo 7. Situaciones con necesidad de atención espec"
     ]
   ],
   "juridic": [
@@ -50691,6 +51147,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-99",
       "Artículo 99. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-25",
+      "Artículo 25. Intervención administrativa de protección "
     ]
   ],
   "juezas": [
@@ -51465,6 +51927,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-98",
       "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-2",
+      "Artículo 111-2. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-8",
+      "Artículo 8. Pleno."
     ]
   ],
   "juicios": [
@@ -52953,6 +53427,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-240",
       "Artículo 240. Jurado Territorial de Expropiación."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "juro": [
@@ -53263,6 +53743,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-304",
       "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-2",
+      "Artículo 425-2. Pluralidad de sustitutos."
     ]
   ],
   "juzgar": [
@@ -53513,6 +53999,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-62",
       "Artículo 62. Efectos de la calificación."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-2",
+      "Artículo 111-2. Interpretación e integración."
     ]
   ],
   "juntamente": [
@@ -56227,6 +56719,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "justificable": [
@@ -56283,6 +56781,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-7",
+      "Artículo 521-7. Posesión de buena y mala fe."
     ]
   ],
   "justificaren": [
@@ -56341,6 +56845,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-236-25",
       "Artículo 236-25. Bienes excluidos de la administración."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-3",
+      "Artículo 451-3. Legítima de los descendientes y derecho"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-4",
+      "Artículo 451-4. Legítima de los progenitores."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-6",
+      "Artículo 451-6. Legítima individual."
     ]
   ],
   "justipreciada": [
@@ -56689,6 +57211,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-83",
       "Artículo 83. Multiplicando en caso de víctimas con ingr"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "justificandola": [
@@ -56815,6 +57343,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-46",
       "Artículo 46. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "justica": [
@@ -57821,6 +58361,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-26",
       "Artículo 26. Modificación del título XXIV del texto ref"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "jubilen": [
@@ -58023,6 +58569,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-51",
+      "Artículo 51. Procedimiento de certificación de aeropuer"
     ]
   ],
   "juzgaran": [

@@ -2579,6 +2579,48 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-40",
       "Artículo 40. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-36",
+      "Artículo 36. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-228",
+      "Artículo 228. Facultades de policía."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-104",
+      "Artículo 104. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-32",
+      "Artículo 568-32. Adquisición por el redimente."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "afectos": [
@@ -15745,6 +15787,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-8",
+      "Artículo 8. El director o directora."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-7",
+      "Artículo 7. El director o directora."
     ]
   ],
   "afianzado": [
@@ -15819,6 +15873,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-33",
+      "Artículo 426-33. Detracción de la cuarta trebeliánica o"
     ]
   ],
   "afiliadas": [
@@ -16599,6 +16659,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-73",
       "Artículo 73. Mutación interadministrativa."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-118-bis",
+      "Artículo 118 bis. Infraestructuras comunes a varios pol"
     ]
   ],
   "afiliados": [
@@ -17437,6 +17503,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-42",
       "Artículo 42. Derechos del usuario turístico."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de información."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-19",
+      "Artículo 19. Los planes de autoprotección."
     ]
   ],
   "afronta": [
@@ -18121,6 +18199,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos técnicos."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-60",
+      "Artículo 60. Exoneración del pago."
     ]
   ],
   "afectaran": [
@@ -18801,6 +18885,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "afectiva": [
@@ -19101,6 +19191,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-50",
       "Artículo 50. Afectaciones singulares."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title2",
+      "art-5",
+      "Artículo 5. Afectaciones de los créditos y nivel de vin"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Perímetros de protección prioritaria, "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-75",
+      "Artículo 75. Protección ambiental del dominio público."
     ]
   ],
   "afectarlo": [
@@ -19177,6 +19285,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-48",
+      "Artículo 426-48. Derecho de retención del fiduciario."
     ]
   ],
   "afianzados": [
@@ -20641,6 +20755,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-77",
       "Artículo 77. Auditorías energéticas en las administraci"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones específicas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-25",
+      "Artículo 25. Turismo."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización y ordenación del uso comercial"
     ]
   ],
   "afirmada": [
@@ -21391,6 +21523,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-33",
       "Artículo 33. Derecho de información."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "afirmativos": [
@@ -22109,6 +22253,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de intervención administrativa en "
     ]
   ],
   "aficiones": [
@@ -22545,6 +22695,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "afrontarse": [
@@ -23517,6 +23673,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-50",
+      "Artículo 50. Reconstrucción o rehabilitación de determi"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificaciones de parques eólicos y planta"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-8",
+      "Artículo 8. Distribución de competencias sectoriales en"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-9",
+      "Artículo 9. Valores límite de emisión y prescripciones "
     ]
   ],
   "afectarla": [
@@ -23995,6 +24181,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-63",
       "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-11",
+      "Artículo 569-11. Sustitución del bien retenido."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "afirma": [
@@ -24113,6 +24311,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-3",
+      "Artículo 464-3. Oposición de los acreedores."
     ]
   ],
   "afianzase": [
@@ -24599,6 +24803,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-29",
       "Artículo 29. Principio de igualdad en la Educación."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "afianzar": [
@@ -24781,6 +24991,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-232-26",
       "Artículo 232-26. Administración."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-14",
+      "Artículo 423-14. Facultades del heredero condicional."
     ]
   ],
   "afinidades": [
@@ -26807,6 +27023,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-59",
+      "Artículo 553-58. Constancia registral."
     ]
   ],
   "afd612": [
@@ -27269,6 +27491,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-24",
       "Artículo 24. Disponibilidad permanente y dedicación pro"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "afeitado": [
@@ -27291,6 +27525,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-33",
       "Artículo 33. Derecho de información."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-22",
+      "Artículo 22. Prestaciones económicas."
     ]
   ],
   "afd160": [

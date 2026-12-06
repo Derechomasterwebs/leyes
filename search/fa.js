@@ -6429,6 +6429,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title5",
+      "art-33",
+      "Artículo 33. Participación de la Administración local e"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
     ]
   ],
   "favorables": [
@@ -9063,6 +9075,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-252-6",
       "Artículo 252-6. Servicios de marca."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-44",
+      "Artículo 427-44. Extinción de la cuarta falcidia o cuot"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429",
+      "Artículo 429-1. Nombramiento."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title2",
+      "art-10",
+      "Artículo 10. Personal directivo de los Planes INFOEX y "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-232",
+      "Artículo 232. Negativa a la entrada y a la prestación d"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-26",
+      "Artículo 26. Personal inspector."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-29",
+      "Artículo 29. Valor probatorio de las actas de inspecció"
     ]
   ],
   "facultada": [
@@ -9701,6 +9749,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-195",
       "Artículo 195. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-22",
+      "Artículo 427-22. Acciones del legatario y toma de poses"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-11",
+      "Artículo 451-11. Pago de la legítima."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-104",
+      "Artículo 104. Cesión de elementos portuarios."
     ]
   ],
   "facturar": [
@@ -14159,6 +14225,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "facultado": [
@@ -22531,6 +22615,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-102",
       "Artículo 102. Modificación del capítulo II del título X"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "fase": [
@@ -26525,6 +26621,60 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-16",
+      "Artículo 16. Estandarización de datos."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-19",
+      "Artículo 19. Proactividad de la Administración."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión para la Facilitación de la Activi"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-22",
+      "Artículo 22. Oficina de Gestión Empresarial."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-24",
+      "Artículo 24. Impulso de proyectos empresariales estraté"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis. Áreas prioritarias de reactivación ind"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-17",
+      "Artículo 17. Objeto y órgano competente."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-25",
+      "Artículo 25. Cooperación en las tareas de control."
     ]
   ],
   "factores": [
@@ -33521,6 +33671,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-193",
       "Artículo 193. Ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-11",
+      "Artículo 451-11. Pago de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-4",
+      "Artículo 452-4. Reclamación y pago de la cuarta viudal."
     ]
   ],
   "fabricacion": [
@@ -34971,6 +35133,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-35",
       "Artículo 35. Atención a los ciudadanos."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-127",
+      "Artículo 127. Atribuciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-76",
+      "Artículo 76. Delimitación."
     ]
   ],
   "falsa": [
@@ -35825,6 +35999,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-195",
       "Artículo 195. Protección de los términos referidos a la"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-31",
+      "Artículo 569-31. Hipoteca sobre la vivienda familiar o "
     ]
   ],
   "falseados": [
@@ -35947,6 +36145,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-71",
       "Artículo 71. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-65",
+      "Artículo 65. Graduación de las sanciones."
     ]
   ],
   "falsos": [
@@ -36887,6 +37091,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-16",
+      "Artículo 431-16. Efectos de la revocación."
     ]
   ],
   "farmaceuticos": [
@@ -42605,6 +42821,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Determinaciones reglamentarias."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes."
     ]
   ],
   "facilitarles": [
@@ -42883,6 +43105,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-311-4",
       "Artículo 311-4. Coordinación entre órganos administrati"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligación de autoprotección."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-98",
+      "Artículo 98. Servicio de practicaje."
     ]
   ],
   "favoreceran": [
@@ -45169,6 +45403,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-81",
+      "Artículo 81. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-82",
+      "Artículo 82. Tipificación de las infracciones con relac"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -48347,6 +48623,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Promoción de los recursos turísticos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición del modelo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-36",
+      "Artículo 561-36. Derechos de los usufructuarios."
     ]
   ],
   "facilitadas": [
@@ -49125,6 +49419,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Transporte."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantías."
     ]
   ],
   "fabriquen": [
@@ -52447,6 +52747,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-70",
+      "Artículo 70. Planes de mejora urbana."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-42",
+      "Artículo 553-41. Elementos comunes."
     ]
   ],
   "fachada": [
@@ -52611,6 +52929,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-53",
+      "Artículo 553-52. Comunidades y subcomunidades para gara"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-3",
+      "Artículo 555-3. Características."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-5",
+      "Artículo 555-5. Gastos."
     ]
   ],
   "facial": [
@@ -53203,6 +53539,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-162",
       "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-10",
+      "Artículo 451-10. Suplemento de legítima."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-57",
+      "Artículo 57. Constitución de derechos reales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "facture": [
@@ -55281,6 +55635,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-203",
       "Artículo 203. Modificación de la Ley 14/2003 (calidad a"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -55733,6 +56093,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-90",
       "Artículo 90. Protección en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-12",
+      "Artículo 431-12. Modificación y resolución de mutuo acu"
     ]
   ],
   "falsificacion": [
@@ -56119,6 +56485,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-203",
       "Artículo 203. Modificación de la Ley 14/2003 (calidad a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-11",
+      "Artículo 421-11. Idoneidad de los testigos."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "factico": [
@@ -57189,6 +57591,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-334-2",
       "Artículo 334-2. Bienes identificados."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
     ]
   ],
   "falsas": [
@@ -58647,6 +59055,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-66",
       "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-34",
+      "Artículo 427-34. Legado de usufructo universal."
     ]
   ],
   "faltaran": [
@@ -60415,6 +60829,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-24",
       "Artículo 24. Faltas. Su clasificación y prescripción."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "facultativos": [
@@ -61885,6 +62311,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Conceptos relativos a las reservas."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "falsedades": [
@@ -62097,6 +62535,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-215",
       "Artículo 215. Modificación de la Ley 26/2010 en relació"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-100",
+      "Artículo 100. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "facultara": [
@@ -62605,6 +63055,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Responsabilidad ciudadana y pública."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-48",
+      "Artículo 48. Trámite de evaluación de proyectos."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title4",
+      "art-44",
+      "Art. 44. Bibliotecas de los centros de enseñanza no uni"
     ]
   ],
   "favorecen": [
@@ -62715,6 +63177,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios que orientan la organización ped"
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-37",
+      "Artículo 37. Objetivo de la fiscalidad ambiental."
     ]
   ],
   "falseando": [
@@ -62837,6 +63311,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-69",
       "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-43",
+      "Artículo 43. Causas revocación y reintegro."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "facilitador": [
@@ -63389,6 +63887,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-331-11",
       "Artículo 331-11. Funciones de suplencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-56",
+      "Artículo 426-56. Subrogación real."
     ]
   ],
   "farmacologicos": [
@@ -63559,6 +64063,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "falseen": [
@@ -64649,6 +65171,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-66",
       "Artículo 66. Base liquidable."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "fallecido": [
@@ -67831,6 +68359,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-15",
       "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-3",
+      "Artículo 412-3. Indignidad sucesoria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-11",
+      "Artículo 421-11. Idoneidad de los testigos."
     ]
   ],
   "fallezca": [
@@ -68273,6 +68813,60 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-37",
       "Artículo 37. Responsabilidad en la crianza y la formaci"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-5",
+      "Artículo 412-5. Inhabilidad sucesoria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-11",
+      "Artículo 421-11. Idoneidad de los testigos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-6",
+      "Artículo 423-6. Institución conjunta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424",
+      "Artículo 424-1. Designación de heredero por el cónyuge "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-13",
+      "Artículo 429-13. Cumplimiento del encargo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-6",
+      "Artículo 431-6. Cargas y finalidad del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-10",
+      "Artículo 451-10. Suplemento de legítima."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-16",
+      "Artículo 531-16. Donación condicional y a plazo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-14",
+      "Artículo 561-14. Cotitularidad en el usufructo."
     ]
   ],
   "facultarse": [
@@ -69303,6 +69897,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-22",
       "Artículo 22. Modificación del artículo 75, apartados 4 "
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-26",
+      "Artículo 26. Gestión."
     ]
   ],
   "faltan": [
@@ -69377,6 +69977,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-105",
       "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-10",
+      "Artículo 424-10. Administración de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-7",
+      "Artículo 425-7. Principio de troncalidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-12",
+      "Artículo 425-12. Designación de sustituto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-24",
+      "Artículo 426-24. Fideicomisarios no nacidos ni concebid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-2",
+      "Artículo 429-2. Pluralidad de albaceas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-12",
+      "Artículo 442-12. Sucesión a falta de parientes dentro d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-7",
+      "Artículo 461-7. Repudiación de la herencia en perjuicio"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-154",
+      "Artículo 154. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-161",
+      "Artículo 161. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-14",
+      "Artículo 531-14. Acreedores de los donantes."
     ]
   ],
   "facturara": [
@@ -70177,6 +70837,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-147",
       "Artículo 147. Medida de acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-53",
+      "Artículo 53. Usos y obras de carácter provisional."
     ]
   ],
   "fabrique": [
@@ -72989,6 +73655,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-79",
       "Artículo 79. Instrucción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-69",
+      "Artículo 69. Régimen jurídico de los contratos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-14",
+      "Artículo 546-14. Inmisiones legítimas."
     ]
   ],
   "facilitandose": [
@@ -73231,6 +73909,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-28",
       "Artículo 28. De la Deuda pública."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-11",
+      "Artículo 424-11. Institución de heredero o legatario de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-37",
+      "Artículo 426-37. Disposición de bienes con autorización"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429",
+      "Artículo 429-1. Nombramiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-24",
+      "Artículo 461-24. Administración de bienes adquiridos po"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
     ]
   ],
   "facturaran": [
@@ -73419,6 +74127,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "facilitarla": [
@@ -73777,6 +74491,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones y composición."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-14",
+      "Artículo 14. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-28",
+      "Artículo 28. Obligaciones de la persona titular del est"
     ]
   ],
   "facilitarlos": [
@@ -74025,6 +74751,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-30",
       "Artículo 30. Evaluación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-6",
+      "Artículo 412-6. Ineficacia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-3",
+      "Artículo 429-3. Capacidad y legitimación."
     ]
   ],
   "favorecerse": [
@@ -74099,6 +74837,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-123",
       "Artículo 123. Medios para prevenir y combatir la contam"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-81",
+      "Artículo 81. Instalaciones especiales."
     ]
   ],
   "facturen": [
@@ -74851,6 +75595,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos en el ámbito de la modernización "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-28",
+      "Artículo 28. Autoridad sanitaria y agentes de la autori"
     ]
   ],
   "facto": [
@@ -75059,6 +75815,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones y prohibiciones de fondeo."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-17",
+      "Artículo 17. Biodiversidad."
     ]
   ],
   "falda": [
@@ -75115,6 +75877,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Protección."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
     ]
   ],
   "falsificador": [
@@ -75301,6 +76069,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-46",
       "Artículo 46. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58",
+      "Artículo 58. Determinaciones de los planes de ordenació"
     ]
   ],
   "fardos": [
@@ -75567,6 +76341,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-54",
       "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "facultando": [
@@ -75587,6 +76367,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-22",
       "Artículo 22. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-4",
+      "Artículo 428-4. Garantías de cumplimiento del modo."
     ]
   ],
   "favorecedoras": [
@@ -75817,6 +76603,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-50",
+      "Artículo 50. Destino de los productos sometidos a inmov"
     ]
   ],
   "farmacologica": [
@@ -76103,6 +76895,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "falsificada": [
@@ -76463,6 +77261,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-24",
       "Artículo 24. Causas de extinción de los contratos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-168",
+      "Artículo 168. Adjudicación directa."
     ]
   ],
   "falleciese": [
@@ -76635,6 +77439,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-173",
       "Artículo 173. Modificación de la Ley reguladora de los "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-86",
+      "Artículo 86. Criterios objetivos."
     ]
   ],
   "facility": [
@@ -77571,6 +78381,90 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-2",
+      "Artículo 423-2. Forma de ordenación de la institución d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-14",
+      "Artículo 423-14. Facultades del heredero condicional."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-5",
+      "Artículo 427-5. Prelegado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-26",
+      "Artículo 427-26. Legado de cosa genérica."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-30",
+      "Artículo 427-30. Legados de alimentos y de pensiones pe"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-3",
+      "Artículo 431-3. Terceras personas no otorgantes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-4",
+      "Artículo 431-4. Capacidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-14",
+      "Artículo 431-14. Revocación por voluntad unilateral."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-30",
+      "Artículo 431-30. Efectos de las atribuciones particular"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-7",
+      "Artículo 451-7. Atribución a título de herencia o de le"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-14",
+      "Artículo 451-14. Intereses."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-24",
+      "Artículo 451-24. Acción de inoficiosidad."
     ]
   ],
   "fabrico": [
@@ -78971,6 +79865,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Sustitución y anulación del pasaporte."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-63",
+      "Artículo 63. Supuestos de suspensión de un plan de orde"
     ]
   ],
   "fatigada": [
@@ -79037,6 +79937,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-23",
       "Artículo 23. Efectos de la donación fallecido el donant"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-39",
+      "Artículo 427-39. Reducción o supresión de legados exces"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-40",
+      "Artículo 427-40. Derecho a cuarta falcidia o cuota here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-41",
+      "Artículo 427-41. Cálculo de la cuarta falcidia o cuota "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-42",
+      "Artículo 427-42. Legados reducibles."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-44",
+      "Artículo 427-44. Extinción de la cuarta falcidia o cuot"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-45",
+      "Artículo 427-45. Orden y práctica de la reducción."
     ]
   ],
   "fallece": [
@@ -79083,6 +80025,84 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-21",
       "Artículo 21. Cuerpos y fuerzas de seguridad."
+    ]
+  ],
+  "facultandolos": [
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-4",
+      "Artículo 531-4. Clases de tradición."
+    ]
+  ],
+  "fadiga": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-4",
+      "Artículo 564-4. Régimen jurídico voluntario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-5",
+      "Artículo 565-5. La transmisibilidad de la finca y del c"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-7",
+      "Artículo 565-7. La inscripción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-14",
+      "Artículo 565-14. El censo enfitéutico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-23",
+      "Artículo 565-23. El derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-24",
+      "Artículo 565-24. El ejercicio del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-25",
+      "Artículo 565-25. Intransmisibilidad del derecho de fadi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-26",
+      "Artículo 565-26. Excepciones al derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-27",
+      "Artículo 565-27. Pérdida del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ]
+  ],
+  "falsearlos": [
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-54",
+      "Artículo 54."
     ]
   ]
 };

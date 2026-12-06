@@ -385,6 +385,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "lecho": [
@@ -729,6 +735,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title4",
+      "art-52",
+      "Artículo 52. Formalización de la comunicación."
     ]
   ],
   "les": [
@@ -3393,6 +3405,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-323-2",
       "Artículo 323-2. Procedimiento para la adopción de medid"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title2",
+      "art-6",
+      "Artículo 6. La Presidencia y las vicepresidencias."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones del presidente o presidenta y de"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-98",
+      "Artículo 98. Suspensión y pérdida de la habilitación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-76",
+      "Artículo 76. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-26",
+      "Artículo 26. Ejercicio de la actividad inspectora."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-44-bis",
+      "Artículo 44 bis. Medida provisional de inmovilización d"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-45",
+      "Artículo 45. Procedimiento sancionador."
     ]
   ],
   "legales": [
@@ -13893,6 +13947,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-651",
       "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-28",
+      "Artículo 553-27. Acta."
     ]
   ],
   "lenguaje": [
@@ -16289,6 +16349,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-332-7",
       "Artículo 332-7. Convocatoria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-7",
+      "Artículo 412-7. Caducidad de la acción."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-3",
+      "Artículo 422-3. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-10",
+      "Artículo 431-10. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-13",
+      "Artículo 451-13. Valoración de los bienes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-4",
+      "Artículo 463-4. Administración de la herencia."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-4",
+      "Artículo 121-4. Alegación."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-122",
+      "Artículo 122-1. Caducidad de acciones y otros poderes j"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-122-3",
+      "Artículo 122-3. Caducidad en las relaciones jurídicas d"
     ]
   ],
   "lesiona": [
@@ -16351,6 +16459,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-213",
       "Artículo 213. Parcelación en suelo no urbanizable de pr"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-58",
+      "Artículo 58. Publicación de los actos administrativos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
     ]
   ],
   "lesionados": [
@@ -21429,6 +21549,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-312-11",
       "Artículo 312-11. Legitimación para la impugnación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-3",
+      "Artículo 422-3. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-5",
+      "Artículo 428-5. Modo imposible o ilícito."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-9",
+      "Artículo 431-9. Nulidad de los pactos sucesorios y sus "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-13",
+      "Artículo 431-13. Revocación por indignidad."
     ]
   ],
   "legitima": [
@@ -23227,6 +23371,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-332-8",
       "Artículo 332-8. Ejercicio de las funciones de gobierno."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title5",
+      "art-65",
+      "Artículo 65. Deber de colaboración."
     ]
   ],
   "legislativas": [
@@ -24593,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-53",
       "Artículo 53. Decretos Forales Legislativos de armonizac"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title1",
+      "art-6",
+      "Artículo 6. Tramitación."
     ]
   ],
   "legislador": [
@@ -25967,6 +26123,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-42",
+      "Artículo 42. Invalidez de la resolución de concesión."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title6",
+      "art-73",
+      "Artículo 73. Órganos competentes para la declaración de"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-204",
+      "Artículo 204. Colaboración del Registro de la Propiedad"
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "legados": [
@@ -32547,6 +32727,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-34",
       "Artículo 34. Funciones de los cargos de la Junta de Gob"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-74",
+      "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
     ]
   ],
   "lege": [
@@ -32725,6 +32917,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-324",
       "Artículo 324. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-5",
+      "Artículo 555-5. Gastos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-6",
+      "Artículo 555-6. Pago."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-7",
+      "Artículo 555-7. Derecho de derribo."
     ]
   ],
   "levantarse": [
@@ -32943,6 +33153,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-312-8",
       "Artículo 312-8. Documentación de los acuerdos."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-41",
+      "Artículo 41. Retención de pagos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-104",
+      "Artículo 104. Medidas cautelares en el procedimiento sa"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-28",
+      "Artículo 28. Actos de inspección."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-52",
+      "Artículo 52. Suspensión de la autorización."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-65",
+      "Artículo 65. Clausura de actividades."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-60-bis",
+      "Artículo 60 bis. Medida provisional de inmovilización d"
     ]
   ],
   "levantandose": [
@@ -33139,6 +33385,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "legitimado": [
@@ -33843,6 +34107,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-44-bis",
       "Artículo 44 bis. Acciones para actuar frente a ocupacio"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-8",
+      "Artículo 429-8. Facultades del albacea universal."
     ]
   ],
   "leyendas": [
@@ -35361,6 +35631,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-5",
       "Artículo 5. Edificaciones, construcciones e instalacion"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-216",
+      "Artículo 216. Infracciones urbanísticas leves por legal"
     ]
   ],
   "levantaran": [
@@ -38909,6 +39185,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-15",
+      "Artículo 15. La Dirección."
     ]
   ],
   "leera": [
@@ -39417,6 +39699,156 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-26",
       "Artículo 26. Adjudicación de capacidad de infraestructu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424",
+      "Artículo 424-1. Designación de heredero por el cónyuge "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-4",
+      "Artículo 424-4. Administración de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-32",
+      "Artículo 426-32. Cálculo de la cuarta trebeliánica o cu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-33",
+      "Artículo 426-33. Detracción de la cuarta trebeliánica o"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-47",
+      "Artículo 426-47. Deberes de liquidación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-34",
+      "Artículo 427-34. Legado de usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-41",
+      "Artículo 427-41. Cálculo de la cuarta falcidia o cuota "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-9",
+      "Artículo 429-9. Albaceazgo universal de realización de "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-10",
+      "Artículo 429-10. Albaceazgo universal de entrega direct"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-22",
+      "Artículo 431-22. Reserva para disponer y asignaciones a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-2",
+      "Artículo 441-2. Llamamientos legales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-4",
+      "Artículo 442-4. Usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-5",
+      "Artículo 442-5. Conmutación del usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-6",
+      "Artículo 451-6. Legítima individual."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-8",
+      "Artículo 451-8. Imputación de donaciones y atribuciones"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-11",
+      "Artículo 451-11. Pago de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-19",
+      "Artículo 461-19. Cargas hereditarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-7",
+      "Artículo 464-7. Partición arbitral o judicial."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-14",
+      "Artículo 546-14. Inmisiones legítimas."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "lesionen": [
@@ -39713,6 +40145,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-336-2",
       "Artículo 336-2. Funciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
     ]
   ],
   "legitime": [
@@ -40425,6 +40863,276 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-682-13",
       "Artículo 682-13. Otros supuestos especiales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-9",
+      "Artículo 423-9. Institución a favor de los parientes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-12",
+      "Artículo 424-12. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-13",
+      "Artículo 424-13. Revelación de la confianza."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-14",
+      "Artículo 424-14. Facultades dispositivas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-15",
+      "Artículo 424-15. Ineficacia de las disposiciones de con"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-6",
+      "Artículo 425-6. Naturaleza de la sustitución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426",
+      "Artículo 426-1. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-3",
+      "Artículo 426-3. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-4",
+      "Artículo 426-4. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-19",
+      "Artículo 426-19. Alcance del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-30",
+      "Artículo 426-30. Ejercicio de acciones y eficacia de se"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-35",
+      "Artículo 426-35. Facultades del fideicomisario sobre su"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-38",
+      "Artículo 426-38. Disposición de bienes con notificación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-45",
+      "Artículo 426-45. Entrega de la posesión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-48",
+      "Artículo 426-48. Derecho de retención del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-51",
+      "Artículo 426-51. Fideicomiso de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-2",
+      "Artículo 427-2. Capacidad para ser legatario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-3",
+      "Artículo 427-3. Designación del beneficiario del legado"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-4",
+      "Artículo 427-4. Legado a favor de varios legatarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-5",
+      "Artículo 427-5. Prelegado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-9",
+      "Artículo 427-9. Objeto del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-10",
+      "Artículo 427-10. Eficacia del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-11",
+      "Artículo 427-11. Legado bajo condición o bajo plazo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-13",
+      "Artículo 427-13. Condición y plazo resolutorios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-14",
+      "Artículo 427-14. Delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-15",
+      "Artículo 427-15. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-17",
+      "Artículo 427-17. Transmisión del derecho al legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-18",
+      "Artículo 427-18. Cumplimiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-20",
+      "Artículo 427-20. Frutos de la cosa legada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-21",
+      "Artículo 427-21. Extensión del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-22",
+      "Artículo 427-22. Acciones del legatario y toma de poses"
     ]
   ],
   "lectivo": [
@@ -40643,6 +41351,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. Proporcionalidad y graduación de las medid"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
     ]
   ],
   "lesionan": [
@@ -40675,6 +41389,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-44",
       "Artículo 44. De los derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-9",
+      "Artículo 561-9. Disposición."
     ]
   ],
   "levantadas": [
@@ -40935,6 +41655,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-37",
       "Artículo 37. Funciones de los servicios de inspección."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-103",
+      "Artículo 103. Medidas de protección provisional."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-227",
+      "Artículo 227. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-247",
+      "Artículo 247. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas provisionales previas al inicio de"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "legalizada": [
@@ -41243,6 +41999,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-104",
       "Artículo 104. Rótulo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-13",
+      "Artículo 421-13. Redacción y autorización del testament"
     ]
   ],
   "levantada": [
@@ -41883,6 +42645,150 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-11",
+      "Artículo 421-11. Idoneidad de los testigos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-20",
+      "Artículo 421-20. Codicilo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-21",
+      "Artículo 421-21. Memorias testamentarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-3",
+      "Artículo 423-3. Institución de heredero en cosa cierta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-6",
+      "Artículo 423-6. Institución conjunta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-8",
+      "Artículo 423-8. Alcance de la institución hereditaria a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-9",
+      "Artículo 423-9. Institución a favor de los parientes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424",
+      "Artículo 424-1. Designación de heredero por el cónyuge "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-6",
+      "Artículo 424-6. Requisitos de la elección o la distribu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-11",
+      "Artículo 424-11. Institución de heredero o legatario de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-12",
+      "Artículo 424-12. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-13",
+      "Artículo 424-13. Revelación de la confianza."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-14",
+      "Artículo 424-14. Facultades dispositivas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-15",
+      "Artículo 424-15. Ineficacia de las disposiciones de con"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-4",
+      "Artículo 427-4. Legado a favor de varios legatarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-14",
+      "Artículo 427-14. Delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-44",
+      "Artículo 427-44. Extinción de la cuarta falcidia o cuot"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-45",
+      "Artículo 427-45. Orden y práctica de la reducción."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-21",
+      "Artículo 461-21. Administración de la herencia benefici"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-23",
+      "Artículo 461-23. Beneficio de separación de patrimonios"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-3",
+      "Artículo 462-3. Derecho de acrecer en los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-19",
+      "Artículo 464-19. Personas beneficiarias."
     ]
   ],
   "leasing": [
@@ -42607,6 +43513,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-641-16",
       "Artículo 641-15. Bonificación por la transmisión de bie"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title3",
+      "art-11",
+      "Artículo 11. Compatibilidad con el ejercicio de la doce"
     ]
   ],
   "lechos": [
@@ -43297,6 +44209,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-205",
+      "Artículo 205. Órdenes de suspensión de obras y requerim"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-216",
+      "Artículo 216. Infracciones urbanísticas leves por legal"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-220",
+      "Artículo 220. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-13",
+      "Artículo 13. Área privada."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad del cumplimiento de las con"
     ]
   ],
   "leon": [
@@ -44449,6 +45391,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-16",
       "Artículo 16. Utilización de los carriles."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "legislado": [
@@ -44863,6 +45811,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-55",
       "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-56",
+      "Artículo 56. Planes directores urbanísticos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-69",
+      "Artículo 69. Determinaciones y documentación de los pla"
     ]
   ],
   "lesbianas": [
@@ -45323,6 +46283,276 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-73",
       "Artículo 73. Pactos sin transmisión actual."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-5",
+      "Artículo 423-5. Institución en usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-11",
+      "Artículo 424-11. Institución de heredero o legatario de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-3",
+      "Artículo 426-3. Objeto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-8",
+      "Artículo 426-8. Sustitución vulgar implícita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-18",
+      "Artículo 426-18. Condición de no otorgar testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-2",
+      "Artículo 427-2. Capacidad para ser legatario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-5",
+      "Artículo 427-5. Prelegado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-6",
+      "Artículo 427-6. Sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-9",
+      "Artículo 427-9. Objeto del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-10",
+      "Artículo 427-10. Eficacia del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-13",
+      "Artículo 427-13. Condición y plazo resolutorios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-14",
+      "Artículo 427-14. Delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-15",
+      "Artículo 427-15. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-17",
+      "Artículo 427-17. Transmisión del derecho al legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-18",
+      "Artículo 427-18. Cumplimiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-19",
+      "Artículo 427-19. Riesgos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-20",
+      "Artículo 427-20. Frutos de la cosa legada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-22",
+      "Artículo 427-22. Acciones del legatario y toma de poses"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-23",
+      "Artículo 427-23. Garantías del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-26",
+      "Artículo 427-26. Legado de cosa genérica."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-28",
+      "Artículo 427-28. Legado de cosa gravada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-29",
+      "Artículo 427-29. Legado de universalidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-30",
+      "Artículo 427-30. Legados de alimentos y de pensiones pe"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-31",
+      "Artículo 427-31. Legados de crédito y de deuda."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-33",
+      "Artículo 427-33. Legado de acciones y participaciones s"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-34",
+      "Artículo 427-34. Legado de usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-35",
+      "Artículo 427-35. Legado de usufructo sucesivo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-36",
+      "Artículo 427-36. Legado de parte alícuota."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-39",
+      "Artículo 427-39. Reducción o supresión de legados exces"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428",
+      "Artículo 428-1. Modo sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-2",
+      "Artículo 428-2. Cumplimiento del modo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-4",
+      "Artículo 428-4. Garantías de cumplimiento del modo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-3",
+      "Artículo 429-3. Capacidad y legitimación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-3",
+      "Artículo 462-3. Derecho de acrecer en los legados."
     ]
   ],
   "leidas": [
@@ -46649,6 +47879,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-56",
       "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "lecto": [
@@ -46803,6 +48039,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Guarda y régimen de visita de los hijos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-14",
+      "Artículo 464-14. Rectificación de la partición."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-108",
+      "Artículo 108. Pliego de cargos."
     ]
   ],
   "lecciones": [
@@ -47837,6 +49085,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Atribuciones y facultades de los inspector"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
     ]
   ],
   "leyendo": [
@@ -47999,6 +49253,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title6",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "ley38": [
@@ -48117,6 +49401,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura del registro."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "lechera": [
@@ -48211,6 +49501,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-216",
+      "Artículo 216. Infracciones urbanísticas leves por legal"
     ]
   ],
   "legalizarse": [
@@ -48249,6 +49551,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-323",
       "Artículo 323. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-29",
+      "Artículo 553-28. Libro de actas."
     ]
   ],
   "levantes": [
@@ -48455,6 +49763,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Legalización de libros."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-131",
+      "Artículo 131. Liberación de obligaciones."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-12",
+      "Artículo 12. Portal único para las actividades económic"
     ]
   ],
   "lejona": [
@@ -48887,6 +50213,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-321",
       "Artículo 321-1. La inspección y el control de mercado."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
     ]
   ],
   "lema": [
@@ -49095,6 +50427,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-214",
+      "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
     ]
   ],
   "legionella": [
@@ -49673,6 +51017,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-4",
+      "Artículo 566-4. Contenido general del derecho de servid"
     ]
   ],
   "leonardo": [
@@ -50089,6 +51439,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-58",
       "Artículo 58. Potestad de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-35",
+      "Artículo 35. Técnicas de garantía de la integridad del "
     ]
   ],
   "legionaria": [
@@ -50545,6 +51901,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-200",
       "Artículo 200. Actos de edificación y uso del suelo en v"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-97",
+      "Artículo 97. Justificación de la modificación de las fi"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-136",
+      "Artículo 136. Formalización y publicidad de la iniciati"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-141",
+      "Artículo 141. Posibilidad de concesión de la gestión ur"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-155",
+      "Artículo 155. Formas de gestión por expropiación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-170",
+      "Artículo 170. Condiciones resolutorias a las que deben "
     ]
   ],
   "legitimador": [
@@ -51235,6 +52621,114 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-227-2",
       "Artículo 227-2. Patrimonio protegido."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424",
+      "Artículo 424-1. Designación de heredero por el cónyuge "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-6",
+      "Artículo 424-6. Requisitos de la elección o la distribu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-9",
+      "Artículo 425-9. Derecho a legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-42",
+      "Artículo 427-42. Legados reducibles."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-9",
+      "Artículo 431-9. Nulidad de los pactos sucesorios y sus "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-22",
+      "Artículo 431-22. Reserva para disponer y asignaciones a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-2",
+      "Artículo 451-2. Nacimiento del derecho a legítima y ace"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-3",
+      "Artículo 451-3. Legítima de los descendientes y derecho"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-4",
+      "Artículo 451-4. Legítima de los progenitores."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-8",
+      "Artículo 451-8. Imputación de donaciones y atribuciones"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-10",
+      "Artículo 451-10. Suplemento de legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-11",
+      "Artículo 451-11. Pago de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-14",
+      "Artículo 451-14. Intereses."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-16",
+      "Artículo 451-16. Preterición de legitimarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-17",
+      "Artículo 451-17. Causas de desheredación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-24",
+      "Artículo 451-24. Acción de inoficiosidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-25",
+      "Artículo 451-25. Causas de extinción de la legítima."
     ]
   ],
   "legarse": [
@@ -51243,6 +52737,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title25",
       "art-793",
       "Artículo 793."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-7",
+      "Artículo 451-7. Atribución a título de herencia o de le"
     ]
   ],
   "legitimario": [
@@ -51311,6 +52811,150 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-237-13",
       "Artículo 237-13. Extinción."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-7",
+      "Artículo 422-7. Ineficacia por preterición errónea."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-10",
+      "Artículo 423-10. Exclusión testamentaria de herederos i"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-32",
+      "Artículo 426-32. Cálculo de la cuarta trebeliánica o cu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-39",
+      "Artículo 427-39. Reducción o supresión de legados exces"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-41",
+      "Artículo 427-41. Cálculo de la cuarta falcidia o cuota "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-43",
+      "Artículo 427-43. Imputación y compatibilidad con otros "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-2",
+      "Artículo 451-2. Nacimiento del derecho a legítima y ace"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-3",
+      "Artículo 451-3. Legítima de los descendientes y derecho"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-6",
+      "Artículo 451-6. Legítima individual."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-7",
+      "Artículo 451-7. Atribución a título de herencia o de le"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-9",
+      "Artículo 451-9. Intangibilidad de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-10",
+      "Artículo 451-10. Suplemento de legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-11",
+      "Artículo 451-11. Pago de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-12",
+      "Artículo 451-12. Calidad de los bienes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-13",
+      "Artículo 451-13. Valoración de los bienes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-14",
+      "Artículo 451-14. Intereses."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-15",
+      "Artículo 451-15. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-16",
+      "Artículo 451-16. Preterición de legitimarios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-17",
+      "Artículo 451-17. Causas de desheredación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-18",
+      "Artículo 451-18. Requisitos de la desheredación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-19",
+      "Artículo 451-19. Reconciliación y perdón."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-20",
+      "Artículo 451-20. Impugnación de la desheredación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-21",
+      "Artículo 451-21. Desheredación injusta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-27",
+      "Artículo 451-27. Prescripción."
     ]
   ],
   "legarla": [
@@ -51401,6 +53045,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title25",
       "art-886",
       "Artículo 886."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-19",
+      "Artículo 427-19. Riesgos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-20",
+      "Artículo 427-20. Frutos de la cosa legada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-26",
+      "Artículo 427-26. Legado de cosa genérica."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-28",
+      "Artículo 427-28. Legado de cosa gravada."
     ]
   ],
   "lega": [
@@ -51415,6 +53089,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title25",
       "art-908",
       "Artículo 908."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-27",
+      "Artículo 427-27. Legados de dinero y demás activos fina"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-28",
+      "Artículo 427-28. Legado de cosa gravada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-30",
+      "Artículo 427-30. Legados de alimentos y de pensiones pe"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-34",
+      "Artículo 427-34. Legado de usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-5",
+      "Artículo 432-5. Ineficacia de las donaciones por causa "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-7",
+      "Artículo 451-7. Atribución a título de herencia o de le"
     ]
   ],
   "legare": [
@@ -51739,6 +53455,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción de la industria editorial y del c"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-22",
+      "Art. 22. Concepto de biblioteca pública."
     ]
   ],
   "lector": [
@@ -51977,6 +53699,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-44",
       "Artículo 44. Casos en que las Juntas extraordinarias se"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "lesionadas": [
@@ -52023,6 +53751,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-321-3",
       "Artículo 321-3. Constitución."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-122-3",
+      "Artículo 122-3. Caducidad en las relaciones jurídicas d"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555",
+      "Artículo 555-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-2",
+      "Artículo 555-2. Constitución voluntaria."
     ]
   ],
   "letizia": [
@@ -52513,6 +54259,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. La Dirección General."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
     ]
   ],
   "legarlo": [
@@ -52773,6 +54531,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-78",
       "Artículo 78. Efectos del finiquito o renuncia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-10",
+      "Artículo 425-10. Requisitos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-5",
+      "Artículo 452-5. Reducción o supresión de legados y dona"
     ]
   ],
   "legataria": [
@@ -52781,6 +54557,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-7",
+      "Artículo 412-7. Caducidad de la acción."
     ]
   ],
   "leerlos": [
@@ -52821,6 +54603,28 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ]
+  ],
+  "legadas": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-9",
+      "Artículo 427-9. Objeto del legado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ]
+  ],
+  "legitimadores": [
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-110",
+      "Artículo 110. Supuestos legitimadores de las expropiaci"
     ]
   ]
 };

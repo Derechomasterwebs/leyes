@@ -4573,6 +4573,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 56/2003, de 16 de di"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para el otorgamiento de los títulos"
     ]
   ],
   "otorgados": [
@@ -6787,6 +6793,114 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-16",
       "Artículo 16. El departamento titular de las competencia"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-18",
+      "Artículo 426-18. Condición de no otorgar testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-3",
+      "Artículo 432-3. Capacidad para otorgar donaciones por c"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-26",
+      "Artículo 451-26. Renuncia a la legítima futura."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-63",
+      "Artículo 63. Atribuciones del presidente o la president"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-62",
+      "Artículo 62. Situaciones jurídicas particulares y respo"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-92",
+      "Artículo 92. Libertad de acceso y prohibición de monopo"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación del número de licencias."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-9",
+      "Artículo 9. Vigencia y suspensión de las licencias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-11",
+      "Artículo 542-11. Actuación de mala fe."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-6",
+      "Artículo 554-6. Legitimación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-3",
+      "Artículo 567-3. Legitimación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-7",
+      "Artículo 569-7. Realización del valor del bien mueble r"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-8",
+      "Artículo 569-8. Realización del valor de la finca o del"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "otorgue": [
@@ -8653,6 +8767,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-9",
       "Artículo 9. Registro de Concesiones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-60",
+      "Artículo 60. Informe urbanístico."
     ]
   ],
   "otorgara": [
@@ -10043,6 +10163,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-47",
       "Artículo 47. Normas generales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-62",
+      "Artículo 62. Revisión de la autorización y de la licenc"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "otorgaron": [
@@ -10563,6 +10701,84 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-37",
       "Artículo 37. Utilización de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-12",
+      "Artículo 421-12. Idioma del testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-17",
+      "Artículo 421-17. Requisitos de validez."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-20",
+      "Artículo 421-20. Codicilo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-24",
+      "Artículo 421-24. Designación de la persona encargada de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-4",
+      "Artículo 431-4. Capacidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-9",
+      "Artículo 431-9. Nulidad de los pactos sucesorios y sus "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-11",
+      "Artículo 431-11. Consecuencias de la nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-12",
+      "Artículo 431-12. Modificación y resolución de mutuo acu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-13",
+      "Artículo 431-13. Revocación por indignidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-28",
+      "Artículo 431-28. Efectos del heredamiento en la apertur"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-25",
+      "Artículo 25. Resolución."
     ]
   ],
   "otorgandole": [
@@ -11221,6 +11437,108 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-633-2",
       "Artículo 633-2. Tarifa reducida."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431",
+      "Artículo 431-1. Concepto de pacto sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-2",
+      "Artículo 431-2. Otorgantes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-3",
+      "Artículo 431-3. Terceras personas no otorgantes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-4",
+      "Artículo 431-4. Capacidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-5",
+      "Artículo 431-5. Objeto del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-6",
+      "Artículo 431-6. Cargas y finalidad del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-7",
+      "Artículo 431-7. Forma del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-10",
+      "Artículo 431-10. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-11",
+      "Artículo 431-11. Consecuencias de la nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-12",
+      "Artículo 431-12. Modificación y resolución de mutuo acu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-14",
+      "Artículo 431-14. Revocación por voluntad unilateral."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-15",
+      "Artículo 431-15. Ejercicio de la facultad de revocación"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-17",
+      "Artículo 431-17. Incidencia de crisis matrimoniales o d"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-21",
+      "Artículo 431-21. Heredamiento preventivo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-29",
+      "Artículo 431-29. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-30",
+      "Artículo 431-30. Efectos de las atribuciones particular"
     ]
   ],
   "otorgaran": [
@@ -13113,6 +13431,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-27",
       "Artículo 27. Reformulación de solicitudes."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-27",
+      "Artículo 27. Reformulación de solicitudes."
     ]
   ],
   "otan": [
@@ -14057,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-331-11",
       "Artículo 331-11. Funciones de suplencia."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones en relaci"
     ]
   ],
   "otorgandose": [
@@ -14345,6 +14675,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-42",
       "Artículo 42. Mutuo disenso."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-47",
+      "Artículo 47. El certificado de aeropuerto."
     ]
   ],
   "otorgarsele": [
@@ -14403,6 +14739,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20",
+      "Artículo 20. Licencias y limitaciones en el aprovechami"
     ]
   ],
   "otorgare": [
@@ -14599,6 +14941,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title15",
       "art-14-4",
       "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title7",
+      "art-72",
+      "Artículo 72. Clases."
     ]
   ],
   "othello": [

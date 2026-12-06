@@ -145,6 +145,60 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title5",
       "art-9",
       "Artículo 9. Grado alcohólico."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ],
   "uva": [
@@ -573,6 +627,96 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title4",
       "art-45",
       "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-9",
+      "Artículo 9. Catálogo de variedades de uva de vinificaci"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de variedades de uva para vi"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-11",
+      "Artículo 11. Inclusión o supresión de variedades admiti"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-14",
+      "Artículo 14. Declaración de cosecha y declaraciones de "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-19",
+      "Artículo 19. Prácticas enológicas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de protección de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-25",
+      "Artículo 25. Pliego de condiciones de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-40",
+      "Artículo 40. Menciones de las variedades de uva en la p"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-41",
+      "Artículo 41. Control en materia de calidad y conformida"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
     ]
   ],
   "uve": [

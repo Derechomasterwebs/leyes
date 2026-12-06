@@ -105,6 +105,18 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title6",
       "art-173",
       "Artículo 173. Modificación de la Ley reguladora de los "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan territorial sectorial de infraestructu"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-8",
+      "Artículo 8. Criterios específicos para la implantación "
     ]
   ],
   "zec": [

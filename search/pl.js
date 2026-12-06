@@ -12267,6 +12267,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuaciones de trasvase de arena y de cons"
     ]
   ],
   "pleno": [
@@ -19629,6 +19641,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title5",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "plantee": [
@@ -19949,6 +19979,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-143",
       "Artículo 143. Gestión del impuesto"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "planteara": [
@@ -20221,6 +20263,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-82",
       "Artículo 82. Negociación colectiva en el Sector público"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-56",
+      "Artículo 56. Efectos de los informes de control financi"
     ]
   ],
   "planteados": [
@@ -21083,6 +21131,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Protección de los derechos de los usuarios"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-12",
+      "Artículo 12. Decisiones sobre la competencia."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title6",
+      "art-80",
+      "Artículo 80. Reclamación previa a la vía judicial civil"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-109",
+      "Artículo 109. Régimen jurídico."
     ]
   ],
   "planteamiento": [
@@ -24925,6 +24991,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-68",
       "Artículo 68. Revisión de los Planes de Ordenación Urban"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos específicos de los enfermos menta"
     ]
   ],
   "plenaria": [
@@ -25853,6 +25931,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-de-financia",
       "Artículo primero. Modificación de la Ley Orgánica de Fi"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-4",
+      "Artículo 424-4. Administración de la herencia."
     ]
   ],
   "pluralismo": [
@@ -29511,6 +29595,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-236-11",
       "Artículo 236-11. Ejercicio de la potestad parental en c"
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-12",
+      "Artículo 12. Acuerdo de justiprecio."
     ]
   ],
   "planos": [
@@ -32461,6 +32551,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "plastico": [
@@ -33123,6 +33219,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-10",
+      "Artículo 10. Acción de reducción de la producción de lo"
     ]
   ],
   "plaguicidas": [
@@ -33491,6 +33599,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Información fitosanitaria."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "plantacion": [
@@ -34279,6 +34393,90 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-39",
       "Artículo 39. Utilización de la zona de afectación."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-14",
+      "Artículo 14. Trabajos de mejora de la explotación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-6",
+      "Artículo 6. Plantaciones de viñas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-8",
+      "Artículo 8. Penalizaciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-5",
+      "Artículo 542-5. Plantaciones en suelo ajeno."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-5",
+      "Artículo 546-5. Distancia de plantaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-2",
+      "Artículo 564-2. Clases."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-3",
+      "Artículo 564-3. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-4",
+      "Artículo 564-4. Régimen jurídico voluntario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-5",
+      "Artículo 564-5. Régimen legal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-6",
+      "Artículo 564-6. Extinción."
     ]
   ],
   "plantaciones": [
@@ -36577,6 +36775,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-19",
       "Artículo 19. Aprobación y efectos."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title4",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación en las plusvalías."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-124",
+      "Artículo 124. Objeto de la reparcelación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-34",
+      "Artículo 561-34. El usufructo de participaciones en fon"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-35",
+      "Artículo 561-35. Carácter de los frutos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-36",
+      "Artículo 561-36. Derechos de los usufructuarios."
     ]
   ],
   "planchas": [
@@ -37761,6 +37995,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Planes estratégicos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title2",
+      "art-6",
+      "Artículo 6. Marco estratégico de referencia de mitigaci"
     ]
   ],
   "pluripatologias": [
@@ -40521,6 +40761,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-84",
       "Artículo 84. Inspecciones de eficiencia energética."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-43",
+      "Artículo 43. Instrumentos."
     ]
   ],
   "plenario": [
@@ -42147,6 +42393,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-35",
       "Artículo 35. Adición de un capítulo XIV al título IV de"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Técnica para la Protección de los "
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "plasmara": [
@@ -42825,6 +43083,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-72",
+      "Artículo 72. Proyectos de urbanización."
     ]
   ],
   "planificaciones": [
@@ -42947,6 +43211,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentos para la planificación, impleme"
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones del Instituto son las siguien"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-12",
+      "Artículo 12. Proyecciones climáticas."
     ]
   ],
   "planificador": [
@@ -44239,6 +44515,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "plastica": [
@@ -44471,6 +44753,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-2",
+      "Artículo 546-2. Vallas no medianeras entre fincas."
     ]
   ],
   "placenta": [
@@ -44895,6 +45183,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. La planificación del Sistema Ferroviario de"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
     ]
   ],
   "plenipotenciarios": [
@@ -45057,6 +45351,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "plus": [
@@ -45415,6 +45715,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-28",
+      "Artículo 561-28. Árboles o arbustos que se renuevan o r"
     ]
   ],
   "platipus": [
@@ -46117,6 +46429,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-230",
       "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "plantados": [
@@ -46155,6 +46485,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Zona de influencia."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-5",
+      "Artículo 546-5. Distancia de plantaciones."
     ]
   ],
   "plaga": [
@@ -46705,6 +47047,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title6",
+      "art-80",
+      "Artículo 80. Reclamación previa a la vía judicial civil"
     ]
   ],
   "platica": [
@@ -46901,6 +47249,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
     ]
   ],
   "plumas": [
@@ -47847,6 +48201,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-9",
+      "Artículo 546-9. Paso del agua."
     ]
   ],
   "pliegues": [
@@ -48127,6 +48493,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-5",
+      "Artículo 542-5. Plantaciones en suelo ajeno."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-11",
+      "Artículo 542-11. Actuación de mala fe."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-6",
+      "Artículo 546-6. Ramas y raíces provenientes de fincas v"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-4",
+      "Artículo 564-4. Régimen jurídico voluntario."
     ]
   ],
   "plantare": [
@@ -48197,6 +48593,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejecución e impugnación de los actos y reso"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-6",
+      "Artículo 6. Plantaciones de viñas."
     ]
   ],
   "plastes": [
@@ -48417,6 +48819,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-22",
       "Artículo 22. Calidad del parque inmobiliario."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57",
+      "Artículo 57. Planes de ordenación urbanística municipal"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de las figuras de planeamien"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-7",
+      "Artículo 7. Tramas urbanas consolidadas (TUC)."
     ]
   ],
   "plurilinguismo": [
@@ -48577,6 +48997,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. El Plan de infraestructuras de transporte d"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-120",
+      "Artículo 120. Gastos de urbanización a cargo de las per"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
     ]
   ],
   "plantearen": [
@@ -49285,6 +49717,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. Los programas supralocales específicos de "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-77",
+      "Artículo 77. Formulación de figuras del planeamiento ur"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de los planes de ordenación ur"
     ]
   ],
   "plurifamiliar": [
@@ -49307,6 +49751,78 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ]
+  ],
+  "platercaex": [
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-43",
+      "Artículo 43. Instrumentos."
+    ]
+  ],
+  "plurimunicipales": [
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-77",
+      "Artículo 77. Formulación de figuras del planeamiento ur"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-79",
+      "Artículo 79. Funciones de la Comisión de Territorio de "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-80",
+      "Artículo 80. Competencias de las comisiones territorial"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-91",
+      "Artículo 91. Silencio administrativo positivo en la apr"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-96",
+      "Artículo 96. Modificación de las figuras del planeamien"
+    ]
+  ],
+  "plantan": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-11",
+      "Artículo 542-11. Actuación de mala fe."
+    ]
+  ],
+  "planten": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-5",
+      "Artículo 546-5. Distancia de plantaciones."
+    ]
+  ],
+  "plantarlos": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-5",
+      "Artículo 546-5. Distancia de plantaciones."
+    ]
+  ],
+  "plurienales": [
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-17",
+      "Artículo 17. Presupuesto."
     ]
   ]
 };

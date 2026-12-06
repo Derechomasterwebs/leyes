@@ -289,6 +289,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-136",
       "Artículo 136. Exenciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones del ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de desarrollo urbanístico sostenib"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "globales": [
@@ -2215,6 +2239,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title7",
       "art-79",
       "Artículo 79. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-9",
+      "Artículo 9. Derecho de acceso a los servicios sociales."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-26",
+      "Artículo 26. Criterios de intervención."
     ]
   ],
   "glp": [

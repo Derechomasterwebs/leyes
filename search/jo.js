@@ -3723,6 +3723,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-231-30",
       "Artículo 231-30. Derecho al ajuar de la vivienda."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-21",
+      "Artículo 421-21. Memorias testamentarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-21",
+      "Artículo 427-21. Extensión del legado."
     ]
   ],
   "joyeria": [
@@ -4051,6 +4063,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-12",
+      "Artículo 12. Domicilio y ámbito territorial de actuació"
     ]
   ],
   "joiosa": [

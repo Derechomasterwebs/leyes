@@ -457,6 +457,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-153",
       "Artículo 153. Modificación de la Ley 15/2007 (Agencia C"
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-9",
+      "Artículo 9. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-59",
+      "Artículo 59. Rescate de la concesión."
     ]
   ],
   "totalidad": [
@@ -3627,6 +3639,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Infracciones muy graves específicas en"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitud."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-60",
+      "Artículo 60. Informe urbanístico."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "totalmente": [
@@ -8265,6 +8301,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-43",
       "Artículo 43. Tramitación del expediente."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-43",
+      "Artículo 43. Informes de fiscalización puntuales."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-56",
+      "Artículo 56. Medidas específicas de ordenación de los p"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title10",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "tomo": [
@@ -8471,6 +8525,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-65",
       "Artículo 65. Supuestos de exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-59",
+      "Artículo 59. Supuestos de exención de responsabilidad."
     ]
   ],
   "toxicomania": [
@@ -15033,6 +15093,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-116",
+      "Artículo 116. Importe de las tasas portuarias."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-4",
+      "Artículo 531-4. Clases de tradición."
     ]
   ],
   "tomadora": [
@@ -17429,6 +17507,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-14",
+      "Artículo 461-14. Aceptación de la herencia a beneficio "
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title6",
+      "art-53",
+      "Artículo 53. Anteproyecto de presupuesto."
     ]
   ],
   "tomen": [
@@ -18175,6 +18277,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-34",
+      "Artículo 34. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-4",
+      "Artículo 531-4. Clases de tradición."
     ]
   ],
   "toxicomanos": [
@@ -19455,6 +19581,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. Adiestramiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-3",
+      "Artículo 412-3. Indignidad sucesoria."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "toga": [
@@ -20935,6 +21079,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-novies",
+      "Artículo 16 novies. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-24",
+      "Artículo 24. Tipos de gravamen."
     ]
   ],
   "toponimia": [
@@ -22759,6 +22927,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-8",
+      "Artículo 8. Umbral máximo de gastos destinados a vivien"
     ]
   ],
   "toxicidad": [
@@ -23403,6 +23577,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de intervención administrativa en "
     ]
   ],
   "tomarlo": [
@@ -23423,6 +23603,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-82",
       "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-15",
+      "Artículo 461-15. Toma de inventario."
     ]
   ],
   "tomarsele": [
@@ -24473,6 +24659,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-41",
       "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-37",
+      "Artículo 37. Solicitud."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis."
     ]
   ],
   "tocante": [
@@ -24621,6 +24819,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-33",
       "Artículo 33. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación de la gestión de los residuos"
     ]
   ],
   "topograficamente": [
@@ -24709,6 +24913,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-229",
+      "Artículo 229. Órdenes individuales."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-25",
+      "Artículo 25. Intervención administrativa de protección "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-60",
+      "Artículo 60. Atribuciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-12",
+      "Artículo 546-12. Estado de necesidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-14",
+      "Artículo 546-14. Inmisiones legítimas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-6",
+      "Artículo 566-6. Contenido accesorio de la servidumbre."
     ]
   ],
   "torre": [
@@ -25663,6 +25909,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del capítulo III de la Ley 8/2"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-octies",
+      "Artículo 16 octies. Base imponible."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-23",
+      "Artículo 23. Base imponible."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-26",
+      "Artículo 26. Gestión."
     ]
   ],
   "toleren": [
@@ -28513,6 +28789,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-86",
+      "Artículo 86. Situaciones excepcionales."
     ]
   ],
   "tobarra": [
@@ -29029,6 +29311,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "torrente": [
@@ -29247,6 +29547,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-232-28",
       "Artículo 232-28. Régimen."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422",
+      "Artículo 422-1. Nulidad del testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423",
+      "Artículo 423-1. Necesidad de institución de heredero."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-6",
+      "Artículo 423-6. Institución conjunta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-22",
+      "Artículo 427-22. Acciones del legatario y toma de poses"
     ]
   ],
   "torremocha": [
@@ -29963,6 +30287,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "toxicologicamente": [
@@ -30535,6 +30865,98 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-315-3",
       "Artículo 315-3. Calificación."
+    ]
+  ],
+  "torreferrussa": [
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
+    ]
+  ],
+  "toleran": [
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ]
+  ],
+  "tomasen": [
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
+    ]
+  ],
+  "tocoginecologo": [
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libre elección de médico y cen"
+    ]
+  ],
+  "torcido": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-11",
+      "Artículo 546-11. Edificaciones en mal estado y árboles "
+    ]
+  ],
+  "torneria": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-21",
+      "Artículo 568-21. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-22",
+      "Artículo 568-22. Titularidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-23",
+      "Artículo 568-23. Requisitos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-24",
+      "Artículo 568-24. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-25",
+      "Artículo 568-25. Limitaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-26",
+      "Artículo 568-26. Preferencia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-27",
+      "Artículo 568-27. Preferencia."
+    ]
+  ],
+  "tolerarlos": [
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ]
 };

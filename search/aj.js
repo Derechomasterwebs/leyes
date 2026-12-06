@@ -3947,6 +3947,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-25",
       "Artículo 25. Libro del edificio."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación de los pliegos de condiciones"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-18",
+      "Artículo 568-18. Requisitos."
     ]
   ],
   "ajena": [
@@ -10941,6 +10965,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Derecho de las personas a no ser perju"
     ]
   ],
   "ajustandose": [
@@ -14405,6 +14435,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-52",
       "Artículo 52. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title4",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-206",
+      "Artículo 206. Restauración de la realidad física altera"
     ]
   ],
   "ajeno": [
@@ -15277,6 +15325,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-159",
       "Artículo 159. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-13",
+      "Artículo 531-13. Garantía de conformidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-5",
+      "Artículo 542-5. Plantaciones en suelo ajeno."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-6",
+      "Artículo 542-6. Cultivos en suelo ajeno."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-7",
+      "Artículo 542-7. Construcción en suelo ajeno con valor s"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-9",
+      "Artículo 542-9. Construcción en suelo ajeno con valor s"
     ]
   ],
   "ajuar": [
@@ -15739,6 +15817,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-40",
       "Artículo 40. Información a ofrecer en el arrendamiento "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-73",
+      "Artículo 73. Clasificación."
     ]
   ],
   "ajustarla": [
@@ -15945,6 +16029,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-36",
       "Artículo 36. Obras e instalaciones permitidas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-46",
+      "Artículo 553-45. Contribución al pago de los gastos com"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-49",
+      "Artículo 553-48. Configuración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-51",
+      "Artículo 553-50. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-56",
+      "Artículo 553-55. Elementos comunes."
     ]
   ],
   "ajos": [
@@ -16015,6 +16123,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-65",
+      "Artículo 65. Planes parciales urbanísticos."
     ]
   ],
   "ajustadores": [

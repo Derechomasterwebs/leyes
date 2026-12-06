@@ -6113,6 +6113,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-4",
+      "Artículo 566-4. Contenido general del derecho de servid"
     ]
   ],
   "documentos": [
@@ -8255,6 +8267,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-90",
       "Artículo 90. Uso de los inmuebles de titularidad públic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-13",
+      "Artículo 531-13. Garantía de conformidad."
     ]
   ],
   "donaciones": [
@@ -12675,6 +12699,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-29",
       "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "domicilio": [
@@ -22539,6 +22569,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-35",
       "Artículo 35. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones públicas"
     ]
   ],
   "domingos": [
@@ -23301,6 +23337,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-46",
       "Artículo 46. Hospitalización."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-30",
+      "Artículo 30. Atención primaria de la salud."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-82",
+      "Artículo 82. Hospitales del Servicio Canario de la Salu"
     ]
   ],
   "dotados": [
@@ -24877,6 +24931,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-311-4",
       "Artículo 311-4. Denominación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "dota": [
@@ -25269,6 +25341,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y contenido del DOGC."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title5",
+      "art-18",
+      "Artículo 18. Dotación del Fondo."
     ]
   ],
   "dotada": [
@@ -25895,6 +25973,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Áreas básicas policiales."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-59",
+      "Artículo 59. Organización."
     ]
   ],
   "dolor": [
@@ -26865,6 +26949,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-32",
       "Artículo 32. La familia en el ámbito de la escuela."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-7",
+      "Artículo 451-7. Atribución a título de herencia o de le"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-43",
+      "Artículo 43. Composición de los residuos municipales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "doctrina": [
@@ -27425,6 +27527,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-2",
+      "Artículo 111-2. Interpretación e integración."
     ]
   ],
   "documentales": [
@@ -28805,6 +28913,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "documentar": [
@@ -30581,6 +30701,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-42",
+      "Artículo 42. Sujeto pasivo."
     ]
   ],
   "dolencia": [
@@ -30867,6 +30993,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-38",
       "Artículo 38. Cuantía y determinación de las cuotas."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "domiciliada": [
@@ -32047,6 +32191,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-55",
+      "Artículo 55. Documentación de las actuaciones de contro"
     ]
   ],
   "doloso": [
@@ -32913,6 +33063,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-7",
+      "Artículo 7. El director o directora."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-7",
+      "Artículo 547-7. Facultades del titular sucesivo."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "dominadas": [
@@ -34215,6 +34401,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-211-6",
       "Artículo 211-6. Requisitos formales de la documentación"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-101",
+      "Artículo 101. Servicio de recepción de desechos."
     ]
   ],
   "dotar": [
@@ -35677,6 +35869,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-24",
       "Artículo 24. Limitación del gasto público."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "documentada": [
@@ -36183,6 +36381,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-97",
       "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-12",
+      "Artículo 12. Exenciones."
     ]
   ],
   "dolosa": [
@@ -36617,6 +36821,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-14",
+      "Artículo 429-14. Cese."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-23",
+      "Artículo 23. Recusación."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title10",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "dotandola": [
@@ -37411,6 +37633,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-333-2",
       "Artículo 333-2. Aplicación obligatoria."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "documenten": [
@@ -40487,6 +40715,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-145",
       "Artículo 145. Funciones."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de emergencia para la población."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-1",
+      "Artículo 1. Registro de Fianzas de los Contratos de Alq"
     ]
   ],
   "doctrinal": [
@@ -40519,6 +40765,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-17",
+      "Artículo 17. Publicidad de los informes y resoluciones."
     ]
   ],
   "dotarlos": [
@@ -41707,6 +41959,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "dopaje": [
@@ -42731,6 +42989,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-288",
       "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title4",
+      "art-16",
+      "Artículo 16. Régimen de incompatibilidades."
     ]
   ],
   "dominada": [
@@ -43437,6 +43707,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Responsabilidad de las asociaciones inscri"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "domesticos": [
@@ -44889,6 +45165,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-632-28",
       "Artículo 632-28. Requisitos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432",
+      "Artículo 432-1. Donaciones por causa de muerte."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-2",
+      "Artículo 432-2. Derecho aplicable."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-3",
+      "Artículo 432-3. Capacidad para otorgar donaciones por c"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-4",
+      "Artículo 432-4. Adquisición por el donatario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-5",
+      "Artículo 432-5. Ineficacia de las donaciones por causa "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-22",
+      "Artículo 451-22. Inoficiosidad legitimaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
     ]
   ],
   "donativo": [
@@ -45111,6 +45441,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-632-26",
       "Artículo 632-26. Requisitos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
     ]
   ],
   "doblemente": [
@@ -45493,6 +45829,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-21",
       "Artículo 21 modificación del artículo 75.3 del texto re"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-47",
+      "Artículo 47. Padrón."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-47-bis",
+      "Artículo 47 bis. Pago y domiciliación."
     ]
   ],
   "dolencias": [
@@ -45695,6 +46049,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen de utilización del sistema portuar"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-57",
+      "Artículo 553-56. Restricciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-4",
+      "Artículo 556-4. Constitución."
     ]
   ],
   "documentes": [
@@ -46225,6 +46609,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-642-3",
       "Artículo 642-3. Bonificación por la escritura pública d"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-95",
+      "Artículo 95. Actos, informes y certificaciones."
     ]
   ],
   "domiciliarias": [
@@ -48187,6 +48577,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del artículo 31 de la Ley 26/"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-7",
+      "Artículo 531-7. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-8",
+      "Artículo 531-8. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-9",
+      "Artículo 531-9. Modalidades."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-10",
+      "Artículo 531-10. Capacidad de los donantes."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-12",
+      "Artículo 531-12. Forma."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-13",
+      "Artículo 531-13. Garantía de conformidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-14",
+      "Artículo 531-14. Acreedores de los donantes."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-16",
+      "Artículo 531-16. Donación condicional y a plazo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-18",
+      "Artículo 531-18. Donación con carga o modal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-22",
+      "Artículo 531-22. Pluralidad de donatarios."
     ]
   ],
   "dote": [
@@ -48939,6 +49401,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-23",
       "Artículo 23. Recursos y servicios."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57",
+      "Artículo 57. Planes de ordenación urbanística municipal"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "doctoradas": [
@@ -49269,6 +49743,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-311-9",
       "Artículo 311-9. Fundaciones y asociaciones reguladas po"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "dorado": [
@@ -50749,6 +51235,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-53",
       "Artículo 53. Protección."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "doras": [
@@ -51449,6 +51941,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-41",
       "Artículo 41. Consulta a las Administraciones públicas a"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto de dominio público portuario."
     ]
   ],
   "dorso": [
@@ -51807,6 +52305,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-3",
+      "Artículo 412-3. Indignidad sucesoria."
     ]
   ],
   "dominacion": [
@@ -52343,6 +52847,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title14",
       "art-465",
       "Artículo 465. Participación de otras sociedades en la c"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-47-bis",
+      "Artículo 47 bis. Pago y domiciliación."
     ]
   ],
   "domicilie": [
@@ -52763,6 +53273,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Las directrices de ordenación del litoral."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-42",
+      "Art. 42. Acción de fomento."
     ]
   ],
   "domiciliarla": [
@@ -52785,6 +53301,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
     ]
   ],
   "dossier": [
@@ -54407,6 +54929,90 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-682-7",
       "Artículo 682-7. Plazo de resolución en los procedimient"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-7",
+      "Artículo 427-7. Personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-2",
+      "Artículo 432-2. Derecho aplicable."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-7",
+      "Artículo 531-7. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-8",
+      "Artículo 531-8. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-12",
+      "Artículo 531-12. Forma."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-13",
+      "Artículo 531-13. Garantía de conformidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-16",
+      "Artículo 531-16. Donación condicional y a plazo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-17",
+      "Artículo 531-17. Donación remuneratoria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-18",
+      "Artículo 531-18. Donación con carga o modal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-20",
+      "Artículo 531-20. Donación con reserva de la facultad de"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-21",
+      "Artículo 531-21. Capacidad de los donatarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-22",
+      "Artículo 531-22. Pluralidad de donatarios."
     ]
   ],
   "dona": [
@@ -54831,6 +55437,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
     ]
   ],
   "dosificadores": [
@@ -55569,6 +56181,26 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de las tramas urbanas consolid"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-35",
+      "Artículo 35. Publicidad de las sanciones."
+    ]
+  ],
+  "documentalistas": [
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-14",
+      "Art. 14. Consejo Rector: composición y funciones."
     ]
   ]
 };

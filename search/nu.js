@@ -7129,6 +7129,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title1",
+      "art-6",
+      "Artículo 6. Tramitación."
     ]
   ],
   "nulo": [
@@ -8025,6 +8031,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-112-3",
       "Artículo 112-3. Irrenunciabilidad de los derechos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422",
+      "Artículo 422-1. Nulidad del testamento."
     ]
   ],
   "nula": [
@@ -8801,6 +8813,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-89",
       "Artículo 89. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-5",
+      "Artículo 422-5. Nulidad parcial."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-11",
+      "Artículo 423-11. Motivos ilícitos o erróneos en la inst"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-17",
+      "Artículo 423-17. Condiciones ilícitas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-11",
+      "Artículo 431-11. Consecuencias de la nulidad."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-10",
+      "Artículo 121-10. Renuncia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-28",
+      "Artículo 569-28. Obligaciones garantizadas por una hipo"
     ]
   ],
   "nulas": [
@@ -9487,6 +9541,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-54",
       "Artículo 54. Nulidad de autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-2",
+      "Artículo 422-2. Nulidad de disposiciones testamentarias"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-9",
+      "Artículo 431-9. Nulidad de los pactos sucesorios y sus "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-10",
+      "Artículo 461-10. Nulidad por falta de capacidad o vicio"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-11",
+      "Artículo 11. Nulidad de las reservas de dispensación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-9",
+      "Artículo 553-9. Escritura de constitución y constancia "
     ]
   ],
   "nulos": [
@@ -15009,6 +15093,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-34",
       "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-46",
+      "Artículo 46. Expediente administrativo."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "numismatico": [
@@ -16731,6 +16827,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones del Instituto son las siguien"
     ]
   ],
   "nupcias": [
@@ -18629,6 +18731,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-39",
       "Artículo 39. Determinaciones sobre las edificabilidades"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación obligatoria de tribunales calif"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
     ]
   ],
   "num": [
@@ -18943,6 +19057,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-12",
+      "Artículo 12. Domicilio y ámbito territorial de actuació"
     ]
   ],
   "nutren": [
@@ -19543,6 +19681,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-682-11",
       "Artículo 682-11. Aplazamiento y fraccionamiento por los"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-11",
+      "Artículo 552-11. Procedimiento de la división."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
     ]
   ],
   "nudo": [
@@ -19923,6 +20073,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-15",
       "Artículo 15. Tipología."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-35",
+      "Artículo 427-35. Legado de usufructo sucesivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
     ]
   ],
   "numeral": [
@@ -20559,6 +20721,144 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-22",
+      "Artículo 553-22. Asistencia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-7",
+      "Artículo 561-7. Inventario, caución, determinación de l"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-8",
+      "Artículo 561-8. Daños a los bienes usufructuados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-9",
+      "Artículo 561-9. Disposición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-10",
+      "Artículo 561-10. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-12",
+      "Artículo 561-12. Gastos del usufructo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-13",
+      "Artículo 561-13. Usufructo de finca hipotecada."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-18",
+      "Artículo 561-18. Usufructo de bienes asegurados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-20",
+      "Artículo 561-20. Acciones de defensa del usufructo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-22",
+      "Artículo 561-22. Disposición con el consentimiento ajen"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-23",
+      "Artículo 561-23. Disposición en caso de necesidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-29",
+      "Artículo 561-29. Árboles o arbustos que no se renuevan "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-32",
+      "Artículo 561-32. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-34",
+      "Artículo 561-34. El usufructo de participaciones en fon"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-36",
+      "Artículo 561-36. Derechos de los usufructuarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-37",
+      "Artículo 561-37. Comisiones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-563-4",
+      "Artículo 563-4. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-27",
+      "Artículo 568-27. Preferencia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-32",
+      "Artículo 569-32. Hipoteca del usufructo universal."
     ]
   ],
   "numericamente": [
@@ -21313,6 +21613,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
     ]
   ],
   "numera": [
@@ -21489,6 +21795,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-58",
+      "Artículo 58. Financiación."
     ]
   ],
   "numerario": [
@@ -22227,6 +22539,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-322-4",
       "Artículo 322-4. Las actas de inspección."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-63",
+      "Artículo 63. Expediente."
     ]
   ],
   "numerado": [
@@ -22925,6 +23243,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-8",
       "Artículo 8. Indicación cuantitativa de ciertos ingredie"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
     ]
   ],
   "nutriran": [
@@ -23205,6 +23529,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-39",
+      "Artículo 39. Creación de impuestos ambientales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-40",
+      "Artículo 40. Objeto y naturaleza."
     ]
   ],
   "nules": [

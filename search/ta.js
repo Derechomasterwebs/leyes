@@ -4253,6 +4253,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-44",
+      "Artículo 44. Formas de gestión."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title9",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "tasa": [
@@ -6473,6 +6509,72 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-236-11",
       "Artículo 236-11. Ejercicio de la potestad parental en c"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-13",
+      "Artículo 426-13. Forma expresa y tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-15",
+      "Artículo 426-15. Presunción de condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-34",
+      "Artículo 426-34. Extinción de la cuarta trebeliánica o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-4",
+      "Artículo 429-4. Aceptación, excusa y renuncia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-5",
+      "Artículo 461-5. Aceptación tácita de la herencia."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-24",
+      "Artículo 24. Instrucción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-176",
+      "Artículo 176. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-22",
+      "Artículo 22. Vigencia y caducidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-25",
+      "Artículo 531-25. Interrupción."
     ]
   ],
   "tareas": [
@@ -8067,6 +8169,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-313-3",
       "Artículo 313-3. Libros de actas y otros libros o regist"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-57",
+      "Artículo 57. Distinciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas de apoyo y protección."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-127",
+      "Artículo 127. Atribuciones."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de control."
     ]
   ],
   "taquillas": [
@@ -9537,6 +9663,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-331-3",
       "Artículo 331-3. Infracciones en materia de transaccione"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-3",
+      "Artículo 425-3. Sustitución vulgar expresa y tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-8",
+      "Artículo 425-8. Sustitución pupilar tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-13",
+      "Artículo 426-13. Forma expresa y tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-34",
+      "Artículo 426-34. Extinción de la cuarta trebeliánica o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-44",
+      "Artículo 427-44. Extinción de la cuarta falcidia o cuot"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-3",
+      "Artículo 461-3. Formas de aceptación de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-5",
+      "Artículo 461-5. Aceptación tácita de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-4",
+      "Artículo 462-4. Derecho de acrecer en los fideicomisos."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-60",
+      "Artículo 60. Informe urbanístico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-38",
+      "Artículo 569-38. Hipoteca en garantía de pensiones peri"
     ]
   ],
   "tablon": [
@@ -12759,6 +12945,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación."
     ]
   ],
   "tabaquica": [
@@ -17277,6 +17469,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-35",
       "Artículo 35. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones públicas"
     ]
   ],
   "talonarios": [
@@ -18127,6 +18325,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-101",
+      "Artículo 101. Servicio de recepción de desechos."
     ]
   ],
   "tarjetas": [
@@ -19151,6 +19355,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title8",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "tafia": [
@@ -20287,6 +20497,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-39",
       "Artículo 39. Utilización de la zona de afectación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-ter",
+      "Artículo 187 ter. Actos no sujetos a intervención media"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-188",
+      "Artículo 188. Régimen jurídico de las licencias urbanís"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-213",
+      "Artículo 213. Infracciones urbanísticas muy graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-214",
+      "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
     ]
   ],
   "tampones": [
@@ -22953,6 +23199,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
     ]
   ],
   "taric": [
@@ -24235,6 +24487,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-21",
       "Artículo 21. Jóvenes y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "tamanos": [
@@ -24351,6 +24609,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "tacticos": [
@@ -25099,6 +25363,180 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-6",
+      "Artículo 463-6. Disposición de la cuota hereditaria."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-15",
+      "Artículo 15. Transmisión de olivos monumentales."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-60",
+      "Artículo 60. Programas de actuación urbanística municip"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-172",
+      "Artículo 172. Áreas destinadas al patrimonio público de"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-173",
+      "Artículo 173. Derecho legal de tanteo."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-174",
+      "Artículo 174. Ejercicio de los derechos de tanteo y de "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-55",
+      "Artículo 55. Transmisión de la concesión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-104",
+      "Artículo 104. Cesión de elementos portuarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-4",
+      "Artículo 552-4. Derechos de adquisición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-5",
+      "Artículo 556-5. Inscripción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-8",
+      "Artículo 556-8. Facultades del propietario formal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-10",
+      "Artículo 556-10. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-10",
+      "Artículo 561-10. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-5",
+      "Artículo 565-5. La transmisibilidad de la finca y del c"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-23",
+      "Artículo 565-23. El derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-24",
+      "Artículo 565-24. El ejercicio del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-27",
+      "Artículo 565-27. Pérdida del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568",
+      "Artículo 568-1. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-6",
+      "Artículo 568-6. Contenido del título de constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-7",
+      "Artículo 568-7. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-13",
+      "Artículo 568-13. Duración."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-14",
+      "Artículo 568-14. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-15",
+      "Artículo 568-15. Conversión del tanteo en retracto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-27",
+      "Artículo 568-27. Preferencia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-35",
+      "Artículo 569-35. Hipoteca sobre los derechos de adquisi"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "tangible": [
@@ -25729,6 +26167,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Titularidad de las carreteras."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-227",
+      "Artículo 227. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-20",
+      "Art. 20. Patrimonio bibliográfico de las bibliotecas pú"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-33",
+      "Art. 33. Bibliotecas centrales urbanas."
     ]
   ],
   "taximetro": [
@@ -25797,6 +26253,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-39",
       "Artículo 39. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title4",
+      "art-31",
+      "Artículo 31. Tarifas."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title4",
+      "art-32",
+      "Artículo 32. Taxímetro."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -25937,6 +26417,240 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen administrativo."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de otorgamiento de las licencias de"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación del número de licencias."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencias estacionales."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-8",
+      "Artículo 8. Titularidad de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-9",
+      "Artículo 9. Vigencia y suspensión de las licencias."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-10",
+      "Artículo 10. Transmisión de las licencias."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro de licencias."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-13",
+      "Artículo 13. Tasas."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-14",
+      "Artículo 14. Condiciones de las autorizaciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-16",
+      "Artículo 16. Exigencia de licencia."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para el otorgamiento de los títulos"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-19",
+      "Artículo 19. Conductores."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-20",
+      "Artículo 20. Vehículos."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-21",
+      "Artículo 21. Contratación del servicio."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-22",
+      "Artículo 22. Inicio de los servicios interurbanos de ta"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-23",
+      "Artículo 23. Coordinación intermunicipal."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-24",
+      "Artículo 24. Otras condiciones de prestación de los ser"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento del uso de la lengua catalana."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-28",
+      "Artículo 28. Formación."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-30",
+      "Artículo 30. Incorporación de nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title4",
+      "art-31",
+      "Artículo 31. Tarifas."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title4",
+      "art-32",
+      "Artículo 32. Taxímetro."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title5",
+      "art-33",
+      "Artículo 33. Creación del Consejo Catalán del Taxi."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title5",
+      "art-34",
+      "Artículo 34. Composición."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title5",
+      "art-35",
+      "Artículo 35. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-36",
+      "Artículo 36. Inspección."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-37",
+      "Artículo 37. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-43",
+      "Artículo 43. Órganos competentes."
     ]
   ],
   "tardia": [
@@ -26639,6 +27353,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-27",
       "Artículo 27. Tramos de renta."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-9",
+      "Artículo 565-9. Procedimiento judicial sumario."
     ]
   ],
   "tasan": [
@@ -26665,6 +27385,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-5",
+      "Artículo 569-5. Constitución."
     ]
   ],
   "tasaran": [
@@ -27603,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-8",
+      "Artículo 562-8. Usos especiales."
     ]
   ],
   "tarifados": [
@@ -28521,6 +29253,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-37",
+      "Artículo 37. Comprobación de subvenciones."
     ]
   ],
   "tacitos": [
@@ -29193,6 +29931,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title8",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "tarifacion": [
@@ -29297,6 +30041,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para evitar la pobreza energética."
     ]
   ],
   "tasarse": [
@@ -29391,6 +30141,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-244",
       "Artículo 244."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-17",
+      "Artículo 421-17. Requisitos de validez."
     ]
   ],
   "tasar": [
@@ -32667,6 +33429,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-26",
+      "Artículo 426-26. Facultades del fiduciario."
     ]
   ],
   "tablero": [
@@ -32851,6 +33619,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
     ]
   ],
   "tabicado": [
@@ -34191,6 +34965,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
     ]
   ],
   "tambuchos": [
@@ -34499,6 +35279,68 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ]
+  ],
+  "tarda": [
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión para la Facilitación de la Activi"
+    ]
+  ],
+  "tarimas": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
+    ]
+  ],
+  "ta1": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-163",
+      "Artículo 163. Cuota tributaria."
+    ]
+  ],
+  "taxistas": [
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación."
+    ]
+  ],
+  "tados": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-4",
+      "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ]
+  ],
+  "tarifariamente": [
+    [
+      "BOE-A-1987-14661",
+      "title9",
+      "art-48",
+      "Artículo 48."
+    ]
+  ],
+  "ta4": [
+    [
+      "BOE-A-2022-7705",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de la tasa de la pesca fresca."
     ]
   ]
 };

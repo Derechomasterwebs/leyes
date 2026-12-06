@@ -8191,6 +8191,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-65",
       "Artículo 65. Regulación de las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-10",
+      "Artículo 10. Conocimiento de los olivos monumentales y "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-99",
+      "Artículo 99. Servicio de remolque portuario."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Inicio de actuaciones."
     ]
   ],
   "guie": [
@@ -10679,6 +10697,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-235-48",
       "Artículo 235-48. Apellidos del adoptado."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title1",
+      "art-5",
+      "Artículo 5. Numeración de los artículos."
     ]
   ],
   "guarderia": [
@@ -12865,6 +12889,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos generales y normas de conducta."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de protección de mujeres víctimas "
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "guiara": [
@@ -12977,6 +13013,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-7",
+      "Artículo 7. Deberes en el marco del modelo de relación "
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-12",
+      "Artículo 12. Portal único para las actividades económic"
     ]
   ],
   "guiar": [
@@ -13219,6 +13267,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipología de actuaciones sobre el paisaje."
     ]
   ],
   "guardas": [
@@ -13671,6 +13725,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title13",
       "art-198",
       "Artículo 198. Financiación del primer ciclo de educació"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "guarismos": [
@@ -13849,6 +13909,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-117",
       "Artículo 117. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-8",
+      "Artículo 464-8. Reglas de adjudicación."
     ]
   ],
   "guardadas": [
@@ -15605,6 +15671,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-14",
       "Artículo 14. Registro de instalaciones y comprobaciones"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-4",
+      "Artículo 531-4. Clases de tradición."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "guarnicion": [
@@ -16981,6 +17059,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-195",
       "Artículo 195. Protección de los términos referidos a la"
+    ]
+  ],
+  "guardamuelles": [
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-227",
+      "Artículo 227. Inspección y vigilancia."
     ]
   ]
 };

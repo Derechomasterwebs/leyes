@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["ue"] = {
       "art-1",
       "Artículo 1. Supresión de la Representación Permanente d"
     ]
+  ],
+  "uedan": [
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-110",
+      "Artículo 110. Contenido."
+    ]
   ]
 };

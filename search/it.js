@@ -1853,6 +1853,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-225-2",
       "Artículo 225-2. Relaciones de consumo ambulantes o itin"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de intervención administrativa en "
     ]
   ],
   "italia": [
@@ -3301,6 +3307,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-26",
       "Artículo 26. Jóvenes y medio rural."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ites": [

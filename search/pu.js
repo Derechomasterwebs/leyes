@@ -21445,6 +21445,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-323",
       "Artículo 323. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-4",
+      "Artículo 423-4. Institución vitalicia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-8",
+      "Artículo 461-8. Aceptación forzosa de la herencia."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "publicitarias": [
@@ -21945,6 +21969,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-60",
       "Artículo 60. Graduación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-215",
+      "Artículo 215. Infracciones urbanísticas leves."
     ]
   ],
   "publicara": [
@@ -23933,6 +23963,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-312-5",
       "Artículo 312-5. Principio de responsabilidad."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-58",
+      "Artículo 58. Publicación de los actos administrativos."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-115",
+      "Artículo 115. Procedimiento y expediente."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-15",
+      "Artículo 15. Instrucciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-30",
+      "Artículo 30. Notificación y publicidad."
     ]
   ],
   "publicacion": [
@@ -25407,6 +25473,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-15",
       "Artículo 15. Objeto y contenido del Inventario."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-19",
+      "Artículo 19. Base de Datos de Subvenciones de la Comuni"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-28",
+      "Artículo 28. Situaciones de suspensión voluntaria en la"
     ]
   ],
   "publicado": [
@@ -28993,6 +29071,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-39",
       "Artículo 39. Contenido."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-2",
+      "Artículo 451-2. Nacimiento del derecho a legítima y ace"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-9",
+      "Artículo 461-9. Capacidad para aceptar y repudiar la he"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-17",
+      "Artículo 461-17. Aceptación pura y simple de la herenci"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-18",
+      "Artículo 461-18. Efectos de la aceptación pura y simple"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
     ]
   ],
   "puntual": [
@@ -29763,6 +29871,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-166",
       "Artículo 166. Modificación de la Ley 18/2007 (derecho a"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-51",
+      "Artículo 51. Organización y funcionamiento del Consejo "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-95",
+      "Artículo 95. Revisión de los planes de ordenación urban"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-117",
+      "Artículo 117. Gestión urbanística integrada y gestión u"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Criterios generales."
     ]
   ],
   "puestas": [
@@ -30817,6 +30961,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-136",
       "Artículo 136. Incumplimiento de los deberes de conviven"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Criterios generales."
     ]
   ],
   "publicandose": [
@@ -34535,6 +34703,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title5",
+      "art-23",
+      "Artículo 23. Concepto, objeto y contenido."
     ]
   ],
   "pueblo": [
@@ -36253,6 +36427,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-127",
       "Artículo 127. Igualdad de género en el desarrollo rural"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-81",
+      "Artículo 81. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "publicarlas": [
@@ -36303,6 +36489,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-14",
       "Artículo 14. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
     ]
   ],
   "pusiera": [
@@ -36761,6 +36953,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-108",
       "Artículo 108. Subasta con proposición económica en sobr"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-7",
+      "Artículo 569-7. Realización del valor del bien mueble r"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-8",
+      "Artículo 569-8. Realización del valor de la finca o del"
     ]
   ],
   "pujar": [
@@ -39439,6 +39643,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-8",
+      "Artículo 8. Promoción de los productos derivados de los"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-11",
+      "Artículo 11. Prohibición de actuaciones contra los oliv"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-53",
+      "Artículo 53. Usos y obras de carácter provisional."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-563",
+      "Artículo 563-1. Concepto y régimen jurídico."
     ]
   ],
   "publicitario": [
@@ -40803,6 +41037,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-44",
       "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "puntuales": [
@@ -41327,6 +41567,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22. Permisos de flexibilidad horaria recuperab"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-36",
+      "Artículo 36. Función fiscalizadora e informes."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-43",
+      "Artículo 43. Informes de fiscalización puntuales."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicidad de los informes."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-120",
+      "Artículo 120. Gastos de urbanización a cargo de las per"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "punible": [
@@ -42899,6 +43193,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-26",
+      "Artículo 26. Situación de las personas integradas en la"
     ]
   ],
   "publiquen": [
@@ -43411,6 +43711,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Comunicación, imagen, publicidad instituci"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-54",
+      "Artículo 54. Participación pública en planes y programa"
     ]
   ],
   "pudo": [
@@ -44433,6 +44739,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-139",
+      "Artículo 139. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
     ]
   ],
   "publicando": [
@@ -44585,6 +44909,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-67",
+      "Artículo 67. Audiencia."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-68",
+      "Artículo 68. Información pública."
     ]
   ],
   "purificado": [
@@ -44667,6 +45003,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-36",
+      "Artículo 36. Listas de empleo adicionales por concurso "
     ]
   ],
   "pujas": [
@@ -44807,6 +45149,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "punta": [
@@ -45115,6 +45463,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-5",
       "Artículo 5. Reducción de tarifas eléctricas de consumid"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-163",
+      "Artículo 163. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-186",
+      "Artículo 186. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "publiciten": [
@@ -45281,6 +45653,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de las tramas urbanas consolid"
     ]
   ],
   "publicandolas": [
@@ -45955,6 +46333,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-237-10",
       "Artículo 237-10. Cumplimiento de la obligación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento."
     ]
   ],
   "puntuaciones": [
@@ -46319,6 +46709,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-82",
+      "Artículo 82. Prevención y control de la contaminación a"
     ]
   ],
   "pupilos": [
@@ -46401,6 +46797,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-25",
       "Artículo 25. Prelación de las ayudas."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "pusiese": [
@@ -47181,6 +47583,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "pugna": [
@@ -49003,6 +49411,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-26",
       "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-3",
+      "Artículo 425-3. Sustitución vulgar expresa y tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-6",
+      "Artículo 425-6. Naturaleza de la sustitución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-7",
+      "Artículo 425-7. Principio de troncalidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-8",
+      "Artículo 425-8. Sustitución pupilar tácita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-14",
+      "Artículo 425-14. Aplicación de las normas de la sustitu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-444",
+      "Artículo 444-1. Carácter troncal de los bienes."
     ]
   ],
   "puigmoreno": [
@@ -49649,6 +50093,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-72",
       "Artículo 72. Derecho al pleno resarcimiento."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "publicables": [
@@ -49909,6 +50359,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "pulgada": [
@@ -49917,6 +50373,46 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título VIII del texto refu"
+    ]
+  ],
+  "pugnan": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-6",
+      "Artículo 421-6. Interpretación de las disposiciones tes"
+    ]
+  ],
+  "pupilarmente": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-5",
+      "Artículo 425-5. Designación de sustituto."
+    ]
+  ],
+  "pupilares": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-7",
+      "Artículo 425-7. Principio de troncalidad."
+    ]
+  ],
+  "puber": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-8",
+      "Artículo 425-8. Sustitución pupilar tácita."
+    ]
+  ],
+  "publiciana": [
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-7",
+      "Artículo 522-7. Protección."
     ]
   ]
 };

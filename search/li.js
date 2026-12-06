@@ -5677,6 +5677,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "libremente": [
@@ -20799,6 +20805,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-54",
+      "Artículo 54. Otorgamiento y formalización de la concesi"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-162",
+      "Artículo 162. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-163",
+      "Artículo 163. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title6",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "liderazgo": [
@@ -21841,6 +21895,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. Prestadores de servicios turísticos de fue"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-4",
+      "Artículo 4. Catalogación de los olivos y olivares monum"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-6",
+      "Artículo 6. Catálogo de olivos y olivares monumentales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
     ]
   ],
   "licito": [
@@ -26741,6 +26819,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-35",
+      "Artículo 426-35. Facultades del fideicomisario sobre su"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-39",
+      "Artículo 39. Usos y actividades prohibidos."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-42",
+      "Artículo 42. Vertederos, vías de comunicación y conducc"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-58",
+      "Artículo 58. Publicación de los actos administrativos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-92",
+      "Artículo 92. Libertad de acceso y prohibición de monopo"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "librar": [
@@ -27393,6 +27519,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación funcional."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de las tramas urbanas consolid"
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-10",
+      "Artículo 10. Catálogos del paisaje."
     ]
   ],
   "litigios": [
@@ -28537,6 +28693,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
       "Artículo noveno. Modalidad procesal en materia de permi"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
     ]
   ],
   "licenciados": [
@@ -28947,6 +29109,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "limiten": [
@@ -30459,6 +30627,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-631-31",
       "Artículo 631-31. Base de las reducciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-27",
+      "Artículo 427-27. Legados de dinero y demás activos fina"
     ]
   ],
   "liquidado": [
@@ -33077,6 +33251,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones a desarrollar y limitaciones."
     ]
   ],
   "liquidar": [
@@ -35149,6 +35329,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen lingüístico"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-7",
+      "Art. 7. Definición."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "linguistica": [
@@ -35913,6 +36111,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-81",
       "Artículo 81. Adición de un capítulo III al título XVIII"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen lingüístico"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento del uso de la lengua catalana."
     ]
   ],
   "linguisticos": [
@@ -36185,6 +36395,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-16",
       "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "libres": [
@@ -38503,6 +38725,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-77",
       "Artículo 77. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title3",
+      "art-8",
+      "Artículo 8. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title3",
+      "art-11",
+      "Artículo 11. Compatibilidad con el ejercicio de la doce"
     ]
   ],
   "licuados": [
@@ -43679,6 +43913,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "liquidativo": [
@@ -45761,6 +46019,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-11",
+      "Artículo 11. Prohibición de actuaciones contra los oliv"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-15",
+      "Artículo 15. Transmisión de olivos monumentales."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "licitaciones": [
@@ -46087,6 +46363,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-162",
       "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title5",
+      "art-24",
+      "Artículo 24. Constitución y objetivos."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "licitadores": [
@@ -47255,6 +47543,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-27",
       "Artículo 27. Jóvenes y cultura."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
     ]
   ],
   "litigiosas": [
@@ -47469,6 +47763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-24",
       "Artículo 24. Contratos de gestión de servicios públicos"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-15",
+      "Artículo 15. Cooperación institucional y sociedad civil"
     ]
   ],
   "licite": [
@@ -48571,6 +48871,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-131",
+      "Artículo 131. Liberación de obligaciones."
     ]
   ],
   "libradas": [
@@ -49077,6 +49383,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-631-7",
       "Artículo 631-7. Concepto de actividad empresarial o pro"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57-quater",
+      "Artículo 57 quater. Inventario de edificaciones en suel"
     ]
   ],
   "libranzas": [
@@ -49195,6 +49513,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-24",
       "Artículo 24. Imposibilidad de entrega de los envíos pos"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "litro": [
@@ -49647,6 +49971,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Infracciones muy graves específicas en"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "litros": [
@@ -51229,6 +51559,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-34",
+      "Artículo 34. Personas o entidades vinculadas con el ben"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-31",
+      "Artículo 31. Vinos de finca calificada."
     ]
   ],
   "lingotes": [
@@ -53061,6 +53403,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-193",
       "Artículo 193. Naturaleza y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-20",
+      "Artículo 20. Cargos directivos."
     ]
   ],
   "lienzos": [
@@ -54165,6 +54525,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-74",
+      "Artículo 74. Responsabilidades."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-123",
+      "Artículo 123. Entidades urbanísticas colaboradoras."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-122",
+      "Artículo 122. Garantías de la deuda tributaria."
     ]
   ],
   "literatura": [
@@ -54625,6 +55009,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-231-19",
       "Artículo 231-19. Contenido."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-2",
+      "Artículo 567-2. Constitución."
     ]
   ],
   "liquidadoras": [
@@ -54851,6 +55241,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
     ]
   ],
   "limitados": [
@@ -55537,6 +55933,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-4",
+      "Artículo 544-4. Legitimación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-545-4",
+      "Artículo 545-4. Limitaciones voluntarias."
     ]
   ],
   "limitativas": [
@@ -56811,6 +57219,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-26",
+      "Artículo 426-26. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-111",
+      "Artículo 111. Liberación de determinados bienes de las "
     ]
   ],
   "libere": [
@@ -58053,6 +58473,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-122",
       "Artículo 122. Liberación de la expropiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-33",
+      "Artículo 426-33. Detracción de la cuarta trebeliánica o"
     ]
   ],
   "librara": [
@@ -59131,6 +59557,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-70",
       "Artículo 70. Autonomía de las entidades del sector públ"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "liberado": [
@@ -60233,6 +60665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-27",
       "Artículo 27. Anticipos a Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-41",
+      "Artículo 41. Retención de pagos."
     ]
   ],
   "librados": [
@@ -60445,6 +60883,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-223",
       "Artículo 223."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-18",
+      "Artículo 18. Financiación de las actividades subvencion"
     ]
   ],
   "limita": [
@@ -60945,6 +61389,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-116",
       "Artículo 116. Régimen de relación y visitas."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-74",
+      "Artículo 74. Responsabilidades."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-37",
+      "Artículo 37. Residuos no admisibles en depósito control"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-66-bis",
+      "Artículo 66 bis. Participación de los ciudadanos en la "
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title8",
+      "art-90",
+      "Artículo 90. Valor probatorio."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "limpias": [
@@ -61109,6 +61589,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-48",
       "Artículo 48. Transición al vehículo eléctrico o cero em"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-57",
+      "Artículo 57. Funciones generales."
     ]
   ],
   "limpio": [
@@ -62599,6 +63085,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-35",
       "Artículo 35. Secretaría general."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "liquidan": [
@@ -62879,6 +63371,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-331-8",
       "Artículo 331-8. Fundaciones temporales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-8",
+      "Artículo 412-8. Efectos de la indignidad y la inhabilid"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-128",
+      "Artículo 128. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-60",
+      "Artículo 553-59. Extinción voluntaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-11",
+      "Artículo 554-11. Gastos generales y contribución de los"
     ]
   ],
   "liquidable": [
@@ -64487,6 +65003,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-42",
       "Artículo 42. Bienes litigiosos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-23",
+      "Artículo 427-23. Garantías del legado."
     ]
   ],
   "librador": [
@@ -64519,6 +65041,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-118",
       "Artículo 118. Presentación de posturas en sobre cerrado"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "limpios": [
@@ -64885,6 +65425,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-17",
+      "Artículo 568-17. Titularidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-18",
+      "Artículo 568-18. Requisitos."
     ]
   ],
   "linderos": [
@@ -66449,6 +67001,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-28",
       "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-38",
+      "Artículo 569-38. Hipoteca en garantía de pensiones peri"
     ]
   ],
   "limito": [
@@ -68113,6 +68671,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-514",
       "Artículo 514. Tarifas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-24",
+      "Artículo 24. Transportes y movilidad."
     ]
   ],
   "licuado": [
@@ -68749,6 +69313,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
     ]
   ],
   "litisconsorcio": [
@@ -69717,6 +70287,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
     ]
   ],
   "limitadores": [
@@ -71437,6 +72013,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-108",
+      "Artículo 108. Características generales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-11",
+      "Artículo 553-11. Estatutos."
     ]
   ],
   "licenciatario": [
@@ -72097,6 +72691,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
     ]
   ],
   "liberalista": [
@@ -72425,6 +73025,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto del Libro primero del real decreto-l"
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
     ]
   ],
   "liderados": [
@@ -72543,6 +73149,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación de los recursos naturales y"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-13",
+      "Artículo 569-13. Requisitos de constitución."
     ]
   ],
   "liberase": [
@@ -73049,6 +73667,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Las directrices de ordenación del litoral."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuaciones de trasvase de arena y de cons"
     ]
   ],
   "life": [
@@ -73893,6 +74529,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-232-19",
       "Artículo 232-19. Determinación del patrimonio final."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
     ]
   ],
   "liberaran": [
@@ -74583,6 +75231,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "liberalidad": [
@@ -74639,6 +75299,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-81",
       "Artículo 81. Los titulares de viviendas de protección o"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-10",
+      "Artículo 451-10. Suplemento de legítima."
     ]
   ],
   "liberal": [
@@ -74859,6 +75525,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-143",
       "Artículo 143. Actos de parcelación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
     ]
   ],
   "liso": [
@@ -75069,6 +75741,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del capítulo III de la Ley 8/2"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-septies",
+      "Artículo 16 septies. Acreditación."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-22",
+      "Artículo 22. Devengo."
     ]
   ],
   "lino": [
@@ -75975,6 +76659,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
     ]
   ],
   "lixiviabilidad": [
@@ -75989,6 +76679,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
     ]
   ],
   "litologia": [
@@ -76445,6 +77141,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-26",
+      "Artículo 26. Concepto de suelo urbano."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-5",
+      "Artículo 546-5. Distancia de plantaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
     ]
   ],
   "lisimetricas": [
@@ -77075,6 +77789,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title9",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "licuables": [
@@ -77687,6 +78407,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lim": [
@@ -78971,6 +79697,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
     ]
   ],
   "lietor": [
@@ -79259,6 +79991,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-97",
       "Artículo 97. Ámbito de la autonomía pedagógica."
+    ]
+  ],
+  "liberan": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-56",
+      "Artículo 426-56. Subrogación real."
+    ]
+  ],
+  "libradores": [
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-14",
+      "Artículo 14. Declaración de cosecha y declaraciones de "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
+    ]
+  ],
+  "libradoras": [
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
     ]
   ]
 };

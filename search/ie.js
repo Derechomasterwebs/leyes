@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-196",
       "Artículo 196. Mecanismos de control de la actuación del"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-44",
+      "Artículo 44. Delegación de las tareas de verificación d"
     ]
   ],
   "iet": [

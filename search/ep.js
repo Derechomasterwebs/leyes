@@ -289,6 +289,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-133",
       "Artículo 133. Centros o unidades de educación intensiva"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-9",
+      "Artículo 9. Valores límite de emisión y prescripciones "
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "epoca": [
@@ -609,6 +621,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-53",
       "Artículo 53. Prestación personal y de transporte. Norma"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-6",
+      "Artículo 6. Épocas de Peligro."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-25",
+      "Artículo 25. Turismo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-5",
+      "Artículo 554-5. Título de constitución."
     ]
   ],
   "epidemiologica": [
@@ -1103,6 +1133,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-161",
       "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-33",
+      "Artículo 33. Política autonómica en relación con los me"
     ]
   ],
   "epigrafes": [
@@ -3179,6 +3227,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación del artículo 72.7 del texto r"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-6",
+      "Artículo 6. Épocas de Peligro."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-48",
+      "Artículo 48. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-49",
+      "Artículo 49. Elaboración y aprobación."
     ]
   ],
   "epidemiologicas": [
@@ -3507,6 +3573,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-29",
       "Artículo 29. Declaración oficial de enfermedad."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-76",
+      "Artículo 76. Delimitación."
     ]
   ],
   "epizootias": [

@@ -2081,6 +2081,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-3",
+      "Artículo 555-3. Características."
     ]
   ],
   "uso": [
@@ -7363,6 +7369,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-5",
+      "Artículo 554-5. Título de constitución."
     ]
   ],
   "usando": [
@@ -8583,6 +8601,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-30",
       "Artículo 30. El deber de conservación y rehabilitación "
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "usaran": [
@@ -9655,6 +9679,42 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-10",
       "Artículo 10. Vehículos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de los servicios sociales básico"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-24",
+      "Artículo 24. La Cartera de servicios sociales."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-26",
+      "Artículo 26. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-43",
+      "Artículo 43. Disposición general."
     ]
   ],
   "usen": [
@@ -10559,6 +10619,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-632-28",
       "Artículo 632-28. Requisitos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-10",
+      "Artículo 424-10. Administración de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-34",
+      "Artículo 427-34. Legado de usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-14",
+      "Artículo 451-14. Intereses."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
     ]
   ],
   "usufructos": [
@@ -10639,6 +10729,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-61",
       "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-9",
+      "Artículo 451-9. Intangibilidad de la legítima."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-15",
+      "Artículo 561-15. Usufructos sucesivos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-32",
+      "Artículo 561-32. Régimen aplicable."
     ]
   ],
   "usan": [
@@ -10743,6 +10863,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-53",
       "Artículo 53. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
     ]
   ],
   "usado": [
@@ -11377,6 +11503,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-122",
       "Artículo 122-1. Obligación general."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-18",
+      "Artículo 561-18. Usufructo de bienes asegurados."
     ]
   ],
   "usura": [
@@ -11985,6 +12117,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Criterios generales."
     ]
   ],
   "usada": [
@@ -12397,6 +12535,198 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-22",
+      "Artículo 553-22. Asistencia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-2",
+      "Artículo 561-2. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-3",
+      "Artículo 561-3. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-4",
+      "Artículo 561-4. Usufructo de bienes deteriorables."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-6",
+      "Artículo 561-6. Frutos y mejoras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-7",
+      "Artículo 561-7. Inventario, caución, determinación de l"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-8",
+      "Artículo 561-8. Daños a los bienes usufructuados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-9",
+      "Artículo 561-9. Disposición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-10",
+      "Artículo 561-10. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-12",
+      "Artículo 561-12. Gastos del usufructo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-13",
+      "Artículo 561-13. Usufructo de finca hipotecada."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-18",
+      "Artículo 561-18. Usufructo de bienes asegurados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-20",
+      "Artículo 561-20. Acciones de defensa del usufructo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-21",
+      "Artículo 561-21. Norma general."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-22",
+      "Artículo 561-22. Disposición con el consentimiento ajen"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-23",
+      "Artículo 561-23. Disposición en caso de necesidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-24",
+      "Artículo 561-24. Régimen de la contraprestación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-26",
+      "Artículo 561-26. Bosques."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-27",
+      "Artículo 561-27. Conjuntos de árboles que no son bosque"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-28",
+      "Artículo 561-28. Árboles o arbustos que se renuevan o r"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-29",
+      "Artículo 561-29. Árboles o arbustos que no se renuevan "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-30",
+      "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-31",
+      "Artículo 561-31. Matas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-32",
+      "Artículo 561-32. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-33",
+      "Artículo 561-33. El usufructo de dinero."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-34",
+      "Artículo 561-34. El usufructo de participaciones en fon"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-36",
+      "Artículo 561-36. Derechos de los usufructuarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-37",
+      "Artículo 561-37. Comisiones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-15",
+      "Artículo 565-15. El devengo del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-3",
+      "Artículo 567-3. Legitimación."
     ]
   ],
   "usufructuarias": [
@@ -12509,6 +12839,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-87",
       "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
     ]
   ],
   "usarlo": [
@@ -12657,6 +12999,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-70",
       "Artículo 70. Registro público de demandantes de viviend"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-34",
+      "Artículo 34. Delimitación e investigación."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "usurpados": [
@@ -12709,6 +13063,108 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-69",
       "Artículo 69. Afectación presunta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-465",
+      "Artículo 465-1. La acción de petición de herencia."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-20",
+      "Artículo 121-20. Prescripción decenal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-6",
+      "Artículo 522-6. Posesión y usucapión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-7",
+      "Artículo 522-7. Protección."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-23",
+      "Artículo 531-23. Modo de adquirir."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-24",
+      "Artículo 531-24. Posesión para usucapir."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-25",
+      "Artículo 531-25. Interrupción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-26",
+      "Artículo 531-26. Suspensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-27",
+      "Artículo 531-27. Plazos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-28",
+      "Artículo 531-28. Alegación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-29",
+      "Artículo 531-29. Renuncia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-3",
+      "Artículo 544-3. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-7",
+      "Artículo 544-7. Prescripción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-2",
+      "Artículo 552-2. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-3",
+      "Artículo 565-3. Constitución del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-13",
+      "Artículo 565-13. La redención del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-2",
+      "Artículo 566-2. Constitución."
     ]
   ],
   "usuj": [
@@ -12749,6 +13205,72 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-34",
+      "Artículo 427-34. Legado de usufructo universal."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-6",
+      "Artículo 561-6. Frutos y mejoras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-7",
+      "Artículo 561-7. Inventario, caución, determinación de l"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-8",
+      "Artículo 561-8. Daños a los bienes usufructuados."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-9",
+      "Artículo 561-9. Disposición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-12",
+      "Artículo 561-12. Gastos del usufructo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-17",
+      "Artículo 561-17. Pérdida parcial."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-19",
+      "Artículo 561-19. Expropiación forzosa de los bienes usu"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-21",
+      "Artículo 561-21. Norma general."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-23",
+      "Artículo 561-23. Disposición en caso de necesidad."
     ]
   ],
   "usufructuada": [
@@ -12917,6 +13439,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Modos de adquisición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-23",
+      "Artículo 531-23. Modo de adquirir."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-24",
+      "Artículo 531-24. Posesión para usucapir."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-25",
+      "Artículo 531-25. Interrupción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-26",
+      "Artículo 531-26. Suspensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-27",
+      "Artículo 531-27. Plazos."
     ]
   ],
   "usables": [
@@ -13069,6 +13621,46 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-61",
       "Artículo 61. Responsabilidades."
+    ]
+  ],
+  "usucapidos": [
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-463-3",
+      "Artículo 463-3. Facultades de uso y disfrute."
+    ]
+  ],
+  "usurpaciones": [
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-7",
+      "Artículo 522-7. Protección."
+    ]
+  ],
+  "usucapido": [
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-29",
+      "Artículo 531-29. Renuncia."
+    ]
+  ],
+  "usucapible": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-7",
+      "Artículo 544-7. Prescripción."
+    ]
+  ],
+  "usufruc": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-36",
+      "Artículo 561-36. Derechos de los usufructuarios."
     ]
   ]
 };

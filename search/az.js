@@ -1037,6 +1037,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-70",
       "Artículo 70. Juegos de suerte, envite o azar y máquinas"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-21",
+      "Artículo 542-21. Hallazgo de objetos de valor extraordi"
     ]
   ],
   "azucares": [
@@ -1375,6 +1387,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "azul": [
@@ -2385,6 +2403,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-79",
+      "Artículo 79. Medios para prevenir y regular las emision"
     ]
   ],
   "azulejos": [
@@ -2839,6 +2863,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-90",
       "Artículo 90. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-39",
+      "Artículo 39. Creación de impuestos ambientales."
     ]
   ],
   "azucarar": [

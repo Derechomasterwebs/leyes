@@ -14425,6 +14425,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-42-quinquies",
       "Artículo 42 quinquies. Tramitación del procedimiento de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title4",
+      "art-15",
+      "Artículo 15. Control y gestión de valores y activos fin"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
     ]
   ],
   "anulacion": [
@@ -17407,6 +17425,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Presupuestos públicos con enfoque de géner"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-37",
+      "Artículo 37. Plan estratégico de servicios sociales."
     ]
   ],
   "animo": [
@@ -19903,6 +19927,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-126-19",
       "Artículo 126-19. Innovación e investigación en consumo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "animales": [
@@ -22189,6 +22231,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-233-22",
       "Artículo 233-22. Publicidad del derecho de uso de la vi"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-41",
+      "Artículo 41. Los registros administrativos."
     ]
   ],
   "anomalias": [
@@ -22989,6 +23037,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-164",
       "Artículo 164. Extinción de la personalidad jurídica del"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-65",
+      "Artículo 65. Graduación de las sanciones."
     ]
   ],
   "anuncios": [
@@ -25155,6 +25209,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-315-2",
       "Artículo 315-2. Constancia registral de las personas ju"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-23",
+      "Artículo 427-23. Garantías del legado."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-32",
+      "Artículo 32. Cierre de aeropuertos y aeródromos de titu"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión."
     ]
   ],
   "anotadas": [
@@ -25493,6 +25565,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-120",
       "Artículo 120. Publicidad de las medidas administrativas"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-20",
+      "Artículo 20. Portal de subvenciones de la Comunidad Aut"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-164",
+      "Artículo 164. Patrimonio separado."
     ]
   ],
   "anuncio": [
@@ -34267,6 +34351,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-324-2",
       "Artículo 324-2. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-40",
+      "Artículo 40. Tramitación de los informes de fiscalizaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-63",
+      "Artículo 63. Procedimiento y alcance de la revisión."
     ]
   ],
   "anulabilidad": [
@@ -34545,6 +34647,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-46",
       "Artículo 46. Causas de invalidez de la resolución de la"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-42",
+      "Artículo 42. Invalidez de la resolución de concesión."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-56",
+      "Artículo 56. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-207",
+      "Artículo 207. Prescripción de la acción de restauración"
     ]
   ],
   "aneja": [
@@ -35313,6 +35433,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-133",
       "Artículo 133. De la responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title7",
+      "art-81",
+      "Artículo 81. Principios generales."
     ]
   ],
   "anualidades": [
@@ -43833,6 +43959,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Prohibiciones de tráfico entre servicios u"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-4",
+      "Artículo 521-4. Pluralidad de posesiones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-9",
+      "Artículo 556-9. Contraprestación dineraria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
     ]
   ],
   "analoga": [
@@ -46163,6 +46307,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-262-4",
       "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de elaboración y de aprobaci"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas para la adaptación de las infraest"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-62",
+      "Artículo 62. Revisión de la autorización y de la licenc"
     ]
   ],
   "analogo": [
@@ -47181,6 +47343,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-45",
       "Artículo 45. Pagos anticipados y a cuenta."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-21",
+      "Artículo 21. Régimen de garantías y pagos a cuenta o an"
     ]
   ],
   "anticipado": [
@@ -50997,6 +51165,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-91",
       "Artículo 91. Ayuda directa a la conservación."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-19",
+      "Artículo 19. Base de Datos de Subvenciones de la Comuni"
     ]
   ],
   "anejas": [
@@ -52943,6 +53117,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
     ]
   ],
   "antieconomica": [
@@ -53361,6 +53541,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-236-31",
       "Artículo 236-31. Falta de autorización."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title6",
+      "art-73",
+      "Artículo 73. Órganos competentes para la declaración de"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-208",
+      "Artículo 208. Revisión de licencias y de órdenes de eje"
     ]
   ],
   "anormalmente": [
@@ -54947,6 +55139,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-38",
       "Artículo 38. Instalaciones, materiales y equipos eléctr"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "antigua": [
@@ -55411,6 +55609,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-67",
       "Artículo 67. Disposiciones comunes a cualquier alteraci"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-40",
+      "Artículo 40. Listas de empleo subsidiarias."
     ]
   ],
   "anormales": [
@@ -56045,6 +56249,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-262-4",
       "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-3",
+      "Artículo 452-3. Cómputo de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-8",
+      "Artículo 8. Penalizaciones."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Recargos por depósitos de fianzas fuer"
     ]
   ],
   "anunciados": [
@@ -56361,6 +56589,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-252-6",
       "Artículo 252-6. Servicios de marca."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-41",
+      "Artículo 41. Los registros administrativos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-7",
+      "Artículo 569-7. Realización del valor del bien mueble r"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-8",
+      "Artículo 569-8. Realización del valor de la finca o del"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "anunciado": [
@@ -56609,6 +56861,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-59",
       "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos y secreto de las deli"
     ]
   ],
   "antecedente": [
@@ -56989,6 +57247,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del capítulo III de la Ley 8/2"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-octies",
+      "Artículo 16 octies. Base imponible."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-23",
+      "Artículo 23. Base imponible."
     ]
   ],
   "anonimato": [
@@ -57297,6 +57573,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-25",
       "Artículo 25. Sistema de información y gestión en infanc"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-13",
+      "Artículo 13. Eficiencia de la fase de oposición."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title6",
+      "art-39-bis",
+      "Artículo 39 bis."
     ]
   ],
   "anualizado": [
@@ -58735,6 +59023,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-137",
       "Artículo 137. Modificación de la ley de finanzas públic"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-16",
+      "Artículo 16. Bases reguladoras de la concesión de subve"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-18",
+      "Artículo 18. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-21",
+      "Artículo 21. Régimen de garantías y pagos a cuenta o an"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-37",
+      "Artículo 37. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-40",
+      "Artículo 40. Pago de la subvención."
     ]
   ],
   "anticipadas": [
@@ -59049,6 +59367,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-262-4",
       "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-21",
+      "Artículo 21. Régimen de garantías y pagos a cuenta o an"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
     ]
   ],
   "anomalo": [
@@ -59377,6 +59707,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-51",
+      "Artículo 51. Procedimiento de certificación de aeropuer"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-21",
+      "Artículo 21. Procedimiento de tramitación del régimen d"
     ]
   ],
   "anadidos": [
@@ -61767,6 +62109,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title4",
+      "art-10",
+      "Artículo 10. Base de datos de identificadores de ADN."
     ]
   ],
   "angulo": [
@@ -61967,6 +62315,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
     ]
   ],
   "andorra": [
@@ -62071,6 +62425,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones técnicas de los aeropuertos."
     ]
   ],
   "anularan": [
@@ -63797,6 +64157,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14-bis",
+      "Artículo 14 bis. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-64",
+      "Artículo 64. Transferibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-2",
+      "Artículo 521-2. Adquisición de la posesión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-2",
+      "Artículo 531-2. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-16",
+      "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-7",
+      "Artículo 7. Destino del importe de las fianzas."
     ]
   ],
   "andalucia": [
@@ -64851,6 +65247,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-61",
       "Artículo 61. Conservación y destrucción de las muestras"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-40-quater",
+      "Artículo 40 quater. Intercambio y uso compartido de dat"
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-17",
+      "Artículo 17. Publicidad de los informes y resoluciones."
     ]
   ],
   "anularse": [
@@ -65395,6 +65803,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-208",
       "Artículo 208. Modificación de la Ley 13/2002 (turismo)."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-6",
+      "Artículo 565-6. La división del censo."
     ]
   ],
   "anexion": [
@@ -65713,6 +66127,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios técnicos de adecuación de capita"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
     ]
   ],
   "antiguas": [
@@ -66009,6 +66429,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-30",
       "Artículo 30. El deber de conservación y rehabilitación "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-126",
+      "Artículo 126. Criterios de los proyectos de reparcelaci"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-127",
+      "Artículo 127. Efectos de la aprobación de los proyectos"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14-bis",
+      "Artículo 14 bis. Tramitación de urgencia."
     ]
   ],
   "animacion": [
@@ -66637,6 +67075,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-126",
       "Artículo 126. Conservación de actos y trámites."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-226",
+      "Artículo 226. Actuaciones constitutivas de infracción a"
     ]
   ],
   "anular": [
@@ -67149,6 +67593,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-29",
+      "Artículo 29. Reordenación de la lista de empleo por inc"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "ancianidad": [
@@ -67597,6 +68059,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Jóvenes y medio rural."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
     ]
   ],
   "analizando": [
@@ -68305,6 +68773,192 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejería delegada."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones de terceros con la Sindicatura."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones generales."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-7",
+      "Artículo 7. Delimitación de las funciones."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-8",
+      "Artículo 8. El director o directora."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Potestad reglamentaria de la dirección "
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-9",
+      "Artículo 9. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-11",
+      "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title3",
+      "art-12",
+      "Artículo 12. Relaciones con el Parlamento."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con el Gobierno y los entes loc"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-14",
+      "Artículo 14. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-15",
+      "Artículo 15. Cooperación institucional y sociedad civil"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Inicio de actuaciones."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-18",
+      "Artículo 18. Confidencialidad de las investigaciones y "
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-19",
+      "Artículo 19. Protección de datos."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-20",
+      "Artículo 20. Solicitud de adopción de medidas cautelare"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-21",
+      "Artículo 21. Resultado de las actuaciones."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title5",
+      "art-22",
+      "Artículo 22. Presentación."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title5",
+      "art-23",
+      "Artículo 23. Contenido."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title6",
+      "art-24",
+      "Artículo 24. Recursos."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title6",
+      "art-24-bis",
+      "Artículo 24 bis. Actividad subvencional."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title6",
+      "art-25",
+      "Artículo 25. El director adjunto o directora adjunta."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title6",
+      "art-26",
+      "Artículo 26. Personal al servicio de la Oficina Antifra"
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title4",
+      "art-14",
+      "Artículo 14. Registros."
     ]
   ],
   "antarticas": [
@@ -69705,6 +70359,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title40",
       "art-1885",
       "Artículo 1885."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569",
+      "Artículo 569-1. Los derechos reales de garantía."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-2",
+      "Artículo 569-2. Eficacia general."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-23",
+      "Artículo 569-23. Concepto de derecho de anticresis."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-24",
+      "Artículo 569-24. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-25",
+      "Artículo 569-25. Régimen."
     ]
   ],
   "anticretico": [
@@ -69887,6 +70571,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Detección de utilizaciones y situaciones a"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-86",
+      "Artículo 86. Situaciones excepcionales."
     ]
   ],
   "aniversario": [
@@ -70425,6 +71115,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-111-2",
       "Artículo 111-2. Definiciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a programas y actuaciones especiale"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "anonimizar": [
@@ -70651,6 +71353,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-20",
+      "Artículo 20. Planes de auditoría."
     ]
   ],
   "anticipaciones": [
@@ -71433,6 +72147,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Cumplimiento de la función social."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-10",
+      "Artículo 411-10. Voluntades digitales en caso de muerte"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-51",
+      "Artículo 51. Fondo Climático."
     ]
   ],
   "andamios": [
@@ -71453,6 +72185,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-139",
+      "Artículo 139. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
     ]
   ],
   "anadan": [
@@ -72693,6 +73443,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-25",
       "Artículo 25. Adición de un artículo 77 bis al texto ref"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quater",
+      "Artículo 20 quater. Informes de entidades de control en"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito y disposiciones específicas de las "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-41",
+      "Artículo 41. Control en materia de calidad y conformida"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "analcoholica": [
@@ -73557,6 +74331,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de Influencia Forestal."
     ]
   ],
   "anclajes": [
@@ -74099,6 +74879,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-331-4",
       "Artículo 331-4. Infracciones en materia de normalizació"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-30",
+      "Artículo 30. Preferencia en la cobertura de puestos vac"
     ]
   ],
   "anunciadores": [
@@ -74503,6 +75289,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "antivertido": [
@@ -75143,6 +75941,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Condiciones de uso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-17",
+      "Artículo 421-17. Requisitos de validez."
     ]
   ],
   "analiticas": [
@@ -75505,6 +76315,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-59",
       "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-25",
+      "Artículo 25. Pliego de condiciones de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Ente de Abastecimiento de Agu"
     ]
   ],
   "anestesia": [
@@ -75941,6 +76769,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-272",
       "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-43",
+      "Artículo 43. Verificación del cumplimiento del pliego d"
     ]
   ],
   "antropologico": [
@@ -76149,6 +76989,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187",
+      "Artículo 187. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-42",
+      "Artículo 553-41. Elementos comunes."
     ]
   ],
   "anilla": [
@@ -77137,6 +77989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "anonimizada": [
@@ -77229,6 +78087,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-52",
       "Artículo 52. Conservación de los datos."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "antimicrobianos": [
@@ -77473,6 +78343,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-74",
       "Artículo 74. Inventario navarro de emisiones y de sumid"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title2",
+      "art-8",
+      "Artículo 8. Inventario de emisiones a la atmósfera y de"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
     ]
   ],
   "anunciadas": [
@@ -77699,6 +78581,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-34-ter",
       "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantía de restitución de los terrenos a "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-42",
+      "Artículo 42. Autoridad competente."
     ]
   ],
   "anonimos": [
@@ -77967,6 +78867,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento."
     ]
   ],
   "ana": [
@@ -78417,6 +79323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-111",
       "Artículo 111. Atención inmediata y transitoria en famil"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento de defensa de los derechos e"
     ]
   ],
   "antropogenicos": [
@@ -78727,6 +79639,60 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-150",
+      "Artículo 150. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-155",
+      "Artículo 155. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-182",
+      "Artículo 182. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-185",
+      "Artículo 185. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-186",
+      "Artículo 186. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "antropologia": [
@@ -78759,6 +79725,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-47",
       "Artículo 47. Formación de los Catálogos de Bienes y Esp"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-17",
+      "Artículo 17. Creación de la especialidad de antropologí"
     ]
   ],
   "anualizados": [
@@ -79503,6 +80475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-4",
+      "Artículo 452-4. Reclamación y pago de la cuarta viudal."
     ]
   ],
   "anonimizado": [
@@ -81219,6 +82197,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "antorcha": [
@@ -81679,6 +82669,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "antonio": [
@@ -82491,6 +83487,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Detección de utilizaciones y situaciones a"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-82",
+      "Artículo 82. Tipificación de las infracciones con relac"
     ]
   ],
   "antideportivos": [
@@ -83111,6 +84119,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-52",
       "Artículo 52. Envío del expediente administrativo objeto"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422",
+      "Artículo 422-1. Nulidad del testamento."
     ]
   ],
   "anastomosado": [
@@ -83195,6 +84209,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "anticipan": [
@@ -84963,6 +85983,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "anguila": [
@@ -85233,6 +86259,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-322-6",
       "Artículo 322-6. Los informes de la inspección."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación para la tramitación del régi"
     ]
   ],
   "antipedrisco": [
@@ -85411,6 +86443,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-210-bis",
       "Artículo 210 bis."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
     ]
   ],
   "androgenico": [
@@ -85907,6 +86945,100 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "antecedida": [
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-40",
+      "Artículo 40. Listas de empleo subsidiarias."
+    ]
+  ],
+  "anadirle": [
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-137",
+      "Artículo 137. Concertación de la gestión urbanística in"
+    ]
+  ],
+  "antropogenico": [
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "anexionados": [
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto de dominio público portuario."
+    ]
+  ],
+  "anexionarla": [
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-56",
+      "Artículo 56. Modificaciones."
+    ]
+  ],
+  "antropologicas": [
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ]
+  ],
+  "antropizados": [
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ]
+  ],
+  "anticreticos": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-24",
+      "Artículo 569-24. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-26",
+      "Artículo 569-26. Realización del valor de la finca anti"
+    ]
+  ],
+  "anticreticas": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-25",
+      "Artículo 569-25. Régimen."
+    ]
+  ],
+  "anticretica": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-26",
+      "Artículo 569-26. Realización del valor de la finca anti"
+    ]
+  ],
+  "antepone": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-42",
+      "Artículo 569-42. Hipoteca en garantía de la obligación "
     ]
   ]
 };

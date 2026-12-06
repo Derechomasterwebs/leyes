@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-11",
+      "Artículo 11. Zona de servicio portuaria."
     ]
   ],
   "ferroviarias": [
@@ -3857,6 +3863,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
       "Artículo segundo. Reforma de la disposición adicional ú"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
     ]
   ],
   "fermentacion": [
@@ -4177,6 +4189,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "febrero": [
@@ -6523,6 +6547,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-251-7",
       "Artículo 251-7. Recargos y suplementos en el precio del"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-23",
+      "Artículo 121-23. Cómputo del plazo."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-122-5",
+      "Artículo 122-5. Cómputo del plazo y preclusión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-155",
+      "Artículo 155. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-162",
+      "Artículo 162. Elementos de cuantificación de la tasa."
     ]
   ],
   "fenomenos": [
@@ -7161,6 +7209,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-14",
       "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-13",
+      "Artículo 13. Reducción de la vulnerabilidad al cambio c"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-25",
+      "Artículo 25. Turismo."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-51",
+      "Artículo 51. Fondo Climático."
     ]
   ],
   "fechadas": [
@@ -15141,6 +15219,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-48",
+      "Artículo 48. Los canales de participación."
     ]
   ],
   "fedatario": [
@@ -16363,6 +16447,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-24",
       "Artículo 24. Responsabilidad por las infracciones en ma"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-72-bis",
+      "Artículo 72 bis. Plan de control de la gestión de las d"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-73",
+      "Artículo 73. Régimen de los controles periódicos."
     ]
   ],
   "fermentada": [
@@ -19913,6 +20015,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-12",
+      "Artículo 12. Acciones de formación y concienciación."
     ]
   ],
   "fechado": [
@@ -23025,6 +23133,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-8",
       "Artículo 8. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
     ]
   ],
   "ferreteria": [
@@ -23095,6 +23209,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Devengo."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-63",
+      "Artículo 63. Expediente."
     ]
   ],
   "fechar": [
@@ -23327,6 +23447,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-27",
+      "Artículo 561-27. Conjuntos de árboles que no son bosque"
     ]
   ],
   "fechara": [
@@ -23507,6 +23633,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "feromona": [
@@ -25115,6 +25247,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "fenotipicas": [
@@ -25599,6 +25743,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-235-28",
       "Artículo 235-28. La prueba en la impugnación de la pate"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412",
+      "Artículo 412-1. Personas físicas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-2",
+      "Artículo 464-2. Suspensión de la partición."
     ]
   ],
   "ferrosos": [

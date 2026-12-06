@@ -73,6 +73,24 @@ window.BOE_SEARCH_SHARDS["l5"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ]
 };

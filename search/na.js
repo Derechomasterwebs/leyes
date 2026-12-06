@@ -2237,6 +2237,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title2",
+      "art-11",
+      "Artículo 11. Zona de servicio portuaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-30",
+      "Artículo 30. Composición y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-106",
+      "Artículo 106. Chárter náutico."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-210",
+      "Artículo 210. Hecho imponible."
     ]
   ],
   "nacional": [
@@ -3327,6 +3363,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title7",
+      "art-218",
+      "Artículo 218. Servicios de transporte de personas."
     ]
   ],
   "nauticas": [
@@ -4025,6 +4067,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-98",
+      "Artículo 98. Servicio de practicaje."
     ]
   ],
   "navegaciones": [
@@ -6323,6 +6377,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-25",
       "Artículo 25. Composición del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title8",
+      "art-224",
+      "Artículo 224. Comunicación."
     ]
   ],
   "naviera": [
@@ -8631,6 +8697,78 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-9",
       "Artículo 9. Tomador del seguro."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-146",
+      "Artículo 146. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-152",
+      "Artículo 152. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-159",
+      "Artículo 159. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-166",
+      "Artículo 166. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-172",
+      "Artículo 172. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-178",
+      "Artículo 178. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-200",
+      "Artículo 200. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-206",
+      "Artículo 206. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-230",
+      "Artículo 230. Abandono de buques, embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-239",
+      "Artículo 239. Responsables."
     ]
   ],
   "nacionalidad": [
@@ -10161,6 +10299,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-118",
       "Artículo 118. Modificación del artículo 20 del texto ar"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-99",
+      "Artículo 99. Servicio de remolque portuario."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "naval": [
@@ -11221,6 +11377,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Creación de nuevas cámaras."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title8",
+      "art-224",
+      "Artículo 224. Comunicación."
     ]
   ],
   "nacida": [
@@ -11337,6 +11499,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-2",
+      "Artículo 427-2. Capacidad para ser legatario."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-23",
+      "Artículo 121-23. Cómputo del plazo."
     ]
   ],
   "naufragados": [
@@ -12103,6 +12277,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las zonas marítimas y clas"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title8",
+      "art-224",
+      "Artículo 224. Comunicación."
     ]
   ],
   "navegabilidad": [
@@ -12375,6 +12555,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-105",
+      "Artículo 105. Régimen de los puntos de amarre y las pla"
     ]
   ],
   "nacimiento": [
@@ -14871,6 +15057,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de licencia ambiental con una deci"
     ]
   ],
   "nacera": [
@@ -15581,6 +15797,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-garantias-por-cambio-de-empresario",
       "Artículo segundo. Garantías por cambio de empresario."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "nacido": [
@@ -16255,6 +16477,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-314-7",
       "Artículo 314-7. Cesión global del activo y el pasivo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412",
+      "Artículo 412-1. Personas físicas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-5",
+      "Artículo 426-5. Capacidad para ser fideicomisario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-14",
+      "Artículo 427-14. Delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-16",
+      "Artículo 451-16. Preterición de legitimarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-21",
+      "Artículo 531-21. Capacidad de los donatarios."
     ]
   ],
   "nacion": [
@@ -18097,6 +18361,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title2",
+      "art-511-2",
+      "Artículo 511-2. Bienes inmuebles y muebles."
     ]
   ],
   "naciones": [
@@ -21357,6 +21627,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title5",
+      "art-67",
+      "Artículo 67. Criterios para el establecimiento de la pa"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-8",
+      "Artículo 111-8. Actos propios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-7",
+      "Artículo 546-7. Distancias de piscinas, excavaciones y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
     ]
   ],
   "nace": [
@@ -21701,6 +21995,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-42",
       "Artículo 42. Pago."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-2",
+      "Artículo 451-2. Nacimiento del derecho a legítima y ace"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-122-5",
+      "Artículo 122-5. Cómputo del plazo y preclusión."
     ]
   ],
   "navegado": [
@@ -22095,6 +22401,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-227-2",
       "Artículo 227-2. Patrimonio protegido."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-14",
+      "Artículo 531-14. Acreedores de los donantes."
     ]
   ],
   "nave": [
@@ -22445,6 +22757,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-9",
       "Artículo 9. Exenciones y dispensas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-10",
+      "Artículo 552-10. Facultad de pedir la división."
     ]
   ],
   "nacidos": [
@@ -22939,6 +23257,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-14",
       "Artículo 14. Ayudas por niños nacidos con daños que req"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-24",
+      "Artículo 426-24. Fideicomisarios no nacidos ni concebid"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "nacionalizado": [
@@ -23209,6 +23551,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "naturalmente": [
@@ -23331,6 +23691,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-3",
       "Artículo 3. Técnicas que dan lugar a una modificación g"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-9",
+      "Artículo 546-9. Paso del agua."
     ]
   ],
   "nazcan": [
@@ -23441,6 +23807,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidades familiares."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412",
+      "Artículo 412-1. Personas físicas."
     ]
   ],
   "nacionalizacion": [
@@ -23757,6 +24129,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-252-3",
       "Artículo 252-3. Servicio sobre los bienes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-25",
+      "Artículo 427-25. Legado alternativo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-11",
+      "Artículo 429-11. Destino de la herencia a sufragios o a"
     ]
   ],
   "narraran": [
@@ -25131,6 +25521,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-642-8",
       "Artículo 642-8. Bonificación para la escritura pública "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-110",
+      "Artículo 110. Naves de comercialización de productos pe"
     ]
   ],
   "nazantini": [
@@ -26263,6 +26659,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-211",
       "Artículo 211-1. Personalidad civil."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425",
+      "Artículo 425-1. Supuestos de sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-5",
+      "Artículo 425-5. Designación de sustituto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-2",
+      "Artículo 427-2. Capacidad para ser legatario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
     ]
   ],
   "naufragada": [

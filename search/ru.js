@@ -4203,6 +4203,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-7",
       "Artículo 7. Documentación de los Proyectos Estratégicos"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-191",
+      "Artículo 191. Parcelación urbanística."
     ]
   ],
   "ruina": [
@@ -4481,6 +4487,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-51",
       "Artículo 51. Conservación de inmuebles."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-198",
+      "Artículo 198. Declaración de estado ruinoso."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-11",
+      "Artículo 546-11. Edificaciones en mal estado y árboles "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-14",
+      "Artículo 553-14. Extinción del régimen."
     ]
   ],
   "ruptura": [
@@ -4879,6 +4903,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-240-4",
       "Artículo 240-4. Acuerdos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-11",
+      "Artículo 552-11. Procedimiento de la división."
     ]
   ],
   "ruinosas": [
@@ -4899,6 +4929,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-65",
       "Artículo 65. Obras ruinosas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-175",
+      "Artículo 175. Obligación de edificar."
     ]
   ],
   "rustica": [
@@ -5399,6 +5435,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-641-16",
       "Artículo 641-15. Bonificación por la transmisión de bie"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para la aprobación de determ"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-114",
+      "Artículo 114. Iniciación de un expediente expropiatorio"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-18",
+      "Artículo 568-18. Requisitos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-20",
+      "Artículo 568-20. Limitaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-23",
+      "Artículo 568-23. Requisitos."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-5",
+      "Artículo 5. Incompatibilidades y causas de abstención."
     ]
   ],
   "rusticos": [
@@ -5929,6 +6007,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ruedas": [
@@ -6621,6 +6705,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-176",
+      "Artículo 176. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-192",
+      "Artículo 192. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-193",
+      "Artículo 193. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "rubi": [
@@ -6787,6 +6901,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-31",
       "Artículo 31. Descripción de las diligencias de obtenció"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-5",
+      "Artículo 412-5. Inhabilidad sucesoria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-14",
+      "Artículo 426-14. Interpretación restrictiva."
     ]
   ],
   "rubricado": [
@@ -7673,6 +7805,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-82",
+      "Artículo 82. Prevención y control de la contaminación a"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "rumores": [
@@ -8073,6 +8235,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-108",
       "Artículo 108. Adición de un capítulo XXIV al título XXV"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-17",
+      "Artículo 568-17. Titularidad."
     ]
   ],
   "ruinas": [
@@ -8571,6 +8739,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de las personas gestoras de r"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-8",
+      "Artículo 8. Distribución de competencias sectoriales en"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe municipal."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido de la autorización ambiental."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title4",
+      "art-52",
+      "Artículo 52. Formalización de la comunicación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-73",
+      "Artículo 73. Régimen de los controles periódicos."
     ]
   ],
   "rumania": [
@@ -8925,6 +9141,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-51",
       "Artículo 51. Conservación de inmuebles."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-198",
+      "Artículo 198. Declaración de estado ruinoso."
     ]
   ],
   "rubricados": [

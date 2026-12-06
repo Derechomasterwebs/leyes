@@ -16465,6 +16465,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Los Planes de Juventud."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-43",
+      "Artículo 43. Causas revocación y reintegro."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "encomiende": [
@@ -21421,6 +21439,84 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-134",
       "Artículo 134. Informe del perito tercero."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-102",
+      "Artículo 102. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-105",
+      "Artículo 105. Destino del importe de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-87",
+      "Artículo 87. Informe de las comisiones territoriales de"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-42",
+      "Artículo 42. Procedimiento de comprobación de requisito"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-43",
+      "Artículo 43. Procedimiento de comprobación de requisito"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-15",
+      "Artículo 15. Suficiencia e idoneidad, información públi"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-28",
+      "Artículo 28. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-48",
+      "Artículo 48. Plazo."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
     ]
   ],
   "entenderse": [
@@ -26763,6 +26859,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-55",
       "Artículo 55. Garantías y plazo para el pago."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-10",
+      "Artículo 411-10. Voluntades digitales en caso de muerte"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-4",
+      "Artículo 432-4. Adquisición por el donatario."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
     ]
   ],
   "encomendar": [
@@ -33959,6 +34073,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-641",
       "Artículo 641-1. Tipo de gravamen en negocios sobre bien"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de olivo monumental."
     ]
   ],
   "encuentran": [
@@ -35243,6 +35363,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-48",
       "Artículo 48. Modificación del anexo 6 del texto refundi"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-177",
+      "Artículo 177. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-181",
+      "Artículo 181. Elementos de cuantificación de la tasa."
     ]
   ],
   "envase": [
@@ -39227,6 +39359,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-133",
       "Artículo 133. Aportación o entrega de declaraciones tri"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-131",
+      "Artículo 131. Liberación de obligaciones."
     ]
   ],
   "enteros": [
@@ -39475,6 +39613,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Declaración de áreas sujetas a los derecho"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-37",
+      "Artículo 37. Residuos no admisibles en depósito control"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-23",
+      "Artículo 121-23. Cómputo del plazo."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-122-5",
+      "Artículo 122-5. Cómputo del plazo y preclusión."
     ]
   ],
   "encefalopatias": [
@@ -41931,6 +42087,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-131",
       "Artículo 131. Órganos competentes."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Técnica para la Protección de los "
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title5",
+      "art-23",
+      "Artículo 23. Contenido."
     ]
   ],
   "entienda": [
@@ -44809,6 +44977,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-224",
+      "Artículo 224. Infracciones conexas."
     ]
   ],
   "encaminada": [
@@ -45165,6 +45339,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-173",
       "Artículo 173. Modificación de la Ley reguladora de los "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-19",
+      "Artículo 19. Espacios degradados, suelos alterados y su"
     ]
   ],
   "enmarcadas": [
@@ -50485,6 +50665,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-74",
       "Artículo 74. Revisión de la Estrategia de Juventud de N"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-73",
+      "Artículo 73. Suspensión de tramitaciones y de licencias"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
     ]
   ],
   "entregando": [
@@ -53357,6 +53549,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-162",
       "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "enferma": [
@@ -53425,6 +53629,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Perfil profesional de la persona especialis"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los ciudadanos."
     ]
   ],
   "encargo": [
@@ -55001,6 +55211,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivos y principios."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-16",
+      "Artículo 565-16. Las excepciones al devengo del laudemi"
     ]
   ],
   "entienden": [
@@ -56145,6 +56379,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title12",
       "art-114",
       "Artículo 114. Suspensiones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
     ]
   ],
   "entregado": [
@@ -57127,6 +57367,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-222-15",
       "Artículo 222-15. Aptitud para ejercer cargos tutelares."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-22",
+      "Artículo 22. Abstención."
     ]
   ],
   "entrara": [
@@ -63597,6 +63849,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-252-2",
       "Artículo 252-2. Servicios a las personas."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title5",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "entendido": [
@@ -64247,6 +64505,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-72",
+      "Artículo 72. Preparación, adjudicación y formalización "
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "enajenados": [
@@ -64669,6 +64939,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-333",
       "Artículo 333-1. Actos de disposición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-39",
+      "Artículo 426-39. Disposición de bienes bajo propia resp"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-452-3",
+      "Artículo 452-3. Cómputo de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-230",
+      "Artículo 230. Abandono de buques, embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-23",
+      "Artículo 565-23. El derecho de fadiga."
     ]
   ],
   "enunciado": [
@@ -64767,6 +65073,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-8",
       "Artículo 8. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title7",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "entrado": [
@@ -65195,6 +65507,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-252-5",
       "Artículo 252-5. Servicios de trato continuado."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-64",
+      "Artículo 64. Determinación de la norma aplicable y habi"
     ]
   ],
   "enmendados": [
@@ -65787,6 +66105,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-682",
       "Artículo 682-1. Obligación de declarar y autoliquidar."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-25",
+      "Artículo 25. Evacuación de los informes."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-44",
+      "Artículo 44. Plazo de emisión y carácter de los informe"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
     ]
   ],
   "enjuiciamiento": [
@@ -69263,6 +69617,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-90",
+      "Artículo 90. Inactividad municipal y subrogación del De"
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
     ]
   ],
   "encuestas": [
@@ -69793,6 +70159,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-126-16",
       "Artículo 126-16. Estudios y encuestas sobre hábitos de "
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones del Instituto son las siguien"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "enriquecimiento": [
@@ -70413,6 +70791,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-16",
+      "Artículo 431-16. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-120",
+      "Artículo 120. Gastos de urbanización a cargo de las per"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-14",
+      "Artículo 542-14. Construcción en finca ajena con materi"
     ]
   ],
   "envases": [
@@ -72287,6 +72689,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-311-7",
       "Artículo 311-7. Tramitación de la denuncia."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-174",
+      "Artículo 174. Ejercicio de los derechos de tanteo y de "
     ]
   ],
   "encuadraran": [
@@ -73147,6 +73555,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-42",
       "Artículo 42. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-238",
+      "Artículo 238. Infracciones administrativas."
     ]
   ],
   "enumerados": [
@@ -74135,6 +74549,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title21",
       "art-496",
       "Artículo 496."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-12",
+      "Artículo 429-12. Albacea particular."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-14",
+      "Artículo 14. Declaración de cosecha y declaraciones de "
     ]
   ],
   "engloben": [
@@ -74329,6 +74755,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-170",
       "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-67",
+      "Artículo 67. Especificidades de las explotaciones ganad"
     ]
   ],
   "entres": [
@@ -75221,6 +75653,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-252-10",
       "Artículo 252-10. Garantía de los viajes combinados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-26",
+      "Artículo 427-26. Legado de cosa genérica."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-33",
+      "Artículo 427-33. Legado de acciones y participaciones s"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title4",
+      "art-52",
+      "Artículo 52. Formalización de la comunicación."
     ]
   ],
   "encomendarse": [
@@ -75565,6 +76015,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-222-54",
       "Artículo 222-54. Consejo de tutela."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-20",
+      "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-188",
+      "Artículo 188. Régimen jurídico de las licencias urbanís"
     ]
   ],
   "encontrandose": [
@@ -75987,6 +76449,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Clases de servicios."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas especiales para el reconocimiento y"
     ]
   ],
   "enumeren": [
@@ -77343,6 +77811,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-98",
       "Artículo 98. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-54",
+      "Artículo 54. Enumeración."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-65",
+      "Artículo 65. Enumeración."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de los catálogos del paisaje."
     ]
   ],
   "ensayo": [
@@ -78529,6 +79015,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias que se transfieren a los conse"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis."
     ]
   ],
   "entregas": [
@@ -80377,6 +80869,54 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429",
+      "Artículo 429-1. Nombramiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-11",
+      "Artículo 429-11. Destino de la herencia a sufragios o a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-15",
+      "Artículo 429-15. Finalización del encargo."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-10",
+      "Artículo 10. Encargo de gestión."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-116",
+      "Artículo 116. Delegaciones y encargos de gestión."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "encargarseles": [
@@ -80531,6 +81071,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-88",
       "Artículo 88. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-188",
+      "Artículo 188. Régimen jurídico de las licencias urbanís"
     ]
   ],
   "encontraran": [
@@ -82351,6 +82897,72 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-333-9",
       "Artículo 333-9. Aprobación y presentación de las cuenta"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-44",
+      "Artículo 426-44. Efectos de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-19",
+      "Artículo 427-19. Riesgos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-3",
+      "Artículo 428-3. Disposiciones por sufragios y obras pía"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-11",
+      "Artículo 11. Orden del día."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-119",
+      "Artículo 119. Tramitación de los instrumentos de gestió"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-121",
+      "Artículo 121. Recaudación de los tributos portuarios."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-44-bis",
+      "Artículo 44 bis. Medida provisional de inmovilización d"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-547-10",
+      "Artículo 547-10. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-60-bis",
+      "Artículo 60 bis. Medida provisional de inmovilización d"
     ]
   ],
   "envasado": [
@@ -83993,6 +84605,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones posteriores a la remisión."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-105",
+      "Artículo 105. Órganos competentes."
     ]
   ],
   "enumeraran": [
@@ -84315,6 +84939,48 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-31",
       "Artículo 31. Planificación conjunta."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de los planes de ordenación ur"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-20",
+      "Artículo 20. Intervención municipal."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-67",
+      "Artículo 67. Especificidades de las explotaciones ganad"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-17",
+      "Artículo 17. Objeto y órgano competente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-21",
+      "Artículo 553-21. Convocatorias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-28",
+      "Artículo 553-27. Acta."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title9",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "encaminados": [
@@ -84833,6 +85499,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. El interés superior del niño o el adolescen"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-68",
+      "Artículo 68. Director del Área."
     ]
   ],
   "enumera": [
@@ -85131,6 +85809,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-311-7",
       "Artículo 311-7. Tramitación de la denuncia."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-30",
+      "Artículo 30. Corrección de los incumplimientos y medida"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-50",
+      "Artículo 50. Destino de los productos sometidos a inmov"
     ]
   ],
   "entonces": [
@@ -89913,6 +90603,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-242-3",
       "Artículo 242-3. Medios aceptables para hacer efectiva l"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-11",
+      "Artículo 11. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-179",
+      "Artículo 179. Exenciones."
     ]
   ],
   "envien": [
@@ -90313,6 +91015,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-22",
+      "Artículo 22. Sobre las personas productoras y poseedora"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-28",
+      "Artículo 28. Operaciones de valorización de los residuo"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-29",
+      "Artículo 29. Servicio público de valorización."
     ]
   ],
   "encontrasen": [
@@ -90841,6 +91561,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-24",
+      "Artículo 427-24. Legado de cosa ajena."
     ]
   ],
   "enuncian": [
@@ -91721,6 +92447,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7. Atribuciones del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de las sesiones y de las delibe"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-119",
+      "Artículo 119. Tramitación de los instrumentos de gestió"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-43",
+      "Artículo 43. Procedimiento de comprobación de requisito"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-28",
+      "Artículo 28. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "ensilado": [
@@ -92711,6 +93473,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-117",
       "Artículo 117. Envejecimiento activo."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito y disposiciones específicas de las "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "entregaran": [
@@ -93759,6 +94557,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-33",
       "Artículo 33. Promoción de plazas de educación infantil "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "encomendaran": [
@@ -95221,6 +96025,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-31",
       "Artículo 31. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-27",
+      "Artículo 561-27. Conjuntos de árboles que no son bosque"
     ]
   ],
   "entrane": [
@@ -95577,6 +96387,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-17",
       "Artículo 17. Naturaleza, funciones y supervisión."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "encontrara": [
@@ -97123,6 +97945,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-272",
       "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title5",
+      "art-109",
+      "Artículo 109. Coordinación de la educación con la sanid"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos de dirección, participación comunit"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-21",
+      "Artículo 21. Personal con funciones de mando."
     ]
   ],
   "entren": [
@@ -99085,6 +99925,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "encontraren": [
@@ -99273,6 +100125,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-54",
+      "Artículo 54. Unidades administrativas temporales."
     ]
   ],
   "entablada": [
@@ -99823,6 +100681,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-7",
       "Artículo 7. El director o directora."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "encomendara": [
@@ -100701,6 +101577,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-49",
       "Artículo 49. Atención educativa de niños o adolescentes"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-98",
+      "Artículo 98. Red de Hospitales para Crónicos."
     ]
   ],
   "enfrentamientos": [
@@ -100781,6 +101663,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "encubrieran": [
@@ -101223,6 +102117,48 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-30",
       "Artículo 30. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-2",
+      "Artículo 421-2. Contenido del testamento."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title10",
+      "art-116",
+      "Artículo 116. Delegaciones y encargos de gestión."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-90",
+      "Artículo 90. Prestación de los servicios portuarios gen"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-12",
+      "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-15",
+      "Artículo 553-15. Organización de la comunidad."
     ]
   ],
   "entorpezca": [
@@ -101779,6 +102715,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-129",
       "Artículo 129. Espacios electorales."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-53",
+      "Artículo 53. Dirección de los planes de autoprotección."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-13",
+      "Artículo 13. Deberes con relación a los servicios socia"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
     ]
   ],
   "encubrieren": [
@@ -103193,6 +104147,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-333-2",
       "Artículo 333-2. Aplicación obligatoria."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-3",
+      "Artículo 424-3. Falta de elección o distribución."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-8",
+      "Artículo 424-8. Falta de elección o distribución o dive"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-34",
+      "Artículo 34. Clasificación de los residuos."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-10",
+      "Artículo 111-10. Vigencia de las leyes."
     ]
   ],
   "enclavados": [
@@ -103725,6 +104703,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-74",
       "Artículo 74. Prevención general."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones leves."
     ]
   ],
   "energeticas": [
@@ -104519,6 +105503,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-53",
       "Artículo 53. Función."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones del Instituto son las siguien"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-56",
+      "Artículo 56. Planes directores urbanísticos."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-24",
+      "Artículo 24. Regulación sobre comunidades energéticas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
     ]
   ],
   "enchufable": [
@@ -104757,6 +105777,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-18",
       "Artículo 18. Reserva para nuevos entrantes."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-28",
+      "Artículo 28. Operaciones de valorización de los residuo"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-38",
+      "Artículo 38. Coordinación entre administraciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-51",
+      "Artículo 51. Fondo Climático."
     ]
   ],
   "enajenarse": [
@@ -106373,6 +107417,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto y comunicación de participaciones"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-7",
+      "Artículo 569-7. Realización del valor del bien mueble r"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-8",
+      "Artículo 569-8. Realización del valor de la finca o del"
     ]
   ],
   "entendidas": [
@@ -106591,6 +107647,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-80",
       "Artículo 80. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-12",
+      "Artículo 12. Lista adicional de personas aprobadas en l"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de los catálogos del paisaje."
     ]
   ],
   "entrelazados": [
@@ -107399,6 +108473,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-17",
       "Artículo 17. Normas especiales para las sociedades de c"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-17",
+      "Artículo 568-17. Titularidad."
     ]
   ],
   "enajenaran": [
@@ -107727,6 +108807,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-232-19",
       "Artículo 232-19. Determinación del patrimonio final."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-46",
+      "Artículo 46. Condiciones de la cesión de suelo con apro"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-167",
+      "Artículo 167. Cesión gratuita y enajenación onerosa por"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-183",
+      "Artículo 183. Requisitos para enajenar inmuebles inscri"
     ]
   ],
   "engano": [
@@ -108131,6 +109229,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-159",
       "Artículo 159. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422",
+      "Artículo 422-1. Nulidad del testamento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-2",
+      "Artículo 422-2. Nulidad de disposiciones testamentarias"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-9",
+      "Artículo 431-9. Nulidad de los pactos sucesorios y sus "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-10",
+      "Artículo 461-10. Nulidad por falta de capacidad o vicio"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "enganosos": [
@@ -108295,6 +109423,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "enganosas": [
@@ -108757,6 +109891,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-204",
       "Artículo 204."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho al uso de los medios electrónicos."
     ]
   ],
   "enfiteuticos": [
@@ -109487,6 +110627,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-16",
+      "Artículo 565-16. Las excepciones al devengo del laudemi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-26",
+      "Artículo 565-26. Excepciones al derecho de fadiga."
     ]
   ],
   "ensenar": [
@@ -110287,6 +111445,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-46",
       "Artículo 46. Órganos consultivos y de coordinación."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-36",
+      "Artículo 36. Función fiscalizadora e informes."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-201",
+      "Artículo 201. Inspección urbanística."
     ]
   ],
   "enmarquen": [
@@ -111165,6 +112335,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title4",
+      "art-50",
+      "Artículo 50. Objeto y ámbito."
     ]
   ],
   "entable": [
@@ -112203,6 +113379,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-167",
+      "Artículo 167. Exenciones."
     ]
   ],
   "encuadrada": [
@@ -112873,6 +114055,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title9",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "enzimatica": [
@@ -113561,6 +114749,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-334-2",
       "Artículo 334-2. Bienes identificados."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-22",
+      "Artículo 22. Residuos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
     ]
   ],
   "envuelven": [
@@ -114415,6 +115621,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-62",
+      "Artículo 62. Atribuciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-164",
+      "Artículo 164. Patrimonio separado."
     ]
   ],
   "encargandose": [
@@ -115119,6 +116337,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-68",
       "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-43",
+      "Artículo 426-43. Ejecución forzosa de bienes fideicomis"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-191",
+      "Artículo 191. Parcelación urbanística."
     ]
   ],
   "enajenado": [
@@ -115265,6 +116495,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-88",
       "Artículo 88. Reglas de liquidación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-167",
+      "Artículo 167. Cesión gratuita y enajenación onerosa por"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-8",
+      "Artículo 553-8. Legitimación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-5",
+      "Artículo 565-5. La transmisibilidad de la finca y del c"
     ]
   ],
   "enclavada": [
@@ -116597,6 +117857,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-59",
       "Artículo 59. Fijación, importe y exigibilidad."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-31",
+      "Artículo 31. Declaración de impacto ambiental de activi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-21",
+      "Artículo 553-21. Convocatorias."
     ]
   ],
   "enfasis": [
@@ -117019,6 +118291,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-8",
       "Artículo 8. Constitución y funcionamiento de la Junta G"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-17",
+      "Artículo 421-17. Requisitos de validez."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-91",
+      "Artículo 91. Silencio administrativo positivo en la apr"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-15",
+      "Artículo 15. Suficiencia e idoneidad, información públi"
     ]
   ],
   "envoltorios": [
@@ -117109,6 +118411,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del estudio informativo."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-7",
+      "Artículo 7. Tramas urbanas consolidadas (TUC)."
     ]
   ],
   "entrevias": [
@@ -117305,6 +118613,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-331-2",
       "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "envolvente": [
@@ -117939,6 +119253,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de los operadores."
     ]
   ],
   "entregarselos": [
@@ -119139,6 +120459,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-55",
       "Artículo 55. Los agentes inmobiliarios."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de elaboración, tramitación y"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title3",
+      "art-20",
+      "Artículo 20. Presidencia."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ensayadas": [
@@ -119407,6 +120757,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-22",
       "Artículo 22. Informes de impacto de género."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-18",
+      "Artículo 18. Estudio de impacto ambiental."
     ]
   ],
   "enfrentan": [
@@ -119657,6 +121013,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-203",
+      "Artículo 203. Medidas provisionales."
     ]
   ],
   "enriqueciendo": [
@@ -120775,6 +122137,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-11",
       "Artículo 11. Control del contenido efectivo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
     ]
   ],
   "enumerar": [
@@ -120871,6 +122239,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de procurador."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "encargando": [
@@ -121205,6 +122579,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Operaciones de transbordo."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "enresa": [
@@ -122073,6 +123453,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-208",
       "Artículo 208. Modificación de la Ley 13/2002 (turismo)."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-80-bis",
+      "Artículo 80 bis. Reconocimiento de responsabilidad y pa"
     ]
   ],
   "entablan": [
@@ -122227,6 +123613,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-25-ter",
       "Artículo 25 ter. Distribución de las viviendas por rese"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "endosados": [
@@ -122415,6 +123807,48 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-166",
       "Artículo 166. Modificación de la Ley 18/2007 (derecho a"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-97",
+      "Artículo 97. Justificación de la modificación de las fi"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-154",
+      "Artículo 154. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-185",
+      "Artículo 185. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-208",
+      "Artículo 208. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-5",
+      "Artículo 566-5. Servidumbres de luces y vistas."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title7",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "entregarle": [
@@ -122465,6 +123899,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-262-5",
       "Artículo 262-5. Tasación del bien y otros servicios acc"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-16",
+      "Artículo 16. Tarjeta vitícola."
     ]
   ],
   "englobara": [
@@ -122673,6 +124113,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-82",
       "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-25",
+      "Artículo 25. Pliego de condiciones de las denominacione"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
     ]
   ],
   "entrego": [
@@ -122759,6 +124211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "engendrar": [
@@ -122855,6 +124313,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-138",
       "Artículo 138. Modificación de la Ley 6/2012 (estabilida"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-39",
+      "Artículo 39. Formalización."
     ]
   ],
   "encuesta": [
@@ -123067,6 +124531,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo de Seguridad de Cataluña."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-14",
+      "Artículo 14. Evaluación médica de la capacidad para el "
     ]
   ],
   "enumerando": [
@@ -123293,6 +124763,48 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-212-3",
       "Artículo 212-3. Documento de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-21",
+      "Artículo 421-21. Memorias testamentarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-32",
+      "Artículo 426-32. Cálculo de la cuarta trebeliánica o cu"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-41",
+      "Artículo 427-41. Cálculo de la cuarta falcidia o cuota "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-12",
+      "Artículo 429-12. Albacea particular."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-5",
+      "Artículo 451-5. Cuantía y cómputo de la legítima."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-19",
+      "Artículo 461-19. Cargas hereditarias."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "entregasen": [
@@ -123827,6 +125339,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-4",
       "Artículo 4. Normas generales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "enumerada": [
@@ -124219,6 +125743,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-28",
       "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Canales de difusión."
     ]
   ],
   "entrevistarse": [
@@ -124957,6 +126487,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-48",
       "Artículo 48. Licencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-2",
+      "Artículo 464-2. Suspensión de la partición."
     ]
   ],
   "enjuiciadores": [
@@ -125357,6 +126893,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-241",
       "Artículo 241. Deslindes de interés especial."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-2",
+      "Artículo 2. Incendios forestales."
     ]
   ],
   "enfoques": [
@@ -125687,6 +127229,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "enjaular": [
@@ -125823,6 +127371,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos de la ordenación de la vinicultu"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-74",
+      "Artículo 74. Fomento de la cultura del vino."
     ]
   ],
   "enologicas": [
@@ -125837,6 +127403,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-19",
+      "Artículo 19. Prácticas enológicas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-25",
+      "Artículo 25. Pliego de condiciones de las denominacione"
     ]
   ],
   "enfoscadas": [
@@ -126039,6 +127623,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-39",
+      "Artículo 39. Creación de impuestos ambientales."
     ]
   ],
   "encendido": [
@@ -126197,6 +127787,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "entregan": [
@@ -126283,6 +127879,54 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-34",
+      "Artículo 426-34. Extinción de la cuarta trebeliánica o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-45",
+      "Artículo 426-45. Entrega de la posesión."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-28",
+      "Artículo 28. Operaciones de valorización de los residuo"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-29",
+      "Artículo 29. Servicio público de valorización."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-47",
+      "Artículo 47. Certificados administrativos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-14",
+      "Artículo 14. Declaración de cosecha y declaraciones de "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-4",
+      "Artículo 531-4. Clases de tradición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-13",
+      "Artículo 531-13. Garantía de conformidad."
     ]
   ],
   "envasadoras": [
@@ -126375,6 +128019,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "envasador": [
@@ -126527,6 +128183,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-330",
       "Artículo 330. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "encaminen": [
@@ -126593,6 +128255,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-75",
       "Artículo 75. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-13",
+      "Artículo 442-13. Destinación de los bienes."
     ]
   ],
   "enviarle": [
@@ -127839,6 +129507,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
     ]
   ],
   "encriptado": [
@@ -128003,6 +129683,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-70",
       "Artículo 70. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-48",
+      "Artículo 48. Plazo."
     ]
   ],
   "enfocada": [
@@ -129123,6 +130809,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-329",
       "Artículo 329. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "englobar": [
@@ -130089,6 +131781,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-4",
+      "Artículo 567-4. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-9",
+      "Artículo 568-9. Transmisibilidad."
     ]
   ],
   "encamine": [
@@ -131275,6 +132979,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-28",
+      "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-18",
+      "Artículo 568-18. Requisitos."
     ]
   ],
   "encargarsele": [
@@ -131977,6 +133693,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-192",
       "Artículo 192. Uso general."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-39",
+      "Artículo 39. Usos y actividades prohibidos."
     ]
   ],
   "enmarcados": [
@@ -132147,6 +133869,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-37",
+      "Artículo 37. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-50",
+      "Artículo 50. Naturaleza y funciones del Consejo General"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-25",
+      "Artículo 25. Acto de comprobación."
     ]
   ],
   "eneficiario": [
@@ -132535,6 +134275,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title26",
       "art-1160",
       "Artículo 1160."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-20",
+      "Artículo 568-20. Limitaciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-25",
+      "Artículo 568-25. Limitaciones."
     ]
   ],
   "enjambre": [
@@ -132603,6 +134361,54 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4",
       "Artículo 4. Participación de control."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-37",
+      "Artículo 427-37. Revocación de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-30",
+      "Artículo 431-30. Efectos de las atribuciones particular"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-432-5",
+      "Artículo 432-5. Ineficacia de las donaciones por causa "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-38",
+      "Artículo 553-37. Disposición de los elementos privativo"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-9",
+      "Artículo 556-9. Contraprestación dineraria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-3",
+      "Artículo 566-3. Servidumbre sobre finca propia."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "encinta": [
@@ -132727,6 +134533,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title43",
       "art-1970",
       "Artículo 1970."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-4",
+      "Artículo 564-4. Régimen jurídico voluntario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-2",
+      "Artículo 565-2. Clases de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-14",
+      "Artículo 565-14. El censo enfitéutico."
     ]
   ],
   "enfiteuta": [
@@ -133329,6 +135153,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-334",
       "Artículo 334-1. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "encarna": [
@@ -133847,6 +135677,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Acceso, utilización e integración de l"
     ]
   ],
   "enervarse": [
@@ -134293,6 +136129,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-3",
+      "Artículo 552-3. Disposición."
     ]
   ],
   "enerva": [
@@ -134489,6 +136331,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-68",
       "Artículo 68. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-102",
+      "Artículo 102. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-30",
+      "Artículo 30. Corrección de los incumplimientos y medida"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-47",
+      "Artículo 47. Depósito del vehículo."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-60-ter",
+      "Artículo 60 ter. Depósito del vehículo."
     ]
   ],
   "encurtido": [
@@ -134513,6 +136391,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-49",
       "Artículo 49. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de intervención administrativa en "
     ]
   ],
   "enter": [
@@ -134959,6 +136843,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-140",
+      "Artículo 140. Iniciativa del proyecto de reparcelación."
     ]
   ],
   "encauce": [
@@ -135035,6 +136925,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-8",
+      "Art. 8. Estructura."
     ]
   ],
   "entidadoalapersona": [
@@ -135559,6 +137455,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-119",
       "Artículo 119. Tarifas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "enlatadas": [
@@ -136117,6 +138019,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-14",
       "Artículo 14. Comisiones calificadoras."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-17",
+      "Artículo 17. Potestades de investigación e inspección."
     ]
   ],
   "ensambladas": [
@@ -136555,6 +138463,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
     ]
   ],
   "encauzadas": [
@@ -136579,6 +138493,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-127",
       "Artículo 127. Obligaciones del Juez de Instrucción o de"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "encausadas": [
@@ -137335,6 +139255,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "entranasen": [
@@ -137425,6 +139357,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "enologos": [
@@ -137447,6 +139385,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Habilitación para el ejercicio de la profes"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
     ]
   ],
   "enlances": [
@@ -137733,6 +139683,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-134",
       "Artículo 134. Informe del perito tercero."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-19",
+      "Artículo 19. Verificación formal y suficiencia del estu"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-40",
+      "Artículo 40. Verificación formal y suficiencia del proy"
     ]
   ],
   "engranan": [
@@ -137779,6 +139741,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-333-2",
       "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-102",
+      "Artículo 102. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-44-bis",
+      "Artículo 44 bis. Medida provisional de inmovilización d"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-60-bis",
+      "Artículo 60 bis. Medida provisional de inmovilización d"
     ]
   ],
   "enmendables": [
@@ -137787,6 +139767,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-323",
       "Artículo 323-1. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-89",
+      "Artículo 89. Plazos para la tramitación de los planes u"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-19",
+      "Artículo 19. Verificación formal y suficiencia del estu"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-40",
+      "Artículo 40. Verificación formal y suficiencia del proy"
     ]
   ],
   "ensanchamiento": [
@@ -137819,6 +139823,98 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ]
+  ],
+  "enpe": [
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-8",
+      "Artículo 8. Criterios específicos para la implantación "
+    ]
+  ],
+  "envolupante": [
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ]
+  ],
+  "enmendarlas": [
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-91",
+      "Artículo 91. Silencio administrativo positivo en la apr"
+    ]
+  ],
+  "encallarlas": [
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ]
+  ],
+  "entarimados": [
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ]
+  ],
+  "enologica": [
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "envejecer": [
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de los operadores."
+    ]
+  ],
+  "envejezca": [
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ]
+  ],
+  "encienda": [
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ]
+  ],
+  "encante": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-9",
+      "Artículo 569-9. Destino del importe de la enajenación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-21",
+      "Artículo 569-21. Destino del importe de la enajenación."
     ]
   ]
 };

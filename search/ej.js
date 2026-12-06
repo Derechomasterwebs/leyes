@@ -9275,6 +9275,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-69",
       "Artículo 69. Sanciones correspondientes a las infraccio"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-243",
+      "Artículo 243. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -11195,6 +11201,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-18",
       "Artículo 18. Aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-70",
+      "Artículo 70. El director."
     ]
   ],
   "ejecuta": [
@@ -11647,6 +11659,78 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-15",
+      "Artículo 15. Actuación de la Administración de la Gener"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-53",
+      "Artículo 53. Usos y obras de carácter provisional."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-122",
+      "Artículo 122. Obligación de pago de los gastos de urban"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-139",
+      "Artículo 139. Concepto."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-150",
+      "Artículo 150. Declaración de incumplimiento de la oblig"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-206",
+      "Artículo 206. Restauración de la realidad física altera"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-237",
+      "Artículo 237. Responsables."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-67",
+      "Artículo 67. Especificidades de las explotaciones ganad"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-72",
+      "Artículo 72. Modalidades de control ambiental periódico"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-72-bis",
+      "Artículo 72 bis. Plan de control de la gestión de las d"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-73",
+      "Artículo 73. Régimen de los controles periódicos."
     ]
   ],
   "ejecutar": [
@@ -12941,6 +13025,54 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-57",
       "Artículo 57. Ejecutividad."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-23",
+      "Artículo 23. Condición de administración actuante."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de los planes de ordenación ur"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-91",
+      "Artículo 91. Silencio administrativo positivo en la apr"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-92",
+      "Artículo 92. Tipo de resoluciones definitivas sobre el "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejecutividad y obligatoriedad del planeam"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-114",
+      "Artículo 114. Iniciación de un expediente expropiatorio"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-208",
+      "Artículo 208. Revisión de licencias y de órdenes de eje"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejecutividad."
     ]
   ],
   "ejes": [
@@ -13327,6 +13459,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-28",
       "Artículo 28. Planificación estratégica para la igualdad"
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Contrato programa"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Perímetros de protección prioritaria, "
+    ],
+    [
+      "BOE-A-2010-738",
+      "title5",
+      "art-23",
+      "Artículo 23. Concepto, objeto y contenido."
     ]
   ],
   "eje": [
@@ -13851,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivos y principios."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Perímetros de protección prioritaria, "
     ]
   ],
   "ejecutiva": [
@@ -17315,6 +17477,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-21",
+      "Artículo 121-21. Prescripción trienal."
     ]
   ],
   "ejercido": [
@@ -23117,6 +23291,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-36",
       "Artículo 36. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-7",
+      "Artículo 412-7. Caducidad de la acción."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-3",
+      "Artículo 422-3. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-13",
+      "Artículo 431-13. Revocación por indignidad."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-15",
+      "Artículo 121-15. Suspensión por fuerza mayor."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-24",
+      "Artículo 121-24. Plazo de preclusión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-566-11",
+      "Artículo 566-11. Causas de extinción de la servidumbre."
     ]
   ],
   "ejecutarse": [
@@ -29171,6 +29387,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-334-3",
       "Artículo 334-3. Contenido del acta de constitución."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-3",
+      "Artículo 422-3. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-41",
+      "Artículo 41. Derecho de edificación en suelo urbano."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-72",
+      "Artículo 72. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-130",
+      "Artículo 130. Iniciativa y obligaciones."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización y funciones de los servicios "
     ]
   ],
   "ejercerse": [
@@ -33567,6 +33819,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-33",
       "Artículo 33. Planificación."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencia para la resolución del procedi"
     ]
   ],
   "ejecutarla": [
@@ -33713,6 +33971,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-331-3",
       "Artículo 331-3. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-102",
+      "Artículo 102. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-116",
+      "Artículo 116. Ejecución."
     ]
   ],
   "ejecutando": [
@@ -34765,6 +35035,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-10",
+      "Artículo 411-10. Voluntades digitales en caso de muerte"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-68",
+      "Artículo 68. Planes especiales urbanísticos autónomos."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-118-bis",
+      "Artículo 118 bis. Infraestructuras comunes a varios pol"
     ]
   ],
   "ejecute": [
@@ -38213,6 +38501,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-224-5",
       "Artículo 224-5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-14",
+      "Artículo 429-14. Cese."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-4",
+      "Artículo 552-4. Derechos de adquisición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-2",
+      "Artículo 567-2. Constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-11",
+      "Artículo 568-11. Pérdida del objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-33",
+      "Artículo 569-33. Hipoteca sobre los derechos resultante"
     ]
   ],
   "ejecutables": [
@@ -38299,6 +38623,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-86-bis",
+      "Artículo 86 bis. Procedimiento de evaluación ambiental "
     ]
   ],
   "ejecutoria": [
@@ -38835,6 +39165,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Supresión del Instituto para la Promoción y"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-4",
+      "Artículo 568-4. Cotitularidad."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "ejemplaridad": [
@@ -38987,6 +39335,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-165",
       "Artículo 165. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-35",
+      "Artículo 35. Publicidad de las sanciones."
     ]
   ],
   "ejercientes": [
@@ -42725,6 +43079,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-312-10",
       "Artículo 312-10. Principio de competencia territorial."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title5",
+      "art-48",
+      "Artículo 48. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad y ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-2",
+      "Artículo 2. Alcance de las competencias urbanísticas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ejecutor": [
@@ -42805,6 +43189,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "ejecutores": [
@@ -43033,6 +43423,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los ciudadanos."
     ]
   ],
   "ejecuto": [
@@ -45531,6 +45927,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-octavo-formalidades",
       "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-33",
+      "Artículo 553-32. Suspensión."
     ]
   ],
   "ejercitable": [
@@ -45633,6 +46035,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title20",
       "art-389",
       "Artículo 389."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-69",
+      "Artículo 69. Régimen jurídico de los contratos."
     ]
   ],
   "ejercitan": [
@@ -45809,6 +46217,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-47",
       "Artículo 47. Comportamiento en misiones de carácter mil"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-11",
+      "Artículo 425-11. Concurrencia de sustituciones."
     ]
   ],
   "ejemplificacion": [
@@ -45841,6 +46255,22 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-24",
       "Artículo 24. Limitación del gasto público."
+    ]
+  ],
+  "ejerciendolo": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-4",
+      "Artículo 429-4. Aceptación, excusa y renuncia."
+    ]
+  ],
+  "ejercible": [
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-23",
+      "Artículo 121-23. Cómputo del plazo."
     ]
   ]
 };

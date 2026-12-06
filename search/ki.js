@@ -2647,6 +2647,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
     ]
   ],
   "kilometro": [
@@ -3129,6 +3135,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title9",
       "art-57",
       "Artículo 57. Régimen jurídico, devengo y gestión."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "kilotoneladas": [
@@ -3425,6 +3443,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-60",
+      "Artículo 60. Exoneración del pago."
     ]
   ],
   "kilometrica": [

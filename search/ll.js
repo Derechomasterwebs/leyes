@@ -7907,6 +7907,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-10",
+      "Artículo 423-10. Exclusión testamentaria de herederos i"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-10",
+      "Artículo 442-10. Hermanos e hijos de hermanos."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-17",
+      "Artículo 121-17. Suspensión con respecto a la herencia "
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-23",
+      "Artículo 23. Eficiencia en la realización del llamamien"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración interadministrativa en materi"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-32",
+      "Artículo 32. Constitución de listas de empleo ordinaria"
     ]
   ],
   "llevando": [
@@ -8563,6 +8605,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-18",
       "Artículo 18. Liquidaciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title8",
+      "art-226",
+      "Artículo 226. Cese de la actividad."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-20",
+      "Artículo 20. Planes de auditoría."
     ]
   ],
   "llevan": [
@@ -10127,6 +10181,90 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-211-2",
       "Artículo 211-2. Conmoriencia y muerte consecutiva deriv"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-56",
+      "Artículo 56. El Estatuto del voluntariado de protección"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-4",
+      "Artículo 425-4. Efectos de la sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-11",
+      "Artículo 442-11. Llamamiento a los demás colaterales."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-13",
+      "Artículo 13. Eficiencia de la fase de oposición."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-23",
+      "Artículo 23. Eficiencia en la realización del llamamien"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-28",
+      "Artículo 28. Situaciones de suspensión voluntaria en la"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-29",
+      "Artículo 29. Reordenación de la lista de empleo por inc"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración interadministrativa en materi"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-32",
+      "Artículo 32. Constitución de listas de empleo ordinaria"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-33",
+      "Artículo 33. Criterios para la constitución de listas d"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-40",
+      "Artículo 40. Listas de empleo subsidiarias."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-42",
+      "Artículo 42. Listas complementarias derivadas de proces"
     ]
   ],
   "llegue": [
@@ -13261,6 +13399,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-55",
       "Artículo 55. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "llegasen": [
@@ -14461,6 +14605,168 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-262-5",
       "Artículo 262-5. Tasación del bien y otros servicios acc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-4",
+      "Artículo 423-4. Institución vitalicia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-5",
+      "Artículo 423-5. Institución en usufructo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425",
+      "Artículo 425-1. Supuestos de sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-2",
+      "Artículo 425-2. Pluralidad de sustitutos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-8",
+      "Artículo 426-8. Sustitución vulgar implícita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-12",
+      "Artículo 426-12. Extinción del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-35",
+      "Artículo 426-35. Facultades del fideicomisario sobre su"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-8",
+      "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-12",
+      "Artículo 427-12. Condición y plazo suspensivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-14",
+      "Artículo 427-14. Delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-6",
+      "Artículo 441-6. Sucesión por grados y órdenes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-7",
+      "Artículo 441-7. Derecho de representación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-21",
+      "Artículo 451-21. Desheredación injusta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462",
+      "Artículo 462-1. Derecho de acrecer entre coherederos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-4",
+      "Artículo 462-4. Derecho de acrecer en los fideicomisos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-142",
+      "Artículo 142. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-147",
+      "Artículo 147. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-154",
+      "Artículo 154. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-161",
+      "Artículo 161. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-185",
+      "Artículo 185. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-191",
+      "Artículo 191. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9-bis",
+      "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-9",
+      "Artículo 546-9. Paso del agua."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-11",
+      "Artículo 569-11. Sustitución del bien retenido."
     ]
   ],
   "llegado": [
@@ -15261,6 +15567,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-331-6",
       "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-4",
+      "Artículo 425-4. Efectos de la sustitución vulgar."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-3",
+      "Artículo 462-3. Derecho de acrecer en los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-18",
+      "Artículo 464-18. Colación en lugar de ascendientes."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-12",
+      "Artículo 12. Acuerdo de justiprecio."
     ]
   ],
   "llevaron": [
@@ -16033,6 +16363,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-132-3",
       "Artículo 132-3. Naturaleza de los acuerdos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-7",
+      "Artículo 464-7. Partición arbitral o judicial."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión para la Facilitación de la Activi"
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-11",
+      "Artículo 11. Sesión de avenencia."
     ]
   ],
   "llegaren": [
@@ -16581,6 +16935,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-28",
       "Artículo 28. Tramitación de proyectos promovidos por la"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de los servicios sociales básico"
     ]
   ],
   "llamada": [
@@ -17279,6 +17639,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Operaciones de transbordo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-2",
+      "Artículo 425-2. Pluralidad de sustitutos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-40",
+      "Artículo 427-40. Derecho a cuarta falcidia o cuota here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-2",
+      "Artículo 464-2. Suspensión de la partición."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-29",
+      "Artículo 29. Reordenación de la lista de empleo por inc"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de protección de mujeres víctimas "
     ]
   ],
   "llamamientos": [
@@ -17425,6 +17821,144 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-65",
       "Artículo 65. Modalidades."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-8",
+      "Artículo 423-8. Alcance de la institución hereditaria a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-9",
+      "Artículo 423-9. Institución a favor de los parientes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-9",
+      "Artículo 426-9. Pluralidad de llamamientos sucesivos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-10",
+      "Artículo 426-10. Límites de los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-12",
+      "Artículo 426-12. Extinción del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-31",
+      "Artículo 426-31. Derecho a la cuarta trebeliánica o cuo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-40",
+      "Artículo 427-40. Derecho a cuarta falcidia o cuota here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-2",
+      "Artículo 441-2. Llamamientos legales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-11",
+      "Artículo 461-11. Pluralidad de llamamientos."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-22",
+      "Artículo 22. Concurrencia de procesos selectivos de tur"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-23",
+      "Artículo 23. Eficiencia en la realización del llamamien"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-26",
+      "Artículo 26. Situación de las personas integradas en la"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-28",
+      "Artículo 28. Situaciones de suspensión voluntaria en la"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-29",
+      "Artículo 29. Reordenación de la lista de empleo por inc"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración interadministrativa en materi"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-33",
+      "Artículo 33. Criterios para la constitución de listas d"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-34",
+      "Artículo 34. Aprobación y vigencia de las listas de emp"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-36",
+      "Artículo 36. Listas de empleo adicionales por concurso "
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-37",
+      "Artículo 37. Procedimiento para la constitución de list"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-41",
+      "Artículo 41. Listas de empleo provisionales."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de protección de mujeres víctimas "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-15",
+      "Artículo 561-15. Usufructos sucesivos."
     ]
   ],
   "llevados": [
@@ -18111,6 +18645,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-222-62",
       "Artículo 222-62. Validez de los actos realizados con o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "llamados": [
@@ -18527,6 +19079,126 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-50",
       "Artículo 50. Definición amplia y sucesión intestada."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-8",
+      "Artículo 412-8. Efectos de la indignidad y la inhabilid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-6",
+      "Artículo 423-6. Institución conjunta."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-7",
+      "Artículo 423-7. Institución de heredero a favor de una "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-9",
+      "Artículo 423-9. Institución a favor de los parientes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-10",
+      "Artículo 423-10. Exclusión testamentaria de herederos i"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-2",
+      "Artículo 425-2. Pluralidad de sustitutos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-7",
+      "Artículo 425-7. Principio de troncalidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-17",
+      "Artículo 426-17. Hijos puestos como condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-40",
+      "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-24",
+      "Artículo 431-24. Transmisibilidad de la calidad de here"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-6",
+      "Artículo 441-6. Sucesión por grados y órdenes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-7",
+      "Artículo 441-7. Derecho de representación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-8",
+      "Artículo 441-8. División de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442",
+      "Artículo 442-1. Delación a los hijos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-2",
+      "Artículo 442-2. Delación a los descendientes de grado u"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-444",
+      "Artículo 444-1. Carácter troncal de los bienes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461",
+      "Artículo 461-1. Ejercicio de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-3",
+      "Artículo 462-3. Derecho de acrecer en los legados."
     ]
   ],
   "llamando": [
@@ -19181,6 +19853,138 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-80",
       "Artículo 80. Efectos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-411-9",
+      "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-425-2",
+      "Artículo 425-2. Pluralidad de sustitutos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-7",
+      "Artículo 426-7. Sustitución vulgar en fideicomiso."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-8",
+      "Artículo 426-8. Sustitución vulgar implícita."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-41",
+      "Artículo 426-41. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-5",
+      "Artículo 441-5. Principio de proximidad de grado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-3",
+      "Artículo 451-3. Legítima de los descendientes y derecho"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461",
+      "Artículo 461-1. Ejercicio de la delación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-2",
+      "Artículo 461-2. Requisitos para la aceptación y repudia"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-4",
+      "Artículo 461-4. Aceptación expresa de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-5",
+      "Artículo 461-5. Aceptación tácita de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-6",
+      "Artículo 461-6. Repudiación de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-7",
+      "Artículo 461-7. Repudiación de la herencia en perjuicio"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-8",
+      "Artículo 461-8. Aceptación forzosa de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-11",
+      "Artículo 461-11. Pluralidad de llamamientos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-12",
+      "Artículo 461-12. Delación e interpelación al llamado."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-13",
+      "Artículo 461-13. Derecho de transmisión."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-2",
+      "Artículo 462-2. Efectos del derecho de acrecer."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-2",
+      "Artículo 464-2. Suspensión de la partición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556",
+      "Artículo 556-1. Concepto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-23",
+      "Artículo 565-23. El derecho de fadiga."
     ]
   ],
   "llamaran": [
@@ -19517,6 +20321,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Infracciones muy graves específicas en"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-190",
+      "Artículo 190. Actos promovidos por administraciones púb"
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-28",
+      "Artículo 28. Actos de inspección."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "llevare": [
@@ -19871,6 +20693,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-44",
       "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-205",
+      "Artículo 205. Órdenes de suspensión de obras y requerim"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-90",
+      "Artículo 90. Prestación de los servicios portuarios gen"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "llenado": [
@@ -21109,6 +21955,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "llaves": [
@@ -21393,6 +22245,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-5",
       "Artículo 5. Responsabilidades."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-4",
+      "Artículo 531-4. Clases de tradición."
     ]
   ],
   "llevo": [
@@ -21649,6 +22507,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-8",
+      "Artículo 423-8. Alcance de la institución hereditaria a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-9",
+      "Artículo 423-9. Institución a favor de los parientes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-2",
+      "Artículo 441-2. Llamamientos legales."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-3",
+      "Artículo 565-3. Constitución del censo."
     ]
   ],
   "llegase": [
@@ -21783,6 +22677,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-44",
       "Artículo 44. Cesión gratuita de la propiedad de bienes "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-41",
+      "Artículo 569-41. Hipoteca en caso de sustitución fideic"
     ]
   ],
   "llegarse": [
@@ -21997,6 +22897,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-236-33",
       "Artículo 236-33. Prórroga."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title2",
+      "art-412-2",
+      "Artículo 412-2. Personas jurídicas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-59",
+      "Artículo 426-59. Sustitución preventiva de residuo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-36",
+      "Artículo 427-36. Legado de parte alícuota."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441",
+      "Artículo 441-1. Apertura de la sucesión intestada."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-6",
+      "Artículo 441-6. Sucesión por grados y órdenes."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-462-4",
+      "Artículo 462-4. Derecho de acrecer en los fideicomisos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-7",
+      "Artículo 464-7. Partición arbitral o judicial."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-9",
+      "Art. 9. Funciones."
     ]
   ],
   "llubi": [
@@ -22231,6 +23179,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-54",
       "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-18",
+      "Artículo 18. Bosques y gestión forestal."
     ]
   ],
   "llego": [
@@ -22507,6 +23461,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-16",
       "Artículo 16. El catalán, lengua oficial de la Administr"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "lleida": [
@@ -22623,6 +23589,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Titularidad de las carreteras."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones técnicas de los aeropuertos."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-20",
+      "Art. 20. Patrimonio bibliográfico de las bibliotecas pú"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-33",
+      "Art. 33. Bibliotecas centrales urbanas."
     ]
   ],
   "llobregat": [
@@ -22685,6 +23669,108 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Ente de Abastecimiento de Agua"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Ente de Abastecimiento de Agu"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización del Ente de Abastecimiento de "
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-5",
+      "Artículo 5. Recursos económicos y presupuesto del Ente "
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio del Ente de Abastecimiento de Ag"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-7",
+      "Artículo 7. Recursos humanos del Ente de Abastecimiento"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-8",
+      "Artículo 8. Contratación del Ente de Abastecimiento de "
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de recursos y reclamaciones del Ent"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilidad y control financiero del Ente"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-11",
+      "Artículo 11. Forma de vinculación."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-12",
+      "Artículo 12. Domicilio y ámbito territorial de actuació"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones del Consejo de Administración y "
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-15",
+      "Artículo 15. La Dirección."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-16",
+      "Artículo 16. El órgano de contratación y la composición"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-17",
+      "Artículo 17. Presupuesto."
     ]
   ],
   "llanes": [
@@ -23029,6 +24115,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "llevandolas": [
@@ -23225,6 +24317,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-66",
+      "Artículo 66. Cese de actividades."
     ]
   ],
   "llombai": [
@@ -23711,6 +24809,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title20",
       "art-536",
       "Artículo 536."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "llamare": [
@@ -24091,6 +25195,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8",
       "Artículo 8. Adición de una disposición adicional tercer"
+    ]
+  ],
+  "lloyd": [
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ]
 };

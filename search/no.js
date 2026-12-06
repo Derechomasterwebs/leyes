@@ -13979,6 +13979,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas especiales en caso de perturbacion"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-16",
+      "Artículo 16. El Plan de protección civil de Cataluña."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de rehabilitación."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-31",
+      "Artículo 31. El Plan de recuperación."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-34",
+      "Artículo 34. Restauración de infraestructuras, servicio"
     ]
   ],
   "notificado": [
@@ -24661,6 +24691,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-85",
       "Artículo 85. Tratamiento de la información sobre maltra"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-8",
+      "Artículo 561-8. Daños a los bienes usufructuados."
     ]
   ],
   "notaria": [
@@ -24951,6 +24987,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-221-12",
       "Artículo 221-12. Inscripción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-7",
+      "Artículo 569-7. Realización del valor del bien mueble r"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-8",
+      "Artículo 569-8. Realización del valor de la finca o del"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-21",
+      "Artículo 569-21. Destino del importe de la enajenación."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento."
     ]
   ],
   "notificar": [
@@ -34085,6 +34157,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-29",
       "Artículo 29. Subvenciones nominativas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-8",
+      "Artículo 423-8. Alcance de la institución hereditaria a"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-21",
+      "Artículo 21. Régimen de garantías y pagos a cuenta o an"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-30",
+      "Artículo 30. Subvenciones previstas nominativamente en "
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-58",
+      "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-24",
+      "Artículo 553-24. Derecho de voto."
     ]
   ],
   "notificaciones": [
@@ -35775,6 +35889,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-29",
       "Artículo 29. Modalidades de financiación."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de la Administración de la Gen"
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-12",
+      "Artículo 12. Directrices del paisaje."
     ]
   ],
   "nombraran": [
@@ -36877,6 +37009,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. De las subvenciones."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-8",
+      "Artículo 431-8. Publicidad de los pactos sucesorios."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "nomenclatura": [
@@ -42961,6 +43111,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-4",
       "Artículo 4. Declaración de urgencia residencial."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-27",
+      "Artículo 426-27. Partición de la herencia y división de"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-8",
+      "Artículo 464-8. Reglas de adjudicación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-11",
+      "Artículo 552-11. Procedimiento de la división."
     ]
   ],
   "notificarlo": [
@@ -43431,6 +43599,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-240-6",
       "Artículo 240-6. Efectos de la extinción de las relacion"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-156",
+      "Artículo 156. Definición, tramitación y efectos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-215",
+      "Artículo 215. Exigibilidad."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title8",
+      "art-224",
+      "Artículo 224. Comunicación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-22",
+      "Artículo 542-22. Hallazgos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-9",
+      "Artículo 561-9. Disposición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-10",
+      "Artículo 561-10. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-28",
+      "Artículo 569-28. Obligaciones garantizadas por una hipo"
     ]
   ],
   "normalizados": [
@@ -44831,6 +45047,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-50",
+      "Artículo 50. Funciones del instructor o instructora."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-11",
+      "Artículo 561-11. Usufructo en situaciones de cotitulari"
     ]
   ],
   "nombraron": [
@@ -45587,6 +45815,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-106",
       "Artículo 106. Modificación del capítulo XX del título X"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-28",
+      "Artículo 28. Operaciones de valorización de los residuo"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-29",
+      "Artículo 29. Servicio público de valorización."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios de valorización de residuos muni"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-32",
+      "Artículo 568-32. Adquisición por el redimente."
     ]
   ],
   "notifican": [
@@ -45649,6 +45907,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-49",
       "Artículo 49. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-14",
+      "Artículo 568-14. Ejercicio."
     ]
   ],
   "novar": [
@@ -46139,6 +46403,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-6",
       "Artículo 6. Consumidores cualificados de energía eléctr"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-18",
+      "Artículo 18. Confidencialidad de las investigaciones y "
     ]
   ],
   "notificados": [
@@ -47789,6 +48059,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
     ]
   ],
   "noches": [
@@ -49749,6 +50025,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-159",
       "Artículo 159. Competencias de los entes locales."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios generales."
     ]
   ],
   "nonies": [
@@ -50287,6 +50569,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-632-24",
       "Artículo 632-24. Requisitos."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-17",
+      "Artículo 17. Publicidad de las subvenciones concedidas."
     ]
   ],
   "notoria": [
@@ -50793,6 +51081,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-11",
+      "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-37",
+      "Artículo 553-36. Uso y disfrute de los elementos privat"
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de los catálogos del paisaje."
     ]
   ],
   "nombrarse": [
@@ -50993,6 +51305,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-144",
       "Artículo 144. Aplicación de la medida."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-20",
+      "Artículo 421-20. Codicilo."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "nombradas": [
@@ -51709,6 +52039,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-152",
       "Artículo 152. Creación del Instituto Cartográfico y Geo"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-13",
+      "Artículo 13. Eficiencia de la fase de oposición."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-25",
+      "Artículo 25. Período de prueba."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-26",
+      "Artículo 26. Situación de las personas integradas en la"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración interadministrativa en materi"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-40",
+      "Artículo 40. Listas de empleo subsidiarias."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-52",
+      "Artículo 52. Permanencia mínima del personal de nuevo i"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición del Consejo de Administración."
     ]
   ],
   "noticias": [
@@ -53545,6 +53929,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-13",
       "Artículo 13. Regulación del Centro de Alto Rendimiento "
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title2",
+      "art-9",
+      "Artículo 9. La Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-6",
+      "Artículo 423-6. Institución conjunta."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-64",
+      "Artículo 64. Atribuciones del director o la directora."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-16",
+      "Artículo 16. Nombramiento y sustitución del presidente "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-20",
+      "Artículo 20. Consejo Canario de la Salud."
     ]
   ],
   "nominas": [
@@ -53895,6 +54315,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title2",
+      "art-4",
+      "Artículo 4. Retribución única."
     ]
   ],
   "notificandolo": [
@@ -54191,6 +54617,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-321",
       "Artículo 321. Tramitación del procedimiento simplificad"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-56",
+      "Artículo 56. Efectos de los informes de control financi"
     ]
   ],
   "nomenclator": [
@@ -55085,6 +55517,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-39",
       "Artículo 39. Solicitantes y condiciones de acceso a la "
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-53",
+      "Artículo 53. Obligación de resolver."
     ]
   ],
   "nocivos": [
@@ -56091,6 +56529,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-19",
+      "Artículo 427-19. Riesgos."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-13",
+      "Artículo 451-13. Valoración de los bienes."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-91",
+      "Artículo 91. Silencio administrativo positivo en la apr"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-18",
+      "Artículo 18. Otorgamiento de la autorización sustantiva"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-21",
+      "Artículo 21. Transmisión de la autorización en materia "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-30",
+      "Artículo 30. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-48",
+      "Artículo 48. Plazo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-5",
+      "Artículo 522-5. Deterioro o pérdida."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-4",
+      "Artículo 569-4. Obligaciones que pueden originar el der"
     ]
   ],
   "notificante": [
@@ -57323,6 +57815,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-641-17",
       "Artículo 641-16. Bonificación por expedientes de domini"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-7",
+      "Artículo 442-7. Atribución expresa en la declaración de"
+    ],
+    [
+      "BOE-A-2008-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-24",
+      "Artículo 24. Reconocimiento de la denominación de orige"
     ]
   ],
   "nobiliarios": [
@@ -58485,6 +59001,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-332-5",
       "Artículo 332-5. Aceptación y duración del cargo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-48",
+      "Artículo 426-48. Derecho de retención del fiduciario."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-4",
+      "Artículo 429-4. Aceptación, excusa y renuncia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-21",
+      "Artículo 431-21. Heredamiento preventivo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-25",
+      "Artículo 531-25. Interrupción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-24",
+      "Artículo 553-24. Derecho de voto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-6",
+      "Artículo 565-6. La división del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-5",
+      "Artículo 569-5. Constitución."
     ]
   ],
   "notificase": [
@@ -58599,6 +59163,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-262-6",
       "Artículo 262-6. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones no autorizadas."
     ]
   ],
   "notare": [
@@ -59445,6 +60015,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-66",
       "Artículo 66. Productos comercializados para el uso o el"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-46",
+      "Artículo 46. Competencias de los Cabildos."
     ]
   ],
   "novedad": [
@@ -59879,6 +60455,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "notificarselo": [
@@ -60479,6 +61067,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Acceso, utilización e integración de l"
     ]
   ],
   "nodo": [
@@ -60707,6 +61301,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-41",
       "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas para evitar la pobreza energética."
     ]
   ],
   "notificarselos": [
@@ -60721,6 +61321,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title29",
       "art-646",
       "Artículo 646."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
     ]
   ],
   "noratlantica": [
@@ -60823,6 +61429,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-332-4",
       "Artículo 332-4. Designación y ejercicio del cargo de pa"
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-7",
+      "Artículo 7. Reglas especiales de gestión y de las parti"
     ]
   ],
   "novedosa": [
@@ -61357,6 +61969,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-35",
       "Artículo 35. Residuos de la incineración."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-108",
+      "Artículo 108. Edificios y usos fuera de ordenación o co"
     ]
   ],
   "novillas": [
@@ -62653,6 +63271,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-80",
       "Artículo 80. Promoción de viviendas de protección ofici"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-16",
+      "Artículo 16. Nombramiento y sustitución del presidente "
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
     ]
   ],
   "noa": [
@@ -63413,6 +64043,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Adición de una disposición adicional tercer"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-novies",
+      "Artículo 16 novies. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-decies",
+      "Artículo 16 decies. Cuota íntegra."
+    ]
+  ],
+  "norminativa": [
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ]
+  ],
+  "nomico": [
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-532-2",
+      "Artículo 532-2. Pérdida del bien."
+    ]
+  ],
+  "nodesagregacion": [
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

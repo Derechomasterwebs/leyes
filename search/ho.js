@@ -391,6 +391,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-25",
       "Artículo 25. Coordinación de las policías locales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-44",
+      "Artículo 44. Cobertura de necesidades."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-93",
+      "Artículo 93. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Acceso, utilización e integración de l"
     ]
   ],
   "horizonte": [
@@ -1035,6 +1065,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-86",
       "Artículo 86. Estabilidad presupuestaria."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
     ]
   ],
   "homologaciones": [
@@ -3623,6 +3659,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-46",
       "Artículo 46. Hospitalización."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-83",
+      "Artículo 83. Servicios de referencia."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-86",
+      "Artículo 86. Director Gerente."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-88",
+      "Artículo 88. Comisión de Participación Hospitalaria."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-89",
+      "Artículo 89. Composición."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-90",
+      "Artículo 90. Atribuciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title5",
+      "art-109",
+      "Artículo 109. Coordinación de la educación con la sanid"
     ]
   ],
   "hora": [
@@ -16835,6 +16919,90 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-85",
       "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libre elección de médico y cen"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-31",
+      "Artículo 31. Asistencia sanitaria especializada."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-46",
+      "Artículo 46. Competencias de los Cabildos."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-53",
+      "Artículo 53. Consejero competente en materia de sanidad"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-82",
+      "Artículo 82. Hospitales del Servicio Canario de la Salu"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-85",
+      "Artículo 85. Organización."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-88",
+      "Artículo 88. Comisión de Participación Hospitalaria."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-90",
+      "Artículo 90. Atribuciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-93",
+      "Artículo 93. Naturaleza."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-94",
+      "Artículo 94. Delimitación."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-95",
+      "Artículo 95. Clasificación y acreditación de los hospit"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
     ]
   ],
   "hospitalizado": [
@@ -17427,6 +17595,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "homogenea": [
@@ -18323,6 +18497,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido de los planes."
     ]
   ],
   "homogeneizar": [
@@ -18523,6 +18703,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-185",
       "Artículo 185. Procedimientos de evaluación."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
     ]
   ],
   "hoteles": [
@@ -18735,6 +18921,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Hoteles en régimen de propiedad horizo"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "hostales": [
@@ -19345,6 +19543,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-136",
       "Artículo 136. Exenciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "homofobia": [
@@ -19823,6 +20027,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para evitar los desahucios que pued"
     ]
   ],
   "honorabilidad": [
@@ -21261,6 +21471,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-46",
       "Artículo 46. Hospitalización."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-31",
+      "Artículo 31. Asistencia sanitaria especializada."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-98",
+      "Artículo 98. Red de Hospitales para Crónicos."
     ]
   ],
   "honorables": [
@@ -25313,6 +25541,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-34",
       "Artículo 34. Adición de un capítulo XIII al título IV d"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-24",
+      "Artículo 24. Adaptación y revisión de los planes."
     ]
   ],
   "hotelera": [
@@ -25351,6 +25585,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "horticolas": [
@@ -25679,6 +25919,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-21",
       "Artículo 21. Día de recuerdo."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a las garantías de no repetición."
     ]
   ],
   "hoteleras": [
@@ -25735,6 +25987,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-27",
+      "Artículo 27. Ejecución de obras."
     ]
   ],
   "hologramas": [
@@ -26775,6 +27039,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-29",
       "Artículo 29. Servicios unificados y de gestión conjunta"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
     ]
   ],
   "horquilla": [
@@ -27707,6 +27977,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-26",
       "Artículo 26. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-57",
+      "Artículo 57. Distinciones."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "horarias": [
@@ -28577,6 +28859,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-7",
+      "Artículo 111-7. Buena fe."
     ]
   ],
   "horizontales": [
@@ -30347,6 +30635,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-49",
       "Artículo 49. Atención educativa de niños o adolescentes"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-31",
+      "Artículo 31. Asistencia sanitaria especializada."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-53",
+      "Artículo 53. Consejero competente en materia de sanidad"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-57",
+      "Artículo 57. Atribuciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-82",
+      "Artículo 82. Hospitales del Servicio Canario de la Salu"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-91",
+      "Artículo 91. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-94",
+      "Artículo 94. Delimitación."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-99",
+      "Artículo 99. Convenio con servicios y hospitales que no"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-21",
+      "Artículo 21. Personal con funciones de mando."
     ]
   ],
   "hospederia": [
@@ -31117,6 +31465,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-11",
+      "Artículo 11. Instrumentos de planificación y programaci"
     ]
   ],
   "how": [
@@ -31381,6 +31735,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-54",
       "Artículo 54. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-46",
+      "Artículo 46. La Comisión de Protección Civil de Cataluñ"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "homologarse": [
@@ -31431,6 +31797,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. El contrato-tipo agroalimentario."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-18",
+      "Artículo 18. Los planes especiales."
     ]
   ],
   "horizontalmente": [
@@ -31547,6 +31919,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57-bis",
+      "Artículo 57 bis. Reservas de viviendas por pisos sin di"
     ]
   ],
   "hormigon": [
@@ -32015,6 +32399,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Ventajas de los fundadores."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-56",
+      "Artículo 56. El Estatuto del voluntariado de protección"
     ]
   ],
   "honorifico": [
@@ -32479,6 +32869,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Colaboración con las autoridades nacionales"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "homofobico": [
@@ -33217,6 +33613,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-32",
       "Artículo 32. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-105",
+      "Artículo 105. Régimen de los puntos de amarre y las pla"
     ]
   ],
   "homogeneizados": [
@@ -33261,6 +33669,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-24",
       "Artículo 24. Tasación conjunta del suelo y la edificaci"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-37",
+      "Artículo 37. Aprovechamiento urbanístico."
     ]
   ],
   "homogeneizado": [
@@ -33287,6 +33701,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-24",
       "Artículo 24. Tasación conjunta del suelo y la edificaci"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-37",
+      "Artículo 37. Aprovechamiento urbanístico."
     ]
   ],
   "hospitalarias": [
@@ -33421,6 +33841,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-278",
       "Artículo 278. Hecho imponible."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-96",
+      "Artículo 96. Hospitales concertados incluidos en la Red"
     ]
   ],
   "homonimas": [
@@ -33667,6 +34093,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "hormona": [
@@ -34509,6 +34941,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Hoteles en régimen de propiedad horizo"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Obras y división horizontal admitidas "
     ]
   ],
   "hormigonado": [
@@ -34861,6 +35305,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
     ]
   ],
   "hoguera": [
@@ -34957,6 +35407,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-7",
+      "Artículo 546-7. Distancias de piscinas, excavaciones y "
     ]
   ],
   "honoraria": [
@@ -35623,6 +36079,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Imaginaria."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de uso del suelo no urbanizable."
     ]
   ],
   "horticultor": [
@@ -35929,6 +36391,58 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ]
+  ],
+  "homologador": [
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-46",
+      "Artículo 46. La Comisión de Protección Civil de Cataluñ"
+    ]
+  ],
+  "holografa": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-5",
+      "Artículo 421-5. Tipos de testamentos."
+    ]
+  ],
+  "holografo": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-17",
+      "Artículo 421-17. Requisitos de validez."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-6",
+      "Artículo 422-6. Conversión del testamento nulo o inefic"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
+    ]
+  ],
+  "holografos": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
+    ]
+  ],
+  "hospicios": [
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ]
 };

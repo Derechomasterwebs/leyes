@@ -1677,6 +1677,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Zona de influencia."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-86",
+      "Artículo 86. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-116",
+      "Artículo 116. Importe de las tasas portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-228",
+      "Artículo 228. Facultades de policía."
     ]
   ],
   "oceanografia": [
@@ -3675,6 +3705,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-101",
       "Artículo 101. Reparación de daños."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title8",
+      "art-82",
+      "Artículo 82. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-48",
+      "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title5",
+      "art-57",
+      "Artículo 57. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-8",
+      "Artículo 522-8. Adquisición de buena fe de bienes muebl"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-31",
+      "Artículo 568-31. Ejercicio."
     ]
   ],
   "octubre": [
@@ -5209,6 +5269,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-78",
       "Artículo 78. Fuentes y principios de financiación en ma"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "ocasion": [
@@ -6911,6 +6983,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-41",
+      "Artículo 41. Retención de pagos."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-65",
+      "Artículo 65. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-74",
+      "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "ocupada": [
@@ -7591,6 +7699,84 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-35",
       "Artículo 35. Utilización de la zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas para garantizar la función social d"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-56",
+      "Artículo 56. Modificaciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-57",
+      "Artículo 57. Constitución de derechos reales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-129",
+      "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-137",
+      "Artículo 137. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-143",
+      "Artículo 143. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-144",
+      "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-149",
+      "Artículo 149. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-235",
+      "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14",
+      "Artículo 14. Solicitud de autorización administrativa p"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ocasione": [
@@ -9115,6 +9301,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26",
       "Artículo 26. Asistencia mutua."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ocupaciones": [
@@ -10799,6 +10991,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-108",
       "Artículo 108. Adición de un capítulo XXIV al título XXV"
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-16",
+      "Artículo 16. El órgano de contratación y la composición"
     ]
   ],
   "octies": [
@@ -11131,6 +11329,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del capítulo III de la Ley 8/2"
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title3",
+      "art-16-octies",
+      "Artículo 16 octies. Base imponible."
     ]
   ],
   "ocupados": [
@@ -13507,6 +13711,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-3",
       "Artículo 3. Emblema oficial y bandera."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title4",
+      "art-56",
+      "Artículo 56. Medidas específicas de ordenación de los p"
     ]
   ],
   "ocupe": [
@@ -14849,6 +15059,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Comisión de Policía de Cataluña."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title7",
+      "art-219",
+      "Artículo 219. Clasificación."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ochenta": [
@@ -16173,6 +16395,66 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-322-12",
       "Artículo 322-12. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-16",
+      "Artículo 16. Nombramiento y sustitución del presidente "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-53",
+      "Artículo 53. Usos y obras de carácter provisional."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-21",
+      "Artículo 21. Personal con funciones de mando."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title3",
+      "art-8",
+      "Artículo 8. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title4",
+      "art-12",
+      "Artículo 12. Declaraciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-19",
+      "Artículo 553-19. Junta de propietarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-29",
+      "Artículo 568-29. Duración."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de Administración."
     ]
   ],
   "ocurra": [
@@ -16421,6 +16703,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Plazo de toma de posesión."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-15",
+      "Artículo 15. La Dirección."
     ]
   ],
   "octavo": [
@@ -20813,6 +21101,102 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-312-3",
       "Artículo 312-3. Composición de los órganos colegiados."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title2",
+      "art-9",
+      "Artículo 9. La Dirección Gerencia."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title3",
+      "art-13",
+      "Artículo 13. Personal."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title7",
+      "art-31",
+      "Artículo 31. Atribución temporal de funciones vinculada"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-24",
+      "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-29",
+      "Artículo 29. Reordenación de la lista de empleo por inc"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-16",
+      "Artículo 16. Nombramiento y sustitución del presidente "
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-18",
+      "Artículo 18. Confidencialidad de las investigaciones y "
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-20",
+      "Artículo 20. Cargos directivos."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-21",
+      "Artículo 21. Personal con funciones de mando."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "ocupando": [
@@ -23515,6 +23899,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-128",
       "Artículo 128-1. Derechos lingüísticos de las personas c"
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ocupacionales": [
@@ -24843,6 +25233,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-13",
+      "Artículo 531-13. Garantía de conformidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-21",
+      "Artículo 542-21. Hallazgo de objetos de valor extraordi"
     ]
   ],
   "ocasionalmente": [
@@ -25157,6 +25559,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-50",
       "Artículo 50. Los promotores de viviendas."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "octiesdecies": [
@@ -25817,6 +26225,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-24",
       "Artículo 24. Exclusión del Censo."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-29",
+      "Artículo 29. Reordenación de la lista de empleo por inc"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-197",
+      "Artículo 197. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-198",
+      "Artículo 198. Cuota tributaria."
     ]
   ],
   "ocasionan": [
@@ -25849,6 +26275,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-45",
       "Artículo 45. Igualdad en el acceso y la ocupación de la"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-60",
+      "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "ocupare": [
@@ -27191,6 +27629,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-109",
+      "Artículo 109. Legitimación de las expropiaciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-120",
+      "Artículo 120. Gastos de urbanización a cargo de las per"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-174",
+      "Artículo 174. Ejercicio de los derechos de tanteo y de "
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-198",
+      "Artículo 198. Declaración de estado ruinoso."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-41",
+      "Artículo 553-40. Prohibiciones y restricciones de uso d"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-567-5",
+      "Artículo 567-5. Ejercicio."
     ]
   ],
   "ocasionadas": [
@@ -27947,6 +28421,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-69",
       "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title3",
+      "art-43",
+      "Artículo 43. Causas revocación y reintegro."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -28069,6 +28561,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-82",
       "Artículo 82. Ejercicio de las funciones inspectoras."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-26",
+      "Artículo 427-26. Legado de cosa genérica."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-8",
+      "Artículo 461-8. Aceptación forzosa de la herencia."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title4",
+      "art-54",
+      "Artículo 54. Del procedimiento de control financiero."
     ]
   ],
   "ocurrira": [
@@ -28685,6 +29195,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Censo de Víctimas de la Guerra Civil y la D"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
     ]
   ],
   "ocean": [
@@ -28839,6 +29361,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-227",
       "Artículo 227. Autorizaciones para el acondicionamiento,"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-8",
+      "Artículo 8. Titularidad de las licencias de taxi."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "ocupaba": [
@@ -29485,6 +30019,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Conservación de la información."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-10",
+      "Artículo 422-10. Revocación material del testamento hol"
     ]
   ],
   "octanaje": [
@@ -29825,6 +30365,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-331-6",
       "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-242",
+      "Artículo 242. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-81",
+      "Artículo 81. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-82",
+      "Artículo 82. Tipificación de las infracciones con relac"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "ocasionara": [
@@ -30355,6 +30925,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de aplicación en las zonas de domin"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-12",
+      "Artículo 429-12. Albacea particular."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-53",
+      "Artículo 53. Usos y obras de carácter provisional."
     ]
   ],
   "ocvv": [
@@ -30685,6 +31267,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaración de posesión de aparatos sometid"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-45",
+      "Artículo 45. Bonificaciones."
     ]
   ],
   "oceano": [
@@ -30747,6 +31335,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "oceanica": [
@@ -31273,6 +31867,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-5",
+      "Artículo 522-5. Deterioro o pérdida."
     ]
   ],
   "ocupandose": [
@@ -31373,6 +31973,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57",
+      "Artículo 57. Planes de ordenación urbanística municipal"
     ]
   ],
   "ocana": [
@@ -31641,6 +32247,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-1999-18001",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "ocupo": [
@@ -32569,6 +33181,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-445",
       "Artículo 445. Vicios ocultos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-21",
+      "Artículo 542-21. Hallazgo de objetos de valor extraordi"
     ]
   ],
   "ocultare": [
@@ -32649,6 +33267,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-13",
       "Artículo 13. Plazos de permanencia de los funcionarios "
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-50",
+      "Artículo 50. Reglas para el nombramiento o la contratac"
     ]
   ],
   "ochos": [
@@ -32973,6 +33597,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-56",
+      "Artículo 56. El Estatuto del voluntariado de protección"
     ]
   ],
   "ocupables": [
@@ -33157,6 +33787,22 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ]
+  ],
+  "ocultarlo": [
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-54",
+      "Artículo 54."
+    ]
+  ],
+  "occitanas": [
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ]
 };

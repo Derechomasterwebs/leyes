@@ -1227,6 +1227,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title4",
+      "art-16",
+      "Artículo 16. Aprobación de modelos de pliegos."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos de financiación."
     ]
   ],
   "pygmaeus": [

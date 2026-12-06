@@ -2959,6 +2959,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-164",
+      "Artículo 164. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-171",
+      "Artículo 171. Hecho imponible."
     ]
   ],
   "media": [
@@ -4589,6 +4607,54 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos y obligaciones de los viajeros."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-424-13",
+      "Artículo 424-13. Revelación de la confianza."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos específicos de los usuarios de se"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-77",
+      "Artículo 77. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title7",
+      "art-218",
+      "Artículo 218. Servicios de transporte de personas."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title8",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "medio": [
@@ -7825,6 +7891,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Recuento de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "medidas": [
@@ -22005,6 +22077,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title8",
+      "art-82",
+      "Artículo 82. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
     ]
   ],
   "mecanismos": [
@@ -22957,6 +23041,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-6",
+      "Artículo 552-6. Uso y disfrute."
     ]
   ],
   "mejor": [
@@ -35939,6 +36029,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title3",
+      "art-121-18",
+      "Artículo 121-18. Suspensión por razón de la mediación"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title10",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "mejorara": [
@@ -36819,6 +36921,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones de coordinación e información mut"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
     ]
   ],
   "metodos": [
@@ -43633,6 +43741,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-76",
+      "Artículo 76. Infracciones leves."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-36",
+      "Artículo 36. Infracciones leves."
     ]
   ],
   "mediacion": [
@@ -45227,6 +45353,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-146",
       "Artículo 146. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-53",
+      "Artículo 53. Usos y obras de carácter provisional."
     ]
   ],
   "mensuales": [
@@ -49939,6 +50071,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-155",
       "Artículo 155. Modificación de la Ley 15/2001 (Servicio "
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-12",
+      "Artículo 12. Proyecciones climáticas."
     ]
   ],
   "mecanismo": [
@@ -52731,6 +52869,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-58",
+      "Artículo 58. Derecho a acceder a la documentación admin"
     ]
   ],
   "meteorologicos": [
@@ -53117,6 +53261,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-93",
       "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-13",
+      "Artículo 13. Reducción de la vulnerabilidad al cambio c"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-15",
+      "Artículo 15. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-25",
+      "Artículo 25. Turismo."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-51",
+      "Artículo 51. Fondo Climático."
     ]
   ],
   "mesas": [
@@ -54317,6 +54491,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-6",
+      "Artículo 6. Inexistencia del derecho a exigir indemniza"
     ]
   ],
   "medirlos": [
@@ -56571,6 +56751,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-39",
+      "Artículo 39. Instalaciones de eliminación de los residu"
     ]
   ],
   "medicos": [
@@ -61887,6 +62079,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-274",
       "Artículo 274. Zonas de actuación urgente."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title1",
+      "art-6",
+      "Artículo 6. Épocas de Peligro."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-12",
+      "Artículo 12. Proyecciones climáticas."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title3",
+      "art-19",
+      "Artículo 19. Prácticas enológicas."
     ]
   ],
   "meteorologia": [
@@ -62713,6 +62929,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-2",
       "Artículo 2. Prohibición de tala."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de olivo monumental."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-4",
+      "Artículo 4. Catalogación de los olivos y olivares monum"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-169",
+      "Artículo 169. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "metodologias": [
@@ -66221,6 +66467,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sistema de Información Social."
     ]
   ],
   "menoscabar": [
@@ -66541,6 +66793,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo de Administración."
     ]
   ],
   "meramente": [
@@ -69479,6 +69737,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-169",
+      "Artículo 169. Elementos de cuantificación de la tasa."
     ]
   ],
   "mediciones": [
@@ -71453,6 +71717,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-288",
       "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-27",
+      "Artículo 27. Reformulación de solicitudes."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones."
     ]
   ],
   "mediando": [
@@ -72175,6 +72451,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-48",
+      "Artículo 48. Plazo."
     ]
   ],
   "merma": [
@@ -75041,6 +75323,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-35",
       "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-56",
+      "Artículo 553-55. Elementos comunes."
     ]
   ],
   "medicamentos": [
@@ -77643,6 +77931,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-72",
       "Artículo 72. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
     ]
   ],
   "mediado": [
@@ -78319,6 +78613,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-7",
+      "Artículo 7. Situaciones con necesidad de atención espec"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a programas y actuaciones especiale"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos específicos de los enfermos menta"
     ]
   ],
   "mezclados": [
@@ -78995,6 +79307,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "metodologica": [
@@ -79767,6 +80091,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-83",
       "Artículo 83. Precios de venta y rentas máximos de las v"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title5",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "menguadas": [
@@ -82747,6 +83077,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-154",
       "Artículo 154. Menores de catorce años que cometen infra"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación."
     ]
   ],
   "menorca": [
@@ -83881,6 +84217,60 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-50",
+      "Artículo 50. Competencias y funciones de la Entidad Met"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-52",
+      "Artículo 52. Servicio de desechería."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-60",
+      "Artículo 60. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-65",
+      "Artículo 65. El Consejo para la Prevención y la Gestión"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-81",
+      "Artículo 81. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-83",
+      "Artículo 83. Tramitación de los planes directores urban"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-157-bis",
+      "Artículo 157 bis. Sectores de interés supramunicipal."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "menosprecien": [
@@ -84649,6 +85039,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-28",
       "Artículo 28. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Suelo alterado."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quater",
+      "Artículo 20 quater. Informes de entidades de control en"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de las personas gestoras de r"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title4",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-93",
+      "Artículo 93. Régimen de solicitud de los servicios."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-105",
+      "Artículo 105. Régimen de los puntos de amarre y las pla"
     ]
   ],
   "medibles": [
@@ -86213,6 +86645,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto de suelo urbanizable."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title7",
+      "art-157-bis",
+      "Artículo 157 bis. Sectores de interés supramunicipal."
+    ],
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "metas": [
@@ -87233,6 +87689,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Planes camerales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-56",
+      "Artículo 56. Modificaciones."
     ]
   ],
   "medien": [
@@ -87925,6 +88387,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-116",
+      "Artículo 116. Importe de las tasas portuarias."
     ]
   ],
   "medicas": [
@@ -88883,6 +89351,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-60",
+      "Artículo 60. Exoneración del pago."
     ]
   ],
   "medicamento": [
@@ -89847,6 +90327,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-27",
       "Artículo 27. Incomunicación de presos o detenidos."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de los poderes públicos."
     ]
   ],
   "mediato": [
@@ -90189,6 +90675,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del capítulo tercero del text"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552-6",
+      "Artículo 552-6. Uso y disfrute."
     ]
   ],
   "metilico": [
@@ -92227,6 +92725,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
     ]
   ],
   "mencionarlo": [
@@ -92523,6 +93027,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-262-3",
       "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title5",
+      "art-40",
+      "Artículo 40. Menciones de las variedades de uva en la p"
     ]
   ],
   "meros": [
@@ -92777,6 +93293,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-38",
       "Artículo 38. Materiales curriculares."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-45",
+      "Artículo 426-45. Entrega de la posesión."
     ]
   ],
   "menoscabara": [
@@ -92859,6 +93381,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-84",
       "Artículo 84. Priorización de la permanencia del niño o "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-21",
+      "Artículo 421-21. Memorias testamentarias."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-21",
+      "Artículo 427-21. Extensión del legado."
     ]
   ],
   "mejorado": [
@@ -93319,6 +93853,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-38",
       "Artículo 38. Zona de afectación."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-71",
+      "Artículo 71. Actuaciones de control ambiental periódico"
     ]
   ],
   "metodologico": [
@@ -93543,6 +94083,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-52",
       "Artículo 52. Documentación y registro de las intervenci"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "mentol": [
@@ -94127,6 +94673,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
     ]
   ],
   "mecd": [
@@ -94185,6 +94737,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización y ordenación del uso comercial"
     ]
   ],
   "mencionando": [
@@ -94569,6 +95127,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-2",
+      "Artículo 546-2. Vallas no medianeras entre fincas."
     ]
   ],
   "metacrilatos": [
@@ -94881,6 +95445,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones de reutilización."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Acceso, utilización e integración de l"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Criterios generales."
     ]
   ],
   "mecu": [
@@ -95021,6 +95597,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
     ]
   ],
   "merecido": [
@@ -95889,6 +96471,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-69",
       "Artículo 69. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title4",
+      "art-32",
+      "Artículo 32. Taxímetro."
     ]
   ],
   "metrologica": [
@@ -96131,6 +96719,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-69",
       "Artículo 69. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title6",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "metabolicas": [
@@ -97735,6 +98329,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title6",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "mejilloneras": [
@@ -98041,6 +98647,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "merluza": [
@@ -98155,6 +98767,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del Decreto-ley."
     ]
   ],
   "medallones": [
@@ -98667,6 +99285,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-177",
       "Artículo 177. Modificación de la Ley 6/1988 (Ley forest"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-105",
+      "Artículo 105. Destino del importe de las sanciones."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title4",
+      "art-50",
+      "Artículo 50. Reconstrucción o rehabilitación de determi"
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title1",
+      "art-8",
+      "Artículo 8. Finalidades de las actuaciones sobre el pai"
+    ],
+    [
+      "BOE-A-2005-11753",
+      "title5",
+      "art-16",
+      "Artículo 16. Fondo para la protección, gestión y ordena"
     ]
   ],
   "mezcladas": [
@@ -98741,6 +99395,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-170",
       "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-67",
+      "Artículo 67. Especificidades de las explotaciones ganad"
     ]
   ],
   "mercurio": [
@@ -99713,6 +100373,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-63",
       "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title3",
+      "art-21",
+      "Artículo 21. Derecho a la no-discriminación y a una ate"
     ]
   ],
   "membrana": [
@@ -100267,6 +100933,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-11",
       "Artículo 11. Condiciones básicas de accesibilidad a la "
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
     ]
   ],
   "menu": [
@@ -100379,6 +101051,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Imaginaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-143",
+      "Artículo 143. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-148",
+      "Artículo 148. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-186",
+      "Artículo 186. Elementos de cuantificación de la tasa."
     ]
   ],
   "meriendas": [
@@ -101945,6 +102641,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-50",
       "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title6",
+      "art-55",
+      "Artículo 55. Deberes de los usuarios."
     ]
   ],
   "menoscabos": [
@@ -101989,6 +102691,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Restitución de bienes inmuebles o derechos "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-10",
+      "Artículo 554-10. Obligaciones."
     ]
   ],
   "metatarso": [
@@ -102437,6 +103145,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title20",
       "art-581",
       "Artículo 581."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546",
+      "Artículo 546-1. Vallas medianeras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-551-2",
+      "Artículo 551-2. Regulación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-2",
+      "Artículo 555-2. Constitución voluntaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-4",
+      "Artículo 555-4. Derecho de carga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "medianeras": [
@@ -102457,6 +103195,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546",
+      "Artículo 546-1. Vallas medianeras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-2",
+      "Artículo 546-2. Vallas no medianeras entre fincas."
     ]
   ],
   "medianera": [
@@ -102501,6 +103251,66 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title20",
       "art-590",
       "Artículo 590."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546",
+      "Artículo 546-1. Vallas medianeras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-7",
+      "Artículo 546-7. Distancias de piscinas, excavaciones y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555",
+      "Artículo 555-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-2",
+      "Artículo 555-2. Constitución voluntaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-3",
+      "Artículo 555-3. Características."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-4",
+      "Artículo 555-4. Derecho de carga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-5",
+      "Artículo 555-5. Gastos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-6",
+      "Artículo 555-6. Pago."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-7",
+      "Artículo 555-7. Derecho de derribo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "medianeros": [
@@ -102541,6 +103351,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title20",
       "art-593",
       "Artículo 593."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555",
+      "Artículo 555-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-2",
+      "Artículo 555-2. Constitución voluntaria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-3",
+      "Artículo 555-3. Características."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "menguen": [
@@ -103205,6 +104039,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-207",
       "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title3",
+      "art-9",
+      "Artículo 9. Localización y ordenación del uso comercial"
     ]
   ],
   "medevac": [
@@ -103515,6 +104361,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de riesgos y control interno."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación del cumplimiento del Plan de Sa"
     ]
   ],
   "mediadas": [
@@ -105135,6 +105987,38 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ]
+  ],
+  "metaloides": [
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ]
+  ],
+  "medicoforenses": [
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
+    ]
+  ],
+  "menoscabarla": [
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ]
+  ],
+  "mencionarlos": [
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-59",
+      "Artículo 553-58. Constancia registral."
     ]
   ]
 };

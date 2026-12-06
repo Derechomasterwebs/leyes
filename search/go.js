@@ -3423,6 +3423,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-24",
       "Artículo 24. Reducción de jornada con reducción proporc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-4",
+      "Artículo 431-4. Capacidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-12",
+      "Artículo 431-12. Modificación y resolución de mutuo acu"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-43",
+      "Artículo 43. Disposición general."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554",
+      "Artículo 554-1. Definición."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-6",
+      "Artículo 556-6. Facultades del propietario material."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-2",
+      "Artículo 561-2. Concepto."
     ]
   ],
   "gobiernos": [
@@ -4139,6 +4181,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-7",
+      "Artículo 7. Restricciones paisajísticas y acuerdos con "
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Asesor de Protección de Datos."
     ]
   ],
   "goce": [
@@ -4837,6 +4891,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-11",
       "Artículo 11. Permiso por maternidad."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-552",
+      "Artículo 552-1. Concepto."
     ]
   ],
   "gozara": [
@@ -5727,6 +5799,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos del profesorado en el ejercicio de"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-104",
+      "Artículo 104. Régimen patrimonial."
     ]
   ],
   "gozan": [
@@ -6431,6 +6515,72 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-56",
       "Artículo 56. Zonas y equipamientos recreativos."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title6",
+      "art-54",
+      "Artículo 54. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-11",
+      "Artículo 11. Recogida selectiva."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-9",
+      "Artículo 9. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitud."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-53",
+      "Artículo 553-52. Comunidades y subcomunidades para gara"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-34",
+      "Artículo 561-34. El usufructo de participaciones en fon"
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-8",
+      "Art. 8. Estructura."
     ]
   ],
   "goza": [
@@ -6859,6 +7009,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-56",
+      "Artículo 56. Denominación y carácter."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-58",
+      "Artículo 58. Naturaleza."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title3",
+      "art-63",
+      "Artículo 63. Atribuciones del presidente o la president"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-31",
+      "Artículo 31. Vinos de finca calificada."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-554-10",
+      "Artículo 554-10. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y normativa aplicable."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-12",
+      "Art. 12. Condición orgánica."
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title2",
+      "art-17",
+      "Art. 17. Régimen económico."
     ]
   ],
   "gocen": [
@@ -7623,6 +7821,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-14",
       "Artículo 14. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-66",
+      "Artículo 66. Consejo de Dirección del Área."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-72",
+      "Artículo 72. Consejo de Salud del Área."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-80",
+      "Artículo 80. Composición."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-89",
+      "Artículo 89. Composición."
     ]
   ],
   "gob": [
@@ -9817,6 +10039,240 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-17",
       "Artículo 17. Contratación de personal con cargo a los c"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-12",
+      "Artículo 12. El Mapa de protección civil."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-16",
+      "Artículo 16. El Plan de protección civil de Cataluña."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-21",
+      "Artículo 21. Asignación de recursos a los planes."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-26",
+      "Artículo 26. El Registro de Planes de Protección Civil."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-29",
+      "Artículo 29. Declaración de interés de Cataluña."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-38",
+      "Artículo 38. Formación del personal."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-40",
+      "Artículo 40. Autoridades de protección civil."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-43",
+      "Artículo 43. Competencias del Consejero o Consejera de "
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos competentes."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-45",
+      "Artículo 45. El Centro de Coordinación Operativa de Cat"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias del Alcalde o Alcaldesa."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-55",
+      "Artículo 55. Las asociaciones del voluntariado de prote"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title5",
+      "art-67",
+      "Artículo 67. Asistencia y auxilio."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title5",
+      "art-71",
+      "Artículo 71. Sustitución."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-76",
+      "Artículo 76. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "gobernadores": [

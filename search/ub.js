@@ -3981,6 +3981,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-50",
       "Artículo 50. Los promotores de viviendas."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-22",
+      "Artículo 22. Red de alarmas y comunicaciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitud."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-60",
+      "Artículo 60. Informe urbanístico."
     ]
   ],
   "ubicaciones": [
@@ -5799,6 +5829,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title13",
       "art-205",
       "Artículo 205. Financiación del sostenimiento de los cen"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Decisión previa sobre el sometimiento "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-38",
+      "Artículo 38. Órganos ambientales municipales y comarcal"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-42",
+      "Artículo 42. Informes preceptivos en materia de medio a"
     ]
   ],
   "ubicada": [
@@ -7861,6 +7909,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-55",
       "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-33",
+      "Artículo 33. Criterios para la constitución de listas d"
     ]
   ],
   "ubicar": [
@@ -8049,6 +8103,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-27",
       "Artículo 27. Régimen especial de los equipamientos e in"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-49",
+      "Artículo 49. Previsiones urbanísticas y de equipamiento"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-20",
+      "Artículo 20. Información pública."
     ]
   ],
   "ubicara": [
@@ -8189,6 +8255,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-26",
       "Artículo 26. Redacción y aprobación de proyectos de obr"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración interadministrativa en materi"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-41",
+      "Artículo 41. Listas de empleo provisionales."
     ]
   ],
   "ubicuidad": [
@@ -8325,6 +8403,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ]
+  ],
+  "ubicando": [
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-33",
+      "Artículo 33. Criterios para la constitución de listas d"
     ]
   ]
 };

@@ -3097,6 +3097,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuerpos policiales."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "optimas": [
@@ -10459,6 +10465,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title6",
+      "art-54",
+      "Artículo 54. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2008-757",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-22",
+      "Artículo 22. Entidades urbanísticas especiales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-23",
+      "Artículo 23. Condición de administración actuante."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-146",
+      "Artículo 146. Medidas en caso de incumplimiento."
     ]
   ],
   "operador": [
@@ -11711,6 +11747,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-60",
       "Artículo 60. Trámites conjuntos de la autorización ambi"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
     ]
   ],
   "operadores": [
@@ -21677,6 +21719,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-11",
       "Artículo 11. Permiso por maternidad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-22",
+      "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-33",
+      "Artículo 426-33. Detracción de la cuarta trebeliánica o"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-116",
+      "Artículo 116. Concepto de ejecución urbanística. Partic"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-44",
+      "Artículo 44. Delegación de las tareas de verificación d"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title6",
+      "art-50",
+      "Artículo 50. Destino de los productos sometidos a inmov"
     ]
   ],
   "opte": [
@@ -30811,6 +30889,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-34",
       "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-229",
+      "Artículo 229. Órdenes individuales."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title4",
+      "art-17",
+      "Artículo 17. Publicidad de los informes y resoluciones."
     ]
   ],
   "opera": [
@@ -31293,6 +31383,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-333",
       "Artículo 333-1. Actos de disposición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-8",
+      "Artículo 426-8. Sustitución vulgar implícita."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title4",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title3",
+      "art-23",
+      "Artículo 23. Condición de administración actuante."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-22",
+      "Artículo 22. Caducidad y revocación de la autorización "
     ]
   ],
   "operarse": [
@@ -31737,6 +31851,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-65",
+      "Artículo 65. Planes parciales urbanísticos."
     ]
   ],
   "oponer": [
@@ -32027,6 +32147,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-25",
+      "Artículo 553-25. Régimen general de adopción de acuerdo"
     ]
   ],
   "oportunamente": [
@@ -34207,6 +34339,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-216",
       "Artículo 216. Modificación de la Ley 7/2011."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-57",
+      "Artículo 57. Constitución de derechos reales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-63",
+      "Artículo 63. Control de la actividad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-2",
+      "Artículo 521-2. Adquisición de la posesión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522",
+      "Artículo 522-1. Presunción de titularidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-31",
+      "Artículo 553-30. Vinculación de los acuerdos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-563",
+      "Artículo 563-1. Concepto y régimen jurídico."
     ]
   ],
   "oponga": [
@@ -35097,6 +35265,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-152",
       "Artículo 152. Creación del Instituto Cartográfico y Geo"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-9",
+      "Artículo 422-9. Alcance de la revocación de los testame"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title9",
+      "art-75",
+      "Artículo 75. Obligaciones de la persona o empresa titul"
     ]
   ],
   "oponen": [
@@ -35207,6 +35387,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-106",
       "Artículo 106. Modificación del capítulo XX del título X"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-15",
+      "Artículo 15. Suficiencia e idoneidad, información públi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-25",
+      "Artículo 531-25. Interrupción."
     ]
   ],
   "opusiere": [
@@ -37279,6 +37471,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-26",
       "Artículo 26. Asistencia mutua."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-25",
+      "Artículo 25. Inspección."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-41",
+      "Artículo 41. Participación de todos los departamentos."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-53",
+      "Artículo 53. Dirección de los planes de autoprotección."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-99",
+      "Artículo 99. Sanciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-231",
+      "Artículo 231. Embargo y retención judicial o administra"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-63",
+      "Artículo 63. Principios generales."
     ]
   ],
   "optimicen": [
@@ -37541,6 +37775,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
     ]
   ],
   "operadora": [
@@ -37939,6 +38179,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-127",
       "Artículo 127. Modificación de la Ley 21/2001."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-133",
+      "Artículo 133. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title7",
+      "art-63",
+      "Artículo 63. Advertencias."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title4",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "optima": [
@@ -38259,6 +38523,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-1991-13835",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios de la acción de valorización."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-93",
+      "Artículo 93. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "oponible": [
@@ -39021,6 +39309,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-72",
       "Artículo 72. Adición de un capítulo XI al título XIV de"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title9",
+      "art-75",
+      "Artículo 75. Formación y fomento de la transferencia te"
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "opusieron": [
@@ -39291,6 +39591,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-231-22",
       "Artículo 231-22. Forma e inscripción."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-6",
+      "Artículo 111-6. Libertad civil."
     ]
   ],
   "opusiera": [
@@ -39811,6 +40117,60 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-332-11",
       "Artículo 332-11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-30",
+      "Artículo 30. Autorización de construcción, modificación"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-31",
+      "Artículo 31. Puesta en funcionamiento de los aeropuerto"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-33",
+      "Artículo 33. Régimen jurídico de los aeropuertos y aeró"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-39",
+      "Artículo 39. Puesta en funcionamiento."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-42",
+      "Artículo 42. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-32",
+      "Artículo 553-31. Impugnación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-37",
+      "Artículo 553-36. Uso y disfrute de los elementos privat"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-10",
+      "Artículo 569-10. Retención de bienes muebles de poco va"
     ]
   ],
   "opuestas": [
@@ -39879,6 +40239,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-43",
       "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones en el ámbito del sector público d"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones en el ámbito del sector público d"
     ]
   ],
   "opone": [
@@ -40133,6 +40505,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-15",
+      "Artículo 431-15. Ejercicio de la facultad de revocación"
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-5",
+      "Artículo 111-5. Preferencia y supletoriedad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-7",
+      "Artículo 555-7. Derecho de derribo."
     ]
   ],
   "optare": [
@@ -40657,6 +41047,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-263",
       "Artículo 263-1. Explicaciones adecuadas."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title4",
+      "art-9",
+      "Artículo 9. Órganos necesarios y opcionales."
     ]
   ],
   "opstetri": [
@@ -40915,6 +41311,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-12",
+      "Artículo 12. Portal único para las actividades económic"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-18",
+      "Artículo 18. Tramitación unificada."
     ]
   ],
   "optativa": [
@@ -41105,6 +41513,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-35",
       "Artículo 35. Inmunidad de las organizaciones internacio"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-63-bis",
+      "Artículo 63 bis. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
     ]
   ],
   "optoacoplador": [
@@ -41405,6 +41825,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Ley aplicable. Regla general."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-16",
+      "Artículo 531-16. Donación condicional y a plazo."
     ]
   ],
   "oponente": [
@@ -41647,6 +42079,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-18",
       "Artículo 18. Permiso prenatal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-49",
+      "Artículo 426-49. Reclamación de la cuarta trebeliánica "
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-12",
+      "Artículo 451-12. Calidad de los bienes."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "opuestos": [
@@ -41733,6 +42183,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-138",
       "Artículo 138. Asistencia jurídica al personal funcionar"
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "opi": [
@@ -41899,6 +42355,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la política de transportes."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title8",
+      "art-84",
+      "Artículo 84. Establecimiento de los criterios de calida"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title8",
+      "art-85",
+      "Artículo 85. Plan de calidad."
     ]
   ],
   "opiaceos": [
@@ -42767,6 +43241,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
     ]
   ],
   "oponerlo": [
@@ -43125,6 +43605,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Integridad."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "operatoria": [
@@ -43553,6 +44039,34 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-22",
       "Artículo 22. Potestad de los árbitros para decidir sobr"
+    ]
+  ],
+  "oponersele": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-4",
+      "Artículo 428-4. Garantías de cumplimiento del modo."
+    ]
+  ],
+  "optantes": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-9",
+      "Artículo 568-9. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-10",
+      "Artículo 568-10. Conservación del objeto."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-12",
+      "Artículo 568-12. Ejercicio."
     ]
   ]
 };

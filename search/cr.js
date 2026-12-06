@@ -10105,6 +10105,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-108",
       "Artículo 108. Adición de un capítulo XXIV al título XXV"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
     ]
   ],
   "cruces": [
@@ -10923,6 +10935,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-187-bis",
+      "Artículo 187 bis. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-12",
+      "Artículo 12. Material vegetal."
     ]
   ],
   "cria": [
@@ -18479,6 +18509,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-42",
+      "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-20",
+      "Artículo 20. Solicitud de adopción de medidas cautelare"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-66-bis",
+      "Artículo 66 bis. Especificaciones en el cese definitivo"
     ]
   ],
   "creados": [
@@ -20321,6 +20369,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-12",
       "Artículo 12. Denegación."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "criminalmente": [
@@ -21193,6 +21247,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-30",
       "Artículo 30. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-15",
+      "Artículo 553-15. Organización de la comunidad."
     ]
   ],
   "creatividad": [
@@ -21687,6 +21747,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-8",
       "Artículo 8. Objetivos."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "crimen": [
@@ -23675,6 +23741,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-88",
+      "Artículo 88. Protección portuaria."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-8",
+      "Artículo 8. Criterios específicos para la implantación "
     ]
   ],
   "criados": [
@@ -25323,6 +25401,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title5",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "crmf": [
@@ -25805,6 +25913,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-64",
       "Artículo 64. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1996-18659",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "crucen": [
@@ -26551,6 +26677,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-144",
       "Artículo 144. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "creaciones": [
@@ -27469,6 +27607,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Clasificación técnica."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "creadores": [
@@ -27573,6 +27717,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "critica": [
@@ -28967,6 +29117,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-23",
       "Artículo 23. Registro de salidas."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-46",
+      "Artículo 46. Expediente administrativo."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title5",
+      "art-63",
+      "Artículo 63. Expediente."
     ]
   ],
   "cruzado": [
@@ -29975,6 +30137,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-58-bis",
+      "Artículo 58 bis. Determinaciones del plan de ordenación"
     ]
   ],
   "crecimientoyalamejora": [
@@ -30503,6 +30677,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-7",
+      "Artículo 7. Situaciones con necesidad de atención espec"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a programas y actuaciones especiale"
     ]
   ],
   "crece": [
@@ -30955,6 +31141,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-78",
       "Artículo 78. Prevención de la desprotección."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "criminalizacion": [
@@ -31235,6 +31427,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-27",
       "Artículo 27. Legalización de libros societarios."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title3",
+      "art-36",
+      "Artículo 36. Planes de servicios sociales."
     ]
   ],
   "cre": [
@@ -32505,6 +32703,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-7",
       "Artículo 7. Exclusiones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-175",
+      "Artículo 175. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-176",
+      "Artículo 176. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-202",
+      "Artículo 202. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-203",
+      "Artículo 203. Cuota tributaria."
     ]
   ],
   "creo": [
@@ -32665,6 +32899,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-98",
+      "Artículo 98. Red de Hospitales para Crónicos."
     ]
   ],
   "cronograma": [
@@ -33007,6 +33247,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-77",
+      "Artículo 77. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-156",
+      "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-183",
+      "Artículo 183. Supuestos de no sujeción."
     ]
   ],
   "creativos": [
@@ -33595,6 +33853,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-562-8",
+      "Artículo 562-8. Usos especiales."
     ]
   ],
   "criadora": [
@@ -33751,6 +34015,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19. Libertad religiosa."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-11",
+      "Artículo 461-11. Pluralidad de llamamientos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-7",
+      "Artículo 521-7. Posesión de buena y mala fe."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-10",
+      "Artículo 542-10. Presunción de buena fe."
     ]
   ],
   "criador": [
@@ -35135,6 +35417,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-98",
+      "Artículo 98. Red de Hospitales para Crónicos."
     ]
   ],
   "cristianas": [
@@ -35647,6 +35941,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title24",
       "art-646",
       "Artículo 646."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-422-2",
+      "Artículo 422-2. Nulidad de disposiciones testamentarias"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-31",
+      "Artículo 427-31. Legados de crédito y de deuda."
     ]
   ],
   "criaturas": [
@@ -35667,6 +35973,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "criatura": [
@@ -35675,6 +35987,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title25",
       "art-960",
       "Artículo 960."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
     ]
   ],
   "creyo": [
@@ -36731,6 +37049,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Fines de la información obtenida."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido."
+    ],
+    [
+      "BOE-A-2004-13376",
+      "title3",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "cromatica": [
@@ -36833,6 +37175,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "cremaciones": [
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ]
+  ],
+  "creian": [
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-15",
+      "Artículo 531-15. Revocación."
     ]
   ]
 };

@@ -3583,6 +3583,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-228-6",
       "Artículo 228-6. Guarda por la entidad pública."
+    ],
+    [
+      "BOE-A-2022-13535",
+      "title4",
+      "art-11",
+      "Artículo 11. Competencias de la Junta de Gobierno."
     ]
   ],
   "piscicolas": [
@@ -3941,6 +3947,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-16",
       "Artículo 16. Ayudas para arrendatarios."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57-bis",
+      "Artículo 57 bis. Reservas de viviendas por pisos sin di"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-9",
+      "Artículo 542-9. Construcción en suelo ajeno con valor s"
     ]
   ],
   "pignoraticios": [
@@ -4009,6 +4033,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-32",
       "Artículo 32. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-17",
+      "Artículo 569-17. Sustitución del bien empeñado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-19",
+      "Artículo 569-19. Posesión del bien empeñado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "pignorar": [
@@ -4595,6 +4637,78 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-33",
       "Artículo 33. Naturaleza y objeto de la Oficina de Igual"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-38",
+      "Artículo 427-38. Extinción de los legados."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-6",
+      "Artículo 428-6. Prohibiciones de disponer en el testame"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-19",
+      "Artículo 431-19. Heredamiento simple y cumulativo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-30",
+      "Artículo 431-30. Efectos de las atribuciones particular"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-441-7",
+      "Artículo 441-7. Derecho de representación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-4",
+      "Artículo 442-4. Usufructo universal."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-8",
+      "Artículo 461-8. Aceptación forzosa de la herencia."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-21",
+      "Artículo 461-21. Administración de la herencia benefici"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-28",
+      "Artículo 28. Nombramiento."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-8",
+      "Artículo 521-8. Finalización de la posesión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-564-6",
+      "Artículo 564-6. Extinción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-27",
+      "Artículo 565-27. Pérdida del derecho de fadiga."
     ]
   ],
   "pignoracion": [
@@ -4741,6 +4855,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
       "Artículo sexto. Modalidades de operaciones de garantía "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-17",
+      "Artículo 569-17. Sustitución del bien empeñado."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "pignorase": [
@@ -4831,6 +4957,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
     ]
   ],
   "pinacotecas": [
@@ -6517,6 +6655,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-135",
       "Artículo 135."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title2",
+      "art-28",
+      "Artículo 28. Plazo para resolver."
     ]
   ],
   "pidieren": [
@@ -7009,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "piedra": [
@@ -7107,6 +7269,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-170",
       "Artículo 170. Definición."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "piezometros": [
@@ -7611,6 +7779,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-56",
       "Artículo 56. Zonas y equipamientos recreativos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-7",
+      "Artículo 546-7. Distancias de piscinas, excavaciones y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-27",
+      "Artículo 553-26. Adopción de acuerdos por unanimidad y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-42",
+      "Artículo 553-41. Elementos comunes."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-46",
+      "Artículo 553-45. Contribución al pago de los gastos com"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-49",
+      "Artículo 553-48. Configuración."
     ]
   ],
   "pivat": [
@@ -9615,6 +9813,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
     ]
   ],
   "pilas": [
@@ -10557,6 +10761,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title2",
+      "art-20",
+      "Artículo 20. Actos de las sesiones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title8",
+      "art-189",
+      "Artículo 189. Caducidad de las licencias urbanísticas."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-216",
+      "Artículo 216. Infracciones urbanísticas leves por legal"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-48",
+      "Artículo 48. Plazo."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title6",
+      "art-39-bis",
+      "Artículo 39 bis."
     ]
   ],
   "pidiera": [
@@ -11211,6 +11445,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-73",
       "Artículo 73. Adición de un capítulo XII al título XIV d"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-57-bis",
+      "Artículo 57 bis. Reservas de viviendas por pisos sin di"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-46",
+      "Artículo 553-45. Contribución al pago de los gastos com"
     ]
   ],
   "pii": [
@@ -11525,6 +11771,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-29",
+      "Artículo 29. Proyectos de aeropuertos y aeródromos de t"
     ]
   ],
   "pipa": [
@@ -11843,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
     ]
   ],
   "pirotecnia": [
@@ -12097,6 +12361,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2010-738",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de clasificaciones."
     ]
   ],
   "pistas": [
@@ -12369,6 +12639,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-47",
+      "Artículo 47. El certificado de aeropuerto."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "pignorado": [
@@ -14161,6 +14449,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title1",
+      "art-5",
+      "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-182",
+      "Artículo 182. Hecho imponible."
     ]
   ],
   "picc": [
@@ -15911,6 +16211,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "piezometrica": [
@@ -16161,6 +16467,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-17",
+      "Artículo 569-17. Sustitución del bien empeñado."
     ]
   ],
   "pignoran": [
@@ -16297,6 +16609,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-36",
       "Artículo 36. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-13",
+      "Artículo 569-13. Requisitos de constitución."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-14",
+      "Artículo 569-14. Obligaciones garantizables con prenda."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "piquetas": [
@@ -16989,6 +17319,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificaciones de la cobertura durante la v"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-2",
+      "Artículo 522-2. Liquidación de la situación posesoria."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-19",
+      "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-11",
+      "Artículo 542-11. Actuación de mala fe."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-561-17",
+      "Artículo 561-17. Pérdida parcial."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-11",
+      "Artículo 568-11. Pérdida del objeto."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "piadosas": [
@@ -17047,6 +17413,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-20",
+      "Artículo 569-20. Realización del valor del bien empeñad"
     ]
   ],
   "pignorada": [
@@ -19249,6 +19621,46 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-61",
       "Artículo 61. Concepto."
+    ]
+  ],
+  "pias": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-428-3",
+      "Artículo 428-3. Disposiciones por sufragios y obras pía"
+    ]
+  ],
+  "piadosos": [
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-12",
+      "Artículo 429-12. Albacea particular."
+    ]
+  ],
+  "pivota": [
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición del modelo."
+    ]
+  ],
+  "pimec": [
+    [
+      "BOE-A-2008-13350",
+      "title2",
+      "art-6",
+      "Artículo 6. Administración del fondo de gestión de resi"
+    ]
+  ],
+  "pisada": [
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

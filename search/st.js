@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-65",
       "Artículo 65. Planificación sectorial y cambio climático"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
     ]
   ],
   "statu": [

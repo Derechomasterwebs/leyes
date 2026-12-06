@@ -981,6 +981,24 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title9",
       "art-262-2",
       "Artículo 262-2. Transparencia con relación a los precio"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento de defensa de los derechos e"
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-44",
+      "Artículo 44. Planes de inspección y control de las acti"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Canales de difusión."
     ]
   ],
   "western": [

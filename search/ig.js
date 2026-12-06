@@ -4097,6 +4097,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-119",
       "Artículo 119. Gestión del sistema de expropiación por c"
+    ],
+    [
+      "BOE-A-2010-738",
+      "title4",
+      "art-19",
+      "Artículo 19. Objeto y órgano competente."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "igualitario": [
@@ -4671,6 +4683,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-6",
       "Artículo 6. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "ignorancia": [
@@ -5339,6 +5357,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-15",
+      "Artículo 426-15. Presunción de condición."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-16",
+      "Artículo 427-16. Aceptación y repudiación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-16",
+      "Artículo 451-16. Preterición de legitimarios."
     ]
   ],
   "ignorase": [
@@ -5437,6 +5473,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-69",
       "Artículo 69. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-423-15",
+      "Artículo 423-15. Cumplimiento de la condición."
     ]
   ],
   "ignore": [
@@ -5695,6 +5737,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-25",
       "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-14",
+      "Artículo 568-14. Ejercicio."
     ]
   ],
   "igualen": [
@@ -6019,6 +6067,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-186",
       "Artículo 186. Solicitud pública de representación en la"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-427-36",
+      "Artículo 427-36. Legado de parte alícuota."
     ]
   ],
   "igp": [
@@ -6599,6 +6653,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title12",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-13313",
+      "title4",
+      "art-58",
+      "Artículo 58. Publicación de los actos administrativos."
     ]
   ],
   "igualados": [

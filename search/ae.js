@@ -2351,6 +2351,102 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos generales y normas de conducta."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de elaboración, tramitación y"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación de los planos."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-8",
+      "Artículo 8. Efectos de los planes directores."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-9",
+      "Artículo 9. Adaptación del planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones técnicas de los aeropuertos."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-27",
+      "Artículo 27. Ejecución de obras."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-28",
+      "Artículo 28. Establecimiento de aeropuertos y aeródromo"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-44",
+      "Artículo 44. Formas de gestión."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-46",
+      "Artículo 46. Prestación de servicios de asistencia en t"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-67",
+      "Artículo 67. Medidas provisionales o cautelares."
     ]
   ],
   "aereas": [
@@ -5611,6 +5707,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-13",
       "Artículo 13. Suspensión y revocación de las autorizacio"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de elaboración, tramitación y"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones leves."
     ]
   ],
   "aeroportuarias": [
@@ -6363,6 +6495,156 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-151",
       "Artículo 151. Modificación de la Ley 14/2009 (Aeropuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-11",
+      "Artículo 11. Autoridad Aeroportuaria de Cataluña."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-26",
+      "Artículo 26. Actividades en la zona de servicio."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-27",
+      "Artículo 27. Ejecución de obras."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-29",
+      "Artículo 29. Proyectos de aeropuertos y aeródromos de t"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-32",
+      "Artículo 32. Cierre de aeropuertos y aeródromos de titu"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-43",
+      "Artículo 43. Registro de infraestructuras Aeroportuaria"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-44",
+      "Artículo 44. Formas de gestión."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title6",
+      "art-54",
+      "Artículo 54. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title6",
+      "art-55",
+      "Artículo 55. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-56",
+      "Artículo 56. Función inspectora."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-67",
+      "Artículo 67. Medidas provisionales o cautelares."
     ]
   ],
   "aespj": [
@@ -8085,6 +8367,156 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-151",
       "Artículo 151. Modificación de la Ley 14/2009 (Aeropuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de elaboración, tramitación y"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación de los planos."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-11",
+      "Artículo 11. Autoridad Aeroportuaria de Cataluña."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-14",
+      "Artículo 14. Órganos."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-15",
+      "Artículo 15. La presidencia."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-18",
+      "Artículo 18. La dirección ejecutiva."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones técnicas de los aeropuertos."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen económico."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen presupuestario, de fiscalización y"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen de personal."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-25",
+      "Artículo 25. Recursos y reclamaciones administrativas."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-27",
+      "Artículo 27. Ejecución de obras."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-29",
+      "Artículo 29. Proyectos de aeropuertos y aeródromos de t"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-30",
+      "Artículo 30. Autorización de construcción, modificación"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-31",
+      "Artículo 31. Puesta en funcionamiento de los aeropuerto"
     ]
   ],
   "aeronave": [
@@ -11591,6 +12023,90 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-29",
+      "Artículo 29. Proyectos de aeropuertos y aeródromos de t"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-30",
+      "Artículo 30. Autorización de construcción, modificación"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-31",
+      "Artículo 31. Puesta en funcionamiento de los aeropuerto"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-33",
+      "Artículo 33. Régimen jurídico de los aeropuertos y aeró"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-42",
+      "Artículo 42. Aeródromos eventuales, incluidos helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-44",
+      "Artículo 44. Formas de gestión."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-45",
+      "Artículo 45. Obligaciones del gestor."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones leves."
     ]
   ],
   "aerodromos": [
@@ -12519,6 +13035,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligatoriedad de las directrices operativ"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "aeronauticas": [
@@ -13355,6 +13877,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-63",
       "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de elaboración, tramitación y"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación de los planos."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title4",
+      "art-29",
+      "Artículo 29. Proyectos de aeropuertos y aeródromos de t"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
     ]
   ],
   "aeroespaciales": [
@@ -13761,6 +14319,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
     ]
   ],
   "aerogeneradores": [
@@ -13853,6 +14417,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-9",
       "Artículo 9. Ámbito de actuación de las empresas instala"
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-8",
+      "Artículo 8. Criterios específicos para la implantación "
     ]
   ],
   "aeroespacial": [
@@ -15439,6 +16015,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-18",
       "Artículo 18. Información."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "aede": [
@@ -16497,6 +17079,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title5",
+      "art-50",
+      "Artículo 50. Exenciones."
     ]
   ],
   "aeronautico": [
@@ -17387,6 +17975,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan de aeropuertos, aeródromos y helipuert"
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios rectores."
     ]
   ],
   "aeronavegabilidad": [

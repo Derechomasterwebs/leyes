@@ -118,5 +118,13 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "art-42",
       "Artículo 42. Vigencia del certificado de aeronavegabili"
     ]
+  ],
+  "dgac": [
+    [
+      "BOE-A-2009-13566",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ]
   ]
 };

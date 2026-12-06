@@ -4679,6 +4679,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Infracciones muy graves específicas en"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-50",
+      "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-23",
+      "Artículo 23. Recusación."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-556-8",
+      "Artículo 556-8. Facultades del propietario formal."
     ]
   ],
   "niegue": [
@@ -6623,6 +6641,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-43",
       "Artículo 43. Drogadicción y demás conductas que generan"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "nivelacion": [
@@ -6925,6 +6949,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-205",
       "Artículo 205."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-72",
+      "Artículo 72. Proyectos de urbanización."
     ]
   ],
   "niquel": [
@@ -8529,6 +8559,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-11",
+      "Artículo 426-11. Fideicomiso de elección y de distribuc"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-442-2",
+      "Artículo 442-2. Delación a los descendientes de grado u"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-8",
+      "Artículo 451-8. Imputación de donaciones y atribuciones"
     ]
   ],
   "ninas": [
@@ -9579,6 +9627,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-103",
       "Artículo 103. Intervención de los servicios sociales."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-8",
+      "Artículo 569-8. Realización del valor de la finca o del"
     ]
   ],
   "nitratos": [
@@ -9935,6 +9989,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-170",
       "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-67",
+      "Artículo 67. Especificidades de las explotaciones ganad"
     ]
   ],
   "nieve": [
@@ -10093,6 +10159,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1988-10913",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "nicotina": [
@@ -10421,6 +10493,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-274",
       "Artículo 274. Zonas de actuación urgente."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-14",
+      "Artículo 14. Deber de colaboración."
     ]
   ],
   "niepi": [
@@ -10565,6 +10643,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-118",
       "Artículo 118. Principios generales."
+    ],
+    [
+      "BOE-A-2001-2352",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo General."
     ]
   ],
   "nivelar": [
@@ -11301,6 +11385,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-170",
       "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-21",
+      "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title7",
+      "art-67",
+      "Artículo 67. Especificidades de las explotaciones ganad"
     ]
   ],
   "niif": [
@@ -11789,6 +11885,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-72-bis",
+      "Artículo 72 bis. Plan de control de la gestión de las d"
+    ],
+    [
+      "BOE-A-2010-563",
+      "title8",
+      "art-73",
+      "Artículo 73. Régimen de los controles periódicos."
     ]
   ],
   "nitrogenadas": [
@@ -12207,6 +12315,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-70",
       "Artículo 70. Perjuicio particular por convivencia del p"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-17",
+      "Artículo 451-17. Causas de desheredación."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-464-18",
+      "Artículo 464-18. Colación en lugar de ascendientes."
     ]
   ],
   "nitrogenada": [

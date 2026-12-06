@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-159",
       "Artículo 159. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-41",
+      "Artículo 41. Hecho imponible."
     ]
   ],
   "ceuta": [
@@ -4541,6 +4547,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title4",
+      "art-35",
+      "Artículo 35. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-6",
+      "Artículo 565-6. La división del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-7",
+      "Artículo 565-7. La inscripción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-11",
+      "Artículo 565-11. La extinción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-12",
+      "Artículo 565-12. La redimibilidad del censo."
     ]
   ],
   "cesion": [
@@ -10849,6 +10897,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-69",
       "Artículo 69. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-128",
+      "Artículo 128. Acreditación y exigibilidad."
     ]
   ],
   "certificado": [
@@ -13477,6 +13531,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-38",
       "Artículo 38. Sistemas térmicos de los edificios de uso "
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title3",
+      "art-37",
+      "Art. 37. Servicios de apoyo a la lectura pública."
     ]
   ],
   "cerdas": [
@@ -18469,6 +18529,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-327",
       "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-9725",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento extrajudicial para la resoluc"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-86",
+      "Artículo 86. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-544-8",
+      "Artículo 544-8. Cierre de fincas."
     ]
   ],
   "certificara": [
@@ -25863,6 +25947,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-133",
       "Artículo 133. Aportación o entrega de declaraciones tri"
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title1",
+      "art-19",
+      "Artículo 19. Base de Datos de Subvenciones de la Comuni"
+    ],
+    [
+      "BOE-A-2007-15544",
+      "title5",
+      "art-22",
+      "Artículo 22. Patrimonio."
     ]
   ],
   "celeridad": [
@@ -26579,6 +26675,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-4",
       "Artículo 4. Declaración de urgencia residencial."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2021-4246",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de tramitación."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title2",
+      "art-13",
+      "Artículo 13. Eficiencia de la fase de oposición."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title5",
+      "art-56",
+      "Artículo 56. Planes directores urbanísticos."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-7",
+      "Artículo 7. Deberes en el marco del modelo de relación "
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión para la Facilitación de la Activi"
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title4",
+      "art-14",
+      "Artículo 14. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2005-14079",
+      "title1",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "cesionaria": [
@@ -27025,6 +27187,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-314-7",
       "Artículo 314-7. Cesión global del activo y el pasivo."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title6",
+      "art-127",
+      "Artículo 127. Efectos de la aprobación de los proyectos"
     ]
   ],
   "cedente": [
@@ -29559,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-46",
+      "Artículo 46. Procedimiento para la cobertura mediante p"
     ]
   ],
   "cesar": [
@@ -31365,6 +31539,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-19",
+      "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-27",
+      "Artículo 27. Urbanismo y vivienda."
     ]
   ],
   "cerrado": [
@@ -33621,6 +33807,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-41",
       "Artículo 41. Atribuciones."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-56",
+      "Artículo 56. Composición."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-66",
+      "Artículo 66. Consejo de Dirección del Área."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-72",
+      "Artículo 72. Consejo de Salud del Área."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-80",
+      "Artículo 80. Composición."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title4",
+      "art-89",
+      "Artículo 89. Composición."
     ]
   ],
   "cesado": [
@@ -34813,6 +35029,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-3",
+      "Artículo 3. Depósito de fianzas de contratos de alquile"
     ]
   ],
   "cesionarias": [
@@ -35657,6 +35879,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-14",
+      "Artículo 421-14. Redacción del testamento cerrado."
     ]
   ],
   "celebra": [
@@ -38701,6 +38929,90 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-235-36",
       "Artículo 235-36. Cese del acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2003-2410",
+      "title2",
+      "art-111-10",
+      "Artículo 111-10. Vigencia de las leyes."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-28",
+      "Artículo 28. Nombramiento."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-136",
+      "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-143",
+      "Artículo 143. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-148",
+      "Artículo 148. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-186",
+      "Artículo 186. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2008-19527",
+      "title2",
+      "art-11",
+      "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2010-16136",
+      "title2",
+      "art-7",
+      "Artículo 7. El director o directora."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-20",
+      "Artículo 20. Consejo Canario de la Salud."
+    ],
+    [
+      "BOE-A-2010-563",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1769",
+      "title2",
+      "art-4",
+      "Artículo 4. Retribución única."
+    ],
+    [
+      "BOE-A-2003-15897",
+      "title2",
+      "art-9",
+      "Artículo 9. Vigencia y suspensión de las licencias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-25",
+      "Artículo 531-25. Interrupción."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-542-10",
+      "Artículo 542-10. Presunción de buena fe."
     ]
   ],
   "cedido": [
@@ -40211,6 +40523,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-102",
       "Artículo 102. Viviendas de protección oficial promovida"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-5",
+      "Artículo 461-5. Aceptación tácita de la herencia."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-66",
+      "Artículo 66. Modificación y transmisión de la licencia."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-104",
+      "Artículo 104. Cesión de elementos portuarios."
     ]
   ],
   "certificaran": [
@@ -42755,6 +43085,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-73",
       "Artículo 73. Adición de un capítulo XII al título XIV d"
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "centralizados": [
@@ -43047,6 +43383,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-14",
       "Artículo 14. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title8",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "ceder": [
@@ -45681,6 +46023,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-334-7",
       "Artículo 334-7. Destino del patrimonio restante."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title5",
+      "art-91",
+      "Artículo 91. Prestación de los servicios portuarios esp"
     ]
   ],
   "cedulas": [
@@ -46133,6 +46481,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-13883",
+      "title9",
+      "art-209",
+      "Artículo 209. Efectos de la incoación de expedientes de"
     ]
   ],
   "cedula": [
@@ -47029,6 +47383,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del capítulo I del título XII"
+    ],
+    [
+      "BOE-A-1996-19382",
+      "title1",
+      "art-1",
+      "Artículo 1. Registro de Fianzas de los Contratos de Alq"
     ]
   ],
   "cesen": [
@@ -49277,6 +49637,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title3",
+      "art-47",
+      "Artículo 47. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-2",
+      "Artículo 553-2. Objeto."
     ]
   ],
   "centralicen": [
@@ -49461,6 +49839,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-39",
+      "Artículo 39. Instalaciones de eliminación de los residu"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "certificadas": [
@@ -49991,6 +50381,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-112",
       "Artículo 112. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title3",
+      "art-8",
+      "Artículo 8. Promoción de los productos derivados de los"
     ]
   ],
   "cesionarios": [
@@ -52469,6 +52865,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Prestación única para atender necesida"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-130",
+      "Artículo 130. Cuota tributaria primaria."
     ]
   ],
   "centesima": [
@@ -54191,6 +54593,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-569-38",
+      "Artículo 569-38. Hipoteca en garantía de pensiones peri"
     ]
   ],
   "centrara": [
@@ -57033,6 +57447,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-322-5",
       "Artículo 322-5. Valor probatorio de las actas de inspec"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-21",
+      "Artículo 451-21. Desheredación injusta."
+    ],
+    [
+      "BOE-A-2025-15655",
+      "title3",
+      "art-25",
+      "Artículo 25. Período de prueba."
+    ],
+    [
+      "BOE-A-2010-5882",
+      "title4",
+      "art-29",
+      "Artículo 29. Valor probatorio de las actas de inspecció"
     ]
   ],
   "censales": [
@@ -57341,6 +57773,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Censo público de empresas."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title4",
+      "art-431-25",
+      "Artículo 431-25. Efectos del heredamiento en vida del h"
+    ],
+    [
+      "BOE-A-1999-2519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "centrarse": [
@@ -57525,6 +57969,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2021-463",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "cesan": [
@@ -57659,6 +58109,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-332-12",
       "Artículo 332-12. Cese en el cargo."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-429-14",
+      "Artículo 429-14. Cese."
+    ],
+    [
+      "BOE-A-2010-10828",
+      "title2",
+      "art-25",
+      "Artículo 25. Cese."
+    ],
+    [
+      "BOE-A-2021-1662",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-521-7",
+      "Artículo 521-7. Posesión de buena y mala fe."
     ]
   ],
   "centralizara": [
@@ -58487,6 +58961,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1987-14661",
+      "title7",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "cef": [
@@ -58723,6 +59203,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-50",
       "Artículo 50. Del contenido de los Convenios de colabora"
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title6",
+      "art-75",
+      "Artículo 75. Régimen de actuación de las entidades de i"
     ]
   ],
   "cerebrales": [
@@ -59161,6 +59647,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-321",
       "Artículo 321-1. Concepto y principios."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-74",
+      "Artículo 74. Cesión de los contratos y constitución de "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-53",
+      "Artículo 553-52. Comunidades y subcomunidades para gara"
     ]
   ],
   "cercanas": [
@@ -59985,6 +60483,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-232-17",
       "Artículo 232-17. Retroacción de los efectos de la extin"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title7",
+      "art-461-10",
+      "Artículo 461-10. Nulidad por falta de capacidad o vicio"
     ]
   ],
   "cercas": [
@@ -60541,6 +61045,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de olivo monumental."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title2",
+      "art-4",
+      "Artículo 4. Catalogación de los olivos y olivares monum"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title6",
+      "art-43-bis",
+      "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-3",
+      "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-7",
+      "Artículo 546-7. Distancias de piscinas, excavaciones y "
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-10",
+      "Artículo 546-10. Luces, vistas y ventanas."
     ]
   ],
   "cervezas": [
@@ -61269,6 +61809,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Servicios de atención a niños."
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-13",
+      "Artículo 13. Reposición de olivos monumentales."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación profesional, universidades e inv"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-11",
+      "Artículo 546-11. Edificaciones en mal estado y árboles "
     ]
   ],
   "cercarlo": [
@@ -61993,6 +62551,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-333-7",
       "Artículo 333-7. Inventario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-20",
+      "Artículo 426-20. Toma de inventario."
     ]
   ],
   "centrada": [
@@ -62079,6 +62643,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-17",
+      "Artículo 17. Biodiversidad."
     ]
   ],
   "cercanos": [
@@ -62673,6 +63243,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones del Instituto Catalán de la Viña"
     ]
   ],
   "certifica": [
@@ -62807,6 +63383,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-68",
       "Artículo 68. Concepto."
+    ],
+    [
+      "BOE-A-2009-13566",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "certificat": [
@@ -63401,6 +63983,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-116",
+      "Artículo 116. Importe de las tasas portuarias."
     ]
   ],
   "celebrandose": [
@@ -63785,6 +64373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-11",
       "Artículo 11. Direcciones Generales."
+    ],
+    [
+      "BOE-A-2018-12401",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición del Consejo de Administración."
     ]
   ],
   "celebrase": [
@@ -64223,6 +64817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-32",
       "Artículo 32. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
     ]
   ],
   "cederlas": [
@@ -64309,6 +64909,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-130",
       "Artículo 130. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "cederlo": [
@@ -64341,6 +64947,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title25",
       "art-914-bis",
       "Artículo 914 bis."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-426-6",
+      "Artículo 426-6. Delación del fideicomiso."
     ]
   ],
   "centimos": [
@@ -64957,6 +65569,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2020-7382",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title2",
+      "art-13",
+      "Artículo 13. Cultivo de la vid."
     ]
   ],
   "centra": [
@@ -65299,6 +65929,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-1993-10384",
+      "title4",
+      "art-45",
+      "Art. 45. Bibliotecas especializadas."
     ]
   ],
   "centesimas": [
@@ -65331,6 +65967,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-553-56",
+      "Artículo 553-55. Elementos comunes."
     ]
   ],
   "cediendo": [
@@ -65755,6 +66397,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Labores de vigilancia, inspección y control"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title4",
+      "art-82",
+      "Artículo 82. Prevención y control de la contaminación a"
     ]
   ],
   "cerbere": [
@@ -66805,6 +67453,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Control de la veracidad de los productos pr"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title3",
+      "art-421-9",
+      "Artículo 421-9. Intervención de facultativos."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-35",
+      "Artículo 35. Justificación de las subvenciones públicas"
     ]
   ],
   "centrifugacion": [
@@ -67895,6 +68555,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 4/1997."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-59",
+      "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-60",
+      "Artículo 60. Exoneración del pago."
     ]
   ],
   "centralizaran": [
@@ -67947,6 +68619,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-49",
       "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2021-463",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho a la verdad."
     ]
   ],
   "centralmente": [
@@ -70703,6 +71381,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3782",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cercioraran": [
@@ -71291,6 +71975,102 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565",
+      "Artículo 565-1. El censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-3",
+      "Artículo 565-3. Constitución del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-5",
+      "Artículo 565-5. La transmisibilidad de la finca y del c"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-6",
+      "Artículo 565-6. La división del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-8",
+      "Artículo 565-8. La pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-10",
+      "Artículo 565-10. Inexigibilidad de la pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-11",
+      "Artículo 565-11. La extinción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-12",
+      "Artículo 565-12. La redimibilidad del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-13",
+      "Artículo 565-13. La redención del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-14",
+      "Artículo 565-14. El censo enfitéutico."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-15",
+      "Artículo 565-15. El devengo del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-22",
+      "Artículo 565-22. El pago del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-23",
+      "Artículo 565-23. El derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-24",
+      "Artículo 565-24. El ejercicio del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-25",
+      "Artículo 565-25. Intransmisibilidad del derecho de fadi"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-29",
+      "Artículo 565-29. El censo vitalicio."
     ]
   ],
   "censatario": [
@@ -71383,6 +72163,90 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title32",
       "art-1662",
       "Artículo 1662."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565",
+      "Artículo 565-1. El censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-2",
+      "Artículo 565-2. Clases de censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-3",
+      "Artículo 565-3. Constitución del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-5",
+      "Artículo 565-5. La transmisibilidad de la finca y del c"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-6",
+      "Artículo 565-6. La división del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-8",
+      "Artículo 565-8. La pensión."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-9",
+      "Artículo 565-9. Procedimiento judicial sumario."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-11",
+      "Artículo 565-11. La extinción del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-12",
+      "Artículo 565-12. La redimibilidad del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-13",
+      "Artículo 565-13. La redención del censo."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-22",
+      "Artículo 565-22. El pago del laudemio."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-23",
+      "Artículo 565-23. El derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-24",
+      "Artículo 565-24. El ejercicio del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-565-32",
+      "Artículo 565-32. Pago de la pensión."
     ]
   ],
   "censual": [
@@ -72423,6 +73287,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-9",
+      "Artículo 9. Criterios específicos para la implantación "
     ]
   ],
   "certificador": [
@@ -74355,6 +75225,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "cecat": [
+    [
+      "BOE-A-1997-14409",
+      "title3",
+      "art-27",
+      "Artículo 27. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-43",
+      "Artículo 43. Competencias del Consejero o Consejera de "
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-45",
+      "Artículo 45. El Centro de Coordinación Operativa de Cat"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias del Alcalde o Alcaldesa."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-49",
+      "Artículo 49. Los Centros Municipales de Coordinación Op"
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-50",
+      "Artículo 50. Las comarcas."
+    ],
+    [
+      "BOE-A-1997-14409",
+      "title5",
+      "art-70",
+      "Artículo 70. Coordinación."
+    ]
+  ],
+  "cecopal": [
+    [
+      "BOE-A-1997-14409",
+      "title4",
+      "art-49",
+      "Artículo 49. Los Centros Municipales de Coordinación Op"
+    ]
+  ],
+  "censatarios": [
+    [
+      "BOE-A-2006-11130",
+      "title7",
+      "art-568-27",
+      "Artículo 568-27. Preferencia."
     ]
   ]
 };

@@ -4221,6 +4221,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivos y principios."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2007-19189",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2020-445",
+      "title4",
+      "art-14-bis",
+      "Artículo 14 bis. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "hundimiento": [
@@ -4355,6 +4379,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title9",
+      "art-228",
+      "Artículo 228. Facultades de policía."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title10",
+      "art-247",
+      "Artículo 247. Medidas provisionales."
     ]
   ],
   "hundido": [
@@ -9597,6 +9633,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title3",
+      "art-12",
+      "Artículo 12. Proyecciones climáticas."
     ]
   ],
   "huida": [
@@ -10221,6 +10263,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-septimo-extincion-del-contrato-de-trabajo",
       "Artículo séptimo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "huespedes": [
@@ -10435,6 +10483,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-5",
       "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546-13",
+      "Artículo 546-13. Inmisiones ilegítimas."
     ]
   ],
   "humos": [
@@ -11243,6 +11297,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-45",
       "Artículo 45. Pagos anticipados y a cuenta."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-167",
+      "Artículo 167. Exenciones."
     ]
   ],
   "huelgas": [
@@ -11401,6 +11461,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-1991-20343",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "humanitarias": [
@@ -11751,6 +11823,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-127",
+      "Artículo 127. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-141",
+      "Artículo 141. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-153",
+      "Artículo 153. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-160",
+      "Artículo 160. Exenciones."
+    ],
+    [
+      "BOE-A-2020-443",
+      "title6",
+      "art-167",
+      "Artículo 167. Exenciones."
     ]
   ],
   "huevos": [
@@ -12809,6 +12911,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-25",
       "Artículo 25. Convocatoria de las prestaciones."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2011-6649",
+      "title2",
+      "art-32",
+      "Artículo 32. Subvenciones de concesión directa por razo"
     ]
   ],
   "humanidad": [
@@ -13021,6 +13135,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-37",
       "Artículo 37. Introducción de objetivos coeducativos en "
+    ],
+    [
+      "BOE-A-1994-19583",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios del Sistema."
     ]
   ],
   "humillen": [
@@ -14169,6 +14289,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-235-32",
       "Artículo 235-32. Adopción de menores de edad."
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title6",
+      "art-451-3",
+      "Artículo 451-3. Legítima de los descendientes y derecho"
     ]
   ],
   "humanizacion": [
@@ -14675,6 +14801,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-170",
       "Artículo 170. Modificación de la Ley 20/2009 (prevenció"
+    ],
+    [
+      "BOE-A-2009-17181",
+      "title2",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Niveles genéricos de referencia "
+    ],
+    [
+      "BOE-A-2010-563",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de licencia ambiental con una deci"
     ]
   ],
   "huerfano": [
@@ -15031,6 +15169,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-13533",
+      "title5",
+      "art-443-3",
+      "Artículo 443-3. Adopción en la propia familia."
     ]
   ],
   "huerfanas": [
@@ -15323,6 +15467,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title5",
+      "art-546",
+      "Artículo 546-1. Vallas medianeras."
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title6",
+      "art-555-8",
+      "Artículo 555-8. Medianería de vallado."
     ]
   ],
   "hulla": [
@@ -15783,6 +15939,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1994-18777",
+      "title3",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "huelva": [
@@ -16387,6 +16549,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-28",
       "Artículo 28. Jóvenes y medio ambiente."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title2",
+      "art-8",
+      "Artículo 8. Inventario de emisiones a la atmósfera y de"
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title4",
+      "art-14",
+      "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2017-11001",
+      "title7",
+      "art-56",
+      "Artículo 56. Evaluación de la huella de carbono de prod"
     ]
   ],
   "hurtados": [
@@ -17969,6 +18149,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title3",
+      "art-522-8",
+      "Artículo 522-8. Adquisición de buena fe de bienes muebl"
+    ],
+    [
+      "BOE-A-2006-11130",
+      "title4",
+      "art-531-27",
+      "Artículo 531-27. Plazos."
     ]
   ],
   "husos": [
