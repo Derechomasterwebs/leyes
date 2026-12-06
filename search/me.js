@@ -42911,6 +42911,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Microcredenciales."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal directivo vinculado a programas y"
     ]
   ],
   "medira": [
@@ -43135,6 +43141,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-39",
       "Artículo 39. Sello de Calidad."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "metodologicas": [
@@ -45337,6 +45349,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de los informes de fiscalización"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-78",
+      "Artículo 78. Actuaciones de promoción."
     ]
   ],
   "mediacion": [
@@ -51937,6 +51961,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-31",
+      "Artículo 31. Situaciones excepcionales de daño o riesgo"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
     ]
   ],
   "mecanismo": [
@@ -56595,6 +56631,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-58",
+      "Artículo 58. Duración."
     ]
   ],
   "meras": [
@@ -56741,6 +56783,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-92",
       "Artículo 92. Composición de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title9",
+      "art-40",
+      "Artículo 40. Especialidades en materia de evaluación am"
     ]
   ],
   "medirlos": [
@@ -56767,6 +56815,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-43",
       "Artículo 43. Procedimiento general para la constitución"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-96",
+      "Artículo 96. Contenido y efectos del plan inicial de ac"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-121",
+      "Artículo 121. Creación y extinción."
     ]
   ],
   "metalica": [
@@ -65633,6 +65693,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-182",
       "Artículo 182. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-14",
+      "Artículo 14. Escalas de los cuerpos especiales."
     ]
   ],
   "medido": [
@@ -66253,6 +66319,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-31",
       "Artículo 31. Botiquín farmacéutico excepcional de carác"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas especiales para los supuestos de co"
     ]
   ],
   "metodologias": [
@@ -70609,6 +70687,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
     ]
   ],
   "meramente": [
@@ -80063,6 +80153,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-12",
       "Artículo 12. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-17",
+      "Artículo 17. Actuaciones e inactividades sujetas a inve"
     ]
   ],
   "medicamentos": [
@@ -81561,6 +81657,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Impago del canon."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "mentalmente": [
@@ -83651,6 +83753,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "mentales": [
@@ -84145,6 +84253,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-112",
+      "Artículo 112. Ingreso en centros de protección específi"
     ]
   ],
   "mezclados": [
@@ -85043,6 +85157,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-83",
+      "Artículo 83. Aprovechamientos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "metodologica": [
@@ -85363,6 +85489,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. Coordinación de acciones entre consejerías"
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas Anuales de Estadística."
     ]
   ],
   "medias": [
@@ -88155,6 +88287,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-29",
       "Artículo 29. Del reconocimiento a las víctimas y a la m"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-49",
+      "Artículo 49. Reserva natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-68",
+      "Artículo 68. Especies Silvestres en Régimen de Protecci"
     ]
   ],
   "mensualidad": [
@@ -91997,6 +92147,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-63",
       "Artículo 63. Carácter prioritario y finalidades."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "medioambiente": [
@@ -95665,6 +95821,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-43",
       "Artículo 43. Diseño universal de aprendizajes."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas Anuales de Estadística."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación del Plan de Estadística 2021-202"
     ]
   ],
   "mediatica": [
@@ -95823,6 +95991,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-26",
       "Artículo 26. Política."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al desarrollo de la competencia di"
     ]
   ],
   "medallistas": [
@@ -96731,6 +96905,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-74",
       "Artículo 74. Formación Profesional para el Empleo de ca"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-10",
+      "Artículo 10. Coordinación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "medien": [
@@ -103927,6 +104113,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas en relación con la diversidad."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "metodologico": [
@@ -105051,6 +105243,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos domésticos."
     ]
   ],
   "mec": [
@@ -106167,6 +106365,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos específicos del Plan de Estadísti"
     ]
   ],
   "mecu": [
@@ -106437,6 +106641,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-40",
       "Artículo 40. Funciones en relación con el patrimonio de"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramiento de personal estatutario de ca"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de personal estatutario tempo"
     ]
   ],
   "medicamentosa": [
@@ -107641,6 +107857,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title12",
       "art-101",
       "Artículo 101. Tramitación prioritaria."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mejorarse": [
@@ -109107,6 +109329,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-103",
       "Artículo 103. Espacios naturales locales."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "mede": [
@@ -110197,6 +110425,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
     ]
   ],
   "medallones": [
@@ -111199,6 +111433,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "membrete": [
@@ -112059,6 +112299,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-9",
+      "Artículo 9. Fuero territorial de la Junta de Extremadur"
     ]
   ],
   "medina": [
@@ -112515,6 +112761,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-29",
       "Artículo 29. Del reconocimiento a las víctimas y a la m"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "mercadotecnia": [
@@ -112923,6 +113181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-29",
       "Artículo 29. Protección de las personas jóvenes trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-48",
+      "Artículo 48. Protección de las personas jóvenes."
     ]
   ],
   "mecanicamente": [
@@ -113057,6 +113321,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "metanfetaminas": [
@@ -115151,6 +115421,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-112",
       "Artículo 112. Registro Riojano de Especies Silvestres e"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-51",
+      "Artículo 51. Paisaje natural protegido."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-44",
+      "Artículo 44. Selección de personas beneficiarias."
     ]
   ],
   "mediatico": [
@@ -118287,6 +118575,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-126",
       "Artículo 126. Aprovechamiento urbanístico."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "mediadas": [
@@ -120385,6 +120679,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-12",
       "Artículo 12. Crédito fiscal."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title3",
+      "art-14",
+      "Artículo 14. Consejo Riojano para el Mecenazgo."
     ]
   ],
   "meroja": [
@@ -121437,6 +121737,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Prevención sociosanitaria de discapacidad."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-6",
+      "Artículo 6. Unidad de Enfermedades Raras-metabolopatías"
     ]
   ],
   "mediasen": [
@@ -121485,6 +121791,38 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ]
+  ],
+  "metilglutarica": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "metilglutaconica": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "metilcrotonil": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "metilmalonica": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

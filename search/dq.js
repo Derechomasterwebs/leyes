@@ -61,6 +61,18 @@ window.BOE_SEARCH_SHARDS["dq"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "dqb1": [

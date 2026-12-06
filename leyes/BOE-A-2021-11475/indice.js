@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2021-11475 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2021-11475"] = {
+  "idBoe": "BOE-A-2021-11475",
+  "titulo": "Ley Foral 10/2021, de 18 de junio, por la que se regula el derecho al cribado neonatal ampliado en Navarra.",
+  "rango": "Ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20210618",
+  "fechaPublicacion": "20210710",
+  "fechaVigencia": "20210626",
+  "fechaActualizacionBoe": "20251220T143951Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/lf/2021/06/18/10",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11475/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Patologías incluidas en el programa poblacional de cribado neonatal ampliado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11475/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Derecho a recibir el programa de cribado neonatal ampliado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11475/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Contenido del programa de cribado neonatal ampliado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11475/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Comité de Expertos Multidisciplinar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11475/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Unidad de Enfermedades Raras-metabolopatías.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11475/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

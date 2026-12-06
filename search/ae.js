@@ -14729,6 +14729,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-6",
       "Artículo 6. Proyectos de repotenciación que no requiere"
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "aeroespacial": [
@@ -16861,6 +16867,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-20",
       "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-19",
+      "Artículo 19. Acreditación del cumplimiento del requisit"
     ]
   ],
   "aeronauticos": [
@@ -19043,6 +19061,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-64",
       "Artículo 64. Normas sobre procedimiento administrativo "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "aeroclub": [

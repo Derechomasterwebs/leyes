@@ -325,6 +325,18 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title2",
       "art-32",
       "Artículo 32. Obligaciones."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-33",
+      "Artículo 33. Habilitación del código de referencia únic"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title5",
+      "art-21",
+      "Artículo 21. Seguimiento de los proyectos."
     ]
   ],
   "bda": [

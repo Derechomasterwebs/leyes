@@ -20599,6 +20599,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-128",
       "Artículo 128. Centros de recuperación de fauna."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-82",
+      "Artículo 82. Taxidermia."
     ]
   ],
   "sacrificio": [
@@ -22117,6 +22123,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "sala": [
@@ -30815,6 +30827,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "salario": [
@@ -32397,6 +32421,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-128",
       "Artículo 128. Principio de tipicidad y clasificación de"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title7",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "satisfaga": [
@@ -36151,6 +36181,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-25",
       "Artículo 25. Horarios de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
     ]
   ],
   "sancionadores": [
@@ -38659,6 +38695,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-50",
       "Artículo 50. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-58",
+      "Artículo 58. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-104",
+      "Artículo 104. Concurrencia de responsabilidades."
     ]
   ],
   "satisfactoria": [
@@ -39309,6 +39357,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-50",
       "Artículo 50. Protección del deportista menor de edad."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-75",
+      "Artículo 75. Excepciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-73",
+      "Artículo 73. Mediación familiar e intergeneracional."
     ]
   ],
   "sancionaran": [
@@ -42741,6 +42801,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-59",
       "Artículo 59. La imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-4",
+      "Artículo 4. Destino de la subvención."
     ]
   ],
   "satisfactorio": [
@@ -44561,6 +44627,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-45",
+      "Artículo 45. Derecho al desarrollo y crecimiento en el "
     ]
   ],
   "saldos": [
@@ -46981,6 +47053,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-154",
       "Artículo 154. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Documento Fundacional o d"
     ]
   ],
   "satisface": [
@@ -49305,6 +49383,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-3600",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las fundaciones pública"
     ]
   ],
   "sanatorios": [
@@ -50735,6 +50819,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-68",
       "Artículo 68. Procedimiento sancionador y publicidad de "
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "sabia": [
@@ -52847,6 +52937,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de Influencia Socioeconómica."
     ]
   ],
   "salvoconductos": [
@@ -61577,6 +61679,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes en materia de protección civil."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-150",
+      "Artículo 150. Medidas provisionales."
     ]
   ],
   "satisfactorios": [
@@ -64565,6 +64673,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "salvaguardas": [
@@ -65097,6 +65217,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-37",
       "Artículo 37. Zonas turísticas saturadas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaraciones responsables, comunicaciones"
     ]
   ],
   "sandwich": [
@@ -65433,6 +65559,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-26",
       "Artículo 26. Sanciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "sanos": [
@@ -66005,6 +66137,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-43",
       "Artículo 43. Dirección de la obra."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-76",
+      "Artículo 76. Requisitos y procedimiento para la autoriz"
     ]
   ],
   "salvando": [
@@ -66833,6 +66971,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y principios rectores de la funció"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas de colaboración y cooperación."
     ]
   ],
   "salvadas": [
@@ -67651,6 +67795,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura organizativa y funcional."
     ]
   ],
   "sat": [
@@ -68281,6 +68431,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-27",
       "Artículo 27. Actividad clandestina, oferta ilegal e int"
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "sarias": [
@@ -69251,6 +69413,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-73",
       "Artículo 73. Gestión del Sistema de Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad Interconti"
     ]
   ],
   "salamanca": [
@@ -70033,6 +70201,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-65",
+      "Artículo 65. Humedales de importancia internacional."
     ]
   ],
   "saliera": [
@@ -72767,6 +72941,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
     ]
   ],
   "salvara": [
@@ -73233,6 +73413,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-65",
+      "Artículo 65. Humedales de importancia internacional."
     ]
   ],
   "salmueras": [
@@ -73955,6 +74141,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "salvarlos": [
@@ -75289,6 +75481,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización y gestión del juego de lotería"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title1",
+      "art-2",
+      "Artículo 2. Loteries de Catalunya, SAU. Régimen jurídic"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-3",
+      "Artículo 3. Gestión de los ingresos públicos de la Admi"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-4",
+      "Artículo 4. Fondo de premios."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-5",
+      "Artículo 5. Fondo de reserva para la mejora de premios."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividad de comercialización y distribució"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title3",
+      "art-8",
+      "Artículo 8. Atribución excepcional de competencias admi"
     ]
   ],
   "saliendo": [
@@ -77459,6 +77699,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-97",
       "Artículo 97. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "sargentos": [
@@ -79353,6 +79605,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "saladar": [
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ]
 };

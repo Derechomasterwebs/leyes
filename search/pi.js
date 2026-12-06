@@ -4103,6 +4103,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-17",
       "Artículo 17. Autorizaciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
     ]
   ],
   "piden": [
@@ -4773,6 +4779,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-22",
+      "Artículo 22. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "pisos": [
@@ -5291,6 +5321,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-33",
       "Artículo 33. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-49",
+      "Artículo 49. Protección de las personas trans e interse"
     ]
   ],
   "pignoraticios": [
@@ -9661,6 +9703,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-80",
+      "Artículo 80. Introducción, reintroducción o reforzamien"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "piedra": [
@@ -10689,6 +10749,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
     ]
   ],
   "pivat": [
@@ -15197,6 +15275,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "pipa": [
@@ -16437,6 +16521,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones que afectan a la fauna cinegét"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "pignorado": [
@@ -18347,6 +18443,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "piperia": [
@@ -19619,6 +19721,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-88",
       "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "pigmentos": [
@@ -20393,6 +20507,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas de acceso a los medios de transport"
     ]
   ],
   "piezometrica": [
@@ -24255,6 +24375,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de Influencia Socioeconómica."
     ]
   ],
   "pitillas": [

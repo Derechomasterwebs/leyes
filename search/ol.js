@@ -1223,6 +1223,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "olimpica": [
@@ -3371,6 +3377,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-38",
       "Artículo 38. Compromisos para la adhesión."
+    ]
+  ],
+  "oligopolio": [
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Gobierno."
     ]
   ]
 };

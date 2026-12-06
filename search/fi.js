@@ -46207,6 +46207,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "fiel": [
@@ -54891,6 +54897,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "fijen": [
@@ -60211,6 +60229,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza del fondo de participación de la"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del marco tributario en materia "
     ]
   ],
   "finalizo": [
@@ -60627,6 +60651,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-76",
       "Artículo 76. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-138",
+      "Artículo 138. Prescripción de infracciones y sanciones."
     ]
   ],
   "firmas": [
@@ -63581,6 +63611,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-29",
       "Artículo 29. Encomienda de gestión intrasubjetiva."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-18",
+      "Artículo 18. Delegación de firma."
     ]
   ],
   "ficheros": [
@@ -65999,6 +66041,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-26",
       "Artículo 26. Efectos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
     ]
   ],
   "financieramente": [
@@ -67071,6 +67119,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-150",
+      "Artículo 150. Autorización y firma."
     ]
   ],
   "fiscalizacion": [
@@ -68023,6 +68077,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-43",
       "Artículo 43. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-97",
+      "Artículo 97. Contenido de los estatutos."
     ]
   ],
   "financiarse": [
@@ -68895,6 +68955,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-11",
       "Artículo 11. Incorporación de remanentes de crédito."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-20",
+      "Artículo 20. Ampliaciones de crédito: financiación."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title4",
+      "art-40",
+      "Artículo 40. Proyectos prioritarios."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-115",
+      "Artículo 115. Régimen patrimonial."
     ]
   ],
   "financie": [
@@ -69281,6 +69359,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-13",
       "Artículo 13. Retenciones de saldos presupuestarios."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación anticipada de expedientes de ga"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title5",
+      "art-18",
+      "Artículo 18. Tramitación anticipada de expedientes de g"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-57",
+      "Artículo 57. Encargos de ejecución a medios propios."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-129",
+      "Artículo 129. Régimen de adscripción."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-27",
+      "Artículo 27. Tramitación anticipada de expedientes de g"
     ]
   ],
   "firmara": [
@@ -71109,6 +71217,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-109",
+      "Artículo 109. Medidas desincentivadoras o disuasorias d"
     ]
   ],
   "figuras": [
@@ -76519,6 +76633,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
     ]
   ],
   "finalizados": [
@@ -77193,6 +77313,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Provisión temporal de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Abogacía General de la Junta de Extre"
     ]
   ],
   "fiabilidad": [
@@ -81395,6 +81521,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-64",
       "Artículo 64. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
     ]
   ],
   "filpe": [
@@ -82765,6 +82897,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas en riesgo de excl"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-25",
+      "Artículo 25. Aceptación y renuncia."
     ]
   ],
   "fisicamente": [
@@ -83463,6 +83607,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-24",
       "Artículo 24. Inspecciones documentales."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
     ]
   ],
   "financien": [
@@ -92309,6 +92459,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-23",
+      "Artículo 23. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal directivo vinculado a programas y"
     ]
   ],
   "finalizada": [
@@ -95585,6 +95753,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-51",
       "Artículo 51. Contratación de personal con cargo a los c"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-36",
+      "Artículo 36. Contratación de personal laboral con cargo"
     ]
   ],
   "financiaciones": [
@@ -97485,6 +97659,150 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de la tramitación de los con"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para la tramitación de subvenci"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-12",
+      "Artículo 12. Bases reguladoras y convocatoria de las su"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-13",
+      "Artículo 13. Subvenciones de concurrencia no competitiv"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-16",
+      "Artículo 16. Autorización para contratar y autorización"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-19",
+      "Artículo 19. Anuncio de información previa."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-21",
+      "Artículo 21. Modelos de pliegos de contratación."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-23",
+      "Artículo 23. Contratación conjunta del proyecto y la ob"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-29",
+      "Artículo 29. Recursos para agilizar y digitalizar los p"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title3",
+      "art-34",
+      "Artículo 34. Organización."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title3",
+      "art-37",
+      "Artículo 37. Asignación de funciones a tiempo parcial."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title3",
+      "art-38",
+      "Artículo 38. Creación y modificación de puestos de trab"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-7",
+      "Artículo 7. Unidades administrativas de carácter provis"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-8",
+      "Artículo 8. Formación."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-9",
+      "Artículo 9. Gestión de personal."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-10",
+      "Artículo 10. Provisión de recursos humanos en las unida"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-12",
+      "Artículo 12. Adjudicación de puestos de trabajo al pers"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-24",
+      "Artículo 24. Especialidades en materia de bases regulad"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-25",
+      "Artículo 25. Subvenciones de concesión directa mediante"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-26",
+      "Artículo 26. Tramitación anticipada de subvenciones."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-27",
+      "Artículo 27. Agrupaciones para la presentación de solic"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-43",
+      "Artículo 43. Bases reguladoras y convocatoria de las su"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones de concurrencia no competitiv"
     ]
   ],
   "figueres": [
@@ -101851,6 +102169,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
     ]
   ],
   "fisiologicas": [
@@ -103377,6 +103701,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-34",
       "Artículo 34. Nombramientos y contrataciones de personal"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-13",
+      "Artículo 13. Adecuaciones en los créditos financiados c"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-21",
+      "Artículo 21. Limitaciones a las modificaciones de crédi"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-40",
+      "Artículo 40. Transferencias de crédito de gastos con fi"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-57",
+      "Artículo 57. Encargos de ejecución a medios propios."
     ]
   ],
   "fisionables": [
@@ -108899,6 +109247,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-165",
       "Artículo 165. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-26",
+      "Artículo 26. Presentación y registro interno."
     ]
   ],
   "firmando": [
@@ -109293,6 +109647,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-253",
       "Artículo 253. Declaración del incumplimiento y sustituc"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-60",
+      "Artículo 60. Actos que ponen fin a la vía administrativ"
     ]
   ],
   "finos": [
@@ -110251,6 +110611,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fiscalizada": [
@@ -110271,6 +110637,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Funciones del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposición de la acción procesal."
     ]
   ],
   "fiscalicen": [
@@ -111123,6 +111495,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-31",
       "Artículo 31. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-35",
+      "Artículo 35. De la actuación inspectora."
     ]
   ],
   "finalizaciones": [
@@ -111409,6 +111787,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-18",
+      "Artículo 18. Tramitación de urgencia y utilización del "
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-7",
+      "Artículo 7. Unidades administrativas de carácter provis"
     ]
   ],
   "fieles": [
@@ -112349,6 +112739,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-30",
       "Artículo 30. Medidas de fomento del voluntariado."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y principios del Fondo de Cooperación"
     ]
   ],
   "finalizarla": [
@@ -114683,6 +115079,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "fish": [

@@ -492,5 +492,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
     ]
+  ],
+  "spa": [
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
+    ]
   ]
 };

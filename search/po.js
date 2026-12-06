@@ -18271,6 +18271,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-38",
       "Artículo 38. Otros deberes específicos."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
     ]
   ],
   "poseerse": [
@@ -27423,6 +27429,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-14",
       "Artículo 14. Régimen y aplicación de la sanción."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "posibiliten": [
@@ -47841,6 +47853,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Ordenación e instrucción."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-90",
+      "Artículo 90. Actuaciones de urgencia en situaciones de "
     ]
   ],
   "portavoces": [
@@ -48479,6 +48497,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Junta de portavoces."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-32",
+      "Artículo 32. Normas de funcionamiento de determinados ó"
     ]
   ],
   "ponderandose": [
@@ -48553,6 +48577,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-29",
       "Artículo 29. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-26",
+      "Artículo 26. Medición directa de la carga contaminante."
     ]
   ],
   "posibilitando": [
@@ -50425,6 +50455,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-63",
       "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-47",
+      "Artículo 47. El principio de coordinación en la actuaci"
     ]
   ],
   "portados": [
@@ -58573,6 +58609,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pobladas": [
@@ -62305,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio de la libertad de elección."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-38",
+      "Artículo 38. Sede electrónica."
     ]
   ],
   "potestativa": [
@@ -62871,6 +62931,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-64",
+      "Artículo 64. Recursos de alzada y de reposición."
     ]
   ],
   "ponderara": [
@@ -77725,6 +77791,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Concentración de trámites e impulso de su "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-77",
+      "Artículo 77. Atención a la pobreza infantil."
     ]
   ],
   "ponderados": [
@@ -78541,6 +78613,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-131",
+      "Artículo 131. Niños, niñas y adolescentes migrantes no "
     ]
   ],
   "porcentuales": [
@@ -79419,6 +79497,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Umbral de ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios de graduación de los incumplimie"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title3",
+      "art-12",
+      "Artículo 12. Actividades prioritarias de mecenazgo."
     ]
   ],
   "positivamente": [
@@ -81003,6 +81099,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title4",
+      "art-18",
+      "Artículo 18. Seguimiento y evaluación de políticas públ"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-39",
+      "Artículo 39. Portal de Internet."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-41",
+      "Artículo 41. Catálogo de Servicios."
     ]
   ],
   "ponerla": [
@@ -82987,6 +83101,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-29",
       "Artículo 29. Medidas específicas en materia de garantía"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "potencia": [
@@ -91669,6 +91789,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-46",
       "Artículo 46. Programas de tecnificación deportiva y ser"
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas Anuales de Estadística."
     ]
   ],
   "posesionarse": [
@@ -91969,6 +92095,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-147",
       "Artículo 147. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title5",
+      "art-70",
+      "Artículo 70. La Federación de Cofradías de Pescadores d"
     ]
   ],
   "posesorio": [
@@ -97759,6 +97891,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de los procesos."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-47",
+      "Artículo 47. Derecho de la persona menor a ser oída y e"
     ]
   ],
   "posicionamiento": [
@@ -98103,6 +98241,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Gestión y mantenimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-4",
+      "Artículo 4. Valor social de la infancia."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligación de responder."
     ]
   ],
   "potencien": [
@@ -98459,6 +98609,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-61",
       "Artículo 61. Permanencia de la escuela rural."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-132",
+      "Artículo 132. Preparación para la vida independiente."
     ]
   ],
   "potencialidades": [
@@ -98839,6 +99001,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-38",
       "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-41",
+      "Artículo 41. Fomento del desarrollo personal y pleno."
     ]
   ],
   "poseidos": [
@@ -101145,6 +101313,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-117",
       "Artículo 117. Catálogo Riojano de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-48",
+      "Artículo 48. Parque natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
     ]
   ],
   "portamerica": [
@@ -102723,6 +102909,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "poseedoras": [
@@ -103379,6 +103571,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los titulares."
     ]
   ],
   "poseedora": [
@@ -103863,6 +104061,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-13",
       "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-60",
+      "Artículo 60. Objeto y naturaleza."
     ]
   ],
   "ponerlos": [
@@ -104267,6 +104471,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-31",
+      "Artículo 31. Impulso y tramitación."
     ]
   ],
   "pormenorizada": [
@@ -108105,6 +108315,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Universitario Valenciano."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-52",
+      "Artículo 52. Autorización de los costes de personal de "
     ]
   ],
   "polideportiva": [
@@ -109581,6 +109803,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-32",
+      "Artículo 32. Normas de funcionamiento de determinados ó"
     ]
   ],
   "potencialidad": [
@@ -109865,6 +110093,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-37",
       "Artículo 37. Contenido de los planes de ordenación cine"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "postcombustion": [
@@ -110097,6 +110331,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-28",
       "Artículo 28. Universidades e investigación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-35",
+      "Artículo 35. Universidades de Andalucía."
     ]
   ],
   "posibilitaran": [
@@ -112463,6 +112703,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-35",
       "Artículo 35. Garantía de los derechos de las personas j"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
     ]
   ],
   "ponerle": [
@@ -113261,6 +113507,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "poblacionales": [
@@ -113935,6 +114199,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Realización de cribados."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-31",
+      "Artículo 31. Situaciones excepcionales de daño o riesgo"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-16",
+      "Artículo 16. Planificación de actuaciones, recursos y e"
     ]
   ],
   "postergara": [
@@ -114485,6 +114761,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-133",
       "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-123",
+      "Artículo 123. Régimen patrimonial."
     ]
   ],
   "portacontenedores": [
@@ -114705,6 +114987,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "pollen": [
@@ -116127,6 +116415,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-46",
       "Artículo 46. Portavocía del Gobierno."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-38",
+      "Artículo 38. Órganos competentes para la ordenación, in"
     ]
   ],
   "postumos": [
@@ -119667,6 +119967,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
     ]
   ],
   "podian": [
@@ -119997,6 +120303,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-87",
       "Artículo 87. Forma."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-9",
+      "Artículo 9. Fuero territorial de la Junta de Extremadur"
     ]
   ],
   "portadora": [
@@ -120295,6 +120607,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-158",
       "Artículo 158. Custodia del territorio."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title6",
+      "art-89",
+      "Artículo 89. Custodia del territorio y fomento de la pr"
     ]
   ],
   "polideportivos": [
@@ -122301,6 +122625,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-7",
       "Artículo 7. Arbolado de especial protección."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
     ]
   ],
   "poseerlas": [
@@ -122527,6 +122857,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-64",
+      "Artículo 64. Publicaciones y material audiovisual."
     ]
   ],
   "postproduccion": [
@@ -123377,6 +123713,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "postvacunales": [
@@ -123393,6 +123735,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "potros": [
@@ -123605,6 +123953,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos y homologación del material y e"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
     ]
   ],
   "podcast": [
@@ -124289,6 +124643,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "postsalado": [
@@ -126329,6 +126689,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-18",
       "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "postrasplante": [
@@ -127707,6 +128073,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-270",
       "Artículo 270. Comisión Técnica de Adopción Internaciona"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-125",
+      "Artículo 125. Servicios de atención posadoptiva."
     ]
   ],
   "posadoptivas": [
@@ -127721,6 +128093,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-276",
       "Artículo 276. Obligaciones preadoptivas y posadoptivas "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-114",
+      "Artículo 114. Ofrecimientos para la adopción."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-124",
+      "Artículo 124. Obligaciones posadoptivas de las personas"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "posadoptivo": [
@@ -127735,6 +128125,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-124",
+      "Artículo 124. Obligaciones posadoptivas de las personas"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "posadoptivos": [
@@ -127755,6 +128157,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-124",
+      "Artículo 124. Obligaciones posadoptivas de las personas"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-125",
+      "Artículo 125. Servicios de atención posadoptiva."
     ]
   ],
   "postnupcial": [
@@ -128086,6 +128500,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
   "posicionarlos": [
     [
       "BOE-A-2021-14237",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de las transferencias de crédito."
+    ],
+    [
+      "BOE-A-2021-9353",
       "title4",
       "art-22",
       "Artículo 22. Régimen de las transferencias de crédito."
@@ -128851,6 +129271,22 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "porla": [
+    [
+      "BOE-A-2021-14040",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividad de comercialización y distribució"
+    ]
+  ],
+  "pompe": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

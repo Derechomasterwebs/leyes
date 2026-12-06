@@ -1637,6 +1637,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "arsenales": [
@@ -7953,6 +7959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title9",
+      "art-99",
+      "Artículo 99. Funciones."
     ]
   ],
   "arqueo": [
@@ -10245,6 +10257,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-140",
       "Artículo 140. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title5",
+      "art-74",
+      "Artículo 74. Otras entidades representativas del sector"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-103",
+      "Artículo 103. Sujetos responsables."
     ]
   ],
   "armas": [
@@ -17517,6 +17541,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-49",
       "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "articularan": [
@@ -18269,6 +18299,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-12",
+      "Artículo 12. Políticas integrales."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-27",
+      "Artículo 27. Colaboración y coordinación con las Entida"
     ]
   ],
   "arbitral": [
@@ -26163,6 +26205,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
     ]
   ],
   "articularse": [
@@ -26555,6 +26603,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos consultivos."
     ]
   ],
   "aras": [
@@ -30277,6 +30331,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-18",
+      "Artículo 18. Objeto y datos del Registro."
     ]
   ],
   "arquitectonico": [
@@ -34835,6 +34907,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26. Formación en el medio rural."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "archiveros": [
@@ -37235,6 +37313,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. De la titularidad cinegética."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la educación y a la atención edu"
     ]
   ],
   "armonizadas": [
@@ -40875,6 +40959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-109",
       "Artículo 109. Reconocimiento voluntario de la responsab"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-63",
+      "Artículo 63. Rectificación de errores."
     ]
   ],
   "armamento": [
@@ -46715,6 +46805,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Umbral de ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
     ]
   ],
   "arriendo": [
@@ -57161,6 +57257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Órgano competente para resolver."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-8",
+      "Artículo 8. Secretaría de la Comisión."
     ]
   ],
   "archivarse": [
@@ -59267,6 +59369,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "artesanas": [
@@ -60431,6 +60539,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-33",
       "Artículo 33. Comunicación de apertura de cuentas electo"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-29",
+      "Artículo 29. Campañas de prevención de enfermedades de "
     ]
   ],
   "armonizar": [
@@ -63657,6 +63771,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-31",
       "Artículo 31. Composición del Sistema de Indicadores Ter"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-154",
+      "Artículo 154. Comisión Mixta de Asuntos Económico-Finan"
     ]
   ],
   "aragonesa": [
@@ -64163,6 +64283,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-42",
+      "Artículo 42. El procedimiento administrativo electrónic"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-122",
+      "Artículo 122. Régimen de personal."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-158",
+      "Artículo 158. Transferencia y reutilización de sistemas"
     ]
   ],
   "articu": [
@@ -64905,6 +65043,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-21",
       "Artículo 21. Sistema de Archivos de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-20",
+      "Artículo 20. Especialidades."
     ]
   ],
   "articulen": [
@@ -66075,6 +66219,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-19",
       "Artículo 19. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial."
     ]
   ],
   "arroyos": [
@@ -67067,6 +67217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "arbustiva": [
@@ -67249,6 +67405,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "armada": [
@@ -70025,6 +70187,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-15",
       "Artículo 15. Limitación extraordinaria de la actualizac"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-8",
+      "Artículo 8. Alcance del derecho de acceso en entornos p"
     ]
   ],
   "arena": [
@@ -70647,6 +70815,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Artes prohibidas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
     ]
   ],
   "arboladas": [
@@ -75135,6 +75309,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title13",
       "art-90",
       "Artículo 90. Contenido del régimen especial de comercia"
+    ],
+    [
+      "BOE-A-2021-5269",
+      "title1",
+      "art-1",
+      "Artículo 1. Aplazamiento excepcional del ingreso de det"
     ]
   ],
   "arrojaren": [
@@ -77023,6 +77203,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-23",
+      "Artículo 23. Contratación conjunta del proyecto y la ob"
     ]
   ],
   "armonica": [
@@ -80277,6 +80463,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-67",
       "Artículo 67. Diligencias de inspección."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-42",
+      "Artículo 42. Procedimiento para la revisión de la carga"
     ]
   ],
   "artis": [
@@ -82507,6 +82699,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-83",
+      "Artículo 83. Aprovechamientos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "armino": [
@@ -84385,6 +84589,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-38",
       "Artículo 38. Arrecifes artificiales."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonas de protección."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-6",
+      "Artículo 6. Declaración de zonas de protección."
     ]
   ],
   "armados": [
@@ -87371,6 +87587,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "arreglistas": [
@@ -87595,6 +87823,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-33",
       "Artículo 33. Memoria anual."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-26",
+      "Artículo 26. Presentación y registro interno."
     ]
   ],
   "argumental": [
@@ -87745,6 +87979,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
     ]
   ],
   "arriesgadas": [
@@ -87789,6 +88029,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-29",
+      "Artículo 29. Apuestas."
     ]
   ],
   "arriesgan": [
@@ -87827,6 +88073,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-29",
+      "Artículo 29. Apuestas."
     ]
   ],
   "archipielagico": [
@@ -89417,6 +89675,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "archivisticas": [
@@ -90201,6 +90465,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-138",
       "Artículo 138. Hábitats en peligro de desaparición."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-47",
+      "Artículo 47. Derecho de la persona menor a ser oída y e"
     ]
   ],
   "armoniosa": [
@@ -90245,6 +90521,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-86",
       "Artículo 86. Paisajes protegidos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-51",
+      "Artículo 51. Paisaje natural protegido."
     ]
   ],
   "arrancarlas": [
@@ -90283,6 +90565,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
     ]
   ],
   "arcoiris": [
@@ -95629,6 +95923,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-76",
       "Artículo 76. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-104",
+      "Artículo 104. Concurrencia de responsabilidades."
     ]
   ],
   "arabes": [
@@ -95723,6 +96023,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-148",
       "Artículo 148. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-42",
+      "Artículo 42. Ejercicio de la explotación de algas y arg"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-43",
+      "Artículo 43. Licencia para la extracción de algas y arg"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-44",
+      "Artículo 44. Licencia para la recogida de algas y argaz"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-81",
+      "Artículo 81. Primera venta."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-83",
+      "Artículo 83. Control de ventas."
     ]
   ],
   "arrendarlos": [
@@ -96383,6 +96719,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "arrancadores": [
@@ -96613,6 +96955,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-18",
+      "Artículo 18. Identificaciones y acreditaciones."
     ]
   ],
   "articulo26": [
@@ -99381,6 +99735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "artigarla": [
@@ -100581,6 +100941,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-51",
+      "Artículo 51. Paisaje natural protegido."
     ]
   ],
   "armintza": [

@@ -130,5 +130,21 @@ window.BOE_SEARCH_SHARDS["ls"] = {
       "art-12",
       "Artículo 12. Concepto."
     ]
+  ],
+  "lsovalerica": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "lsobutiril": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
   ]
 };

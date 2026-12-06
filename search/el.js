@@ -28917,6 +28917,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-74",
       "Artículo 74. Representación de los consejos de la juven"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-23",
+      "Artículo 23. Composición del Patronato."
     ]
   ],
   "electorales": [
@@ -37825,6 +37831,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-153",
       "Artículo 153. Adopción abierta."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-95",
+      "Artículo 95. Creación de organismos públicos autonómico"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos de planificación estratégica p"
     ]
   ],
   "eluda": [
@@ -37973,6 +37991,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31. Procedimiento para ordenar la retirada de "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
     ]
   ],
   "elevadores": [
@@ -38119,6 +38143,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "elabora": [
@@ -38631,6 +38661,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-91",
       "Artículo 91. Determinación de la modalidad de acogimien"
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-9",
+      "Artículo 9. Operaciones estadísticas."
     ]
   ],
   "elevada": [
@@ -42871,6 +42913,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. La Junta Interinsular de Archivos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-21",
+      "Artículo 21. Conflictos de atribuciones."
     ]
   ],
   "elegible": [
@@ -44453,6 +44501,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-88",
+      "Artículo 88. Declaración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-91",
+      "Artículo 91. Control de eficacia y supervisión continua"
     ]
   ],
   "elevado": [
@@ -46717,6 +46783,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-43",
       "Artículo 43. Prohibiciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
     ]
   ],
   "elaborarlo": [
@@ -50647,6 +50719,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo Asesor de Ciencia, Tecnología e "
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-23",
+      "Artículo 23. Composición del Patronato."
     ]
   ],
   "elevados": [
@@ -51809,6 +51887,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
     ]
   ],
   "electas": [
@@ -56421,6 +56505,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-36",
       "Artículo 36. Funciones de la dirección de la Oficina de"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos a cumplir para alcanzar la condi"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
     ]
   ],
   "elusion": [
@@ -57175,6 +57271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Planificación normativa."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicio de Vigilancia e Inspección."
     ]
   ],
   "eliminarse": [
@@ -59881,6 +59983,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-56",
       "Artículo 56. Espacios y zonas de juego, deportivas y re"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "elevarle": [
@@ -60059,6 +60167,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-28",
       "Artículo 28. Formación y periodo de prácticas."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title6",
+      "art-26",
+      "Artículo 26. Selección."
     ]
   ],
   "elaborandose": [
@@ -60449,6 +60563,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas especiales para los supuestos de co"
     ]
   ],
   "elevan": [
@@ -60865,6 +60985,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-45",
       "Artículo 45. Actualización de las tasas con tipo de cua"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones de caza, pesca y montes."
     ]
   ],
   "electromagneticas": [
@@ -61457,6 +61583,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes de lucha contra el racismo y la xeno"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-60",
+      "Artículo 60. Contenido."
     ]
   ],
   "eligiendo": [
@@ -62953,6 +63091,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "electa": [
@@ -63149,6 +63293,144 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Universitario Valenciano."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial de aplicación."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones administrativas y régimen de tu"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-12",
+      "Artículo 12. Órganos de gestión del Palmeral de Elche."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-15",
+      "Artículo 15. La Comisión Técnica."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicio de Vigilancia e Inspección."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-18",
+      "Artículo 18. Objeto y datos del Registro."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-19",
+      "Artículo 19. Competencia y gestión."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-20",
+      "Artículo 20. Plan director del Palmeral de Elche."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title7",
+      "art-24",
+      "Artículo 24. Potestad sancionadora y garantía."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title7",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title7",
+      "art-27",
+      "Artículo 27. Expropiación."
     ]
   ],
   "elx": [
@@ -64653,6 +64935,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-21",
       "Artículo 21. Medidas de protección de la avifauna."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
     ]
   ],
   "eleva": [
@@ -64871,6 +65159,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20",
       "Artículo 20. La Consejería competente en materia de coo"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
     ]
   ],
   "elevador": [
@@ -65073,6 +65367,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto y ámbito de aplicación de la prev"
     ]
   ],
   "eliminara": [
@@ -65435,6 +65735,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-144",
       "Artículo 144."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
     ]
   ],
   "elaborasen": [

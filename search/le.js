@@ -553,6 +553,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Memoria anual y final de actividad."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-24",
+      "Artículo 24. Las patronas y los patronos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-26",
+      "Artículo 26. Miembros de los órganos colegiados."
     ]
   ],
   "lecho": [
@@ -14271,6 +14283,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-92",
       "Artículo 92. Medidas provisionales durante el procedimi"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-26",
+      "Artículo 26. Medición directa de la carga contaminante."
     ]
   ],
   "lenguaje": [
@@ -15625,6 +15643,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-33",
       "Artículo 33. Deporte."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-25",
+      "Artículo 25. Objeto."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-28",
+      "Artículo 28. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "lectiva": [
@@ -16005,6 +16047,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
     ]
   ],
   "legitimada": [
@@ -20483,6 +20531,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades y prerrogativas."
     ]
   ],
   "legitimacion": [
@@ -27341,6 +27395,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-25",
       "Artículo 25. Delegación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-12",
+      "Artículo 12. Prohibición de delegación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-61",
+      "Artículo 61. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-98",
+      "Artículo 98. Régimen jurídico."
     ]
   ],
   "legados": [
@@ -32373,6 +32445,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-47",
       "Artículo 47. Regulación de bienes que en origen formaro"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones de caza, pesca y montes."
     ]
   ],
   "leve": [
@@ -34759,6 +34837,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "levantarse": [
@@ -35569,6 +35653,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-126",
       "Artículo 126. Tarifas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-83",
+      "Artículo 83. Aprovechamientos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "legitimado": [
@@ -36405,6 +36501,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-36",
       "Artículo 36. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones del Protectorado."
     ]
   ],
   "leyendas": [
@@ -36617,6 +36719,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
     ]
   ],
   "legumbres": [
@@ -42927,6 +43035,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "lesionen": [
@@ -43603,6 +43717,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Aplicación del estándar de densidad en sue"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "legado": [
@@ -44993,6 +45113,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Las bibliotecas de los centros públicos de"
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "lesionan": [
@@ -45861,6 +45987,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-23",
       "Artículo 23. Efectos de la inscripción y anotación prev"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title9",
+      "art-98",
+      "Artículo 98. Inspección."
     ]
   ],
   "legalizada": [
@@ -48073,6 +48205,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
     ]
   ],
   "lechos": [
@@ -50399,6 +50537,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-156",
       "Artículo 156. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-64",
+      "Artículo 64. Comunicaciones."
     ]
   ],
   "lento": [
@@ -52353,6 +52497,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Las librerías."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas especiales para los supuestos de co"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-19",
+      "Artículo 19. Componente variable de la tarifa en los us"
     ]
   ],
   "leyenda": [
@@ -53171,6 +53327,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-20",
       "Artículo 20. Cadena de valor forestal, agroalimentaria "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "lenosas": [
@@ -56963,6 +57125,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "letristas": [
@@ -57777,6 +57945,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "legionella": [
@@ -59083,6 +59257,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-57",
       "Artículo 57. Tasa por servicios administrativos prestad"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
     ]
   ],
   "leerlo": [
@@ -59143,6 +59323,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title23",
       "art-586",
       "Artículo 586."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-26",
+      "Artículo 26. Presentación y registro interno."
     ]
   ],
   "leyo": [
@@ -61511,6 +61697,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "leb": [
@@ -62127,6 +62319,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperación con la Administración General d"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones del órgano específico de colabor"
     ]
   ],
   "leoneses": [
@@ -62317,6 +62515,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-33",
       "Artículo 33. Reconocimiento e inscripción."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title4",
+      "art-15",
+      "Artículo 15. Impulso del reconocimiento del Tercer Sect"
     ]
   ],
   "lesionare": [
@@ -63053,6 +63257,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "legislen": [
@@ -63195,6 +63405,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-56",
       "Artículo 56. Protección integral, real y efectiva."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
     ]
   ],
   "lesionarse": [
@@ -63835,6 +64051,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-54",
       "Artículo 54. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
     ]
   ],
   "lentejuela": [
@@ -64065,6 +64287,22 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "lesbico": [
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
+    ]
+  ],
+  "lesbofobicos": [
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ]
 };

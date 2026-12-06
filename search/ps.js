@@ -1467,6 +1467,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-21",
       "Artículo 21. Documentación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención psicoterapéutica."
     ]
   ],
   "psicologica": [
@@ -5079,6 +5091,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-47",
+      "Artículo 47. Violencia en el ámbito familiar."
     ]
   ],
   "psiquicamente": [
@@ -5569,6 +5593,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-154",
       "Artículo 154. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-66",
+      "Artículo 66. Protección frente a adicciones."
     ]
   ],
   "psiquicas": [
@@ -6285,6 +6315,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title7",
+      "art-31",
+      "Artículo 31. Motivos para acceder a la segunda activida"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title7",
+      "art-33",
+      "Artículo 33. Valoración."
     ]
   ],
   "psiquicos": [
@@ -7427,6 +7469,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Procedimiento de extinción del Servicio de"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-130",
+      "Artículo 130. Atención educativa."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
     ]
   ],
   "psicofisica": [
@@ -8113,6 +8167,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title7",
+      "art-30",
+      "Artículo 30. Segunda actividad."
     ]
   ],
   "psicofisicas": [
@@ -9293,6 +9353,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "psicosocial": [
@@ -10051,6 +10123,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento ordinario y medidas provisio"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-102",
+      "Artículo 102. Declaración de idoneidad para el acogimie"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-112",
+      "Artículo 112. Ingreso en centros de protección específi"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-115",
+      "Artículo 115. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-122",
+      "Artículo 122. Ofrecimientos y declaración de idoneidad "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-42",
+      "Artículo 42. Políticas de fomento de la igualdad y no d"
     ]
   ],
   "psicofisico": [
@@ -10203,6 +10311,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-41",
+      "Artículo 41. Fomento del desarrollo personal y pleno."
     ]
   ],
   "psicoactivas": [
@@ -10427,6 +10541,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-66",
+      "Artículo 66. Protección frente a adicciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "psicotropicos": [
@@ -10995,6 +11121,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-133",
       "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "psicopedagogia": [
@@ -11637,6 +11775,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-19",
+      "Artículo 19. Alcance objetivo y subjetivo del Registro."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "psicofarmacos": [
@@ -12017,6 +12173,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "psicopedagogico": [
@@ -12109,6 +12271,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
     ]
   ],
   "psicoterapia": [
@@ -12205,6 +12373,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "psics": [
@@ -13439,6 +13613,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención psicoterapéutica."
     ]
   ],
   "psyche": [
@@ -13517,6 +13697,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-31",
       "Artículo 31. Salud Mental."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención psicoterapéutica."
     ]
   ],
   "pseudonimizacion": [

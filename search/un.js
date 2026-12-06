@@ -3019,6 +3019,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-93",
       "Artículo 93. Gestión en el consumo del agua."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-47",
+      "Artículo 47. Red de espacios protegidos del patrimonio "
     ]
   ],
   "unicamente": [
@@ -16443,6 +16449,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-20",
       "Artículo 20. Actas."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
     ]
   ],
   "uniones": [
@@ -17419,6 +17431,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-12",
       "Artículo 12. Contenido y requisitos de los convenios."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-149",
+      "Artículo 149. Contenido de los convenios."
     ]
   ],
   "uniprovinciales": [
@@ -18653,6 +18671,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
     ]
   ],
   "unanimidad": [
@@ -19411,6 +19435,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-47",
       "Artículo 47. Constitución, transformación y extinción d"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-37",
+      "Artículo 37. Reuniones del Patronato."
     ]
   ],
   "unidas": [
@@ -21883,6 +21913,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "unificacion": [
@@ -22665,6 +22701,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación de las especialidades."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-10",
+      "Artículo 10. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones profesionales de los miembros de "
     ]
   ],
   "unitario": [
@@ -23911,6 +23971,66 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones administrativas y régimen de tu"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-63",
+      "Artículo 63. Reservas de la biosfera."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-64",
+      "Artículo 64. Geoparques."
     ]
   ],
   "univocamente": [
@@ -29707,6 +29827,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-19",
+      "Artículo 19. Uniformidad."
     ]
   ],
   "univoca": [
@@ -33293,6 +33425,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-9",
+      "Artículo 9. Fuero territorial de la Junta de Extremadur"
     ]
   ],
   "uniran": [
@@ -37225,6 +37363,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-21",
       "Artículo 21. Unidades administrativas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
     ]
   ],
   "unificadas": [
@@ -38599,6 +38743,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2021-11381",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
     ]
   ],
   "unirse": [
@@ -38809,6 +38959,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-42",
       "Artículo 42. Compatibilidad de las diferentes categoría"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-38",
+      "Artículo 38. Solapamiento de categorías."
     ]
   ],
   "unificados": [
@@ -38925,6 +39081,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-36",
       "Artículo 36. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-38",
+      "Artículo 38. Solapamiento de categorías."
     ]
   ],
   "unitarias": [
@@ -39377,6 +39539,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title7",
+      "art-61",
+      "Artículo 61. Información a la Asamblea Regional."
     ]
   ],
   "unifilar": [
@@ -41103,6 +41271,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-33",
       "Artículo 33. Faltas leves."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "unado": [

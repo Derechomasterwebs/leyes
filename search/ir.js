@@ -3533,6 +3533,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencia."
     ]
   ],
   "irretroactividad": [
@@ -5317,6 +5323,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-39",
       "Artículo 39. Concepto y modalidades de mecenazgo deport"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de las modalidades de mecenazgo."
     ]
   ],
   "irrevocabilidad": [
@@ -6931,6 +6943,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-113",
       "Artículo 113. Entregas voluntarias para la adopción."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de las modalidades de mecenazgo."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-6",
+      "Artículo 6. Justificación de las distintas formas de me"
     ]
   ],
   "irse": [
@@ -6987,6 +7017,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-96",
       "Artículo 96. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-36",
+      "Artículo 36. Plazo, forma de presentación y subsanación"
     ]
   ],
   "irrigacion": [
@@ -7013,6 +7049,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "irreparable": [
@@ -7333,6 +7375,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-64",
+      "Artículo 64. Recursos de alzada y de reposición."
     ]
   ],
   "irrelevante": [
@@ -8625,6 +8673,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
     ]
   ],
   "irrogarian": [
@@ -8955,6 +9021,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-172",
       "Artículo 172. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-101",
+      "Artículo 101. Graduación y especificación de infraccion"
     ]
   ],
   "irrenunciables": [
@@ -9405,6 +9477,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-183",
       "Artículo 183. Sanciones."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la demanda de transporte."
     ]
   ],
   "irresponsables": [
@@ -9855,6 +9933,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-11",
       "Artículo 11. Incentivos fiscales de las donaciones y de"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
     ]
   ],
   "irrogase": [
@@ -10069,6 +10189,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "irrecuperable": [
@@ -12061,6 +12187,26 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "irnr": [
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ]
 };

@@ -17877,6 +17877,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-56",
       "Artículo 56. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
     ]
   ],
   "obstaculizar": [
@@ -20843,6 +20855,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
     ]
   ],
   "obtendra": [
@@ -28907,6 +28925,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Fórmula de reparto del Fondo de Financiació"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-13",
+      "Artículo 13. Coeficientes horizontales de aportación."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title7",
+      "art-29",
+      "Artículo 29. Previsión y liquidación de los ajustes ent"
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-9",
+      "Artículo 9. Operaciones estadísticas."
     ]
   ],
   "obran": [
@@ -29113,6 +29149,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-42",
+      "Artículo 42. El procedimiento administrativo electrónic"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa acorde a la id"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "obstaculos": [
@@ -30251,6 +30305,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title14",
       "art-201",
       "Artículo 201. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title3",
+      "art-10",
+      "Artículo 10. Graduación de las sanciones."
     ]
   ],
   "obtenga": [
@@ -36849,6 +36909,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-91",
       "Artículo 91. Audiencia."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
     ]
   ],
   "objetividad": [
@@ -43145,6 +43211,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-25",
       "Artículo 25. Delegación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos formales de la delegación de co"
     ]
   ],
   "obsta": [
@@ -45883,6 +45955,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-64",
       "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos a cumplir para alcanzar la condi"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "observado": [
@@ -48013,6 +48115,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones de los farmacéutico"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-18",
+      "Artículo 18. Finalidades del Registro."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-19",
+      "Artículo 19. Alcance objetivo y subjetivo del Registro."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento de inscripción en el Registr"
     ]
   ],
   "obligarse": [
@@ -50691,6 +50811,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Acceso a los espacios y terrenos afectados "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-4",
+      "Artículo 4. Propuesta y elección."
     ]
   ],
   "obtenerla": [
@@ -51365,6 +51491,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-75",
       "Artículo 75. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorizaciones."
     ]
   ],
   "obtuviese": [
@@ -53569,6 +53701,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-27",
       "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title9",
+      "art-99",
+      "Artículo 99. Funciones."
     ]
   ],
   "obli": [
@@ -56195,6 +56333,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-101",
       "Artículo 101. Clasificación: carácter y régimen jurídic"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-77",
+      "Artículo 77. Los departamentos."
     ]
   ],
   "observadas": [
@@ -63623,6 +63767,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "obtuviere": [
@@ -64825,6 +64975,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "obrado": [
@@ -67651,6 +67807,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa acorde a la id"
     ]
   ],
   "objetivadas": [
@@ -69415,6 +69577,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "obligarle": [
@@ -70095,6 +70263,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -70305,6 +70479,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "obstetrica": [
@@ -71269,6 +71461,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-19-ter",
       "Artículo 19 ter. Registros de personas objetoras de con"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-19",
+      "Artículo 19. Alcance objetivo y subjetivo del Registro."
     ]
   ],
   "obstetricas": [
@@ -71309,6 +71507,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-55",
       "Artículo 55. Incorporación y activación de reservistas "
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Registro."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-18",
+      "Artículo 18. Finalidades del Registro."
     ]
   ],
   "objetora": [
@@ -71727,6 +71943,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-100",
       "Artículo 100. Otras operaciones relativas a la deuda."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "observandose": [
@@ -72065,6 +72287,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-165",
       "Artículo 165. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-35",
+      "Artículo 35. De la actuación inspectora."
     ]
   ],
   "obtenerlo": [
@@ -75903,6 +76131,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Tramitación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-42",
+      "Artículo 42. Exigencia y determinación de responsabilid"
     ]
   ],
   "obligandole": [
@@ -75977,6 +76217,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "obstruccionistas": [
@@ -76017,6 +76263,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "objetive": [
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ]
 };

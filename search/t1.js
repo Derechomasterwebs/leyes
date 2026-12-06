@@ -24,5 +24,69 @@ window.BOE_SEARCH_SHARDS["t1"] = {
       "art-61",
       "Artículo 61. T10: Tasa de servicios administrativos y p"
     ]
+  ],
+  "t180": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "t170": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "t110": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "t130": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "t120": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "t150": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "t140": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "t160": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
   ]
 };

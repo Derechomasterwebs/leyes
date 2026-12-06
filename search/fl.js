@@ -1933,6 +1933,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-12",
       "Artículo 12. Licencias de pesca recreativa."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title9",
+      "art-99",
+      "Artículo 99. Funciones."
     ]
   ],
   "flote": [
@@ -2121,6 +2127,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-103",
+      "Artículo 103. Sujetos responsables."
     ]
   ],
   "flujos": [
@@ -3265,6 +3277,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-28",
+      "Artículo 28. Justificación de la aplicación de las subv"
     ]
   ],
   "flexibilidad": [
@@ -6321,6 +6345,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías y prerrogativas."
     ]
   ],
   "fluvial": [
@@ -7151,6 +7181,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-135",
       "Artículo 135. Efectos de la inclusión de una especie o "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones de caza, pesca y montes."
     ]
   ],
   "flujo": [
@@ -8673,6 +8709,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "fletamento": [
@@ -9553,6 +9601,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-75",
       "Artículo 75. Personas responsables."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-103",
+      "Artículo 103. Sujetos responsables."
     ]
   ],
   "flete": [
@@ -10561,6 +10615,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas específicas."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-10",
+      "Artículo 10. Flexibilización del calendario de cierre d"
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title5",
+      "art-19",
+      "Artículo 19. Flexibilización del calendario de cierre d"
     ]
   ],
   "flexibles": [
@@ -12759,6 +12837,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción de jóvenes agricultores y agricu"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de la aplicación de subvenci"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
     ]
   ],
   "flash": [
@@ -13361,6 +13451,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-35",
       "Artículo 35. Difusión del flamenco mediante las tecnolo"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
     ]
   ],
   "flegt": [
@@ -15955,6 +16051,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-140",
       "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
     ]
   ],
   "fletadoras": [
@@ -16045,6 +16147,20 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "flanquean": [
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ]
 };

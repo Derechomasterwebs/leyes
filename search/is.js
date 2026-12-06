@@ -5642,5 +5642,13 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "art-28",
       "Artículo 28. Asentamientos de carácter rural a efectos "
     ]
+  ],
+  "isocronia": [
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización territorial."
+    ]
   ]
 };

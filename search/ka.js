@@ -109,6 +109,18 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-14",
+      "Artículo 14. Inventario del Patrimonio Natural del País"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "kayacs": [
@@ -221,6 +233,20 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
+    ]
+  ],
+  "karstica": [
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ]
 };

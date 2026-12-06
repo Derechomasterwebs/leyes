@@ -6203,6 +6203,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de promoción de acceso a la tierra"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
     ]
   ],
   "lugano": [
@@ -6945,6 +6951,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de la denominación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "lubricantes": [
@@ -7115,6 +7133,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
     ]
   ],
   "lubrificantes": [
@@ -8779,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-31",
       "Artículo 31. Servicios de asesoramiento y apoyo."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-21",
+      "Artículo 21. Destino del patrimonio sobrante."
     ]
   ],
   "luminica": [
@@ -9021,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-22",
       "Artículo 22. Directrices de eficiencia energética."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
     ]
   ],
   "lucrativamente": [
@@ -9583,6 +9619,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "lucernarios": [
@@ -9775,6 +9817,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "lubricacion": [
@@ -10149,6 +10197,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho a un entorno seguro."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-58",
+      "Artículo 58. Derecho al juego, descanso, esparcimiento "
     ]
   ],
   "lujo": [
@@ -10223,6 +10289,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "luchando": [
@@ -11241,6 +11319,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "lumbreras": [
@@ -11443,6 +11527,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas a desarrollar por las asociaciones"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-6",
+      "Artículo 6. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
     ]
   ],
   "luminosa": [
@@ -12447,6 +12543,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-25",
+      "Artículo 25. Objeto."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-34",
+      "Artículo 34. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "luminicas": [
@@ -12759,6 +12885,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "lugara": [
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-3",
+      "Artículo 3. Gestión de los ingresos públicos de la Admi"
     ]
   ]
 };

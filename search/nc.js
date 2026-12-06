@@ -539,6 +539,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación de las diputaciones provincia"
     ]
   ],
   "nca": [

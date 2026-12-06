@@ -16707,6 +16707,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-49-ter",
       "Artículo 49 ter. Tratamiento de datos personales en la "
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
     ]
   ],
   "ciclos": [
@@ -28769,6 +28775,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-79",
       "Artículo 79. Principios generales."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-2",
+      "Artículo 2. Evaluación ambiental estratégica de instrum"
     ]
   ],
   "cine": [
@@ -29521,6 +29533,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
     ]
   ],
   "cigarritos": [
@@ -30841,6 +30865,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-32",
       "Artículo 32. Responsabilidad y designación de las perso"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
     ]
   ],
   "circunscripcion": [
@@ -34027,6 +34057,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cibir": [
@@ -34421,6 +34457,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-33",
+      "Artículo 33. Funciones del Secretario o de la Secretari"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-40",
+      "Artículo 40. Investigación de conductas individuales."
     ]
   ],
   "circular": [
@@ -35637,6 +35685,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "circulares": [
@@ -40663,6 +40729,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-95",
       "Artículo 95. Censo de Instalaciones Deportivas."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
     ]
   ],
   "cigarrillos": [
@@ -46627,6 +46699,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Deporte extraescolar y valores cívicos."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circuito": [
@@ -48991,6 +49075,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
     ]
   ],
   "cinematografia": [
@@ -49677,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunscriban": [
@@ -50485,6 +50581,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-41",
       "Artículo 41. Voluntariado."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-42",
+      "Artículo 42. Procedimiento para la revisión de la carga"
     ]
   ],
   "circulen": [
@@ -53817,6 +53919,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglamentación."
     ]
   ],
   "cite": [
@@ -56691,6 +56799,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de precaución."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-61",
+      "Artículo 61. Descatalogación de espacios de la Red Natu"
     ]
   ],
   "cin": [
@@ -57265,6 +57385,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-57",
       "Artículo 57. Prevención e intervención en situaciones d"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cinta": [
@@ -59387,6 +59519,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Fraccionamiento, suspensión, reducción o s"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "ciclistas": [
@@ -69165,6 +69309,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "circunscribiendo": [
@@ -70035,6 +70185,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ]
+  ],
+  "circunvalan": [
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
+    ]
+  ],
+  "citrulinemias": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

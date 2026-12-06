@@ -1185,6 +1185,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-34",
+      "Artículo 34. Medios de comunicación social."
     ]
   ],
   "lgtbifobica": [

@@ -308,5 +308,33 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "art-6",
       "Artículo 6. Financiación de las actuaciones."
     ]
+  ],
+  "231i": [
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación."
+    ]
+  ],
+  "234g0800": [
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación."
+    ]
   ]
 };

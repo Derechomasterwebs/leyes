@@ -5743,6 +5743,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-78",
       "Artículo 78. Acceso a servicios bancarios en el medio r"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-16",
+      "Artículo 16. Justificación mediante declaración respons"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-17",
+      "Artículo 17. Justificación mediante cuenta justificativ"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-18",
+      "Artículo 18. Justificación mediante cuenta justificativ"
     ]
   ],
   "baja": [
@@ -8265,6 +8283,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Exigencias básicas de habitabilidad."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "balizadas": [
@@ -22979,6 +23003,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
     ]
   ],
   "bancaria": [
@@ -24405,6 +24441,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "barras": [
@@ -29105,6 +29165,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-17",
+      "Artículo 17. Fusión de Fundaciones."
     ]
   ],
   "bancarias": [
@@ -31727,6 +31793,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-19",
       "Artículo 19. Espacios estables de participación ciudada"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-48",
+      "Artículo 48. Planificación y programación de la actuaci"
     ]
   ],
   "bastantes": [
@@ -32023,6 +32095,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-59",
       "Artículo 59. Representante de la Entidad solicitante."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-27",
+      "Artículo 27. Agrupaciones para la presentación de solic"
     ]
   ],
   "baso": [
@@ -33439,6 +33517,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-61",
+      "Artículo 61. Revisión de oficio."
     ]
   ],
   "bandas": [
@@ -37075,6 +37159,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-33",
       "Artículo 33. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos de titulación de acceso a los c"
     ]
   ],
   "bachillerato": [
@@ -41119,6 +41209,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Incorporación de remanentes de crédito."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-47",
+      "Artículo 47. Derecho de la persona menor a ser oída y e"
     ]
   ],
   "baste": [
@@ -41941,6 +42037,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-57",
       "Artículo 57. Centros escolares."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
     ]
   ],
   "baile": [
@@ -42153,6 +42255,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "bajos": [
@@ -43515,6 +43623,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de precaución."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-47",
+      "Artículo 47. Derecho de la persona menor a ser oída y e"
     ]
   ],
   "baterias": [
@@ -44943,6 +45063,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-18",
       "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "basilea": [
@@ -45485,6 +45611,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio de la libertad de elección."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento iniciado mediante convocator"
     ]
   ],
   "barrera": [
@@ -45799,6 +45931,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-41",
       "Artículo 41. Cultura y estrategia para una educación in"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-47",
+      "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho a un entorno seguro."
     ]
   ],
   "basar": [
@@ -46391,6 +46541,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimientos de hostelería."
     ]
   ],
   "ballenera": [
@@ -47017,6 +47173,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-84",
       "Artículo 84. Sanciones y grados."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-118",
+      "Artículo 118. Medidas provisionales."
     ]
   ],
   "baremada": [
@@ -47213,6 +47375,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bahia": [
@@ -48463,6 +48631,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos de las entidades beneficiarias."
     ]
   ],
   "ballesteros": [
@@ -49855,6 +50029,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "batiduras": [
@@ -51129,6 +51309,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "banistas": [
@@ -53271,6 +53457,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-38",
       "Artículo 38. Conservación de los márgenes y paredes de "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "barbara": [
@@ -53487,6 +53679,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "barroco": [
@@ -54068,6 +54266,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2021-14237",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2021-9353",
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
@@ -56103,6 +56307,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "baccarra": [
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
     ]
   ]
 };

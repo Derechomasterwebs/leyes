@@ -3019,6 +3019,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-28",
       "Artículo 28. Patrimonio inmueble."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-1",
+      "Artículo 1. De la potestad de la Junta de Extremadura a"
     ]
   ],
   "gozar": [
@@ -11137,6 +11143,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-18",
       "Artículo 18. Circunscripciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "gondola": [
@@ -13563,6 +13575,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "gorda": [
@@ -13937,6 +13961,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "goldenberg": [
@@ -14089,6 +14125,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-99",
       "Artículo 99. Obligaciones de las beneficiarias."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-36",
+      "Artículo 36. Plazo, forma de presentación y subsanación"
     ]
   ],
   "goming": [
@@ -14329,6 +14371,44 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "gobiernoabierto": [
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-23",
+      "Artículo 23. Información y publicidad."
+    ]
+  ],
+  "gobcan": [
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ]
+  ],
+  "gow": [
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
+    ]
+  ],
+  "gov": [
+    [
+      "BOE-A-2021-14040",
+      "title1",
+      "art-2",
+      "Artículo 2. Loteries de Catalunya, SAU. Régimen jurídic"
     ]
   ]
 };

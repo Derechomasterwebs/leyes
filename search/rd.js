@@ -924,5 +924,13 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
+  ],
+  "rdi": [
+    [
+      "BOE-A-2021-18035",
+      "title6",
+      "art-20",
+      "Artículo 20. Participación de las entidades locales en "
+    ]
   ]
 };

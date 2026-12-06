@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title5",
       "art-33",
       "Artículo 33. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento, pago y compatibilidad."
     ]
   ]
 };

@@ -1083,6 +1083,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-15",
       "Artículo 15. Realización de cribados."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-21",
+      "Artículo 21. Ayudas de estado."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-24",
+      "Artículo 24. Supletoriedad."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "brazos": [
@@ -5633,6 +5651,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
     ]
   ],
   "bruta": [
@@ -7111,6 +7135,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-12",
       "Artículo 12. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "brindara": [
@@ -8821,6 +8857,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "brucella": [
@@ -10157,6 +10199,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "bruc": [

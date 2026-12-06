@@ -29701,6 +29701,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-57",
       "Artículo 57. Funciones específicas de los sistemas de g"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
     ]
   ],
   "cubierto": [
@@ -37481,6 +37487,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
     ]
   ],
   "cuarta": [
@@ -52577,6 +52589,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-36",
       "Artículo 36. Planes técnicos de ordenación cinegética."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de gestión."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-109",
+      "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "culminara": [
@@ -56263,6 +56299,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-19",
       "Artículo 19. Informes y dictámenes preceptivos de carác"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-36",
+      "Artículo 36. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes."
     ]
   ],
   "cuantificables": [
@@ -58129,6 +58177,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. Base de datos de personas individuales y f"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-88",
+      "Artículo 88. Declaración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-23",
+      "Artículo 23. Ejercicio de la pesca marítima profesional"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-30",
+      "Artículo 30. Ejercicio del marisqueo."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-42",
+      "Artículo 42. Ejercicio de la explotación de algas y arg"
     ]
   ],
   "cumpliran": [
@@ -63873,6 +63945,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de seguros."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de ayudas de Estado aplicable a las"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencia para la práctica de la pesca marí"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-31",
+      "Artículo 31. Licencia de marisqueo desde embarcación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-43",
+      "Artículo 43. Licencia para la extracción de algas y arg"
     ]
   ],
   "cualificados": [
@@ -66363,6 +66465,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. El Registro de Solicitantes de Vivienda Pr"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-26",
+      "Artículo 26. Miembros de los órganos colegiados."
     ]
   ],
   "culpa": [
@@ -74827,6 +74935,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title7",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "cubiertos": [
@@ -82601,6 +82715,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-55",
       "Artículo 55. Consejo de Trabajo, Económico y Social de "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-90",
+      "Artículo 90. Dotaciones presupuestarias."
     ]
   ],
   "curador": [
@@ -83961,6 +84081,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-53",
       "Artículo 53. Sección de Interdicciones de Acceso al Jue"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores trans e intersexuales."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
     ]
   ],
   "cuantificaran": [
@@ -84119,6 +84263,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-31",
       "Artículo 31. Retribuciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
     ]
   ],
   "cubran": [
@@ -86015,6 +86165,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad de la seguridad e higiene d"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title5",
+      "art-19",
+      "Artículo 19. Del personal de las entidades del Tercer S"
     ]
   ],
   "cumplirlos": [
@@ -87179,6 +87335,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
     ]
   ],
   "curva": [
@@ -88053,6 +88215,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-99",
       "Artículo 99. Incumplimiento del fin."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-11",
+      "Artículo 11. De la colaboración en la defensa judicial "
     ]
   ],
   "cuantitativas": [
@@ -88439,6 +88607,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de ingresos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-43",
+      "Artículo 43. Fondos de compensación interterritorial."
     ]
   ],
   "cualitativas": [
@@ -94849,6 +95023,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "cuantificar": [
@@ -95809,6 +95995,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. Creación del Banco de Tierras."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-113",
+      "Artículo 113. Criterios de graduación de las sanciones."
     ]
   ],
   "cuarter": [
@@ -97329,6 +97521,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. Aspectos comunes a la escolarización en un"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-37",
+      "Artículo 37. Reuniones del Patronato."
     ]
   ],
   "cumplian": [
@@ -99275,6 +99473,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "cumplidamente": [
@@ -100589,6 +100793,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-24",
       "Artículo 24. Modificación y bajas de personas candidata"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-44",
+      "Artículo 44. Licencia para la recogida de algas y argaz"
     ]
   ],
   "cubre": [
@@ -104509,6 +104719,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-109",
+      "Artículo 109. Centros de protección de menores."
     ]
   ],
   "cuidando": [
@@ -105865,6 +106081,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-19",
+      "Artículo 19. Componente variable de la tarifa en los us"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "cubico": [
@@ -106287,6 +106539,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-62",
       "Artículo 62. Economía circular para alcanzar los objeti"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifa."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-20",
+      "Artículo 20. Tarifa en los usos domésticos."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-29",
+      "Artículo 29. Fijación singular de la base imponible y d"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-39",
+      "Artículo 39. Fijación de la base imponible y tarifa del"
     ]
   ],
   "cup": [
@@ -107785,6 +108079,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-115",
       "Artículo 115. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones del personal al servicio del"
     ]
   ],
   "cuatrienal": [
@@ -110407,6 +110707,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes."
     ]
   ],
   "curativos": [
@@ -114303,6 +114609,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18-bis",
       "Artículo 18 bis. Exclusión y limitación del reintegro p"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de obligaciones de servicio pú"
     ]
   ],
   "cuevas": [
@@ -114455,6 +114767,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-23",
       "Artículo 23. Acreditación identificativa."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "cuantificara": [
@@ -116465,6 +116783,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
     ]
   ],
   "cuantificandolo": [
@@ -117655,6 +117979,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "cuarentena": [
@@ -118053,6 +118389,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title2",
+      "art-3",
+      "Artículo 3. Deber de responsabilidad."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "cultivando": [
@@ -122171,6 +122525,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "cuida": [
@@ -123325,6 +123685,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de limitación a la densidad ganader"
     ]
   ],
   "cuadruple": [
@@ -123767,6 +124133,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-61",
       "Artículo 61. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-37",
+      "Artículo 37. Documentación que se debe acompañar a la s"
     ]
   ],
   "cuestionarlo": [
@@ -124739,6 +125111,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-163",
       "Artículo 163. Actuaciones de apoyo postmedida y de segu"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
     ]
   ],
   "cuidada": [
@@ -126833,6 +127211,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-35",
       "Artículo 35. Definición y funciones."
+    ]
+  ],
+  "cualificadamente": [
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
     ]
   ]
 };

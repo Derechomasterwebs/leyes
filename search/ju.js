@@ -23723,6 +23723,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-17",
       "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "jugadores": [
@@ -24355,6 +24367,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
     ]
   ],
   "jugada": [
@@ -24417,6 +24453,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
     ]
   ],
   "jugadas": [
@@ -24563,6 +24605,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-44",
       "Artículo 44. Requisitos generales de las empresas y tit"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones generales."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
     ]
   ],
   "justo": [
@@ -27775,6 +27835,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-12",
       "Artículo 12. Creación del Registro de perros de asisten"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "justifique": [
@@ -32129,6 +32213,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de las ayudas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-18",
+      "Artículo 18. Reintegro."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-21",
+      "Artículo 21. Reintegro de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-36",
+      "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
     ]
   ],
   "juntas": [
@@ -38561,6 +38675,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-47",
       "Artículo 47. Constitución, transformación y extinción d"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-22",
+      "Artículo 22. Imposición de las obligaciones de servicio"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-29",
+      "Artículo 29. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title5",
+      "art-74",
+      "Artículo 74. Otras entidades representativas del sector"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-71",
+      "Artículo 71. Convenios."
     ]
   ],
   "jueces": [
@@ -43799,6 +43943,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-22",
       "Artículo 22. Escrito de presentación de candidaturas y "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y toma de posesión."
     ]
   ],
   "juventud": [
@@ -55609,6 +55765,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-65",
+      "Artículo 65. Colaboración con las instituciones estatut"
     ]
   ],
   "justifico": [
@@ -58407,6 +58569,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Secretaría General."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-3",
+      "Artículo 3. De la Dirección de la Abogacía General de l"
     ]
   ],
   "juro": [
@@ -61673,6 +61841,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Juego del bingo."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-32",
+      "Artículo 32. Concursos y juegos de conocimiento, estrat"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
     ]
   ],
   "juguetes": [
@@ -62235,6 +62427,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
     ]
   ],
   "jucar": [
@@ -63473,6 +63695,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-51",
       "Artículo 51. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
     ]
   ],
   "jugar": [
@@ -63631,6 +63859,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-51",
       "Artículo 51. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de las personas us"
     ]
   ],
   "jugados": [
@@ -63919,6 +64153,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-51",
       "Artículo 51. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-26",
+      "Artículo 26. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
     ]
   ],
   "judo": [
@@ -64853,6 +65105,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Juegos por canales electrónicos y telemáti"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "junior": [
@@ -65199,6 +65463,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
     ]
   ],
   "justiciable": [
@@ -65815,6 +66091,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-41",
       "Artículo 41. Presencia en internet del sector público a"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-9",
+      "Artículo 9. Identificación, representación y firma de l"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-10",
+      "Artículo 10. Comunicaciones entre la Administración y l"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de las ayudas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-23",
+      "Artículo 23. Información y publicidad."
     ]
   ],
   "junoniae": [

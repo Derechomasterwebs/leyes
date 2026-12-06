@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "zierbena": [
@@ -151,6 +157,14 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "zia": [
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-48",
+      "Artículo 48. Zonas de Interés para la Acuicultura."
     ]
   ]
 };

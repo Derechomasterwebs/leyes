@@ -6879,6 +6879,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización territorial."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-7",
+      "Artículo 7. De la representación y defensa del personal"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-40",
+      "Artículo 40. Investigación de conductas individuales."
     ]
   ],
   "jefa": [
@@ -8065,6 +8095,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-21",
       "Artículo 21. Unidades administrativas."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-11",
+      "Artículo 11. Ámbito de la delegación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-20",
+      "Artículo 20. Designación de suplentes."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-74",
+      "Artículo 74. Los elementos organizativos básicos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-81",
+      "Artículo 81. Los jefes y las jefas de servicio."
     ]
   ],
   "jerez": [
@@ -8405,6 +8465,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-28",
       "Artículo 28. Fin de la vía administrativa."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-12",
+      "Artículo 12. Independencia funcional."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-67",
+      "Artículo 67. Criterios generales."
     ]
   ],
   "jeringuillas": [
@@ -8613,6 +8685,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-81",
+      "Artículo 81. Los jefes y las jefas de servicio."
     ]
   ],
   "jerarquizacion": [

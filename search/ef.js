@@ -23215,6 +23215,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-121",
       "Artículo 121. Vigencia y revisión de los planes de recu"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title5",
+      "art-20",
+      "Artículo 20. Función interventora aplicable a los exped"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-24",
+      "Artículo 24. Especialidades en materia de bases regulad"
     ]
   ],
   "efectuarla": [
@@ -24605,6 +24617,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-51",
       "Artículo 51. Perros de caza."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de la tramitación de los con"
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y reconocimiento."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "eficientes": [
@@ -26097,6 +26127,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-10",
       "Artículo 10. Correcciones y medidas educativas."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-13",
+      "Artículo 13. Adecuaciones en los créditos financiados c"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title3",
+      "art-9",
+      "Artículo 9. Nuevos traspasos de funciones y servicios d"
     ]
   ],
   "efectuarlas": [
@@ -27227,6 +27269,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas relacionadas con la reutilización "
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-29",
+      "Artículo 29. Fijación singular de la base imponible y d"
     ]
   ],
   "efluentes": [
@@ -28507,6 +28555,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-15",
       "Artículo 15. Sistema de autoevaluación."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de organización y funci"
     ]
   ],
   "efec": [

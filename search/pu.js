@@ -21335,6 +21335,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-64",
       "Artículo 64. De las repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
     ]
   ],
   "puro": [
@@ -21739,6 +21745,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "publicitarias": [
@@ -26223,6 +26235,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-39",
       "Artículo 39. Línea telefónica de información y emergenc"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-24",
+      "Artículo 24. Especialidades en materia de bases regulad"
     ]
   ],
   "publicado": [
@@ -29651,6 +29669,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-45",
       "Artículo 45. Acuerdos y sensibilización sobre la inform"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
     ]
   ],
   "pura": [
@@ -37605,6 +37629,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-55",
       "Artículo 55. Gestión de la demanda."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-26",
+      "Artículo 26. Medición directa de la carga contaminante."
     ]
   ],
   "pubica": [
@@ -40811,6 +40841,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-46",
       "Artículo 46. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas provisionales durante la instrucci"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-118",
+      "Artículo 118. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -43269,6 +43317,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "puros": [
@@ -49459,6 +49513,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Actuaciones del Sistema Sanitario Público "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "puntales": [
@@ -51089,6 +51149,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-39",
       "Artículo 39. Concepto y modalidades de mecenazgo deport"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de las modalidades de mecenazgo."
     ]
   ],
   "puntualmente": [
@@ -54003,6 +54069,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-27",
       "Artículo 27. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
     ]
   ],
   "purines": [
@@ -55021,6 +55093,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "publicitarse": [
@@ -56836,6 +56914,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
   "puntue": [
     [
       "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2021-9353",
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."

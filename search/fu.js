@@ -24265,6 +24265,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-19",
       "Artículo 19. Espacios estables de participación ciudada"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-19",
+      "Artículo 19. Investigación y gestión del conocimiento."
     ]
   ],
   "fundamento": [
@@ -26603,6 +26609,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-34",
+      "Artículo 34. Recusación."
     ]
   ],
   "funcionalmente": [
@@ -29853,6 +29865,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-43",
       "Artículo 43. Procedimiento general para la constitución"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-96",
+      "Artículo 96. Contenido y efectos del plan inicial de ac"
     ]
   ],
   "futura": [
@@ -30835,6 +30853,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-35",
       "Artículo 35. Determinación del umbral de aplicación de "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-100",
+      "Artículo 100. Fusión de organismos públicos."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fusionarse": [
@@ -31017,6 +31047,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-75",
       "Artículo 75. Fusión de cooperativas en liquidación. La "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-100",
+      "Artículo 100. Fusión de organismos públicos."
     ]
   ],
   "futuros": [
@@ -33021,6 +33057,120 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-41",
       "Artículo 41. Fundaciones del sector público de la Comun"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-12",
+      "Artículo 12. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-13",
+      "Artículo 13. Estatutos."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Documento Fundacional o d"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-17",
+      "Artículo 17. Fusión de Fundaciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-18",
+      "Artículo 18. Escisión de Fundaciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-21",
+      "Artículo 21. Destino del patrimonio sobrante."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-22",
+      "Artículo 22. Patronato."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-31",
+      "Artículo 31. Provisión de vacantes y sustitución patron"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-44",
+      "Artículo 44. Selección de personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-47",
+      "Artículo 47. Destino de rentas e ingresos."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-58",
+      "Artículo 58. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-60",
+      "Artículo 60. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones del Protectorado."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorizaciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-134",
+      "Artículo 134. Definición y actividades propias."
     ]
   ],
   "funcionalidades": [
@@ -33599,6 +33749,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-21",
+      "Artículo 21. Modelos de pliegos de contratación."
     ]
   ],
   "funcionar": [
@@ -34471,6 +34627,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-69",
       "Artículo 69. Derechos en materia de administración elec"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-56",
+      "Artículo 56. Patronatos de parques naturales."
     ]
   ],
   "fumando": [
@@ -35335,6 +35497,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "funiculares": [
@@ -35657,6 +35825,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-159",
       "Artículo 159. Actuaciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-6",
+      "Artículo 6. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-11",
+      "Artículo 11. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-26",
+      "Artículo 26. Responsabilidad de las patronas y los patr"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-58",
+      "Artículo 58. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-9",
+      "Artículo 9. Fuero territorial de la Junta de Extremadur"
     ]
   ],
   "funcionara": [
@@ -37985,6 +38195,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-97",
       "Artículo 97. Decretos de traspasos."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-19",
+      "Artículo 19. Extinción de Fundaciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-149",
+      "Artículo 149. Contenido de los convenios."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigencia de las medidas en materia de trans"
     ]
   ],
   "funciona": [
@@ -39557,6 +39785,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-10",
+      "Artículo 10. Capacidad para fundar."
     ]
   ],
   "funcionaria": [
@@ -43837,6 +44071,114 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-41",
       "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas destinatarias y personas beneficia"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-13",
+      "Artículo 13. Estatutos."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-17",
+      "Artículo 17. Fusión de Fundaciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-22",
+      "Artículo 22. Patronato."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-36",
+      "Artículo 36. Facultades del Patronato."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-43",
+      "Artículo 43. Aplicación de los recursos de la fundación"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-44",
+      "Artículo 44. Selección de personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-45",
+      "Artículo 45. Patrimonio."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-47",
+      "Artículo 47. Destino de rentas e ingresos."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-48",
+      "Artículo 48. Actividades económicas."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-49",
+      "Artículo 49. Contabilidad, auditoría y presupuestos."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-60",
+      "Artículo 60. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones del Protectorado."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-62",
+      "Artículo 62. Intervención temporal."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorizaciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-64",
+      "Artículo 64. Comunicaciones."
     ]
   ],
   "fusionadas": [
@@ -44013,6 +44355,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-105",
       "Artículo 105. Procedimiento de fusión."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
     ]
   ],
   "fundados": [
@@ -46143,6 +46491,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del marco tributario en materia "
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-95",
+      "Artículo 95. Procedimiento para la declaración de situa"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-46",
+      "Artículo 46. Principios de colaboración, auxilio y mutu"
     ]
   ],
   "funerales": [
@@ -46735,6 +47107,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "fundicion": [
@@ -48247,6 +48625,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-41",
+      "Artículo 41. Revisión de los datos iniciales."
     ]
   ],
   "fundamenten": [
@@ -51645,6 +52029,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Motivo del recurso de casación y resolucion"
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-7",
+      "Artículo 7. Transmisión o cesión de la titularidad."
     ]
   ],
   "funcionado": [
@@ -51997,6 +52387,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Administración independiente."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-69",
+      "Artículo 69. Parentalidad positiva."
     ]
   ],
   "fusionado": [
@@ -52235,6 +52631,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-69",
       "Artículo 69. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-56",
+      "Artículo 56. Colaboración con las oficinas notariales."
     ]
   ],
   "funcionen": [
@@ -53555,6 +53957,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-15",
       "Artículo 15. Pagos a las personas proveedoras."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuantía de las ayudas y pago de las ayudas"
     ]
   ],
   "fusiones": [
@@ -54679,6 +55087,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-55",
       "Artículo 55. Criterios especiales sobre la prueba de he"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-17",
+      "Artículo 17. Inversión de la carga de la prueba."
     ]
   ],
   "funebres": [
@@ -57303,6 +57717,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-63",
       "Artículo 63. Requisitos para el establecimiento de gran"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas especiales para los supuestos de co"
     ]
   ],
   "fungible": [
@@ -57599,6 +58019,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-31",
+      "Artículo 31. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuantía de las ayudas y pago de las ayudas"
     ]
   ],
   "fumadoras": [
@@ -58133,6 +58565,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-18",
       "Artículo 18. Circunscripciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "fundador": [
@@ -58417,6 +58855,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-35",
       "Artículo 35. Destino del patrimonio sobrante de la liqu"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
     ]
   ],
   "fusione": [
@@ -58943,6 +59387,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas especiales para los supuestos de co"
     ]
   ],
   "fuerte": [
@@ -59325,6 +59775,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-41",
       "Artículo 41. Funciones relativas al cumplimiento de fin"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-28",
+      "Artículo 28. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-36",
+      "Artículo 36. Facultades del Patronato."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-67",
+      "Artículo 67. Definición y personalidad jurídica."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-68",
+      "Artículo 68. Régimen jurídico."
     ]
   ],
   "futbolisticas": [
@@ -59545,6 +60025,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-74",
       "Artículo 74. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-17",
+      "Artículo 17. Fusión de Fundaciones."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
     ]
   ],
   "funcione": [
@@ -59965,6 +60457,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "fusil": [
@@ -59979,6 +60477,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "fuenterrabia": [
@@ -62653,6 +63157,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "fueloil": [
@@ -63097,6 +63607,46 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-94",
       "Artículo 94. Ordenación y promoción del deporte de alto"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-6",
+      "Artículo 6. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-13",
+      "Artículo 13. Estatutos."
+    ]
+  ],
+  "funes": [
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
+    ]
+  ],
+  "fuie": [
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad Interconti"
     ]
   ]
 };

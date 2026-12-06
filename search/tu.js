@@ -8031,6 +8031,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-129",
       "Artículo 129. Selección de persona o familia acogedora."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-96",
+      "Artículo 96. Guarda."
     ]
   ],
   "tutor": [
@@ -16667,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-78",
       "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la identidad."
     ]
   ],
   "tudela": [
@@ -17265,6 +17277,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-49",
+      "Artículo 49. Protección de las personas trans e interse"
     ]
   ],
   "turistico": [
@@ -21261,6 +21291,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-159",
       "Artículo 159. Actuaciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-115",
+      "Artículo 115. Declaración de idoneidad para la adopción"
     ]
   ],
   "tutelando": [
@@ -22707,6 +22743,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "tutorias": [
@@ -23003,6 +23045,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "turbinado": [
@@ -24739,6 +24787,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-26",
       "Artículo 26. Actuaciones de los centros educativos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "tutoras": [
@@ -25401,6 +25455,102 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-157",
       "Artículo 157. Delegación de guarda para estancias, sali"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-9",
+      "Artículo 9. Promoción, prevención, protección y apoyo a"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho a la identidad de género."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a los servicios sociales y a la at"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes relativos al ámbito familiar, educ"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-61",
+      "Artículo 61. Alcance general."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-84",
+      "Artículo 84. De las personas interesadas en procedimien"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-87",
+      "Artículo 87. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-88",
+      "Artículo 88. Declaración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-96",
+      "Artículo 96. Guarda."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-151",
+      "Artículo 151. Relación con la jurisdicción civil y pena"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsables."
     ]
   ],
   "turbinacion": [
@@ -27143,6 +27293,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-150",
       "Artículo 150. Selección de familias adoptantes y prepar"
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title1",
+      "art-2",
+      "Artículo 2. Actualización de precios."
     ]
   ],
   "turnada": [
@@ -27241,6 +27397,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-26",
       "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-65",
+      "Artículo 65. Humedales de importancia internacional."
     ]
   ],
   "turbar": [
@@ -27831,6 +27993,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-112",
       "Artículo 112. De la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-133",
+      "Artículo 133. Sistema de información de protección a la"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-135",
+      "Artículo 135. Registro de Tutelas y Guardas de Andalucí"
     ]
   ],
   "tubulares": [
@@ -28427,6 +28601,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "tutoriza": [
@@ -28609,6 +28795,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-46",
       "Artículo 46. Primera venta."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-29",
+      "Artículo 29. Definición."
     ]
   ],
   "tubuladura": [

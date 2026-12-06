@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-130",
+      "Artículo 130. Atención educativa."
     ]
   ],
   "doce": [
@@ -6317,6 +6323,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "documentos": [
@@ -8591,6 +8603,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title2",
+      "art-9",
+      "Artículo 9. Importe de los créditos fiscales."
     ]
   ],
   "donaciones": [
@@ -15567,6 +15585,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Recursos humanos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-20",
+      "Artículo 20. Habilitación y vinculación de los créditos"
     ]
   ],
   "doctorado": [
@@ -21177,6 +21213,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "documental": [
@@ -24903,6 +24945,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-30",
       "Artículo 30. Sistema de Información de Atención Tempran"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
     ]
   ],
   "dotados": [
@@ -28513,6 +28561,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
     ]
   ],
   "domestico": [
@@ -30077,6 +30131,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Fundamentos."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Abogacía General de la Junta de Extre"
     ]
   ],
   "documentales": [
@@ -31817,6 +31877,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-40",
       "Artículo 40. Instrumentos de acceso."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-42",
+      "Artículo 42. Órganos consultivos."
     ]
   ],
   "documentar": [
@@ -33327,6 +33393,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía y pago."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuantía y pago."
     ]
   ],
   "domiciliados": [
@@ -36265,6 +36343,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-25",
       "Artículo 25. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-11",
+      "Artículo 11. El Sistema de Indicadores Público de Navar"
     ]
   ],
   "doloso": [
@@ -41687,6 +41771,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "dotandola": [
@@ -42697,6 +42799,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. De la financiación."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades de mecenazgo."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de las modalidades de mecenazgo."
     ]
   ],
   "documenten": [
@@ -45753,6 +45873,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-126",
       "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-132",
+      "Artículo 132. Preparación para la vida independiente."
     ]
   ],
   "domicilios": [
@@ -52137,6 +52269,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-46",
       "Artículo 46. Adquisición de obras de arte."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-6",
+      "Artículo 6. Justificación de las distintas formas de me"
     ]
   ],
   "doblemente": [
@@ -53895,6 +54033,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-124",
+      "Artículo 124. Obligaciones posadoptivas de las personas"
     ]
   ],
   "domina": [
@@ -55667,6 +55811,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-52",
       "Artículo 52. Adecuación de las estructuras del empleo y"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos domésticos."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes relativos al ámbito familiar, educ"
     ]
   ],
   "donantes": [
@@ -56425,6 +56581,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Modalidades de la cooperación al desarroll"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title2",
+      "art-9",
+      "Artículo 9. Importe de los créditos fiscales."
     ]
   ],
   "dote": [
@@ -57135,6 +57297,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-33",
       "Artículo 33. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title3",
+      "art-34",
+      "Artículo 34. Organización."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación de los recursos humanos en los "
     ]
   ],
   "dor": [
@@ -57271,6 +57445,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-78",
       "Artículo 78. Causas de pérdida del derecho al cobro y d"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos a cumplir para alcanzar la condi"
     ]
   ],
   "dotacionales": [
@@ -58101,6 +58281,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-72",
       "Artículo 72. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-2",
+      "Artículo 2. Evaluación ambiental estratégica de instrum"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-27",
+      "Artículo 27. Colaboración y coordinación con las Entida"
     ]
   ],
   "doctoradas": [
@@ -60321,6 +60519,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Régimen aplicable y percepciones de los"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal estatutario del"
     ]
   ],
   "donadas": [
@@ -66993,6 +67197,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-35",
       "Artículo 35. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de tramitación."
     ]
   ],
   "documentalistas": [

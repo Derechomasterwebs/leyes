@@ -5581,6 +5581,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eruptivos": [
@@ -7353,6 +7359,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-29",
       "Artículo 29. Lugares, espacios e itinerarios de memoria"
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "erizos": [
@@ -7715,6 +7727,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-66",
       "Artículo 66. Investigación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-60",
+      "Artículo 60. Contenido."
     ]
   ],
   "erosionabilidad": [
@@ -7995,6 +8013,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-24",
       "Artículo 24. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-93",
+      "Artículo 93. Personal inspector."
     ]
   ],
   "eresma": [

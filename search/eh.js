@@ -223,6 +223,18 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho Imponible."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de las ayudas."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-36",
+      "Artículo 36. Justificación del cumplimiento de la final"
     ]
   ],
   "ehm": [

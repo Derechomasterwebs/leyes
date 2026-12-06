@@ -52,5 +52,13 @@ window.BOE_SEARCH_SHARDS["hp"] = {
       "art-179",
       "Artículo 179. Cuota."
     ]
+  ],
+  "hpae": [
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ]
   ]
 };

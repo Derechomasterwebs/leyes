@@ -13657,6 +13657,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-33",
+      "Artículo 33. Abstención."
     ]
   ],
   "ampliables": [
@@ -14981,6 +14987,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-104",
       "Artículo 104. Fomento y defensa de la competencia."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-34",
+      "Artículo 34. Entidades suministradoras de agua."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-19",
+      "Artículo 19. Naturaleza y forma de la colaboración."
     ]
   ],
   "ampliaciones": [
@@ -16809,6 +16827,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
     ]
   ],
   "amarillo": [
@@ -17695,6 +17719,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-46",
       "Artículo 46. Accesibilidad de los archivos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-51",
+      "Artículo 51. Modificación."
     ]
   ],
   "ampliarse": [
@@ -26147,6 +26183,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-26",
       "Artículo 26. Prestaciones de servicio garantizadas y co"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "amparado": [
@@ -28581,6 +28629,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Informe provisional."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
     ]
   ],
   "amenazados": [
@@ -28955,6 +29009,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-135",
       "Artículo 135. Efectos de la inclusión de una especie o "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-81",
+      "Artículo 81. Registro de bancos de material genético."
     ]
   ],
   "amojonamiento": [
@@ -30389,6 +30455,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Entidades de la economía social y solidaria"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "amenazada": [
@@ -34511,6 +34583,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "ambulatorio": [
@@ -35111,6 +35189,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "ambulantes": [
@@ -35859,6 +35943,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "amenace": [
@@ -38727,6 +38817,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-47",
+      "Artículo 47. Destino de rentas e ingresos."
     ]
   ],
   "amnistia": [
@@ -40409,6 +40505,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-49",
       "Artículo 49. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-46",
+      "Artículo 46. Créditos de procedimientos de emergencia c"
     ]
   ],
   "amigable": [
@@ -41329,6 +41431,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "ambientalmente": [
@@ -41901,6 +42021,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Deberes de conservación."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
     ]
   ],
   "amplificacion": [
@@ -43377,6 +43503,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-67-bis",
       "Artículo 67 bis. Operaciones financieras que no increme"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-28",
+      "Artículo 28. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
     ]
   ],
   "amarillenta": [
@@ -43745,6 +43889,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Entornos amigables y forma de comunicación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a los servicios sociales y a la at"
     ]
   ],
   "amo": [
@@ -44327,6 +44483,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección cautelar."
     ]
   ],
   "amenazan": [
@@ -44967,6 +45129,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-62",
       "Artículo 62. Valoración de la incidencia sobre los bien"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones administrativas y régimen de tu"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
     ]
   ],
   "americanos": [
@@ -45657,6 +45849,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-137",
       "Artículo 137. Cría en cautividad de especies exóticas i"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
     ]
   ],
   "amics": [
@@ -45721,6 +45919,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "amenazantes": [
@@ -45775,6 +45979,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-113",
       "Artículo 113. Atención sanitaria a personas menores con"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "ampas": [
@@ -46509,6 +46719,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Informes sectoriales emitidos por los órga"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
     ]
   ],
   "amontonara": [

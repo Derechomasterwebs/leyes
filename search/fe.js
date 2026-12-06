@@ -217,6 +217,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaraciones responsables, comunicaciones"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-19",
+      "Artículo 19. Locales."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonas de apuestas en recintos deportivos o"
     ]
   ],
   "ferroviarias": [
@@ -4325,6 +4343,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-99",
       "Artículo 99. Medidas fiscales."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-6",
+      "Artículo 6. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-11",
+      "Artículo 11. El Sistema de Indicadores Público de Navar"
     ]
   ],
   "fermentacion": [
@@ -8635,6 +8665,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-109",
       "Artículo 109. Clases de conflictos y órganos competente"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-32",
+      "Artículo 32. De las actividades excluidas."
     ]
   ],
   "federacion": [
@@ -14429,6 +14465,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonas de apuestas en recintos deportivos o"
     ]
   ],
   "feria": [
@@ -17061,6 +17103,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-47",
+      "Artículo 47. Violencia en el ámbito familiar."
     ]
   ],
   "fedatario": [
@@ -18833,6 +18893,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-62",
+      "Artículo 62. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-149",
+      "Artículo 149. Órganos competentes."
     ]
   ],
   "feder": [
@@ -23267,6 +23345,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fehacientes": [
@@ -27449,6 +27533,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-44",
+      "Artículo 44. Gestión de los créditos correspondientes a"
     ]
   ],
   "feaga": [
@@ -27811,6 +27901,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-44",
+      "Artículo 44. Gestión de los créditos correspondientes a"
     ]
   ],
   "fep": [
@@ -29253,6 +29349,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y requisitos."
     ]
   ],
   "fechando": [
@@ -31345,6 +31447,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-81",
       "Artículo 81. Programas."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "fenecido": [
@@ -32137,6 +32245,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "ferreos": [
@@ -32245,6 +32359,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad efectiva en el de"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title11",
+      "art-53",
+      "Artículo 53. Tratamiento igualitario de la información "
     ]
   ],
   "ferrico": [
@@ -33321,6 +33465,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-27",
       "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
     ]
   ],
   "feriantes": [
@@ -33385,6 +33535,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ]
+  ],
+  "fenilcetonuria": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

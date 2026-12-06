@@ -583,6 +583,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-22",
       "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-37",
+      "Artículo 37. Deberes."
     ]
   ],
   "razon": [
@@ -6959,6 +6971,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento de reconocimiento de la cond"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-80",
+      "Artículo 80. Introducción, reintroducción o reforzamien"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "raza": [
@@ -10019,6 +10055,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglamentación."
     ]
   ],
   "ratificara": [
@@ -10201,6 +10243,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-55",
       "Artículo 55. Reglas de funcionamiento del consejo ejecu"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese y suspensión de funciones."
     ]
   ],
   "razonables": [
@@ -13811,6 +13859,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-31",
+      "Artículo 31. Impulso y tramitación."
     ]
   ],
   "racionalizacion": [
@@ -26915,6 +26969,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-94",
       "Artículo 94. Estructura básica de las federaciones depo"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-36",
+      "Artículo 36. Medidas provisionales."
     ]
   ],
   "ratificase": [
@@ -31747,6 +31807,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-45",
       "Artículo 45. Finalidades de la gestión administrativa."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-82",
+      "Artículo 82. Las delegaciones territoriales del Gobiern"
     ]
   ],
   "ramos": [
@@ -33205,6 +33271,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-79",
       "Artículo 79. Estándares mínimos para reserva de terreno"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
     ]
   ],
   "razonamiento": [
@@ -33629,6 +33701,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-39",
       "Artículo 39. Vigencia y renovación."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento abreviado especial."
     ]
   ],
   "radiactivas": [
@@ -34923,6 +35001,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos y homologación del material y e"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
     ]
   ],
   "rapido": [
@@ -37681,6 +37765,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-89",
       "Artículo 89. Contenido."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del marco tributario en materia "
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento iniciado mediante convocator"
     ]
   ],
   "radica": [
@@ -38525,6 +38627,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
     ]
   ],
   "radicado": [
@@ -47865,6 +47979,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos específicos de las entidades be"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos de las entidades beneficiarias."
     ]
   ],
   "rafagas": [
@@ -48063,6 +48183,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-74",
       "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-78",
+      "Artículo 78. Centros de recuperación de fauna silvestre"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-6",
+      "Artículo 6. Unidad de Enfermedades Raras-metabolopatías"
     ]
   ],
   "radioactivas": [
@@ -48223,6 +48355,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-107",
       "Artículo 107. Áreas naturales protegidas o reconocidas "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-65",
+      "Artículo 65. Humedales de importancia internacional."
     ]
   ],
   "racista": [
@@ -50793,6 +50937,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "radicalmente": [
@@ -54023,6 +54173,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-32",
+      "Artículo 32. Garantías del personal sanitario."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
     ]
   ],
   "ratificandola": [
@@ -56085,6 +56247,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-112",
       "Artículo 112. Registro Riojano de Especies Silvestres e"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-49",
+      "Artículo 49. Reserva natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-68",
+      "Artículo 68. Especies Silvestres en Régimen de Protecci"
     ]
   ],
   "radicase": [
@@ -58393,6 +58579,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "radiooperador": [
@@ -63357,6 +63549,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "rafas": [
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
     ]
   ]
 };

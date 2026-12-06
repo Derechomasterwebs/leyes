@@ -16625,6 +16625,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Lugares y documentos de la concordia."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "lleguen": [
@@ -17987,6 +17993,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión y continuidad de actuaciones."
     ]
   ],
   "llengua": [
@@ -18025,6 +18037,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-65",
+      "Artículo 65. Colaboración con las instituciones estatut"
     ]
   ],
   "llevarlo": [
@@ -22085,6 +22103,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "llamaran": [
@@ -22625,6 +22649,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-21",
       "Artículo 21. Colaboración, asistencia, administración y"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "llevare": [
@@ -23147,6 +23177,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-48",
+      "Artículo 48. Planificación y programación de la actuaci"
     ]
   ],
   "llenado": [
@@ -24019,6 +24055,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-40",
       "Artículo 40. Actuaciones subsidiarias y de control de l"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "llenadores": [
@@ -24307,6 +24349,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-26",
       "Artículo 26. Órgano competente."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-120",
+      "Artículo 120. Medidas restauradoras."
     ]
   ],
   "llano": [
@@ -25061,6 +25109,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-85",
       "Artículo 85. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-41",
+      "Artículo 41. Revisión de los datos iniciales."
     ]
   ],
   "llama": [
@@ -25583,6 +25637,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-23",
       "Artículo 23. Cotos de caza."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposición de la acción procesal."
     ]
   ],
   "llegan": [
@@ -27561,6 +27621,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-10",
       "Artículo 10. Deber de cooperación interinstitucional: i"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-27",
+      "Artículo 27. Tramitación anticipada de expedientes de g"
     ]
   ],
   "llevaba": [

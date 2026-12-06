@@ -1454,5 +1454,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-99",
       "Artículo 99. Tarifas."
     ]
+  ],
+  "strauss": [
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ]
   ]
 };

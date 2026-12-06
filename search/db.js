@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "title3",
       "art-47",
       "Artículo 47. Cuota del canon de gestión de depuradoras "
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-32",
+      "Artículo 32. Cuota líquida."
     ]
   ],
   "dbo": [

@@ -3063,6 +3063,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-97",
       "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "omitido": [
@@ -3749,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-124-bis",
       "Artículo 124 bis. Comprobación de la adecuada justifica"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-43",
+      "Artículo 43. Utilidad pública y derecho de tanteo y ret"
     ]
   ],
   "omitida": [
@@ -5525,6 +5537,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ]
+  ],
+  "ombudsman": [
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-76",
+      "Artículo 76. Cooperación con otros organismos y entidad"
     ]
   ]
 };

@@ -95,6 +95,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes."
     ]
   ],
   "pdj": [
@@ -173,6 +179,14 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title2",
       "art-15",
       "Artículo 15. Realización de cribados."
+    ]
+  ],
+  "pdse": [
+    [
+      "BOE-A-2021-20914",
+      "title6",
+      "art-87",
+      "Artículo 87. Programas de desarrollo socioeconómico."
     ]
   ]
 };

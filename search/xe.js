@@ -1095,6 +1095,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title10",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
     ]
   ],
   "xenofobo": [
@@ -1261,6 +1267,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
     ]
   ],
   "xerostomia": [

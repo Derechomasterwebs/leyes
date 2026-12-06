@@ -3115,6 +3115,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-36",
       "Artículo 36. Delegación intersubjetiva de funciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-14",
+      "Artículo 14. Delegación de competencias en corporacione"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-98",
+      "Artículo 98. Régimen jurídico."
     ]
   ],
   "agrupar": [
@@ -6743,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-43",
       "Artículo 43. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "agencias": [
@@ -12501,6 +12519,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-50",
       "Artículo 50. Limitaciones a la incorporación."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-9",
+      "Artículo 9. Operaciones estadísticas."
     ]
   ],
   "agroalimentario": [
@@ -17331,6 +17361,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-50",
       "Artículo 50. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-11",
+      "Artículo 11. El Sistema de Indicadores Público de Navar"
     ]
   ],
   "agilidad": [
@@ -19081,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Unidades administrativas."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos de titulación de acceso a los c"
     ]
   ],
   "agoten": [
@@ -27105,6 +27147,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Selección."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-11",
+      "Artículo 11. Garantías procedimentales."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a los servicios sociales y a la at"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de personal estatutario tempo"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal directivo vinculado a programas y"
     ]
   ],
   "agregadas": [
@@ -27901,6 +27967,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de la tramitación de los con"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-29",
+      "Artículo 29. Recursos para agilizar y digitalizar los p"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title8",
+      "art-29",
+      "Artículo 29. Agilización de trámites."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-50",
+      "Artículo 50. Racionalización de los procedimientos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-151",
+      "Artículo 151. Procedimiento de tramitación de los conve"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen jurídico de los convenios para la "
     ]
   ],
   "agrupa": [
@@ -30411,6 +30519,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-48",
       "Artículo 48. Enajenación, arrendamiento, segregación y "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "agraria": [
@@ -31973,6 +32087,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-17",
       "Artículo 17. Gestión de los fondos procedentes del Meca"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuerpos y escalas."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-13",
+      "Artículo 13. Escalas de los cuerpos generales."
     ]
   ],
   "agricultores": [
@@ -34023,6 +34155,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-45",
       "Artículo 45. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title12",
+      "art-55",
+      "Artículo 55. Protocolo de atención a la diversidad sexu"
     ]
   ],
   "agotaren": [
@@ -35307,6 +35445,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de perro de asiste"
     ]
   ],
   "agrupado": [
@@ -38723,6 +38867,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Ordenación e instrucción."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title3",
+      "art-34",
+      "Artículo 34. Organización."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-10",
+      "Artículo 10. Provisión de recursos humanos en las unida"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-14",
+      "Artículo 14. Planificación de actuaciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación de los recursos humanos en los "
     ]
   ],
   "agotamiento": [
@@ -41561,6 +41747,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title13",
       "art-121",
       "Artículo 121. Disposiciones disciplinarias en el ámbito"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
     ]
   ],
   "agravado": [
@@ -42335,6 +42527,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-14",
       "Artículo 14. Utilización del crédito fiscal."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
     ]
   ],
   "agricultora": [
@@ -44705,6 +44903,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "agilizarlos": [
@@ -44743,6 +44953,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-35",
       "Artículo 35. Deber general de promoción de la simplific"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-15",
+      "Artículo 15. Orientación a la ciudadanía."
     ]
   ],
   "agro": [
@@ -48089,6 +48305,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Reparto vinculado a Centros de Educación I"
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
     ]
   ],
   "age": [
@@ -48189,6 +48411,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-147",
       "Artículo 147. Actuación de los servicios sociales con m"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-70",
+      "Artículo 70. De la atención a la persona menor agresora"
     ]
   ],
   "agravantes": [
@@ -48911,6 +49139,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "agonistas": [
@@ -51411,6 +51645,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "agresividad": [
@@ -52293,6 +52533,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-14",
+      "Artículo 14. Escalas de los cuerpos especiales."
     ]
   ],
   "agresivas": [
@@ -55647,6 +55893,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "agroecosistema": [
@@ -56093,6 +56345,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-70",
+      "Artículo 70. De la atención a la persona menor agresora"
     ]
   ],
   "agar": [
@@ -57211,6 +57469,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ]
+  ],
+  "agi": [
+    [
+      "BOE-A-2021-18035",
+      "title6",
+      "art-20",
+      "Artículo 20. Participación de las entidades locales en "
     ]
   ]
 };

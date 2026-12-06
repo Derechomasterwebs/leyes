@@ -891,6 +891,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de limitación a la densidad ganader"
     ]
   ],
   "ovalos": [
@@ -2289,6 +2295,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title12",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "ovmediorural": [

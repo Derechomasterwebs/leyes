@@ -1245,6 +1245,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "epidemiologica": [
@@ -4661,6 +4673,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-53",
       "Artículo 53. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-109",
+      "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "epidemiologicas": [
@@ -6241,6 +6265,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-66",
       "Artículo 66. Sistema Integral de Alerta en Salud Públic"
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-14",
+      "Artículo 14. Escalas de los cuerpos especiales."
     ]
   ],
   "epidemiologico": [
@@ -8045,6 +8075,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "epsar": [

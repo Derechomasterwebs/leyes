@@ -14401,6 +14401,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -16839,6 +16845,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-63",
       "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "tipificar": [
@@ -17141,6 +17153,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-43",
       "Artículo 43. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-8",
+      "Artículo 8. Sanciones."
     ]
   ],
   "tir": [
@@ -17817,6 +17835,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "tiendas": [
@@ -18937,6 +18961,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "ticu": [
@@ -21187,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-90",
       "Artículo 90. Prescripción."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
     ]
   ],
   "tipicos": [
@@ -25717,6 +25759,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-48",
       "Artículo 48. Inspección e incoación del procedimiento d"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "titulizadas": [
@@ -30283,6 +30331,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tirajana": [
@@ -32679,6 +32733,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-30",
       "Artículo 30. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-39",
+      "Artículo 39. Régimen disciplinario."
     ]
   ],
   "tire": [
@@ -33097,6 +33157,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "tirosinemias": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

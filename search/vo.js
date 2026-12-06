@@ -12015,6 +12015,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-225",
       "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-29",
+      "Artículo 29. Convocatorias y sesiones."
     ]
   ],
   "volviendo": [
@@ -12731,6 +12737,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-86",
       "Artículo 86. De la prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-28",
+      "Artículo 28. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-138",
+      "Artículo 138. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title3",
+      "art-15",
+      "Artículo 15. Prescripción de sanciones."
     ]
   ],
   "votado": [
@@ -20123,6 +20147,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-25",
       "Artículo 25. Campaña electoral, duración y campaña inst"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-121",
+      "Artículo 121. Creación y extinción."
     ]
   ],
   "votarse": [
@@ -20715,6 +20745,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-21",
       "Artículo 21. Ajustes posteriores a la declaración y var"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title6",
+      "art-26",
+      "Artículo 26. Selección."
     ]
   ],
   "votantes": [
@@ -23705,6 +23741,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisiones liquidadoras."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-40",
+      "Artículo 40. Mesas de Contratación en los procedimiento"
     ]
   ],
   "voluminosos": [
@@ -27009,6 +27057,26 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores de la actividad de los "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Gobierno."
+    ]
+  ],
+  "vo2019": [
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
     ]
   ]
 };

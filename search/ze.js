@@ -153,6 +153,24 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title3",
       "art-90",
       "Artículo 90. Espacios protegidos de la Red Natura 2000."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-57",
+      "Artículo 57. Composición de la Red Natura 2000 del País"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-58",
+      "Artículo 58. Procedimiento de designación."
     ]
   ],
   "zec": [
@@ -329,6 +347,24 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title3",
       "art-90",
       "Artículo 90. Espacios protegidos de la Red Natura 2000."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-57",
+      "Artículo 57. Composición de la Red Natura 2000 del País"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-58",
+      "Artículo 58. Procedimiento de designación."
     ]
   ],
   "zee": [

@@ -3493,6 +3493,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "jardinero": [
@@ -3721,6 +3727,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "jarreta": [

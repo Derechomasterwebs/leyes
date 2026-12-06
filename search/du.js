@@ -2981,6 +2981,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-20",
       "Artículo 20. Órganos administrativos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación."
     ]
   ],
   "duplicidad": [
@@ -3649,6 +3655,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-96",
+      "Artículo 96. Contenido y efectos del plan inicial de ac"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-121",
+      "Artículo 121. Creación y extinción."
     ]
   ],
   "duplicidades": [
@@ -4425,6 +4443,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-11",
+      "Artículo 11. Garantías procedimentales."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-121",
+      "Artículo 121. Creación y extinción."
     ]
   ],
   "duplo": [
@@ -7699,6 +7735,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-13",
       "Artículo 13. Control oficial."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "duda": [
@@ -8565,6 +8607,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
     ]
   ],
   "duren": [
@@ -16005,6 +16053,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-65",
+      "Artículo 65. Humedales de importancia internacional."
     ]
   ],
   "duelas": [
@@ -17369,6 +17423,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "dup": [

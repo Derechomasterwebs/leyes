@@ -2627,6 +2627,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-17",
+      "Artículo 17. Finalización del régimen de transporte a l"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-36",
+      "Artículo 36. Justificación del cumplimiento de la final"
     ]
   ],
   "ruct": [
@@ -3213,6 +3231,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-17",
       "Artículo 17. Miembros."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-26",
+      "Artículo 26. Miembros de los órganos colegiados."
     ]
   ],
   "rubrica": [
@@ -6557,6 +6581,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "ruptura": [
@@ -7255,6 +7285,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-95",
       "Artículo 95. Medidas en materia de igualdad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la educación y a la atención edu"
     ]
   ],
   "ruinosas": [
@@ -12939,6 +12975,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-170",
       "Artículo 170. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "rumania": [
@@ -14167,6 +14209,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "rutina": [
@@ -14481,6 +14547,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-27",
       "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "rutinaria": [
@@ -15205,6 +15277,20 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ]
+  ],
+  "ruiz": [
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
     ]
   ]
 };

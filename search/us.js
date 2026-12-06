@@ -13287,6 +13287,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-41",
       "Artículo 41. Presencia en internet del sector público a"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-37",
+      "Artículo 37. Principios aplicables."
     ]
   ],
   "usada": [

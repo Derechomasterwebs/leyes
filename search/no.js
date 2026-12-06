@@ -13953,6 +13953,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-69",
+      "Artículo 69. Composición de las comisiones o tribunales"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "normalidad": [
@@ -26013,6 +26031,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-25",
+      "Artículo 25. Aceptación y renuncia."
     ]
   ],
   "notificar": [
@@ -35891,6 +35921,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-50",
       "Artículo 50. Financiación de entidades no perteneciente"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyectos de gasto de subvenciones nominat"
     ]
   ],
   "notificaciones": [
@@ -42055,6 +42091,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. De los documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-56",
+      "Artículo 56. Colaboración con las oficinas notariales."
     ]
   ],
   "nombren": [
@@ -45251,6 +45293,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-54",
       "Artículo 54. Reducción del capital social."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-17",
+      "Artículo 17. Adaptaciones técnicas del Presupuesto."
     ]
   ],
   "notablemente": [
@@ -50451,6 +50499,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title13",
       "art-118",
       "Artículo 118. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-11",
+      "Artículo 11. Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-58",
+      "Artículo 58. Actos inscribibles."
     ]
   ],
   "norte": [
@@ -54133,6 +54193,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-50",
       "Artículo 50. Financiación de entidades no perteneciente"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyectos de gasto de subvenciones nominat"
     ]
   ],
   "notoria": [
@@ -54999,6 +55065,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
     ]
   ],
   "nombrarse": [
@@ -60587,6 +60665,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Activación de Planes de Autoprotección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-40",
+      "Artículo 40. Investigación de conductas individuales."
     ]
   ],
   "nocivos": [
@@ -64247,6 +64331,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-136",
       "Artículo 136. Prestación económica complementaria."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-12057",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y devengo."
     ]
   ],
   "notifico": [
@@ -68543,6 +68645,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Difusión de la información ambiental."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-15",
+      "Artículo 15. Sistema de Información de la Naturaleza de"
     ]
   ],
   "noia": [
@@ -69753,6 +69861,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-99",
       "Artículo 99. De la rectificación de errores."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-63",
+      "Artículo 63. Rectificación de errores."
     ]
   ],
   "nocional": [
@@ -71917,6 +72031,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-52",
       "Artículo 52. Vertebración del sector."
+    ]
+  ],
+  "nom": [
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ]
 };

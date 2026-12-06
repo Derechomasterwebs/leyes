@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-50",
+      "Artículo 50. Promoción de una cultura inclusiva."
     ]
   ],
   "ceuta": [
@@ -16183,6 +16189,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-109",
+      "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "censo": [
@@ -19893,6 +19917,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-60",
       "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title7",
+      "art-28",
+      "Artículo 28. Liquidación de las aportaciones."
     ]
   ],
   "certificar": [
@@ -21505,6 +21535,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-13",
       "Artículo 13. Mesas de contratación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-55",
+      "Artículo 55. Exenciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
     ]
   ],
   "cedidas": [
@@ -33259,6 +33301,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-18",
       "Artículo 18. Nombramientos y ceses."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese y suspensión de funciones."
     ]
   ],
   "cerradas": [
@@ -33891,6 +33939,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "cerrado": [
@@ -37657,6 +37711,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-107",
       "Artículo 107. Cooperativas de explotación comunitaria."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-38",
+      "Artículo 38. Sujetos responsables."
     ]
   ],
   "cesionarias": [
@@ -42409,6 +42475,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28",
       "Artículo 28. Acreditación de retribuciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
     ]
   ],
   "cedido": [
@@ -44075,6 +44147,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificaran": [
@@ -47145,6 +47223,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-190",
       "Artículo 190. Solares y edificios destinados a centros "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-81",
+      "Artículo 81. Medios públicos de comunicación."
     ]
   ],
   "ceder": [
@@ -49173,6 +49257,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-101",
       "Artículo 101. La Intervención General de la Junta de An"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-56",
+      "Artículo 56. Avales."
     ]
   ],
   "centralizacion": [
@@ -52659,6 +52755,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Cese."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title7",
+      "art-27",
+      "Artículo 27. Horario laboral."
     ]
   ],
   "cerramientos": [
@@ -53369,6 +53471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "cerveza": [
@@ -56329,6 +56437,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-122",
       "Artículo 122. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-38",
+      "Artículo 38. Sujetos responsables."
     ]
   ],
   "cedan": [
@@ -57835,6 +57949,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Regulación de las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certifiquen": [
@@ -58059,6 +58179,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-68",
       "Artículo 68. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title8",
+      "art-92",
+      "Artículo 92. Las actividades de buceo."
     ]
   ],
   "certifique": [
@@ -60701,6 +60827,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-34",
       "Artículo 34. Interconexión registral y censal."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-19",
+      "Artículo 19. Acreditación del cumplimiento del requisit"
     ]
   ],
   "centrara": [
@@ -65053,6 +65191,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-32",
       "Artículo 32. Publicidad y transparencia."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-13",
+      "Artículo 13. Unidades administrativas de carácter provi"
     ]
   ],
   "celulares": [
@@ -66081,6 +66225,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-107",
       "Artículo 107. De la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías y prerrogativas."
     ]
   ],
   "centraran": [
@@ -66149,6 +66299,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Organizaciones del Tercer Sector Social de "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "celebran": [
@@ -66319,6 +66475,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonas de apuestas en recintos deportivos o"
     ]
   ],
   "cerebrales": [
@@ -66743,6 +66905,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-77",
       "Artículo 77. Comercio de proximidad."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
     ]
   ],
   "cederse": [
@@ -67297,6 +67465,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
     ]
   ],
   "cercanas": [
@@ -70701,6 +70875,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-51",
+      "Artículo 51. Gestión de la tasa."
     ]
   ],
   "celestes": [
@@ -71753,6 +71939,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de organización y funci"
     ]
   ],
   "cerramiento": [
@@ -73263,6 +73455,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-51",
       "Artículo 51. Planificación de servicios sociales."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-130",
+      "Artículo 130. Atención educativa."
     ]
   ],
   "certificable": [
@@ -74729,6 +74927,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Estructuras orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "cederlas": [
@@ -76315,6 +76519,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
     ]
   ],
   "centesimas": [
@@ -77093,6 +77303,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-75",
       "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "celulas": [
@@ -77959,6 +78175,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "ceguera": [
@@ -78575,6 +78803,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "cerraran": [
@@ -79559,6 +79793,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "centralizaran": [
@@ -79585,6 +79831,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-79",
       "Artículo 79. Publicidad del planeamiento."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title3",
+      "art-34",
+      "Artículo 34. Organización."
     ]
   ],
   "certifico": [
@@ -81557,6 +81809,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Cerramientos cinegéticos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "cenira": [
@@ -85611,6 +85869,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-21",
+      "Artículo 21. Otras explotaciones."
     ]
   ],
   "cepe": [
@@ -86013,6 +86277,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "cesario": [
@@ -87865,6 +88135,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "censurables": [
@@ -89095,6 +89371,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "ceas": [
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación en el sistema de servicios so"
+    ]
+  ],
+  "cetotiolasa": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

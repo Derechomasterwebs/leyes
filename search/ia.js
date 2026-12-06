@@ -123,6 +123,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title1",
       "art-6",
       "Artículo 6. Fórmula de reparto del Fondo de Financiació"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "ia2023": [

@@ -739,6 +739,24 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title5",
       "art-99",
       "Artículo 99. Obligaciones de las beneficiarias."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-36",
+      "Artículo 36. Plazo, forma de presentación y subsanación"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "http": [
@@ -981,6 +999,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title5",
       "art-99",
       "Artículo 99. Obligaciones de las beneficiarias."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento de inscripción en el Registr"
     ]
   ],
   "htm": [

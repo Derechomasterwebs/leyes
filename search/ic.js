@@ -3180,5 +3180,13 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
+  ],
+  "icr": [
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
   ]
 };

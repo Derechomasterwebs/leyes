@@ -11269,6 +11269,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-150",
+      "Artículo 150. Autorización y firma."
     ]
   ],
   "geograficos": [
@@ -19931,6 +19937,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "genetico": [
@@ -20785,6 +20809,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-64",
       "Artículo 64. De las repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-81",
+      "Artículo 81. Registro de bancos de material genético."
     ]
   ],
   "genetica": [
@@ -24335,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de las energías renovables en los "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-59",
+      "Artículo 59. Sujetos pasivos."
     ]
   ],
   "generalista": [
@@ -25065,6 +25107,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas destinatarias y personas beneficia"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-44",
+      "Artículo 44. Selección de personas beneficiarias."
     ]
   ],
   "gestionado": [
@@ -27075,6 +27129,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-18",
+      "Artículo 18. Objeto y datos del Registro."
     ]
   ],
   "generasen": [
@@ -46535,6 +46595,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title7",
+      "art-34",
+      "Artículo 34. Prestación."
     ]
   ],
   "gestiona": [
@@ -48083,6 +48155,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "genocidio": [
@@ -49571,6 +49667,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los miembros del Consejo "
     ]
   ],
   "gestionaran": [
@@ -50257,6 +50359,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-65",
       "Artículo 65. Implantación de sistemas de gestión públic"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-16",
+      "Artículo 16. Planificación de actuaciones, recursos y e"
     ]
   ],
   "gestoria": [
@@ -50801,6 +50915,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-94",
       "Artículo 94. Promoción industrial."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de remanentes de créditos."
     ]
   ],
   "generaria": [
@@ -51207,6 +51327,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-17054",
+      "title1",
+      "articulo-unico-creacion-de-aukerak-agencia-vasca-de-reinserc",
+      "Artículo único. Creación de Aukerak, Agencia Vasca de R"
     ]
   ],
   "genericamente": [
@@ -52435,6 +52561,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-18",
+      "Artículo 18. Objeto y datos del Registro."
     ]
   ],
   "geoespacial": [
@@ -53055,6 +53187,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-81",
       "Artículo 81. Definición de monumentos naturales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "geologicos": [
@@ -53825,6 +53969,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-76",
       "Artículo 76. Definición de área natural singular."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-51",
+      "Artículo 51. Paisaje natural protegido."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "geologico": [
@@ -54529,6 +54691,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-14",
+      "Artículo 14. Inventario del Patrimonio Natural del País"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-40",
+      "Artículo 40. Acceso y tránsito."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-49",
+      "Artículo 49. Reserva natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "generaran": [
@@ -55059,6 +55287,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-26",
       "Artículo 26. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-95",
+      "Artículo 95. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación en el sistema de servicios so"
     ]
   ],
   "generarse": [
@@ -57871,6 +58111,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "generalistas": [
@@ -58307,6 +58559,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-65",
       "Artículo 65. Implantación de sistemas de gestión públic"
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-4",
+      "Artículo 4. Infracciones."
     ]
   ],
   "generalizaran": [
@@ -59109,6 +59367,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-30",
       "Artículo 30. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-49",
+      "Artículo 49. Protección de las personas trans e interse"
     ]
   ],
   "geriatrica": [
@@ -61407,6 +61671,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección cautelar."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-48",
+      "Artículo 48. Parque natural."
     ]
   ],
   "gestcuotas": [
@@ -62093,6 +62381,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y naturaleza jurídica."
     ]
   ],
   "geno": [
@@ -62163,6 +62463,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del programa de cribado neonatal "
     ]
   ],
   "generalhasta": [
@@ -62339,6 +62645,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-62",
       "Artículo 62. Documentos de control y distintivos."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-30",
+      "Artículo 30. Obligaciones de las empresas beneficiarias"
     ]
   ],
   "gestionarlo": [
@@ -62811,6 +63123,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-158",
       "Artículo 158. Custodia del territorio."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-8",
+      "Artículo 8. Integración en políticas sectoriales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "gea": [
@@ -62891,6 +63233,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-81",
       "Artículo 81. Definición de monumentos naturales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
     ]
   ],
   "geoparques": [
@@ -62941,6 +63289,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-107",
       "Artículo 107. Áreas naturales protegidas o reconocidas "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-64",
+      "Artículo 64. Geoparques."
     ]
   ],
   "georeferenciar": [
@@ -63053,6 +63413,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-63",
       "Artículo 63. Definición de parque."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-48",
+      "Artículo 48. Parque natural."
     ]
   ],
   "gerencial": [
@@ -63849,6 +64221,174 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión de Planificación y Gobernanza de l"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-4",
+      "Artículo 4. Comité Director de Planes y Proyectos."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad responsable de los proyectos fina"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-6",
+      "Artículo 6. Control de los proyectos financiados con fo"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-7",
+      "Artículo 7. Rendición de cuentas al Gobierno."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos de planificación estratégica p"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrucciones de gestión."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización de los recursos."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de personas."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-13",
+      "Artículo 13. Unidades administrativas de carácter provi"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación de los recursos humanos en los "
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de personal estatutario tempo"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación de urgencia y despacho prefere"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-29",
+      "Artículo 29. Exceptuación del trámite preceptivo de aut"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-31",
+      "Artículo 31. Asesoramiento y supervisión."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-33",
+      "Artículo 33. Exención de la exigencia de retención del "
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-43",
+      "Artículo 43. Bases reguladoras y convocatoria de las su"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones de concurrencia no competitiv"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-45",
+      "Artículo 45. Convocatoria abierta de subvenciones."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-46",
+      "Artículo 46. Otras medidas para la mejora de la gestión"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title5",
+      "art-48",
+      "Artículo 48. Convenios para la ejecución de proyectos c"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen jurídico de los convenios para la "
     ]
   ],
   "gestalgar": [
@@ -64175,6 +64715,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-58",
       "Artículo 58. Intervención en los entornos."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "geomorfologicos": [
@@ -64669,6 +65215,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-126",
       "Artículo 126. Conservación ex situ de material biológic"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-70",
+      "Artículo 70. Medidas de protección de especies amenazad"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-78",
+      "Artículo 78. Centros de recuperación de fauna silvestre"
     ]
   ],
   "generacional": [
@@ -66207,6 +66765,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. Autorización para el inicio de la construc"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-26",
+      "Artículo 26. Medición directa de la carga contaminante."
     ]
   ],
   "gest": [
@@ -66439,6 +67003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Aprobación del deslinde."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "genciana": [
@@ -67331,6 +67901,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Patrimonio."
+    ],
+    [
+      "BOE-A-2022-3600",
+      "title1",
+      "art-1",
+      "Artículo 1. Transformación de fundación del sector públ"
     ]
   ],
   "ges": [
@@ -67701,6 +68277,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "gencat": [
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento de inscripción en el Registr"
+    ]
+  ],
+  "gerontologico": [
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-49",
+      "Artículo 49. Protección de las personas trans e interse"
     ]
   ]
 };

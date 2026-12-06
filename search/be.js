@@ -5935,6 +5935,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-133",
       "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-113",
+      "Artículo 113. Criterios de graduación de las sanciones."
     ]
   ],
   "bellas": [
@@ -6555,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "beneficas": [
@@ -7085,6 +7097,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-18",
       "Artículo 18. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "benefico": [
@@ -7429,6 +7453,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-54",
+      "Artículo 54. Tipos tributarios."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "becas": [
@@ -13441,6 +13483,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-159",
       "Artículo 159. Actuaciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-132",
+      "Artículo 132. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-44",
+      "Artículo 44. Selección de personas beneficiarias."
     ]
   ],
   "benefician": [
@@ -16515,6 +16569,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-54",
       "Artículo 54. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -16811,6 +16871,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Derecho a la autodeterminación de género."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-75",
+      "Artículo 75. Excepciones."
     ]
   ],
   "belleza": [
@@ -17077,6 +17143,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de los servicios de los ecosistema"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-48",
+      "Artículo 48. Parque natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
     ]
   ],
   "becario": [
@@ -20003,6 +20093,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de Influencia Socioeconómica."
     ]
   ],
   "belalcazar": [
@@ -20715,6 +20817,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "be19": [
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-8",
+      "Artículo 8. Aplicación presupuestaria y financiación."
     ]
   ]
 };

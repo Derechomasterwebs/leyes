@@ -33487,6 +33487,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-73",
       "Artículo 73. Instrumentos de cooperación para el impuls"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "soporta": [
@@ -33615,6 +33621,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-75",
       "Artículo 75. Sistema multicanal de interacción con la c"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
     ]
   ],
   "sorteos": [
@@ -33917,6 +33929,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-49",
       "Artículo 49. Empresas concesionarias de loterías y sort"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-5",
+      "Artículo 5. Fondo de reserva para la mejora de premios."
     ]
   ],
   "solicitada": [
@@ -35331,6 +35349,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-35",
       "Artículo 35. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-4",
+      "Artículo 4. Destino de la subvención."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de ayudas de Estado aplicable a las"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
     ]
   ],
   "solvencia": [
@@ -40187,6 +40223,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-35",
       "Artículo 35. Operaciones de endeudamiento financiero a "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-53",
+      "Artículo 53. Límite del endeudamiento."
     ]
   ],
   "solicitaran": [
@@ -52573,6 +52615,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-154",
       "Artículo 154. Deber de protección y defensa."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios esenciales digitales."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "solidaridad": [
@@ -62471,6 +62525,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-35",
       "Artículo 35. Coordinación en los centros."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-21114",
+      "title1",
+      "art-1",
+      "Artículo 1. Gestión del sistema de atención sociosanita"
     ]
   ],
   "sonido": [
@@ -63309,6 +63375,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Confidencialidad."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-23",
+      "Artículo 23. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación de los expedientes de modifica"
     ]
   ],
   "societaria": [
@@ -66083,6 +66161,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-48",
       "Artículo 48. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title8",
+      "art-29",
+      "Artículo 29. Agilización de trámites."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho a la identidad de género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title10",
+      "art-52",
+      "Artículo 52. Cooperación internacional para el desarrol"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "solida": [
@@ -74197,6 +74305,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Consulta previa a la ciudadanía."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la compensación en contratos de"
     ]
   ],
   "solicitarlos": [
@@ -76793,6 +76907,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento para la exclusión del Patrim"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-19",
+      "Artículo 19. Alcance objetivo y subjetivo del Registro."
     ]
   ],
   "sondeos": [
@@ -79707,6 +79827,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-135",
       "Artículo 135. Distribución del haber líquido."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-21",
+      "Artículo 21. Destino del patrimonio sobrante."
     ]
   ],
   "soportaron": [
@@ -81501,6 +81627,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "solidarios": [
@@ -83383,6 +83521,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Facultades."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios esenciales digitales."
     ]
   ],
   "sobraron": [
@@ -83601,6 +83745,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-53",
       "Artículo 53. Conocimiento y planificación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title7",
+      "art-87",
+      "Artículo 87. La formación del sector profesional."
     ]
   ],
   "socioformativo": [
@@ -87317,6 +87467,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-58",
+      "Artículo 58. Derecho al juego, descanso, esparcimiento "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas y actuaciones en el ámbito laboral"
     ]
   ],
   "societario": [
@@ -89059,6 +89227,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización territorial."
     ]
   ],
   "sod": [
@@ -91819,6 +91993,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-92",
       "Artículo 92. Implantación de energías renovables."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-71",
+      "Artículo 71. Especies autóctonas extinguidas."
     ]
   ],
   "sobreexplotados": [
@@ -92275,6 +92461,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Enseñanzas sostenidas con fondos públicos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
     ]
   ],
   "sonorama": [
@@ -92387,6 +92579,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Universidad."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-37",
+      "Artículo 37. Universidades."
     ]
   ],
   "sobrevenir": [
@@ -93387,6 +93591,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "solemnidades": [
@@ -94457,6 +94673,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-28",
       "Artículo 28. Creación, naturaleza, adscripción y régime"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title3",
+      "art-10",
+      "Artículo 10. Participación en políticas públicas."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y deberes de las personas miembro"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-30",
+      "Artículo 30. Formación del personal sanitario."
     ]
   ],
   "sordociegas": [
@@ -95125,6 +95359,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title12",
+      "art-56",
+      "Artículo 56. Medidas respecto a personas trans e inters"
     ]
   ],
   "sobrevenga": [
@@ -95581,6 +95821,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. Autorizaciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "sobrepasare": [
@@ -98663,6 +98909,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-158",
       "Artículo 158. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "socioprofesionales": [
@@ -99069,6 +99321,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-156",
       "Artículo 156. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-112",
+      "Artículo 112. Ingreso en centros de protección específi"
     ]
   ],
   "sofia": [
@@ -99797,6 +100055,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas provisionales."
     ]
   ],
   "socioeducativas": [
@@ -99997,6 +100261,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "socia": [
@@ -102449,6 +102719,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-50",
       "Artículo 50. Unidades de convalecencia sociosanitaria y"
+    ],
+    [
+      "BOE-A-2022-3600",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las fundaciones pública"
+    ],
+    [
+      "BOE-A-2021-21114",
+      "title1",
+      "art-1",
+      "Artículo 1. Gestión del sistema de atención sociosanita"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
     ]
   ],
   "sociosanitarias": [
@@ -105065,6 +105353,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-37",
       "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "socioculturales": [
@@ -105607,6 +105901,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Datos de los entes locales."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "solados": [
@@ -109585,6 +109885,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-135",
       "Artículo 135. Efectos de la inclusión de una especie o "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-72",
+      "Artículo 72. Catálogo Vasco de Especies Exóticas Invaso"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "solipedos": [
@@ -109887,6 +110199,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades de intervención social del Terc"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title5",
+      "art-20",
+      "Artículo 20. Otras obligaciones específicas."
     ]
   ],
   "sofritos": [
@@ -110407,6 +110731,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-71",
       "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "sociodemografica": [
@@ -111413,6 +111743,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "solicitaciones": [
@@ -112601,6 +112943,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Niveles y modalidades de intervención."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a los servicios sociales y a la at"
     ]
   ],
   "sometiera": [
@@ -114383,6 +114731,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-89",
       "Artículo 89. Contenido."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-38",
+      "Artículo 38. Solapamiento de categorías."
     ]
   ],
   "sobresale": [
@@ -116269,6 +116623,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de Influencia Socioeconómica."
     ]
   ],
   "sobrero": [
@@ -117433,6 +117793,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-35",
       "Artículo 35. Régimen general."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-38",
+      "Artículo 38. Solapamiento de categorías."
     ]
   ],
   "sobrepasaran": [
@@ -118053,6 +118419,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
     ]
   ],
   "sorban": [
@@ -119175,6 +119547,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "souvenirs": [
@@ -119483,6 +119861,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-69",
       "Artículo 69. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-38",
+      "Artículo 38. Solvencias de los licitadores."
     ]
   ],
   "socioecologico": [
@@ -120071,6 +120455,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "sobrecargadas": [
@@ -120373,6 +120763,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "solarium": [
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
+    ]
+  ],
+  "socializada": [
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-47",
+      "Artículo 47. Violencia en el ámbito familiar."
     ]
   ]
 };

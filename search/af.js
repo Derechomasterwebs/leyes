@@ -15989,6 +15989,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-103",
       "Artículo 103. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-13",
+      "Artículo 13. Estatutos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento iniciado mediante convocator"
     ]
   ],
   "afiliado": [
@@ -17209,6 +17221,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-83",
       "Artículo 83. Informe de impacto ambiental abreviado."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-13",
+      "Artículo 13. Propuesta y elección."
     ]
   ],
   "afectarse": [
@@ -18439,6 +18469,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-75",
       "Artículo 75. Personal encargado de la función inspector"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
     ]
   ],
   "afronta": [
@@ -20783,6 +20819,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-153",
       "Artículo 153. Adopción abierta."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-102",
+      "Artículo 102. Declaración de idoneidad para el acogimie"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención psicoterapéutica."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "afloren": [
@@ -25663,6 +25717,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "afiliarse": [
@@ -26269,6 +26329,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-21",
       "Artículo 21. La planificación de la actividad de los ju"
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title2",
+      "art-3",
+      "Artículo 3. Deber de responsabilidad."
     ]
   ],
   "afecciones": [
@@ -29017,6 +29083,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-14",
       "Artículo 14. Servicios de interés general."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimientos a la colaboración privada "
     ]
   ],
   "afinidades": [
@@ -29885,6 +29957,78 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-37",
       "Artículo 37. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-4",
+      "Artículo 4. Valor social de la infancia."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-69",
+      "Artículo 69. Parentalidad positiva."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-99",
+      "Artículo 99. El acogimiento familiar."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-36",
+      "Artículo 36. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-45",
+      "Artículo 45. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-50",
+      "Artículo 50. Promoción de una cultura inclusiva."
     ]
   ],
   "afectivas": [
@@ -30223,6 +30367,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-133",
       "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-110",
+      "Artículo 110. Colaboración social."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-45",
+      "Artículo 45. Protección de la diversidad familiar."
     ]
   ],
   "afianzando": [
@@ -32457,6 +32613,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperación transfronteriza e interregiona"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades de intervención social del Terc"
     ]
   ],
   "afd614": [
@@ -33135,6 +33297,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-41",
       "Artículo 41. Procedimiento de actuación en las situacio"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencias de la Administración de la Ju"
     ]
   ],
   "afectandolas": [
@@ -33281,6 +33449,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Organizaciones del Tercer Sector Social de "
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades de intervención social del Terc"
     ]
   ],
   "afec": [

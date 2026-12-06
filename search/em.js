@@ -18867,6 +18867,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-18",
       "Artículo 18. Obras de interés de la comunidad autónoma."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-23",
+      "Artículo 23. Tramitación de los expedientes de modifica"
     ]
   ],
   "empleados": [
@@ -26447,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-53",
       "Artículo 53. Conocimiento y planificación."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
     ]
   ],
   "empresarios": [
@@ -28095,6 +28107,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-26",
       "Artículo 26. Financiación pública."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización de los recursos."
     ]
   ],
   "embutida": [
@@ -28585,6 +28603,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-43",
       "Artículo 43. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-53",
+      "Artículo 53. Gestión de los espacios naturales protegid"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-59",
+      "Artículo 59. Gestión de la Red Natura 2000."
     ]
   ],
   "empleen": [
@@ -32681,6 +32711,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "emplean": [
@@ -38379,6 +38415,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de aplicación en las zonas de domin"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-20",
+      "Artículo 20. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de perro de asiste"
     ]
   ],
   "emitirse": [
@@ -41477,6 +41525,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-53",
       "Artículo 53. Conocimiento y planificación."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title4",
+      "art-16",
+      "Artículo 16. Promoción por las Administraciones pública"
     ]
   ],
   "embarazadas": [
@@ -42055,6 +42109,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Prevención sociosanitaria de discapacidad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
     ]
   ],
   "embriaguez": [
@@ -42273,6 +42339,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
     ]
   ],
   "empate": [
@@ -59435,6 +59507,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-77",
       "Artículo 77. Lengua de las disposiciones y comunicacion"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-61",
+      "Artículo 61. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-62",
+      "Artículo 62. Revocación de actos administrativos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-69",
+      "Artículo 69. Composición de las comisiones o tribunales"
     ]
   ],
   "empleadora": [
@@ -63217,6 +63307,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-23",
       "Artículo 23. Concurrencia de los regímenes de intervenc"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-58",
+      "Artículo 58. Duración."
     ]
   ],
   "emocional": [
@@ -65261,6 +65357,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-18",
+      "Artículo 18. Justificación mediante cuenta justificativ"
     ]
   ],
   "empezada": [
@@ -67465,6 +67603,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "emanar": [
@@ -67619,6 +67763,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-77",
       "Artículo 77. Lengua de las disposiciones y comunicacion"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de obligaciones de servicio pú"
     ]
   ],
   "emitiera": [
@@ -68395,6 +68545,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-116",
       "Artículo 116. Seguimiento del acogimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-128",
+      "Artículo 128. Atención psicoterapéutica."
     ]
   ],
   "emblemas": [
@@ -69077,6 +69239,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-96",
       "Artículo 96. Uniformidad."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-19",
+      "Artículo 19. Uniformidad."
     ]
   ],
   "emprestito": [
@@ -72005,6 +72173,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para obtener la ayuda."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y requisitos."
     ]
   ],
   "embotellado": [
@@ -74437,6 +74611,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-103",
+      "Artículo 103. Sujetos responsables."
     ]
   ],
   "emplazando": [
@@ -75629,6 +75809,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-95",
       "Artículo 95. Medidas en materia de igualdad."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de organización y funci"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios de actuación de las entidades del"
     ]
   ],
   "empadronadas": [
@@ -76075,6 +76267,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-24",
       "Artículo 24. Destino de las parcelas del Banco de Tierr"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-28",
+      "Artículo 28. Entidades beneficiarias."
     ]
   ],
   "emprendidas": [
@@ -77775,6 +77973,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-19",
       "Artículo 19. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
     ]
   ],
   "empatica": [
@@ -77971,6 +78175,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Supervivientes."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-30",
+      "Artículo 30. Admisión a trámite."
     ]
   ],
   "empresariado": [
@@ -78407,6 +78617,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal y territorial de aplicación"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "empeorado": [
@@ -78559,6 +78775,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-194",
       "Artículo 194. Sujeción a autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-76",
+      "Artículo 76. Competencias generales."
     ]
   ],
   "emitirlos": [
@@ -80811,6 +81033,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-107",
       "Artículo 107. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-6",
+      "Artículo 6. Costes subvencionables y periodo de referen"
     ]
   ],
   "empuje": [
@@ -81755,6 +81983,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-19",
       "Artículo 19. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "emprenderse": [
@@ -82681,6 +82921,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-35",
       "Artículo 35. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "embar": [
@@ -85599,6 +85851,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-42",
       "Artículo 42. Justicia y orden público."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title12",
+      "art-56",
+      "Artículo 56. Medidas respecto a personas trans e inters"
     ]
   ],
   "empoderandola": [
@@ -85623,6 +85881,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-89",
       "Artículo 89. Funciones básicas y ámbito de aplicación d"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-72",
+      "Artículo 72. Medidas preventivas de apoyo al desarrollo"
     ]
   ],
   "empoderarlas": [

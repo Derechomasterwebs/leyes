@@ -3231,6 +3231,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-35",
       "Artículo 35. Secretarios técnicos."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "educacion": [
@@ -10847,6 +10853,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-8",
       "Artículo 8. Iniciativa para constituir una AMIC."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "edificar": [
@@ -15905,6 +15917,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edictal": [
@@ -19417,6 +19435,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title7",
+      "art-61",
+      "Artículo 61. Información a la Asamblea Regional."
     ]
   ],
   "educador": [
@@ -19617,6 +19641,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
     ]
   ],
   "educadores": [
@@ -19847,6 +19877,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "ede": [
@@ -21465,6 +21501,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
     ]
   ],
   "edifica": [
@@ -21937,6 +21979,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-27",
       "Artículo 27. Edificios en construcción."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-2",
+      "Artículo 2. Evaluación ambiental estratégica de instrum"
     ]
   ],
   "edifico": [
@@ -22223,6 +22271,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-48",
+      "Artículo 48. Protección de las personas jóvenes."
     ]
   ],
   "edu": [
@@ -23765,6 +23825,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de las personas ed"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-18",
+      "Artículo 18. Identificaciones y acreditaciones."
     ]
   ],
   "edic": [
@@ -23810,6 +23894,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
     ],
     [
       "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -24133,6 +24223,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-126",
       "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "edulcorado": [
@@ -24651,6 +24753,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-104",
       "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al desarrollo de la competencia di"
     ]
   ],
   "editables": [

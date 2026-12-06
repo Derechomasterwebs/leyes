@@ -3451,5 +3451,13 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2022-1277": {
     "fechaAct": "20251220T151253Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2021-18190": {
+    "fechaAct": "20251220T144026Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2021-4372": {
+    "fechaAct": "20251220T143922Z",
+    "motivo": "sin fecha informada"
   }
 };

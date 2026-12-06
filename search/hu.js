@@ -4769,6 +4769,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-38",
       "Artículo 38. Arrecifes artificiales."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "hundido": [
@@ -14309,6 +14315,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-53",
       "Artículo 53. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-47",
+      "Artículo 47. Atribuciones."
     ]
   ],
   "humanidades": [
@@ -16249,6 +16267,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-107",
       "Artículo 107. Áreas naturales protegidas o reconocidas "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-65",
+      "Artículo 65. Humedales de importancia internacional."
     ]
   ],
   "huerfanos": [
@@ -17099,6 +17129,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "humanisticos": [
@@ -17819,6 +17855,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-104",
       "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-14",
+      "Artículo 14. Inventario del Patrimonio Natural del País"
     ]
   ],
   "huerfano": [
@@ -18623,6 +18671,66 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-8",
       "Artículo 8. Cesión a las entidades locales."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-7",
+      "Artículo 7. Actuaciones administrativas y régimen de tu"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-10",
+      "Artículo 10. Planeamiento."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-18",
+      "Artículo 18. Objeto y datos del Registro."
     ]
   ],
   "hulla": [
@@ -20489,6 +20597,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
     ]
   ],
   "hundimientos": [
@@ -21865,6 +21979,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-76",
       "Artículo 76. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-63",
+      "Artículo 63. Reservas de la biosfera."
     ]
   ],
   "hubie": [
@@ -22815,6 +22935,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-5",
       "Artículo 5. Huertos familiares."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
     ]
   ],
   "huercanos": [

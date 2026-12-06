@@ -296,5 +296,13 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "art-71",
       "Artículo 71. Afectación de los recursos procedentes de "
     ]
+  ],
+  "444a": [
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-49",
+      "Artículo 49. Fondo de financiación de las corporaciones"
+    ]
   ]
 };

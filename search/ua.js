@@ -440,5 +440,13 @@ window.BOE_SEARCH_SHARDS["ua"] = {
       "art-17",
       "Artículo 17. Criterios de actuación."
     ]
+  ],
+  "uati": [
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
+    ]
   ]
 };

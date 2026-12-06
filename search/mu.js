@@ -9645,6 +9645,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-80",
       "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-82",
+      "Artículo 82. Taxidermia."
     ]
   ],
   "muladares": [
@@ -11567,6 +11585,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones del derecho de acceso."
     ]
   ],
   "multidisciplinar": [
@@ -13405,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Equipos de Orientación Educativa y Psicope"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglamentación."
     ]
   ],
   "mundial": [
@@ -24959,6 +24989,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "multilaterales": [
@@ -27521,6 +27557,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Mecanismos de cooperación."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-16",
+      "Artículo 16. Órganos competentes."
     ]
   ],
   "mutua": [
@@ -30797,6 +30839,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-38",
       "Artículo 38. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "mutual": [
@@ -33209,6 +33257,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "murales": [
@@ -34937,6 +34991,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
     ]
   ],
   "mutualismo": [
@@ -37977,6 +38043,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Cooperación en compromisos internacionales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-64",
+      "Artículo 64. Geoparques."
     ]
   ],
   "multidisciplinariedad": [
@@ -38467,6 +38539,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Donaciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "mueble": [
@@ -39171,6 +39249,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title9",
+      "art-99",
+      "Artículo 99. Funciones."
     ]
   ],
   "mutualista": [
@@ -41485,6 +41569,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-19",
+      "Artículo 19. Componente variable de la tarifa en los us"
     ]
   ],
   "mueran": [
@@ -42229,6 +42319,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-38",
       "Artículo 38. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-21",
+      "Artículo 21. Tarifa social."
     ]
   ],
   "multigrupo": [
@@ -48637,6 +48733,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "multidivisa": [
@@ -50365,6 +50467,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-53",
       "Artículo 53. Conocimiento y planificación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-20",
+      "Artículo 20. Protección del derecho a la salud física, "
     ]
   ],
   "multicultural": [
@@ -51617,6 +51725,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-105",
       "Artículo 105. Publicidad registral."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del programa de cribado neonatal "
     ]
   ],
   "mutilado": [
@@ -52439,6 +52553,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-23",
       "Artículo 23. Reconocimiento de la necesidad de servicio"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-3",
+      "Artículo 3. Créditos iniciales y financiación de los pr"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones en los créditos del capítul"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal estatutario del"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-33",
+      "Artículo 33. Nombramiento y contratación de personal de"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-35",
+      "Artículo 35. Plantillas presupuestarias del personal do"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-45",
+      "Artículo 45. Medidas de fomento del patrimonio históric"
     ]
   ],
   "multipantalla": [
@@ -52601,6 +52769,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-116",
       "Artículo 116. Medidas de seguimiento."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
     ]
   ],
   "muere": [
@@ -53531,6 +53705,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-80",
       "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
     ]
   ],
   "muda": [
@@ -53601,6 +53787,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
     ]
   ],
   "mutaciones": [
@@ -55107,6 +55305,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-55",
       "Artículo 55. Acceso en igualdad a la cultura."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "muera": [
@@ -58203,6 +58407,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
     ]
   ],
   "multicanales": [
@@ -58693,6 +58909,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "musgos": [
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-83",
+      "Artículo 83. Aprovechamientos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
+    ]
+  ],
+  "multiplicativamente": [
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
+    ]
+  ],
+  "mucopolisacaridosis": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

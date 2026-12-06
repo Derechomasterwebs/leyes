@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["y1"] = {
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
     ]
+  ],
+  "y16": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
   ]
 };

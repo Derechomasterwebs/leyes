@@ -9653,6 +9653,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-36",
       "Artículo 36. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-138",
+      "Artículo 138. Prescripción de infracciones y sanciones."
     ]
   ],
   "ejercitar": [
@@ -25907,6 +25913,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencia."
     ]
   ],
   "ejecutarse": [
@@ -31783,6 +31795,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-22",
       "Artículo 22. Derecho de rectificación."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title6",
+      "art-21",
+      "Artículo 21. Determinación de la participación de las e"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-85",
+      "Artículo 85. Expediente de actuación de protección de n"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-22",
+      "Artículo 22. Patronato."
     ]
   ],
   "ejecutoriedad": [
@@ -31911,6 +31941,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades y prerrogativas."
     ]
   ],
   "ejecutan": [
@@ -37357,6 +37393,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-53",
+      "Artículo 53. Gestión de los espacios naturales protegid"
     ]
   ],
   "ejecutase": [
@@ -40773,6 +40815,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-23",
       "Artículo 23. Atribuciones."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Abogacía General de la Junta de Extre"
     ]
   ],
   "ejercio": [
@@ -43209,6 +43257,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-115",
       "Artículo 115. Excepciones a las prohibiciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
     ]
   ],
   "ejemplaridad": [
@@ -44287,6 +44341,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-69",
       "Artículo 69. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-36",
+      "Artículo 36. Justificación del cumplimiento de la final"
     ]
   ],
   "ejerciente": [
@@ -45607,6 +45667,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-141",
       "Artículo 141. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-24",
+      "Artículo 24. Las patronas y los patronos."
     ]
   ],
   "ejecutoriados": [
@@ -47761,6 +47827,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Valoración, selección y acceso a los docum"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
     ]
   ],
   "ejercerian": [
@@ -48273,6 +48345,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-38",
       "Artículo 38. Contenido."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-41",
+      "Artículo 41. Órganos de dirección, apoyo y colaboración"
     ]
   ],
   "ejerciere": [

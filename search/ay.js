@@ -5377,6 +5377,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-36",
       "Artículo 36. Cuerpos especiales."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuerpos especiales."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de los cuerpos especiales."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-14",
+      "Artículo 14. Escalas de los cuerpos especiales."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos de titulación de acceso a los c"
     ]
   ],
   "ayudarse": [
@@ -5973,6 +5997,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-94",
       "Artículo 94. Promoción industrial."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-111",
+      "Artículo 111. Perspectiva e igualdad de género y respet"
     ]
   ],
   "ayude": [
@@ -6191,6 +6221,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyos durante la atención educativa."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-60",
+      "Artículo 60. Plan Director de Red Natura 2000 de Euskad"
     ]
   ],
   "ayudara": [
@@ -6241,6 +6277,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-44",
       "Artículo 44. Protección de la imagen."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
     ]
   ],
   "ayudarles": [
@@ -6491,6 +6533,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-29",
       "Artículo 29. Asunción de responsabilidades."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
     ]
   ],
   "ayudantia": [
@@ -6771,6 +6819,38 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-64",
       "Artículo 64. Derechos y deberes de la ciudadanía."
+    ]
+  ],
+  "ayudassolvenciacovid": [
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-9",
+      "Artículo 9. Identificación, representación y firma de l"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-10",
+      "Artículo 10. Comunicaciones entre la Administración y l"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de las ayudas."
     ]
   ]
 };

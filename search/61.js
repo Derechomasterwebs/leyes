@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["61"] = {
       "art-26",
       "Artículo 26. Sanciones."
     ]
+  ],
+  "612f": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
   ]
 };

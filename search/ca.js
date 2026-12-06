@@ -24677,6 +24677,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho de información."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "capaces": [
@@ -28255,6 +28261,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-98",
       "Artículo 98. Notificaciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-79",
+      "Artículo 79. Desembarco."
     ]
   ],
   "cautelar": [
@@ -29201,6 +29213,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-78",
       "Artículo 78. Restauración de zonas forestales incendiad"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la subvención."
     ]
   ],
   "cantidades": [
@@ -54947,6 +54977,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-12",
       "Artículo 12. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
     ]
   ],
   "cancelaran": [
@@ -57275,6 +57311,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18",
       "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "cautelarmente": [
@@ -60513,6 +60555,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-23",
+      "Artículo 23. Ejercicio de la pesca marítima profesional"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-30",
+      "Artículo 30. Ejercicio del marisqueo."
     ]
   ],
   "canceladas": [
@@ -63271,6 +63325,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Políticas activas en materia educativa."
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad Interconti"
     ]
   ],
   "caracterizan": [
@@ -63699,6 +63759,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-72",
       "Artículo 72. Tipología de las disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-51",
+      "Artículo 51. Paisaje natural protegido."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "calificaciones": [
@@ -89697,6 +89769,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-18",
+      "Artículo 18. Regla especial de determinación del consum"
     ]
   ],
   "carentes": [
@@ -96253,6 +96331,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-78",
       "Artículo 78. Acceso a servicios bancarios en el medio r"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
     ]
   ],
   "canje": [
@@ -101143,6 +101227,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-150",
       "Artículo 150. Selección de familias adoptantes y prepar"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-17",
+      "Artículo 17. Fomento del oficio de palmerero/a en el ma"
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-3",
+      "Artículo 3. De la Dirección de la Abogacía General de l"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-4",
+      "Artículo 4. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese y suspensión de funciones."
     ]
   ],
   "casinos": [
@@ -101931,6 +102039,84 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-46",
       "Artículo 46. Empresas titulares de casinos y salas de b"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaraciones responsables, comunicaciones"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-14",
+      "Artículo 14. Organización y explotación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-19",
+      "Artículo 19. Locales."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-52",
+      "Artículo 52. Pago."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "cable": [
@@ -107523,6 +107709,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-74",
       "Artículo 74. Embargo de bienes y derechos."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-5",
+      "Artículo 5. Del ejercicio de acciones judiciales."
     ]
   ],
   "cataluna": [
@@ -114931,6 +115123,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho a la participación social y al aso"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title4",
+      "art-16",
+      "Artículo 16. Promoción por las Administraciones pública"
     ]
   ],
   "catastral": [
@@ -119635,6 +119833,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-71",
       "Artículo 71. Participación pública por medios electróni"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejo Andaluz de Niñas, Niños y Adolesce"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-71",
+      "Artículo 71. Convenios."
     ]
   ],
   "capitalizacion": [
@@ -121437,6 +121647,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-78",
       "Artículo 78. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos a cumplir para alcanzar la condi"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "causaren": [
@@ -122347,6 +122569,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-7",
+      "Artículo 7. Equidad."
     ]
   ],
   "canalice": [
@@ -124719,6 +124947,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-19",
       "Artículo 19. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
     ]
   ],
   "campana": [
@@ -127675,6 +127909,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Publicación en el Catálogo de Procedimiento"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "calculado": [
@@ -129347,6 +129587,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-36",
+      "Artículo 36. Acciones de formación y divulgación."
     ]
   ],
   "calificaran": [
@@ -133631,6 +133889,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-39",
       "Artículo 39. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title7",
+      "art-28",
+      "Artículo 28. Liquidación de las aportaciones."
     ]
   ],
   "catastroficos": [
@@ -133957,6 +134221,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-5",
+      "Artículo 5. Función social."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "calidades": [
@@ -136647,6 +136923,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-117",
       "Artículo 117. Catálogo Riojano de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
     ]
   ],
   "calificadora": [
@@ -141377,6 +141659,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
     ]
   ],
   "cargaderos": [
@@ -147005,6 +147293,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "carpinteria": [
@@ -147885,6 +148179,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "casa": [
@@ -149723,6 +150023,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-85",
+      "Artículo 85. Control de la comercialización."
     ]
   ],
   "carburantes": [
@@ -152587,6 +152893,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-45",
       "Artículo 45. Objetivos de reducción de plásticos y enva"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-27",
+      "Artículo 27. Juego del bingo."
     ]
   ],
   "capturas": [
@@ -154157,6 +154469,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-64",
       "Artículo 64. Pago mediante tarjeta."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "caduca": [
@@ -155117,6 +155435,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-50",
+      "Artículo 50. Devengo."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-51",
+      "Artículo 51. Gestión de la tasa."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-52",
+      "Artículo 52. Pago."
     ]
   ],
   "calcularse": [
@@ -155725,6 +156073,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-14",
       "Artículo 14. Transferencias o aportaciones a determinad"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios de graduación de los incumplimie"
     ]
   ],
   "cargada": [
@@ -157273,6 +157627,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-32",
       "Artículo 32. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
     ]
   ],
   "cadiz": [
@@ -160289,6 +160655,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Educación Secundaria Obligatoria y Bachill"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calificador": [
@@ -162009,6 +162381,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-52",
       "Artículo 52. Coordinación de funciones."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2021-6050",
+      "title1",
+      "art-1",
+      "Artículo 1. Disolución."
+    ],
+    [
+      "BOE-A-2021-6050",
+      "title1",
+      "art-2",
+      "Artículo 2. Inscripción en el Registro de Colegios Prof"
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "caben": [
@@ -164797,6 +165199,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-23",
       "Artículo 23. Permiso de inicio."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-72",
+      "Artículo 72. Catálogo Vasco de Especies Exóticas Invaso"
     ]
   ],
   "castigado": [
@@ -168671,6 +169079,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
     ]
   ],
   "catedratico": [
@@ -172119,6 +172533,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-18",
+      "Artículo 18. Sistema de información e indicadores sobre"
     ]
   ],
   "catastrales": [
@@ -173533,6 +173959,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-54",
       "Artículo 54. Corporación Radio y Televisión de Galicia."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la educación y a la atención edu"
     ]
   ],
   "canarios": [
@@ -174123,6 +174561,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho de sufragio activo."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas y actuaciones en el ámbito laboral"
     ]
   ],
   "causada": [
@@ -174713,6 +175169,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio de la libertad de elección."
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title3",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la compensación en contratos de"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
     ]
   ],
   "caudal": [
@@ -178299,6 +178785,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad Interconti"
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y organización académica."
     ]
   ],
   "catedras": [
@@ -182471,6 +182981,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-43",
       "Artículo 43. Prohibiciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
     ]
   ],
   "cantado": [
@@ -183215,6 +183731,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-21",
       "Artículo 21. Declaración de interés nacional."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "caducada": [
@@ -183643,6 +184165,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-25",
       "Artículo 25. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-37",
+      "Artículo 37. Duración y prórrogas."
     ]
   ],
   "caducado": [
@@ -185459,6 +185987,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "captaciones": [
@@ -186735,6 +187269,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-132",
       "Artículo 132. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "cambiado": [
@@ -191773,6 +192319,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-32",
       "Artículo 32. Vedados de caza."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-70",
+      "Artículo 70. Medidas de protección de especies amenazad"
     ]
   ],
   "canto": [
@@ -192329,6 +192887,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos a cumplir para alcanzar la condi"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
     ]
   ],
   "capitalistas": [
@@ -195429,6 +196023,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "camiones": [
@@ -197315,6 +197921,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-18",
       "Artículo 18. Fórmula de reparto del Fondo de Cohesión T"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
     ]
   ],
   "calentamiento": [
@@ -200213,6 +200825,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de los servicios de los ecosistema"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-71",
+      "Artículo 71. Especies autóctonas extinguidas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-79",
+      "Artículo 79. Cría en cautividad de especies de la fauna"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-82",
+      "Artículo 82. Taxidermia."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "cargoso": [
@@ -200507,6 +201149,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de cautela y protección."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "calentadas": [
@@ -201383,6 +202043,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-36",
       "Artículo 36. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigencia de las medidas en materia de trans"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "cajetilla": [
@@ -206379,6 +207063,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de limitación a la densidad ganader"
     ]
   ],
   "captara": [
@@ -208733,6 +209423,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-65",
       "Artículo 65. Transporte de piezas de caza muertas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-113",
+      "Artículo 113. Criterios de graduación de las sanciones."
     ]
   ],
   "canalizados": [
@@ -208925,6 +209627,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Objeto de la planificación."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de elaboración y aprobación."
     ]
   ],
   "calibrar": [
@@ -209273,6 +209981,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimientos de hostelería."
     ]
   ],
   "cambiantes": [
@@ -209457,6 +210171,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
     ]
   ],
   "capacitan": [
@@ -213479,6 +214199,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Protección contra la violencia."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
     ]
   ],
   "castigos": [
@@ -213625,6 +214351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
     ]
   ],
   "cabida": [
@@ -214131,6 +214863,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines Generales."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "castigo": [
@@ -214307,6 +215045,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "cautividad": [
@@ -215095,6 +215839,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-61",
       "Artículo 61. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-75",
+      "Artículo 75. Excepciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-78",
+      "Artículo 78. Centros de recuperación de fauna silvestre"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-79",
+      "Artículo 79. Cría en cautividad de especies de la fauna"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "cartografias": [
@@ -216297,6 +217071,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-14",
+      "Artículo 14. Organización y explotación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
     ]
   ],
   "cabia": [
@@ -216987,6 +217797,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "canalizan": [
@@ -218701,6 +219523,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicio de Vigilancia e Inspección."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de organización y funci"
     ]
   ],
   "canjearse": [
@@ -219227,6 +220061,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "caladeros": [
@@ -224965,6 +225805,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
     ]
   ],
   "cacea": [
@@ -227691,6 +228537,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-39",
       "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title5",
+      "art-19",
+      "Artículo 19. Del personal de las entidades del Tercer S"
     ]
   ],
   "casilla": [
@@ -227891,6 +228743,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-41",
       "Artículo 41. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-37",
+      "Artículo 37. Documentación que se debe acompañar a la s"
     ]
   ],
   "cacion": [
@@ -228243,6 +229101,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-52",
+      "Artículo 52. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "caudillo": [
@@ -228477,6 +229365,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación, delimitación y extensión de l"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos de las entidades beneficiarias."
     ]
   ],
   "cargamentos": [
@@ -228721,6 +229615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-29",
       "Artículo 29. Gestión de otras poblaciones urbanas de an"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-17",
+      "Artículo 17. Capacitación profesional para el adiestram"
     ]
   ],
   "canela": [
@@ -229615,6 +230515,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-18",
+      "Artículo 18. Identificaciones y acreditaciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento de reconocimiento de la cond"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-20",
+      "Artículo 20. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-50",
+      "Artículo 50. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-51",
+      "Artículo 51. Deporte, ocio y tiempo libre."
     ]
   ],
   "cajitas": [
@@ -229831,6 +230773,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-71",
       "Artículo 71. Movilidad y transporte."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de obligaciones de servicio pú"
     ]
   ],
   "careciesen": [
@@ -233241,6 +234189,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de las personas ed"
     ]
   ],
   "catch": [
@@ -233847,6 +234813,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Internamiento o aislamiento de animales."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "carruseles": [
@@ -236477,6 +237455,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "campeo": [
@@ -236521,6 +237505,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-75",
       "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "cabaneras": [
@@ -238009,6 +238999,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-92",
       "Artículo 92. Inventario Arqueológico Regional."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "cardiopatia": [
@@ -238439,6 +239441,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "catas": [
@@ -238809,6 +239817,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "cascos": [
@@ -239175,6 +240189,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "cancho": [
@@ -242947,6 +243967,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-101",
       "Artículo 101. Programas de preparación para la vida ind"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-132",
+      "Artículo 132. Preparación para la vida independiente."
     ]
   ],
   "castrenses": [
@@ -243985,6 +245011,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-95",
       "Artículo 95. Finalidad y naturaleza."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento de inscripción en el Registr"
     ]
   ],
   "cateto": [
@@ -244981,6 +246013,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-94",
       "Artículo 94. Promoción industrial."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title5",
+      "art-70",
+      "Artículo 70. La Federación de Cofradías de Pescadores d"
     ]
   ],
   "castanas": [
@@ -249109,6 +250147,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "capturara": [
@@ -249231,6 +250275,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Caracterización de las zonas rurales."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "capilaridad": [
@@ -249373,6 +250423,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-20",
       "Artículo 20. La Unidad de Enfermedades Profesionales."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "capturarse": [
@@ -249507,6 +250563,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. La Estrategia Vasca en materia de Juventud"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-68",
+      "Artículo 68. Finalidad de la prevención."
     ]
   ],
   "cabuyeria": [
@@ -249657,6 +250719,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "caducos": [
@@ -250079,6 +251147,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "caratulas": [
@@ -251163,6 +252237,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2022-3600",
+      "title1",
+      "art-1",
+      "Artículo 1. Transformación de fundación del sector públ"
     ]
   ],
   "caspe": [
@@ -252906,6 +253986,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -254883,6 +255969,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-19",
       "Artículo 19. Apoyo al desarrollo rural desde los Fondos"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-68",
+      "Artículo 68. Especies Silvestres en Régimen de Protecci"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-71",
+      "Artículo 71. Especies autóctonas extinguidas."
     ]
   ],
   "carromatos": [
@@ -254915,6 +256019,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las empresas."
     ]
   ],
   "cantemos": [
@@ -255241,6 +256351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "canchas": [
@@ -255461,6 +256577,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "calida": [
@@ -255525,6 +256647,58 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Recursos de intervención en atención tempr"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
+    ]
+  ],
+  "caminales": [
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
+    ]
+  ],
+  "calizos": [
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
+    ]
+  ],
+  "calidez": [
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-108",
+      "Artículo 108. El acogimiento residencial."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-109",
+      "Artículo 109. Centros de protección de menores."
+    ]
+  ],
+  "canalempresa": [
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento de inscripción en el Registr"
+    ]
+  ],
+  "carboxilasa": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

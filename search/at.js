@@ -8205,6 +8205,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-29",
       "Artículo 29. Devolución en el régimen general."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-149",
+      "Artículo 149. Órganos competentes."
     ]
   ],
   "atribuciones": [
@@ -12873,6 +12879,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Centros de Desarrollo Infantil y Atención "
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-20",
+      "Artículo 20. Cualificación de las personas profesionale"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-66",
+      "Artículo 66. Protección frente a adicciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-125",
+      "Artículo 125. Servicios de atención posadoptiva."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-131",
+      "Artículo 131. Niños, niñas y adolescentes migrantes no "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-58",
+      "Artículo 58. Concepto y régimen general de acción conce"
     ]
   ],
   "atiendan": [
@@ -20231,6 +20273,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-52",
       "Artículo 52. Compensaciones económicas a favor de ayunt"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y deberes de las personas miembro"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-26",
+      "Artículo 26. Miembros de los órganos colegiados."
     ]
   ],
   "atendera": [
@@ -27145,6 +27199,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas de colaboración y cooperación."
     ]
   ],
   "atribuibles": [
@@ -28445,6 +28505,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "atribuible": [
@@ -30975,6 +31041,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-34",
       "Artículo 34. Nombramientos y contrataciones de personal"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title5",
+      "art-18",
+      "Artículo 18. Definición y objetivo."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios esenciales digitales."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-25",
+      "Artículo 25. Compromisos de gasto de carácter plurianua"
     ]
   ],
   "atribuyendola": [
@@ -35561,6 +35651,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-10",
       "Artículo 10. Juegos y apuestas prohibidos."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-26",
+      "Artículo 26. El Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-40",
+      "Artículo 40. Defensa de los derechos."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglamentación."
     ]
   ],
   "atendran": [
@@ -36217,6 +36331,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-118",
       "Artículo 118. Medidas de vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
     ]
   ],
   "atenuando": [
@@ -37079,6 +37199,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
     ]
   ],
   "atlas": [
@@ -37275,6 +37401,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Índice de riesgo diario de incendio forest"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
     ]
   ],
   "atribuirsele": [
@@ -39059,6 +39191,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-26",
+      "Artículo 26. El Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "atane": [
@@ -39595,6 +39757,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-37",
       "Artículo 37. Derechos de las asociaciones u organizacio"
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-6",
+      "Artículo 6. Gastos plurianuales."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación anticipada de expedientes de ga"
     ]
   ],
   "atraviesen": [
@@ -40385,6 +40565,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
     ]
   ],
   "atarjeas": [
@@ -41737,6 +41923,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-29",
       "Artículo 29. Eficiencia energética de las edificaciones"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "atenderlo": [
@@ -43145,6 +43337,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title5",
+      "art-72",
+      "Artículo 72. Régimen económico, contable y presupuestar"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-41",
+      "Artículo 41. Incumplimiento de resoluciones."
     ]
   ],
   "atraiga": [
@@ -43523,6 +43727,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de los servicios de los ecosistema"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
     ]
   ],
   "atendiendose": [
@@ -43911,6 +44121,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-146",
       "Artículo 146. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
     ]
   ],
   "ataque": [
@@ -45951,6 +46167,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "aterrizajes": [
@@ -46497,6 +46719,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones en materia de reestructuraci"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios esenciales digitales."
     ]
   ],
   "aticos": [
@@ -48149,6 +48377,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones de los cuerpos de Policía local."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "atenuara": [
@@ -50773,6 +51007,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-231",
       "Artículo 231. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title3",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
     ]
   ],
   "atunes": [
@@ -50975,6 +51215,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-86",
       "Artículo 86. Procedimiento para la declaración de desam"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-14",
+      "Artículo 14. Fundaciones pendientes de inscripción."
     ]
   ],
   "atentatorio": [
@@ -51331,6 +51583,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title13",
       "art-121",
       "Artículo 121. Disposiciones disciplinarias en el ámbito"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
     ]
   ],
   "atribuyendosele": [
@@ -51599,6 +51857,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-131",
       "Artículo 131. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "atentatorias": [
@@ -51679,6 +51943,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-38",
       "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "atravesarlos": [
@@ -52577,6 +52847,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-232",
       "Artículo 232. Deberes del personal de inspección."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
     ]
   ],
   "atadura": [
@@ -52729,6 +53005,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
     ]
   ],
   "atascos": [

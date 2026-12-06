@@ -12281,6 +12281,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Realización de pruebas diagnósticas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
     ]
   ],
   "vayan": [
@@ -14489,6 +14495,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación de los expedientes de modifica"
     ]
   ],
   "valorada": [
@@ -15331,6 +15343,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de valoración de la solicitud de "
     ]
   ],
   "validaciones": [
@@ -32971,6 +32989,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas específicas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-89",
+      "Artículo 89. Cese de la declaración de la situación de "
     ]
   ],
   "valorativas": [
@@ -33401,6 +33425,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-28",
+      "Artículo 28. Encargos a medios propios personificados."
     ]
   ],
   "valer": [
@@ -34629,6 +34659,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Renovación y cancelación de los títulos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-23",
+      "Artículo 23. Vigencia."
     ]
   ],
   "validas": [
@@ -36229,6 +36265,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "variaran": [
@@ -37223,6 +37271,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-20",
+      "Artículo 20. Criterios de adjudicación."
     ]
   ],
   "valorados": [
@@ -39601,6 +39655,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-43",
       "Artículo 43. Depósitos de medicamentos de centros sanit"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
     ]
   ],
   "valencia": [
@@ -42639,6 +42699,78 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. Carta de servicios y contrato programa."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2021-6050",
+      "title1",
+      "art-2",
+      "Artículo 2. Inscripción en el Registro de Colegios Prof"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-33",
+      "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-55",
+      "Artículo 55. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-66",
+      "Artículo 66. Colaboración de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-67",
+      "Artículo 67. Colaboración del sector público instrument"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-70",
+      "Artículo 70. Colaboración."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-78",
+      "Artículo 78. Actuaciones de promoción."
     ]
   ],
   "valencianidad": [
@@ -43447,6 +43579,72 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de las víctimas y sus familiares."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza incondicionada del Fondo de Coop"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-33",
+      "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-55",
+      "Artículo 55. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-66",
+      "Artículo 66. Colaboración de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-67",
+      "Artículo 67. Colaboración del sector público instrument"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-70",
+      "Artículo 70. Colaboración."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-75",
+      "Artículo 75. Cooperación con órganos vinculados a las u"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-78",
+      "Artículo 78. Actuaciones de promoción."
     ]
   ],
   "valencianes": [
@@ -43641,6 +43839,204 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica de la institución."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-4",
+      "Artículo 4. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones de intereses y de bienes y ad"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-9",
+      "Artículo 9. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-13",
+      "Artículo 13. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese y suspensión de funciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-41",
+      "Artículo 41. Incumplimiento de resoluciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-42",
+      "Artículo 42. Exigencia y determinación de responsabilid"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-45",
+      "Artículo 45. Denegación motivada."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title4",
+      "art-49",
+      "Artículo 49. Impulso para la interposición de recursos "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-51",
+      "Artículo 51. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-53",
+      "Artículo 53. Exposición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-54",
+      "Artículo 54. Publicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-55",
+      "Artículo 55. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-57",
+      "Artículo 57. Exposición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-58",
+      "Artículo 58. Publicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-61",
+      "Artículo 61. Exposición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-62",
+      "Artículo 62. Publicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-63",
+      "Artículo 63. Comparecencias a instancia de la persona t"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-64",
+      "Artículo 64. Comparecencias a instancia de las Corts Va"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-83",
+      "Artículo 83. Publicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-85",
+      "Artículo 85. La Secretaría General."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-89",
+      "Artículo 89. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-91",
+      "Artículo 91. Examen de las cuentas."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-92",
+      "Artículo 92. Régimen jurídico."
     ]
   ],
   "valldigna": [
@@ -43945,6 +44341,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-110",
+      "Artículo 110. Colaboración social."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title7",
+      "art-28",
+      "Artículo 28. Vacaciones, licencias y permisos."
     ]
   ],
   "valorarlo": [
@@ -44853,6 +45261,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-68",
       "Artículo 68. Derechos y deberes de las personas acogedo"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-92",
+      "Artículo 92. Atención inmediata."
     ]
   ],
   "vacacional": [
@@ -46957,6 +47371,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
     ]
   ],
   "variado": [
@@ -47373,6 +47793,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. Revisión."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Documento Fundacional o d"
     ]
   ],
   "variedades": [
@@ -53345,6 +53771,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-74",
       "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
     ]
   ],
   "variados": [
@@ -54751,6 +55183,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
     ]
   ],
   "varsovia": [
@@ -58885,6 +59323,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de limitación a la densidad ganader"
     ]
   ],
   "valorizara": [
@@ -59801,6 +60245,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-89",
       "Artículo 89. Sistema de Información en Salud Pública de"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vaga": [
@@ -60633,6 +61083,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Interinstitucional para la Raciona"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-71",
+      "Artículo 71. Especies autóctonas extinguidas."
     ]
   ],
   "valija": [
@@ -62193,6 +62649,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación de las diputaciones provincia"
     ]
   ],
   "vacas": [
@@ -63577,6 +64039,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "vacunadas": [
@@ -65179,6 +65647,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-25",
       "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-65",
+      "Artículo 65. Colaboración con las instituciones estatut"
     ]
   ],
   "valorizaran": [

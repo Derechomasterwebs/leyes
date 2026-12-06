@@ -8251,6 +8251,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-12",
       "Artículo 12. Normas de utilización del logotipo de los "
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones."
     ]
   ],
   "localizara": [
@@ -10079,6 +10085,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-59",
       "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-16",
+      "Artículo 16. Planificación de actuaciones, recursos y e"
     ]
   ],
   "lograrlos": [
@@ -11603,6 +11615,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "localizarse": [
@@ -11773,6 +11791,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
     ]
   ],
   "lonjas": [
@@ -12231,6 +12255,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-81",
+      "Artículo 81. Primera venta."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-82",
+      "Artículo 82. Lonjas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-84",
+      "Artículo 84. Transporte de los productos pesqueros."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-103",
+      "Artículo 103. Sujetos responsables."
     ]
   ],
   "localizados": [
@@ -13457,6 +13511,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios aplicables a la creación y trans"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-18",
+      "Artículo 18. Tramitación de urgencia y utilización del "
     ]
   ],
   "logisticas": [
@@ -13909,6 +13969,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-77",
       "Artículo 77. Comercio de proximidad."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "logren": [
@@ -14603,6 +14669,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-49",
       "Artículo 49. Empresas concesionarias de loterías y sort"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-26",
+      "Artículo 26. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-4",
+      "Artículo 4. Fondo de premios."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-6",
+      "Artículo 6. Fondo de loterías para la prosperidad y coh"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividad de comercialización y distribució"
     ]
   ],
   "logopedas": [
@@ -21333,6 +21429,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-104",
       "Artículo 104. Destino del decomiso de los artes, aparej"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-34",
+      "Artículo 34. Comercialización de capturas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title5",
+      "art-69",
+      "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-80",
+      "Artículo 80. Control previo de los productos frescos de"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-83",
+      "Artículo 83. Control de ventas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-113",
+      "Artículo 113. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "logrono": [
@@ -21951,6 +22089,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-43",
       "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "locomotores": [
@@ -22451,6 +22601,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-58",
+      "Artículo 58. Modificación de la Ley 5/2011, de 26 de di"
     ]
   ],
   "loteria": [
@@ -22699,6 +22867,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-12",
       "Artículo 12. Juego del bingo."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-26",
+      "Artículo 26. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización y gestión del juego de lotería"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-3",
+      "Artículo 3. Gestión de los ingresos públicos de la Admi"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-6",
+      "Artículo 6. Fondo de loterías para la prosperidad y coh"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividad de comercialización y distribució"
     ]
   ],
   "locuciones": [
@@ -24879,6 +25083,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización y gestión del juego de lotería"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title1",
+      "art-2",
+      "Artículo 2. Loteries de Catalunya, SAU. Régimen jurídic"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-3",
+      "Artículo 3. Gestión de los ingresos públicos de la Admi"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-4",
+      "Artículo 4. Fondo de premios."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-5",
+      "Artículo 5. Fondo de reserva para la mejora de premios."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title3",
+      "art-7",
+      "Artículo 7. Actividad de comercialización y distribució"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title3",
+      "art-8",
+      "Artículo 8. Atribución excepcional de competencias admi"
     ]
   ],
   "logisticamente": [
@@ -25006,6 +25252,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
   "logaritmicas": [
     [
       "BOE-A-2021-14237",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2021-9353",
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."

@@ -87,6 +87,24 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title5",
       "art-58",
       "Artículo 58. Materiales naturales procedentes de la ind"
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-10",
+      "Artículo 10. Personas beneficiarias y devengo."
     ]
   ],
   "pco2l": [

@@ -8371,6 +8371,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-97",
+      "Artículo 97. Plan individualizado de protección."
     ]
   ],
   "historica": [
@@ -10945,6 +10951,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "hidraulicos": [
@@ -21887,6 +21917,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-50",
       "Artículo 50. Responsabilidad de las personas administra"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-26",
+      "Artículo 26. Responsabilidad de las patronas y los patr"
     ]
   ],
   "hipotecaria": [
@@ -27209,6 +27245,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-37",
       "Artículo 37. El consejo rector y los administradores. C"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-36",
+      "Artículo 36. Plazo, forma de presentación y subsanación"
     ]
   ],
   "hipotecarias": [
@@ -28335,6 +28377,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hicieren": [
@@ -28649,6 +28709,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "hicieran": [
@@ -29203,6 +29269,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-127",
       "Artículo 127. Actualización de la valoración."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la identidad."
     ]
   ],
   "hitos": [
@@ -32277,6 +32355,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-36",
+      "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-46",
+      "Artículo 46. Fomento de la acuicultura."
     ]
   ],
   "hidrologico": [
@@ -38649,6 +38757,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-49",
       "Artículo 49. Expedientes electrónicos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-79",
+      "Artículo 79. Cría en cautividad de especies de la fauna"
     ]
   ],
   "hibridaciones": [
@@ -39459,6 +39573,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-18",
       "Artículo 18. Circunscripciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "higienica": [
@@ -40541,6 +40661,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "hito": [
@@ -41049,6 +41175,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de los servicios de los ecosistema"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "hidromorfologicas": [
@@ -43103,6 +43235,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-45",
       "Artículo 45. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-55",
+      "Artículo 55. Exenciones."
     ]
   ],
   "hidromasaje": [
@@ -45287,6 +45431,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title8",
+      "art-92",
+      "Artículo 92. Las actividades de buceo."
     ]
   ],
   "hihi305": [
@@ -46195,6 +46345,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y naturaleza jurídica."
     ]
   ],
   "hidroalcoholicas": [
@@ -47219,6 +47381,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "histoenzimologicas": [
@@ -47559,6 +47727,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ]
+  ],
+  "hiperfenilalaninemias": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "hidroxiacil": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "hipotiroidismo": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

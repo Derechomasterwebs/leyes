@@ -134,5 +134,13 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-228",
       "Artículo 228. Bienes integrantes."
     ]
+  ],
+  "121b": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones en los créditos del capítul"
+    ]
   ]
 };

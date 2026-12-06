@@ -2597,6 +2597,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-48",
       "Artículo 48. Autorizaciones y concesiones del dominio p"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title7",
+      "art-87",
+      "Artículo 87. La formación del sector profesional."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title7",
+      "art-88",
+      "Artículo 88. Formación en actividades náutico-deportiva"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title7",
+      "art-90",
+      "Artículo 90. Títulos acreditativos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title7",
+      "art-91",
+      "Artículo 91. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-101",
+      "Artículo 101. Objeto."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-118",
+      "Artículo 118. Medidas provisionales."
     ]
   ],
   "nacional": [
@@ -4571,6 +4619,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "navegaciones": [
@@ -11193,6 +11253,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title7",
+      "art-87",
+      "Artículo 87. La formación del sector profesional."
     ]
   ],
   "naval": [
@@ -12591,6 +12657,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "naufragados": [
@@ -17285,6 +17363,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Actuaciones del Sistema Sanitario Público "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "nacido": [
@@ -19817,6 +19901,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-22",
       "Artículo 22. Pleno."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-23",
+      "Artículo 23. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-26",
+      "Artículo 26. Miembros de los órganos colegiados."
     ]
   ],
   "nauticos": [
@@ -24623,6 +24719,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad Interconti"
     ]
   ],
   "navegado": [
@@ -26191,6 +26293,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento ordinario y medidas provisio"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a recibir el programa de cribado ne"
     ]
   ],
   "nacionalizado": [
@@ -26545,6 +26659,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la identidad."
     ]
   ],
   "naturalmente": [
@@ -27797,6 +27917,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Reconocimiento y prohibición de discriminac"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "naceran": [
@@ -28435,6 +28561,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-170",
       "Artículo 170. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "navegantes": [
@@ -29903,6 +30035,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
     ]
   ],
   "naturalizadas": [
@@ -30673,6 +30811,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho a la identidad de género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "naufragada": [
@@ -32447,6 +32597,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-19",
       "Artículo 19. Estadística y estudios."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas Anuales de Estadística."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación del Plan de Estadística 2021-202"
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-11",
+      "Artículo 11. El Sistema de Indicadores Público de Navar"
     ]
   ],
   "nafar": [
@@ -32517,6 +32685,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-27",
+      "Artículo 27. Ejercicio de la pesca marítima recreativa."
     ]
   ],
   "nacra": [

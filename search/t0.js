@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["t0"] = {
       "art-136",
       "Artículo 136. Modificación de la tasa por ocupación pri"
     ]
+  ],
+  "t010": [
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ]
   ]
 };

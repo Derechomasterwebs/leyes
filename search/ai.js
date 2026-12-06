@@ -3253,6 +3253,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-25",
+      "Artículo 25. Compatibilidad de las subvenciones."
     ]
   ],
   "aislada": [

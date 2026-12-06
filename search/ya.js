@@ -1245,6 +1245,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-30",
       "Artículo 30. Contribuyentes."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos pasivos."
     ]
   ],
   "yacente": [

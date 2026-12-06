@@ -13651,6 +13651,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-29",
       "Artículo 29. Necesidades de las personas LGTBI en el si"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-31",
+      "Artículo 31. Régimen de control de los expedientes de g"
     ]
   ],
   "verificacion": [
@@ -20799,6 +20811,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title9",
+      "art-98",
+      "Artículo 98. Inspección."
     ]
   ],
   "veracidad": [
@@ -31045,6 +31063,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-24",
+      "Artículo 24. Investigación a instancia de parte."
     ]
   ],
   "veintidos": [
@@ -37709,6 +37733,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-35",
       "Artículo 35. Registro General de Identificación de Anim"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-86",
+      "Artículo 86. Información al consumidor."
     ]
   ],
   "veintisiete": [
@@ -38545,6 +38575,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-las-leyes",
       "Artículo único. Modificación del texto refundido de las"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "veintiseis": [
@@ -49337,6 +49373,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-28",
       "Artículo 28. Imputación de obligaciones."
+    ],
+    [
+      "BOE-A-2021-5269",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación excepcional de las fechas de ven"
     ]
   ],
   "veran": [
@@ -50595,6 +50637,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones del personal al servicio del"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
     ]
   ],
   "versen": [
@@ -55829,6 +55883,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-26",
+      "Artículo 26. Presentación y registro interno."
     ]
   ],
   "vencida": [
@@ -58703,6 +58769,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-25",
       "Artículo 25. Las Auditoras o Auditores de Cuentas."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "verificarse": [
@@ -64121,6 +64193,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Atención educativa para combatir el acoso "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-32",
+      "Artículo 32. Garantías del personal sanitario."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "venda": [
@@ -68635,6 +68719,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-41",
       "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-83",
+      "Artículo 83. Aprovechamientos."
     ]
   ],
   "vertederos": [
@@ -70355,6 +70445,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-las-leyes",
       "Artículo único. Modificación del texto refundido de las"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "veintiocho": [
@@ -72229,6 +72325,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-162",
       "Artículo 162. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
     ]
   ],
   "ventaja": [
@@ -73673,6 +73775,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Escolarización en centros de educación esp"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "venza": [
@@ -76703,6 +76811,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-86",
       "Artículo 86. Turismo."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación de las diputaciones provincia"
     ]
   ],
   "velando": [
@@ -79277,6 +79391,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-55",
       "Artículo 55. Inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "vegetacion": [
@@ -81139,6 +81259,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-27",
       "Artículo 27. Pensionista."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-49",
+      "Artículo 49. Protección de las personas trans e interse"
     ]
   ],
   "veda": [
@@ -81525,6 +81651,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "vendido": [
@@ -82583,6 +82715,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-31",
+      "Artículo 31. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-21",
+      "Artículo 21. Diagnóstico y adopción de iniciativas."
     ]
   ],
   "verazmente": [
@@ -83291,6 +83435,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-68",
+      "Artículo 68. Colaboraciones específicas en materia de t"
     ]
   ],
   "vertida": [
@@ -83479,6 +83629,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-63",
       "Artículo 63. Aguas regeneradas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "vende": [
@@ -87969,6 +88125,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title5",
+      "art-19",
+      "Artículo 19. Importe, contribución y distribución."
     ]
   ],
   "venideras": [
@@ -90169,6 +90331,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-26",
       "Artículo 26. Financiación pública."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "vertidas": [
@@ -90545,6 +90713,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-61",
       "Artículo 61. Disposiciones generales de vedas de pesca."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-85",
+      "Artículo 85. Control de la comercialización."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "vestigios": [
@@ -93389,6 +93581,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Atención educativa para combatir el acoso "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-32",
+      "Artículo 32. Garantías del personal sanitario."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-50",
+      "Artículo 50. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-51",
+      "Artículo 51. Deporte, ocio y tiempo libre."
     ]
   ],
   "velocipedos": [
@@ -98059,6 +98281,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
     ]
   ],
   "venturimetricos": [
@@ -98493,6 +98721,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "vehiculadas": [
@@ -99561,6 +99801,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-97",
       "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-109",
+      "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "vecindarios": [
@@ -99811,6 +100069,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-88",
       "Artículo 88. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "veci": [
@@ -100433,6 +100697,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ]
+  ],
+  "verdades": [
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-37",
+      "Artículo 37. Universidades."
     ]
   ]
 };

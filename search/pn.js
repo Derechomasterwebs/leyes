@@ -438,5 +438,19 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-113",
       "Artículo 113. Cuota tributaria."
     ]
+  ],
+  "pnc": [
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y devengo."
+    ]
   ]
 };

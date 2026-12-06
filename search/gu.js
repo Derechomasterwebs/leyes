@@ -5241,6 +5241,72 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-154",
       "Artículo 154. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-9",
+      "Artículo 9. Promoción, prevención, protección y apoyo a"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a los servicios sociales y a la at"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes relativos al ámbito familiar, educ"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-61",
+      "Artículo 61. Alcance general."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-87",
+      "Artículo 87. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-88",
+      "Artículo 88. Declaración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-151",
+      "Artículo 151. Relación con la jurisdicción civil y pena"
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsables."
     ]
   ],
   "guardadores": [
@@ -5999,6 +6065,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-154",
       "Artículo 154. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-5",
+      "Artículo 5. Responsables."
     ]
   ],
   "guardador": [
@@ -6381,6 +6453,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-34",
       "Artículo 34. Complementos individuales y complementos v"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
     ]
   ],
   "guardara": [
@@ -6905,6 +6989,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-31",
       "Artículo 31. Naturaleza, plazo, duración del escrutinio"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-144",
+      "Artículo 144. Graduación de las sanciones."
     ]
   ],
   "guardar": [
@@ -15057,6 +15153,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-42",
       "Artículo 42. Estímulo de la actividad científica e inno"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
     ]
   ],
   "guiada": [
@@ -15499,6 +15601,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-48",
       "Artículo 48. Buen gobierno."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "guardas": [
@@ -15951,6 +16059,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-58",
       "Artículo 58. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-133",
+      "Artículo 133. Sistema de información de protección a la"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-135",
+      "Artículo 135. Registro de Tutelas y Guardas de Andalucí"
     ]
   ],
   "guinovart": [
@@ -17489,6 +17609,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-37",
+      "Artículo 37. Deberes."
     ]
   ],
   "guepardo": [
@@ -17911,6 +18037,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-15",
       "Artículo 15. Fabricación de equipos de protección indiv"
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad y naturaleza jurídica."
     ]
   ],
   "guecho": [
@@ -20215,6 +20353,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "guenes": [

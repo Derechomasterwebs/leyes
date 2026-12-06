@@ -1266,5 +1266,19 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "sgim": [
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y devengo."
+    ]
   ]
 };

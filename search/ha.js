@@ -24735,6 +24735,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-109",
       "Artículo 109. Clases de conflictos y órganos competente"
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title3",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-59",
+      "Artículo 59. Publicidad registral."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
     ]
   ],
   "habilitadas": [
@@ -32557,6 +32575,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-27",
+      "Artículo 27. Ejercicio de la pesca marítima recreativa."
     ]
   ],
   "habilita": [
@@ -40269,6 +40293,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-33",
+      "Artículo 33. Abstención."
     ]
   ],
   "habitantes": [
@@ -44743,6 +44773,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Generación de créditos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-46",
+      "Artículo 46. Créditos de procedimientos de emergencia c"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios esenciales digitales."
     ]
   ],
   "habitaciones": [
@@ -52085,6 +52127,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-114",
       "Artículo 114. Operaciones finales."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title8",
+      "art-34",
+      "Artículo 34. Umbrales económicos del procedimiento abie"
     ]
   ],
   "habrian": [
@@ -54095,6 +54143,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Estructuras orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-28",
+      "Artículo 28. Encargos a medios propios personificados."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-30",
+      "Artículo 30. Obligaciones de las empresas beneficiarias"
     ]
   ],
   "hayanse": [
@@ -54369,6 +54435,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "harinas": [
@@ -55033,6 +55105,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-14",
       "Artículo 14. Sanciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-14",
+      "Artículo 14. Censos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-15",
+      "Artículo 15. Licencias."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-18",
+      "Artículo 18. Cambio temporal de actividad."
     ]
   ],
   "habiendolos": [
@@ -57045,6 +57135,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-71",
       "Artículo 71. Recogida de información y encuestas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title6",
+      "art-45",
+      "Artículo 45. Infracción tributaria por incumplimiento d"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracción tributaria por la no atención d"
     ]
   ],
   "hallada": [
@@ -58031,6 +58133,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-110",
       "Artículo 110. Servicio activo."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-55",
+      "Artículo 55. Vigencia y complementariedad de los planes"
     ]
   ],
   "habitan": [
@@ -58363,6 +58471,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-87",
       "Artículo 87. Promoción de la actividad física en el med"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-51",
+      "Artículo 51. Paisaje natural protegido."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-56",
+      "Artículo 56. Patronatos de parques naturales."
     ]
   ],
   "habilitando": [
@@ -59501,6 +59621,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejo Andaluz de Niñas, Niños y Adolesce"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
     ]
   ],
   "habilitaba": [
@@ -62823,6 +62955,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-35",
       "Artículo 35. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-19",
+      "Artículo 19. Alcance objetivo y subjetivo del Registro."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y garantía de cumplimi"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "hablantes": [
@@ -63603,6 +63753,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
     ]
   ],
   "habilito": [
@@ -64233,6 +64395,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos reproductivos de las personas tra"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-42",
+      "Artículo 42. Procedimiento para la revisión de la carga"
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y requisitos."
     ]
   ],
   "habitacional": [
@@ -65783,6 +65957,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-15",
       "Artículo 15. Las bibliotecas de los centros públicos de"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-54",
+      "Artículo 54. Derecho al deporte."
     ]
   ],
   "hacerle": [
@@ -67127,6 +67313,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Reducciones fiscales especiales para las ac"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-20",
+      "Artículo 20. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-24",
+      "Artículo 24. Supletoriedad."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
     ]
   ],
   "habitacionales": [
@@ -70279,6 +70501,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuantía de las ayudas y pago de las ayudas"
     ]
   ],
   "halladas": [
@@ -70317,6 +70545,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-40",
       "Artículo 40. Metodología de trabajo transversal y fases"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "hable": [
@@ -70779,6 +71013,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-14",
       "Artículo 14. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-32",
+      "Artículo 32. Concursos y juegos de conocimiento, estrat"
     ]
   ],
   "haciendolas": [

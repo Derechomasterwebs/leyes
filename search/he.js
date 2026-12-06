@@ -3957,6 +3957,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "herramientas": [
@@ -7623,6 +7629,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa acorde a la id"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-45",
+      "Artículo 45. Protección de la diversidad familiar."
     ]
   ],
   "hechas": [
@@ -10773,6 +10797,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-23",
       "Artículo 23. Exenciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-82",
+      "Artículo 82. Taxidermia."
     ]
   ],
   "herbicidas": [
@@ -11879,6 +11915,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "hemofilia": [
@@ -13803,6 +13845,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hereditaria": [
@@ -15873,6 +15921,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-60",
+      "Artículo 60. Deberes relativos al ámbito familiar, educ"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-47",
+      "Artículo 47. Violencia en el ámbito familiar."
     ]
   ],
   "heterogenea": [
@@ -17629,6 +17695,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones del derecho de acceso."
     ]
   ],
   "heladas": [
@@ -19259,6 +19331,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "hemicelulosa": [
@@ -19605,6 +19683,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "heterogeneo": [
@@ -23057,6 +23141,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "hemopatias": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

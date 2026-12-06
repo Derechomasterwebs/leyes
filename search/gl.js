@@ -559,6 +559,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y principios del Fondo de Cooperación"
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza incondicionada del Fondo de Coop"
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-9",
+      "Artículo 9. Líneas específicas del Fondo de Cooperación"
     ]
   ],
   "globales": [
@@ -4205,6 +4223,22 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ]
+  ],
+  "glicinuria": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ]
+  ],
+  "glutarica": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

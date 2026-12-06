@@ -17427,6 +17427,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. Comisión Técnica de Atención Temprana."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho a un entorno seguro."
     ]
   ],
   "planteadas": [
@@ -20561,6 +20567,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-58",
       "Artículo 58. Moción de censura y cuestión de confianza."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-30",
+      "Artículo 30. Admisión a trámite."
     ]
   ],
   "planteara": [
@@ -21447,6 +21459,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-66",
+      "Artículo 66. Asesoramiento a las fundaciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-33",
+      "Artículo 33. Resolución."
     ]
   ],
   "plantearse": [
@@ -22271,6 +22295,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-33",
       "Artículo 33. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-21",
+      "Artículo 21. Conflictos de atribuciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-47",
+      "Artículo 47. Objeto y contestación de consultas y solic"
     ]
   ],
   "planteamiento": [
@@ -23901,6 +23937,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-54",
       "Artículo 54. Reclamaciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-9",
+      "Artículo 9. Suspensión de funciones."
     ]
   ],
   "pluralidad": [
@@ -26821,6 +26875,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
     ]
   ],
   "plenaria": [
@@ -27549,6 +27609,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-64",
       "Artículo 64. Reunión Plenaria ejecutiva de entidades mi"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-153",
+      "Artículo 153. Comisión Bilateral de Cooperación Aragón-"
     ]
   ],
   "plenas": [
@@ -28049,6 +28115,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-33",
       "Artículo 33. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de organización y funci"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
     ]
   ],
   "pluralismo": [
@@ -28693,6 +28771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-59",
+      "Artículo 59. Los deberes de las niñas, niños y adolesce"
     ]
   ],
   "plen": [
@@ -32157,6 +32241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-47",
+      "Artículo 47. Derecho de la persona menor a ser oída y e"
     ]
   ],
   "planos": [
@@ -34067,6 +34157,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "plasticos": [
@@ -41973,6 +42069,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
     ]
   ],
   "pluripatologias": [
@@ -46177,6 +46291,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-41",
       "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-48",
+      "Artículo 48. Derecho de información."
     ]
   ],
   "plenarias": [
@@ -48975,6 +49095,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimiento de inclusión de inversiones "
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-37",
+      "Artículo 37. Declaración inicial de aprovechamientos de"
     ]
   ],
   "planificaciones": [
@@ -50213,6 +50345,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-51",
       "Artículo 51. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-47",
+      "Artículo 47. Destino de rentas e ingresos."
     ]
   ],
   "playa": [
@@ -50895,6 +51033,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "plantar": [
@@ -51219,6 +51375,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-31",
       "Artículo 31. Documentación de los planes territoriales "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-71",
+      "Artículo 71. Convenios."
     ]
   ],
   "ploidia": [
@@ -51591,6 +51753,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-19",
+      "Artículo 19. Anuncio de información previa."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-132",
+      "Artículo 132. Preparación para la vida independiente."
     ]
   ],
   "plurinacionales": [
@@ -52535,6 +52709,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
     ]
   ],
   "platanos": [
@@ -55189,6 +55369,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-120",
       "Artículo 120. Criterios generales de aplicación en los "
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigencia de las medidas en materia de trans"
     ]
   ],
   "plasencia": [
@@ -55915,6 +56101,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-116",
       "Artículo 116. Seguimiento del acogimiento."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "placards": [
@@ -56097,6 +56289,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-61",
       "Artículo 61. Técnicas de drenaje sostenibles."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-5",
+      "Artículo 5. Hecho imponible."
     ]
   ],
   "pliegues": [
@@ -56787,6 +56985,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-65",
       "Artículo 65. Actas de inspección."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de la aplicación de subvenci"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-28",
+      "Artículo 28. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
     ]
   ],
   "pluvio": [
@@ -57511,6 +57727,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-24",
       "Artículo 24. Derecho a un medio ambiente saludable y a "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho a un entorno seguro."
     ]
   ],
   "plantearen": [
@@ -58095,6 +58317,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-48",
       "Artículo 48. Principios del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "plasme": [
@@ -59303,6 +59537,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Administración independiente."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
     ]
   ],
   "pluripatologia": [

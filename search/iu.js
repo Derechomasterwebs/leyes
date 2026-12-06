@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title6",
       "art-31",
       "Artículo 31. Órganos de inspección."
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento de la condición de autoridad"
     ]
   ],
   "iupac": [

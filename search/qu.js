@@ -9335,6 +9335,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Uso de mascarillas."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-30",
+      "Artículo 30. Formación del personal sanitario."
     ]
   ],
   "quinientos": [
@@ -14961,6 +14967,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-22",
       "Artículo 22. Cese."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-4",
+      "Artículo 4. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-13",
+      "Artículo 13. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese y suspensión de funciones."
     ]
   ],
   "queja": [
@@ -19023,6 +19059,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Suspensión de la condición de perro de asis"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-20",
+      "Artículo 20. Suspensión de la condición de perro de asi"
     ]
   ],
   "quedado": [
@@ -25275,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "quebrantado": [
@@ -28005,6 +28053,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de aprobación del gasto y de"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "quieres": [
@@ -28817,6 +28877,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-74",
       "Artículo 74. Gestión censal de la tasa."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title7",
+      "art-27",
+      "Artículo 27. Preliquidación de las aportaciones."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title7",
+      "art-28",
+      "Artículo 28. Liquidación de las aportaciones."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title7",
+      "art-29",
+      "Artículo 29. Previsión y liquidación de los ajustes ent"
     ]
   ],
   "quirurgicos": [
@@ -29185,6 +29263,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "quirurgicas": [
@@ -29529,6 +29619,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo-prorroga-de-medidas-tributarias",
       "Artículo segundo. Prórroga de medidas tributarias."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-30",
+      "Artículo 30. Formación del personal sanitario."
     ]
   ],
   "queriendo": [
@@ -30451,6 +30553,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-11",
+      "Artículo 11. Entornos excluidos del derecho de acceso."
     ]
   ],
   "qualifications": [
@@ -31301,6 +31409,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "quedaria": [
@@ -32575,6 +32689,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-217",
       "Artículo 217. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title3",
+      "art-5",
+      "Artículo 5. Coeficiente de distribución vertical."
     ]
   ],
   "quedasen": [
@@ -35101,6 +35221,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-76",
       "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "quiste": [
@@ -35523,6 +35667,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "quistoduodenostomia": [
@@ -35741,6 +35891,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "queridas": [

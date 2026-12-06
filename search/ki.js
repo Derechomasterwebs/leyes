@@ -2505,6 +2505,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-11",
       "Artículo 11. Tipo impositivo."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "kioto": [
@@ -2737,6 +2743,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "kilometro": [
@@ -3423,6 +3435,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
     ]
   ],
   "kilotoneladas": [
@@ -3943,6 +3961,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "kioscos": [

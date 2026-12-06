@@ -14037,6 +14037,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-65",
       "Artículo 65. Valor del suelo de reserva obligatoria par"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "formulados": [
@@ -28085,6 +28091,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las empresas."
     ]
   ],
   "formados": [
@@ -28897,6 +28909,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Recursos económicos de la Agencia para la "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-131",
+      "Artículo 131. Niños, niñas y adolescentes migrantes no "
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-40",
+      "Artículo 40. Órganos delegados."
     ]
   ],
   "foro": [
@@ -46693,6 +46717,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-67",
       "Artículo 67. Contenido de los PORN."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y ámbito territorial."
     ]
   ],
   "formadas": [
@@ -49351,6 +49381,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-154",
       "Artículo 154. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-44",
+      "Artículo 44. Gestión de los créditos correspondientes a"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de valoración de la solicitud de "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
     ]
   ],
   "formularan": [
@@ -51157,6 +51205,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-58",
       "Artículo 58. Igualdad en el acceso a la educación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "formalizados": [
@@ -55169,6 +55229,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
     ]
   ],
   "forense": [
@@ -65857,6 +65929,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-35",
+      "Artículo 35. De la actuación inspectora."
     ]
   ],
   "forzoso": [
@@ -68175,6 +68253,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
     ]
   ],
   "fotografia": [
@@ -68795,6 +68879,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "formulase": [
@@ -77149,6 +77239,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-36",
+      "Artículo 36. Contratación de personal laboral con cargo"
     ]
   ],
   "forestalmente": [
@@ -78181,6 +78283,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
     ]
   ],
   "foso": [
@@ -80249,6 +80357,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-29",
       "Artículo 29. Protección de las personas jóvenes trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-48",
+      "Artículo 48. Protección de las personas jóvenes."
     ]
   ],
   "focos": [
@@ -81919,6 +82033,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-16",
       "Artículo 16. Los agentes."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title3",
+      "art-10",
+      "Artículo 10. Participación en políticas públicas."
     ]
   ],
   "fotovoltaicos": [
@@ -83493,6 +83613,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fortalezcan": [
@@ -84677,6 +84803,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fotografiarse": [
@@ -86027,6 +86159,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-18",
       "Artículo 18. Baja voluntaria de los socios."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-93",
+      "Artículo 93. Guarda provisional."
     ]
   ],
   "fotogramas": [
@@ -86191,6 +86329,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-6",
+      "Artículo 6. Declaración de zonas de protección."
     ]
   ],
   "formalizandose": [
@@ -87351,6 +87495,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-66",
+      "Artículo 66. Asesoramiento a las fundaciones."
     ]
   ],
   "fonemas": [
@@ -88085,6 +88235,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-109",
+      "Artículo 109. Centros de protección de menores."
     ]
   ],
   "focas": [
@@ -89423,6 +89579,20 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ]
+  ],
+  "foniatria": [
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ]
 };

@@ -17875,6 +17875,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-26",
+      "Artículo 26. Medición directa de la carga contaminante."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-36",
+      "Artículo 36. Acciones de formación y divulgación."
     ]
   ],
   "animo": [
@@ -26115,6 +26133,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-66",
       "Artículo 66. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-53",
+      "Artículo 53. Principios registrales."
     ]
   ],
   "anotadas": [
@@ -36341,6 +36365,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definición de lugar o centro de culto."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
     ]
   ],
   "analogica": [
@@ -55801,6 +55831,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title8",
+      "art-38",
+      "Artículo 38. Ampliación excepcional del plazo de vigenc"
     ]
   ],
   "anulables": [
@@ -56391,6 +56427,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-25",
       "Artículo 25. Delegación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-12",
+      "Artículo 12. Prohibición de delegación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-61",
+      "Artículo 61. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-62",
+      "Artículo 62. Revocación de actos administrativos."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-98",
+      "Artículo 98. Régimen jurídico."
     ]
   ],
   "anormalmente": [
@@ -57307,6 +57367,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17.Trámites, documentación y plazos de la eval"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-39",
+      "Artículo 39. Delimitación y cartografía."
     ]
   ],
   "anadido": [
@@ -59217,6 +59283,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-51",
       "Artículo 51. Objeto y beneficiarios."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones del derecho de acceso."
     ]
   ],
   "anadirse": [
@@ -63523,6 +63595,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Devengo."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-13",
+      "Artículo 13. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuantía de las ayudas y pago de las ayudas"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title7",
+      "art-24",
+      "Artículo 24. Especialidades en materia de bases regulad"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-27",
+      "Artículo 27. Tramitación anticipada de expedientes de g"
     ]
   ],
   "anticipadas": [
@@ -64645,6 +64741,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Resolución de las solicitudes."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-23",
+      "Artículo 23. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación de los expedientes de modifica"
     ]
   ],
   "anadidos": [
@@ -64941,6 +65049,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-5",
+      "Artículo 5. Fondo de reserva para la mejora de premios."
     ]
   ],
   "anticonceptivos": [
@@ -65835,6 +65949,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anadira": [
@@ -67563,6 +67683,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaración de carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-42",
+      "Artículo 42. Procedimiento para la revisión de la carga"
     ]
   ],
   "angulo": [
@@ -69875,6 +70007,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-22",
       "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "andalucia": [
@@ -70959,6 +71097,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-93",
       "Artículo 93. Registro de personal de la Administración "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "anularse": [
@@ -71579,6 +71723,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Autorización de nuevas oficinas de farmaci"
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "anuncie": [
@@ -74277,6 +74427,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-22",
       "Artículo 22. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-33",
+      "Artículo 33. Resolución."
     ]
   ],
   "ancianidad": [
@@ -75447,6 +75603,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-88",
+      "Artículo 88. Participación en otros entes."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-95",
+      "Artículo 95. Creación de organismos públicos autonómico"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-118",
+      "Artículo 118. Participación minoritaria en otras socied"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-121",
+      "Artículo 121. Creación y extinción."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-133",
+      "Artículo 133. Creación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-141",
+      "Artículo 141. Creación y extinción de fundaciones del s"
     ]
   ],
   "anticipen": [
@@ -75491,6 +75683,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-121",
       "Artículo 121. Normas básicas de la promoción."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
     ]
   ],
   "antifraude": [
@@ -77691,6 +77889,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "anomalas": [
@@ -79069,6 +79273,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-33",
       "Artículo 33. Participación pública."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "anticipaciones": [
@@ -80775,6 +80985,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-5",
+      "Artículo 5. Fondo de reserva para la mejora de premios."
     ]
   ],
   "antieconomicos": [
@@ -81043,6 +81259,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Autorización y disposición de gastos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-48",
+      "Artículo 48. Bajas por adjudicación de obras municipale"
     ]
   ],
   "analiticos": [
@@ -83723,6 +83945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la demanda de transporte."
     ]
   ],
   "anunciadores": [
@@ -84533,6 +84761,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-41",
       "Artículo 41. Fundaciones del sector público de la Comun"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "anhidro": [
@@ -84965,6 +85199,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones que afectan a la fauna cinegét"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-10",
+      "Artículo 10. De la Comisión de Juegos de Castilla-La Ma"
     ]
   ],
   "anticompetitivas": [
@@ -85951,6 +86191,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-63",
       "Artículo 63. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-42",
+      "Artículo 42. Procedimiento para la revisión de la carga"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
     ]
   ],
   "anestesia": [
@@ -86669,6 +86921,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-65",
       "Artículo 65. Análisis de una única muestra."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-21",
+      "Artículo 21. Observatorio de la Infancia y Adolescencia"
     ]
   ],
   "antropologico": [
@@ -93287,6 +93545,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal laboral."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-24",
+      "Artículo 24. Masa salarial del personal laboral del sec"
     ]
   ],
   "anadromas": [
@@ -95821,6 +96085,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "analitos": [
@@ -96501,6 +96771,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Publicidad del informe."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "anillamiento": [
@@ -96633,6 +96909,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de la denominación."
     ]
   ],
   "antepondra": [
@@ -98551,6 +98833,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Garantía estadística."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-42",
+      "Artículo 42. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas y actuaciones en el ámbito laboral"
     ]
   ],
   "anexionarse": [
@@ -101351,6 +101645,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-104",
       "Artículo 104. Destino del decomiso de los artes, aparej"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-118",
+      "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "antequera": [
@@ -102133,6 +102439,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-68",
       "Artículo 68. De los bienes aprehendidos, incautados y d"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "andevalo": [
@@ -102647,6 +102959,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "anemometricas": [

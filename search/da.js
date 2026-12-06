@@ -11597,6 +11597,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-45",
       "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos para la determinación o modific"
     ]
   ],
   "dada": [
@@ -14355,6 +14361,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-127",
       "Artículo 127. Oferta pública permanente."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-10",
+      "Artículo 10. De la tasación de costas."
     ]
   ],
   "daninos": [
@@ -15813,6 +15825,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "dacion": [
@@ -16449,6 +16467,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-81",
       "Artículo 81. Causas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "dane": [
@@ -17191,6 +17215,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
     ]
   ],
   "danando": [
@@ -18963,6 +18993,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-116",
       "Artículo 116. Circunstancias modificativas de responsab"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title6",
+      "art-89",
+      "Artículo 89. Custodia del territorio y fomento de la pr"
     ]
   ],
   "damasquinados": [
@@ -20397,6 +20433,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-59",
       "Artículo 59. Medidas cautelares en la ejecución de obra"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "danan": [
@@ -22125,6 +22167,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "darlas": [
@@ -22251,6 +22299,126 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-22",
       "Artículo 22. Limitaciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
+    ]
+  ],
+  "daphnia": [
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ]
+  ],
+  "datilera": [
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-18",
+      "Artículo 18. Objeto y datos del Registro."
+    ]
+  ],
+  "dactylifera": [
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ]
+  ],
+  "datilero": [
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
+    ]
+  ],
+  "datileras": [
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural y bienes de rele"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
+    ]
+  ],
+  "datiles": [
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title5",
+      "art-18",
+      "Artículo 18. Objeto y datos del Registro."
     ]
   ]
 };

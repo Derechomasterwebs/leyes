@@ -999,6 +999,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title10",
       "art-47",
       "Artículo 47. Asistencia a las víctimas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-34",
+      "Artículo 34. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-41",
+      "Artículo 41. Atención a víctimas de violencia por trans"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title12",
+      "art-55",
+      "Artículo 55. Protocolo de atención a la diversidad sexu"
     ]
   ],
   "odontologo": [

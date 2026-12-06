@@ -965,6 +965,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-14",
       "Artículo 14. Gestión."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "giros": [
@@ -1905,6 +1911,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title8",
       "art-8-5",
       "Artículo 8.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "ginecologica": [
@@ -2027,6 +2039,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "ginecologia": [
@@ -2119,6 +2137,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "ginecologie": [
@@ -4281,6 +4317,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "girado": [
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido."
     ]
   ]
 };

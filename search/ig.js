@@ -4537,6 +4537,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title9",
       "art-43",
       "Artículo 43. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-32",
+      "Artículo 32. Garantías del personal sanitario."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title11",
+      "art-53",
+      "Artículo 53. Tratamiento igualitario de la información "
     ]
   ],
   "iglesia": [
@@ -7317,6 +7335,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-20",
       "Artículo 20. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-111",
+      "Artículo 111. Perspectiva e igualdad de género y respet"
     ]
   ],
   "igps": [
@@ -8267,6 +8291,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
     ]
   ],
   "igea": [

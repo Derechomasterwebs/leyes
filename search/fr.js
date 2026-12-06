@@ -4803,6 +4803,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-79",
+      "Artículo 79. Desembarco."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-80",
+      "Artículo 80. Control previo de los productos frescos de"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-81",
+      "Artículo 81. Primera venta."
     ]
   ],
   "frontera": [
@@ -7829,6 +7847,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-39",
       "Artículo 39. Propuesta de instrucción, resolución direc"
+    ],
+    [
+      "BOE-A-2021-5269",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación excepcional de las fechas de ven"
+    ],
+    [
+      "BOE-A-2021-5269",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplazamiento excepcional de deudas tributar"
     ]
   ],
   "fraccionaria": [
@@ -9793,6 +9823,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores de la actividad de los "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-29",
+      "Artículo 29. Personas beneficiarias."
     ]
   ],
   "frecuencia": [
@@ -11179,6 +11221,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-116",
       "Artículo 116. Persona o entidad beneficiaria."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2021-5269",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación excepcional de las fechas de ven"
     ]
   ],
   "fraccionarse": [
@@ -11601,6 +11655,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-124-ter",
       "Artículo 124 ter. Aplazamientos y fraccionamientos de r"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-11",
+      "Artículo 11. Devengo y exigibilidad."
     ]
   ],
   "frecuentes": [
@@ -11999,6 +12059,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
     ]
   ],
   "francesa": [
@@ -12169,6 +12235,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
     ]
   ],
   "francia": [
@@ -15353,6 +15425,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de promoción de acceso a la tierra"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "frutas": [
@@ -16775,6 +16859,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-18",
       "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
     ]
   ],
   "frances": [
@@ -19397,6 +19493,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "fraccionados": [
@@ -21161,6 +21263,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-23",
       "Artículo 23. Pagos fraccionados a cuenta del Impuesto s"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-26",
+      "Artículo 26. Medición directa de la carga contaminante."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos a cumplir para alcanzar la condi"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2021-5269",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación excepcional de las fechas de ven"
     ]
   ],
   "franjas": [
@@ -21805,6 +21943,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-120",
       "Artículo 120. Criterios generales de aplicación en los "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-34",
+      "Artículo 34. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud del régimen de transporte a la de"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-10",
+      "Artículo 10. Calendario y horario."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-20",
+      "Artículo 20. Especialidades."
     ]
   ],
   "frustrar": [
@@ -24989,6 +25157,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-33",
+      "Artículo 33. Efectos."
     ]
   ],
   "frutales": [
@@ -25899,6 +26073,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fracturacion": [
@@ -27743,6 +27923,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Envejecimiento activo y prematuro."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-49",
+      "Artículo 49. Reserva natural."
     ]
   ],
   "franquicias": [
@@ -31217,6 +31421,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "frrin": [
@@ -32705,6 +32915,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-17",
       "Artículo 17. Presentación de la información obligatoria"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-43",
+      "Artículo 43. Actuación administrativa automatizada."
     ]
   ],
   "fracasan": [
@@ -33227,6 +33443,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-83",
       "Artículo 83. Derechos de la persona menor de edad con r"
+    ]
+  ],
+  "fragrantes": [
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-5",
+      "Artículo 5. Del ejercicio de acciones judiciales."
     ]
   ]
 };

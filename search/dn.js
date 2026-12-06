@@ -733,6 +733,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-9",
+      "Artículo 9. Identificación, representación y firma de l"
     ]
   ],
   "dnsh": [

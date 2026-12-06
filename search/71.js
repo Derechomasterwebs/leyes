@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["71"] = {
       "art-177",
       "Artículo 177. Procedimiento."
     ]
+  ],
+  "711c": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
   ]
 };

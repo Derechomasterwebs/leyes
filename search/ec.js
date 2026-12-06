@@ -3657,6 +3657,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-65",
+      "Artículo 65. Colaboración con las instituciones estatut"
     ]
   ],
   "economicas": [
@@ -9417,6 +9423,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-146",
       "Artículo 146. Estrategia de Infraestructura Verde y de "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-23",
+      "Artículo 23. Vigencia."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ecologicos": [
@@ -12083,6 +12119,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "ecodiseno": [
@@ -12615,6 +12663,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-33",
       "Art. 33."
+    ],
+    [
+      "BOE-A-2021-11381",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2021-11381",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ecosistemicos": [
@@ -13503,6 +13575,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-13",
+      "Artículo 13. Coeficientes horizontales de aportación."
     ]
   ],
   "ecofin": [
@@ -16779,6 +16857,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-222-44",
       "Artículo 222-44. Autorización judicial."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones profesionales de los miembros de "
     ]
   ],
   "ece": [
@@ -18303,6 +18393,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Actividades y fines de la ordenación territ"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-97",
+      "Artículo 97. Infracciones muy graves."
     ]
   ],
   "ecolo": [
@@ -18669,6 +18765,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-38",
       "Artículo 38. Ciencia, tecnología e innovación con y par"
+    ]
+  ],
+  "ecotonos": [
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
     ]
   ]
 };

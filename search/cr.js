@@ -10315,6 +10315,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Proyectos de repotenciación que no requiere"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-19",
+      "Artículo 19. Acreditación del cumplimiento del requisit"
     ]
   ],
   "cruces": [
@@ -22173,6 +22179,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Alfabetización y formación en materia de in"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
     ]
   ],
   "crueldad": [
@@ -24015,6 +24027,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-65",
       "Artículo 65. Implantación de sistemas de gestión públic"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-45",
+      "Artículo 45. Medidas de fomento del patrimonio históric"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-4",
+      "Artículo 4. Valor social de la infancia."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-48",
+      "Artículo 48. Derecho de información."
     ]
   ],
   "crimen": [
@@ -26927,6 +26957,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a recibir el programa de cribado ne"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del programa de cribado neonatal "
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité de Expertos Multidisciplinar."
     ]
   ],
   "crisis": [
@@ -30789,6 +30849,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Recursos disponibles en el espacio web de "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-49",
+      "Artículo 49. Contabilidad, auditoría y presupuestos."
     ]
   ],
   "creciente": [
@@ -33703,6 +33775,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
     ]
   ],
   "crucetas": [
@@ -34031,6 +34109,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "croacia": [
@@ -34775,6 +34859,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -35265,6 +35355,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "creativa": [
@@ -36847,6 +36943,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-78",
       "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-41",
+      "Artículo 41. Fomento del desarrollo personal y pleno."
     ]
   ],
   "criminalizacion": [
@@ -36899,6 +37007,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Límites a la autonomía del gasto público."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-69",
+      "Artículo 69. Parentalidad positiva."
     ]
   ],
   "credo": [
@@ -38585,6 +38699,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-22",
+      "Artículo 22. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-29",
+      "Artículo 29. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "cruciales": [
@@ -40717,6 +40849,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-53",
       "Artículo 53. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-47",
+      "Artículo 47. Atribuciones."
     ]
   ],
   "criadora": [
@@ -41953,6 +42097,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipo de perfiles genéticos y de datos asoci"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "criptografia": [
@@ -43047,6 +43197,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "criarlos": [
@@ -43123,6 +43279,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-9",
+      "Artículo 9. Promoción, prevención, protección y apoyo a"
     ]
   ],
   "crustacea": [
@@ -43943,6 +44105,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "cruza": [
@@ -43977,6 +44145,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-23",
       "Artículo 23. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-13",
+      "Artículo 13. Coeficientes horizontales de aportación."
     ]
   ],
   "creyere": [
@@ -44223,6 +44397,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-78",
       "Artículo 78. Medidas de respuesta y adaptación del Sist"
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-2",
+      "Artículo 2. Evaluación ambiental estratégica de instrum"
     ]
   ],
   "crt": [
@@ -45009,6 +45189,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-135",
       "Artículo 135. Tramitación urgente del procedimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto y ámbito de aplicación de la prev"
     ]
   ],
   "cristianofobia": [
@@ -45511,6 +45697,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-27",
       "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
     ]
   ],
   "creaf": [
@@ -45567,6 +45759,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "criptogamas": [
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

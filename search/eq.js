@@ -8865,6 +8865,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
     ]
   ],
   "equivalentes": [
@@ -16611,6 +16617,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-37",
       "Artículo 37. Gratificaciones por servicios extraordinar"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones del personal al servicio del"
     ]
   ],
   "equiparable": [
@@ -21083,6 +21095,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de limitación a la densidad ganader"
     ]
   ],
   "equilibrios": [
@@ -21277,6 +21295,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-64",
       "Artículo 64. De las repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
     ]
   ],
   "equivalga": [
@@ -24947,6 +24971,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-46",
       "Artículo 46. Primera venta."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-29",
+      "Artículo 29. Definición."
     ]
   ],
   "equipe": [
@@ -25125,6 +25155,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-46",
       "Artículo 46. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifa en los usos no domésticos."
     ]
   ],
   "equitox": [
@@ -25145,6 +25187,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-47",
       "Artículo 47. Cuota del canon de gestión de depuradoras "
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "equiviscosidad": [

@@ -13055,6 +13055,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-24",
       "Artículo 24. Oferta de formación profesional."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
     ]
   ],
   "alcanzar": [
@@ -16199,6 +16205,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-43",
       "Artículo 43. Precio y financiación de los contratos."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-56",
+      "Artículo 56. Contenido."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-60",
+      "Artículo 60. Contenido."
     ]
   ],
   "alimentaria": [
@@ -17397,6 +17415,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-78",
       "Artículo 78. Comunicación horizontal y vertical."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "alimenticias": [
@@ -18949,6 +18979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-44",
       "Artículo 44. Unidad Central de Juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
     ]
   ],
   "almacenes": [
@@ -20427,6 +20463,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-15",
       "Artículo 15. Contenido de la memoria descriptiva."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-43",
+      "Artículo 43. Actuación administrativa automatizada."
     ]
   ],
   "alcanzado": [
@@ -23051,6 +23093,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-16",
+      "Artículo 16. Planificación de actuaciones, recursos y e"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-132",
+      "Artículo 132. Preparación para la vida independiente."
     ]
   ],
   "altas": [
@@ -29061,6 +29115,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-94",
       "Artículo 94. Resolución finalizadora."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-34",
+      "Artículo 34. Recusación."
     ]
   ],
   "altere": [
@@ -31661,6 +31721,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-89",
       "Artículo 89. Sistema de Información en Salud Pública de"
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "alteren": [
@@ -34915,6 +34981,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-18",
+      "Artículo 18. Delegación de firma."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa acorde a la id"
     ]
   ],
   "alegar": [
@@ -42651,6 +42729,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-43",
       "Artículo 43. Procedimiento general para la constitución"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-96",
+      "Artículo 96. Contenido y efectos del plan inicial de ac"
     ]
   ],
   "alijen": [
@@ -47267,6 +47351,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-51",
       "Artículo 51. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "alcalde": [
@@ -50335,6 +50425,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-62",
       "Artículo 62. Ejecución forzosa y subsidiaria."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
     ]
   ],
   "alentara": [
@@ -52243,6 +52339,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-76",
       "Artículo 76. Registro de Autorizaciones Ambientales del"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "alegados": [
@@ -54153,6 +54255,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-15",
       "Artículo 15. Aprobación previa y expediente de tramitac"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-36",
+      "Artículo 36. Contratación de personal laboral con cargo"
     ]
   ],
   "alza": [
@@ -57365,6 +57473,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-136",
       "Artículo 136. Derechos de las personas menores resident"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
     ]
   ],
   "alimentario": [
@@ -60313,6 +60439,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "alcanza": [
@@ -63095,6 +63227,54 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-29",
       "Artículo 29. Comunicación previa."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaraciones responsables, comunicaciones"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-54",
+      "Artículo 54. Tipos tributarios."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-55",
+      "Artículo 55. Exenciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-56",
+      "Artículo 56. Devengo."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-57",
+      "Artículo 57. Pago."
     ]
   ],
   "alcohol": [
@@ -69589,6 +69769,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "alcanzable": [
@@ -73603,6 +73807,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Fórmula de reparto del Fondo de Financiació"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial."
     ]
   ],
   "alava": [
@@ -75329,6 +75539,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-136",
       "Artículo 136. Derechos de las personas menores resident"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
     ]
   ],
   "alcaldes": [
@@ -76503,6 +76725,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-47",
       "Artículo 47. Acceso al empleo público de las personas c"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
     ]
   ],
   "alcaldias": [
@@ -76679,6 +76907,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-54",
       "Artículo 54. Permutas."
+    ],
+    [
+      "BOE-A-2021-21668",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición y funcionamiento de la comisió"
     ]
   ],
   "aldeas": [
@@ -77727,6 +77961,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-47",
       "Artículo 47. Imposición de sanciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-13",
+      "Artículo 13. El Patronato."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-16",
+      "Artículo 16. Órganos competentes."
     ]
   ],
   "aldea": [
@@ -83553,6 +83799,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-90",
       "Artículo 90. Transición ecológica y sostenibilidad."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title4",
+      "art-17",
+      "Artículo 17. Apoyo a la sostenibilidad de las organizac"
     ]
   ],
   "alveo": [
@@ -83829,6 +84081,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "alegare": [
@@ -85703,6 +85961,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-46",
       "Artículo 46. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas provisionales durante la instrucci"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-118",
+      "Artículo 118. Medidas provisionales."
     ]
   ],
   "alzo": [
@@ -86051,6 +86327,78 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-42",
+      "Artículo 42. Ejercicio de la explotación de algas y arg"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-43",
+      "Artículo 43. Licencia para la extracción de algas y arg"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-44",
+      "Artículo 44. Licencia para la recogida de algas y argaz"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-81",
+      "Artículo 81. Primera venta."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-83",
+      "Artículo 83. Control de ventas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-85",
+      "Artículo 85. Control de la comercialización."
     ]
   ],
   "albergues": [
@@ -86535,6 +86883,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "alcantarillas": [
@@ -92925,6 +93279,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-118",
       "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-46",
+      "Artículo 46. Derecho al honor, a la intimidad personal "
     ]
   ],
   "alzarse": [
@@ -93393,6 +93753,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "alineamiento": [
@@ -94197,6 +94563,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Atención educativa para combatir el acoso "
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title3",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
     ]
   ],
   "alumnas": [
@@ -95717,6 +96089,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-78",
       "Artículo 78. Acceso a servicios bancarios en el medio r"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al desarrollo de la competencia di"
     ]
   ],
   "alternando": [
@@ -96525,6 +96903,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
     ]
   ],
   "alfabeto": [
@@ -101273,6 +101663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title6",
+      "art-85",
+      "Artículo 85. Control de la comercialización."
     ]
   ],
   "alianza": [
@@ -105343,6 +105739,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-27",
       "Artículo 27. Actividades sometidas a autorización admin"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
     ]
   ],
   "alfanumericas": [
@@ -108645,6 +109053,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "alerte": [
@@ -109313,6 +109727,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-99",
       "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "almidones": [
@@ -112287,6 +112707,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-34",
       "Artículo 34. Asociaciones."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de organización y funci"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "altruistas": [
@@ -113785,6 +114217,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-23",
       "Artículo 23. Atribuciones."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposición de la acción procesal."
     ]
   ],
   "alquila": [
@@ -118135,6 +118573,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "alegable": [
@@ -119029,6 +119473,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
     ]
   ],
   "alabeo": [
@@ -119077,6 +119527,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-131",
       "Artículo 131. Normas complementarias."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones generales."
     ]
   ],
   "alterarlas": [

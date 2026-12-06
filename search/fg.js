@@ -114,5 +114,13 @@ window.BOE_SEARCH_SHARDS["fg"] = {
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
     ]
+  ],
+  "fgi": [
+    [
+      "BOE-A-2021-18035",
+      "title6",
+      "art-20",
+      "Artículo 20. Participación de las entidades locales en "
+    ]
   ]
 };

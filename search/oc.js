@@ -10399,6 +10399,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-73",
       "Artículo 73. Políticas activas de empleo."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-131",
+      "Artículo 131. Niños, niñas y adolescentes migrantes no "
     ]
   ],
   "ocupaciones": [
@@ -15259,6 +15271,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-19",
       "Artículo 19. Comisión Técnica de Atención Temprana."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-25",
+      "Artículo 25. Declaración de carga contaminante."
     ]
   ],
   "ocupe": [
@@ -18411,6 +18429,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal en régimen admi"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración del mandato de las personas miembr"
     ]
   ],
   "ocurra": [
@@ -22657,6 +22687,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-43",
       "Artículo 43. Cálculo de la indemnización de daños y per"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-100",
+      "Artículo 100. Fusión de organismos públicos."
     ]
   ],
   "ocasionaron": [
@@ -31807,6 +31843,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-4",
+      "Artículo 4. Destino de la subvención."
     ]
   ],
   "ocasionada": [
@@ -32661,6 +32703,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "ocultando": [
@@ -32891,6 +32951,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida de la ayuda y régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios de graduación de los incumplimie"
     ]
   ],
   "ocultado": [
@@ -33773,6 +33839,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-64",
       "Artículo 64. Ejercicio social y cuentas anuales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
     ]
   ],
   "ocean": [
@@ -35453,6 +35525,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-26",
       "Artículo 26. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "ocasionara": [
@@ -36241,6 +36325,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-33",
+      "Artículo 33. Resolución."
     ]
   ],
   "ocurriera": [
@@ -38881,6 +38971,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23",
       "Artículo 23. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "ocupase": [
@@ -39127,6 +39229,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-4",
+      "Artículo 4. Destino de la subvención."
     ]
   ],
   "ocasionase": [
@@ -39871,6 +39979,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-97",
+      "Artículo 97. Plan individualizado de protección."
     ]
   ],
   "ocupable": [

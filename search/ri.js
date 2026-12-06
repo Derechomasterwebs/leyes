@@ -909,6 +909,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-54",
       "Artículo 54. Actuaciones estratégicas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "ria": [
@@ -4021,6 +4027,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-38",
       "Artículo 38. Organismos autónomos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y régimen jurídico."
     ]
   ],
   "rinones": [
@@ -10347,6 +10365,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-91",
       "Artículo 91. Mesas de contratación. Concepto y funcione"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title8",
+      "art-37",
+      "Artículo 37. Conceptos indemnizables por suspensión del"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-68",
+      "Artículo 68. Colaboraciones específicas en materia de t"
     ]
   ],
   "rite": [
@@ -11047,6 +11083,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "rigiendo": [
@@ -12697,6 +12739,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "riberas": [
@@ -12939,6 +12987,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-104",
       "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "rio": [
@@ -14959,6 +15013,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-58",
       "Artículo 58. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del marco tributario en materia "
     ]
   ],
   "ritmos": [
@@ -15135,6 +15195,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-179",
       "Artículo 179. Asesoramiento psicopedagógico."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
     ]
   ],
   "rindan": [
@@ -16167,6 +16233,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-33",
       "Artículo 33. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-54",
+      "Artículo 54. Tipos tributarios."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-55",
+      "Artículo 55. Exenciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-56",
+      "Artículo 56. Devengo."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-57",
+      "Artículo 57. Pago."
     ]
   ],
   "rinda": [
@@ -17787,6 +17895,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-17",
       "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "rindio": [
@@ -20509,6 +20623,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2022-3600",
+      "title1",
+      "art-1",
+      "Artículo 1. Transformación de fundación del sector públ"
+    ],
+    [
+      "BOE-A-2022-3600",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las fundaciones pública"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title3",
+      "art-13",
+      "Artículo 13. Inspección, control, transparencia y rendi"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title3",
+      "art-14",
+      "Artículo 14. Consejo Riojano para el Mecenazgo."
     ]
   ],
   "rivadedeva": [

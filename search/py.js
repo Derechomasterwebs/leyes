@@ -1563,6 +1563,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title4",
+      "art-42",
+      "Artículo 42. Exoneración de estar al corriente en las o"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "pygmaeus": [

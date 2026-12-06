@@ -17753,6 +17753,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de las personas ed"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión y continuidad de actuaciones."
     ]
   ],
   "libertades": [
@@ -19143,6 +19161,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnización."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones de crédito entre la Adminis"
     ]
   ],
   "listado": [
@@ -21573,6 +21597,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "liderazgo": [
@@ -23589,6 +23619,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-147",
       "Artículo 147. Sanción accesoria de decomiso de mercancí"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-119",
+      "Artículo 119. Destino de los productos y bienes decomis"
     ]
   ],
   "limitada": [
@@ -30577,6 +30613,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Consultas preceptivas."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-33",
+      "Artículo 33. Abstención."
     ]
   ],
   "licenciados": [
@@ -31065,6 +31107,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-177",
       "Artículo 177. Composición."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la administración."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-6",
+      "Artículo 6. Colegiación."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
     ]
   ],
   "limiten": [
@@ -32727,6 +32811,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Variables que determinan la distribución d"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-100",
+      "Artículo 100. Fusión de organismos públicos."
     ]
   ],
   "liquidado": [
@@ -33341,6 +33431,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-54",
       "Artículo 54. Montes con consorcios o convenios con la A"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
     ]
   ],
   "limitativo": [
@@ -41403,6 +41499,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-77",
       "Artículo 77. Lengua de las disposiciones y comunicacion"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "litoral": [
@@ -42667,6 +42769,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "licuados": [
@@ -46435,6 +46543,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-135",
       "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonas de protección."
     ]
   ],
   "licitacion": [
@@ -51277,6 +51391,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-21",
       "Artículo 21. Contratación del Sector Público."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title8",
+      "art-29",
+      "Artículo 29. Agilización de trámites."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-31",
+      "Artículo 31. Asesoramiento y supervisión."
     ]
   ],
   "licitadores": [
@@ -52589,6 +52715,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-30",
       "Artículo 30. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
     ]
   ],
   "litigiosas": [
@@ -52855,6 +52987,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-182",
       "Artículo 182. Funciones."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposición de la acción procesal."
     ]
   ],
   "licitadoras": [
@@ -54165,6 +54303,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-59",
+      "Artículo 59. Publicidad registral."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "licitante": [
@@ -54809,6 +54959,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-52",
       "Artículo 52. Contratos mixtos de investigación sanitari"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "liberada": [
@@ -55537,6 +55693,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisiones liquidadoras."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-20",
+      "Artículo 20. Liquidación y adjudicación del haber reman"
+    ],
+    [
+      "BOE-A-2021-12057",
+      "title1",
+      "art-2",
+      "Artículo 2. Liquidación del patrimonio."
     ]
   ],
   "liberales": [
@@ -55719,6 +55887,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "libranzas": [
@@ -56355,6 +56529,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "litros": [
@@ -61003,6 +61183,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-107",
       "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación del consumo en los supuestos"
     ]
   ],
   "liquidadas": [
@@ -64419,6 +64605,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-162",
       "Artículo 162. Principios que rigen en la ejecución de l"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones del personal al servicio del"
     ]
   ],
   "liquidatorios": [
@@ -64855,6 +65047,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Liquidación del patrimonio de las cámaras a"
+    ],
+    [
+      "BOE-A-2021-12057",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal."
     ]
   ],
   "litigar": [
@@ -68155,6 +68353,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-20",
       "Artículo 20. Regulación de las operaciones de Tesorería"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
     ]
   ],
   "liberado": [
@@ -69431,6 +69635,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-124",
       "Artículo 124. Pago y justificación."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
     ]
   ],
   "librados": [
@@ -69697,6 +69907,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-77",
       "Artículo 77. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones y compromisos de las personas "
     ]
   ],
   "limita": [
@@ -70503,6 +70719,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento simplificado de elaboración "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-62",
+      "Artículo 62. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonas de protección."
     ]
   ],
   "limpias": [
@@ -71479,6 +71707,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-86",
       "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "ligas": [
@@ -72757,6 +72991,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title15",
       "art-157",
       "Artículo 157. Composición."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-3",
+      "Artículo 3. De la Dirección de la Abogacía General de l"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-19",
+      "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-85",
+      "Artículo 85. La Secretaría General."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-95",
+      "Artículo 95. Personal eventual."
     ]
   ],
   "liquidan": [
@@ -73217,6 +73481,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Acreditación de retribuciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-107",
+      "Artículo 107. Multas coercitivas."
     ]
   ],
   "liquidable": [
@@ -79741,6 +80011,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "licuado": [
@@ -80351,6 +80627,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-43",
       "Artículo 43. Procedimiento en la estimación indirecta."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "liberen": [
@@ -81903,6 +82185,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-39",
       "Artículo 39. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrucciones de gestión."
     ]
   ],
   "listo": [
@@ -83617,6 +83905,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
     ]
   ],
   "licenciatario": [
@@ -84017,6 +84317,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-50",
       "Artículo 50. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "licenciaturas": [
@@ -84405,6 +84711,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-25",
       "Artículo 25. Campaña electoral, duración y campaña inst"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-13",
+      "Artículo 13. Estatutos."
     ]
   ],
   "libranza": [
@@ -85025,6 +85337,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ponderación del precio."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-32",
+      "Artículo 32. División preferente por lotes."
     ]
   ],
   "liderados": [
@@ -85997,6 +86321,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-59",
       "Artículo 59. Sostenibilidad económica y social del sect"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "life": [
@@ -87099,6 +87429,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-113",
       "Artículo 113. Régimen de adquisición, destino y prescri"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-11",
+      "Artículo 11. Modalidades de constitución."
     ]
   ],
   "liberaran": [
@@ -88527,6 +88863,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-27",
       "Artículo 27. Resolución de actuaciones previas y proyec"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
     ]
   ],
   "liso": [
@@ -89773,6 +90121,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-90",
       "Artículo 90. Espacios protegidos de la Red Natura 2000."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-57",
+      "Artículo 57. Composición de la Red Natura 2000 del País"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-58",
+      "Artículo 58. Procedimiento de designación."
     ]
   ],
   "limitadamente": [
@@ -91955,6 +92321,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-83",
+      "Artículo 83. Aprovechamientos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "linfangitis": [
@@ -93287,6 +93665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Ejercicio del derecho de acceso en los med"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas de acceso a los medios de transport"
     ]
   ],
   "lig": [
@@ -93391,6 +93775,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "licentiatus": [
@@ -94827,6 +95217,32 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ]
+  ],
+  "liencres": [
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

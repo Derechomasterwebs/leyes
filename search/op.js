@@ -18703,6 +18703,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-8",
       "Artículo 8. Libre iniciativa económica."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-8",
+      "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title3",
+      "art-8",
+      "Artículo 8. Efectos por variación en las competencias d"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title3",
+      "art-9",
+      "Artículo 9. Nuevos traspasos de funciones y servicios d"
     ]
   ],
   "optara": [
@@ -19095,6 +19113,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10. Reparto vinculado a Centros de Educación I"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-158",
+      "Artículo 158. Transferencia y reutilización de sistemas"
     ]
   ],
   "optar": [
@@ -27947,6 +27971,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-18",
+      "Artículo 18. Ampliaciones de crédito: supuestos general"
     ]
   ],
   "operaran": [
@@ -32065,6 +32095,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-29",
       "Artículo 29. Organización complementaria."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-38",
+      "Artículo 38. Solvencias de los licitadores."
     ]
   ],
   "opera": [
@@ -32667,6 +32703,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-15",
       "Artículo 15. Empleo público, descentralización y descon"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de ayudas de Estado aplicable a las"
     ]
   ],
   "operarse": [
@@ -33177,6 +33219,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-22",
       "Artículo 22. Deber de conservación y rehabilitación edi"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
     ]
   ],
   "oponer": [
@@ -37283,6 +37331,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Información pública y ratificación."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
     ]
   ],
   "opusiere": [
@@ -37557,6 +37611,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-32",
+      "Artículo 32. De las actividades excluidas."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
     ]
   ],
   "optativo": [
@@ -40577,6 +40643,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-47",
       "Artículo 47. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-14",
+      "Artículo 14. Organización y explotación."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-22",
+      "Artículo 22. Imposición de las obligaciones de servicio"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-25",
+      "Artículo 25. Actividad objeto de compensación financier"
     ]
   ],
   "operadora": [
@@ -41287,6 +41371,102 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-60",
       "Artículo 60. Responsabilidades de las infracciones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonas de apuestas en recintos deportivos o"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicidad."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud del régimen de transporte a la de"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de valoración de la solicitud de "
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la demanda de transporte."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos de la autorización sobre el título"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-17",
+      "Artículo 17. Finalización del régimen de transporte a l"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-18",
+      "Artículo 18. Ejecución del servicio de forma combinada "
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-19",
+      "Artículo 19. Naturaleza y forma de la colaboración."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento de concesión de la compensac"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-36",
+      "Artículo 36. Justificación del cumplimiento de la final"
     ]
   ],
   "optima": [
@@ -42081,6 +42261,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-27",
       "Artículo 27. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-9",
+      "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-12",
+      "Artículo 12. Paradas e itinerarios."
     ]
   ],
   "oponible": [
@@ -42443,6 +42635,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de la inscripción en el regis"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
     ]
   ],
   "opis": [
@@ -43233,6 +43431,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-19",
+      "Artículo 19. Investigación y gestión del conocimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-103",
+      "Artículo 103. Selección de las personas declaradas idón"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-116",
+      "Artículo 116. Selección de personas declaradas idóneas "
     ]
   ],
   "opusieron": [
@@ -43325,6 +43541,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-26",
+      "Artículo 26. Responsabilidad de las patronas y los patr"
     ]
   ],
   "optasen": [
@@ -44257,6 +44479,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a ser oídas y escuchadas y a la li"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-53",
+      "Artículo 53. Principios registrales."
     ]
   ],
   "opuestas": [
@@ -45813,6 +46041,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Educación Secundaria Obligatoria y Bachill"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title7",
+      "art-27",
+      "Artículo 27. Horario laboral."
     ]
   ],
   "operados": [

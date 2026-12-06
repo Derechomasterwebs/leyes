@@ -112,5 +112,13 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "art-6",
       "Artículo 6. Financiación."
     ]
+  ],
+  "421b": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
   ]
 };

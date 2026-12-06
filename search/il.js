@@ -5113,6 +5113,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-118",
+      "Artículo 118. Medidas provisionales."
     ]
   ],
   "ilicitos": [
@@ -5793,6 +5799,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-76",
       "Artículo 76. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-36",
+      "Artículo 36. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-31",
+      "Artículo 31. Impulso y tramitación."
     ]
   ],
   "ilustrisima": [
@@ -8059,6 +8077,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-6",
       "Artículo 6. Causas de exención de la responsabilidad."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-19",
+      "Artículo 19. Extinción de Fundaciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-57",
+      "Artículo 57. Funciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones del Protectorado."
     ]
   ],
   "ilegitimos": [
@@ -8769,6 +8805,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title12",
       "art-178",
       "Artículo 178. Nombramiento de las personas que lo integ"
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ilustrativa": [
@@ -9307,6 +9355,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-46",
+      "Artículo 46. Derecho al honor, a la intimidad personal "
     ]
   ],
   "ilmo": [
@@ -10525,6 +10579,20 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ]
+  ],
+  "ilicitana": [
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ]
 };

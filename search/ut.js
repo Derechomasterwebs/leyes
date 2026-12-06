@@ -11489,6 +11489,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-181",
       "Artículo 181. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
     ]
   ],
   "utilizada": [
@@ -16435,6 +16441,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-119",
       "Artículo 119. Deducciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-109",
+      "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "utilizo": [
@@ -17057,6 +17075,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-106",
       "Artículo 106. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "utiliza": [
@@ -18795,6 +18819,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-19",
       "Artículo 19. Homologaciones de material para la práctic"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-16",
+      "Artículo 16. Red de conocimiento de la naturaleza de Eu"
     ]
   ],
   "utilizaciones": [
@@ -19397,6 +19427,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-38",
       "Artículo 38. Contenido del proyecto básico."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
     ]
   ],
   "utillaje": [

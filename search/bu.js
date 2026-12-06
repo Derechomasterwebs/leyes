@@ -9269,6 +9269,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-14",
       "Artículo 14. Acceso al agua destinada al consumo humano"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
     ]
   ],
   "butlleti": [
@@ -10159,6 +10165,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-111",
       "Artículo 111. Renuncia a la delegación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y toma de posesión."
     ]
   ],
   "busquedas": [
@@ -12433,6 +12451,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-27",
+      "Artículo 27. Ejercicio de la pesca marítima recreativa."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-29",
+      "Artículo 29. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-30",
+      "Artículo 30. Ejercicio del marisqueo."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-33",
+      "Artículo 33. Licencia de marisqueo buceando."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-41",
+      "Artículo 41. Definición."
     ]
   ],
   "buceador": [
@@ -15041,6 +15095,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en igualdad del personal del sec"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "built": [

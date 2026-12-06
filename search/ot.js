@@ -7123,6 +7123,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-26",
+      "Artículo 26. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-27",
+      "Artículo 27. Juego del bingo."
     ]
   ],
   "otorgue": [
@@ -14289,6 +14301,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-24",
       "Artículo 24. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-39",
+      "Artículo 39. Procedimiento iniciado a solicitud de la p"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-56",
+      "Artículo 56. Procedimiento iniciado a solicitud de la p"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento."
     ]
   ],
   "otan": [
@@ -14649,6 +14691,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title11",
       "art-193",
       "Artículo 193. Régimen urbanístico de los inmuebles del "
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "otorgasen": [
@@ -15235,6 +15283,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-115",
+      "Artículo 115. Declaración de idoneidad para la adopción"
     ]
   ],
   "otorgaren": [

@@ -3219,6 +3219,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-16",
       "Artículo 16. Consejo Técnico de Coordinación y Seguimie"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-12",
+      "Artículo 12. Número y atribuciones."
     ]
   ],
   "robos": [
@@ -5225,6 +5237,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-34",
       "Artículo 34. Requisitos comunes de los establecimientos"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones generales."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "roca": [
@@ -5347,6 +5371,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "rotura": [
@@ -6031,6 +6067,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-106",
       "Artículo 106. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
     ]
   ],
   "rollos": [
@@ -6877,6 +6919,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "rodadura": [
@@ -8827,6 +8875,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-37",
       "Artículo 37. Cerramientos laterales de los caminos."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-7",
+      "Artículo 7. Equidad."
     ]
   ],
   "rodea": [
@@ -9229,6 +9283,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "roj": [
@@ -10547,6 +10607,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-18",
+      "Artículo 18. Justificación mediante cuenta justificativ"
     ]
   ],
   "rosario": [
@@ -12507,6 +12573,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "rociadores": [
@@ -14023,6 +14095,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "rotonda": [
@@ -14189,6 +14267,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones de los sistemas de archivo públi"
+    ]
+  ],
+  "rogadas": [
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
     ]
   ]
 };

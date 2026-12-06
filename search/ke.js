@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["ke"] = {
       "art-44",
       "Artículo 44. Canon del agua."
     ]
+  ],
+  "keno": [
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
+    ]
   ]
 };

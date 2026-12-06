@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["sd"] = {
       "title3",
       "art-12",
       "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
     ]
   ],
   "sddr": [

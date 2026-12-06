@@ -805,6 +805,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25. La Junta Interinsular de Archivos."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones de coordinación del Gobierno de "
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones de la Comisión."
     ]
   ],
   "horizonte": [
@@ -8209,6 +8221,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21. Unidades administrativas."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuerpos y escalas."
     ]
   ],
   "homogeneidad": [
@@ -10965,6 +10983,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-63",
       "Artículo 63. Homologación de los cursos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title7",
+      "art-87",
+      "Artículo 87. La formación del sector profesional."
     ]
   ],
   "horarios": [
@@ -18297,6 +18321,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
     ]
   ],
   "hospitalaria": [
@@ -21499,6 +21529,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-45",
       "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-50",
+      "Artículo 50. Racionalización de los procedimientos."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-10",
+      "Artículo 10. Coordinación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-36",
+      "Artículo 36. Modelos de pliegos de cláusulas administra"
     ]
   ],
   "hoteles": [
@@ -22017,6 +22065,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "hostales": [
@@ -23151,6 +23211,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-123",
       "Artículo 123. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
     ]
   ],
   "hogares": [
@@ -24017,6 +24083,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-58",
       "Artículo 58. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-5",
+      "Artículo 5. Responsables."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones graves."
     ]
   ],
   "honorabilidad": [
@@ -34249,6 +34351,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-34",
+      "Artículo 34. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud del régimen de transporte a la de"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-10",
+      "Artículo 10. Calendario y horario."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-20",
+      "Artículo 20. Especialidades."
     ]
   ],
   "honorifica": [
@@ -35161,6 +35299,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-12",
+      "Artículo 12. Contribución de los territorios históricos"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-13",
+      "Artículo 13. Coeficientes horizontales de aportación."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros flujos financieros entre institucion"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title5",
+      "art-19",
+      "Artículo 19. Importe, contribución y distribución."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-31",
+      "Artículo 31. Asesoramiento y supervisión."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-36",
+      "Artículo 36. Modelos de pliegos de cláusulas administra"
     ]
   ],
   "honorario": [
@@ -35483,6 +35663,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-120",
       "Artículo 120. Recepción y tramitación de ofrecimientos "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-73",
+      "Artículo 73. Cooperación con instituciones homólogas de"
     ]
   ],
   "hoc": [
@@ -36941,6 +37127,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "horticultura": [
@@ -37687,6 +37879,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17. Escenarios Climáticos de Andalucía."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "how": [
@@ -38199,6 +38397,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos y homologación del material y e"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
     ]
   ],
   "horizontalmente": [
@@ -39283,6 +39487,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo Asesor Regional de Mecenazgo y reco"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimientos a la colaboración privada "
     ]
   ],
   "horquillas": [
@@ -39815,6 +40025,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
     ]
   ],
   "hostiles": [
@@ -39895,6 +40123,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-41",
       "Artículo 41. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-42",
+      "Artículo 42. Exigencia y determinación de responsabilid"
     ]
   ],
   "hormonal": [
@@ -40029,6 +40263,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title12",
+      "art-56",
+      "Artículo 56. Medidas respecto a personas trans e inters"
     ]
   ],
   "horticola": [
@@ -40945,6 +41203,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Acceso de animales a locales y medios de t"
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "homogeneizados": [
@@ -41395,6 +41665,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-8",
+      "Artículo 8. Usos permitidos."
     ]
   ],
   "homogeneizaciones": [
@@ -41471,6 +41747,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-38",
       "Artículo 38. Sello para establecimientos amigables con "
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "hostilidad": [
@@ -42235,6 +42517,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-78",
+      "Artículo 78. Centros de recuperación de fauna silvestre"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-81",
+      "Artículo 81. Registro de bancos de material genético."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-83",
+      "Artículo 83. Aprovechamientos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "homologandolo": [
@@ -43839,6 +44145,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-32",
+      "Artículo 32. Garantías del personal sanitario."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-51",
+      "Artículo 51. Deporte, ocio y tiempo libre."
     ]
   ],
   "hostilizar": [
@@ -44247,6 +44571,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
     ]
   ],
   "hormonales": [
@@ -44411,6 +44741,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-30",
+      "Artículo 30. Formación del personal sanitario."
     ]
   ],
   "honorificamente": [
@@ -45017,6 +45371,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Cultura, ocio y deporte."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "homonimos": [
@@ -45127,6 +45487,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "honra": [
@@ -45443,6 +45809,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-54",
       "Artículo 54. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
     ]
   ],
   "horreos": [
@@ -45565,6 +45937,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo Asesor Regional de Mecenazgo y reco"
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title3",
+      "art-14",
+      "Artículo 14. Consejo Riojano para el Mecenazgo."
     ]
   ],
   "homogeneizarse": [
@@ -45573,6 +45951,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal laboral."
+    ]
+  ],
+  "homocistinuria": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

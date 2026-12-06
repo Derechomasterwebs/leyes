@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title5",
       "art-14",
       "Artículo 14. Servicios de interés general."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-6",
+      "Artículo 6. Gastos plurianuales."
     ]
   ],
   "mrem": [

@@ -11751,6 +11751,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "lagunas": [
@@ -12263,6 +12269,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo Vasco de la Actividad Física y del "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "laboratorio": [
@@ -14457,6 +14469,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-18",
       "Artículo 18. Circunscripciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "lanzamientos": [
@@ -15873,6 +15891,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-14-quater-2",
       "Artículo 14 quaterdecies. Deducción por la obtención de"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "laminados": [
@@ -18459,6 +18483,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-16",
       "Artículo 16. Declaración de zonas de protección agraria"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-14",
+      "Artículo 14. La Junta Gestora."
     ]
   ],
   "laboreo": [

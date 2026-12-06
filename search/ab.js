@@ -7715,6 +7715,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "abandono": [
@@ -9231,6 +9237,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-14",
       "Artículo 14. Centros de Desarrollo Infantil y Atención "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "abusiva": [
@@ -9977,6 +9989,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-34",
       "Artículo 34. Requisitos comunes de los establecimientos"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores trans e intersexuales."
     ]
   ],
   "abono": [
@@ -22439,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-66",
       "Artículo 66. Obligaciones de los centros escolares."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
     ]
   ],
   "abarca": [
@@ -23281,6 +23311,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title9",
+      "art-99",
+      "Artículo 99. Funciones."
     ]
   ],
   "abstenerse": [
@@ -25243,6 +25279,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-20",
       "Artículo 20. Actas."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-29",
+      "Artículo 29. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-33",
+      "Artículo 33. Abstención."
     ]
   ],
   "abstendran": [
@@ -25713,6 +25761,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-32",
       "Artículo 32. Deberes de abstención y recusación de las "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-33",
+      "Artículo 33. Abstención."
     ]
   ],
   "abonada": [
@@ -28585,6 +28639,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-100",
+      "Artículo 100. Fusión de organismos públicos."
     ]
   ],
   "abiertas": [
@@ -30041,6 +30101,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-80",
       "Artículo 80. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-36",
+      "Artículo 36. Justificación del cumplimiento de la final"
     ]
   ],
   "abiotica": [
@@ -30729,6 +30795,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-65",
+      "Artículo 65. Consumo."
     ]
   ],
   "absolutos": [
@@ -34297,6 +34369,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-33",
       "Artículo 33. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
     ]
   ],
   "absorbidas": [
@@ -34563,6 +34641,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-68",
       "Artículo 68. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-17",
+      "Artículo 17. Fusión de Fundaciones."
     ]
   ],
   "abonos": [
@@ -35629,6 +35713,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "abarcara": [
@@ -37435,6 +37525,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-15",
       "Artículo 15. Medida provisional de inmovilización de lo"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
     ]
   ],
   "abstractas": [
@@ -38905,6 +39007,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-17",
+      "Artículo 17. Plan de Infancia y Adolescencia de Andaluc"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
     ]
   ],
   "abstenciones": [
@@ -39983,6 +40097,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-36",
       "Artículo 36. Funciones de vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
     ]
   ],
   "abstractos": [
@@ -40521,6 +40641,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
     ]
   ],
   "abandonarlo": [
@@ -42003,6 +42129,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Publicidad y patrocinio."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-30",
+      "Artículo 30. Admisión a trámite."
     ]
   ],
   "absolucion": [
@@ -44063,6 +44195,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-50",
       "Artículo 50. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-106",
+      "Artículo 106. Concurrencia con la jurisdicción penal."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-151",
+      "Artículo 151. Relación con la jurisdicción civil y pena"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-58",
+      "Artículo 58. Concurrencia con el orden jurisdiccional p"
     ]
   ],
   "absolutoria": [
@@ -45911,6 +46061,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios de actuación de la Comisión de "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title6",
+      "art-151",
+      "Artículo 151. Relación con la jurisdicción civil y pena"
     ]
   ],
   "abstracta": [
@@ -46053,6 +46209,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "abona": [
@@ -46741,6 +46903,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Procedimiento de autorización del gasto y "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-51",
+      "Artículo 51. Gestión de la tasa."
     ]
   ],
   "abarque": [
@@ -47421,6 +47589,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-37",
       "Artículo 37. Agilidad en la tramitación de informes sec"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-53",
+      "Artículo 53. Gestión de los espacios naturales protegid"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-59",
+      "Artículo 59. Gestión de la Red Natura 2000."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
     ]
   ],
   "abreviados": [
@@ -48669,6 +48855,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Nulidad en el procedimiento de elaboración "
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "abastezca": [
@@ -50163,6 +50355,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen de contratación de obras, servicio"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-11",
+      "Artículo 11. Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-34",
+      "Artículo 34. Entidades suministradoras de agua."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
     ]
   ],
   "absolviendo": [
@@ -51455,6 +51677,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-60",
       "Artículo 60. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos pasivos."
     ]
   ],
   "abastecera": [
@@ -51771,6 +52005,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-80",
       "Artículo 80. Liquidación de la entidad deportiva."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento, pago y compatibilidad."
     ]
   ],
   "abastecerse": [
@@ -55149,6 +55389,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-55",
+      "Artículo 55. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-70",
+      "Artículo 70. Colaboración."
     ]
   ],
   "abastecer": [
@@ -55507,6 +55765,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-17",
       "Artículo 17. Creación de comisiones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-44",
+      "Artículo 44. Acciones en el ámbito de la responsabilida"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-79",
+      "Artículo 79. Labores de difusión."
     ]
   ],
   "abarcan": [
@@ -55695,6 +55965,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y organización académica."
     ]
   ],
   "abe": [
@@ -56587,6 +56863,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Domicilio y ámbito territorial de actuació"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos pasivos."
     ]
   ],
   "abanderarse": [
@@ -56693,6 +56975,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-42",
       "Artículo 42. Despliegue acelerado de tecnología de ener"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos pasivos."
     ]
   ],
   "abandonarian": [
@@ -56917,6 +57205,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias propias."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "abonarlo": [
@@ -57319,6 +57613,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-108",
       "Artículo 108. Declaración de áreas protegidas o reconoc"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
     ]
   ],
   "abasto": [
@@ -57607,6 +57907,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-38",
+      "Artículo 38. Declaraciones periódicas de consumo de agu"
     ]
   ],
   "absorban": [
@@ -58041,6 +58353,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal funcionario al "
     ]
   ],
   "absorbible": [
@@ -58307,6 +58625,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-71",
       "Artículo 71. Movilidad forzosa."
+    ],
+    [
+      "BOE-A-2021-12057",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal."
     ]
   ],
   "abocadas": [
@@ -60581,6 +60905,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-50",
       "Artículo 50. Revisión salarial."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal funcionario al "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-100",
+      "Artículo 100. Fusión de organismos públicos."
     ]
   ],
   "absorbiendo": [
@@ -62927,6 +63263,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-36",
+      "Artículo 36. Acciones de formación y divulgación."
     ]
   ]
 };

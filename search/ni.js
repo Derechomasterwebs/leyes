@@ -4721,6 +4721,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-26",
       "Artículo 26. Actas de la inspección del juego."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-34",
+      "Artículo 34. Recusación."
     ]
   ],
   "niegue": [
@@ -7383,6 +7389,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "nif": [
@@ -10857,6 +10869,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-75",
       "Artículo 75. La declaración del riesgo."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-37",
+      "Artículo 37. Universidades."
     ]
   ],
   "nitratos": [
@@ -11315,6 +11333,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nieve": [
@@ -13551,6 +13575,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
     ]
   ],
   "nitrico": [

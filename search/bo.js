@@ -10035,6 +10035,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-17",
       "Artículo 17. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-49",
+      "Artículo 49. Reserva natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-75",
+      "Artículo 75. Excepciones."
     ]
   ],
   "botanica": [
@@ -11825,6 +11843,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-120",
       "Artículo 120. Procedimiento de aprobación de los planes"
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de evaluación ambiental estra"
     ]
   ],
   "bonificara": [
@@ -12537,6 +12561,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "bonald": [
@@ -18029,6 +18059,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-137",
       "Artículo 137. Planes Especiales de protección y gestión"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "bonet": [
@@ -19435,6 +19471,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-16",
       "Artículo 16. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-26",
+      "Artículo 26. Loterías y juego de boletos."
     ]
   ],
   "boletos": [
@@ -19695,6 +19737,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-26",
+      "Artículo 26. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
     ]
   ],
   "bocadillos": [
@@ -22703,6 +22775,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-34",
       "Artículo 34. Personal de empresa."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title2",
+      "art-8",
+      "Artículo 8. Condición de agente de autoridad."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura organizativa y funcional."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title6",
+      "art-25",
+      "Artículo 25. Requisitos de acceso."
     ]
   ],
   "bompus": [
@@ -22917,6 +23013,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ],
   "borgona": [
@@ -23997,6 +24105,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-22",
+      "Artículo 22. Casinos de juego."
     ]
   ],
   "bocaminas": [
@@ -24115,6 +24229,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-14",
       "Artículo 14. Reglas y criterios de elaboración de la re"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de elaboración y aprobación."
     ]
   ],
   "bottom": [

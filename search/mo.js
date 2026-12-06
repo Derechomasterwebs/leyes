@@ -12051,6 +12051,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Principio de mínima intervención administr"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación de urgencia de los procedimient"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title6",
+      "art-23",
+      "Artículo 23. Tramitación de urgencia de los procedimien"
     ]
   ],
   "motivo": [
@@ -33791,6 +33803,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-16",
       "Artículo 16. Promoción de la desinstitucionalización y "
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-6",
+      "Artículo 6. Presidencia de la Comisión."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento de la documentación de la Comi"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Registro."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-18",
+      "Artículo 18. Finalidades del Registro."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-19",
+      "Artículo 19. Alcance objetivo y subjetivo del Registro."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-21",
+      "Artículo 21. Acceso al Registro y obtención de certific"
     ]
   ],
   "motivadoras": [
@@ -36707,6 +36767,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-126",
       "Artículo 126. Presidencia."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-6",
+      "Artículo 6. Presidencia de la Comisión."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones del Presidente o de la President"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-25",
+      "Artículo 25. Presidencia de los órganos colegiados."
     ]
   ],
   "motivar": [
@@ -39179,6 +39257,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ponderación del precio."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-24",
+      "Artículo 24. Alcance."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-10",
+      "Artículo 10. Calendario y horario."
     ]
   ],
   "montante": [
@@ -41801,6 +41891,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-127",
       "Artículo 127. Actualización de la valoración."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
     ]
   ],
   "motivarlo": [
@@ -44817,6 +44919,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
     ]
   ],
   "montana": [
@@ -50333,6 +50441,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-85",
       "Artículo 85. Apoyo al patrimonio cultural."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title3",
+      "art-36",
+      "Artículo 36. Gestión de personas."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title3",
+      "art-9",
+      "Artículo 9. Gestión de personal."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de personas."
     ]
   ],
   "modifiquen": [
@@ -53955,6 +54081,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Elaboración, aprobación y vigencia de los "
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del Documento Fundacional o d"
     ]
   ],
   "movilizarlo": [
@@ -55685,6 +55817,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title4",
+      "art-14",
+      "Artículo 14. Variables a utilizar en el cálculo de los "
     ]
   ],
   "mostrando": [
@@ -55939,6 +56077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-59",
+      "Artículo 59. Los deberes de las niñas, niños y adolesce"
     ]
   ],
   "montadas": [
@@ -57733,6 +57877,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-101",
       "Artículo 101. Inspección deportiva."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección cautelar."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-149",
+      "Artículo 149. Contenido de los convenios."
     ]
   ],
   "motivando": [
@@ -58053,6 +58209,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-30",
       "Artículo 30. Infraestructuras de transporte."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
     ]
   ],
   "monte": [
@@ -63091,6 +63253,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "moldes": [
@@ -64249,6 +64417,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de ordenación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Gobierno."
     ]
   ],
   "monasterio": [
@@ -65275,6 +65449,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Umbral de saciedad en el criterio precio."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title5",
+      "art-42",
+      "Artículo 42. Procedimiento para la revisión de la carga"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-18",
+      "Artículo 18. Reintegro."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-40",
+      "Artículo 40. Incumplimiento de las condiciones y de las"
     ]
   ],
   "mostrado": [
@@ -65735,6 +65927,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-29",
       "Artículo 29. Protección de las personas jóvenes trans."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "monitor": [
@@ -66085,6 +66283,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "monitoras": [
@@ -66165,6 +66369,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-29",
       "Artículo 29. Protección de las personas jóvenes trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title8",
+      "art-48",
+      "Artículo 48. Protección de las personas jóvenes."
     ]
   ],
   "monitora": [
@@ -66569,6 +66779,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "modulara": [
@@ -66679,6 +66895,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-27",
+      "Artículo 27. Estimación por cálculo global de la contam"
     ]
   ],
   "monitorios": [
@@ -68065,6 +68287,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-28",
       "Artículo 28. Valor de enajenación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "motivaba": [
@@ -70409,6 +70637,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio de potestades y prerrogativas púb"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-110",
+      "Artículo 110. Colaboración social."
     ]
   ],
   "modernizar": [
@@ -70579,6 +70819,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-46",
+      "Artículo 46. Fomento de la acuicultura."
     ]
   ],
   "moratorias": [
@@ -70929,6 +71175,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen de los derechos económicos de la H"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-31",
+      "Artículo 31. Situaciones excepcionales de daño o riesgo"
     ]
   ],
   "mobiliarias": [
@@ -72199,6 +72451,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-45",
+      "Artículo 45. Protección de la diversidad familiar."
     ]
   ],
   "morbilidad": [
@@ -73711,6 +73975,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-84",
       "Artículo 84. Normas de conservación de monumentos natur"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-55",
+      "Artículo 55. Vigencia y complementariedad de los planes"
     ]
   ],
   "modularse": [
@@ -73803,6 +74079,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-73",
       "Artículo 73. Financiación de los centros de regeneració"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-9",
+      "Artículo 9. Usos no domésticos."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "mozos": [
@@ -75603,6 +75891,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes sectoriales de carreteras."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-74",
+      "Artículo 74. Los elementos organizativos básicos."
     ]
   ],
   "mostrasen": [
@@ -79985,6 +80279,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-55",
+      "Artículo 55. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-70",
+      "Artículo 70. Colaboración."
     ]
   ],
   "modificativos": [
@@ -80083,6 +80395,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-53",
+      "Artículo 53. Principios registrales."
     ]
   ],
   "modernas": [
@@ -80265,6 +80583,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title9",
+      "art-40",
+      "Artículo 40. Especialidades en materia de evaluación am"
     ]
   ],
   "modernicen": [
@@ -80461,6 +80785,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-43",
+      "Artículo 43. Actuación administrativa automatizada."
     ]
   ],
   "motivaria": [
@@ -82507,6 +82837,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de producción de moluscos y otros in"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-22",
+      "Artículo 22. Definición."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-29",
+      "Artículo 29. Definición."
     ]
   ],
   "molido": [
@@ -83007,6 +83355,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-29",
       "Artículo 29. Publicidad y publicación en el «Boletín Of"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-13",
+      "Artículo 13. Adecuaciones en los créditos financiados c"
     ]
   ],
   "motw": [
@@ -84307,6 +84661,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-32",
       "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-27",
+      "Artículo 27. Atención sanitaria a las personas intersex"
     ]
   ],
   "modificarlas": [
@@ -84995,6 +85361,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title2",
+      "art-9",
+      "Artículo 9. Facultades del personal de los Servicios de"
     ]
   ],
   "montepio": [
@@ -85985,6 +86357,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-116",
       "Artículo 116. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title7",
+      "art-45",
+      "Artículo 45. Protección de la diversidad familiar."
     ]
   ],
   "monomarental": [
@@ -86929,6 +87307,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Publicidad y patrocinio."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-6",
+      "Artículo 6. Políticas de juego responsable."
     ]
   ],
   "motociclismo": [
@@ -87623,6 +88007,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de prevención del juego problemátic"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-49",
+      "Artículo 49. Reserva natural."
     ]
   ],
   "monitorizada": [
@@ -88999,6 +89389,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
     ]
   ],
   "molestarlos": [
@@ -90045,6 +90441,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "modelaciones": [
@@ -91599,6 +92001,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-25",
       "Artículo 25. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-46",
+      "Artículo 46. Actividades extractivas."
     ]
   ],
   "mostos": [
@@ -96043,6 +96451,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones higiénico-sanitarias."
     ]
   ],
   "monetarizadas": [
@@ -96733,6 +97147,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-64",
       "Artículo 64. Actuaciones relacionadas con la salud públ"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "modali": [

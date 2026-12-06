@@ -1671,6 +1671,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-63",
       "Artículo 63. Carácter prioritario y finalidades."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title3",
+      "art-59",
+      "Artículo 59. Producción y contenido de los actos admini"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de inicio."
     ]
   ],
   "vulnerado": [
@@ -2081,6 +2099,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title13",
       "art-131",
       "Artículo 131. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
     ]
   ],
   "vuelva": [
@@ -7427,6 +7451,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de obligaciones de servicio pú"
     ]
   ],
   "vulnerabilidad": [
@@ -10229,6 +10259,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-33",
       "Artículo 33. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-43",
+      "Artículo 43. Medidas y actuaciones en el ámbito laboral"
     ]
   ],
   "vui": [
@@ -10409,6 +10451,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-23",
+      "Artículo 23. Investigación de oficio."
     ]
   ],
   "vulnerabilidades": [
@@ -11271,6 +11319,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-59",
       "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-69",
+      "Artículo 69. Especies silvestres amenazadas."
     ]
   ],
   "vueltas": [

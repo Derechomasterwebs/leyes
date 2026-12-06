@@ -8725,6 +8725,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-16",
       "Artículo 16. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas de acceso a los medios de transport"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-26",
+      "Artículo 26. Loterías y juego de boletos."
     ]
   ],
   "billetes": [
@@ -10307,6 +10319,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-63",
       "Artículo 63. Asamblea General."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-22",
+      "Artículo 22. Publicidad y transparencia."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title4",
+      "art-14",
+      "Artículo 14. Plan estratégico de impulso y promoción de"
     ]
   ],
   "biblioteca": [
@@ -15035,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de nueva generación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "biometricas": [
@@ -16277,6 +16313,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-27",
+      "Artículo 27. Juego del bingo."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-50",
+      "Artículo 50. Devengo."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-51",
+      "Artículo 51. Gestión de la tasa."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-52",
+      "Artículo 52. Pago."
     ]
   ],
   "bisuteria": [
@@ -16443,6 +16533,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-40",
       "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "biomedicina": [
@@ -24695,6 +24791,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
     ]
   ],
   "bioliquido": [
@@ -24929,6 +25031,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title3",
+      "art-33",
+      "Artículo 33. Nombramiento y contratación de personal de"
     ]
   ],
   "bimestrales": [
@@ -25603,6 +25711,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-23",
       "Artículo 23. Las personas usuarias."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bioenergia": [
@@ -26273,6 +26387,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de transporte, carreter"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "biosfera": [
@@ -26569,6 +26689,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-107",
       "Artículo 107. Áreas naturales protegidas o reconocidas "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-63",
+      "Artículo 63. Reservas de la biosfera."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-104",
+      "Artículo 104. Competencia."
     ]
   ],
   "bilbao": [
@@ -28091,6 +28229,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-32",
+      "Artículo 32. Cuota líquida."
     ]
   ],
   "bioticos": [
@@ -28253,6 +28397,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-75",
       "Artículo 75. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-66",
+      "Artículo 66. Otros espacios naturales protegidos por no"
     ]
   ],
   "bisiestos": [
@@ -28443,6 +28599,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-25",
       "Artículo 25. Criterios para la tipificación de las zona"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
     ]
   ],
   "biogeografica": [
@@ -29503,6 +29665,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-19",
+      "Artículo 19. Situaciones de riesgo de exclusión o espec"
     ]
   ],
   "bicrucifera": [
@@ -29665,6 +29833,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
     ]
   ],
   "biera": [
@@ -30067,6 +30241,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa acorde a la id"
     ]
   ],
   "binarias": [
@@ -30135,6 +30315,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
     ]
   ],
   "binominal": [
@@ -30295,6 +30487,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-56",
       "Artículo 56. Protección integral, real y efectiva."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
     ]
   ],
   "bison": [
@@ -30401,6 +30599,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-46",
       "Artículo 46. Primera venta."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de producción de moluscos y otros in"
     ]
   ],
   "birf": [
@@ -31901,6 +32105,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "bibliobus": [
@@ -32377,6 +32587,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title11",
       "art-54",
       "Artículo 54. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
     ]
   ],
   "bipolaridad": [
@@ -32489,6 +32705,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "binarismo": [
@@ -32625,6 +32847,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "biogeograficos": [
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "biotinidasa": [
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ]
 };

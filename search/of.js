@@ -4281,6 +4281,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-73",
       "Artículo 73. Instrumentos de cooperación para el impuls"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "ofrecer": [
@@ -14045,6 +14051,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-128",
       "Artículo 128. Pérdida automática y revocación de la ido"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves."
     ]
   ],
   "ofertadas": [
@@ -15291,6 +15309,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
     ]
   ],
   "ofertar": [
@@ -15875,6 +15905,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
     ]
   ],
   "ofrecido": [
@@ -18799,6 +18835,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-126",
       "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-16",
+      "Artículo 16. Criterios de cálculo de la compensación fi"
     ]
   ],
   "ofrecen": [
@@ -22085,6 +22127,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. De los servicios."
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-15",
+      "Artículo 15. Orientación a la ciudadanía."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-69",
+      "Artículo 69. Parentalidad positiva."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-125",
+      "Artículo 125. Servicios de atención posadoptiva."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
     ]
   ],
   "ofreciera": [
@@ -24665,6 +24731,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title1",
+      "art-5",
+      "Artículo 5. Buen uso de las instalaciones docentes, med"
     ]
   ],
   "ofertarse": [
@@ -25629,6 +25701,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title4",
+      "art-22",
+      "Artículo 22. Estructura organizativa y funcional."
     ]
   ],
   "ofimaticos": [
@@ -27183,6 +27261,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-145",
       "Artículo 145. Idoneidad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-127",
+      "Artículo 127. Seguimiento posterior a la mayoría de eda"
     ]
   ],
   "ofrecerseles": [
@@ -27391,6 +27475,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-56",
+      "Artículo 56. Procedimiento iniciado a solicitud de la p"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento."
     ]
   ],
   "ofrecerles": [
@@ -27573,6 +27681,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-99",
+      "Artículo 99. El acogimiento familiar."
     ]
   ],
   "ofenda": [
@@ -27875,6 +27989,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "off": [
@@ -28295,6 +28421,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-5",
+      "Artículo 5. Del ejercicio de acciones judiciales."
     ]
   ],
   "offices": [
@@ -28719,6 +28851,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-143",
       "Artículo 143. Prelaciones para la adopción."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-100",
+      "Artículo 100. Ofrecimientos para el acogimiento familia"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-101",
+      "Artículo 101. Presentación de ofrecimientos para el aco"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-102",
+      "Artículo 102. Declaración de idoneidad para el acogimie"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-114",
+      "Artículo 114. Ofrecimientos para la adopción."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-115",
+      "Artículo 115. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-122",
+      "Artículo 122. Ofrecimientos y declaración de idoneidad "
     ]
   ],
   "ofrecerlos": [
@@ -28795,6 +28963,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-45",
       "Artículo 45. Objetivos y áreas de conocimiento."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los cuerpos generales."
     ]
   ],
   "ofico": [
@@ -29391,6 +29565,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-24",
       "Artículo 24. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los cuerpos generales."
     ]
   ],
   "ofendan": [

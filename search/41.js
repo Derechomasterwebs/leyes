@@ -348,5 +348,21 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "art-38",
       "Artículo 38. Régimen aplicable a las donaciones que se "
     ]
+  ],
+  "411a": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
+  ],
+  "413b": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
   ]
 };

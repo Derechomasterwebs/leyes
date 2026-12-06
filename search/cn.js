@@ -733,6 +733,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-45",
       "Artículo 45. Objeto."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-9",
+      "Artículo 9. Usos no domésticos."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "cnig": [
@@ -3245,6 +3257,14 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-22-quater",
       "Artículo 22 quater. Deducción para familias con enferme"
+    ]
+  ],
+  "cnae09": [
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
     ]
   ]
 };

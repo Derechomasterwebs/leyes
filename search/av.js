@@ -4347,6 +4347,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-28",
       "Artículo 28. Avocación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencia."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-15",
+      "Artículo 15. Avocación."
     ]
   ],
   "avocado": [
@@ -4385,6 +4397,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-103",
       "Artículo 103. Avocación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-15",
+      "Artículo 15. Avocación."
     ]
   ],
   "avocar": [
@@ -4615,6 +4633,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-28",
       "Artículo 28. Avocación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-15",
+      "Artículo 15. Avocación."
     ]
   ],
   "avalada": [
@@ -5001,6 +5025,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-32",
       "Artículo 32. Espacios del área de protección ambiental."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title7",
+      "art-61",
+      "Artículo 61. Información a la Asamblea Regional."
     ]
   ],
   "avalados": [
@@ -6801,6 +6831,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-43",
       "Artículo 43. Obligaciones."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "avances": [
@@ -12439,6 +12475,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento abreviado especial."
     ]
   ],
   "avenidas": [
@@ -14463,6 +14505,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-16",
       "Artículo 16. Derechos y obligaciones de los usuarios de"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -21507,6 +21555,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-21",
       "Artículo 21. Medidas de protección de la avifauna."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-14",
+      "Artículo 14. Inventario del Patrimonio Natural del País"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
     ]
   ],
   "aviar": [
@@ -21589,6 +21649,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de limitación a la densidad ganader"
     ]
   ],
   "avecindado": [
@@ -21807,6 +21873,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "avestruces": [

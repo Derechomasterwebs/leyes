@@ -23515,6 +23515,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-33",
       "Artículo 33. Indicaciones facultativas."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
     ]
   ],
   "fase": [
@@ -58011,6 +58017,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-34",
       "Artículo 34. Requisitos comunes de los establecimientos"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones generales."
     ]
   ],
   "facial": [
@@ -58277,6 +58289,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-52",
       "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "falte": [
@@ -61011,6 +61035,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -62587,6 +62617,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "factico": [
@@ -65675,6 +65711,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen general de los debates."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-31",
+      "Artículo 31. Provisión de vacantes y sustitución patron"
     ]
   ],
   "fallos": [
@@ -69483,6 +69525,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-42",
       "Artículo 42. Extinción y revocación de la autorización "
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-18",
+      "Artículo 18. Justificación mediante cuenta justificativ"
     ]
   ],
   "facultara": [
@@ -70139,6 +70187,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de proyectos de investigación e "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title6",
+      "art-150",
+      "Artículo 150. Autorización y firma."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la demanda de transporte."
     ]
   ],
   "facilitan": [
@@ -71057,6 +71117,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-91",
       "Artículo 91. Mesas de contratación. Concepto y funcione"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios de graduación de los incumplimie"
     ]
   ],
   "facilitador": [
@@ -71717,6 +71783,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-24",
+      "Artículo 24. Licencia para la práctica de la pesca marí"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-31",
+      "Artículo 31. Licencia de marisqueo desde embarcación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-32",
+      "Artículo 32. Licencia de marisqueo a pie."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-33",
+      "Artículo 33. Licencia de marisqueo buceando."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-43",
+      "Artículo 43. Licencia para la extracción de algas y arg"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title3",
+      "art-44",
+      "Artículo 44. Licencia para la recogida de algas y argaz"
+    ],
+    [
+      "BOE-A-2021-6052",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "farmacologicos": [
@@ -72085,6 +72193,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-82",
       "Artículo 82. Control y listas de sustancias, elementos "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-129",
+      "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "falseen": [
@@ -77449,6 +77569,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
     ]
   ],
   "fallezca": [
@@ -78859,6 +78991,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-60",
       "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas especiales para los supuestos de co"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
     ]
   ],
   "facturando": [
@@ -79117,6 +79261,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-31",
+      "Artículo 31. Gastos subvencionables."
     ]
   ],
   "facturado": [
@@ -79563,6 +79713,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title4",
+      "art-35",
+      "Artículo 35. Liquidaciones periódicas del impuesto."
     ]
   ],
   "faltan": [
@@ -80839,6 +80995,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-97",
+      "Artículo 97. Plan individualizado de protección."
     ]
   ],
   "fabrique": [
@@ -84983,6 +85151,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-32",
       "Artículo 32. Salud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "factoria": [
@@ -86399,6 +86573,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "faenar": [
@@ -86535,6 +86715,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones específicas, exenciones y equ"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "faena": [
@@ -90389,6 +90575,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-326",
       "Artículo 326. De la inspección urbanística."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicio de Vigilancia e Inspección."
     ]
   ],
   "favorecieran": [
@@ -92735,6 +92927,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-57",
       "Artículo 57. Normas para la distribución."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-4373",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y devengo."
     ]
   ],
   "faisanes": [
@@ -93329,6 +93533,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-40",
       "Artículo 40. Régimen económico."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "favorecerlo": [
@@ -93553,6 +93763,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "fag": [
@@ -93893,6 +94109,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. De la reparación y reconocimiento."
+    ]
+  ],
+  "favorecerla": [
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
     ]
   ]
 };

@@ -2491,6 +2491,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-25",
       "Artículo 25. El flamenco en el ámbito universitario y e"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-60",
+      "Artículo 60. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "drenajes": [
@@ -3913,6 +3919,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-113",
       "Artículo 113. Hábitats en peligro de desaparición."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-32",
+      "Artículo 32. Listado de Hábitats Naturales de Interés d"
     ]
   ],
   "drenar": [
@@ -4159,6 +4171,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-66",
+      "Artículo 66. Protección frente a adicciones."
     ]
   ],
   "drogadiccion": [
@@ -4559,6 +4577,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-4",
       "Artículo 4. Finalidad de la prestación."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto y finalidad de la prestación."
     ]
   ],
   "drb4": [
@@ -4719,6 +4743,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ]
 };

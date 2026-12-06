@@ -5061,6 +5061,54 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones de las asociaciones."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-2",
+      "Artículo 2. Constitución de la Comisión."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-6",
+      "Artículo 6. Presidencia de la Comisión."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y deberes de las personas miembro"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento de la documentación de la Comi"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Registro."
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-22",
+      "Artículo 22. Protección de datos."
     ]
   ],
   "euro": [
@@ -7083,6 +7131,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title7",
       "art-43",
       "Artículo 43. Estrategia de internacionalización de las "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
     ]
   ],
   "eurorregional": [
@@ -10559,6 +10619,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Interinstitucional para la Raciona"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión de Coordinación en materia de Pat"
     ]
   ],
   "euskaldunizacion": [

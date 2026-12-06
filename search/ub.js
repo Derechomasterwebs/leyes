@@ -4251,6 +4251,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-72",
       "Artículo 72. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones generales."
     ]
   ],
   "ubicaciones": [
@@ -6351,6 +6357,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ubicada": [
@@ -9225,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido de la medida."
     ]
   ],
   "ubicara": [
@@ -9449,6 +9479,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Centro de Coordinación de Emergencias 112 d"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-78",
+      "Artículo 78. Estructura orgánica de los departamentos."
     ]
   ],
   "ubicuidad": [

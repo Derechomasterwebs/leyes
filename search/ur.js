@@ -13329,6 +13329,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-19",
       "Artículo 19. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-8",
+      "Artículo 8. Alcance del derecho de acceso en entornos p"
     ]
   ],
   "urbanas": [
@@ -15255,6 +15261,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-54",
       "Artículo 54. Atención farmacéutica."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-24",
+      "Artículo 24. Reglamentación."
     ]
   ],
   "urbanizado": [
@@ -20039,6 +20051,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-33",
       "Artículo 33. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-28",
+      "Artículo 28. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "urologia": [
@@ -20065,6 +20083,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-21",
+      "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "urbaniza": [
@@ -20341,6 +20377,28 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ]
+  ],
+  "urdaibai": [
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-63",
+      "Artículo 63. Reservas de la biosfera."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-104",
+      "Artículo 104. Competencia."
+    ]
+  ],
+  "urm": [
+    [
+      "BOE-A-2021-14072",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de limitación a la densidad ganader"
     ]
   ]
 };

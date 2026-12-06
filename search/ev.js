@@ -8159,6 +8159,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Entornos amigables y forma de comunicación."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-30",
+      "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
     ]
   ],
   "evaluara": [
@@ -14027,6 +14051,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-24",
       "Artículo 24. Condecoraciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title8",
+      "art-34",
+      "Artículo 34. Umbrales económicos del procedimiento abie"
     ]
   ],
   "evidencia": [
@@ -15783,6 +15819,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Estrategia pública integral de prevención d"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-69",
+      "Artículo 69. Parentalidad positiva."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "evaluaciones": [
@@ -18481,6 +18535,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones del derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
+    ],
+    [
+      "BOE-A-2021-8881",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones muy graves."
     ]
   ],
   "evaluen": [
@@ -19801,6 +19873,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16. Informe provisional."
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-31",
+      "Artículo 31. Régimen de control de los expedientes de g"
     ]
   ],
   "evaluadas": [
@@ -20777,6 +20855,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "evacuados": [
@@ -22109,6 +22205,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-6",
+      "Artículo 6. Infracciones."
     ]
   ],
   "evaporada": [
@@ -24607,6 +24709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
     ]
   ],
   "evaluarle": [
@@ -27461,6 +27569,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos económicos y laborales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección cautelar."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
     ]
   ],
   "evacuen": [
@@ -29065,6 +29185,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-56",
       "Artículo 56. Usos autorizables."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-16",
+      "Artículo 16. Planificación de actuaciones, recursos y e"
     ]
   ],
   "evacue": [
@@ -29779,6 +29911,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-20",
       "Artículo 20. Evaluación previa del impacto en función d"
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
     ]
   ],
   "evaluadoras": [
@@ -30609,6 +30747,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-51",
+      "Artículo 51. Paisaje natural protegido."
     ]
   ],
   "eventualidad": [
@@ -32165,6 +32309,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-26",
       "Artículo 26. Cadena de valor del agua."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-26",
+      "Artículo 26. Medición directa de la carga contaminante."
     ]
   ],
   "evocacion": [
@@ -32301,6 +32451,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-170",
       "Artículo 170. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "evacuo": [
@@ -32847,6 +33003,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-27",
       "Artículo 27. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho a la identidad de género."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-58",
+      "Artículo 58. Derecho al juego, descanso, esparcimiento "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-97",
+      "Artículo 97. Plan individualizado de protección."
     ]
   ],
   "evolucionen": [
@@ -33171,6 +33357,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
     ]
   ],
   "evitandose": [
@@ -33461,6 +33659,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-94",
       "Artículo 94. Derecho al olvido en servicios de redes so"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-31",
+      "Artículo 31. Impulso y tramitación."
     ]
   ],
   "evidenciarse": [
@@ -33997,6 +34201,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "evaluandose": [
@@ -34017,6 +34227,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-19",
       "Artículo 19. Obligaciones de los usuarios y usuarias de"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "evidenciada": [
@@ -34067,6 +34283,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title1",
+      "art-2",
+      "Artículo 2. Vigencia de las medidas en materia de trans"
     ]
   ],
   "evocando": [
@@ -34523,6 +34745,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-63",
       "Artículo 63. La estrategia de gobernanza de los activos"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones del Protectorado."
     ]
   ],
   "evidenciables": [

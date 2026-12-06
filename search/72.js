@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["72"] = {
       "art-71",
       "Artículo 71. Afectación de los recursos procedentes de "
     ]
+  ],
+  "721a": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
   ]
 };

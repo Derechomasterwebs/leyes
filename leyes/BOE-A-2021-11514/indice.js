@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2021-11514 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2021-11514"] = {
+  "idBoe": "BOE-A-2021-11514",
+  "titulo": "Ley 3/2021, de 28 de mayo, por la que se crea el Colegio Oficial de Licenciados y Graduados en Ciencias Ambientales de Castilla-La Mancha.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20210528",
+  "fechaPublicacion": "20210712",
+  "fechaVigencia": "20210629",
+  "fechaActualizacionBoe": "20251220T143951Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-cm/l/2021/05/28/3",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto, naturaleza y régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11514/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Fines y funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11514/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11514/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11514/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Relaciones con la administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11514/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Colegiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-11514/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

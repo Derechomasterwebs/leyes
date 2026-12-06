@@ -871,6 +871,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-9",
       "Artículo 9. Hibridación de instalaciones renovables."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "eolicas": [

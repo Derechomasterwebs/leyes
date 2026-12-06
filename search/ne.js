@@ -11329,6 +11329,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-34",
       "Artículo 34. Potestad sancionadora de los entes locales"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-74",
+      "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
     ]
   ],
   "negarse": [
@@ -16377,6 +16395,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-124",
       "Artículo 124. Funcionamiento."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
     ]
   ],
   "negociacion": [
@@ -24647,6 +24671,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-21",
       "Artículo 21. Requisitos de las candidaturas y personas "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorizaciones de gastos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyectos de gasto de subvenciones nominat"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-126",
+      "Artículo 126. Régimen de contratación."
     ]
   ],
   "negociadores": [
@@ -30671,6 +30713,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-75",
       "Artículo 75. Extinción y reversión."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "negada": [
@@ -32897,6 +32945,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-98",
       "Artículo 98. Derechos específicos y trato preferente de"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho a la identidad de género."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-131",
+      "Artículo 131. Niños, niñas y adolescentes migrantes no "
     ]
   ],
   "negar": [
@@ -33397,6 +33457,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "negociable": [
@@ -34759,6 +34831,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-45",
       "Artículo 45. Medidas en el ámbito de la educación unive"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title5",
+      "art-19",
+      "Artículo 19. Importe, contribución y distribución."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a los servicios sociales y a la at"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-85",
+      "Artículo 85. Expediente de actuación de protección de n"
     ]
   ],
   "negros": [
@@ -35019,6 +35115,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-23",
       "Artículo 23. Apoyo y protección a personas LGTBI en sit"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores trans e intersexuales."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title5",
+      "art-40",
+      "Artículo 40. Apoyo y protección en situación de especia"
     ]
   ],
   "negado": [
@@ -35261,6 +35369,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
     ]
   ],
   "negrita": [
@@ -35539,6 +35653,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-48",
       "Artículo 48. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title10",
+      "art-52",
+      "Artículo 52. Cooperación internacional para el desarrol"
     ]
   ],
   "negociada": [
@@ -35955,6 +36081,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
     ]
   ],
   "neutros": [
@@ -36223,6 +36355,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias y actuaciones en el ámbito sa"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a recibir el programa de cribado ne"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del programa de cribado neonatal "
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité de Expertos Multidisciplinar."
     ]
   ],
   "neurodegenerativos": [
@@ -37097,6 +37259,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de un proyecto y efectos adver"
     ]
   ],
   "necesitase": [
@@ -37861,6 +38029,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "neutrales": [
@@ -38469,6 +38643,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
     ]
   ],
   "network": [
@@ -39021,6 +39201,174 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión de Planificación y Gobernanza de l"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-4",
+      "Artículo 4. Comité Director de Planes y Proyectos."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad responsable de los proyectos fina"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-6",
+      "Artículo 6. Control de los proyectos financiados con fo"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-7",
+      "Artículo 7. Rendición de cuentas al Gobierno."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos de planificación estratégica p"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrucciones de gestión."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización de los recursos."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión de personas."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-13",
+      "Artículo 13. Unidades administrativas de carácter provi"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación de los recursos humanos en los "
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de personal estatutario tempo"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación de urgencia y despacho prefere"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-29",
+      "Artículo 29. Exceptuación del trámite preceptivo de aut"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-31",
+      "Artículo 31. Asesoramiento y supervisión."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-33",
+      "Artículo 33. Exención de la exigencia de retención del "
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-43",
+      "Artículo 43. Bases reguladoras y convocatoria de las su"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-44",
+      "Artículo 44. Subvenciones de concurrencia no competitiv"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-45",
+      "Artículo 45. Convocatoria abierta de subvenciones."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-46",
+      "Artículo 46. Otras medidas para la mejora de la gestión"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-47",
+      "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title5",
+      "art-48",
+      "Artículo 48. Convenios para la ejecución de proyectos c"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen jurídico de los convenios para la "
     ]
   ],
   "nep": [
@@ -40287,6 +40635,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-40",
+      "Artículo 40. Investigación de conductas individuales."
     ]
   ],
   "nerales": [

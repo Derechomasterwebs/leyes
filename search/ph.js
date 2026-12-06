@@ -111,6 +111,12 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "pholliota": [
@@ -143,6 +149,30 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "photobacterium": [
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ]
+  ],
+  "phosphoreum": [
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
+    ]
+  ],
+  "phoneix": [
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

@@ -23283,6 +23283,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-25",
+      "Artículo 25. Funciones de la Defensoría de la Infancia "
     ]
   ],
   "ordenadora": [
@@ -27935,6 +27941,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ordenara": [
@@ -29721,6 +29745,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-24",
+      "Artículo 24. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-56",
+      "Artículo 56. Devengo."
     ]
   ],
   "organizativas": [
@@ -32169,6 +32211,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-69",
       "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las empresas."
     ]
   ],
   "organizarse": [
@@ -32687,6 +32735,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de la autorización administrativa."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-19",
+      "Artículo 19. Locales."
     ]
   ],
   "organizan": [
@@ -33367,6 +33427,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-37",
+      "Artículo 37. Del deber de colaboración."
     ]
   ],
   "ordenando": [
@@ -38617,6 +38689,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Juego con responsabilidad."
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, derechos, deberes y objetivos g"
     ]
   ],
   "originado": [
@@ -41769,6 +41847,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-28",
       "Artículo 28. Avocación."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-15",
+      "Artículo 15. Avocación."
     ]
   ],
   "ordenarle": [
@@ -56823,6 +56907,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-107",
       "Artículo 107. Cooperativas de explotación comunitaria."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "originar": [
@@ -61213,6 +61309,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-54",
       "Artículo 54. Síndic de Greuges, Consejo de Garantías Es"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title5",
+      "art-22",
+      "Artículo 22. Anticipos de caja fija."
     ]
   ],
   "ordenandose": [
@@ -62109,6 +62211,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-42",
       "Art. 42."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-21",
+      "Artículo 21. Conflictos de atribuciones."
     ]
   ],
   "ordenaran": [
@@ -62795,6 +62903,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-31",
       "Artículo 31. Ordenación de los puestos de trabajo en el"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
     ]
   ],
   "ornamentacion": [
@@ -64319,6 +64433,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligación de responder."
     ]
   ],
   "ortopedias": [
@@ -70637,6 +70757,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-100",
       "Artículo 100. Efectos."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
     ]
   ],
   "originarias": [
@@ -71109,6 +71235,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-42",
+      "Artículo 42. Fiscalización de gastos y pagos."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
     ]
   ],
   "organizadoras": [
@@ -71723,6 +71861,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-14",
+      "Artículo 14. Organización y explotación."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho de admisión."
     ]
   ],
   "organizadora": [
@@ -72229,6 +72403,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "organizada": [
@@ -74405,6 +74591,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title14",
       "art-201",
       "Artículo 201. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión y continuidad de actuaciones."
     ]
   ],
   "ordeno": [
@@ -75737,6 +75929,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-11",
+      "Artículo 11. De la colaboración en la defensa judicial "
     ]
   ],
   "ordenare": [
@@ -77285,6 +77483,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Adscripción y formalización."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones iniciales y financiación de los "
     ]
   ],
   "organolepticos": [
@@ -79059,6 +79269,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-137",
       "Artículo 137. Cría en cautividad de especies exóticas i"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "orientarse": [
@@ -80361,6 +80577,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "ortopedica": [
@@ -80719,6 +80941,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-58",
       "Artículo 58. Régimen presupuestario de la Administració"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
     ]
   ],
   "orientadora": [
@@ -82199,6 +82427,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-152",
       "Artículo 152. Registro de Adopciones de Navarra."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-125",
+      "Artículo 125. Servicios de atención posadoptiva."
     ]
   ],
   "orlada": [
@@ -83251,6 +83491,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-29",
+      "Artículo 29. Campañas de prevención de enfermedades de "
     ]
   ],
   "originaren": [
@@ -83375,6 +83621,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-43",
       "Artículo 43. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "ortodoxa": [
@@ -84959,6 +85217,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "orofaringea": [
@@ -85371,6 +85635,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-118",
       "Artículo 118. Fomento de la mejora de la calidad del em"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-18",
+      "Artículo 18. Objeto y contenido."
     ]
   ],
   "orlas": [
@@ -86491,6 +86761,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Tutela y apoyo institucional."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
     ]
   ],
   "originadoras": [

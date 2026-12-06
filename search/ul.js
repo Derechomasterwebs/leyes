@@ -8714,5 +8714,13 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "art-99",
       "Artículo 99. Tarifas."
     ]
+  ],
+  "ultrasonica": [
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ]
   ]
 };

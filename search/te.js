@@ -41015,6 +41015,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-75",
       "Artículo 75. Sistema multicanal de interacción con la c"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-29",
+      "Artículo 29. Convocatorias y sesiones."
     ]
   ],
   "telematico": [
@@ -42965,6 +42971,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-56",
       "Artículo 56. Clases de sistemas selectivos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-37",
+      "Artículo 37. Universidades."
     ]
   ],
   "teorica": [
@@ -56033,6 +56045,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Subrogación."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía de la subvención."
     ]
   ],
   "testigo": [
@@ -60317,6 +60335,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "telefericos": [
@@ -61059,6 +61089,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-32",
+      "Artículo 32. Concursos y juegos de conocimiento, estrat"
     ]
   ],
   "terminando": [
@@ -69707,6 +69743,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-29",
       "Artículo 29. Publicidad y publicación en el «Boletín Of"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-11",
+      "Artículo 11. De la colaboración en la defensa judicial "
     ]
   ],
   "telematicamente": [
@@ -70543,6 +70591,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Interoperabilidad."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-19",
+      "Artículo 19. Acreditación del cumplimiento del requisit"
+    ],
+    [
+      "BOE-A-2021-13682",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento de inscripción en el Registr"
     ]
   ],
   "tendencia": [
@@ -82631,6 +82691,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Estructura."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-9",
+      "Artículo 9. Operaciones estadísticas."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title4",
+      "art-48",
+      "Artículo 48. Impulso para la interposición de recursos "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title4",
+      "art-49",
+      "Artículo 49. Impulso para la interposición de recursos "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title4",
+      "art-50",
+      "Artículo 50. Impulso para la interposición de conflicto"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-70",
+      "Artículo 70. Colaboración."
     ]
   ],
   "termica": [
@@ -86551,6 +86641,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "tervicies": [
@@ -88161,6 +88257,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17. Ejercicio del derecho de acceso en los med"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas de acceso a los medios de transport"
     ]
   ],
   "terminal": [
@@ -89003,6 +89105,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaraciones responsables, comunicaciones"
     ]
   ],
   "teu": [
@@ -89579,6 +89687,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-66",
       "Artículo 66. Personal de los archivos que integran el S"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-35",
+      "Artículo 35. Principio de coeducación, planes y conteni"
     ]
   ],
   "termalismo": [
@@ -90249,6 +90363,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Cómputo de las plazas a incluir en la ofert"
+    ],
+    [
+      "BOE-A-2022-3600",
+      "title1",
+      "art-1",
+      "Artículo 1. Transformación de fundación del sector públ"
     ]
   ],
   "templo": [
@@ -92049,6 +92169,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-32",
       "Artículo 32. Documentos de la memoria histórica y democ"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-57",
+      "Artículo 57. Exposición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-61",
+      "Artículo 61. Exposición."
     ]
   ],
   "temporero": [
@@ -93773,6 +93905,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-25",
       "Artículo 25. Campaña electoral, duración y campaña inst"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-50",
+      "Artículo 50. Ejercicio Económico."
     ]
   ],
   "tenerlos": [
@@ -94325,6 +94463,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de eficiencia en la tramitación."
     ]
   ],
   "terna": [
@@ -98433,6 +98577,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-26",
       "Artículo 26. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios de graduación de los incumplimie"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "terrenales": [
@@ -101751,6 +101907,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-5",
+      "Artículo 5. Otros elementos patrimoniales propios."
     ]
   ],
   "tenderse": [
@@ -101869,6 +102031,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
     ]
   ],
   "tercerista": [
@@ -104163,6 +104331,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-75",
       "Artículo 75. Sistema multicanal de interacción con la c"
+    ],
+    [
+      "BOE-A-2021-13834",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios esenciales digitales."
     ]
   ],
   "temeraria": [
@@ -104375,6 +104549,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-86",
       "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "terapeutica": [
@@ -113197,6 +113377,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title8",
+      "art-37",
+      "Artículo 37. Deberes."
     ]
   ],
   "teleformacion": [
@@ -115697,6 +115883,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-18",
       "Artículo 18. Circunscripciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-23",
+      "Artículo 23. Unidades de acompañamiento y de atención a"
     ]
   ],
   "termia": [
@@ -115859,6 +116051,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias y actuaciones en el ámbito sa"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
     ]
   ],
   "teoricamente": [
@@ -117413,6 +117611,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-31",
+      "Artículo 31. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "tecnologos": [
@@ -117791,6 +118013,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-91",
       "Artículo 91. Secciónes deportivas de entidades no depor"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-33",
+      "Artículo 33. Funciones del Secretario o de la Secretari"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-35",
+      "Artículo 35. Funciones del Tesorero o de la Tesorera."
     ]
   ],
   "tentativas": [
@@ -121501,6 +121735,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-156",
       "Artículo 156. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "terremoto": [
@@ -121533,6 +121773,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title6",
+      "art-58",
+      "Artículo 58. Modificación de la Ley 5/2011, de 26 de di"
     ]
   ],
   "terminantemente": [
@@ -122971,6 +123217,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias locales."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del consumo en los supuestos"
     ]
   ],
   "teletexto": [
@@ -123833,6 +124085,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-43",
       "Artículo 43. Herramientas de gestión territorial y urba"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-109",
+      "Artículo 109. Centros de protección de menores."
     ]
   ],
   "temporeros": [
@@ -126767,6 +127025,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-63",
       "Artículo 63. Carácter prioritario y finalidades."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a la cultura."
     ]
   ],
   "techa": [
@@ -128829,6 +129093,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-26",
+      "Artículo 26. Atención sanitaria a las personas trans me"
     ]
   ],
   "tei": [
@@ -130021,6 +130291,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-73-bis",
       "Artículo 73 bis. Proceso de pago de la Tesorería Genera"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-55",
+      "Artículo 55. Gestión de la tesorería de los organismos "
     ]
   ],
   "temporalizado": [
@@ -130035,6 +130311,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-81",
       "Artículo 81. Programa de Autonomía Personal."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-87",
+      "Artículo 87. Situación de riesgo."
     ]
   ],
   "testimoniaran": [
@@ -130627,6 +130909,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "telematizacion": [
+    [
+      "BOE-A-2021-20915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "te25011001": [
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-34",
+      "Artículo 34. Financiación de las ayudas."
     ]
   ]
 };

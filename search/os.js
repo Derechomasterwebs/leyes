@@ -4587,6 +4587,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-6",
       "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-27",
+      "Artículo 27. Parámetros de cálculo de la compensación."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-29",
+      "Artículo 29. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-11381",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
     ]
   ],
   "ostentada": [
@@ -7265,6 +7283,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-29",
       "Artículo 29. Causas de inelegibilidad."
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, derechos, deberes y objetivos g"
     ]
   ],
   "ostentaria": [
@@ -8547,6 +8571,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-37",
+      "Artículo 37. Tipología."
     ]
   ],
   "ostensible": [
@@ -10325,6 +10355,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-79",
       "Artículo 79. Plan trienal de empleo de Euskadi."
+    ]
+  ],
+  "ostentes": [
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-11",
+      "Artículo 11. Ámbito de la delegación."
     ]
   ]
 };

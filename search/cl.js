@@ -21321,6 +21321,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-140",
       "Artículo 140. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title3",
+      "art-15",
+      "Artículo 15. Prohibiciones generales."
     ]
   ],
   "clasificaciones": [
@@ -25433,6 +25439,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones del derecho de acceso."
     ]
   ],
   "claro": [
@@ -33159,6 +33171,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2021-13604",
+      "title2",
+      "art-7",
+      "Artículo 7. Asistencia jurídica y psicológica."
     ]
   ],
   "clasico": [
@@ -35811,6 +35829,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-81",
       "Artículo 81. Guarda provisional."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title5",
+      "art-19",
+      "Artículo 19. Del personal de las entidades del Tercer S"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-92",
+      "Artículo 92. Atención inmediata."
     ]
   ],
   "cluster": [
@@ -37347,6 +37377,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-225",
       "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-102",
+      "Artículo 102. Prescripción de infracciones y sanciones."
     ]
   ],
   "clasificandolas": [
@@ -38319,6 +38355,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "cloracion": [
@@ -38625,6 +38667,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title1",
+      "art-2",
+      "Artículo 2. Evaluación ambiental estratégica de instrum"
     ]
   ],
   "cliuc": [

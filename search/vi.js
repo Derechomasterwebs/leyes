@@ -7367,6 +7367,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-24",
+      "Artículo 24. Sujetos responsables."
     ]
   ],
   "viaria": [
@@ -26161,6 +26167,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-44",
       "Artículo 44. Protocolo de atención policial."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title12",
+      "art-55",
+      "Artículo 55. Protocolo de atención a la diversidad sexu"
     ]
   ],
   "viabilidad": [
@@ -28567,6 +28579,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-35",
       "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-54",
+      "Artículo 54. Planes rectores de uso y gestión."
     ]
   ],
   "viceversa": [
@@ -29379,6 +29397,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-27",
       "Artículo 27. Aprobación final."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones de crédito entre la Adminis"
     ]
   ],
   "vinculos": [
@@ -38705,6 +38729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-74",
       "Artículo 74. Convocatorias y sesiones de los órganos de"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-29",
+      "Artículo 29. Convocatorias y sesiones."
     ]
   ],
   "visto": [
@@ -43619,6 +43649,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-101",
       "Artículo 101. Comunicación del cumplimiento de las obli"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
     ]
   ],
   "vinieran": [
@@ -44467,6 +44503,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-69",
       "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2021-12057",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen competencial."
     ]
   ],
   "videoconferencia": [
@@ -49927,6 +49975,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Subrogación."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-20",
+      "Artículo 20. Habilitación y vinculación de los créditos"
     ]
   ],
   "viviendas": [
@@ -51281,6 +51347,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolo de atención educativa a la ident"
     ]
   ],
   "vicepresidencia": [
@@ -53813,6 +53885,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Presupuesto."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal directivo vinculado a programas y"
     ]
   ],
   "viniendo": [
@@ -55069,6 +55147,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "vital": [
@@ -63461,6 +63545,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "viaductos": [
@@ -68605,6 +68695,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title6",
+      "art-21",
+      "Artículo 21. Contenido del Plan director."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-48",
+      "Artículo 48. Parque natural."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-54",
+      "Artículo 54. Planes rectores de uso y gestión."
     ]
   ],
   "visuales": [
@@ -69291,6 +69399,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto y finalidad de la prestación."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de tramitación."
     ]
   ],
   "vistos": [
@@ -69577,6 +69703,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-64",
+      "Artículo 64. Publicaciones y material audiovisual."
     ]
   ],
   "vidrio": [
@@ -72801,6 +72933,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Iniciativa."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-24",
+      "Artículo 24. Alcance."
     ]
   ],
   "viajen": [
@@ -76513,6 +76651,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title5",
+      "art-53",
+      "Artículo 53. Límite del endeudamiento."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-73",
+      "Artículo 73. Prohibiciones generales relativas a las es"
     ]
   ],
   "vinieren": [
@@ -78461,6 +78611,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-8",
+      "Artículo 8. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title10",
+      "art-104",
+      "Artículo 104. Concurrencia de responsabilidades."
     ]
   ],
   "viese": [
@@ -78771,6 +78933,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-62",
+      "Artículo 62. Vigilancia y seguimiento."
     ]
   ],
   "vive": [
@@ -79067,6 +79235,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
     ]
   ],
   "violentos": [
@@ -79663,6 +79837,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-34",
+      "Artículo 34. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-63",
+      "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "virus": [
@@ -84135,6 +84333,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-76",
+      "Artículo 76. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "videos": [
@@ -84731,6 +84941,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-46",
+      "Artículo 46. Derecho al honor, a la intimidad personal "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-64",
+      "Artículo 64. Publicaciones y material audiovisual."
     ]
   ],
   "victimizacion": [
@@ -85159,6 +85381,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-54",
       "Artículo 54. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-81",
+      "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-86",
+      "Artículo 86. Coordinación y colaboración con la Adminis"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title12",
+      "art-55",
+      "Artículo 55. Protocolo de atención a la diversidad sexu"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
     ]
   ],
   "visibilizando": [
@@ -85709,6 +85967,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas frente al daño moral por discrimin"
     ]
   ],
   "viera": [
@@ -86067,6 +86337,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-14",
       "Artículo 14. Servicios de interés general."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
     ]
   ],
   "vitalicios": [
@@ -86117,6 +86393,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-19",
       "Artículo 19. Derechos reales."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-23",
+      "Artículo 23. Composición del Patronato."
     ]
   ],
   "vicepresidenta": [
@@ -86863,6 +87145,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-27",
       "Artículo 27. Composición de la Comisión de Valoración, "
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones del Vicepresidente o de la Vicep"
     ]
   ],
   "vicerrectoras": [
@@ -88017,6 +88305,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Vigencia de los títulos."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la identidad."
     ]
   ],
   "vitrinas": [
@@ -94553,6 +94847,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-4",
+      "Artículo 4. Valor social de la infancia."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vih": [
@@ -94723,6 +95029,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-29",
+      "Artículo 29. Campañas de prevención de enfermedades de "
     ]
   ],
   "visor": [
@@ -95931,6 +96243,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title9",
+      "art-50",
+      "Artículo 50. Promoción de una cultura inclusiva."
     ]
   ],
   "viesen": [
@@ -96419,6 +96743,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-52",
       "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-10",
+      "Artículo 10. Prevención y protección integral contra cu"
     ]
   ],
   "visitara": [
@@ -99681,6 +100011,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-17054",
+      "title1",
+      "articulo-unico-creacion-de-aukerak-agencia-vasca-de-reinserc",
+      "Artículo único. Creación de Aukerak, Agencia Vasca de R"
     ]
   ],
   "vigo": [
@@ -100013,6 +100349,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad Interconti"
+    ],
+    [
+      "BOE-A-2021-15246",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y organización académica."
     ]
   ],
   "visitante": [
@@ -100207,6 +100555,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-93",
       "Artículo 93. Gestión en el consumo del agua."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "viceconsejeria": [
@@ -100497,6 +100857,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento para la exclusión del Patrim"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-13",
+      "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisión de Planificación y Gobernanza de l"
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title2",
+      "art-4",
+      "Artículo 4. Comité Director de Planes y Proyectos."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen jurídico de los convenios para la "
     ]
   ],
   "visceras": [
@@ -103651,6 +104035,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-49",
+      "Artículo 49. Reserva natural."
     ]
   ],
   "visara": [
@@ -104065,6 +104455,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-27",
       "Artículo 27. Validez y eficacia de las copias realizada"
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejo Andaluz de Niñas, Niños y Adolesce"
     ]
   ],
   "viciados": [
@@ -106525,6 +106921,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-46",
       "Artículo 46. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-32",
+      "Artículo 32. Cuota líquida."
     ]
   ],
   "visitable": [
@@ -109449,6 +109851,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-94",
       "Artículo 94. Estructura básica de las federaciones depo"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title4",
+      "art-71",
+      "Artículo 71. Órganos superiores y órganos directivos."
     ]
   ],
   "virtualidad": [
@@ -111429,6 +111837,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho de admisión."
     ]
   ],
   "viendose": [
@@ -112661,6 +113075,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-53",
       "Artículo 53. Deber de reparación."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
     ]
   ],
   "vitamina": [
@@ -114941,6 +115361,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la demanda de transporte."
     ]
   ],
   "vivac": [
@@ -115247,6 +115673,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección contra ruidos y vibraciones."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "victimario": [
@@ -115321,6 +115753,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-23",
       "Artículo 23. Publicación de candidaturas, subsanación d"
+    ],
+    [
+      "BOE-A-2021-18038",
+      "title2",
+      "art-31",
+      "Artículo 31. Régimen de control de los expedientes de g"
     ]
   ],
   "vigesimosegundo": [
@@ -115369,6 +115807,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Órganos superiores y altos cargos."
+    ]
+  ],
+  "visualizarla": [
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
+    ]
+  ],
+  "vitalmente": [
+    [
+      "BOE-A-2021-13605",
+      "title1",
+      "art-4",
+      "Artículo 4. Valor social de la infancia."
     ]
   ]
 };

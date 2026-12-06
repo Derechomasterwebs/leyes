@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["75"] = {
       "art-119",
       "Artículo 119. Determinaciones en suelo urbanizable."
     ]
+  ],
+  "751b": [
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ]
   ]
 };

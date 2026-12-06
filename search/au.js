@@ -22291,6 +22291,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos administrativos."
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title3",
+      "art-10",
+      "Artículo 10. Coordinación."
     ]
   ],
   "autoempleo": [
@@ -34201,6 +34219,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-28",
+      "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title6",
+      "art-49",
+      "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2021-5269",
+      "title1",
+      "art-4",
+      "Artículo 4. Ampliación excepcional del plazo de present"
     ]
   ],
   "audiovisual": [
@@ -35765,6 +35807,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones del personal funcionario y del pe"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "aulas": [
@@ -37751,6 +37805,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-130",
+      "Artículo 130. Atención educativa."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-33",
+      "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title4",
+      "art-36",
+      "Artículo 36. Acciones de formación y divulgación."
     ]
   ],
   "automaticas": [
@@ -40815,6 +40887,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title2",
+      "art-50",
+      "Artículo 50. Racionalización de los procedimientos."
     ]
   ],
   "automaticamente": [
@@ -42213,6 +42291,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-74",
       "Artículo 74. Convocatorias y sesiones de los órganos de"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-29",
+      "Artículo 29. Convocatorias y sesiones."
     ]
   ],
   "autenticidad": [
@@ -43783,6 +43867,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-53",
       "Artículo 53. Sección de Interdicciones de Acceso al Jue"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-42",
+      "Artículo 42. El procedimiento administrativo electrónic"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-43",
+      "Artículo 43. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-44",
+      "Artículo 44. Dato único y compartido."
     ]
   ],
   "auditadas": [
@@ -47617,6 +47719,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-77",
       "Artículo 77. Lengua de las disposiciones y comunicacion"
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title3",
+      "art-53",
+      "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-6",
+      "Artículo 6. Justificación de las distintas formas de me"
     ]
   ],
   "autentican": [
@@ -50693,6 +50807,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-29",
       "Artículo 29. Cese de la actividad y cierre de la instal"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección cautelar."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
     ]
   ],
   "auditados": [
@@ -51121,6 +51247,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-40",
       "Artículo 40. Control administrativo."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones y compromisos de las personas "
     ]
   ],
   "aumentar": [
@@ -53389,6 +53521,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-65",
       "Artículo 65. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-18",
+      "Artículo 18. Justificación mediante cuenta justificativ"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-21",
+      "Artículo 21. Control de admisión."
     ]
   ],
   "automoviles": [
@@ -54953,6 +55097,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones en los créditos del capítul"
     ]
   ],
   "auditores": [
@@ -56217,6 +56367,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-54",
       "Artículo 54. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title13",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
     ]
   ],
   "autores": [
@@ -61477,6 +61633,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
     ]
   ],
   "autorizarla": [
@@ -63931,6 +64093,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Movilidad sostenible y accesibilidad a los"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-39",
+      "Artículo 39. Actuaciones de comprobación."
     ]
   ],
   "autotutela": [
@@ -64459,6 +64633,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Accesibilidad en el transporte de personas"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance del derecho de acceso en entornos d"
     ]
   ],
   "auxiliado": [
@@ -65489,6 +65669,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title2",
+      "art-34",
+      "Artículo 34. Medios de comunicación social."
     ]
   ],
   "aumentandose": [
@@ -67223,6 +67415,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Conservación del patrimonio cinegético."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-71",
+      "Artículo 71. Especies autóctonas extinguidas."
     ]
   ],
   "autorizan": [
@@ -68047,6 +68245,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción, impulso, divulgación y fomento d"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-52",
+      "Artículo 52. Autorización de los costes de personal de "
     ]
   ],
   "auditada": [
@@ -68957,6 +69161,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-42",
       "Artículo 42. Red de Recursos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
     ]
   ],
   "autoliquidaran": [
@@ -69871,6 +70081,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-56",
+      "Artículo 56. Procedimiento iniciado a solicitud de la p"
+    ],
+    [
+      "BOE-A-2021-8105",
+      "title4",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "automatizacion": [
@@ -70653,6 +70875,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. La Presidencia."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-15",
+      "Artículo 15. Justificación de las ayudas."
     ]
   ],
   "autorizando": [
@@ -73077,6 +73305,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-38",
       "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title3",
+      "art-26",
+      "Artículo 26. Financiación de las actividades objeto de "
     ]
   ],
   "automaticidad": [
@@ -78907,6 +79141,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-35",
       "Artículo 35. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas generales contra la transfobia e i"
     ]
   ],
   "autoaprendizaje": [
@@ -79655,6 +79901,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Estadística y tratamiento de los datos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-31",
+      "Artículo 31. Estadísticas y tratamiento de datos."
     ]
   ],
   "autocontratacion": [
@@ -80303,6 +80555,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Garantía de la integridad."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title11",
+      "art-54",
+      "Artículo 54. Códigos deontológicos."
     ]
   ],
   "autoctonos": [
@@ -81509,6 +81767,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-43",
+      "Artículo 43. Actuación administrativa automatizada."
     ]
   ],
   "autolesion": [
@@ -81967,6 +82231,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-95",
       "Artículo 95. Exenciones."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title2",
+      "art-46",
+      "Artículo 46. Obligaciones documentales."
     ]
   ],
   "autoliquidado": [
@@ -83567,6 +83837,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones particulares de los ámbitos y "
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title4",
+      "art-16",
+      "Artículo 16. Promoción por las Administraciones pública"
     ]
   ],
   "autista": [
@@ -83665,6 +83941,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los y las pacientes."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de perros de asistencia."
     ]
   ],
   "aumentados": [
@@ -85719,6 +86001,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-20",
+      "Artículo 20. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-22",
+      "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-25",
+      "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-42",
+      "Artículo 42. Políticas de fomento de la igualdad y no d"
     ]
   ],
   "autocuidado": [
@@ -87241,6 +87553,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley 26/2010."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-39",
+      "Artículo 39. Portal de Internet."
     ]
   ],
   "auditivos": [
@@ -89847,6 +90165,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-55",
       "Artículo 55. Responsabilidades."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title3",
+      "art-24",
+      "Artículo 24. Sujetos responsables."
     ]
   ],
   "autosostenida": [
@@ -92379,6 +92703,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-10",
+      "Artículo 10. Calendario y horario."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-11",
+      "Artículo 11. Vehículos y plazas."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-12",
+      "Artículo 12. Paradas e itinerarios."
+    ],
+    [
+      "BOE-A-2021-12406",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la demanda de transporte."
     ]
   ],
   "autoadhesivas": [
@@ -92883,6 +93231,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-34",
       "Artículo 34. Cuidados."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "automatizarse": [
@@ -93101,6 +93455,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autodefinicion": [
@@ -93121,6 +93481,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title3",
+      "art-20",
+      "Artículo 20. Protección del derecho a la salud física, "
     ]
   ],
   "autogestionado": [
@@ -93145,6 +93523,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-37",
       "Artículo 37. Base imponible."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-29",
+      "Artículo 29. Fijación singular de la base imponible y d"
     ]
   ],
   "autoturismo": [
@@ -93397,6 +93781,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Autoprovisión de bienes y de servicios dent"
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title1",
+      "art-2",
+      "Artículo 2. De la Abogacía General de la Junta de Extre"
     ]
   ],
   "aunen": [
@@ -93565,6 +93955,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-6",
+      "Artículo 6. Menores trans e intersexuales."
     ]
   ],
   "autoapoyo": [
@@ -94357,6 +94753,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "aukerak": [
+    [
+      "BOE-A-2021-17054",
+      "title1",
+      "articulo-unico-creacion-de-aukerak-agencia-vasca-de-reinserc",
+      "Artículo único. Creación de Aukerak, Agencia Vasca de R"
+    ]
+  ],
+  "auxiliandolas": [
+    [
+      "BOE-A-2021-10670",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ]
 };

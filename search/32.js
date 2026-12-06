@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["32"] = {
       "art-4",
       "Artículo 4. Normativa presupuestaria aplicable."
     ]
+  ],
+  "323a": [
+    [
+      "BOE-A-2021-13902",
+      "title2",
+      "art-20",
+      "Artículo 20. Financiación de las ayudas."
+    ]
   ]
 };

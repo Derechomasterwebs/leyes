@@ -15975,6 +15975,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-17",
       "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-31",
+      "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "numismatico": [
@@ -20051,6 +20057,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-37",
       "Artículo 37. El consejo rector y los administradores. C"
+    ],
+    [
+      "BOE-A-2021-20732",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los cuerpos generales."
+    ],
+    [
+      "BOE-A-2021-9237",
+      "title1",
+      "art-11",
+      "Artículo 11. El Sistema de Indicadores Público de Navar"
     ]
   ],
   "num": [
@@ -20821,6 +20839,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
     ]
   ],
   "number": [
@@ -23413,6 +23443,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-93",
       "Artículo 93. Gestión en el consumo del agua."
+    ],
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16411",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación y representación en órganos "
     ]
   ],
   "nube": [
@@ -25691,6 +25739,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-11",
       "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2021-12827",
+      "title1",
+      "art-15",
+      "Artículo 15. Dotación inicial e incrementos posteriores"
     ]
   ],
   "nucleoelectrica": [
@@ -26785,6 +26839,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-29",
+      "Artículo 29. El suelo como función natural."
     ]
   ],
   "nuliparas": [
@@ -26861,6 +26921,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-74",
+      "Artículo 74. Actuaciones en el ámbito de la salud."
     ]
   ],
   "nucleicos": [
@@ -26901,6 +26967,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-19",
       "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-6",
+      "Artículo 6. Fondo de loterías para la prosperidad y coh"
     ]
   ],
   "nucleido": [
@@ -27021,6 +27093,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title3",
+      "art-49",
+      "Artículo 49. Derecho a la salud y a la atención sanitar"
     ]
   ],
   "nutricionista": [

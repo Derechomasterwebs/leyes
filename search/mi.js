@@ -13099,6 +13099,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-40",
       "Artículo 40. Entidades titulares de casinos de juego."
+    ],
+    [
+      "BOE-A-2021-21397",
+      "title2",
+      "art-8",
+      "Artículo 8. Límite de autorización de gastos financiado"
     ]
   ],
   "mientras": [
@@ -16223,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-62",
+      "Artículo 62. Vigilancia y seguimiento."
     ]
   ],
   "migratorios": [
@@ -16495,6 +16507,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title4",
+      "art-76",
+      "Artículo 76. Actuaciones en el ámbito de los servicios "
     ]
   ],
   "micromodulos": [
@@ -35353,6 +35377,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-21",
       "Artículo 21. Información relativa a convenios de colabo"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones de crédito entre la Adminis"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-19",
+      "Artículo 19. Ampliaciones de crédito: supuestos específ"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-39",
+      "Artículo 39. Proyectos de gasto de subvenciones nominat"
     ]
   ],
   "milesimas": [
@@ -38007,6 +38049,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-65",
+      "Artículo 65. Colaboración con las instituciones estatut"
     ]
   ],
   "mic": [
@@ -38045,6 +38093,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-65",
+      "Artículo 65. Colaboración con las instituciones estatut"
     ]
   ],
   "misiones": [
@@ -39971,6 +40025,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "minoria": [
@@ -40759,6 +40831,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-8",
+      "Artículo 8. Sanciones."
     ]
   ],
   "miras": [
@@ -42615,6 +42693,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para ser personas o empresas ben"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de ayudas de Estado aplicable a las"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de subvención, forma y plazo d"
     ]
   ],
   "miento": [
@@ -44071,6 +44167,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-171",
       "Artículo 171. Deducciones."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de ayudas de Estado aplicable a las"
+    ],
+    [
+      "BOE-A-2021-4315",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento, pago y compatibilidad."
     ]
   ],
   "minimizacion": [
@@ -46991,6 +47099,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-75",
       "Artículo 75. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2021-14040",
+      "title2",
+      "art-6",
+      "Artículo 6. Fondo de loterías para la prosperidad y coh"
     ]
   ],
   "microbuses": [
@@ -47307,6 +47421,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-100",
       "Artículo 100. Criterios de gradación."
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones en los créditos del capítul"
     ]
   ],
   "mililitros": [
@@ -49081,6 +49201,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "mineralogicos": [
@@ -49137,6 +49263,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-81",
       "Artículo 81. Definición de monumentos naturales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
     ]
   ],
   "minorar": [
@@ -50015,6 +50147,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-26",
       "Artículo 26. Deducción extraordinaria para paliar el im"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones en los créditos del capítul"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-47",
+      "Artículo 47. Remanentes en el Plan provincial de cooper"
+    ],
+    [
+      "BOE-A-2021-21313",
+      "title4",
+      "art-51",
+      "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2021-18035",
+      "title2",
+      "art-2",
+      "Artículo 2. Deducciones procedentes de la metodología d"
     ]
   ],
   "miercoles": [
@@ -51277,6 +51433,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-116",
       "Artículo 116. Medidas de seguimiento."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del marco tributario en materia "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-9",
+      "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "minimizados": [
@@ -51455,6 +51635,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-28",
       "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title5",
+      "art-118",
+      "Artículo 118. Participación minoritaria en otras socied"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-6",
+      "Artículo 6. Unidad de Enfermedades Raras-metabolopatías"
     ]
   ],
   "mida": [
@@ -51821,6 +52013,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-27",
+      "Artículo 27. Estimación por cálculo global de la contam"
     ]
   ],
   "mitiguen": [
@@ -52225,6 +52423,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-108",
       "Artículo 108. Control sanitario de actividades."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios de adjudicación."
     ]
   ],
   "minimizando": [
@@ -53471,6 +53675,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2021-13605",
+      "title5",
+      "art-131",
+      "Artículo 131. Niños, niñas y adolescentes migrantes no "
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title10",
+      "art-52",
+      "Artículo 52. Cooperación internacional para el desarrol"
     ]
   ],
   "mitos": [
@@ -54771,6 +54993,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-33",
       "Artículo 33. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-94",
+      "Artículo 94. Funciones."
     ]
   ],
   "microcreditos": [
@@ -56051,6 +56279,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de ayudas de Estado aplicable a las"
+    ],
+    [
+      "BOE-A-2021-13980",
+      "title3",
+      "art-25",
+      "Artículo 25. Compatibilidad de las subvenciones."
     ]
   ],
   "mibgas": [
@@ -56583,6 +56829,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-67",
+      "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "minos": [
@@ -57169,6 +57427,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2022-289",
+      "title3",
+      "art-23",
+      "Artículo 23. Fijación de la carga contaminante."
     ]
   ],
   "minuciosa": [
@@ -58369,6 +58633,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipo de perfiles genéticos y de datos asoci"
+    ],
+    [
+      "BOE-A-2021-11475",
+      "title1",
+      "art-2",
+      "Artículo 2. Patologías incluidas en el programa poblaci"
     ]
   ],
   "mineralizaciones": [
@@ -58591,6 +58861,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-67",
       "Artículo 67. Inventario Español de Caza y Pesca."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de especies en relación con la "
     ]
   ],
   "minoran": [
@@ -61501,6 +61777,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-8106",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de Influencia Socioeconómica."
     ]
   ],
   "mitacion": [
@@ -62203,6 +62491,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-102",
       "Artículo 102. Microrreservas."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title4",
+      "art-50",
+      "Artículo 50. Monumento natural."
     ]
   ],
   "mideste": [
@@ -62719,6 +63013,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2021-7691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "microviolencias": [
@@ -63373,6 +63673,64 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "microsistema": [
+    [
+      "BOE-A-2021-21669",
+      "title2",
+      "art-4",
+      "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ]
+  ],
+  "mineralogicas": [
+    [
+      "BOE-A-2021-20914",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "micelios": [
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-78",
+      "Artículo 78. Centros de recuperación de fauna silvestre"
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title5",
+      "art-81",
+      "Artículo 81. Registro de bancos de material genético."
+    ]
+  ],
+  "mimo": [
+    [
+      "BOE-A-2021-13902",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones."
+    ]
+  ],
+  "midi": [
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-3",
+      "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-23",
+      "Artículo 23. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-30",
+      "Artículo 30. Ruleta americana, veintiuno o «black jack»"
     ]
   ]
 };

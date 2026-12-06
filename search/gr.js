@@ -15573,6 +15573,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-50",
       "Artículo 50. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2022-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "grados": [
@@ -19231,6 +19237,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title12",
       "art-177",
       "Artículo 177. Composición."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la administración."
+    ],
+    [
+      "BOE-A-2021-11514",
+      "title1",
+      "art-6",
+      "Artículo 6. Colegiación."
+    ],
+    [
+      "BOE-A-2021-10592",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
     ]
   ],
   "grabarse": [
@@ -19269,6 +19317,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-124",
       "Artículo 124. Libros de actas del Consejo General."
+    ],
+    [
+      "BOE-A-2021-12701",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas."
     ]
   ],
   "graduaciones": [
@@ -19511,6 +19565,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipicidad."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-101",
+      "Artículo 101. Graduación y especificación de infraccion"
     ]
   ],
   "gravedad": [
@@ -20853,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-74",
       "Artículo 74. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title7",
+      "art-101",
+      "Artículo 101. Graduación y especificación de infraccion"
     ]
   ],
   "graduaran": [
@@ -21515,6 +21581,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-106",
       "Artículo 106. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2021-9006",
+      "title3",
+      "art-8",
+      "Artículo 8. Sanciones."
     ]
   ],
   "grandes": [
@@ -22773,6 +22845,534 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-54",
       "Artículo 54. Síndic de Greuges, Consejo de Garantías Es"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica de la institución."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-4",
+      "Artículo 4. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-6",
+      "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones de intereses y de bienes y ad"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-8",
+      "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-9",
+      "Artículo 9. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías y prerrogativas."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-12",
+      "Artículo 12. Número y atribuciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-13",
+      "Artículo 13. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese y suspensión de funciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title2",
+      "art-16",
+      "Artículo 16. Prerrogativas e incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-17",
+      "Artículo 17. Actuaciones e inactividades sujetas a inve"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-18",
+      "Artículo 18. Supuestos de exclusión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-19",
+      "Artículo 19. Situaciones de riesgo de exclusión o espec"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-20",
+      "Artículo 20. Interlocución con organizaciones y entidad"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-21",
+      "Artículo 21. Diagnóstico y adopción de iniciativas."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de inicio."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-23",
+      "Artículo 23. Investigación de oficio."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-24",
+      "Artículo 24. Investigación a instancia de parte."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-25",
+      "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-26",
+      "Artículo 26. Presentación y registro interno."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-27",
+      "Artículo 27. Gratuidad."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-30",
+      "Artículo 30. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-31",
+      "Artículo 31. Impulso y tramitación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-32",
+      "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-33",
+      "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-34",
+      "Artículo 34. Comunicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligación de responder."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-36",
+      "Artículo 36. Compensación a particulares."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-37",
+      "Artículo 37. Suministro de información y documentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso a dependencias, archivos y registro"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-39",
+      "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-40",
+      "Artículo 40. Investigación de conductas individuales."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-41",
+      "Artículo 41. Incumplimiento de resoluciones."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-42",
+      "Artículo 42. Exigencia y determinación de responsabilid"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-43",
+      "Artículo 43. Solicitud."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-44",
+      "Artículo 44. Deber de reserva."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-45",
+      "Artículo 45. Denegación motivada."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-46",
+      "Artículo 46. Conciliación, mediación y composición de c"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title3",
+      "art-47",
+      "Artículo 47. Objeto y contestación de consultas y solic"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title4",
+      "art-48",
+      "Artículo 48. Impulso para la interposición de recursos "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title4",
+      "art-49",
+      "Artículo 49. Impulso para la interposición de recursos "
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title4",
+      "art-50",
+      "Artículo 50. Impulso para la interposición de conflicto"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-51",
+      "Artículo 51. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-52",
+      "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-53",
+      "Artículo 53. Exposición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-55",
+      "Artículo 55. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-57",
+      "Artículo 57. Exposición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-59",
+      "Artículo 59. Presentación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title5",
+      "art-61",
+      "Artículo 61. Exposición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-63",
+      "Artículo 63. Comparecencias a instancia de la persona t"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-64",
+      "Artículo 64. Comparecencias a instancia de las Corts Va"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-65",
+      "Artículo 65. Colaboración con las instituciones estatut"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-66",
+      "Artículo 66. Colaboración de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-67",
+      "Artículo 67. Colaboración del sector público instrument"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-68",
+      "Artículo 68. Colaboraciones específicas en materia de t"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-69",
+      "Artículo 69. Marco normativo."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-70",
+      "Artículo 70. Colaboración."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-71",
+      "Artículo 71. Convenios."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-72",
+      "Artículo 72. Cooperación con la institución del Defenso"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-73",
+      "Artículo 73. Cooperación con instituciones homólogas de"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-74",
+      "Artículo 74. Cooperación con órganos vinculados a la Ad"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-75",
+      "Artículo 75. Cooperación con órganos vinculados a las u"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title6",
+      "art-76",
+      "Artículo 76. Cooperación con otros organismos y entidad"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-77",
+      "Artículo 77. Proyección exterior."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-78",
+      "Artículo 78. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-79",
+      "Artículo 79. Labores de difusión."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-80",
+      "Artículo 80. Vías e instrumentos para la divulgación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-81",
+      "Artículo 81. Medios públicos de comunicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-82",
+      "Artículo 82. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-83",
+      "Artículo 83. Publicación."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-84",
+      "Artículo 84. Resoluciones e instrucciones de desarrollo"
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-85",
+      "Artículo 85. La Secretaría General."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-86",
+      "Artículo 86. Composición."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-88",
+      "Artículo 88. Elaboración del presupuesto."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-89",
+      "Artículo 89. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-90",
+      "Artículo 90. Dotaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-91",
+      "Artículo 91. Examen de las cuentas."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-92",
+      "Artículo 92. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-93",
+      "Artículo 93. Personal funcionario."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-94",
+      "Artículo 94. Personal laboral."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-95",
+      "Artículo 95. Personal eventual."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title8",
+      "art-96",
+      "Artículo 96. Régimen jurídico aplicable."
     ]
   ],
   "gravamen": [
@@ -25893,6 +26493,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2021-10260",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "gratuitas": [
@@ -27235,6 +27841,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-31",
       "Artículo 31. Composición del Sistema de Indicadores Ter"
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2021-18039",
+      "title4",
+      "art-27",
+      "Artículo 27. Juego del bingo."
     ]
   ],
   "gratuitos": [
@@ -28095,6 +28713,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-39",
       "Artículo 39. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2021-6051",
+      "title7",
+      "art-81",
+      "Artículo 81. Medios públicos de comunicación."
     ]
   ],
   "gramos": [
@@ -33621,6 +34245,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas fiscales."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title6",
+      "art-84",
+      "Artículo 84. Medios de financiación de la conservación "
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title6",
+      "art-92",
+      "Artículo 92. Medidas fiscales."
     ]
   ],
   "granalla": [
@@ -34885,6 +35521,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación de los expedientes de modifica"
     ]
   ],
   "grabada": [
@@ -35115,6 +35757,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos y ubicación de las máquinas de "
+    ],
+    [
+      "BOE-A-2021-9353",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación de los expedientes de modifica"
     ]
   ],
   "graduara": [
@@ -40707,6 +41355,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. Suspensión cautelar motivada por la formul"
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial de aplicación."
+    ],
+    [
+      "BOE-A-2021-21669",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2021-20914",
+      "title3",
+      "art-27",
+      "Artículo 27. Planificación de la conectividad ecológica"
     ]
   ],
   "granallas": [
@@ -41913,6 +42579,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-219",
       "Artículo 219. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-11382",
+      "title6",
+      "art-44",
+      "Artículo 44. Acciones en el ámbito de la responsabilida"
     ]
   ],
   "grosores": [
@@ -45467,6 +46139,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-18",
       "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2021-10670",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "greenhouse": [
