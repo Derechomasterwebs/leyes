@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-1999-23523 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-1999-23523"] = {
+  "idBoe": "BOE-A-1999-23523",
+  "titulo": "Real Decreto 1796/1999, de 26 de noviembre, por el que se modifican la composición y funciones del Patronato del Museo Nacional de Cerámica y Artes Suntuarias \"González Martí\".",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "19991126",
+  "fechaPublicacion": "19991210",
+  "fechaVigencia": "19991211",
+  "fechaActualizacionBoe": "20251218T180511Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/1999/11/26/1796",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-23523/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Composición del Patronato.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-23523/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Régimen de funcionamiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-23523/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Funciones del Pleno.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-23523/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Funciones de la Comisión Permanente.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-23523/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Normativa aplicable.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-23523/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

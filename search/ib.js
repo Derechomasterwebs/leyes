@@ -1547,6 +1547,48 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-17",
       "Artículo 17. Residentes eventuales."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-4",
+      "Artículo 4. Adscripción."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición del Consejo de Administración "
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-21",
+      "Artículo 21. Creación, supresión y funcionamiento."
     ]
   ],
   "iberoamericana": [

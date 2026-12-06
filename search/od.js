@@ -539,6 +539,30 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title6",
       "art-77",
       "Artículo 77. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-7",
+      "Artículo 7. Dosis impartidas y niveles de radiación."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad de los aspe"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "odontologia": [
@@ -703,6 +727,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para las exploraciones con r"
     ]
   ],
   "odalidades": [

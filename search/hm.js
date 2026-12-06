@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["hm"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

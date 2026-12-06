@@ -23179,6 +23179,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Remisión de relaciones documentales."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "haciendose": [
@@ -23871,6 +23877,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la especialidad farmacéutica "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-42",
+      "Artículo 42. Supuestos de notificaciones con dos intent"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 25/1998, de 29 de j"
     ]
   ],
   "habilitadas": [
@@ -28155,6 +28179,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos de los destinatarios de servicios"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización del Registro Central de Person"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
     ]
   ],
   "hardware": [
@@ -30907,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Reducción a un año del plazo para la bonifi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 17/1993, de 23 de d"
     ]
   ],
   "habilita": [
@@ -31913,6 +31955,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-47",
       "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
     ]
   ],
   "haberla": [
@@ -33851,6 +33899,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de ingreso en el Colegio."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-2",
+      "Artículo 2. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "hacersele": [
@@ -37615,6 +37675,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-20",
+      "Artículo 20. Publicidad formal, instrumental y continua"
     ]
   ],
   "haberle": [
@@ -39713,6 +39779,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "hallados": [
@@ -43129,6 +43201,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-13",
+      "Artículo 13. Efectos sobre las órdenes de transferencia"
     ]
   ],
   "hallarse": [
@@ -47429,6 +47507,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "habrian": [
@@ -49639,6 +49723,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "habiendolos": [
@@ -51249,6 +51345,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -54957,6 +55059,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-28",
+      "Artículo 28. Transparencia de la información en el merc"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hablantes": [

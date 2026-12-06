@@ -3403,6 +3403,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-81",
       "Artículo 81. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones de suministro al por menor de"
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de autorización administrati"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-29",
+      "Artículo 29. Adquisición y enajenación de bienes propio"
     ]
   ],
   "impacto": [
@@ -9201,6 +9225,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title5",
+      "art-10",
+      "Artículo 10. Importación de los materiales de reproducc"
     ]
   ],
   "importe": [
@@ -34263,6 +34293,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-27",
       "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-7",
+      "Artículo 7. Dosis impartidas y niveles de radiación."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "impartidos": [
@@ -34745,6 +34787,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-34",
       "Artículo 34. Modificación de la Ley 66/1997, de 30 de d"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
     ]
   ],
   "impartirse": [
@@ -37665,6 +37713,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Comisiones derivadas de la asistencia a cur"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
     ]
   ],
   "impartido": [
@@ -38569,6 +38623,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "impulse": [
@@ -39111,6 +39171,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "impartan": [
@@ -46329,6 +46395,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-9",
       "Artículo 9. Requisitos del ejercicio profesional"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-20",
+      "Artículo 20. Vicepresidencia del Consejo Rector."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretario del Consejo."
     ]
   ],
   "impugnada": [
@@ -47881,6 +47959,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-33",
+      "Artículo 33. Plazo para la decisión del Gobierno."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-43",
+      "Artículo 43. Supuestos de notificaciones con un intento"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "impugnarse": [
@@ -50853,6 +50949,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-46",
       "Artículo 46. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-60",
+      "Artículo 60. Contrato de servicios de gestión de autoví"
     ]
   ],
   "impida": [
@@ -52495,6 +52603,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-70",
       "Artículo 70. Denegación de la solicitud."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "impugnable": [
@@ -58043,6 +58163,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-62",
       "Artículo 62. Separación de los cargos de la Junta Direc"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "imparta": [
@@ -58663,6 +58789,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. La función inspectora de la Administración "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-30",
+      "Artículo 30. Integración de los funcionarios del Cuerpo"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
     ]
   ],
   "impulsara": [
@@ -62833,6 +62971,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "imperativo": [
@@ -63545,6 +63689,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-63",
       "Artículo 63. Paralización temporal de buques pesqueros."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-47",
+      "Artículo 47. Valoración de la calidad del servicio post"
     ]
   ],
   "imparcial": [
@@ -70783,6 +70933,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-6",
+      "Artículo 6. Utilización de biocombustibles."
     ]
   ],
   "imputada": [
@@ -71717,6 +71873,42 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-14",
       "Artículo 14. Imputación fiscal de primas de contratos d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho de rescate."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-31",
+      "Artículo 31. Participación en beneficios."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos económicos en caso de cese o exti"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-35",
+      "Artículo 35. Adaptación de los compromisos por pensione"
     ]
   ],
   "imprescindibles": [
@@ -72669,6 +72861,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
     ]
   ],
   "impersonal": [
@@ -73207,6 +73405,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "imputados": [
@@ -75069,6 +75273,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title3",
+      "art-11",
+      "Artículo 11. Firmeza de las órdenes de transferencia."
     ]
   ],
   "impugnaran": [
@@ -75711,6 +75921,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-16",
       "Artículo 16. Instalaciones interiores o receptoras."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "imposibilitado": [
@@ -78019,6 +78235,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-46",
       "Artículo 46. Bajas."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-16",
+      "Artículo 16. Número de funcionarios actuantes."
     ]
   ],
   "implicase": [
@@ -78985,6 +79207,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-66",
       "Artículo 66. Modificación del apartado 2 del artículo 3"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "impresa": [
@@ -79407,6 +79635,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-8",
+      "Artículo 8. Comercialización en lotes y etiquetado."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "importaciones": [
@@ -84745,6 +84985,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-35",
+      "Artículo 35. Solicitud."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-5",
+      "Artículo 5. Utilización de lenguas cooficiales en mater"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-7",
+      "Artículo 7. Categorías de material impreso."
     ]
   ],
   "importadores": [
@@ -85787,6 +86051,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-42",
       "Artículo 42. Otros tributos locales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "impositivos": [
@@ -87581,6 +87851,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-86",
+      "Artículo 86. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "imposiciones": [
@@ -87649,6 +87937,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-54",
+      "Artículo 54. Régimen de prestación."
     ]
   ],
   "impactos": [
@@ -89471,6 +89765,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-6",
+      "Artículo 6. Utilización de biocombustibles."
     ]
   ],
   "implicitas": [
@@ -89545,6 +89851,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "imprevistas": [
@@ -90477,6 +90789,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Moderación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-21",
+      "Artículo 21. Vulneración de los derechos del obtentor."
     ]
   ],
   "imposibilitare": [
@@ -90619,6 +90937,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-66",
+      "Artículo 66. Actos de obstrucción a los técnicos habili"
     ]
   ],
   "impar": [
@@ -91355,6 +91679,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-24",
       "Artículo 24. Curso selectivo."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "implicado": [
@@ -91909,6 +92239,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del consejero."
     ]
   ],
   "imponerla": [
@@ -92519,6 +92861,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Sistema Nacional de Redes de Vigilancia Ep"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-17",
+      "Artículo 17. Auditoría."
     ]
   ],
   "impugnarlo": [
@@ -94015,6 +94369,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-17",
+      "Artículo 17. Anotaciones relativas a la ocupación de pu"
     ]
   ],
   "impulsados": [
@@ -94113,6 +94479,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "implanten": [
@@ -96177,6 +96549,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones generales para la financiación"
     ]
   ],
   "impedida": [
@@ -97057,6 +97447,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "impropio": [
@@ -99115,6 +99511,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-22",
+      "Artículo 22. Comunicaciones sobre el desplazamiento de "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones documentales de la empresa tr"
     ]
   ],
   "implantados": [
@@ -100657,6 +101065,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de redes de vigilancia."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
     ]
   ],
   "implementando": [
@@ -101649,6 +102063,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "imaaj": [
@@ -102439,6 +102859,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "impulsarlo": [
@@ -103001,6 +103427,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-64",
+      "Artículo 64. Medios de pago alternativos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-76",
+      "Artículo 76. Insuficiencia de franqueo."
     ]
   ],
   "imperativa": [
@@ -103331,6 +103787,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "imposibilitara": [
@@ -104277,6 +104739,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "impulsion": [
@@ -105379,6 +105847,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-69",
       "Artículo 69. Plazo y forma de interposición."
+    ],
+    [
+      "BOE-A-1999-18393",
+      "title1",
+      "art-7",
+      "Artículo 7. Impugnación de derechos objeto de indemniza"
     ]
   ],
   "imprimido": [

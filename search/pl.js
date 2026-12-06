@@ -19473,6 +19473,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-22",
       "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-19",
+      "Artículo 19. Situación administrativa del personal que "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción de rendimientos netos en el régim"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "plantee": [
@@ -20355,6 +20385,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones de las Comisiones de Tráfico y Se"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la disposición adicional un"
     ]
   ],
   "plantearse": [
@@ -20831,6 +20867,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-10",
+      "Artículo 10. Sometimiento de las controversias a las co"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-41",
+      "Artículo 41. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
     ]
   ],
   "planteamiento": [
@@ -22071,6 +22125,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
     ]
   ],
   "pluralidad": [
@@ -30319,6 +30379,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "platino": [
@@ -30411,6 +30483,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "plomo": [
@@ -30815,6 +30899,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Prohibición."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "plasticos": [
@@ -31975,6 +32065,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Permisos de circulación."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plastico": [
@@ -35911,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "planchas": [
@@ -37065,6 +37167,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "pluripatologias": [
@@ -41175,6 +41283,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "plasmara": [
@@ -41927,6 +42041,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-8",
+      "Artículo 8. Facultades de los Subinspectores Laborales."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-22",
+      "Artículo 22. Direcciones generales."
     ]
   ],
   "planificador": [
@@ -42353,6 +42479,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "pluriempleo": [
@@ -44263,6 +44395,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "platipus": [
@@ -45311,6 +45449,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Comunicación al Ministerio de Agricultura, "
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "plasmen": [
@@ -47417,6 +47561,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "plurirregionales": [
@@ -47910,6 +48060,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
   "plurideficientes": [
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"

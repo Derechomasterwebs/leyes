@@ -797,6 +797,18 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title5",
       "art-62",
       "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6",
+      "Artículo 6. Prescripciones de seguridad de los buques d"
     ]
   ],
   "smc": [

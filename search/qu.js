@@ -8569,6 +8569,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-16",
       "Artículo 16. Procuradores no ejercientes."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-42",
+      "Artículo 42. Supuestos de notificaciones con dos intent"
     ]
   ],
   "quality": [
@@ -9043,6 +9049,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-33",
+      "Artículo 33. Composición."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "quorum": [
@@ -9891,6 +9909,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Efectos de la incomparecencia de las Comisi"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-17",
+      "Artículo 17. Reuniones de la Junta General."
     ]
   ],
   "quejas": [
@@ -13791,6 +13815,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "queja": [
@@ -16815,6 +16845,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
     ]
   ],
   "quebrantos": [
@@ -19723,6 +19759,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "quinientas": [
@@ -21489,6 +21531,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-31",
+      "Artículo 31. Admisión de solicitudes, escritos y comuni"
     ]
   ],
   "quisiera": [
@@ -25203,6 +25251,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-33",
       "Artículo 33. Inscripción de otros derechos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-38",
+      "Artículo 38. Entregas especiales de envíos postales."
     ]
   ],
   "quieres": [
@@ -25569,6 +25623,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -25727,6 +25787,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title15",
       "art-84",
       "Artículo 84. De la confección y liquidación de presupue"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "quirurgicos": [
@@ -25957,6 +26023,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen presupuestario de las entidades cr"
     ]
   ],
   "quirurgicas": [
@@ -26133,6 +26205,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías de información sobre demoras máxi"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras ayudas."
     ]
   ],
   "queriendo": [
@@ -28435,6 +28513,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-87",
+      "Artículo 87. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-88",
+      "Artículo 88. Entregas a cuenta de la participación de l"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-90",
+      "Artículo 90. Financiación en el año 2000 de las Comunid"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "quedasen": [
@@ -29731,6 +29839,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-97",
       "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 17/1975, de 2 de ma"
     ]
   ],
   "quemandose": [
@@ -29885,6 +29999,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-44",
       "Artículo 44. Aprobación y homologación de aparatos, ele"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
     ]
   ],
   "queridos": [
@@ -30499,6 +30625,20 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ]
+  ],
+  "quillas": [
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Prescripciones de estabilidad y retirad"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Prescripciones de seguridad para las pe"
     ]
   ]
 };

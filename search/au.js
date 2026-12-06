@@ -32281,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "audiovisual": [
@@ -33689,6 +33695,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Principio general de funcionamiento po"
     ]
   ],
   "aulas": [
@@ -35389,6 +35401,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Intercambio de datos con el administrador "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6",
+      "Artículo 6. Prescripciones de seguridad de los buques d"
     ]
   ],
   "auxiliar": [
@@ -36731,6 +36761,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-20",
       "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-septimo-extincion-del-contrato-de-trabajo",
+      "Artículo séptimo. Extinción del contrato de trabajo."
     ]
   ],
   "ausentarse": [
@@ -37033,6 +37069,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-18",
       "Artículo 18. Permisos e interrupciones."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "automatizados": [
@@ -43367,6 +43409,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "autentico": [
@@ -52841,6 +52889,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Fomento."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-7",
+      "Artículo 7. Carteles informativos."
     ]
   ],
   "autoconsumo": [
@@ -53859,6 +53919,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la demanda prevista."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
     ]
   ],
   "automovil": [
@@ -54143,6 +54215,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Aplicación de las franquicias y exenciones"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "audio": [
@@ -55173,6 +55251,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de liquidación del recurso al"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de cálculo del recurso en los"
     ]
   ],
   "autoturismos": [
@@ -56831,6 +56921,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios generales de la actividad inspe"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-56",
+      "Artículo 56. Creación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-17",
+      "Artículo 17. Efectos de la inscripción."
     ]
   ],
   "autorizo": [
@@ -57231,6 +57333,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-34",
       "Artículo 34. Imposibilidad de entrega."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-24",
+      "Artículo 24. Imposibilidad de entrega de los envíos pos"
     ]
   ],
   "autenticados": [
@@ -59141,6 +59249,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-87",
       "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos del destinatario de los envíos po"
     ]
   ],
   "autorizare": [
@@ -60316,6 +60430,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-14",
       "Artículo 14. Autorización de los costes de personal de "
@@ -62681,6 +62801,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de autorización administrati"
     ]
   ],
   "autocartera": [
@@ -63237,6 +63363,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "auna": [
@@ -63325,6 +63457,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Titular del biobanco."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y funcionamiento."
     ]
   ],
   "autonomamente": [
@@ -63625,6 +63769,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "aumentarse": [
@@ -65615,6 +65765,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la demanda prevista."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligación de determinadas instalaciones d"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
     ]
   ],
   "autorizandose": [
@@ -67643,6 +67805,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-21",
+      "Artículo 21. Capacidad de obrar ante la inspección."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-6",
+      "Artículo 6. Secreto de los envíos postales y protección"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-7",
+      "Artículo 7. Límites y garantías."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "autocontratacion": [
@@ -68917,6 +69103,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-77",
       "Artículo 77. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-85",
+      "Artículo 85. Información a suministrar por las Corporac"
     ]
   ],
   "autoliquidado": [
@@ -69183,6 +69375,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "autoliquidando": [
@@ -69555,6 +69753,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "auditables": [
@@ -69643,6 +69847,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-7",
+      "Artículo 7. Certificado de conformidad del vehículo."
     ]
   ],
   "autocamiones": [
@@ -70501,6 +70711,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-nomenclatura-y-catalogo",
       "Artículo único. Nomenclatura y catálogo."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-60",
+      "Artículo 60. Contrato de servicios de gestión de autoví"
     ]
   ],
   "autopromocion": [
@@ -70923,6 +71139,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-36",
       "Artículo 36. Programación de inversiones."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-25",
+      "Artículo 25. Derecho al cobro de la prima al consumo de"
     ]
   ],
   "auricular": [
@@ -71321,6 +71543,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-7",
+      "Artículo 7. Carteles informativos."
     ]
   ],
   "audiciones": [
@@ -71875,6 +72109,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones de los Colegios Oficiales"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-6",
+      "Artículo 6. Visado."
     ]
   ],
   "auditivos": [
@@ -72255,6 +72495,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title2",
+      "art-4",
+      "Artículo 4. Soporte informatizado al Registro Central d"
     ]
   ],
   "autorizantes": [
@@ -75359,6 +75605,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la especialidad farmacéutica "
+    ]
+  ],
+  "autono": [
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ]
 };

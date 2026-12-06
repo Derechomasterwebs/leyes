@@ -5983,6 +5983,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title6",
+      "art-56",
+      "Artículo 56. Tasa por prestación de servicios administr"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-19",
+      "Artículo 19. Facultades del grupo nacional de acompañam"
     ]
   ],
   "duda": [
@@ -6609,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de expedición del título."
     ]
   ],
   "duren": [
@@ -8971,6 +8995,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Reducción a un año del plazo para la bonifi"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title4",
+      "articulo-duodecimo-duracion-de-la-obligacion-de-cotizar",
+      "Artículo duodécimo. Duración de la obligación de cotiza"
     ]
   ],
   "duraran": [
@@ -13159,6 +13189,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
     ]
   ],
   "dudan": [
@@ -13367,6 +13403,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title27",
       "art-1285",
       "Artículo 1285."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
     ]
   ],
   "dualidad": [
@@ -13839,6 +13881,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "dues": [
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
     ]
   ]
 };

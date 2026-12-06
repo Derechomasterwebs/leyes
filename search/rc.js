@@ -215,6 +215,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "rcer": [
@@ -446,6 +452,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "

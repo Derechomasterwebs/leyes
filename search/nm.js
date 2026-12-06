@@ -95,6 +95,12 @@ window.BOE_SEARCH_SHARDS["nm"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la disposición transitoria"
     ]
   ],
   "nmax": [

@@ -4787,6 +4787,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "bruta": [
@@ -5557,6 +5569,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-24",
       "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-19",
+      "Artículo 19. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "brinda": [
@@ -5663,6 +5687,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "brillo": [

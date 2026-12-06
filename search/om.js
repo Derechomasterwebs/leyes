@@ -2297,6 +2297,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "omitidos": [
@@ -2727,6 +2751,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-107",
       "Artículo 107. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-22",
+      "Artículo 22. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "omitido": [
@@ -3941,6 +3977,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "omitieran": [

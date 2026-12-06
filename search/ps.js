@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-105",
       "Artículo 105. Clases."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-16",
+      "Artículo 16. Enumeración."
     ]
   ],
   "psicologicos": [
@@ -1415,6 +1421,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-7",
+      "Artículo 7. Adiestramiento."
     ]
   ],
   "psiquiatricos": [
@@ -2817,6 +2835,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
+      "Artículo segundo. Reducción de la jornada por motivos f"
     ]
   ],
   "psiquicamente": [
@@ -3557,6 +3581,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "psicotecnicas": [
@@ -5411,6 +5441,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "psicosocial": [
@@ -7115,6 +7151,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantificación de las indemnizaciones y com"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de las distintas situaciones proces"
     ]
   ],
   "psicologo": [

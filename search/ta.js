@@ -4181,6 +4181,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
     ]
   ],
   "tasa": [
@@ -6371,6 +6383,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-tercero-extincion-del-contrato",
       "Artículo tercero. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-33",
+      "Artículo 33. Plazo para la decisión del Gobierno."
     ]
   ],
   "tareas": [
@@ -8785,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
     ]
   ],
   "tacita": [
@@ -9267,6 +9291,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-24",
       "Artículo 24. Cese de los beneficios de la protección te"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-30",
+      "Artículo 30. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de autorización administrati"
     ]
   ],
   "tablon": [
@@ -13135,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 13/1998, de 4 de ma"
     ]
   ],
   "tarifaria": [
@@ -15627,6 +15675,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
     ]
   ],
   "tarifa": [
@@ -20513,6 +20567,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tarjeta": [
@@ -26183,6 +26243,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Información general."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "tarifarios": [
@@ -26353,6 +26419,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1435-2002-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1435/200"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
     ]
   ],
   "taurina": [
@@ -27281,6 +27353,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "taibilla": [
@@ -28919,6 +28997,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tampon": [
@@ -29855,6 +29939,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -30667,6 +30757,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones documentales de la empresa tr"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-24",
+      "Artículo 24. Control de las exclusiones de los artículo"
     ]
   ],
   "taludes": [
@@ -30857,6 +30959,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de variedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-40",
+      "Artículo 40. Examen técnico."
     ]
   ],
   "tando": [
@@ -32005,6 +32119,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-49",
       "Artículo 49. Aplicación de los haberes."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "tarifaciones": [
@@ -32267,6 +32387,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "taponara": [
@@ -32939,6 +33071,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistemas españoles reconocidos por esta ley"
     ]
   ],
   "taneamente": [
@@ -33187,6 +33325,20 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "tael": [
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ]
 };

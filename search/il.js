@@ -837,6 +837,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno. Sesiones. Funciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones."
     ]
   ],
   "ilegal": [
@@ -2463,6 +2475,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "ilicito": [
@@ -3323,6 +3341,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-151",
       "Artículo 151. Clases de faltas."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-28",
+      "Artículo 28. Graduación de las sanciones."
     ]
   ],
   "ilegalidad": [
@@ -4347,6 +4371,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-18",
       "Artículo 18. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
     ]
   ],
   "ilustrisima": [
@@ -5901,6 +5931,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido y principios."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-9",
+      "Artículo 9. Cooperación con las Administraciones públic"
     ]
   ],
   "ilegitimamente": [
@@ -6297,6 +6333,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Matrícula de los buques y embarcaciones."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-14",
+      "Artículo 14. Actuación profesional del registrador."
     ]
   ],
   "ilicitamente": [
@@ -7729,6 +7777,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "iluminarlos": [
@@ -7827,6 +7881,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "ilche": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

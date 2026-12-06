@@ -23887,6 +23887,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "jugada": [
@@ -38825,6 +38831,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-18",
       "Artículo 18. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-23",
+      "Artículo 23. Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-19",
+      "Artículo 19. Adopción de medidas cautelares."
     ]
   ],
   "juvenil": [
@@ -42087,6 +42105,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión de Protección de Obtenciones Vege"
     ]
   ],
   "jurisdiccionalmente": [
@@ -44027,6 +44051,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-83",
+      "Artículo 83. Normas de gestión presupuestaria de determ"
     ]
   ],
   "justificandose": [
@@ -51325,6 +51355,84 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-cuarto-prolongacion-transitoria-de-la-edad-para-el-",
       "Artículo cuarto. Prolongación transitoria de la edad pa"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-6",
+      "Artículo 6. Personal afectado."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-8",
+      "Artículo 8. Empresas que pueden acogerse."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-9",
+      "Artículo 9. Personal que puede acogerse."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones que pueden integra"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan de reequilibrio."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones generales para la financiación"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-13",
+      "Artículo 13. Transferencia de fondos constituidos."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-18",
+      "Artículo 18. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-21",
+      "Artículo 21. Valoración de las obligaciones ante jubila"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-22",
+      "Artículo 22. Ejecución y cumplimiento de los planes de "
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-23",
+      "Artículo 23. Aprobación administrativa de los planes de"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación sobre el plan de reequilibri"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-37",
+      "Artículo 37. Adaptación de los contratos de seguros for"
     ]
   ],
   "jurista": [
@@ -52611,6 +52719,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-40",
       "Artículo 40. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura."
     ]
   ],
   "jurados": [
@@ -53083,6 +53197,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "jubilaciones": [
@@ -53217,6 +53337,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
     ]
   ],
   "juzgada": [
@@ -54527,6 +54653,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "judicatura": [

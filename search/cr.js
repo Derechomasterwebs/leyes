@@ -9497,6 +9497,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "cruce": [
@@ -10033,6 +10039,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "cruces": [
@@ -10779,6 +10797,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "cria": [
@@ -16669,6 +16711,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y finalidad del Patronato de Huérf"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-44",
+      "Artículo 44. Responsabilidad financiera derivada de la "
     ]
   ],
   "creen": [
@@ -17553,6 +17607,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-9",
+      "Artículo 9. Información al paciente."
     ]
   ],
   "cree": [
@@ -18089,6 +18155,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-33",
       "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ],
   "creados": [
@@ -23633,6 +23711,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-33",
       "Artículo 33. Documentación y registro."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para las exploraciones con r"
     ]
   ],
   "crisis": [
@@ -26681,6 +26765,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Delimitación y calificación de zonas rural"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-19",
+      "Artículo 19. Valoración de los derechos por servicios p"
     ]
   ],
   "cruzadas": [
@@ -27771,6 +27861,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-19",
       "Artículo 19. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-62",
+      "Artículo 62. Facultades de los técnicos habilitados."
     ]
   ],
   "crediticio": [
@@ -28145,6 +28241,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-4",
+      "Artículo 4. Comercio."
     ]
   ],
   "crie": [
@@ -28587,6 +28689,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "criar": [
@@ -29213,6 +29321,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -29403,6 +29529,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "creativa": [
@@ -31321,6 +31453,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Deber de información."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de seguridad ciudad"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-12",
+      "Artículo 12. Clubes de razas y asociaciones de criadore"
     ]
   ],
   "criadoras": [

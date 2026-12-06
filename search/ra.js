@@ -403,6 +403,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-82",
       "Artículo 82. Requisitos para la obtención de la habilit"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "razon": [
@@ -6497,6 +6503,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-12",
+      "Artículo 12. Clubes de razas y asociaciones de criadore"
     ]
   ],
   "raza": [
@@ -11051,6 +11069,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de separación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionarios que integran el sistema de Ins"
     ]
   ],
   "razonable": [
@@ -15661,6 +15691,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 17/1993, de 23 de d"
     ]
   ],
   "razonablemente": [
@@ -18237,6 +18273,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-21",
       "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de actuación de los inspectores de "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-42",
+      "Artículo 42. Tramitación de la oposición."
     ]
   ],
   "rastrojeras": [
@@ -20735,6 +20783,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "racismo": [
@@ -24361,6 +24415,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionarios que integran el sistema de Ins"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "razonadamente": [
@@ -25340,6 +25406,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -27213,6 +27285,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-47",
       "Artículo 47. Registro administrativo."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-26",
+      "Artículo 26. Instrumentación de los compromisos por pen"
     ]
   ],
   "radiologicas": [
@@ -27419,6 +27497,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios y recomendaciones aplicables a em"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
     ]
   ],
   "rasante": [
@@ -31619,6 +31703,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-60",
       "Artículo 60. Adscripción del ente público Radiotelevisi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "radicado": [
@@ -31885,6 +31999,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-32",
       "Artículo 32. Exención en el Impuesto sobre la Renta de "
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
     ]
   ],
   "radicara": [
@@ -32145,6 +32271,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-23",
       "Artículo 23. Naturaleza jurídica del Consejo General."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-6",
+      "Artículo 6. Locales y medios materiales."
     ]
   ],
   "radioelectrico": [
@@ -34751,6 +34883,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-44",
       "Artículo 44. Concurrencia de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-18",
+      "Artículo 18. Comprobación del contenido de los envíos."
     ]
   ],
   "ratificando": [
@@ -35109,6 +35247,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas."
     ]
   ],
   "ratificarla": [
@@ -35467,6 +35611,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-26",
       "Artículo 26. Convenios y moratorias."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
     ]
   ],
   "razone": [
@@ -38473,6 +38623,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-7",
+      "Artículo 7. Dosis impartidas y niveles de radiación."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-9",
+      "Artículo 9. Información al paciente."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad de los aspe"
     ]
   ],
   "rastreo": [
@@ -39865,6 +40045,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-24",
+      "Artículo 24. Imposibilidad de entrega de los envíos pos"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "radiofonico": [
@@ -43115,6 +43307,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ralentizaran": [
@@ -45351,6 +45549,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para las exploraciones con r"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos intervencionistas."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-8",
+      "Artículo 8. Investigación clínica."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-9",
+      "Artículo 9. Información al paciente."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-10",
+      "Artículo 10. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-12",
+      "Artículo 12. Estado de referencia inicial del equipamie"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad de los aspe"
     ]
   ],
   "rastreos": [
@@ -45695,6 +45959,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
     ]
   ],
   "radiofonicas": [
@@ -47097,6 +47373,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
     ]
   ],
   "radionucleido": [
@@ -47575,6 +47863,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-7",
+      "Artículo 7. Dosis impartidas y niveles de radiación."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-10",
+      "Artículo 10. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
     ]
   ],
   "radioisotopos": [
@@ -48495,6 +48801,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-61",
       "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-7",
+      "Artículo 7. Recursos ordinarios."
     ]
   ],
   "raro": [
@@ -49281,6 +49593,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para las exploraciones con r"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-9",
+      "Artículo 9. Información al paciente."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-10",
+      "Artículo 10. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-15",
+      "Artículo 15. Intervención y reparación de los equipos."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-16",
+      "Artículo 16. Archivo de la documentación."
     ]
   ],
   "razonaran": [
@@ -49437,6 +49809,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-11",
+      "Artículo 11. Se modifica el artículo 14 del capítulo II"
     ]
   ],
   "radicantes": [
@@ -50451,6 +50829,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
     ]
   ],
   "radioterapeuticas": [
@@ -51339,6 +51741,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de inspectores."
+    ]
+  ],
+  "radiologo": [
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-13",
+      "Artículo 13. Programa de control de calidad de los aspe"
     ]
   ]
 };

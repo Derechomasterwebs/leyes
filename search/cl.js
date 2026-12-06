@@ -16617,6 +16617,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-57",
       "Artículo 57. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "climatica": [
@@ -19213,6 +19219,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-134",
       "Artículo 134. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación por vía telemática o en sopor"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-12",
+      "Artículo 12. Rectificación o modificación de modelos de"
     ]
   ],
   "claras": [
@@ -20051,6 +20069,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-4",
+      "Artículo 4. Comercio."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
+      "Artículo noveno. Modalidad procesal en materia de permi"
     ]
   ],
   "clemencia": [
@@ -22251,6 +22281,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-30",
       "Artículo 30. Regulación de las asistencias de los miemb"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-7",
+      "Artículo 7. Categorías de material impreso."
     ]
   ],
   "claros": [
@@ -25657,6 +25693,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de indicación y prioridad clínica"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
     ]
   ],
   "cliches": [
@@ -28691,6 +28739,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
     ]
   ],
   "climaticamente": [
@@ -29759,6 +29813,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "climaticos": [
@@ -30637,6 +30697,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "clarificar": [
@@ -30833,6 +30899,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-33",
       "Artículo 33. Integración del riesgo del cambio climátic"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación del accionariado de la Compañía "
     ]
   ],
   "clic": [
@@ -30967,6 +31039,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-13",
       "Artículo 13. Disolución."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
     ]
   ],
   "clerigos": [
@@ -32145,6 +32223,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-11",
       "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
     ]
   ],
   "cloracion": [
@@ -33073,6 +33157,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ]
+  ],
+  "clearing": [
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistemas españoles reconocidos por esta ley"
+    ]
+  ],
+  "clophen": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

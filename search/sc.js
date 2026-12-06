@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "scheme": [

@@ -2995,6 +2995,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-72",
       "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-80",
+      "Artículo 80. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
     ]
   ],
   "aislada": [
@@ -4469,6 +4481,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "aislando": [
@@ -5171,6 +5189,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "aires": [
@@ -5247,6 +5271,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones relativas a los análisis quími"
     ]
   ],
   "ain": [
@@ -5673,6 +5703,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-4",
+      "Artículo 4. Aparatos sometidos a inventario."
     ]
   ],
   "aireado": [

@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["ns"] = {
       "art-21-2",
       "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
     ]
+  ],
+  "nsd": [
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
+    ]
   ]
 };

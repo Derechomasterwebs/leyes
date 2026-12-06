@@ -3375,6 +3375,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title7",
       "art-56",
       "Artículo 56. Instituciones del Colegio."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
     ]
   ],
   "ayuntamiento": [
@@ -4741,6 +4747,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-38",
+      "Artículo 38. Asignación de puestos de trabajo a determi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ayudarse": [

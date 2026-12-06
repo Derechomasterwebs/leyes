@@ -829,6 +829,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "hecha": [
@@ -5419,6 +5425,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-49",
       "Artículo 49. De los recursos económicos de los Colegios"
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-27",
+      "Artículo 27. Bienes y medios económicos del Instituto C"
     ]
   ],
   "helipuertos": [
@@ -9669,6 +9687,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
     ]
   ],
   "herbicidas": [
@@ -10523,6 +10547,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitudes de las ayudas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ],
   "hemofilia": [
@@ -10561,6 +10591,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud de inclusión en el censo."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ],
   "heredad": [
@@ -13093,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-50",
+      "Artículo 50. Mantenimiento de la variedad."
     ]
   ],
   "hermanas": [
@@ -15005,6 +15047,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -16469,6 +16517,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "heredamientos": [
@@ -17821,6 +17875,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-14",
       "Artículo 14. Previsión de transferencias de pequeña cua"
+    ]
+  ],
+  "hepatologos": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ]
 };

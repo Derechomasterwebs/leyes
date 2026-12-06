@@ -10947,6 +10947,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-79",
       "Artículo 79. Del Decano-Presidente del Consejo General."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-35",
+      "Artículo 35. El Presidente."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Presidencia de la Entidad."
     ]
   ],
   "emergencias": [
@@ -15915,6 +15927,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "emanadas": [
@@ -16505,6 +16523,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones."
     ]
   ],
   "embargo": [
@@ -24287,6 +24311,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "empresarios": [
@@ -26185,6 +26215,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-37",
       "Artículo 37. De las competencias específicas."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-20",
+      "Artículo 20. La Junta de Gobierno."
     ]
   ],
   "empleen": [
@@ -32281,6 +32323,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Prohibición de comunicaciones comerciales "
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplicación del recurso."
     ]
   ],
   "emitidos": [
@@ -34797,6 +34845,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Documento de movimiento."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-7",
+      "Artículo 7. Certificado de conformidad del vehículo."
     ]
   ],
   "emitirse": [
@@ -38101,6 +38155,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-9",
+      "Artículo 9. Información al paciente."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-septimo-extincion-del-contrato-de-trabajo",
+      "Artículo séptimo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-octavo-extincion-del-contrato-de-trabajo",
+      "Artículo octavo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embriaguez": [
@@ -41239,6 +41323,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-42",
       "Artículo 42. Certificación de aparatos, elementos, mate"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-5",
+      "Artículo 5. Equipos marinos."
     ]
   ],
   "emita": [
@@ -43401,6 +43491,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Enumeración."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-20",
+      "Artículo 20. Subcomisiones."
     ]
   ],
   "emitida": [
@@ -47303,6 +47399,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-69",
+      "Artículo 69. Prepago."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "emplazamientos": [
@@ -53251,6 +53359,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Convenio de colaboración entre la entidad p"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "empatado": [
@@ -54349,6 +54463,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-73",
+      "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
     ]
   ],
   "embajada": [
@@ -54701,6 +54827,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-21",
+      "Artículo 21. Selección y provisión de puestos de trabaj"
     ]
   ],
   "eminentemente": [
@@ -54921,6 +55053,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-11",
       "Artículo 11. De las competencias de la Junta General."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "embarcar": [
@@ -55727,6 +55865,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-80",
       "Artículo 80. Denegación y concesión de la protección en"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "emitiendose": [
@@ -55789,6 +55933,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ],
   "emocional": [
@@ -57681,6 +57831,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "articulo-cuarto-ambito-de-aplicacion",
       "Artículo cuarto. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "empadronada": [
@@ -59807,6 +59963,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Artículo 47. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-28",
+      "Artículo 28. Transparencia de la información en el merc"
     ]
   ],
   "embalse": [
@@ -60731,6 +60893,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "emerito": [
@@ -61071,6 +61239,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-18",
       "Artículo 18. Pruebas en la sangre del receptor."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "empadronado": [
@@ -63201,6 +63375,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-21",
       "Artículo 21. Donación autóloga y autotransfusión."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "empoderamiento": [
@@ -64101,6 +64281,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de las variables de distribución"
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "ema": [
@@ -67703,6 +67889,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-50",
       "Artículo 50. Derechos derivados de la utilización anter"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
     ]
   ],
   "embellecimiento": [
@@ -68557,6 +68749,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-25",
       "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "emprendidos": [

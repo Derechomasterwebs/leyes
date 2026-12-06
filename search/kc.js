@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["kc"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión de documentación."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "kconsumidores": [

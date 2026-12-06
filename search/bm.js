@@ -176,5 +176,13 @@ window.BOE_SEARCH_SHARDS["bm"] = {
       "art-20",
       "Artículo 20. Requisito de acceso específico al ciclo in"
     ]
+  ],
+  "bme": [
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistemas españoles reconocidos por esta ley"
+    ]
   ]
 };

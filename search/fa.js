@@ -8871,6 +8871,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Atribuciones y facultades de los inspector"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-7",
+      "Artículo 7. Facultades de los inspectores de Trabajo y "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-8",
+      "Artículo 8. Facultades de los Subinspectores Laborales."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-24",
+      "Artículo 24. Autonomía técnica y funcional de los inspe"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-62",
+      "Artículo 62. Facultades de los técnicos habilitados."
     ]
   ],
   "facultada": [
@@ -35375,6 +35399,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-16",
       "Artículo 16. Incumplimiento."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "falseados": [
@@ -42137,6 +42173,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "facilitarles": [
@@ -42337,6 +42379,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-33",
       "Artículo 33. Información a los destinatarios y prestado"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-8",
+      "Artículo 8. Facultades de los Subinspectores Laborales."
     ]
   ],
   "favoreceran": [
@@ -44283,6 +44331,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-6",
       "Artículo 6. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembarques."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones de transbordo."
     ]
   ],
   "favoritismo": [
@@ -44497,6 +44557,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-48",
+      "Artículo 48. Red postal pública."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-51",
+      "Artículo 51. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicio de giro postal."
     ]
   ],
   "falsee": [
@@ -49297,6 +49375,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-16",
+      "Artículo 16. Material de una variedad."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ],
   "facturacion": [
@@ -54779,6 +54881,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "falsificacion": [
@@ -57409,6 +57517,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazo de validez."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-77",
+      "Artículo 77. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "faltando": [
@@ -58177,6 +58297,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "facilitados": [
@@ -60745,6 +60871,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
     ]
   ],
   "falsedades": [
@@ -61411,6 +61549,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Documentos Reconocidos y Registro General d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "favorecen": [
@@ -61737,6 +61881,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "faculte": [
@@ -62117,6 +62267,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "farmacologicos": [
@@ -62729,6 +62885,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-38",
+      "Artículo 38. Entregas especiales de envíos postales."
     ]
   ],
   "fair": [
@@ -63335,6 +63497,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
     ]
   ],
   "fallecido": [
@@ -68605,6 +68779,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-24",
       "Artículo 24. Excepciones."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Prescripciones de seguridad para las pe"
     ]
   ],
   "fabrique": [
@@ -73129,6 +73315,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Deducción para el fomento del uso de las nu"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "facto": [
@@ -73367,6 +73559,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-21",
       "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "falaz": [
@@ -73631,6 +73829,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
     ]
   ],
   "faenas": [
@@ -74701,6 +74905,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-37",
       "Artículo 37. Presentación y tramitación de las oposicio"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
     ]
   ],
   "fallecio": [
@@ -75781,6 +75991,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "fanatismos": [

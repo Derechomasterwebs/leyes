@@ -63763,6 +63763,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-38",
       "Artículo 38. De la obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-37",
+      "Artículo 37. Recursos económicos."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-40",
+      "Artículo 40. Faltas sancionables."
     ]
   ],
   "esfuerzo": [
@@ -68077,6 +68089,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Otros productos de alimentación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "establece": [
@@ -71763,6 +71781,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-32",
       "Artículo 32. Exención en el Impuesto sobre la Renta de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "estimada": [
@@ -78039,6 +78063,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Deber de información."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación de los expedientes y recursos."
     ]
   ],
   "especificara": [
@@ -79989,6 +80025,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-22",
       "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "escalamiento": [
@@ -89263,6 +89305,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitudes de las ayudas."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación de los expedientes y recursos."
     ]
   ],
   "escuelas": [
@@ -95295,6 +95355,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-12",
       "Artículo 12. Becas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-34",
+      "Artículo 34. Integración en el Cuerpo de Profesores de "
     ]
   ],
   "estricta": [
@@ -96095,6 +96161,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Libertad, independencia y responsabilidad."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación."
     ]
   ],
   "espectaculos": [
@@ -102645,6 +102717,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
     ]
   ],
   "especificadas": [
@@ -103965,6 +104049,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-36",
+      "Artículo 36. Precedencia de una solicitud."
     ]
   ],
   "escision": [
@@ -109405,6 +109495,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica, adscripción, fines y d"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-37",
+      "Artículo 37. Servicios dispuestos por Órganos Territori"
     ]
   ],
   "escrutinio": [
@@ -122479,6 +122575,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-9",
+      "Artículo 9. Información al paciente."
     ]
   ],
   "estella": [
@@ -123081,6 +123183,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title1",
+      "art-2",
+      "Artículo 2. Imagen institucional."
     ]
   ],
   "estrellas": [
@@ -129003,6 +129111,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-73",
       "Artículo 73. Causas de caducidad."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-27",
+      "Artículo 27. Formalización a través de póliza o de regl"
     ]
   ],
   "estipulados": [
@@ -129287,6 +129401,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y deberes."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-4",
+      "Artículo 4. Continuidad de los compromisos."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del plan de reequilibrio."
     ]
   ],
   "estipulado": [
@@ -132091,6 +132217,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "escritas": [
@@ -132843,6 +132975,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-28",
       "Artículo 28. Del Secretario."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-27",
+      "Artículo 27. Servicio postal universal."
     ]
   ],
   "estructurara": [
@@ -133097,6 +133235,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-16",
       "Artículo 16. Estructura."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "estimarse": [
@@ -138173,6 +138317,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-39",
       "Artículo 39. Ámbito de aplicación del capítulo."
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantía de neutralidad."
     ]
   ],
   "estuvieren": [
@@ -140477,6 +140627,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los contratos tipo."
     ]
   ],
   "estimativamente": [
@@ -140811,6 +140967,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "estableciera": [
@@ -141217,6 +141385,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "estandolo": [
@@ -141743,6 +141917,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-15",
+      "Artículo 15. Limitaciones al derecho del obtentor."
     ]
   ],
   "estetica": [
@@ -142119,6 +142311,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Aparcamientos excluidos."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-1",
+      "Artículo 1. Comercialización de los gases licuados del "
     ]
   ],
   "estipulacion": [
@@ -145415,6 +145613,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "estomatologos": [
@@ -146975,6 +147179,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "estampas": [
@@ -147149,6 +147359,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "estudiara": [
@@ -148701,6 +148917,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
     ]
   ],
   "estampacion": [
@@ -148793,6 +149015,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Entrada."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-44",
+      "Artículo 44. Entrega de notificaciones a personas juríd"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
     ]
   ],
   "estampara": [
@@ -149998,6 +150232,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -151235,6 +151475,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Orden."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "estampen": [
@@ -151866,6 +152112,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-3",
+      "Artículo 3. De los beneficios fiscales."
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
@@ -155655,6 +155919,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
     ]
   ],
   "escalones": [
@@ -160251,6 +160521,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-43",
+      "Artículo 43. Tramitación del expediente."
     ]
   ],
   "escalonados": [
@@ -161027,6 +161303,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "espontanea": [
@@ -161801,6 +162083,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-33",
       "Artículo 33. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones documentales de la empresa tr"
     ]
   ],
   "escena": [
@@ -163177,6 +163465,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-70",
       "Artículo 70. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-78",
+      "Artículo 78. Entregas a cuenta de las participaciones a"
     ]
   ],
   "espumosas": [
@@ -164551,6 +164851,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-33",
+      "Artículo 33. Normas de distribución territorial."
     ]
   ],
   "esperado": [
@@ -165065,6 +165371,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-27",
       "Artículo 27. Régimen especial de las fusiones, escision"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "escoger": [
@@ -168163,6 +168475,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "esporadicas": [
@@ -169223,6 +169541,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-8",
+      "Artículo 8. Esterilización."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "espaciamiento": [
@@ -169713,6 +170043,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-36",
       "Artículo 36. Elaboración y variación del presupuesto."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title6",
+      "art-34",
+      "Artículo 34. Elaboración y variación del presupuesto."
     ]
   ],
   "escuchadas": [
@@ -170233,6 +170569,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title2",
+      "art-8",
+      "Artículo 8. Partes de accidentes."
     ]
   ],
   "estipularse": [
@@ -173321,6 +173663,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "estornino": [
@@ -175407,6 +175755,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-44",
+      "Artículo 44. Entrega de notificaciones a personas juríd"
     ]
   ],
   "especia": [
@@ -176307,6 +176661,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-62",
+      "Artículo 62. Sellos u otros signos distintivos previame"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
     ]
   ],
   "estamparlos": [
@@ -176473,6 +176845,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "especuladores": [
@@ -176521,6 +176905,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-11",
+      "Artículo 11. Se modifica el artículo 14 del capítulo II"
     ]
   ],
   "escaseen": [
@@ -176647,6 +177037,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "especulativos": [
@@ -176885,6 +177281,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "escultores": [
@@ -177151,6 +177553,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "esteriles": [
@@ -177857,6 +178265,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas, conjuntos y equipos para procedi"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-8",
+      "Artículo 8. Esterilización."
     ]
   ],
   "esterilizaciones": [
@@ -180251,6 +180665,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-83",
       "Art. 83. Segregación."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
     ]
   ],
   "especimen": [
@@ -181133,6 +181553,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "estacionario": [
@@ -181419,6 +181845,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-85",
       "Artículo 85. Modificación de la Ley 23/1992, de 30 de j"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "escoltadas": [
@@ -181625,6 +182057,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-21",
       "Artículo 21. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ascensos."
     ]
   ],
   "esperma": [
@@ -181809,6 +182247,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "estriadas": [
@@ -183225,6 +183669,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
     ]
   ],
   "estampillas": [
@@ -183239,6 +183689,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-64",
+      "Artículo 64. Medios de pago alternativos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-66",
+      "Artículo 66. Estampillas de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-76",
+      "Artículo 76. Insuficiencia de franqueo."
     ]
   ],
   "estremera": [
@@ -185547,6 +186027,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title14",
       "art-79",
       "Artículo 79. Del Decano-Presidente del Consejo General."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-35",
+      "Artículo 35. El Presidente."
     ]
   ],
   "estancamiento": [
@@ -186921,6 +187407,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 17/1994, de 8 de ju"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 17/1994, de 8 de ju"
     ]
   ],
   "escopia": [
@@ -187409,6 +187901,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-38",
+      "Artículo 38. Distinciones."
     ]
   ],
   "estilizacion": [
@@ -187569,6 +188067,38 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ]
+  ],
+  "estampillada": [
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
+    ]
+  ],
+  "escapada": [
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
+    ]
+  ],
+  "estibadas": [
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
+    ]
+  ],
+  "escalafonado": [
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ascensos."
     ]
   ]
 };

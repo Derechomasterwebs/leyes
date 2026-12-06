@@ -21101,6 +21101,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Articulo 3. Criterios de pureza."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "puro": [
@@ -21415,6 +21427,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-66",
       "Artículo 66. Impuesto sobre el Alcohol y Bebidas Deriva"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-5",
+      "Artículo 5. Suministro de información por los sujetos o"
     ]
   ],
   "publicitarias": [
@@ -21849,6 +21867,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21",
       "Artículo 21. Prohibición de comunicaciones comerciales "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
     ]
   ],
   "publicara": [
@@ -25275,6 +25299,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-4",
+      "Artículo 4. Comercio."
     ]
   ],
   "publicado": [
@@ -34199,6 +34229,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "pueblo": [
@@ -37727,6 +37763,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
     ]
   ],
   "publicandolos": [
@@ -37995,6 +38037,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-20",
       "Artículo 20. Autorización y registro."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "puentes": [
@@ -39225,6 +39273,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-6",
+      "Artículo 6. Utilización de lenguas cooficiales en señal"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title5",
+      "art-11",
+      "Artículo 11. Carteles, rótulos y señalizaciones."
     ]
   ],
   "puros": [
@@ -40083,6 +40143,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ],
   "puntuales": [
@@ -41343,6 +41421,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-30",
       "Artículo 30. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho de rescate."
     ]
   ],
   "pudiere": [
@@ -42059,6 +42143,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos laborales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-55",
+      "Artículo 55. Garantías y plazo para el pago."
     ]
   ],
   "publiquen": [
@@ -43401,6 +43491,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "articulo-sexto-atribuciones-de-las-audiencias-provinciales",
       "Artículo sexto. Atribuciones de las Audiencias Provinci"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "publicitadas": [
@@ -44209,6 +44305,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
     ]
   ],
   "publiciten": [
@@ -44603,6 +44705,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
     ]
   ],
   "puntualmente": [
@@ -44995,6 +45103,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-69",
       "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes de los técnicos habilitados."
     ]
   ],
   "puntuaciones": [
@@ -46053,6 +46167,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "pusieren": [
@@ -46173,6 +46293,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pugna": [
@@ -47435,6 +47561,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "purisima": [

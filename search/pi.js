@@ -1581,6 +1581,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "piensos": [
@@ -3809,6 +3815,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "pignoraticios": [
@@ -3927,6 +3939,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-30",
+      "Artículo 30. Derecho de reducción."
     ]
   ],
   "pidiese": [
@@ -4403,6 +4421,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-8",
       "Artículo 8. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de colegiado."
     ]
   ],
   "pignoracion": [
@@ -5707,6 +5731,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "pinos": [
@@ -5727,6 +5757,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "pirateria": [
@@ -7123,6 +7159,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-82",
+      "Artículo 82. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "piscinas": [
@@ -9267,6 +9315,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
     ]
   ],
   "pilas": [
@@ -9913,6 +9973,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-36",
+      "Artículo 36. Funcionamiento."
     ]
   ],
   "pide": [
@@ -10441,6 +10507,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "pidiere": [
@@ -12127,6 +12199,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "pintado": [
@@ -12809,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "piel": [
@@ -14873,6 +14957,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "piezometrico": [
@@ -17223,6 +17313,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "pizarras": [
@@ -18555,6 +18651,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
     ]
   ],
   "piri": [
@@ -18563,6 +18665,28 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
+    ]
+  ],
+  "picavea": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "piraleno": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

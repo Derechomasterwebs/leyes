@@ -12317,6 +12317,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-39",
       "Artículo 39. Prescripción."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-29",
+      "Artículo 29. Prescripción."
     ]
   ],
   "votado": [
@@ -20921,6 +20933,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión Permanente."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-20",
+      "Artículo 20. Vicepresidencia del Consejo Rector."
     ]
   ],
   "voluminosos": [
@@ -22415,6 +22433,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "voladores": [

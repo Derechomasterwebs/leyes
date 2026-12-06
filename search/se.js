@@ -6639,6 +6639,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidad de los inspectores y subin"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-76",
+      "Artículo 76. Insuficiencia de franqueo."
     ]
   ],
   "sector": [
@@ -32829,6 +32841,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
     ]
   ],
   "sexies": [
@@ -34171,6 +34189,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Marcas de agentes o representantes."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sexual": [
@@ -37597,6 +37621,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-15",
+      "Artículo 15. Intervención y reparación de los equipos."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
     ]
   ],
   "separar": [
@@ -38031,6 +38079,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Ejercicio de funciones de dirección y coord"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-9",
+      "Artículo 9. Limitaciones en el uso de aparatos con PCB."
     ]
   ],
   "semana": [
@@ -47201,6 +47267,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-69",
       "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Prescripciones de seguridad para las pe"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "secundarias": [
@@ -56387,6 +56465,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "semestral": [
@@ -59679,6 +59769,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-17",
       "Artículo 17. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-8",
+      "Artículo 8. Comercialización en lotes y etiquetado."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-30",
+      "Artículo 30. Depósito en buzones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
     ]
   ],
   "senalar": [
@@ -68063,6 +68177,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Nombres comerciales anteriores."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "seguros": [
@@ -70391,6 +70511,60 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-62",
+      "Artículo 62. Sellos u otros signos distintivos previame"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones en materia de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-78",
+      "Artículo 78. Derecho exclusivo de distribución."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-79",
+      "Artículo 79. Distribución de sellos u otros medios de f"
     ]
   ],
   "sello": [
@@ -80629,6 +80803,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-23",
       "Artículo 23. Separación voluntaria."
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de separación."
     ]
   ],
   "separase": [
@@ -81959,6 +82139,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-58",
+      "Artículo 58. Recintos aduaneros fiscales y de inspecció"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
     ]
   ],
   "senalizadas": [
@@ -85945,6 +86137,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Los derechos históricos."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "segadors": [
@@ -89037,6 +89235,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-26",
       "Artículo 26. Provisión de puestos."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-6",
+      "Artículo 6. Locales y medios materiales."
     ]
   ],
   "severa": [
@@ -89497,6 +89701,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
+      "Artículo noveno. Modalidad procesal en materia de permi"
     ]
   ],
   "secuelas": [
@@ -90533,6 +90743,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
+      "Artículo segundo. Reducción de la jornada por motivos f"
     ]
   ],
   "sensibilidad": [
@@ -91221,6 +91443,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-35",
       "Artículo 35. De los miembros de la Comisión de Deontolo"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-7",
+      "Artículo 7. Facultades de los inspectores de Trabajo y "
     ]
   ],
   "serian": [
@@ -94365,6 +94593,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la concesión de microcréditos p"
     ]
   ],
   "sensibles": [
@@ -95147,6 +95399,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas sobre buen estado ecológico de las a"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-16",
+      "Artículo 16. Grupo de inspección de la OPAQ y grupo nac"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-20",
+      "Artículo 20. Equipo de inspección nacional."
     ]
   ],
   "separables": [
@@ -99935,6 +100205,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-109",
       "Artículo 109. Requisitos y efectos de la reducción de l"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de las distintas situaciones proces"
     ]
   ],
   "serviran": [
@@ -100477,6 +100753,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-62",
+      "Artículo 62. Sellos u otros signos distintivos previame"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-15",
+      "Artículo 15. Intervención y reparación de los equipos."
     ]
   ],
   "secuencia": [
@@ -105267,6 +105561,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "secado": [
@@ -105757,6 +106063,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "semovientes": [
@@ -108507,6 +108819,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-12",
       "Artículo 12. Inspecciones por accidentes."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "seminaristas": [
@@ -109263,6 +109581,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
     ]
   ],
   "servidos": [
@@ -111125,6 +111449,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-42",
       "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-88",
+      "Artículo 88. Entregas a cuenta de la participación de l"
     ]
   ],
   "seleccionaran": [
@@ -113633,6 +113969,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Usuarios de las técnicas."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-29",
+      "Artículo 29. Programas generales de objetivos."
     ]
   ],
   "selvicultura": [
@@ -117381,6 +117723,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas de referencia y definiciones."
     ]
   ],
   "seca": [
@@ -118941,6 +119289,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-37",
       "Artículo 37. Inspecciones y reconocimientos no programa"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "sentenciador": [
@@ -123181,6 +123541,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Otros derechos anteriores."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-24",
+      "Artículo 24. Imposibilidad de entrega de los envíos pos"
     ]
   ],
   "seudonimizacion": [
@@ -123787,6 +124153,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "senas": [
@@ -123939,6 +124311,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de remitente y dirección a efect"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-24",
+      "Artículo 24. Imposibilidad de entrega de los envíos pos"
     ]
   ],
   "semipresenciales": [
@@ -124331,6 +124721,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "secundara": [
@@ -124693,6 +125089,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "seta": [
@@ -124893,6 +125295,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantificación de las indemnizaciones y com"
     ]
   ],
   "sedales": [
@@ -126295,6 +126703,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-61",
       "Artículo 61. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-62",
+      "Artículo 62. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "segrega": [
@@ -127987,6 +128401,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Itinerario y paradas."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-6",
+      "Artículo 6. Utilización de lenguas cooficiales en señal"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title5",
+      "art-11",
+      "Artículo 11. Carteles, rótulos y señalizaciones."
     ]
   ],
   "sedimentacion": [
@@ -128337,6 +128769,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "semen": [
@@ -128663,6 +129101,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-60",
       "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
     ]
   ],
   "sentenciados": [
@@ -129073,6 +129517,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title23",
       "art-570",
       "Artículo 570."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "semapa": [
@@ -130237,6 +130687,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "serral": [
@@ -131865,6 +132321,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto",
+      "Artículo único. Aprobación del Estatuto."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title6",
+      "art-33",
+      "Artículo 33. Régimen tributario."
     ]
   ],
   "secularizado": [
@@ -131879,6 +132353,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "secularizados": [
@@ -131893,6 +132373,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Períodos reconocidos como cotizados a la Se"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-2",
+      "Artículo 2. Cómputo de los períodos reconocidos como co"
     ]
   ],
   "senderos": [
@@ -132699,6 +133185,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-308-2",
       "Artículo 308 sexties. Información sobre sucursales de s"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sevicio": [
@@ -135747,6 +136239,56 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ]
+  ],
+  "secular": [
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-2",
+      "Artículo 2. Cómputo de los períodos reconocidos como co"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas especiales para el cálculo de las pe"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas particulares de procedimiento."
+    ]
+  ],
+  "secularizacion": [
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas particulares de procedimiento."
+    ]
+  ],
+  "sexuada": [
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-8",
+      "Artículo 8. Homogeneidad."
+    ]
+  ],
+  "serrana": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

@@ -3297,6 +3297,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-62",
+      "Artículo 62. Facultades de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-70",
+      "Artículo 70. Presidencia del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Presidencia de la Entidad."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretario del Consejo."
     ]
   ],
   "legales": [
@@ -13761,6 +13791,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "lenguaje": [
@@ -16031,6 +16073,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación del accionariado de la Compañía "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-10",
+      "Artículo 10. Gestor del sistema."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-14",
+      "Artículo 14. Actuación profesional del registrador."
     ]
   ],
   "lesiona": [
@@ -16341,6 +16407,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-12",
       "Artículo 12. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los colegiados."
     ]
   ],
   "legitimados": [
@@ -21045,6 +21117,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-35",
+      "Artículo 35. Reclamaciones por daños y perjuicios."
     ]
   ],
   "legitima": [
@@ -25421,6 +25505,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión de Protección de Obtenciones Vege"
     ]
   ],
   "legados": [
@@ -32393,6 +32483,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-7",
+      "Artículo 7. Facultades de los inspectores de Trabajo y "
     ]
   ],
   "lenas": [
@@ -33123,6 +33219,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Examen de admisibilidad y de forma."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-15",
+      "Artículo 15. Persistencia en la utilización de cláusula"
     ]
   ],
   "leyendas": [
@@ -35991,6 +36093,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Supresión de las limitaciones en el derecho"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "lesa": [
@@ -38849,6 +38957,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-44",
       "Artículo 44. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-21",
+      "Artículo 21. Vulneración de los derechos del obtentor."
     ]
   ],
   "legitime": [
@@ -39465,6 +39579,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-46",
       "Artículo 46. Distribución de los recursos colegiales."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "lectivo": [
@@ -41449,6 +41569,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
     ]
   ],
   "lechos": [
@@ -44513,6 +44645,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-22",
       "Artículo 22. Trámites especiales para la concesión de l"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "ler": [
@@ -45221,6 +45359,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "lecto": [
@@ -48513,6 +48657,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
     ]
   ],
   "lean": [
@@ -49713,6 +49863,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "leza": [
@@ -49791,6 +49947,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-27",
       "Artículo 27. Inscripción del régimen y su modificación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
     ]
   ],
   "legalizaran": [
@@ -50767,6 +50929,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ]
+  ],
+  "legiti": [
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-15",
+      "Artículo 15. Persistencia en la utilización de cláusula"
     ]
   ]
 };

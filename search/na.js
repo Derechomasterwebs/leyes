@@ -3303,6 +3303,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito geográfico de competencias de las Ca"
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nauticas": [
@@ -4471,6 +4477,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-28",
       "Artículo 28. Inspección y control de la construcción en"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-20",
+      "Artículo 20. Personal extracomunitario enrolado en buqu"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
     ]
   ],
   "nacionales": [
@@ -6203,6 +6221,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-20",
+      "Artículo 20. Personal extracomunitario enrolado en buqu"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "naviera": [
@@ -9963,6 +9993,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de inspectores."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naval": [
@@ -10987,6 +11023,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Entrada en puerto."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "nacida": [
@@ -11531,6 +11573,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "navegar": [
@@ -11845,6 +11899,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
     ]
   ],
   "navegabilidad": [
@@ -12111,6 +12171,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "nacimiento": [
@@ -14963,6 +15029,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title4",
+      "articulo-decimocuarto-prestacion-economica-de-la-seguridad-s",
+      "Artículo decimocuarto. Prestación económica de la Segur"
     ]
   ],
   "navidad": [
@@ -17321,6 +17393,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Patronato del Instituto Cer"
     ]
   ],
   "nauticos": [
@@ -17617,6 +17707,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6",
+      "Artículo 6. Prescripciones de seguridad de los buques d"
     ]
   ],
   "naciones": [
@@ -20643,6 +20739,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido y principios."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-42",
+      "Artículo 42. Supuestos de notificaciones con dos intent"
     ]
   ],
   "nace": [
@@ -21345,6 +21447,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-86",
+      "Artículo 86. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "nave": [
@@ -21665,6 +21779,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "nacidos": [
@@ -22193,6 +22325,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-50",
       "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nacimientos": [
@@ -24141,6 +24279,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Prescripciones de seguridad para las pe"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "nazantini": [
@@ -25203,6 +25395,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-9",
       "Artículo 9. Evaluación extraordinaria para determinar l"
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "navios": [
@@ -26015,6 +26213,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia para la tenencia de animales poten"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-7",
+      "Artículo 7. Adiestramiento."
     ]
   ],
   "nas": [
@@ -26189,6 +26399,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ]
+  ],
+  "navegante": [
+    [
+      "BOE-A-1999-22895",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

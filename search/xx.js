@@ -546,5 +546,13 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "art-6",
       "Artículo 6. Infracciones graves que llevan aparejada as"
     ]
+  ],
+  "xxxiv": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
   ]
 };

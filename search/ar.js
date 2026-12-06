@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "artificiales": [
@@ -10071,6 +10077,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "articulara": [
@@ -11413,6 +11425,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
     ]
   ],
   "arbolado": [
@@ -16693,6 +16711,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de los organismos de control."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación generada."
     ]
   ],
   "artistas": [
@@ -21381,6 +21405,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-55",
       "Artículo 55. De los honorarios."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones."
     ]
   ],
   "articularse": [
@@ -21527,6 +21557,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-13",
+      "Artículo 13. Plan Nacional de descontaminación y elimin"
     ]
   ],
   "aras": [
@@ -22327,6 +22363,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
     ]
   ],
   "arancel": [
@@ -28189,6 +28237,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "arrendatario": [
@@ -29545,6 +29599,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-35",
+      "Artículo 35. Aranceles notariales."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-36",
+      "Artículo 36. Aranceles registrales."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-9",
+      "Artículo 9. Reducción de aranceles."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "arbitrarse": [
@@ -29643,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-45",
       "Artículo 45. Aportaciones colegiales y otros ingresos d"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-5",
+      "Artículo 5. Coordinación."
     ]
   ],
   "arbitrara": [
@@ -29825,6 +29915,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-17",
+      "Artículo 17. Seguimiento económico y garantías de viabi"
     ]
   ],
   "armonizadas": [
@@ -30921,6 +31017,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-52",
       "Artículo 52. Competencias de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-70",
+      "Artículo 70. Presidencia del Consejo de Gobierno."
     ]
   ],
   "armonizada": [
@@ -33081,6 +33183,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-16",
+      "Artículo 16. Cancelación, sustitución y modificación de"
     ]
   ],
   "armamento": [
@@ -33653,6 +33761,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-5",
+      "Artículo 5. Junta de Enajenación de Bienes Muebles y Pr"
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-9",
+      "Artículo 9. Información contable."
     ]
   ],
   "aritmetico": [
@@ -42037,6 +42163,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Consejo Artístico de la ONE. Funciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-24",
+      "Artículo 24. Imposibilidad de entrega de los envíos pos"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 17/1975, de 2 de ma"
     ]
   ],
   "arroz": [
@@ -43261,6 +43405,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-74",
+      "Artículo 74. Ayudas a los arrendatarios comprendidos en"
     ]
   ],
   "armarios": [
@@ -43449,6 +43605,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-73",
+      "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
     ]
   ],
   "arrienden": [
@@ -43935,6 +44103,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "arancelarios": [
@@ -44533,6 +44707,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "armonia": [
@@ -44925,6 +45105,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-37",
       "Artículo 37. De las competencias específicas."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-35",
+      "Artículo 35. El Presidente."
     ]
   ],
   "arco": [
@@ -44975,6 +45173,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistemas españoles reconocidos por esta ley"
     ]
   ],
   "arbitren": [
@@ -45311,6 +45515,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-27",
       "Artículo 27. Obligaciones previas a la contratación."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-16",
+      "Artículo 16. Archivo de la documentación."
     ]
   ],
   "archivarse": [
@@ -46391,6 +46613,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-17",
+      "Artículo 17. Artículos sometidos a reserva y estupefaci"
     ]
   ],
   "arbitrariedad": [
@@ -47369,6 +47597,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
       "Artículo segundo. Reforma de la disposición adicional ú"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-80",
+      "Artículo 80. Subvenciones a las Entidades locales por s"
     ]
   ],
   "armonizar": [
@@ -47833,6 +48073,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-6",
+      "Artículo 6. Visado."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-13",
+      "Artículo 13. Postcontrol de los materiales de reproducc"
     ]
   ],
   "aragones": [
@@ -49761,6 +50019,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-17",
       "Artículo 17. Competencias administrativas y autoridades"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "articulen": [
@@ -50469,6 +50733,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title6",
+      "art-36",
+      "Artículo 36. Aplicación de resultados."
     ]
   ],
   "arroyos": [
@@ -52553,6 +52835,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
     ]
   ],
   "armonizara": [
@@ -53203,6 +53491,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "arrastre": [
@@ -53487,6 +53781,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
     ]
   ],
   "arboladas": [
@@ -54753,6 +55053,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Placas de los vagones cisterna y contenedo"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-31",
+      "Artículo 31. Admisión de solicitudes, escritos y comuni"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "argumentar": [
@@ -56425,6 +56743,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-63",
       "Artículo 63. Recaudación de los recursos económicos."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de la Junta de Gobierno."
     ]
   ],
   "aridas": [
@@ -56809,6 +57139,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "arista": [
@@ -57249,6 +57585,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-14",
       "Artículo 14. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "archivandose": [
@@ -58143,6 +58485,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-16",
+      "Artículo 16. Archivo de la documentación."
     ]
   ],
   "artis": [
@@ -58889,6 +59237,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "arrendar": [
@@ -59059,6 +59413,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-16",
+      "Artículo 16. Patrimonio."
     ]
   ],
   "arrendando": [
@@ -60173,6 +60533,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-15",
+      "Artículo 15. Aplicación del gas procedente del contrato"
     ]
   ],
   "arras": [
@@ -61197,6 +61563,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "armazon": [
@@ -61925,6 +62309,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-24",
       "Artículo 24. Azúcar con destino a la industria química."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-36",
+      "Artículo 36. Aranceles registrales."
     ]
   ],
   "armar": [
@@ -62235,6 +62625,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "arrojado": [
@@ -62333,6 +62729,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "arreglados": [
@@ -62935,6 +63337,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Prácticas externas."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-7",
+      "Artículo 7. Inviolabilidad de los envíos postales."
     ]
   ],
   "articulo102": [
@@ -64525,6 +64933,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividades a realizar durante los accesos"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arquetas": [
@@ -65253,6 +65667,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la protección."
     ]
   ],
   "arboreo": [
@@ -67279,6 +67699,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "araviana": [
@@ -67843,6 +68269,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arrieta": [
@@ -69553,6 +69985,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "arteixo": [
@@ -69745,6 +70183,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Carreteras."
+    ]
+  ],
+  "aroclor": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "arrancador": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ]
 };

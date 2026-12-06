@@ -803,6 +803,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "icom": [
@@ -1242,6 +1248,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
@@ -1759,6 +1771,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-8",
       "Artículo 8. Capacidad tributaria."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance."
     ]
   ],
   "icti": [

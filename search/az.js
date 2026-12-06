@@ -917,6 +917,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "azucares": [
@@ -2581,6 +2587,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "azarbes": [

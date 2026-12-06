@@ -753,6 +753,102 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-2",
       "Artículo 2. Preparación de muestras y métodos de anális"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones relativas a los análisis quími"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-4",
+      "Artículo 4. Aparatos sometidos a inventario."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de posesión de aparatos sometid"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-6",
+      "Artículo 6. Inventarios."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-8",
+      "Artículo 8. Normas especiales relativas a los transform"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-9",
+      "Artículo 9. Limitaciones en el uso de aparatos con PCB."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. Obligaciones en materia de información"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas relativas a la eliminación de los P"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-13",
+      "Artículo 13. Plan Nacional de descontaminación y elimin"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-14",
+      "Artículo 14. Planes autonómicos de descontaminación y e"
     ]
   ]
 };

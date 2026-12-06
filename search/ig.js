@@ -4569,6 +4569,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-1",
       "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-2",
+      "Artículo 2. Cómputo de los períodos reconocidos como co"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas especiales para el cálculo de las pe"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas particulares de procedimiento."
     ]
   ],
   "ignorancia": [

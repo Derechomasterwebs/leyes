@@ -7825,6 +7825,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "bultos": [
@@ -8789,6 +8795,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-18",
       "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title3",
+      "art-5",
+      "Artículo 5. Autonomía de gestión."
     ]
   ],
   "butlleti": [
@@ -10171,6 +10183,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "burlon": [
@@ -11703,6 +11721,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-47",
       "Artículo 47. Acceso a otras infraestructuras."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-18",
+      "Artículo 18. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-30",
+      "Artículo 30. Depósito en buzones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-49",
+      "Artículo 49. Extensión de la red."
     ]
   ],
   "bubalus": [

@@ -859,6 +859,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-16",
+      "Artículo 16. Enumeración."
     ]
   ],
   "ion": [

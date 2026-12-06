@@ -41101,6 +41101,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-14",
+      "Artículo 14. Actuación profesional del registrador."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-7",
+      "Artículo 7. Carteles informativos."
     ]
   ],
   "temporalidad": [
@@ -51995,6 +52013,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Recolección, extracción de semillas y produ"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "temas": [
@@ -54895,6 +54919,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
     ]
   ],
   "tenerla": [
@@ -60967,6 +60997,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-27",
       "Artículo 27. Las zonas."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-28",
+      "Artículo 28. Organización territorial."
     ]
   ],
   "termina": [
@@ -61179,6 +61215,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-9",
+      "Artículo 9. Prórroga de la homologación."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-55",
+      "Artículo 55. Garantías y plazo para el pago."
     ]
   ],
   "tercios": [
@@ -64253,6 +64307,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-66",
       "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-7",
+      "Artículo 7. Carteles informativos."
     ]
   ],
   "tenerse": [
@@ -65675,6 +65741,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title2",
+      "art-3",
+      "Artículo 3. Formalización de documentos."
     ]
   ],
   "telematicamente": [
@@ -66247,6 +66319,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-61-ter",
       "Artículo 61 ter. Anotaciones registrales y comunicacion"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-16",
+      "Artículo 16. Conexión entre los Registros provinciales "
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-20",
+      "Artículo 20. Publicidad formal, instrumental y continua"
     ]
   ],
   "tendencia": [
@@ -67141,6 +67225,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-8",
+      "Artículo 8. Esterilización."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "terminados": [
@@ -72881,6 +72983,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de seguridad ciudad"
     ]
   ],
   "telecomunicacion": [
@@ -75283,6 +75397,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembarques."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones de transbordo."
     ]
   ],
   "textiles": [
@@ -78831,6 +78957,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones del titular del aparcamiento."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre los precios en las estaci"
     ]
   ],
   "teleasistencia": [
@@ -79559,6 +79691,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Locales de características especiales."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "temperatura": [
@@ -81987,6 +82125,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-86",
       "Artículo 86. Transformación de la marca de la Unión."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-27",
+      "Artículo 27. Nulidad del derecho."
     ]
   ],
   "templo": [
@@ -83433,6 +83577,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "temporero": [
@@ -85803,6 +85953,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "telepresencia": [
@@ -86151,6 +86313,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Fomento."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-51",
+      "Artículo 51. Modificación del artículo 81 de la Ley 66/"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "teletrabajo": [
@@ -86767,6 +86965,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-12",
       "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
     ]
   ],
   "teatral": [
@@ -87205,6 +87409,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "tendente": [
@@ -87615,6 +87825,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-11834",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/1987, de 30 de ju"
     ]
   ],
   "terrenales": [
@@ -87765,6 +87981,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "territorializado": [
@@ -87797,6 +88019,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Épocas de peligro."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-30",
+      "Artículo 30. Programas territoriales de objetivos."
     ]
   ],
   "temprana": [
@@ -89211,6 +89439,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-28",
       "Artículo 28. Requisitos de las operaciones de carga y d"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades reguladas."
     ]
   ],
   "tenedora": [
@@ -91799,6 +92039,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-65",
+      "Artículo 65. Modificación de la Ley 16/1987, de 30 de j"
     ]
   ],
   "terapeutica": [
@@ -96567,6 +96813,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title3",
+      "art-4",
+      "Artículo 4. Objeto."
     ]
   ],
   "teledisparo": [
@@ -99621,6 +99873,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-4",
+      "Artículo 4. Reparaciones y modificaciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ],
   "tenerife": [
@@ -100169,6 +100433,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "termia": [
@@ -100771,6 +101041,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-20",
+      "Artículo 20. Publicidad formal, instrumental y continua"
     ]
   ],
   "televisiva": [
@@ -101349,6 +101625,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "teleproceso": [
@@ -102491,6 +102773,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-94",
       "Artículo 94. Actividades relacionadas con la gestión de"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "terminante": [
@@ -103081,6 +103369,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "terminan": [
@@ -103513,6 +103807,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "techos": [
@@ -105059,6 +105359,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-14",
+      "Artículo 14. Actuación profesional del registrador."
     ]
   ],
   "teniendolos": [
@@ -106177,6 +106489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "tetracloroetileno": [
@@ -106981,6 +107299,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Art. 6.º Almacenamiento, transporte y distribución."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ],
   "terreste": [
@@ -108505,6 +108829,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Serenidad, prudencia y firmeza."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "technical": [
@@ -108939,6 +109269,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "telegrafia": [
@@ -109535,6 +109871,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "termografo": [
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ]
+  ],
+  "termografos": [
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ]
+  ],
+  "termoconductores": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

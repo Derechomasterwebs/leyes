@@ -43,6 +43,30 @@ window.BOE_SEARCH_SHARDS["up"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-11",
+      "Artículo 11. Nacionalidad del solicitante."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-38",
+      "Artículo 38. Derecho de prioridad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-47",
+      "Artículo 47. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
     ]
   ],
   "ups": [

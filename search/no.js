@@ -13503,6 +13503,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Otros derechos anteriores."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
     ]
   ],
   "normalidad": [
@@ -28069,6 +28075,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-13",
+      "Artículo 13. Efectos sobre las órdenes de transferencia"
     ]
   ],
   "noche": [
@@ -35535,6 +35559,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-33",
       "Artículo 33. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title3",
+      "art-7",
+      "Artículo 7. Convenios."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "nombraran": [
@@ -36595,6 +36637,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-86",
       "Artículo 86. Compañías aéreas titulares de licencias de"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen jurídico."
     ]
   ],
   "nomenclatura": [
@@ -39129,6 +39177,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-35",
+      "Artículo 35. Aranceles notariales."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "nombrarle": [
@@ -44371,6 +44437,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "nominados": [
@@ -45167,6 +45245,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-7",
+      "Artículo 7. Distinción."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "notifican": [
@@ -45701,6 +45791,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-99",
       "Artículo 99. Votaciones."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-19",
+      "Artículo 19. Valoración de los derechos por servicios p"
     ]
   ],
   "notificados": [
@@ -49239,6 +49335,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-noveno-incompatibilidades",
       "Artículo noveno. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
+      "Artículo noveno. Modalidad procesal en materia de permi"
     ]
   ],
   "nonies": [
@@ -50199,6 +50307,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimientos y pruebas no periódicas."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-12",
+      "Artículo 12. Gastos de las actuaciones de las comisione"
     ]
   ],
   "nombrarse": [
@@ -51067,6 +51181,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "noticias": [
@@ -51525,6 +51645,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-42",
       "Artículo 42. Intrusismo profesional."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "nombro": [
@@ -51635,6 +51761,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "nombrada": [
@@ -53151,6 +53283,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Organización, Procedim"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
     ]
   ],
   "notificandolo": [
@@ -53435,6 +53573,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la negativa a constituir una com"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-18",
+      "Artículo 18. Continuidad de las actuaciones inspectoras"
     ]
   ],
   "nomenclator": [
@@ -53701,6 +53845,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
     ]
   ],
   "notificando": [
@@ -54949,6 +55099,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Obligaciones de información sobre segu"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "notifica": [
@@ -55661,6 +55823,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
     ]
   ],
   "noalcanzara": [
@@ -56315,6 +56483,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-7",
+      "Artículo 7. Distinción."
     ]
   ],
   "nobiliarios": [
@@ -57053,6 +57227,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "notifico": [
@@ -57977,6 +58175,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "nociva": [
@@ -58583,6 +58787,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Diseños de componentes de productos complej"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "novedosas": [
@@ -59927,6 +60143,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "noia": [
@@ -60323,6 +60545,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-107",
       "Artículo 107. Periodos de pago y anticipos."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones de transbordo."
     ]
   ],
   "nodrizas": [
@@ -60481,6 +60709,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "nora": [

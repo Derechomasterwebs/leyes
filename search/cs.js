@@ -787,6 +787,18 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "cst": [

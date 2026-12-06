@@ -6031,6 +6031,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-sexto-suspension-con-reserva-de-puesto-de-trabajo-e",
+      "Artículo sexto. Suspensión con reserva de puesto de tra"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title5",
+      "articulo-decimoctavo-modificaciones-que-se-introducen-al-rea",
+      "Artículo decimoctavo. Modificaciones que se introducen "
     ]
   ],
   "bilaterales": [
@@ -9039,6 +9051,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-67",
       "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-54",
+      "Artículo 54. Régimen de prestación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "bienal": [
@@ -15607,6 +15637,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -16061,6 +16097,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-6",
+      "Artículo 6. Utilización de biocombustibles."
     ]
   ],
   "bioetanol": [
@@ -18659,6 +18701,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-19",
       "Artículo 19. Subdirección General de Investigación en T"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-8",
+      "Artículo 8. Investigación clínica."
     ]
   ],
   "bilingue": [
@@ -18789,6 +18837,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-20",
       "Artículo 20. Expedición, renovación y retirada de carné"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-5",
+      "Artículo 5. Utilización de lenguas cooficiales en mater"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-6",
+      "Artículo 6. Utilización de lenguas cooficiales en señal"
     ]
   ],
   "bienales": [
@@ -20229,6 +20289,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-49",
       "Artículo 49. Información al público."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
     ]
   ],
   "bifobico": [
@@ -21407,6 +21473,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-25",
+      "Artículo 25. Licencias obligatorias por dependencia."
     ]
   ],
   "biparentales": [

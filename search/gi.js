@@ -507,6 +507,60 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-27",
+      "Artículo 27. Servicio postal universal."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-45",
+      "Artículo 45. Plazos de expedición."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-47",
+      "Artículo 47. Valoración de la calidad del servicio post"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicio de giro postal."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-55",
+      "Artículo 55. Garantías y plazo para el pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-56",
+      "Artículo 56. Procedimiento de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-58",
+      "Artículo 58. Procedimientos operativos."
     ]
   ],
   "girar": [
@@ -775,6 +829,42 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-45",
+      "Artículo 45. Plazos de expedición."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-47",
+      "Artículo 47. Valoración de la calidad del servicio post"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-54",
+      "Artículo 54. Régimen de prestación."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-55",
+      "Artículo 55. Garantías y plazo para el pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-56",
+      "Artículo 56. Procedimiento de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-57",
+      "Artículo 57. Propiedad y procedimiento de reclamación."
     ]
   ],
   "gitana": [
@@ -1071,6 +1161,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-17",
+      "Artículo 17. Naturaleza, funciones y supervisión."
     ]
   ],
   "girada": [
@@ -2905,6 +3001,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "gigahertzios": [

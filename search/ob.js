@@ -17855,6 +17855,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-20",
       "Artículo 20. Cláusula de libre de circulación."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-32",
+      "Artículo 32. Plazo para el dictamen del Tribunal de Def"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-47",
+      "Artículo 47. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-8",
+      "Artículo 8. Normas especiales relativas a los transform"
     ]
   ],
   "obligacion": [
@@ -34531,6 +34549,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "obedezca": [
@@ -48555,6 +48579,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-12",
       "Artículo 12. Convocatoria, constitución y régimen de ad"
+    ],
+    [
+      "BOE-A-2000-443",
+      "title1",
+      "articulo-unico-honorarios-de-los-registradores-de-condicione",
+      "Artículo único. Honorarios de los registradores de cond"
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-2",
+      "Artículo 2. El contrato-tipo agroalimentario."
     ]
   ],
   "observara": [
@@ -50129,6 +50165,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-28",
+      "Artículo 28. Elementos personales del contrato."
     ]
   ],
   "observen": [
@@ -51297,6 +51339,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-82",
       "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "obstara": [
@@ -52099,6 +52147,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas derivadas de la actividad de los S"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "objetivamente": [
@@ -52953,6 +53025,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-43",
+      "Artículo 43. Supuestos de notificaciones con un intento"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title4",
+      "articulo-decimocuarto-prestacion-economica-de-la-seguridad-s",
+      "Artículo decimocuarto. Prestación económica de la Segur"
     ]
   ],
   "obtenerlos": [
@@ -53853,6 +53949,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Calidad del servicio."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros."
     ]
   ],
   "obstaculizada": [
@@ -54415,6 +54517,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-13",
       "Artículo 13. Becarios."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. Obligaciones en materia de información"
     ]
   ],
   "observaren": [
@@ -55817,6 +55931,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos y condiciones de participación "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
     ]
   ],
   "obteniendo": [
@@ -56203,6 +56323,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-33",
+      "Artículo 33. Composición."
     ]
   ],
   "obedecieren": [
@@ -56765,6 +56891,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "articulo-quinto-juzgados-de-menores",
       "Artículo quinto. Juzgados de Menores."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-7",
+      "Artículo 7. Recursos ordinarios."
     ]
   ],
   "obedece": [
@@ -58297,6 +58429,48 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-9",
+      "Artículo 9. Comercialización con referencia a una varie"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas provisionales e infracciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-11",
+      "Artículo 11. Nacionalidad del solicitante."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión de Protección de Obtenciones Vege"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-44",
+      "Artículo 44. Resolución."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
     ]
   ],
   "obligaran": [
@@ -60075,6 +60249,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-18",
       "Artículo 18. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-12",
+      "Artículo 12. Intervención de los envíos postales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "obtendria": [
@@ -60371,6 +60557,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "obedeciere": [
@@ -60601,6 +60799,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title19",
       "art-303",
       "Artículo 303."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
     ]
   ],
   "obligarle": [
@@ -61243,6 +61447,198 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-73",
       "Artículo 73. Procedimiento de extinción."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de variedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de obtentor."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la variedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-7",
+      "Artículo 7. Distinción."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitante del derecho."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance del derecho de obtentor."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-15",
+      "Artículo 15. Limitaciones al derecho del obtentor."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-16",
+      "Artículo 16. Material de una variedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-17",
+      "Artículo 17. Limitaciones por interés público."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la protección."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-19",
+      "Artículo 19. Independencia del derecho del obtentor."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-20",
+      "Artículo 20. Transmisión del derecho."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-21",
+      "Artículo 21. Vulneración de los derechos del obtentor."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-22",
+      "Artículo 22. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-24",
+      "Artículo 24. Licencias obligatorias."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-25",
+      "Artículo 25. Licencias obligatorias por dependencia."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones de las licencias obligatorias."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-28",
+      "Artículo 28. Extinción del derecho."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión de Protección de Obtenciones Vege"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-35",
+      "Artículo 35. Solicitud."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-37",
+      "Artículo 37. Publicidad de las solicitudes."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-38",
+      "Artículo 38. Derecho de prioridad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-39",
+      "Artículo 39. Examen de la solicitud."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-40",
+      "Artículo 40. Examen técnico."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-44",
+      "Artículo 44. Resolución."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-47",
+      "Artículo 47. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title6",
+      "art-55",
+      "Artículo 55. Tasa de mantenimiento."
     ]
   ],
   "obtentores": [
@@ -61263,6 +61659,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-17",
       "Artículo 17. Cotitularidad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-17",
+      "Artículo 17. Limitaciones por interés público."
     ]
   ],
   "obtendrian": [
@@ -61503,6 +61905,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "obstativo": [
@@ -62293,6 +62701,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-33",
       "Artículo 33. Motivos de oposición y legitimación para o"
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ascensos."
     ]
   ],
   "obligacionista": [
@@ -63069,6 +63483,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "obligatario": [
@@ -64293,6 +64719,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "obedeciendole": [
@@ -64401,6 +64833,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-39",
       "Artículo 39. Uso de la marca."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de recuperación de envíos y modific"
     ]
   ],
   "obstruidas": [
@@ -64497,6 +64935,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
     ]
   ],
   "obligacionales": [
@@ -64565,6 +65009,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ]
+  ],
+  "objetivando": [
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-25",
+      "Artículo 25. Nombramiento y cese de directivos."
     ]
   ]
 };

@@ -13659,6 +13659,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-73",
       "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de folio personal."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-13",
+      "Artículo 13. Índice de profesionales."
     ]
   ],
   "formulados": [
@@ -14171,6 +14189,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
     ]
   ],
   "formativas": [
@@ -26657,6 +26681,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-40",
+      "Artículo 40. Información previa a la formalización de p"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title5",
+      "art-10",
+      "Artículo 10. Publicaciones y publicidad institucional."
     ]
   ],
   "formados": [
@@ -27987,6 +28023,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento del proceso."
     ]
   ],
   "fomentaran": [
@@ -45171,6 +45213,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
     ]
   ],
   "formal": [
@@ -48405,6 +48453,66 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-73",
+      "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-14",
+      "Artículo 14. Amortización del déficit."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-26",
+      "Artículo 26. Instrumentación de los compromisos por pen"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-35",
+      "Artículo 35. Adaptación de los compromisos por pensione"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan de financiación de las primas de cont"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-37",
+      "Artículo 37. Adaptación de los contratos de seguros for"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-38",
+      "Artículo 38. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección de documentos."
     ]
   ],
   "foral": [
@@ -56395,6 +56503,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-10",
       "Artículo 10. Atribuciones y facultades de los inspector"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-36",
+      "Artículo 36. Aranceles registrales."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-8",
+      "Artículo 8. Empresas que pueden acogerse."
     ]
   ],
   "formalizaran": [
@@ -56949,6 +57069,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "articulo-sexto-incentivos",
       "Artículo sexto. Incentivos."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-27",
+      "Artículo 27. Formalización a través de póliza o de regl"
     ]
   ],
   "formulasen": [
@@ -57631,6 +57763,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Prueba de uso."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-62",
+      "Artículo 62. Facultades de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-19",
+      "Artículo 19. Facultades del grupo nacional de acompañam"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-21",
+      "Artículo 21. Facultades del equipo de inspección nacion"
     ]
   ],
   "formularse": [
@@ -66165,6 +66321,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Placas de los vagones cisterna y contenedo"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-7",
+      "Artículo 7. Certificado de conformidad del vehículo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-31",
+      "Artículo 31. Admisión de solicitudes, escritos y comuni"
     ]
   ],
   "fortalecimiento": [
@@ -67629,6 +67803,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "fotovoltaicas": [
@@ -68185,6 +68365,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-37",
       "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-36",
+      "Artículo 36. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección de documentos."
     ]
   ],
   "forestalmente": [
@@ -68441,6 +68633,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11-ter",
       "Artículo 11 ter. Publicaciones en la página web."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-46",
+      "Artículo 46. Caducidad del procedimiento."
     ]
   ],
   "forjado": [
@@ -72323,6 +72521,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
     ]
   ],
   "focit": [
@@ -74479,6 +74683,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "formalizaciones": [
@@ -74507,6 +74717,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Comunicación de transacciones con particul"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección de documentos."
     ]
   ],
   "fondeos": [

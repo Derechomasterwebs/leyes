@@ -22403,6 +22403,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de variedad."
     ]
   ],
   "citara": [
@@ -23841,6 +23847,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "circunscrita": [
@@ -35077,6 +35089,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-33",
       "Artículo 33. Inspección y control de buques procedentes"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-22",
+      "Artículo 22. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-85",
+      "Artículo 85. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-16",
+      "Artículo 16. Archivo de la documentación."
     ]
   ],
   "cinematograficas": [
@@ -37921,6 +37951,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "cientificas": [
@@ -39455,6 +39491,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de variedad."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-24",
+      "Artículo 24. Imposibilidad de entrega de los envíos pos"
     ]
   ],
   "circos": [
@@ -40517,6 +40565,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "cines": [
@@ -40833,6 +40887,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Inscripción registral de las explotaciones "
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "cios": [
@@ -43305,6 +43365,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 17/1994, de 8 de ju"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 17/1994, de 8 de ju"
     ]
   ],
   "circunscriban": [
@@ -43897,6 +43963,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de los informes y certificados de"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones y responsabilidades."
     ]
   ],
   "circulen": [
@@ -44571,6 +44643,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos del usuario."
     ]
   ],
   "circenses": [
@@ -46081,6 +46159,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-32",
       "Artículo 32. Otras infracciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ],
   "circularan": [
@@ -46245,6 +46329,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Permisos de circulación."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-67",
+      "Artículo 67. Franqueo de pago diferido."
     ]
   ],
   "cigarrillo": [
@@ -46719,6 +46809,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-68",
       "Artículo 68. Expedientes disciplinarios."
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de expedición del título."
     ]
   ],
   "cite": [
@@ -48179,6 +48275,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
       "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "circunscriba": [
@@ -48265,6 +48367,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de autorización administrati"
     ]
   ],
   "circulados": [
@@ -50945,6 +51053,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones."
     ]
   ],
   "citandoles": [
@@ -51033,6 +51147,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-19",
       "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "cinematograficos": [
@@ -51785,6 +51905,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-33",
+      "Artículo 33. Composición."
     ]
   ],
   "ciprian": [
@@ -51953,6 +52079,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Instalaciones de alumbrado exterior."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-40",
+      "Artículo 40. Faltas sancionables."
     ]
   ],
   "cinturones": [
@@ -52483,6 +52615,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "cifraran": [
@@ -53719,6 +53857,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "citricos": [
@@ -53829,6 +53973,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "ciruelas": [
@@ -55095,6 +55245,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones de transbordo."
     ]
   ],
   "cima": [
@@ -55391,6 +55553,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "civismo": [

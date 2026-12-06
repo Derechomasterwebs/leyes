@@ -6789,6 +6789,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-21",
+      "Artículo 21. Capacidad de obrar ante la inspección."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-24",
+      "Artículo 24. Autonomía técnica y funcional de los inspe"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title1",
+      "art-2",
+      "Artículo 2. Imagen institucional."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "futuro": [
@@ -22985,6 +23009,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-16",
       "Artículo 16. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "fundamentada": [
@@ -23251,6 +23281,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos de los reconocimientos médicos y de"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "fundamento": [
@@ -32515,6 +32551,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "fumando": [
@@ -34027,6 +34069,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios básicos."
     ]
   ],
   "fuesen": [
@@ -35317,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
     ]
   ],
   "fundacional": [
@@ -35931,6 +35985,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Redenominación de los instrumentos jurídico"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "fundar": [
@@ -36239,6 +36299,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-40",
+      "Artículo 40. Capacidad para fundar."
     ]
   ],
   "funcionaria": [
@@ -37111,6 +37177,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-63",
       "Artículo 63. Traslado por causa de violencia sobre la m"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title6",
+      "articulo-vigesimo-permiso-por-maternidad-y-paternidad",
+      "Artículo vigésimo. Permiso por maternidad y paternidad."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title7",
+      "articulo-vigesimo-primero-licencia-por-riesgo-durante-el-emb",
+      "Artículo vigésimo primero. Licencia por riesgo durante "
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title8",
+      "articulo-vigesimo-segundo-situacion-de-riesgo-durante-el-emb",
+      "Artículo vigésimo segundo. Situación de riesgo durante "
     ]
   ],
   "funerario": [
@@ -38395,6 +38479,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-26",
       "Artículo 26. Suspensión de procedimientos de tramitació"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "fundadamente": [
@@ -39427,6 +39517,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-25",
       "Artículo 25. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
     ]
   ],
   "fusionadas": [
@@ -41901,6 +41997,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "fumigacion": [
@@ -44665,6 +44767,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-3",
       "Artículo 3. Fines de los Colegios y del Consejo General"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-73",
+      "Artículo 73. Personal."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
     ]
   ],
   "fundarse": [
@@ -45147,6 +45267,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-40",
       "Artículo 40. De la desestimación de solicitudes y recur"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 10/1988, de 3 de ma"
     ]
   ],
   "funcionado": [
@@ -46891,6 +47017,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-27",
       "Artículo 27. Régimen especial de las fusiones, escision"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "funcionariado": [
@@ -46973,6 +47105,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title23",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-27",
+      "Artículo 27. Nulidad del derecho."
     ]
   ],
   "fundamentados": [
@@ -48099,6 +48237,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-41",
+      "Artículo 41. Oposiciones a la concesión del título de o"
     ]
   ],
   "funerarios": [
@@ -48987,6 +49131,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de posesión de aparatos sometid"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-8",
+      "Artículo 8. Normas especiales relativas a los transform"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "fungible": [
@@ -49241,6 +49409,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-27",
       "Artículo 27. Inventario."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-30",
+      "Artículo 30. Inventario."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title5",
+      "art-26",
+      "Artículo 26. Inventario."
     ]
   ],
   "fumadoras": [
@@ -49649,6 +49829,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "fundador": [
@@ -53241,6 +53427,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-26",
       "Artículo 26. Requerimiento de cesación en la incompatib"
+    ]
+  ],
+  "fuentelapena": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

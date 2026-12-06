@@ -14731,6 +14731,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-20",
       "Artículo 20. Información exigida sobre las comunicacion"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-43",
+      "Artículo 43. Acceso a la información."
     ]
   ],
   "visualizacion": [
@@ -15033,6 +15039,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
     ]
   ],
   "violencia": [
@@ -26929,6 +26941,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 17/1993, de 23 de d"
     ]
   ],
   "viceversa": [
@@ -27537,6 +27555,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Cantidades nacionales garantizadas."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vinculos": [
@@ -33047,6 +33071,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-41",
       "Artículo 41. Modificación del artículo 106 de la Ley 13"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-cuarto-excedencia-por-cuidado-de-familiares",
+      "Artículo cuarto. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-octavo-extincion-del-contrato-de-trabajo",
+      "Artículo octavo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title6",
+      "articulo-decimonoveno-excedencia-por-cuidado-de-familiares",
+      "Artículo decimonoveno. Excedencia por cuidado de famili"
     ]
   ],
   "vigesimoquinta": [
@@ -36231,6 +36273,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Inamovilidad de los límites establecidos."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
     ]
   ],
   "videoconferencias": [
@@ -40979,6 +41027,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-41",
       "Artículo 41. Vigilancia del cumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-18",
+      "Artículo 18. Vigilancia."
     ]
   ],
   "vinieran": [
@@ -41635,6 +41689,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-84",
       "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-30",
+      "Artículo 30. Integración de los funcionarios del Cuerpo"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-38",
+      "Artículo 38. Asignación de puestos de trabajo a determi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-41",
+      "Artículo 41. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "videoconferencia": [
@@ -43811,6 +43895,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30. Sustitución en la representación."
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de la exención en los supuestos "
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vial": [
@@ -49639,6 +49735,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-24",
       "Artículo 24. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-30",
+      "Artículo 30. Derecho de reducción."
     ]
   ],
   "vitalicias": [
@@ -50111,6 +50213,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas para determinar el equivalente actua"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
     ]
   ],
   "vincula": [
@@ -54451,6 +54565,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
     ]
   ],
   "visitas": [
@@ -56865,6 +56985,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Base de datos del sistema de redes."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-73",
+      "Artículo 73. Personal."
     ]
   ],
   "vivas": [
@@ -57137,6 +57263,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro General de Agrupaciones de Product"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-47",
+      "Artículo 47. Endeudamiento local."
     ]
   ],
   "viaductos": [
@@ -61701,6 +61839,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "videomagneticos": [
@@ -62059,6 +62203,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-39",
       "Artículo 39. Nombres comerciales."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "videocasetes": [
@@ -62219,6 +62369,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-73",
+      "Artículo 73. Personal."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "vicies": [
@@ -63879,6 +64041,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-51",
       "Artículo 51. Cuotas ordinarias."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-35",
+      "Artículo 35. Integración del Cuerpo de Maestros de Tall"
     ]
   ],
   "viajen": [
@@ -65947,6 +66115,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas para determinar el equivalente actua"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-49",
+      "Artículo 49. Información de la evolución de la Deuda de"
     ]
   ],
   "vinieren": [
@@ -66605,6 +66791,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la protección."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title6",
+      "articulo-vigesimo-permiso-por-maternidad-y-paternidad",
+      "Artículo vigésimo. Permiso por maternidad y paternidad."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title7",
+      "articulo-vigesimo-primero-licencia-por-riesgo-durante-el-emb",
+      "Artículo vigésimo primero. Licencia por riesgo durante "
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title8",
+      "articulo-vigesimo-segundo-situacion-de-riesgo-durante-el-emb",
+      "Artículo vigésimo segundo. Situación de riesgo durante "
     ]
   ],
   "vinculaciones": [
@@ -66727,6 +66937,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-46",
       "Artículo 46. Presupuestos y normativa presupuestaria."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-73",
+      "Artículo 73. Personal."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 10/1988, de 3 de ma"
     ]
   ],
   "vinculandose": [
@@ -68229,6 +68451,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Obligaciones de información sobre segu"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-79",
+      "Artículo 79. Ayudas sociales a los afectados por el vir"
     ]
   ],
   "visibilidad": [
@@ -69507,6 +69741,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Carreteras."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-60",
+      "Artículo 60. Contrato de servicios de gestión de autoví"
     ]
   ],
   "vision": [
@@ -71009,6 +71249,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-62",
+      "Artículo 62. Facultades de los técnicos habilitados."
     ]
   ],
   "victimizacion": [
@@ -71685,6 +71931,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-270",
       "Artículo 270. Plazo para la emisión del informe."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-66",
+      "Artículo 66. Actos de obstrucción a los técnicos habili"
     ]
   ],
   "vitalicios": [
@@ -74071,6 +74323,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-46",
       "Artículo 46. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para la"
     ]
   ],
   "visibles": [
@@ -74607,6 +74865,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Características y presentación de los preci"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "vispera": [
@@ -75137,6 +75401,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
+    ],
+    [
+      "BOE-A-2000-11834",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
     ]
   ],
   "vierta": [
@@ -75523,6 +75793,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "virgen": [
@@ -75663,6 +75939,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "vivero": [
@@ -76343,6 +76625,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-63",
       "Artículo 63. Competencias en materia de variedades come"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas provisionales e infracciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión de Protección de Obtenciones Vege"
     ]
   ],
   "vid": [
@@ -76603,6 +76903,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la protección."
     ]
   ],
   "visitados": [
@@ -77005,6 +77311,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-75",
       "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "visitan": [
@@ -77133,6 +77445,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-33",
       "Artículo 33. Financiación cinematográfica y audiovisual"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "vivencia": [
@@ -77257,6 +77575,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-79",
+      "Artículo 79. Ayudas sociales a los afectados por el vir"
     ]
   ],
   "visor": [
@@ -77865,6 +78189,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-31",
+      "Artículo 31. Concurso con otros procedimientos."
     ]
   ],
   "violento": [
@@ -79265,6 +79595,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
     ]
   ],
   "vitivinicolas": [
@@ -81565,6 +81901,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "vinicolas": [
@@ -81673,6 +82015,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-41",
       "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-21",
+      "Artículo 21. Vulneración de los derechos del obtentor."
     ]
   ],
   "videollamadas": [
@@ -81763,6 +82111,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-159",
       "Artículo 159."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-6",
+      "Artículo 6. Visado."
     ]
   ],
   "vigilado": [
@@ -82309,6 +82663,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "viejo": [
@@ -82777,6 +83137,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "visara": [
@@ -83083,6 +83449,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-55",
       "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-64",
+      "Artículo 64. Modalidades y formas de actuación de los t"
     ]
   ],
   "vigile": [
@@ -84875,6 +85253,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-10",
       "Artículo 10. Actuaciones en relación con el coste del a"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "viertan": [
@@ -85071,6 +85455,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "villarones": [
@@ -85313,6 +85703,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-72",
+      "Artículo 72. Habilitación al Gobierno para la modificac"
     ]
   ],
   "victorias": [
@@ -86339,6 +86735,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "vidrios": [
@@ -87389,6 +87791,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-80",
       "Artículo 80. De los Vicedecanos del Consejo General."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-34",
+      "Artículo 34. Junta de Decanos."
     ]
   ],
   "vicedecano": [
@@ -87805,6 +88213,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-80",
       "Artículo 80. De los Vicedecanos del Consejo General."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-17",
+      "Artículo 17. Reuniones de la Junta General."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-20",
+      "Artículo 20. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-24",
+      "Artículo 24. Decano."
     ]
   ],
   "vigesimosexta": [
@@ -89185,6 +89617,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "vinicos": [
@@ -89265,6 +89703,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "vitreus": [
@@ -89963,6 +90407,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "vinetas": [
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
+    ]
+  ],
+  "viar": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "vicepreside": [
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición del Consejo de Administración "
     ]
   ]
 };

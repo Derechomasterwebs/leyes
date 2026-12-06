@@ -10415,6 +10415,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-14",
       "Artículo 14. De las atribuciones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "tuviese": [
@@ -13969,6 +13981,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
     ]
   ],
   "tuviesen": [
@@ -14841,6 +14865,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-38",
+      "Artículo 38. Ámbito de aplicación."
     ]
   ],
   "tutelado": [
@@ -16193,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-73",
       "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "tumultuosos": [
@@ -17477,6 +17519,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
     ]
   ],
   "turquesa": [
@@ -22003,6 +22051,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "turis": [

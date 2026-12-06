@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title9",
       "art-23",
       "Artículo 23. Relaciones jurídicas de Seguridad Social."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "cnig": [
@@ -1740,6 +1746,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "

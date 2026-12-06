@@ -5387,6 +5387,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Los asesores técnicos."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "llevarse": [
@@ -10037,6 +10049,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "llegue": [
@@ -10927,6 +10945,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-57",
+      "Artículo 57. Propiedad y procedimiento de reclamación."
     ]
   ],
   "llevadas": [
@@ -15063,6 +15087,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ],
   "llevaron": [
@@ -15769,6 +15799,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Países terceros autorizados."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de los envíos postales."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-16",
+      "Artículo 16. Fijación y notificación del momento de inc"
     ]
   ],
   "llegaren": [
@@ -16293,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-91",
       "Artículo 91. Incumplimiento del deber de suministrar al"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-40",
+      "Artículo 40. Examen técnico."
     ]
   ],
   "llamada": [
@@ -16979,6 +17033,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Transbordos."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembarques."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones de transbordo."
     ]
   ],
   "llamamientos": [
@@ -17775,6 +17841,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "llamados": [
@@ -18179,6 +18251,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "llamando": [
@@ -19993,6 +20071,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llull": [
@@ -20413,6 +20497,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-26",
       "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ],
   "llano": [
@@ -20481,6 +20577,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
     ]
   ],
   "llevaria": [
@@ -21791,6 +21893,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-110",
       "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-1",
+      "Artículo 1. Comercialización de los gases licuados del "
     ]
   ],
   "llenen": [

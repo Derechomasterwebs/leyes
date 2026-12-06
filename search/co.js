@@ -9471,6 +9471,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Autorización para el inicio de la construc"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
     ]
   ],
   "concepto": [
@@ -18305,6 +18311,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-46",
+      "Artículo 46. Atención al usuario."
     ]
   ],
   "condicion": [
@@ -26485,6 +26497,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-34",
       "Artículo 34. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-quinto-suspension-con-reserva-de-puesto-de-trabajo",
+      "Artículo quinto. Suspensión con reserva de puesto de tr"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title6",
+      "articulo-vigesimo-permiso-por-maternidad-y-paternidad",
+      "Artículo vigésimo. Permiso por maternidad y paternidad."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
     ]
   ],
   "conocido": [
@@ -29145,6 +29175,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "constituya": [
@@ -36217,6 +36253,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-11834",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/1987, de 30 de ju"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "concesion": [
@@ -43373,6 +43427,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-78",
       "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-18",
+      "Artículo 18. Continuidad de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-86",
+      "Artículo 86. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "contados": [
@@ -45911,6 +45983,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-10",
       "Artículo 10. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas derivadas de la actividad de los i"
     ]
   ],
   "conjuntamente": [
@@ -47535,6 +47613,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
     ]
   ],
   "contratacion": [
@@ -77773,6 +77857,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-56",
       "Artículo 56. Bienes del Colegio."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance del derecho de obtentor."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-12",
+      "Artículo 12. Constitución de Comisiones y delegación de"
     ]
   ],
   "composicion": [
@@ -92351,6 +92453,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-22",
+      "Artículo 22. Comunicaciones sobre el desplazamiento de "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones documentales de la empresa tr"
     ]
   ],
   "comprendido": [
@@ -96293,6 +96407,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
     ]
   ],
   "comunicada": [
@@ -100437,6 +100557,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23. Convenios de colaboración con entidades fi"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "cobro": [
@@ -110751,6 +110889,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-27",
+      "Artículo 27. Formalización a través de póliza o de regl"
     ]
   ],
   "concedida": [
@@ -112111,6 +112255,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "codigo": [
@@ -128207,6 +128363,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-20",
       "Artículo 20. Autoridad competente para la acogida de bu"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
     ]
   ],
   "comprendan": [
@@ -136401,6 +136575,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-27",
+      "Artículo 27. Bienes y medios económicos del Instituto C"
     ]
   ],
   "concertar": [
@@ -137995,6 +138181,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
     ]
   ],
   "contabilidad": [
@@ -150387,6 +150585,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-78",
       "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-86",
+      "Artículo 86. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "constituyen": [
@@ -152373,6 +152577,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Clasificación de productos y posibilidad d"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
     ]
   ],
   "contenedores": [
@@ -153373,6 +153583,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
     ]
   ],
   "consignados": [
@@ -162125,6 +162347,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación del régimen de las entidades "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "construidos": [
@@ -162799,6 +163027,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-31",
       "Artículo 31. Pruebas oficiales de buques construidos en"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "conducta": [
@@ -166921,6 +167173,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-93",
       "Artículo 93. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-29",
+      "Artículo 29. Prescripción."
     ]
   ],
   "contarse": [
@@ -175313,6 +175571,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-75",
       "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones relativas a los análisis quími"
     ]
   ],
   "coercitivas": [
@@ -176119,6 +176383,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-105",
       "Artículo 105. Clases."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-27",
+      "Artículo 27. Multas coercitivas."
     ]
   ],
   "cometido": [
@@ -186037,6 +186307,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de la Vivienda, la Arquit"
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-47",
+      "Artículo 47. Endeudamiento local."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-22",
+      "Artículo 22. Direcciones generales."
     ]
   ],
   "conciliacion": [
@@ -190993,6 +191281,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-12",
       "Artículo 12. Estructura orgánica."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones generales para la financiación"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "compatible": [
@@ -195859,6 +196159,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "comparables": [
@@ -196395,6 +196701,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
     ]
   ],
   "concretos": [
@@ -210489,6 +210801,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Entidades de certificación."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
     ]
   ],
   "concertadas": [
@@ -211567,6 +211885,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "constitucionales": [
@@ -215747,6 +216071,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-51",
       "Artículo 51. Modificaciones del texto articulado de la "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "comunicaran": [
@@ -218431,6 +218761,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen jurídico del convenio especial a su"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title4",
+      "articulo-undecimo-accion-protectora-del-sistema-de-la-seguri",
+      "Artículo undécimo. Acción protectora del sistema de la "
     ]
   ],
   "consideren": [
@@ -228737,6 +229073,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-67",
       "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
     ]
   ],
   "comercializarse": [
@@ -229339,6 +229681,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-28",
       "Artículo 28. Exhibiciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-8",
+      "Artículo 8. Comercialización en lotes y etiquetado."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-9",
+      "Artículo 9. Comercialización con referencia a una varie"
     ]
   ],
   "copas": [
@@ -234297,6 +234651,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "comercialicen": [
@@ -242939,6 +243299,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-7",
+      "Artículo 7. Carteles informativos."
     ]
   ],
   "correlacionar": [
@@ -243333,6 +243699,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "colocados": [
@@ -243683,6 +244055,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "constancia": [
@@ -246555,6 +246933,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidad, abstención y recusación "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-18",
+      "Artículo 18. Continuidad de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-29",
+      "Artículo 29. Programas generales de objetivos."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-39",
+      "Artículo 39. Colaboración con la Administración de Just"
     ]
   ],
   "conducido": [
@@ -248981,6 +249383,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-7",
+      "Artículo 7. Distinción."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "colaborara": [
@@ -250509,6 +250923,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-35",
       "Artículo 35. Supervisión y control."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
     ]
   ],
   "conocimientos": [
@@ -256669,6 +257089,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "concedio": [
@@ -267271,6 +267697,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios generales de la actividad inspe"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 20/1990, de 19 de di"
     ]
   ],
   "contengan": [
@@ -270463,6 +270895,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Actas de inspección."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
     ]
   ],
   "coordinado": [
@@ -271227,6 +271665,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Transportes por Carre"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "contenga": [
@@ -284633,6 +285077,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-28",
       "Artículo 28. Requisitos de las operaciones de carga y d"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-6",
+      "Artículo 6. Locales y medios materiales."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistemas españoles reconocidos por esta ley"
     ]
   ],
   "comportamiento": [
@@ -289921,6 +290383,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-25",
       "Artículo 25. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "confidencialidad": [
@@ -291841,6 +292309,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones documentales."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-7",
+      "Artículo 7. Documentos registrales."
     ]
   ],
   "contraste": [
@@ -292323,6 +292797,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "compruebe": [
@@ -294547,6 +295033,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
     ]
   ],
   "concordancia": [
@@ -295209,6 +295701,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
       "Artículo segundo. Reforma de la disposición adicional ú"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-45",
+      "Artículo 45. Obligaciones generadas por el Instituto de"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title5",
+      "art-11",
+      "Artículo 11. Carteles, rótulos y señalizaciones."
     ]
   ],
   "comprensibilidad": [
@@ -295975,6 +296479,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-11",
+      "Artículo 11. Se modifica el artículo 14 del capítulo II"
     ]
   ],
   "conjuntos": [
@@ -298093,6 +298603,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "configuran": [
@@ -299519,6 +300035,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-5",
+      "Artículo 5. Coordinación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-69",
+      "Artículo 69. Modificación de la Ley Orgánica 1/1990, de"
     ]
   ],
   "covid": [
@@ -302675,6 +303203,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-69",
+      "Artículo 69. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "conjugacion": [
@@ -316271,6 +316811,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-66",
       "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "codirectores": [
@@ -327657,6 +328203,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal del sector público estatal someti"
     ]
   ],
   "consejero": [
@@ -340233,6 +340785,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-28",
       "Artículo 28. Información posterior a la celebración del"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-1",
+      "Artículo 1. Requisitos de acceso al título de Médico Es"
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de expedición del título."
     ]
   ],
   "contraprestaciones": [
@@ -340943,6 +341513,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 2/1974, de 13 de fe"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 38/1995, de 12 de d"
     ]
   ],
   "consiguiente": [
@@ -342327,6 +342915,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-17",
+      "Artículo 17. Naturaleza, funciones y supervisión."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "conservara": [
@@ -345515,6 +346121,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-36",
+      "Artículo 36. Aranceles registrales."
     ]
   ],
   "contratada": [
@@ -346647,6 +347259,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13. Exoneración de cuotas de Seguridad Social "
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
     ]
   ],
   "concertados": [
@@ -354495,6 +355113,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo-garantias-por-cambio-de-empresario",
       "Artículo segundo. Garantías por cambio de empresario."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "concierta": [
@@ -359013,6 +359637,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-6",
+      "Artículo 6. Suplencias."
     ]
   ],
   "cosa": [
@@ -364353,6 +364983,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-33",
       "Artículo 33. Modificación de la Ley 14/1994, de 1 de Ju"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-6",
+      "Artículo 6. Visado."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "concierten": [
@@ -365123,6 +365771,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales de las entidades públicas empresari"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales de las entidades públicas empresari"
     ]
   ],
   "concurre": [
@@ -380847,6 +381507,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Aplicación de las franquicias y exenciones"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-28",
+      "Artículo 28. Bienes adscritos."
     ]
   ],
   "compensadas": [
@@ -382085,6 +382757,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen general y competencias."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
     ]
   ],
   "continuos": [
@@ -385967,6 +386645,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Denominación."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-35",
+      "Artículo 35. Solicitud."
     ]
   ],
   "conviva": [
@@ -387789,6 +388485,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Comunicación de puesta en el mercado y pue"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
     ]
   ],
   "contraiga": [
@@ -389313,6 +390015,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
       "Artículo segundo. Reforma de la disposición adicional ú"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
     ]
   ],
   "convengan": [
@@ -389609,6 +390317,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-27-bis",
       "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-6",
+      "Artículo 6. Locales y medios materiales."
     ]
   ],
   "computar": [
@@ -396913,6 +397627,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo-garantias-por-cambio-de-empresario",
       "Artículo segundo. Garantías por cambio de empresario."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-21",
+      "Artículo 21. Instrumentación de nuevas formas de contra"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicio de giro postal."
     ]
   ],
   "contraten": [
@@ -397689,6 +398415,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de la entidad organizadora de"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-22",
+      "Artículo 22. Comunicaciones sobre el desplazamiento de "
     ]
   ],
   "contratistas": [
@@ -398911,6 +399649,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "conserve": [
@@ -399357,6 +400101,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
     ]
   ],
   "consistieren": [
@@ -402111,6 +402861,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-33",
+      "Artículo 33. Régimen financiero y actuarial de los cont"
     ]
   ],
   "concedera": [
@@ -407645,6 +408407,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-39",
       "Artículo 39. Inspección y reconocimiento en puertos ext"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "colocar": [
@@ -410763,6 +411537,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-35",
       "Artículo 35. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos de la Entidad."
     ]
   ],
   "cotizaciones": [
@@ -415273,6 +416065,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-32",
       "Artículo 32. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
     ]
   ],
   "concurriendo": [
@@ -415743,6 +416541,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-32",
       "Artículo 32. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-26",
+      "Artículo 26. Instrumentación de los compromisos por pen"
     ]
   ],
   "convenientes": [
@@ -421367,6 +422171,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-10",
       "Artículo 10. Extinción de la relación laboral."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-7",
+      "Artículo 7. Distinción."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "consolidandola": [
@@ -424545,6 +425367,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-83",
       "Artículo 83. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-36",
+      "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Presidencia de la Entidad."
     ]
   ],
   "convalidara": [
@@ -426173,6 +427013,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
     ]
   ],
   "constituyendose": [
@@ -429381,6 +430239,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-74",
       "Artículo 74. Carácter público del reglamento de uso."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros."
     ]
   ],
   "contravenir": [
@@ -434141,6 +435005,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de las variables de distribución"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-59",
+      "Artículo 59. Escala general del impuesto."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-60",
+      "Artículo 60. Escala autonómica del impuesto."
     ]
   ],
   "corresponderia": [
@@ -435273,6 +436149,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Tramitación y contestación de peticiones a"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-12",
+      "Artículo 12. Inscripciones registrales."
     ]
   ],
   "correcciones": [
@@ -438169,6 +439057,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la negativa a constituir una com"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen de Seguridad Social del personal d"
     ]
   ],
   "comparecer": [
@@ -441567,6 +442461,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-22",
       "Artículo 22. Deberes de los asociados."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitante del derecho."
     ]
   ],
   "comparecencia": [
@@ -444919,6 +445819,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "congestion": [
@@ -448055,6 +448961,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "contestar": [
@@ -448783,6 +449695,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Protección jurisdiccional."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-72",
+      "Artículo 72. Procedimiento."
     ]
   ],
   "comprobaran": [
@@ -449403,6 +450321,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Responsabilidades de las empresas navieras"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-39",
+      "Artículo 39. Examen de la solicitud."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-51",
+      "Artículo 51. Verificación de la variedad."
     ]
   ],
   "conculca": [
@@ -452997,6 +453927,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "considerandose": [
@@ -454501,6 +455437,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ],
   "conductas": [
@@ -456949,6 +457897,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-91",
       "Artículo 91. Responsables."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
     ]
   ],
   "concurrentes": [
@@ -459229,6 +460183,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-40",
+      "Artículo 40. Autorización administrativa."
     ]
   ],
   "constitucional": [
@@ -460679,6 +461651,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "concurrido": [
@@ -461131,6 +462109,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-18",
       "Artículo 18. Alumnos."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "conlleva": [
@@ -463303,6 +464287,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "consorcios": [
@@ -465439,6 +466429,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-73",
+      "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
     ]
   ],
   "complejas": [
@@ -465995,6 +467003,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-tercero-reforma-de-titulos-capitulos-y-articulos-de",
       "Artículo tercero. Reforma de Títulos, capítulos y artíc"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "conceder": [
@@ -468801,6 +469815,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-31",
       "Artículo 31. Disolución y liquidación de los Fondos de "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "constitucionalmente": [
@@ -469753,6 +470773,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title14",
       "art-80",
       "Artículo 80. De los Vicedecanos del Consejo General."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-31",
+      "Artículo 31. Criterios de programación de servicios."
     ]
   ],
   "concerniente": [
@@ -470331,6 +471357,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-14",
       "Artículo 14. De las atribuciones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y ámbito de aplicación."
     ]
   ],
   "conclusiones": [
@@ -471721,6 +472753,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Libro de registro de explotación apícola."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "complemento": [
@@ -473223,6 +474261,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-48",
       "Artículo 48. Faltas."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
     ]
   ],
   "comunicarle": [
@@ -473357,6 +474401,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Nivel de remuneración."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de recuperación de envíos y modific"
     ]
   ],
   "corrientes": [
@@ -477531,6 +478581,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Presupuesto de los Consorcios de la Disposi"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-49",
+      "Artículo 49. Contenido mínimo de sus estatutos."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-50",
+      "Artículo 50. Órganos de gobierno."
     ]
   ],
   "comprometidas": [
@@ -477785,6 +478847,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "correspondido": [
@@ -482023,6 +483091,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Servicios Jurídicos delegados provinciales"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-12",
+      "Artículo 12. Constitución de Comisiones y delegación de"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Presidencia de la Entidad."
     ]
   ],
   "comprometen": [
@@ -488237,6 +489317,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-43",
+      "Artículo 43. Tramitación del expediente."
     ]
   ],
   "condenado": [
@@ -490671,6 +491757,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-51",
+      "Artículo 51. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-85",
+      "Artículo 85. Información a suministrar por las Corporac"
     ]
   ],
   "corretaje": [
@@ -491065,6 +492163,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Infracción tributaria por incumplir obliga"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "convencion": [
@@ -493477,6 +494581,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-74",
       "Artículo 74. Modificación de la Ley 25/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-58",
+      "Artículo 58. Recintos aduaneros fiscales y de inspecció"
     ]
   ],
   "conveniencia": [
@@ -496221,6 +497331,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-43",
       "Artículo 43. Acreditación de la capacitación profesiona"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-5",
+      "Artículo 5. Utilización de lenguas cooficiales en mater"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-6",
+      "Artículo 6. Utilización de lenguas cooficiales en señal"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title5",
+      "art-11",
+      "Artículo 11. Carteles, rótulos y señalizaciones."
     ]
   ],
   "concienciacion": [
@@ -499417,6 +500551,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-8",
+      "Artículo 8. Facultades de los Subinspectores Laborales."
     ]
   ],
   "consentido": [
@@ -501081,6 +502221,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Utilización de lenguas cooficiales."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de comparecencia y de conservaci"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-5",
+      "Artículo 5. Utilización de lenguas cooficiales en mater"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-6",
+      "Artículo 6. Utilización de lenguas cooficiales en señal"
     ]
   ],
   "contraparte": [
@@ -501521,6 +502679,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
       "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title3",
+      "art-10",
+      "Artículo 10. Órdenes de transferencia."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "contratantes": [
@@ -505779,6 +506961,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ascensos."
     ]
   ],
   "controla": [
@@ -507215,6 +508403,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-59",
+      "Artículo 59. Requisitos de los funcionarios para el eje"
     ]
   ],
   "contrafuero": [
@@ -507925,6 +509119,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "cooperativas": [
@@ -509953,6 +511159,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Prescripciones de estabilidad y retirad"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Prescripciones de seguridad para las pe"
     ]
   ],
   "consulado": [
@@ -513299,6 +514517,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
       "Artículo primero. Unificación de las oposiciones a las "
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-36",
+      "Artículo 36. Funcionamiento."
     ]
   ],
   "conteniendose": [
@@ -514397,6 +515621,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-34",
+      "Artículo 34. Integración en el Cuerpo de Profesores de "
     ]
   ],
   "continentales": [
@@ -515591,6 +516821,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title4",
+      "art-15",
+      "Artículo 15. Ejercicio de la potestad jurisdiccional."
     ]
   ],
   "contribuciones": [
@@ -518703,6 +519939,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-49",
+      "Artículo 49. Compensaciones y retenciones con cargo a l"
     ]
   ],
   "cohesion": [
@@ -521037,6 +522279,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-24",
       "Artículo 24. Confidencialidad."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-13",
+      "Artículo 13. Colaboración y auxilio a la función inspec"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-15",
+      "Artículo 15. Órdenes de transferencia realizadas y gara"
     ]
   ],
   "contributivos": [
@@ -525959,6 +527219,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-74-ter",
       "Artículo 74 ter. Condiciones de la pesca-turismo."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de folio personal."
     ]
   ],
   "correctivas": [
@@ -532877,6 +534143,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Control de las ayudas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "compdes": [
@@ -536723,6 +537995,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Impuesto sobre las Ventas"
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "contemplan": [
@@ -537487,6 +538765,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-46",
       "Artículo 46. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "contingente": [
@@ -546543,6 +547827,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Implantación de las nuevas tecnologías."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "convoquen": [
@@ -547163,6 +548453,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
       "Artículo primero. Unificación de las oposiciones a las "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-30",
+      "Artículo 30. Integración de los funcionarios del Cuerpo"
     ]
   ],
   "comprador": [
@@ -551559,6 +552855,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "condicione": [
@@ -551747,6 +553049,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-7",
+      "Artículo 7. Compromisos por pensiones."
     ]
   ],
   "comuniquen": [
@@ -555659,6 +556967,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "consolidado": [
@@ -557585,6 +558899,60 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Exoneración de cuotas de Seguridad Social "
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-2",
+      "Artículo 2. Cómputo de los períodos reconocidos como co"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-3",
+      "Artículo 3. Concurrencia con períodos de cotización efe"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas especiales para el cálculo de las pe"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas particulares de procedimiento."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-7",
+      "Artículo 7. Incompatibilidad."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas para determinar el equivalente actua"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones generales para la financiación"
     ]
   ],
   "contratarse": [
@@ -557773,6 +559141,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-73",
+      "Artículo 73. Personal."
     ]
   ],
   "cobros": [
@@ -564845,6 +566219,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Comunicaciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-23",
+      "Artículo 23. Órdenes de servicio."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "considerando": [
@@ -565869,6 +567255,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-6",
       "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title1",
+      "art-2",
+      "Artículo 2. Transferencias de derechos al sistema de pr"
     ]
   ],
   "contado": [
@@ -567437,6 +568829,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-3",
       "Artículo 3. Fines de los Colegios y del Consejo General"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-19",
+      "Artículo 19. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantificación de las indemnizaciones y com"
     ]
   ],
   "cobrada": [
@@ -567867,6 +569277,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Mejora de la previsión social voluntaria d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
     ]
   ],
   "combinan": [
@@ -569265,6 +570681,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas provisionales e infracciones."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-10",
+      "Artículo 10. Inspección."
     ]
   ],
   "corresponderse": [
@@ -569587,6 +571015,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-54",
       "Artículo 54. Cuidados de enfermería."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan de financiación de las primas de cont"
     ]
   ],
   "completen": [
@@ -569913,6 +571347,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-5",
       "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "coeficiente": [
@@ -572607,6 +574047,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre el contenido del Registr"
     ]
   ],
   "constando": [
@@ -572759,6 +574205,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-143",
       "Artículo 143. Normas electorales generales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "computando": [
@@ -573171,6 +574623,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-37",
       "Artículo 37. Comité Científico para la Seguridad Transf"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
     ]
   ],
   "configurar": [
@@ -574341,6 +575799,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "cooperativa": [
@@ -577517,6 +578981,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-54",
       "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "compradores": [
@@ -580703,6 +582173,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-31",
       "Artículo 31. Disolución y liquidación de los Fondos de "
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Prescripciones de seguridad para las pe"
     ]
   ],
   "confiada": [
@@ -581789,6 +583265,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "confie": [
@@ -583533,6 +585015,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la negativa a constituir una com"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "compraventas": [
@@ -583679,6 +585167,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
       "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "colocador": [
@@ -584699,6 +586193,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-22",
+      "Artículo 22. Responsabilidad de los operadores postales"
     ]
   ],
   "conferidos": [
@@ -585043,6 +586543,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-39",
       "Artículo 39. Decano."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-6",
+      "Artículo 6. Empleos y condecoraciones extranjeras."
     ]
   ],
   "contradiccion": [
@@ -586821,6 +588327,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de los proveedores que se dediqu"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "consultoria": [
@@ -589779,6 +591297,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
     ]
   ],
   "contradictorios": [
@@ -591695,6 +593219,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "conferirle": [
@@ -592011,6 +593541,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-38",
       "Artículo 38. Facultades de los cargos del Consejo Gener"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "contradicciones": [
@@ -593931,6 +595467,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones de los miembros de las Carre"
     ]
   ],
   "colusion": [
@@ -594257,6 +595799,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-10",
       "Artículo 10. Registro de Proyectos de Investigación."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-24",
+      "Artículo 24. Licencias obligatorias."
     ]
   ],
   "consular": [
@@ -595581,6 +597129,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-38",
+      "Artículo 38. Entregas especiales de envíos postales."
     ]
   ],
   "convenciones": [
@@ -597585,6 +599139,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-76",
       "Artículo 76. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 10/1988, de 3 de ma"
     ]
   ],
   "competitivo": [
@@ -599851,6 +601417,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios generales de la actividad inspe"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ],
   "concernidas": [
@@ -600265,6 +601837,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-48",
+      "Artículo 48. Red postal pública."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-51",
+      "Artículo 51. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicio de giro postal."
     ]
   ],
   "confirmara": [
@@ -600543,6 +602133,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12. Notificación de los accesos complementario"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas provisionales."
     ]
   ],
   "corrija": [
@@ -601279,6 +602875,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-15",
+      "Artículo 15. Aplicación del gas procedente del contrato"
     ]
   ],
   "concluye": [
@@ -602113,6 +603715,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantificación de las indemnizaciones y com"
     ]
   ],
   "corriendo": [
@@ -604107,6 +605727,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-72",
       "Artículo 72. Reingreso de los rehabilitados."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 25/1998, de 29 de j"
     ]
   ],
   "contestado": [
@@ -604469,6 +606095,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-43",
+      "Artículo 43. Tramitación del expediente."
     ]
   ],
   "contribuyendose": [
@@ -608233,6 +609865,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-25",
       "Artículo 25. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "completarse": [
@@ -608547,6 +610185,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
     ]
   ],
   "compense": [
@@ -609007,6 +610651,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-6",
+      "Artículo 6. Locales y medios materiales."
     ]
   ],
   "coloquios": [
@@ -609873,6 +611523,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
     ]
   ],
   "constatados": [
@@ -612471,6 +614127,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-19",
       "Artículo 19. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "conocen": [
@@ -613393,6 +615055,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-46",
       "Artículo 46. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ],
   "consultaran": [
@@ -613485,6 +615153,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de folio personal."
     ]
   ],
   "contradictorias": [
@@ -613849,6 +615523,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Antigüedad de los vehículos."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "contraida": [
@@ -615023,6 +616703,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-28",
       "Artículo 28. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
     ]
   ],
   "condonarlo": [
@@ -616391,6 +618083,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
+      "Artículo noveno. Modalidad procesal en materia de permi"
     ]
   ],
   "comercialice": [
@@ -616915,6 +618613,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Comunicación de puesta en el mercado y pue"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
     ]
   ],
   "comedores": [
@@ -618329,6 +620033,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
     ]
   ],
   "condicionan": [
@@ -619519,6 +621229,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
     ]
   ],
   "coleccion": [
@@ -620859,6 +622581,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-14",
+      "Artículo 14. Excepción en beneficio del agricultor."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "costera": [
@@ -621873,6 +623607,78 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Fomento."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-2",
+      "Artículo 2. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-52",
+      "Artículo 52. Utilización de signos distintivos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-78",
+      "Artículo 78. Derecho exclusivo de distribución."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-51",
+      "Artículo 51. Modificación del artículo 81 de la Ley 66/"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "cobranza": [
@@ -622109,6 +623915,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "conduccion": [
@@ -623883,6 +625695,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "conexas": [
@@ -627673,6 +629491,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-16",
+      "Artículo 16. Nueva disposición transitoria en la Ley 54"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-4",
+      "Artículo 4. Comercio."
     ]
   ],
   "consumido": [
@@ -628269,6 +630099,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-46",
+      "Artículo 46. Caducidad del procedimiento."
     ]
   ],
   "combustibles": [
@@ -631071,6 +632913,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-6",
+      "Artículo 6. Empleos y condecoraciones extranjeras."
     ]
   ],
   "congresos": [
@@ -631723,6 +633589,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivo y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "comercializadas": [
@@ -632193,6 +634065,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title8",
+      "art-15",
+      "Artículo 15. Información de los materiales de reproducc"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "conmemorativo": [
@@ -632719,6 +634609,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-28",
       "Artículo 28. Inspección y control de la construcción en"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
     ]
   ],
   "contenedor": [
@@ -634237,6 +636133,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
     ]
   ],
   "coronas": [
@@ -634469,6 +636371,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cocos": [
@@ -638411,6 +640319,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen aplicable a los sistemas de admini"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-54",
+      "Artículo 54. Modificación de la Ley 27/1999, de 16 de j"
     ]
   ],
   "congelado": [
@@ -639463,6 +641383,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-73",
+      "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
     ]
   ],
   "concentrada": [
@@ -640395,6 +642327,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-24",
+      "Artículo 24. Imposibilidad de entrega de los envíos pos"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-42",
+      "Artículo 42. Supuestos de notificaciones con dos intent"
     ]
   ],
   "compensado": [
@@ -640685,6 +642635,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
     ]
   ],
   "contabilizadas": [
@@ -641083,6 +643039,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-61",
+      "Artículo 61. Coeficiente de corrección monetaria."
     ]
   ],
   "controversia": [
@@ -641895,6 +643863,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
       "Artículo sexto. Modificación de la Ley Orgánica de Fina"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-11",
+      "Artículo 11. Deber de colaboración con las comisiones d"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-13",
+      "Artículo 13. Abstención de los miembros de las comision"
     ]
   ],
   "confeccionar": [
@@ -643607,6 +645587,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Retirada de la autorización."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-38",
+      "Artículo 38. Entregas especiales de envíos postales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-56",
+      "Artículo 56. Modificación de la Ley 7/1996, de 15 de en"
     ]
   ],
   "comerciante": [
@@ -643903,6 +645907,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Retirada de la autorización."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "confeccion": [
@@ -644691,6 +646701,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-10",
+      "Artículo 10. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección de documentos."
     ]
   ],
   "consta": [
@@ -646487,6 +648521,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-55",
       "Artículo 55. Conservación de expedientes."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title2",
+      "art-4",
+      "Artículo 4. Soporte informatizado al Registro Central d"
     ]
   ],
   "contiguos": [
@@ -646991,6 +649031,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Participación de los cuotapartícipes en los"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 20/1990, de 19 de di"
     ]
   ],
   "consejeria": [
@@ -647725,6 +649771,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-68",
+      "Artículo 68. Composición, nombramiento y cese de los mi"
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "compensa": [
@@ -651883,6 +653953,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-27",
       "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-37",
+      "Artículo 37. Recursos económicos."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-9",
+      "Artículo 9. Cooperación con las Administraciones públic"
     ]
   ],
   "corregidos": [
@@ -653349,6 +655431,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Letrado-Jefe."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Presidencia de la Entidad."
     ]
   ],
   "contributiva": [
@@ -655021,6 +657115,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-9",
       "Artículo 9. Adjudicación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 7/1985, de 2 de abr"
     ]
   ],
   "continuan": [
@@ -655347,6 +657447,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-37",
       "Artículo 37. Inspecciones y reconocimientos no programa"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "conducto": [
@@ -659127,6 +661233,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de los titulares del pasaporte"
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "comisario": [
@@ -660033,6 +662145,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de control."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen presupuestario, de contabilidad y "
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-10",
+      "Artículo 10. Inspección."
     ]
   ],
   "comparece": [
@@ -661437,6 +663561,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas provisionales e infracciones."
     ]
   ],
   "consulados": [
@@ -665399,6 +667529,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Control de la producción integrada."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "condicionara": [
@@ -666511,6 +668647,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-21",
+      "Artículo 21. Capacidad de obrar ante la inspección."
     ]
   ],
   "convivir": [
@@ -666615,6 +668757,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-19",
       "Artículo 19. Convivencia con otra persona, familia o gr"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros."
     ]
   ],
   "contraido": [
@@ -667795,6 +669943,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-10",
+      "Artículo 10. Fines."
     ]
   ],
   "colaborado": [
@@ -668275,6 +670429,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-9",
+      "Artículo 9. Comercialización con referencia a una varie"
     ]
   ],
   "comunicandose": [
@@ -670049,6 +672209,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación del régimen de las entidades "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "conviviendo": [
@@ -670351,6 +672517,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "concordante": [
@@ -670521,6 +672693,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-69",
       "Artículo 69. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "concediendo": [
@@ -671183,6 +673361,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-50",
       "Artículo 50. Procedimiento de inscripción de las modifi"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-23",
+      "Artículo 23. Aprobación administrativa de los planes de"
     ]
   ],
   "concordantemente": [
@@ -671639,6 +673823,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-50",
       "Artículo 50. Modificación de la Ley 53/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-21",
+      "Artículo 21. Vulneración de los derechos del obtentor."
     ]
   ],
   "comprueba": [
@@ -672109,6 +674299,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-54",
       "Artículo 54. Del visado."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
     ]
   ],
   "comisarios": [
@@ -672651,6 +674847,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-78",
       "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de actuación de los inspectores de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-86",
+      "Artículo 86. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "colabore": [
@@ -672839,6 +675047,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-17",
+      "Artículo 17. Naturaleza, funciones y supervisión."
     ]
   ],
   "consorte": [
@@ -673715,6 +675929,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-19",
       "Artículo 19. Subdirección General de Investigación en T"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-12",
+      "Artículo 12. Constitución de Comisiones y delegación de"
     ]
   ],
   "completaran": [
@@ -674387,6 +676607,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Pleno."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ],
   "concursada": [
@@ -674925,6 +677151,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-72",
       "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-80",
+      "Artículo 80. Subvenciones a las Entidades locales por s"
     ]
   ],
   "corpus": [
@@ -676009,6 +678241,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-7",
+      "Artículo 7. Facultades de los inspectores de Trabajo y "
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title3",
+      "art-4",
+      "Artículo 4. Objeto."
     ]
   ],
   "concurriran": [
@@ -676435,6 +678679,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la exención en los supuestos"
     ]
   ],
   "conformase": [
@@ -678231,6 +680487,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-76",
       "Artículo 76. Denegación y concesión de la protección en"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-21",
+      "Artículo 21. Capacidad de obrar ante la inspección."
     ]
   ],
   "complementada": [
@@ -679017,6 +681279,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-43",
+      "Artículo 43. Tramitación del expediente."
     ]
   ],
   "cogobernanza": [
@@ -680901,6 +683169,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-86",
       "Artículo 86. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación de la Escala de Conductores "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-94",
+      "Artículo 94. Fondo de Compensación Interterritorial."
     ]
   ],
   "convoco": [
@@ -683471,6 +685751,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-39",
+      "Artículo 39. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-40",
+      "Artículo 40. Faltas sancionables."
     ]
   ],
   "computos": [
@@ -683631,6 +685923,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-17",
+      "Artículo 17. Naturaleza, funciones y supervisión."
     ]
   ],
   "comportaran": [
@@ -684453,6 +686751,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 6/1998, de 13 de ab"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-21",
+      "Artículo 21. Secretario del Consejo."
     ]
   ],
   "coercion": [
@@ -685289,6 +687599,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Información del desarrollo del proyecto."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-11",
+      "Artículo 11. Deber de colaboración con las comisiones d"
     ]
   ],
   "contradiga": [
@@ -685447,6 +687763,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "convocarlas": [
@@ -685963,6 +688285,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de colegiado."
     ]
   ],
   "colisionar": [
@@ -686185,6 +688513,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
     ]
   ],
   "consumadas": [
@@ -686261,6 +688595,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-15",
       "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-24",
+      "Artículo 24. Autonomía técnica y funcional de los inspe"
     ]
   ],
   "coartar": [
@@ -689105,6 +691445,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
     ]
   ],
   "condicionen": [
@@ -692371,6 +694717,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
     ]
   ],
   "colindante": [
@@ -694883,6 +697235,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Vigencia de los informes de capacidad físic"
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de expedición del título."
     ]
   ],
   "conservarlos": [
@@ -695277,6 +697635,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
     ]
   ],
   "contradictoria": [
@@ -695695,6 +698059,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-29",
       "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 20/1990, de 19 de di"
     ]
   ],
   "controlado": [
@@ -696407,6 +698777,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ],
   "congenitas": [
@@ -696505,6 +698881,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ],
   "corra": [
@@ -697549,6 +699931,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de las convalidaciones o exen"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-11",
+      "Artículo 11. Se modifica el artículo 14 del capítulo II"
     ]
   ],
   "codificacion": [
@@ -701473,6 +703861,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
     ]
   ],
   "configurando": [
@@ -703681,6 +706075,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligación de determinadas instalaciones d"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-18",
+      "Artículo 18. Cesión a las empresas distribuidoras de lo"
     ]
   ],
   "cotidiana": [
@@ -704983,6 +707389,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-51",
+      "Artículo 51. Verificación de la variedad."
     ]
   ],
   "competicion": [
@@ -711463,6 +713875,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios básicos."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantías generales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "conducciones": [
@@ -712093,6 +714529,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "corporativos": [
@@ -713711,6 +716153,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-86",
       "Artículo 86. Compañías aéreas titulares de licencias de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "cotizan": [
@@ -714251,6 +716699,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-76",
       "Artículo 76. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-82",
+      "Artículo 82. Otras subvenciones a las Entidades locales"
     ]
   ],
   "compensadores": [
@@ -714551,6 +717005,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "confiscaciones": [
@@ -715217,6 +717677,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Exenciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "configuraran": [
@@ -716211,6 +718677,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la tasa del medicamento."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
     ]
   ],
   "colchon": [
@@ -716713,6 +719185,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-10",
+      "Artículo 10. Inspección."
     ]
   ],
   "concederles": [
@@ -717223,6 +719701,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Diseños de componentes de productos complej"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "confundir": [
@@ -719669,6 +722159,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "constataciones": [
@@ -720147,6 +722643,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-74",
       "Artículo 74. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-82",
+      "Artículo 82. Otras subvenciones a las Entidades locales"
     ]
   ],
   "cometerse": [
@@ -720655,6 +723157,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-22",
+      "Artículo 22. Indemnización por daños y perjuicios."
     ]
   ],
   "consume": [
@@ -722537,6 +725045,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los trabajadores."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title3",
+      "art-6",
+      "Artículo 6. Órgano competente."
     ]
   ],
   "considerablemente": [
@@ -722713,6 +725227,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Morfotipo."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "corrigiendo": [
@@ -722781,6 +725301,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-14",
+      "Artículo 14. Anotaciones provisionales."
     ]
   ],
   "constituirlos": [
@@ -723097,6 +725623,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-70",
       "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y funcionamiento."
     ]
   ],
   "contrastables": [
@@ -727475,6 +730013,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "contamina": [
@@ -728613,6 +731157,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "conmemoracion": [
@@ -729929,6 +732479,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "constituyesen": [
@@ -730333,6 +732889,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
     ]
   ],
   "contrae": [
@@ -731863,6 +734425,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-24",
+      "Artículo 24. Control de las exclusiones de los artículo"
     ]
   ],
   "concertarlos": [
@@ -734039,6 +736607,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Período de actividad aeronáutica de madrug"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "consuncion": [
@@ -734181,6 +736755,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "computadas": [
@@ -735533,6 +738113,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-79",
+      "Artículo 79. Ayudas sociales a los afectados por el vir"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "convocarle": [
@@ -736671,6 +739263,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificaciones de vagones cisterna y conte"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-4",
+      "Artículo 4. Reparaciones y modificaciones."
     ]
   ],
   "cobradas": [
@@ -739601,6 +742199,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "comprometieron": [
@@ -739945,6 +742549,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Control parlamentario de los Fondos de Com"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "comprobatorias": [
@@ -739983,6 +742593,60 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 42/1997, de 14 de no"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionarios que integran el sistema de Ins"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-16",
+      "Artículo 16. Número de funcionarios actuantes."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-59",
+      "Artículo 59. Requisitos de los funcionarios para el eje"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-60",
+      "Artículo 60. Régimen de habilitación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-61",
+      "Artículo 61. Ámbito funcional de las actuaciones compro"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-67",
+      "Artículo 67. Duración de las actuaciones."
     ]
   ],
   "comerciar": [
@@ -740563,6 +743227,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-43",
       "Artículo 43. Residencia habitual y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-64",
+      "Artículo 64. Modalidades y formas de actuación de los t"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-31",
+      "Artículo 31. Concurso con otros procedimientos."
     ]
   ],
   "cosecheros": [
@@ -741387,6 +744069,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-19",
+      "Artículo 19. Situación administrativa del personal que "
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-73",
+      "Artículo 73. Personal."
     ]
   ],
   "contestaciones": [
@@ -741671,6 +744365,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-34",
+      "Artículo 34. Quejas y denuncias."
     ]
   ],
   "consultante": [
@@ -743161,6 +745861,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-43",
+      "Artículo 43. Tramitación del expediente."
     ]
   ],
   "correspondieran": [
@@ -743541,6 +746247,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-35",
       "Artículo 35. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras normas comunes."
     ]
   ],
   "condenar": [
@@ -744467,6 +747179,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-40",
       "Artículo 40. Orden jurisdiccional civil."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-22",
+      "Artículo 22. Dictamen de conciliación."
     ]
   ],
   "concision": [
@@ -745919,6 +748637,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-316",
       "Artículo 316. Valoración del interrogatorio de las part"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
     ]
   ],
   "cotejaran": [
@@ -746495,6 +749219,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-23",
       "Artículo 23. Libro Registro de informes."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-16",
+      "Artículo 16. Patrimonio."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "conminacion": [
@@ -747203,6 +749939,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-418",
       "Artículo 418. Defectos de capacidad o representación. E"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-34",
+      "Artículo 34. Quejas y denuncias."
     ]
   ],
   "constituirlo": [
@@ -750181,6 +752923,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-22",
       "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "compareciese": [
@@ -751291,6 +754039,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los altos cargos de los Ó"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los Altos Cargos de los Ó"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantificación de las indemnizaciones y com"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación de los expedientes y recursos."
     ]
   ],
   "colaterales": [
@@ -751539,6 +754311,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 19/1991, de 6 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la exención en los supuestos"
     ]
   ],
   "costosa": [
@@ -752133,6 +754923,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de control."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "configuraciones": [
@@ -752455,6 +755263,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-13",
+      "Artículo 13. Plan Nacional de descontaminación y elimin"
     ]
   ],
   "correctivo": [
@@ -752517,6 +755331,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-15",
+      "Artículo 15. Intervención y reparación de los equipos."
     ]
   ],
   "conectaran": [
@@ -753245,6 +756065,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-4",
+      "Artículo 4. Aparatos sometidos a inventario."
     ]
   ],
   "conecten": [
@@ -754747,6 +757585,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 17/1994, de 8 de ju"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 17/1994, de 8 de ju"
     ]
   ],
   "comparador": [
@@ -755397,6 +758241,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-23",
+      "Artículo 23. Comités Asesores."
     ]
   ],
   "contradicen": [
@@ -756317,6 +759167,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-32",
       "Artículo 32. Prescripción de infracciones y sanciones. "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
     ]
   ],
   "consumirse": [
@@ -757199,6 +760055,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "cosmetico": [
@@ -757485,6 +760347,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de comparecencia y de conservaci"
     ]
   ],
   "contraindicaciones": [
@@ -757613,6 +760481,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-6",
       "Artículo 6. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "contingentar": [
@@ -758431,6 +761305,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Envasado."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-8",
+      "Artículo 8. Comercialización en lotes y etiquetado."
     ]
   ],
   "construirse": [
@@ -761151,6 +764031,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
     ]
   ],
   "cobrados": [
@@ -761345,6 +764231,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Recursos y su destino."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-55",
+      "Artículo 55. Garantías y plazo para el pago."
     ]
   ],
   "comparandolos": [
@@ -761829,6 +764727,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del consejero."
     ]
   ],
   "coches": [
@@ -762399,6 +765303,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Publicidad registral."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ],
   "compostaje": [
@@ -763865,6 +766781,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-54",
+      "Artículo 54. Régimen de prestación."
     ]
   ],
   "colegial": [
@@ -766697,6 +769619,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-14",
+      "Artículo 14. Excepción en beneficio del agricultor."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-16",
+      "Artículo 16. Material de una variedad."
     ]
   ],
   "confinada": [
@@ -767017,6 +769963,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen general aplicable a las instalacion"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-17",
+      "Artículo 17. Limitaciones por interés público."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-40",
+      "Artículo 40. Examen técnico."
     ]
   ],
   "conservador": [
@@ -767947,6 +770905,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "consumible": [
@@ -769119,6 +772083,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-19",
+      "Artículo 19. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "cosmeticos": [
@@ -769793,6 +772769,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "concluiran": [
@@ -770659,6 +773641,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Plan Básico de Emergencia "
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-7",
+      "Artículo 7. Asistencia de expertos o funcionarios."
     ]
   ],
   "contextos": [
@@ -771437,6 +774425,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-50",
       "Art. 50."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "conformarse": [
@@ -771765,6 +774759,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Materias de enseñanza."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-22",
+      "Artículo 22. Direcciones generales."
     ]
   ],
   "contemplacion": [
@@ -773225,6 +776225,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "articulo-cuarto-modificacion-de-la-ley-41-1999-de-12-de-novi",
       "Artículo cuarto. Modificación de la Ley 41/1999, de 12 "
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "coeducacion": [
@@ -774841,6 +777847,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-63",
       "Artículo 63. Real y Militar Orden de San Hermenegildo y"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "cordon": [
@@ -775237,6 +778249,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Carácter de la inscripción."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-10",
+      "Artículo 10. Tasa por expedición de títulos, certificac"
     ]
   ],
   "correlativa": [
@@ -775989,6 +779007,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "compartirla": [
@@ -776541,6 +779565,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de los comercializadores de refe"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-35",
+      "Artículo 35. Solicitud."
     ]
   ],
   "correctas": [
@@ -776943,6 +779973,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-55",
       "Artículo 55. Consejo genético."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-17",
+      "Artículo 17. Naturaleza, funciones y supervisión."
     ]
   ],
   "costeros": [
@@ -777965,6 +781001,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-25",
+      "Artículo 25. Licencias obligatorias por dependencia."
     ]
   ],
   "cons": [
@@ -778567,6 +781609,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-34",
       "Artículo 34. Investigación, desarrollo y conocimiento h"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-20",
+      "Artículo 20. Publicidad formal, instrumental y continua"
     ]
   ],
   "comparativos": [
@@ -779437,6 +782491,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "conocidamente": [
@@ -779925,6 +782985,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-76",
       "Artículo 76. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-84",
+      "Artículo 84. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "conductuales": [
@@ -782587,6 +785653,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-73",
+      "Artículo 73. Habilitación al Gobierno para la revisión "
     ]
   ],
   "comparando": [
@@ -782637,6 +785709,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción de rendimientos netos en el régim"
     ]
   ],
   "conteo": [
@@ -783405,6 +786483,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "cosechado": [
@@ -784519,6 +787603,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-77",
       "Artículo 77. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cobrarse": [
@@ -784721,6 +787811,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-48",
       "Artículo 48. Solicitudes abreviadas de exención."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
     ]
   ],
   "concederle": [
@@ -786593,6 +789689,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "articulo-cuarto-ambito-de-aplicacion",
       "Artículo cuarto. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "confirmandose": [
@@ -787055,6 +790157,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "colas": [
@@ -787769,6 +790877,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-113",
       "Artículo 113. Actualización de las inscripciones en el "
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-13",
+      "Artículo 13. Efectos sobre las órdenes de transferencia"
     ]
   ],
   "confirmarlo": [
@@ -789417,6 +792531,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "copiado": [
@@ -790093,6 +793219,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-29",
       "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Prescripciones de seguridad para las pe"
     ]
   ],
   "compactas": [
@@ -792087,6 +795219,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-76",
       "Artículo 76. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-84",
+      "Artículo 84. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "conformandose": [
@@ -795875,6 +799019,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-20",
+      "Artículo 20. Subcomisiones."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucción del procedimiento."
     ]
   ],
   "contribuyeron": [
@@ -797709,6 +800871,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ],
   "concretadas": [
@@ -798415,6 +801589,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-12",
+      "Artículo 12. Autonomía de gestión."
     ]
   ],
   "conservarla": [
@@ -798557,6 +801737,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
     ]
   ],
   "comprendieren": [
@@ -798611,6 +801797,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-49",
+      "Artículo 49. Contenido mínimo de sus estatutos."
     ]
   ],
   "consorciarse": [
@@ -800365,6 +803557,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-44",
       "Artículo 44. Realización de las pruebas analíticas para"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-16",
+      "Artículo 16. Enumeración."
     ]
   ],
   "conduciendose": [
@@ -800941,6 +804139,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de confidencialidad."
     ]
   ],
   "conviniese": [
@@ -801343,6 +804547,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-6",
+      "Artículo 6. Prescripciones de seguridad de los buques d"
     ]
   ],
   "condujeren": [
@@ -802165,6 +805375,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
     ]
   ],
   "concluyendose": [
@@ -802657,6 +805879,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-28",
       "Artículo 28. Exhibiciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ],
   "conviniera": [
@@ -802819,6 +806047,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Ámbito subjetivo de las recompensas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-49",
+      "Artículo 49. Compensaciones y retenciones con cargo a l"
     ]
   ],
   "comparadas": [
@@ -803391,6 +806625,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-157",
       "Artículo 157. Ejercicio de la función formativa."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title4",
+      "art-21",
+      "Artículo 21. Obtención de la información."
     ]
   ],
   "conciso": [
@@ -803577,6 +806817,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-127",
       "Artículo 127. Convalidación."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
     ]
   ],
   "consistiese": [
@@ -803703,6 +806949,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "cortantes": [
@@ -803765,6 +807017,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "cod": [
@@ -803797,6 +807055,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "constituyese": [
@@ -805167,6 +808431,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-83",
       "Artículo 83. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 38/1995, de 12 de d"
     ]
   ],
   "comenzarse": [
@@ -805789,6 +809059,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "consistieran": [
@@ -807063,6 +810339,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
     ]
   ],
   "companeras": [
@@ -807215,6 +810497,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-26",
       "Artículo 26. Rehabilitación."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-42",
+      "Artículo 42. Rehabilitación y cancelación de antecedent"
     ]
   ],
   "compartidamente": [
@@ -808079,6 +811367,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-73",
       "Artículo 73. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-81",
+      "Artículo 81. Compensación a los Ayuntamientos de los be"
     ]
   ],
   "continentes": [
@@ -809169,6 +812463,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-119",
       "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicio de giro postal."
     ]
   ],
   "configurandose": [
@@ -810337,6 +813637,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación normativa."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de las actividades de las comision"
     ]
   ],
   "copresidencia": [
@@ -810945,6 +814251,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-173",
       "Artículo 173. Sanción pecuniaria."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "coladas": [
@@ -813981,6 +817293,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Instalaciones eléctricas."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "cortocircuitos": [
@@ -814995,6 +818313,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Supervisión por el Ministerio de Ciencia e"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas derivadas de la actividad de los S"
     ]
   ],
   "cocotero": [
@@ -817187,6 +820511,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicación al término del aplazamiento."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ],
   "controlarla": [
@@ -817551,6 +820881,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-9",
       "Artículo 9. Realización de los pagos."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "conectores": [
@@ -818505,6 +821841,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-83",
       "Artículo 83. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-60",
+      "Artículo 60. Régimen de habilitación."
     ]
   ],
   "concluyen": [
@@ -818575,6 +821917,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
     ]
   ],
   "comprobo": [
@@ -818589,6 +821937,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-67",
+      "Artículo 67. Duración de las actuaciones."
     ]
   ],
   "cocimiento": [
@@ -820167,6 +823527,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "coexistiran": [
@@ -820967,6 +824333,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Comparación con las previsiones de otros or"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-12",
+      "Artículo 12. Estado de referencia inicial del equipamie"
     ]
   ],
   "coran": [
@@ -821047,6 +824431,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ],
   "correspondio": [
@@ -824065,6 +827455,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-47",
+      "Artículo 47. Requisitos de las denominaciones."
     ]
   ],
   "convaliden": [
@@ -824529,6 +827925,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-29",
       "Artículo 29. Registro de sanciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-74",
+      "Artículo 74. Ayudas a los arrendatarios comprendidos en"
     ]
   ],
   "conversiones": [
@@ -826373,6 +829775,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas derivadas de la actividad inspecto"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-7",
+      "Artículo 7. Facultades de los inspectores de Trabajo y "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas derivadas de la actividad de los i"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-66",
+      "Artículo 66. Actos de obstrucción a los técnicos habili"
     ]
   ],
   "comprometeria": [
@@ -826433,6 +829853,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación sobre el plan de reequilibri"
     ]
   ],
   "corrientesoalavista": [
@@ -828341,6 +831773,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "competiran": [
@@ -831211,6 +834649,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-39",
       "Artículo 39. Condiciones anormales de funcionamiento."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "coincinere": [
@@ -832535,6 +835979,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la disposición transitoria"
     ]
   ],
   "cogenerado": [
@@ -833475,6 +836925,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "complexion": [
@@ -833705,6 +837161,54 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "comprobatorio": [
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios básicos."
+    ]
+  ],
+  "codemandados": [
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-35",
+      "Artículo 35. Reclamaciones por daños y perjuicios."
+    ]
+  ],
+  "comtemplados": [
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-14",
+      "Artículo 14. Anotaciones provisionales."
+    ]
+  ],
+  "conchel": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "configurador": [
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "componian": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ]
 };

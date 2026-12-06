@@ -9045,6 +9045,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho de rescate."
     ]
   ],
   "modificara": [
@@ -9785,6 +9791,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-33",
       "Artículo 33. Modificación."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas provisionales."
     ]
   ],
   "motor": [
@@ -20591,6 +20603,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Veterinarios autorizados."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "monitorizacion": [
@@ -31885,6 +31903,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-60",
       "Artículo 60. Nombramientos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-64",
+      "Artículo 64. Medios de pago alternativos."
     ]
   ],
   "monotono": [
@@ -36395,6 +36419,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-25",
       "Artículo 25. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
     ]
   ],
   "montante": [
@@ -37183,6 +37213,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Selección de proyectos."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "modificarse": [
@@ -43347,6 +43389,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-61",
+      "Artículo 61. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-15",
+      "Artículo 15. Órdenes de transferencia realizadas y gara"
     ]
   ],
   "moral": [
@@ -45239,6 +45311,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "movilizarse": [
@@ -46827,6 +46905,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-67",
       "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-54",
+      "Artículo 54. Régimen de prestación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "mobiliarios": [
@@ -51337,6 +51433,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-26",
+      "Artículo 26. Actuaciones de los Subinspectores Laborale"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-17",
+      "Artículo 17. Naturaleza, funciones y supervisión."
     ]
   ],
   "motivando": [
@@ -53051,6 +53165,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ],
   "monumentos": [
@@ -53248,6 +53368,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -54779,6 +54905,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
     ]
   ],
   "motorizados": [
@@ -55093,6 +55231,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-42",
+      "Artículo 42. Tramitación de la oposición."
     ]
   ],
   "motocicletas": [
@@ -55539,6 +55683,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "modificase": [
@@ -56685,6 +56835,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-17",
+      "Artículo 17. Naturaleza, funciones y supervisión."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
     ]
   ],
   "monitores": [
@@ -56789,6 +56957,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Equipo de Observación y Tratamiento."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
     ]
   ],
   "monitor": [
@@ -57581,6 +57755,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-36",
       "Artículo 36. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-8",
+      "Artículo 8. Hidrocarburos gaseosos. Régimen económico."
     ]
   ],
   "motivaciones": [
@@ -60359,6 +60545,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title3",
+      "art-11",
+      "Artículo 11. Firmeza de las órdenes de transferencia."
     ]
   ],
   "modernizar": [
@@ -61053,6 +61245,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-43",
       "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
     ]
   ],
   "modificandola": [
@@ -63761,6 +63959,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-61-ter",
       "Artículo 61 ter. Anotaciones registrales y comunicacion"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "molestia": [
@@ -64179,6 +64383,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de seguridad ciudad"
     ]
   ],
   "mostrar": [
@@ -66441,6 +66651,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-22",
       "Artículo 22. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota tributaria."
     ]
   ],
   "modulaciones": [
@@ -68493,6 +68709,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "monitoreo": [
@@ -69011,6 +69233,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "modificare": [
@@ -69547,6 +69775,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-42",
       "Artículo 42. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-41",
+      "Artículo 41. Revalorización y modificación de los valor"
     ]
   ],
   "monofonicos": [
@@ -71511,6 +71745,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "montado": [
@@ -72567,6 +72807,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "motilla": [
@@ -74321,6 +74567,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "montagut": [
@@ -76887,6 +77139,46 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "mogon": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "modificable": [
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del plan de reequilibrio."
+    ]
+  ],
+  "monometildiclorodifenilmetano": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "monometiltetraclorodifenilmetano": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "monometildibromodifenilmetano": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

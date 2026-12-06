@@ -3369,6 +3369,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-22",
       "Artículo 22. Información y secreto profesional."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
     ]
   ],
   "irregularidades": [
@@ -4351,6 +4357,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-30",
       "Artículo 30. Irrevocabilidad y condiciones de la oferta"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-13",
+      "Artículo 13. Efectos sobre las órdenes de transferencia"
     ]
   ],
   "irrevocabilidad": [
@@ -4425,6 +4437,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-30",
       "Artículo 30. Irrevocabilidad y condiciones de la oferta"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title3",
+      "art-11",
+      "Artículo 11. Firmeza de las órdenes de transferencia."
     ]
   ],
   "irregularidad": [
@@ -7239,6 +7257,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-80",
       "Artículo 80. Entregas a cuenta de la participación de l"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-88",
+      "Artículo 88. Entregas a cuenta de la participación de l"
     ]
   ],
   "irrogase": [
@@ -8103,6 +8133,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "iri": [
@@ -8283,6 +8319,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
     ]
   ],
   "irrigadas": [

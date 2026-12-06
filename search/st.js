@@ -343,6 +343,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas en materia de medicamentos."
+    ],
+    [
+      "BOE-A-1999-19810",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "statu": [

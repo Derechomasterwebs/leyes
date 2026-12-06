@@ -62,5 +62,21 @@ window.BOE_SEARCH_SHARDS["fp"] = {
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
     ]
+  ],
+  "fp1": [
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-29",
+      "Artículo 29. Creación de Escalas en el Instituto de Tox"
+    ]
+  ],
+  "fp2": [
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-29",
+      "Artículo 29. Creación de Escalas en el Instituto de Tox"
+    ]
   ]
 };

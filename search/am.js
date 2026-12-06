@@ -8273,6 +8273,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "ambientales": [
@@ -13083,6 +13089,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-17",
+      "Artículo 17. Créditos ampliables del Presupuesto del In"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-quinto-suspension-con-reserva-de-puesto-de-trabajo",
+      "Artículo quinto. Suspensión con reserva de puesto de tr"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title6",
+      "articulo-vigesimo-permiso-por-maternidad-y-paternidad",
+      "Artículo vigésimo. Permiso por maternidad y paternidad."
     ]
   ],
   "ampare": [
@@ -14781,6 +14805,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-de-financia",
       "Artículo segundo. Modificación de la Ley Orgánica de Fi"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-15",
+      "Artículo 15. Anotaciones marginales."
     ]
   ],
   "amarillo": [
@@ -16323,6 +16353,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-18-bis",
       "Artículo 18 bis. Procedimiento del organismo notificado"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-34",
+      "Artículo 34. Régimen de información."
     ]
   ],
   "amortizacion": [
@@ -17365,6 +17407,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Incentivos a la reinversión en empresas de "
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-14",
+      "Artículo 14. Amortización del déficit."
     ]
   ],
   "ampliado": [
@@ -18081,6 +18129,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
     ]
   ],
   "amortizar": [
@@ -18377,6 +18431,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
       "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de los derechos por servicios pasa"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del plan de reequilibrio."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación sobre el plan de reequilibri"
     ]
   ],
   "ambulancia": [
@@ -18618,6 +18690,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
@@ -19499,6 +19577,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-49",
+      "Artículo 49. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-61",
+      "Artículo 61. Coeficiente de corrección monetaria."
     ]
   ],
   "ampliada": [
@@ -20847,6 +20943,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "amparandose": [
@@ -22577,6 +22679,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen presupuestario de las entidades cr"
     ]
   ],
   "amparado": [
@@ -23555,6 +23663,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-duodecimo-exclusiones",
       "Artículo duodécimo. Exclusiones."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones generales para la financiación"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-14",
+      "Artículo 14. Amortización del déficit."
     ]
   ],
   "ampliatorio": [
@@ -23593,6 +23713,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
     ]
   ],
   "ampliamente": [
@@ -24387,6 +24513,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-26",
       "Artículo 26. Concesión de incentivos regionales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-quinto-suspension-con-reserva-de-puesto-de-trabajo",
+      "Artículo quinto. Suspensión con reserva de puesto de tr"
     ]
   ],
   "amenazados": [
@@ -26699,6 +26837,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "amortizadas": [
@@ -27525,6 +27669,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la regulación del tratamie"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "amplios": [
@@ -30559,6 +30709,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-26",
       "Artículo 26. Facultades patrimoniales."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "amistosas": [
@@ -32045,6 +32201,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-58",
       "Artículo 58. Artefacto naval."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "amarra": [
@@ -32745,6 +32907,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "amaxn": [
@@ -35049,6 +35217,22 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ]
+  ],
+  "amortizativos": [
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan de financiación de las primas de cont"
+    ]
+  ],
+  "ampliarlos": [
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ]
 };

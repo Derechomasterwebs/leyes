@@ -73,6 +73,18 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos de información para el transpor"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "msv": [

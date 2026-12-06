@@ -3813,6 +3813,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 27/1992, de 24 de "
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "anchura": [
@@ -14389,6 +14395,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-14",
+      "Artículo 14. Anotaciones provisionales."
     ]
   ],
   "anulacion": [
@@ -16161,6 +16179,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-28",
       "Artículo 28. Del Secretario."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-36",
+      "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del plan de reequilibrio."
     ]
   ],
   "analizar": [
@@ -17281,6 +17311,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "animo": [
@@ -19753,6 +19789,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-76",
       "Artículo 76. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-84",
+      "Artículo 84. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación del plan de reequilibrio."
     ]
   ],
   "animales": [
@@ -22009,6 +22057,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Registro Central de Personal."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-14",
+      "Artículo 14. Anotaciones provisionales."
     ]
   ],
   "anomalias": [
@@ -22749,6 +22815,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-34",
+      "Artículo 34. Quejas y denuncias."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "anuncios": [
@@ -24879,6 +24957,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-14",
+      "Artículo 14. Anotaciones provisionales."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-7",
+      "Artículo 7. Adiestramiento."
     ]
   ],
   "anotadas": [
@@ -25205,6 +25301,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-20",
+      "Artículo 20. Publicidad formal, instrumental y continua"
     ]
   ],
   "anuncio": [
@@ -26253,6 +26355,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Aportación de documentación."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title3",
+      "art-11",
+      "Artículo 11. Firmeza de las órdenes de transferencia."
     ]
   ],
   "anulados": [
@@ -26531,6 +26639,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-49",
       "Artículo 49. Conservación de documentos y justificantes"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-16",
+      "Artículo 16. Cancelación, sustitución y modificación de"
     ]
   ],
   "aneca": [
@@ -31225,6 +31339,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-septimo-extincion-del-contrato-de-trabajo",
+      "Artículo séptimo. Extinción del contrato de trabajo."
     ]
   ],
   "anticipos": [
@@ -33841,6 +33961,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-44",
       "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "anulabilidad": [
@@ -34089,6 +34233,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-45",
       "Artículo 45. Anulabilidad."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
     ]
   ],
   "aneja": [
@@ -34797,6 +34947,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Medidas a adoptar por el maquinista o cual"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-7",
+      "Artículo 7. Inviolabilidad de los envíos postales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-52",
+      "Artículo 52. Modificación del artículo 103 de la Ley 31"
     ]
   ],
   "anualidades": [
@@ -42481,6 +42643,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "antiguo": [
@@ -43209,6 +43389,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-19",
       "Artículo 19. De la mesa electoral."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "analoga": [
@@ -48581,6 +48767,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "anticipo": [
@@ -50283,6 +50475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
     ]
   ],
   "anejas": [
@@ -51861,6 +52059,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "analizadas": [
@@ -52193,6 +52397,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Valoración y aprobación de las propuestas."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-21",
+      "Artículo 21. Facultades del equipo de inspección nacion"
     ]
   ],
   "antieconomica": [
@@ -52509,6 +52725,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-45",
       "Artículo 45. Anulabilidad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión de Protección de Obtenciones Vege"
     ]
   ],
   "anormalmente": [
@@ -53095,6 +53317,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-76",
       "Artículo 76. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 25/1998, de 29 de j"
     ]
   ],
   "anadido": [
@@ -54511,6 +54739,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-38",
+      "Artículo 38. Derecho de prioridad."
     ]
   ],
   "anormales": [
@@ -55945,6 +56179,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-95",
       "Artículo 95. Actuaciones previas y de investigación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-67",
+      "Artículo 67. Duración de las actuaciones."
     ]
   ],
   "anonimato": [
@@ -57021,6 +57267,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "anuarios": [
@@ -58201,6 +58459,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-62",
       "Artículo 62. Procedimiento en la primera fase."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ],
   "anadidos": [
@@ -58389,6 +58653,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Delegados de Prevención."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "anticonceptivos": [
@@ -59017,6 +59287,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del artículo 74 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-16",
+      "Artículo 16. Cancelación, sustitución y modificación de"
     ]
   ],
   "anatomia": [
@@ -59927,6 +60203,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ],
   "anadirla": [
@@ -60719,6 +61007,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
     ]
   ],
   "andorra": [
@@ -62513,6 +62807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "andalucia": [
@@ -64181,6 +64481,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la especialidad farmacéutica "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-35",
+      "Artículo 35. Integración del Cuerpo de Maestros de Tall"
     ]
   ],
   "anteiglesias": [
@@ -64623,6 +64929,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Cuantificación de las ayudas de los gastos "
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "animacion": [
@@ -65721,6 +66033,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-9",
+      "Artículo 9. El número de identificación personal."
     ]
   ],
   "ancianidad": [
@@ -68039,6 +68357,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "analizable": [
@@ -68485,6 +68809,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 17/1975, de 2 de ma"
     ]
   ],
   "anatomicas": [
@@ -69151,6 +69481,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen de autorización."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "anticipaciones": [
@@ -69861,6 +70197,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "andamios": [
@@ -71055,6 +71397,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Comunicación de puesta en el mercado y pue"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-85",
+      "Artículo 85. Información a suministrar por las Corporac"
     ]
   ],
   "analcoholica": [
@@ -71913,6 +72261,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "anclajes": [
@@ -72181,6 +72535,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-119",
       "Artículo 119. Nulidad de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "antedicho": [
@@ -72519,6 +72879,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Duración, transmisión y cancelación de la a"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "anunciante": [
@@ -73193,6 +73565,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestor del túnel."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-19",
+      "Artículo 19. Facultades del grupo nacional de acompañam"
     ]
   ],
   "anticompetitivas": [
@@ -73723,6 +74101,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. Obligaciones en materia de información"
     ]
   ],
   "anestesia": [
@@ -73779,6 +74163,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-8",
+      "Artículo 8. Esterilización."
     ]
   ],
   "analizandolos": [
@@ -74141,6 +74531,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones relativas a los análisis quími"
     ]
   ],
   "antropologico": [
@@ -75039,6 +75435,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "anotando": [
@@ -75155,6 +75557,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-15",
       "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-16",
+      "Artículo 16. Cancelación, sustitución y modificación de"
     ]
   ],
   "ancla": [
@@ -76299,6 +76707,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-17",
+      "Artículo 17. Anotaciones relativas a la ocupación de pu"
     ]
   ],
   "anzuelos": [
@@ -77339,6 +77753,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones generales."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "anormalidades": [
@@ -78195,6 +78615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-86",
       "Artículo 86. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-94",
+      "Artículo 94. Fondo de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -80913,6 +81339,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y fines del Registro Central de "
     ]
   ],
   "anula": [
@@ -82451,6 +82883,114 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-38",
       "Artículo 38. Informe final de la inspección."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridad Nacional para la Prohibición de l"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-5",
+      "Artículo 5. Suministro de información por los sujetos o"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-6",
+      "Artículo 6. Declaraciones y otras comunicaciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Registro."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-11",
+      "Artículo 11. Coordinación e intercambio de información "
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-12",
+      "Artículo 12. Clases de inspección."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-16",
+      "Artículo 16. Grupo de inspección de la OPAQ y grupo nac"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-17",
+      "Artículo 17. Acuerdos de instalación."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-19",
+      "Artículo 19. Facultades del grupo nacional de acompañam"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-20",
+      "Artículo 20. Equipo de inspección nacional."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-21",
+      "Artículo 21. Facultades del equipo de inspección nacion"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-22",
+      "Artículo 22. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-33",
+      "Artículo 33. Órganos competentes."
     ]
   ],
   "antiformalista": [
@@ -82725,6 +83265,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "angel": [

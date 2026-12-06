@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title3",
       "art-9",
       "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "d15": [
@@ -89,6 +95,12 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title3",
       "art-9",
       "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "d12": [
@@ -103,6 +115,12 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "d10": [
@@ -135,6 +153,12 @@ window.BOE_SEARCH_SHARDS["d1"] = {
       "title5",
       "art-40",
       "Artículo 40. Verificación del valor de eficiencia energ"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

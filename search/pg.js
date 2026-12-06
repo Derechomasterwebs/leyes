@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "art-3",
       "Artículo 3. Determinación de la cuantía unitaria del aj"
     ]
+  ],
+  "pgp": [
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
+    ]
   ]
 };

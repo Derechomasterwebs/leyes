@@ -3455,6 +3455,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-68",
+      "Artículo 68. Composición, nombramiento y cese de los mi"
     ]
   ],
   "hora": [
@@ -7859,6 +7883,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "homologado": [
@@ -15487,6 +15517,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-primero-permisos-retribuidos",
+      "Artículo primero. Permisos retribuidos."
     ]
   ],
   "hospitalizados": [
@@ -16499,6 +16541,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-7",
+      "Artículo 7. Dosis impartidas y niveles de radiación."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-10",
+      "Artículo 10. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos y aceptación del equipamiento."
     ]
   ],
   "hospitalizado": [
@@ -17037,6 +17097,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-26",
       "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-33",
+      "Artículo 33. Régimen financiero y actuarial de los cont"
     ]
   ],
   "homogenea": [
@@ -17807,6 +17879,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-46",
       "Artículo 46. Régimen económico del Consejo General."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la variedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-8",
+      "Artículo 8. Homogeneidad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-40",
+      "Artículo 40. Examen técnico."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-51",
+      "Artículo 51. Verificación de la variedad."
     ]
   ],
   "homogeneizar": [
@@ -17977,6 +18073,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
     ]
   ],
   "hoteles": [
@@ -18171,6 +18273,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-38",
+      "Artículo 38. Entregas especiales de envíos postales."
     ]
   ],
   "hostales": [
@@ -22401,6 +22509,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "horizontal": [
@@ -26343,6 +26463,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia para la tenencia de animales poten"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-7",
+      "Artículo 7. Adiestramiento."
     ]
   ],
   "honores": [
@@ -27457,6 +27589,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "honorifica": [
@@ -29429,6 +29567,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "hospederia": [
@@ -29941,6 +30109,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-85",
       "Artículo 85. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-6",
+      "Artículo 6. Empleos y condecoraciones extranjeras."
     ]
   ],
   "homologo": [
@@ -30213,6 +30387,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "homologa": [
@@ -30391,6 +30571,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de homologación."
     ]
   ],
   "homologarse": [
@@ -30435,6 +30621,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-2",
+      "Artículo 2. El contrato-tipo agroalimentario."
     ]
   ],
   "horizontalmente": [
@@ -30971,6 +31163,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "honorifico": [
@@ -32653,6 +32869,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hongo": [
@@ -32979,6 +33201,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4",
+      "Artículo 4. Distinciones honoríficas."
     ]
   ],
   "hoya": [
@@ -33603,6 +33831,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "holding": [

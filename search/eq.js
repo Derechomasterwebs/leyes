@@ -4389,6 +4389,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Letrado-Jefe."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-17",
+      "Artículo 17. Limitaciones por interés público."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones de las licencias obligatorias."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
     ]
   ],
   "equivalencia": [
@@ -12703,6 +12721,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-46",
       "Artículo 46. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para la"
     ]
   ],
   "equitativo": [
@@ -13339,6 +13369,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-63",
       "Artículo 63. Otras comunicaciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
     ]
   ],
   "equipado": [
@@ -13509,6 +13545,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equivalent": [
@@ -14277,6 +14319,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-11",
       "Artículo 11. Carga lectiva y carga global."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas especiales para el cálculo de las pe"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "equiparable": [
@@ -16845,6 +16911,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistemas registradores de datos de la trav"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "equipar": [
@@ -19954,6 +20032,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
   "equipamien": [
     [
       "BOE-A-2005-895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "equipandolos": [
+    [
+      "BOE-A-1999-18193",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

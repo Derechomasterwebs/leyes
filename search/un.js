@@ -2219,6 +2219,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-18",
       "Artículo 18. Régimen de contratación."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-7",
+      "Artículo 7. Compromisos por pensiones."
     ]
   ],
   "uniformes": [
@@ -2689,6 +2695,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-8",
+      "Artículo 8. Contenido de los modelos normalizados de so"
     ]
   ],
   "unicamente": [
@@ -14437,6 +14449,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -16949,6 +16967,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "unanimidad": [
@@ -17323,6 +17347,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-15",
       "Artículo 15. De las reuniones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-31",
+      "Artículo 31. Normas comunes de funcionamiento de la Jun"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-71",
+      "Artículo 71. Funcionamiento del Consejo de Gobierno."
     ]
   ],
   "unidas": [
@@ -19109,6 +19145,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-2",
+      "Artículo 2. Información sobre condiciones de acceso de "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la disposición adicional un"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "universalidad": [
@@ -19683,6 +19737,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
       "Artículo primero. Unificación de las oposiciones a las "
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-22",
+      "Artículo 22. Direcciones generales."
     ]
   ],
   "unitario": [
@@ -22501,6 +22561,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas para determinar el equivalente actua"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-1",
+      "Artículo 1. Comercialización de los gases licuados del "
     ]
   ],
   "unida": [
@@ -26075,6 +26159,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "articulo-undecimo-bis-mantenimiento-de-bonificaciones",
       "Artículo undécimo bis. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title4",
+      "articulo-undecimo-accion-protectora-del-sistema-de-la-seguri",
+      "Artículo undécimo. Acción protectora del sistema de la "
     ]
   ],
   "unifamiliares": [
@@ -26395,6 +26485,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "unir": [
@@ -27173,6 +27275,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "unit": [
@@ -30277,6 +30385,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "unificar": [
@@ -30977,6 +31091,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-10",
       "Artículo 10. Emisión del pasaje marítimo."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-66",
+      "Artículo 66. Plan inicial de actuación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "unidos": [
@@ -31555,6 +31681,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-82",
+      "Artículo 82. Otras subvenciones a las Entidades locales"
     ]
   ],
   "unificadas": [
@@ -32411,6 +32543,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-29",
       "Artículo 29. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistemas españoles reconocidos por esta ley"
     ]
   ],
   "unifican": [
@@ -33945,6 +34083,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-29",
+      "Artículo 29. Admisión. Normas generales."
     ]
   ],
   "uniese": [

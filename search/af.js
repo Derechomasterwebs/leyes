@@ -2501,6 +2501,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-6",
+      "Artículo 6. Valoración de las participaciones y determi"
     ]
   ],
   "afectos": [
@@ -15359,6 +15371,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-17",
+      "Artículo 17. Anotaciones relativas a la ocupación de pu"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title7",
+      "articulo-vigesimo-primero-licencia-por-riesgo-durante-el-emb",
+      "Artículo vigésimo primero. Licencia por riesgo durante "
     ]
   ],
   "afiliado": [
@@ -17911,6 +17941,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la regulación del tratamie"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-33",
+      "Artículo 33. Régimen financiero y actuarial de los cont"
     ]
   ],
   "afectaran": [
@@ -18573,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-59",
       "Artículo 59. Nuevas construcciones de buques pesqueros."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-20",
+      "Artículo 20. Transmisión del derecho."
     ]
   ],
   "afectiva": [
@@ -21917,6 +21965,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "aficion": [
@@ -22935,6 +22989,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-83",
       "Artículo 83. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "afectarla": [
@@ -23975,6 +24041,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
     ]
   ],
   "afianzar": [
@@ -25393,6 +25465,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-10",
       "Artículo 10. Tutorías y requisitos para ejercerlas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-69",
+      "Artículo 69. Modificación de la Ley Orgánica 1/1990, de"
     ]
   ],
   "afianzamientos": [
@@ -26699,6 +26777,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones ambientales."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-20",
+      "Artículo 20. Publicidad formal, instrumental y continua"
     ]
   ],
   "afilado": [
@@ -26721,6 +26805,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Preparación de muestras y métodos de anális"
+    ]
+  ],
+  "afilacion": [
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ]
 };

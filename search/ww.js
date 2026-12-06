@@ -865,6 +865,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-5",
       "Artículo 5. Iniciación."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
     ]
   ],
   "wwwx": [

@@ -13695,6 +13695,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-24",
+      "Artículo 24. Órganos de dirección."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ejecutiva": [
@@ -17141,6 +17153,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-73",
+      "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
     ]
   ],
   "ejercido": [
@@ -21555,6 +21579,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para el ejercicio del derecho"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen de Seguridad Social del personal d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-74",
+      "Artículo 74. Ayudas a los arrendatarios comprendidos en"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "ejercitarse": [
@@ -23665,6 +23719,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Determinación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "ejecutivos": [
@@ -26239,6 +26299,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de los inspectores y subinspe"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho de rescate."
     ]
   ],
   "ejemplo": [
@@ -28393,6 +28459,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-28",
       "Artículo 28. Régimen de Seguridad Social de los Cuerpos"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen de Seguridad Social del personal d"
     ]
   ],
   "ejecutoriedad": [
@@ -28733,6 +28805,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "ejercerse": [
@@ -33081,6 +33159,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de distribución."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-60",
+      "Artículo 60. Contrato de servicios de gestión de autoví"
     ]
   ],
   "ejecutarla": [
@@ -34213,6 +34297,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-16",
       "Artículo 16. Medidas por cierre."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
     ]
   ],
   "ejecute": [
@@ -36381,6 +36471,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Ejercicio de funciones de dirección y coord"
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ejercio": [
@@ -36407,6 +36503,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas particulares de procedimiento."
     ]
   ],
   "ejercitada": [
@@ -36871,6 +36973,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-66",
       "Artículo 66. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "ejerciten": [
@@ -37497,6 +37605,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title1",
+      "art-2",
+      "Artículo 2. Transferencias de derechos al sistema de pr"
     ]
   ],
   "ejercerlo": [
@@ -37851,6 +37965,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "ejecutorias": [
@@ -37895,6 +38015,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-15",
       "Artículo 15. Reuniones y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "ejerciesen": [

@@ -5178,5 +5178,13 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "art-6",
       "Artículo 6. El Servicio de Intervención Rápida."
     ]
+  ],
+  "epidemiologos": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-80",
+      "Artículo 80. Ayudas sociales a los afectados por la hep"
+    ]
   ]
 };

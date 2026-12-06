@@ -13109,6 +13109,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-62",
+      "Artículo 62. Facultades de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "graduado": [
@@ -19427,6 +19439,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-28",
+      "Artículo 28. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -23453,6 +23471,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. De los colegios."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de recuperación de envíos y modific"
     ]
   ],
   "graficos": [
@@ -24213,6 +24237,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-17",
       "Artículo 17. Indemnizaciones por gastos de viaje."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
     ]
   ],
   "gramos": [
@@ -24611,6 +24641,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "gratuitamente": [
@@ -25677,6 +25725,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "gravados": [
@@ -26393,6 +26447,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-55",
+      "Artículo 55. Garantías y plazo para el pago."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
     ]
   ],
   "grasas": [
@@ -26905,6 +26977,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "grano": [
@@ -27081,6 +27159,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title3",
+      "art-29",
+      "Artículo 29. Infracciones administrativas."
     ]
   ],
   "gravadas": [
@@ -27665,6 +27749,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "gravado": [
@@ -29071,6 +29167,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-59",
+      "Artículo 59. Escala general del impuesto."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-60",
+      "Artículo 60. Escala autonómica del impuesto."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-64",
+      "Artículo 64. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-67",
+      "Artículo 67. Tarifa."
     ]
   ],
   "grandeza": [
@@ -29259,6 +29397,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-64",
       "Artículo 64. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-72",
+      "Artículo 72. Transmisiones y rehabilitaciones de título"
     ]
   ],
   "gravoso": [
@@ -29891,6 +30035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-154",
       "Artículo 154. Graduación de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "grabado": [
@@ -30639,6 +30789,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-20",
       "Artículo 20. Reducción de los tipos de gravamen especia"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "grandezas": [
@@ -30845,6 +31001,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-64",
       "Artículo 64. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-72",
+      "Artículo 72. Transmisiones y rehabilitaciones de título"
     ]
   ],
   "gravaran": [
@@ -31345,6 +31507,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-70",
       "Artículo 70. Rentas exentas."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "grad": [
@@ -34489,6 +34657,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "gremial": [
@@ -34537,6 +34711,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "granulados": [
@@ -34563,6 +34743,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "gravando": [
@@ -35563,6 +35749,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "gravasen": [
@@ -36623,6 +36815,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "gradue": [
@@ -36915,6 +37113,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ]
+  ],
+  "grm80": [
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
+    ]
+  ],
+  "grf80": [
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ]
 };

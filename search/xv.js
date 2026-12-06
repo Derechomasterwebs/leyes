@@ -435,6 +435,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title2",
       "art-14",
       "Artículo 14. Permisos de circulación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "xviii": [

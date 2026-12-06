@@ -2399,6 +2399,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-7",
       "Artículo 7. Vagones cisterna y contenedores cisterna."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-5",
+      "Artículo 5. Utilización de lenguas cooficiales en mater"
     ]
   ],
   "bloqueada": [
@@ -2703,6 +2721,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-11",
       "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "bloqueo": [
@@ -4353,6 +4377,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de menores y otras medidas de a"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "blending": [

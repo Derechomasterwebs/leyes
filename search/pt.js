@@ -86,5 +86,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "pta": [
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
+    ]
   ]
 };

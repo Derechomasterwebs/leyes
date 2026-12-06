@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abanderamiento": [
@@ -729,6 +735,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-5",
+      "Artículo 5. Información sobre los precios en las estaci"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-8",
+      "Artículo 8. Prescripciones de seguridad de los buques d"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "abril": [
@@ -5433,6 +5463,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-40-bis",
       "Artículo 40 bis. Control de la pesca ilegal, no declara"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "abastecimiento": [
@@ -7169,6 +7205,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "abandono": [
@@ -8295,6 +8337,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-37",
       "Artículo 37. Inspecciones y reconocimientos no programa"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "abusiva": [
@@ -8687,6 +8735,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
       "Artículo sexto. Modificación de la Ley de Procedimiento"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-76",
+      "Artículo 76. Insuficiencia de franqueo."
     ]
   ],
   "abono": [
@@ -11509,6 +11563,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
     ]
   ],
   "abandonarla": [
@@ -18617,6 +18677,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
     ]
   ],
   "abandonar": [
@@ -19459,6 +19525,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "abuso": [
@@ -20441,6 +20513,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Fomento."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-septimo-extincion-del-contrato-de-trabajo",
+      "Artículo séptimo. Extinción del contrato de trabajo."
     ]
   ],
   "abarca": [
@@ -20839,6 +20917,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones para la colocación del marcado "
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abstenerse": [
@@ -23103,6 +23187,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
       "Artículo sexto. Modificación de la Ley Orgánica de Fina"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidad, abstención y recusación "
     ]
   ],
   "abonada": [
@@ -23942,6 +24032,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -27153,6 +27255,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-62",
       "Artículo 62. Protección administrativa."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-17",
+      "Artículo 17. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre el contenido del Registr"
     ]
   ],
   "absolutos": [
@@ -27835,6 +27949,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10. Aplicación y solicitud de la franquicia de"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-13",
+      "Artículo 13. Efectos sobre las órdenes de transferencia"
     ]
   ],
   "abonado": [
@@ -29423,6 +29543,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-56",
+      "Artículo 56. Procedimiento de pago."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 17/1975, de 2 de ma"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones generales para la financiación"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-31",
+      "Artículo 31. Participación en beneficios."
     ]
   ],
   "absoluto": [
@@ -29989,6 +30133,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-34",
       "Artículo 34. Cálculo y liquidación del coste de los des"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "absorbidas": [
@@ -31839,6 +31989,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Alcance de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan de reequilibrio."
     ]
   ],
   "abran": [
@@ -33405,6 +33561,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
     ]
   ],
   "abonables": [
@@ -34037,6 +34199,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-25",
+      "Artículo 25. Depósito y destrucción de los envíos posta"
     ]
   ],
   "abstractos": [
@@ -34197,6 +34365,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
     ]
   ],
   "abancalamiento": [
@@ -35053,6 +35227,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "articulo-sexto-atribuciones-de-las-audiencias-provinciales",
       "Artículo sexto. Atribuciones de las Audiencias Provinci"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistemas españoles reconocidos por esta ley"
     ]
   ],
   "abusivo": [
@@ -36045,6 +36225,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-59",
+      "Artículo 59. Principios generales."
     ]
   ],
   "abstendra": [
@@ -36635,6 +36821,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-92",
       "Artículo 92. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "absolutoria": [
@@ -36961,6 +37153,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Cancelación, rectificación y acceso a los d"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "abstenga": [
@@ -38291,6 +38489,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-19",
       "Artículo 19. Oposiciones y observaciones de terceros."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
     ]
   ],
   "abonandose": [
@@ -39179,6 +39383,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-536",
       "Artículo 536. Prohibición de cuentas abreviadas."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "absorbida": [
@@ -39433,6 +39643,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para las exploraciones con r"
     ]
   ],
   "abreviaturas": [
@@ -39963,6 +40179,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-22",
       "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "abastezca": [
@@ -40459,6 +40681,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "abonasen": [
@@ -41969,6 +42197,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligación de determinadas instalaciones d"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-18",
+      "Artículo 18. Cesión a las empresas distribuidoras de lo"
     ]
   ],
   "abastecera": [
@@ -42409,6 +42649,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-27",
       "Artículo 27. Las zonas."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance."
     ]
   ],
   "abrazaderas": [
@@ -43403,6 +43649,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-29",
       "Artículo 29. Comprobaciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abordando": [
@@ -43977,6 +44229,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "abandonaron": [
@@ -44361,6 +44631,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-6",
+      "Artículo 6. Utilización de biocombustibles."
     ]
   ],
   "abastecer": [
@@ -44989,6 +45265,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-73",
       "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-18",
+      "Artículo 18. Comprobación del contenido de los envíos."
     ]
   ],
   "abogacias": [
@@ -45285,6 +45567,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-33",
       "Artículo 33. Envíos rehusados."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
     ]
   ],
   "abriendose": [
@@ -46135,6 +46423,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Otras definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos del destinatario de los envíos po"
     ]
   ],
   "abandonarse": [
@@ -46601,6 +46895,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-38",
+      "Artículo 38. Asignación de puestos de trabajo a determi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
     ]
   ],
   "abocadas": [
@@ -48033,6 +48339,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "abastiment": [
@@ -49051,6 +49363,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
     ]
   ],
   "abonadoras": [
@@ -49501,6 +49819,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "abastec": [
@@ -49623,6 +49947,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Instalaciones autorizadas."
+    ]
+  ],
+  "abonaba": [
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
     ]
   ]
 };

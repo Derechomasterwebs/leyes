@@ -13435,6 +13435,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los primeros transformadore"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-18",
+      "Artículo 18. Comprobación del contenido de los envíos."
     ]
   ],
   "salvaguardar": [
@@ -30951,6 +30957,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-43",
+      "Artículo 43. Tramitación del expediente."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-26",
+      "Artículo 26. Sanciones."
     ]
   ],
   "satisfaga": [
@@ -31841,6 +31859,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-29",
+      "Artículo 29. Admisión. Normas generales."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal de la Seguridad"
     ]
   ],
   "satisfechas": [
@@ -36119,6 +36149,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-24",
       "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 17/1975, de 2 de ma"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "sancionarse": [
@@ -36355,6 +36397,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-92",
       "Artículo 92. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-31",
+      "Artículo 31. Concurso con otros procedimientos."
     ]
   ],
   "satisfactoria": [
@@ -36789,6 +36837,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-58",
+      "Artículo 58. Recintos aduaneros fiscales y de inspecció"
     ]
   ],
   "sancionaran": [
@@ -40625,6 +40697,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "salvaguardando": [
@@ -40867,6 +40945,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-58-bis",
       "Artículo 58 bis. Composición integra del expediente adm"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-6",
+      "Artículo 6. Visado."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-6",
+      "Artículo 6. Secreto de los envíos postales y protección"
     ]
   ],
   "satisfacerla": [
@@ -43035,6 +43125,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-12",
+      "Artículo 12. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "satisfacerlas": [
@@ -43423,6 +43525,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros aspectos técnicos."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-12",
+      "Artículo 12. Clubes de razas y asociaciones de criadore"
     ]
   ],
   "satisface": [
@@ -45429,6 +45537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-18",
+      "Artículo 18. Generación de crédito en el Presupuesto de"
     ]
   ],
   "sanatorios": [
@@ -47177,6 +47291,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-40",
+      "Artículo 40. Información previa a la formalización de p"
     ]
   ],
   "satisfara": [
@@ -47473,6 +47599,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-60",
+      "Artículo 60. Contrato de servicios de gestión de autoví"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "sano": [
@@ -48035,6 +48179,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "salvoconductos": [
@@ -51561,6 +51711,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-3",
       "Artículo 3. Fines de los Colegios y del Consejo General"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-21",
+      "Artículo 21. Vulneración de los derechos del obtentor."
     ]
   ],
   "salubridad": [
@@ -52155,6 +52311,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-37",
       "Artículo 37. Infracciones."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-40",
+      "Artículo 40. Faltas sancionables."
     ]
   ],
   "salvado": [
@@ -52527,6 +52689,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Fomento."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "saludable": [
@@ -54519,6 +54687,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la disposición transitoria"
     ]
   ],
   "saca": [
@@ -55551,6 +55725,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-6",
+      "Artículo 6. Visado."
     ]
   ],
   "sabe": [
@@ -57557,6 +57737,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de los materiales forestales de "
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
     ]
   ],
   "salvadas": [
@@ -60951,6 +61137,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-2",
+      "Artículo 2. Cómputo de los períodos reconocidos como co"
     ]
   ],
   "salpicaduras": [
@@ -61275,6 +61467,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "salmo": [
@@ -62181,6 +62379,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "sangonera": [
@@ -63371,6 +63575,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Reconocimiento y cálculo de la pensión."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-2",
+      "Artículo 2. Cómputo de los períodos reconocidos como co"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas especiales para el cálculo de las pe"
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas particulares de procedimiento."
     ]
   ],
   "sacramentos": [
@@ -63555,6 +63783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-63",
       "Artículo 63. Rendimientos del trabajo."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "sabedor": [
@@ -64269,6 +64503,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "saneados": [
@@ -66045,6 +66285,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "sadaba": [
@@ -66301,6 +66547,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-66",
       "Artículo 66. Cuantificación de los coeficientes de la t"
+    ]
+  ],
+  "salobral": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

@@ -2381,6 +2381,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento en el Impuesto sobre la Renta "
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-8",
+      "Artículo 8. Recursos extraordinarios."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title5",
+      "art-24",
+      "Artículo 24. Recursos de la Entidad."
     ]
   ],
   "lugares": [
@@ -5485,6 +5497,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencia."
     ]
   ],
   "lucrativa": [
@@ -6875,6 +6893,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
     ]
   ],
   "lucrativas": [
@@ -9311,6 +9335,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "luenga": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

@@ -3923,6 +3923,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del ponente."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "ajena": [
@@ -10869,6 +10875,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-115",
       "Artículo 115. Régimen jurídico de los actos y acuerdos "
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-10",
+      "Artículo 10. Sometimiento de las controversias a las co"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de las actividades de las comision"
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones de seguimiento."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-10",
+      "Artículo 10. Controversias."
     ]
   ],
   "ajustandose": [
@@ -11561,6 +11597,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-35",
       "Artículo 35. Publicidad."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-12",
+      "Artículo 12. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "ajusten": [

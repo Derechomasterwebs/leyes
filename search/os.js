@@ -4311,6 +4311,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-6",
       "Artículo 6. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-20",
+      "Artículo 20. Centros en el exterior."
     ]
   ],
   "ostentada": [
@@ -6575,6 +6581,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "articulo-quinto-juzgados-de-menores",
       "Artículo quinto. Juzgados de Menores."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "ostentaria": [
@@ -6897,6 +6909,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-31",
       "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2000-6747",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "oscilara": [
@@ -8381,6 +8399,22 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "osmolalidad": [
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
+    ]
+  ],
+  "osmolaridad": [
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ]
 };

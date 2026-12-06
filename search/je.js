@@ -3705,6 +3705,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-21",
       "Artículo 21. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-18",
+      "Artículo 18. Continuidad de las actuaciones inspectoras"
     ]
   ],
   "jefatura": [

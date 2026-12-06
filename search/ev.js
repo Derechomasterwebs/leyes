@@ -733,6 +733,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -13969,6 +13975,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de distribución."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-23",
+      "Artículo 23. Órdenes de servicio."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-64",
+      "Artículo 64. Modalidades y formas de actuación de los t"
     ]
   ],
   "evaluaran": [
@@ -14589,6 +14607,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-20",
       "Artículo 20. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación sobre el plan de reequilibri"
     ]
   ],
   "evaluaciones": [
@@ -18487,6 +18511,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición de desplazado."
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 25/1998, de 29 de j"
     ]
   ],
   "evacuara": [
@@ -20885,6 +20915,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de seguridad ciudad"
     ]
   ],
   "evitarse": [
@@ -21867,6 +21909,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Protocolo del uso tutelado."
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de expedición del título."
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-3",
+      "Artículo 3. Prueba teórico-práctica y evaluación de la "
     ]
   ],
   "evitable": [
@@ -24931,6 +24985,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-28",
       "Artículo 28. Exenciones de constitución de garantía fin"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de posesión de aparatos sometid"
     ]
   ],
   "evaluadoras": [
@@ -27875,6 +27935,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-31",
       "Artículo 31. Ingreso en el centro."
+    ]
+  ],
+  "evidenciadas": [
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-31",
+      "Artículo 31. Criterios de programación de servicios."
     ]
   ]
 };

@@ -3619,6 +3619,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-88",
       "Artículo 88. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-96",
+      "Artículo 96. Cotización a las Mutualidades Generales de"
     ]
   ],
   "isciii": [
@@ -4093,6 +4099,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "isoconductividad": [
@@ -5027,6 +5039,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas de referencia y definiciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-4",
+      "Artículo 4. Reparaciones y modificaciones."
     ]
   ],
   "iscar": [
@@ -5049,6 +5073,22 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-8",
       "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ]
+  ],
+  "isotermo": [
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-4",
+      "Artículo 4. Reparaciones y modificaciones."
+    ]
+  ],
+  "isoterma": [
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ]
 };

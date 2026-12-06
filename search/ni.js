@@ -4661,6 +4661,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-42",
+      "Artículo 42. Supuestos de notificaciones con dos intent"
     ]
   ],
   "niegue": [
@@ -6137,6 +6143,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-34",
       "Artículo 34. Internamiento de madres con hijos menores."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
     ]
   ],
   "nivelacion": [
@@ -6543,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "nif": [
@@ -7439,6 +7457,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Inscripción registral de las explotaciones "
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "nie": [
@@ -11817,6 +11841,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
     ]
   ],
   "nidal": [

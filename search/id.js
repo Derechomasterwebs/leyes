@@ -14041,6 +14041,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-9",
+      "Artículo 9. El número de identificación personal."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de folio personal."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
     ]
   ],
   "ideas": [
@@ -14313,6 +14337,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-13",
       "Artículo 13. Participación."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "identificarse": [
@@ -15209,6 +15239,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-27",
       "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones."
     ]
   ],
   "idoneos": [
@@ -15889,6 +15925,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-31",
+      "Artículo 31. Normas comunes de funcionamiento de la Jun"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-71",
+      "Artículo 71. Funcionamiento del Consejo de Gobierno."
     ]
   ],
   "identica": [
@@ -17977,6 +18025,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-16",
+      "Artículo 16. Conexión entre los Registros provinciales "
     ]
   ],
   "idoneo": [
@@ -18683,6 +18743,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-5",
+      "Artículo 5. Garantías fundamentales de los usuarios de "
     ]
   ],
   "idae": [
@@ -19354,6 +19420,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
@@ -21115,6 +21187,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-20",
       "Artículo 20. Información exigida sobre las comunicacion"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "idiomas": [
@@ -22255,6 +22333,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Actividades del Centro Nacional de Intelige"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
     ]
   ],
   "identificadores": [
@@ -23551,6 +23635,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Características y presentación de los preci"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title4",
+      "art-20",
+      "Artículo 20. Ámbito y naturaleza de la información."
     ]
   ],
   "ida": [
@@ -23991,6 +24087,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-72",
       "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-80",
+      "Artículo 80. Subvenciones a las Entidades locales por s"
     ]
   ],
   "idoneamente": [
@@ -24023,6 +24125,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Otros productos de alimentación."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-73",
+      "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
     ]
   ],
   "identificando": [
@@ -26227,6 +26341,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Asignación del código de identificación a c"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
     ]
   ],
   "identification": [
@@ -26297,6 +26417,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-20",
       "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-47",
+      "Artículo 47. Requisitos de las denominaciones."
     ]
   ],
   "identificativas": [

@@ -2875,6 +2875,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-6",
       "Artículo 6. Colegiados ejercientes."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y funcionamiento."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "gozar": [
@@ -3297,6 +3315,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-49",
       "Artículo 49. Clases de faltas."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
     ]
   ],
   "gobiernos": [
@@ -3971,6 +3995,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación de la Agencia."
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-8",
+      "Artículo 8. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "goce": [
@@ -5391,6 +5427,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la regulación del tratamie"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-38",
+      "Artículo 38. Derecho de prioridad."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "gozan": [
@@ -6331,6 +6385,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "gocen": [
@@ -7059,6 +7119,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-19",
       "Artículo 19. Certificados y diplomas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "gob": [
@@ -8917,6 +8989,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "gondola": [
@@ -10459,6 +10537,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-41",
       "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-6",
+      "Artículo 6. Normativa aplicable."
     ]
   ],
   "gobernadas": [

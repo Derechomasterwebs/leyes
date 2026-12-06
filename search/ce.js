@@ -10645,6 +10645,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-17",
+      "Artículo 17. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-22",
+      "Artículo 22. Dictamen de conciliación."
     ]
   ],
   "certificado": [
@@ -13255,6 +13279,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Contratación centralizada de servicios de "
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de contabilidad y control."
     ]
   ],
   "cerdas": [
@@ -18223,6 +18253,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-43",
       "Artículo 43. Comunicaciones escritas."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "certificara": [
@@ -18711,6 +18747,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-23",
       "Artículo 23. Relaciones jurídicas de Seguridad Social."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento para el ejercicio del derecho"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento para el ejercicio del derecho"
     ]
   ],
   "certificar": [
@@ -20685,6 +20739,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-73",
+      "Artículo 73. Contenido."
     ]
   ],
   "celebrar": [
@@ -26207,6 +26267,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
       "Artículo sexto. Modificación de la Ley Orgánica de Fina"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-12",
+      "Artículo 12. Autonomía de gestión."
     ]
   ],
   "cesionaria": [
@@ -29109,6 +29175,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Efectos de la incomparecencia de las Comisi"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-17",
+      "Artículo 17. Reuniones de la Junta General."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-22",
+      "Artículo 22. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "cesar": [
@@ -30439,6 +30523,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-30",
       "Artículo 30. Ceses."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-17",
+      "Artículo 17. Anotaciones relativas a la ocupación de pu"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-10",
+      "Artículo 10. Nombramiento y cese de sus miembros."
     ]
   ],
   "cerradas": [
@@ -33069,6 +33171,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-25",
+      "Artículo 25. Nombramiento y cese de directivos."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-68",
+      "Artículo 68. Composición, nombramiento y cese de los mi"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-21",
+      "Artículo 21. Creación, supresión y funcionamiento."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-10",
+      "Artículo 10. Nombramiento y cese de sus miembros."
     ]
   ],
   "cesado": [
@@ -35251,6 +35383,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-73",
       "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "celebrarlo": [
@@ -40787,6 +40925,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-19",
+      "Artículo 19. Facultades del grupo nacional de acompañam"
     ]
   ],
   "certificada": [
@@ -41829,6 +41973,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones de participación en el régim"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "certificarse": [
@@ -44865,6 +45015,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "cedulas": [
@@ -45961,6 +46117,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-31",
       "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación de las solicitudes."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "cesen": [
@@ -48315,6 +48483,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "certificadas": [
@@ -48791,6 +48965,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Comunicación de puesta en el mercado y pue"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones relativas a los análisis quími"
     ]
   ],
   "cesionarios": [
@@ -49147,6 +49339,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "cedan": [
@@ -49377,6 +49575,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-5",
+      "Artículo 5. Suministro de información por los sujetos o"
     ]
   ],
   "cero": [
@@ -50389,6 +50593,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-6",
+      "Artículo 6. Normativa aplicable."
     ]
   ],
   "certifiquen": [
@@ -50583,6 +50805,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Condiciones para el ejercicio de la ac"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "certifique": [
@@ -52221,6 +52449,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Programación de los asuntos encomendados al"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-18",
+      "Artículo 18. Juntas Generales ordinarias."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de funcionamiento."
     ]
   ],
   "censal": [
@@ -52817,6 +53057,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-63",
       "Artículo 63. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "centrara": [
@@ -54155,6 +54401,216 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-2",
+      "Artículo 2. Capacidad jurídica."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-4",
+      "Artículo 4. Adscripción."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-5",
+      "Artículo 5. Marco de actuación."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-7",
+      "Artículo 7. Actividades."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos rectores."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Patronato del Instituto Cer"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición del Consejo de Administración "
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-15",
+      "Artículo 15. Nombramiento del Director del Instituto Ce"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-17",
+      "Artículo 17. Delegación, avocación y encomienda de gest"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-20",
+      "Artículo 20. Centros en el exterior."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-21",
+      "Artículo 21. Creación, supresión y funcionamiento."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-22",
+      "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-23",
+      "Artículo 23. Comités Asesores."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-24",
+      "Artículo 24. Personal."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-25",
+      "Artículo 25. Selección."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-26",
+      "Artículo 26. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-27",
+      "Artículo 27. Bienes y medios económicos del Instituto C"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-28",
+      "Artículo 28. Bienes adscritos."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-29",
+      "Artículo 29. Adquisición y enajenación de bienes propio"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-30",
+      "Artículo 30. Inventario."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-31",
+      "Artículo 31. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-32",
+      "Artículo 32. Anteproyecto de presupuesto."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-33",
+      "Artículo 33. Estructura del presupuesto."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "certificando": [
@@ -54271,6 +54727,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-110",
       "Artículo 110. Representaciones."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-40",
+      "Artículo 40. Autorización administrativa."
     ]
   ],
   "cesare": [
@@ -54687,6 +55149,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-72",
       "Artículo 72. Facultades del Pleno."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "cesaron": [
@@ -55353,6 +55821,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes remitidos a la Inspección de Trab"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-12",
+      "Artículo 12. Medidas provisionales e infracciones."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para la práctica de los asie"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-13",
+      "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-14",
+      "Artículo 14. Anotaciones provisionales."
     ]
   ],
   "censales": [
@@ -56841,6 +57339,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas por costes sal"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-15",
+      "Artículo 15. Nombramiento y cese de la Presidencia de l"
     ]
   ],
   "centraran": [
@@ -58161,6 +58665,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "cercas": [
@@ -59361,6 +59871,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-9",
+      "Artículo 9. Limitaciones en el uso de aparatos con PCB."
     ]
   ],
   "cercarlo": [
@@ -59787,6 +60309,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
     ]
   ],
   "celestes": [
@@ -61743,6 +62271,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-31",
+      "Artículo 31. Admisión de solicitudes, escritos y comuni"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros."
     ]
   ],
   "cesadas": [
@@ -62189,6 +62729,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Itinerario y paradas."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-22",
+      "Artículo 22. Indemnización por daños y perjuicios."
     ]
   ],
   "cederlas": [
@@ -62257,6 +62803,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones de las entidades o servicios de t"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title4",
+      "art-25",
+      "Artículo 25. Infracciones."
     ]
   ],
   "cederlo": [
@@ -63565,6 +64117,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia y efectos del reconocimiento."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "cerqueros": [
@@ -66491,6 +67049,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-72",
       "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-80",
+      "Artículo 80. Subvenciones a las Entidades locales por s"
     ]
   ],
   "cerradura": [
@@ -67199,6 +67763,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Base imponible."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-9",
+      "Artículo 9. Limitaciones en el uso de aparatos con PCB."
     ]
   ],
   "cetic": [
@@ -67299,6 +67869,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "cemento": [
@@ -69441,6 +70017,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-97",
       "Artículo 97. Modificación de la Ley 10/1975, de 12 de m"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cenicero": [
@@ -71697,6 +72279,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "cepillado": [
@@ -71997,6 +72585,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "cericicultura": [
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ]
+  ],
+  "cerciorandose": [
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-19",
+      "Artículo 19. Facultades del grupo nacional de acompañam"
     ]
   ]
 };

@@ -7431,6 +7431,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-22",
       "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "atribuciones": [
@@ -11017,6 +11023,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-13",
       "Artículo 13. Colaboración y coordinación entre las Admi"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-29",
+      "Artículo 29. Admisión. Normas generales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-58",
+      "Artículo 58. Recintos aduaneros fiscales y de inspecció"
     ]
   ],
   "atienden": [
@@ -13323,6 +13341,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-39-ter",
       "Artículo 39 ter. Apercibimiento."
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplicación del recurso."
     ]
   ],
   "atenuar": [
@@ -14643,6 +14667,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones a los pagos en efectivo."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas relativas al equivalente actuarial t"
     ]
   ],
   "atribuiran": [
@@ -15005,6 +15035,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación del accionariado de la Compañía "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-10",
+      "Artículo 10. Gestor del sistema."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-26",
+      "Artículo 26. Instrumentación de los compromisos por pen"
     ]
   ],
   "atribuira": [
@@ -15655,6 +15709,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "atribuyen": [
@@ -16985,6 +17045,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-6",
+      "Artículo 6. Atribución de activos y pasivos."
     ]
   ],
   "atendera": [
@@ -19379,6 +19445,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Transferencias de crédito del Instituto Na"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de seguridad ciudad"
     ]
   ],
   "atribuirle": [
@@ -24259,6 +24343,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de cálculo del recurso en los"
     ]
   ],
   "atribuyera": [
@@ -25807,6 +25903,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "athos": [
@@ -26063,6 +26165,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atomica": [
@@ -27093,6 +27201,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Principio de libre prestación de servicios."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-10",
+      "Artículo 10. Tasa por expedición de títulos, certificac"
     ]
   ],
   "atribuyese": [
@@ -31231,6 +31345,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-2",
+      "Artículo 2. Relación con la Administración."
     ]
   ],
   "atraviesen": [
@@ -31779,6 +31899,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "atipicas": [
@@ -33281,6 +33407,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-33",
+      "Artículo 33. Opiniones y sugerencias de los ciudadanos."
     ]
   ],
   "atraiga": [
@@ -34007,6 +34139,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-7",
+      "Artículo 7. Adiestramiento."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones."
     ]
   ],
   "aterrizaje": [
@@ -35285,6 +35429,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
     ]
   ],
   "atfm": [
@@ -35803,6 +35959,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atocha": [
@@ -36263,6 +36425,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "atentara": [
@@ -36521,6 +36695,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición de ingresos atípicos."
     ]
   ],
   "atentados": [
@@ -39853,6 +40033,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes en "
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas de referencia y definiciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-3",
+      "Artículo 3. Contraseñas de tipo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-7",
+      "Artículo 7. Certificado de conformidad del vehículo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
     ]
   ],
   "atenuaciones": [
@@ -39971,6 +40193,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ]
+  ],
+  "atentan": [
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-40",
+      "Artículo 40. Faltas sancionables."
     ]
   ]
 };

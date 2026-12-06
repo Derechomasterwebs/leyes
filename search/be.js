@@ -5615,6 +5615,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-31",
       "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-30",
+      "Artículo 30. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "beneficioso": [
@@ -5701,6 +5713,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
     ]
   ],
   "bellas": [
@@ -6183,6 +6201,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de funcionamiento."
     ]
   ],
   "beneficas": [
@@ -6509,6 +6539,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-98",
       "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
     ]
   ],
   "benefico": [
@@ -8231,6 +8267,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-64",
+      "Artículo 64. Medios de pago alternativos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-71",
+      "Artículo 71. Autorizaciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 25/1998, de 13 de j"
     ]
   ],
   "bebidas": [
@@ -9327,6 +9381,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-85",
       "Artículo 85. Declaración posterior de la caducidad o nu"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto de usuario de los servicios postal"
     ]
   ],
   "beneficiarse": [
@@ -14613,6 +14679,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-2-7",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "bentonita": [
@@ -16189,6 +16261,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "berbinzana": [
@@ -16365,6 +16443,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "benejama": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

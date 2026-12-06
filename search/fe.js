@@ -6469,6 +6469,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-30",
       "Artículo 30. Regulación de las asistencias de los miemb"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
     ]
   ],
   "fenomenos": [
@@ -15317,6 +15323,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-40",
       "Artículo 40. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de expedición del título."
     ]
   ],
   "federal": [
@@ -15479,6 +15491,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "fertilizantes": [
@@ -17321,6 +17339,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Información del desarrollo del proyecto."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "felicitaciones": [
@@ -18503,6 +18527,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "articulo-sexto-incentivos",
       "Artículo sexto. Incentivos."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "fehacientes": [
@@ -18939,6 +18969,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-55",
+      "Artículo 55. Garantías y plazo para el pago."
     ]
   ],
   "ferreas": [
@@ -20153,6 +20189,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "feminista": [
@@ -23993,6 +24035,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Supresión de las limitaciones en el derecho"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "fepyme": [
@@ -24687,6 +24735,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Ferrocarriles."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "ferratas": [
@@ -25389,6 +25443,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "feuc": [

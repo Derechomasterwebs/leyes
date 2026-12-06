@@ -3147,6 +3147,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
     ]
   ],
   "militar": [
@@ -15859,6 +15865,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Creación."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguimiento del proceso."
     ]
   ],
   "micromodulos": [
@@ -25153,6 +25165,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Mejora de la previsión social voluntaria d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-quinto-suspension-con-reserva-de-puesto-de-trabajo",
+      "Artículo quinto. Suspensión con reserva de puesto de tr"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title6",
+      "articulo-vigesimo-permiso-por-maternidad-y-paternidad",
+      "Artículo vigésimo. Permiso por maternidad y paternidad."
     ]
   ],
   "mineros": [
@@ -27935,6 +27989,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-82",
+      "Artículo 82. Otras subvenciones a las Entidades locales"
     ]
   ],
   "minusvalias": [
@@ -28087,6 +28153,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del tipo superreducido del Impu"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mitigacion": [
@@ -30607,6 +30679,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "minusvalia": [
@@ -31269,6 +31347,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Mejora de la previsión social voluntaria d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
     ]
   ],
   "minorias": [
@@ -31715,6 +31805,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "minoraciones": [
@@ -31939,6 +32035,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-47",
+      "Artículo 47. Valoración de la calidad del servicio post"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen presupuestario de las entidades cr"
     ]
   ],
   "milesimas": [
@@ -31977,6 +32085,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "minorado": [
@@ -32501,6 +32621,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title1",
+      "art-2",
+      "Artículo 2. Bienes, derechos y deudas afectos a las act"
     ]
   ],
   "mineralogia": [
@@ -34295,6 +34439,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-ambito-objetivo",
       "Artículo único. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-79",
+      "Artículo 79. Distribución de sellos u otros medios de f"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-56",
+      "Artículo 56. Modificación de la Ley 7/1996, de 15 de en"
     ]
   ],
   "milesima": [
@@ -35535,6 +35703,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la deducción por actividade"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "migracion": [
@@ -39973,6 +40153,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "minoritarios": [
@@ -40493,6 +40685,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Mejora de la previsión social voluntaria d"
+    ],
+    [
+      "BOE-A-2000-955",
+      "title1",
+      "art-1",
+      "Artículo 1. Revisión de los importes de las asignacione"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
+      "Artículo segundo. Reducción de la jornada por motivos f"
     ]
   ],
   "minoren": [
@@ -40667,6 +40871,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-6",
+      "Artículo 6. Valoración de las participaciones y determi"
     ]
   ],
   "microbuses": [
@@ -40845,6 +41055,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de los derechos por servicios pasa"
     ]
   ],
   "mililitros": [
@@ -43193,6 +43409,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-59",
       "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
     ]
   ],
   "miercoles": [
@@ -43943,6 +44171,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-13",
       "Artículo 13. Fecha de presentación de la solicitud."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-31",
+      "Artículo 31. Admisión de solicitudes, escritos y comuni"
     ]
   ],
   "minimicen": [
@@ -44215,6 +44449,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "miden": [
@@ -45091,6 +45331,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Patronato del Instituto Cer"
     ]
   ],
   "milimetro": [
@@ -46097,6 +46343,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la concesión de microcréditos p"
     ]
   ],
   "midan": [
@@ -49217,6 +49469,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "miera": [
@@ -49361,6 +49619,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Patronato del Instituto Cer"
     ]
   ],
   "milagros": [
@@ -49737,6 +50001,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-44",
       "Artículo 44. Publicidad del ejercicio profesional priva"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "millares": [
@@ -50969,6 +51239,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "articulo-vigesimo-transparencia-de-la-informacion-en-el-merc",
       "Artículo vigésimo. Transparencia de la información en e"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-28",
+      "Artículo 28. Transparencia de la información en el merc"
     ]
   ],
   "microentidades": [
@@ -51325,6 +51601,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "ministrode": [
+    [
+      "BOE-A-1999-21980",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen jurídico."
     ]
   ]
 };

@@ -1405,6 +1405,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-39",
       "Artículo 39. Tarifas para instalaciones de la categoría"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripciones de seguridad suplementarias"
     ]
   ],
   "oleoducto": [
@@ -2151,6 +2169,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-73",
+      "Artículo 73. Habilitación al Gobierno para la revisión "
     ]
   ],
   "ollas": [

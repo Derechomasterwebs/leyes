@@ -11081,6 +11081,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-65",
+      "Artículo 65. Personas obligadas a presentar declaración"
     ]
   ],
   "dada": [
@@ -13391,6 +13397,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento a seguir respecto de los obj"
     ]
   ],
   "dados": [
@@ -14221,6 +14233,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-42",
       "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de posesión de aparatos sometid"
     ]
   ],
   "darles": [
@@ -14385,6 +14409,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-18",
       "Artículo 18. Códigos de conducta."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-22",
+      "Artículo 22. Responsabilidad de los operadores postales"
     ]
   ],
   "dacion": [
@@ -18579,6 +18609,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ]
+  ],
+  "dandolo": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ]
 };

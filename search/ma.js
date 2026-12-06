@@ -7331,6 +7331,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "materia": [
@@ -20161,6 +20173,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title2",
+      "art-8",
+      "Artículo 8. Partes de accidentes."
     ]
   ],
   "maniobra": [
@@ -20943,6 +20961,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades reguladas."
     ]
   ],
   "maquinas": [
@@ -46849,6 +46873,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "matriz": [
@@ -49543,6 +49579,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-7",
+      "Artículo 7. Certificado de conformidad del vehículo."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
     ]
   ],
   "masteres": [
@@ -52921,6 +52969,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title2",
+      "art-3",
+      "Artículo 3. Formalización de documentos."
     ]
   ],
   "marcados": [
@@ -53523,6 +53577,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-43",
       "Artículo 43. Recepción de aparatos, elementos, material"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "mantenga": [
@@ -58505,6 +58565,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-1",
       "Artículo 1. De la naturaleza jurídica de los Colegios y"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
     ]
   ],
   "mayorias": [
@@ -63371,6 +63437,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "maximas": [
@@ -74357,6 +74429,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-45",
       "Artículo 45. Elección de cargos colegiados."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "mancomunidades": [
@@ -74845,6 +74923,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-49",
+      "Artículo 49. Compensaciones y retenciones con cargo a l"
     ]
   ],
   "marisqueo": [
@@ -75631,6 +75715,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-11",
       "Artículo 11. Composición y cuota de votos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-57",
+      "Artículo 57. Propiedad y procedimiento de reclamación."
     ]
   ],
   "mantenidos": [
@@ -77659,6 +77749,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la regulación del tratamie"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación sobre el plan de reequilibri"
     ]
   ],
   "marginal": [
@@ -78495,6 +78597,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-16",
+      "Artículo 16. Cancelación, sustitución y modificación de"
     ]
   ],
   "materialice": [
@@ -78707,6 +78815,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Incentivos a la reinversión en empresas de "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
     ]
   ],
   "materializado": [
@@ -79343,6 +79457,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la regulación del tratamie"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan de financiación de las primas de cont"
     ]
   ],
   "materializacion": [
@@ -79939,6 +80071,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-51",
       "Artículo 51. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen de adaptación."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-4",
+      "Artículo 4. Continuidad de los compromisos."
     ]
   ],
   "magnitud": [
@@ -81431,6 +81587,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-27",
+      "Artículo 27. Formalización a través de póliza o de regl"
     ]
   ],
   "materializan": [
@@ -81505,6 +81667,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-24",
+      "Artículo 24. Autonomía técnica y funcional de los inspe"
     ]
   ],
   "materializarse": [
@@ -84131,6 +84299,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-28",
       "Artículo 28. Valor de la documentación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "mandamientos": [
@@ -84487,6 +84661,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Fondos del anticipo de caja fija."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "materialmente": [
@@ -85125,6 +85311,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-86",
       "Artículo 86. Compañías aéreas titulares de licencias de"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-43-1995-de-27-de-dic",
+      "Artículo segundo. Modificación de la Ley 43/1995, de 27"
     ]
   ],
   "maremotos": [
@@ -86103,6 +86301,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
     ]
   ],
   "mantenido": [
@@ -86873,6 +87077,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-21",
       "Artículo 21. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title1",
+      "art-2",
+      "Artículo 2. Transferencias de derechos al sistema de pr"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-51",
+      "Artículo 51. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de posesión de aparatos sometid"
     ]
   ],
   "man": [
@@ -87037,6 +87271,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "matrices": [
@@ -87669,6 +87909,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "maquetas": [
@@ -89821,6 +90067,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "mantenedora": [
@@ -90815,6 +91067,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-69",
+      "Artículo 69. Modificación de la Ley Orgánica 1/1990, de"
     ]
   ],
   "marginacion": [
@@ -90953,6 +91211,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "manutencion": [
@@ -91753,6 +92017,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "manifestase": [
@@ -92245,6 +92527,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-62",
+      "Artículo 62. Facultades de los técnicos habilitados."
     ]
   ],
   "marital": [
@@ -93287,6 +93575,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "magistrado": [
@@ -95773,6 +96073,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-110",
       "Artículo 110. Suspensión condicional."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembarques."
     ]
   ],
   "mantenida": [
@@ -96051,6 +96357,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Base de datos de población protegida del Si"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-51",
+      "Artículo 51. Verificación de la variedad."
     ]
   ],
   "mancomunen": [
@@ -96623,6 +96935,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title2",
+      "art-3",
+      "Artículo 3. Formalización de documentos."
     ]
   ],
   "mallorca": [
@@ -97233,6 +97551,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado y marcado."
     ]
   ],
   "masas": [
@@ -98535,6 +98859,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-7",
+      "Artículo 7. Documentos registrales."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación por vía telemática o en sopor"
     ]
   ],
   "mareografos": [
@@ -101569,6 +101905,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "materializaciones": [
@@ -102195,6 +102537,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-22",
+      "Artículo 22. Comunicaciones sobre el desplazamiento de "
     ]
   ],
   "marquesinas": [
@@ -103129,6 +103477,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "manifestando": [
@@ -104991,6 +105345,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
     ]
   ],
   "mandara": [
@@ -106009,6 +106375,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-27",
+      "Artículo 27. Control de la energía para determinados co"
     ]
   ],
   "mallada": [
@@ -106669,6 +107041,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos de gran consumo no alimentarios."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-56",
+      "Artículo 56. Modificación de la Ley 7/1996, de 15 de en"
     ]
   ],
   "manejen": [
@@ -106863,6 +107247,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "maeztu": [
@@ -107915,6 +108305,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia docente."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-35",
+      "Artículo 35. Integración del Cuerpo de Maestros de Tall"
     ]
   ],
   "mamparas": [
@@ -108793,6 +109189,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-73",
+      "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-75",
+      "Artículo 75. Garantías de uso."
     ]
   ],
   "manipulaciones": [
@@ -109029,6 +109443,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "manipular": [
@@ -109277,6 +109697,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "marquista": [
@@ -109741,6 +110167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-73",
       "Artículo 73. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-23",
+      "Artículo 23. Órdenes de servicio."
     ]
   ],
   "marginales": [
@@ -110049,6 +110481,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Constancia registral."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-10",
+      "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-15",
+      "Artículo 15. Anotaciones marginales."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-16",
+      "Artículo 16. Cancelación, sustitución y modificación de"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-17",
+      "Artículo 17. Anotaciones relativas a la ocupación de pu"
     ]
   ],
   "manipuladora": [
@@ -110257,6 +110713,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
     ]
   ],
   "matrona": [
@@ -110481,6 +110949,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
     ]
   ],
   "mandibulas": [
@@ -110633,6 +111107,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-61",
       "Artículo 61. Información y pruebas."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-42",
+      "Artículo 42. Tramitación de la oposición."
     ]
   ],
   "mayoritarias": [
@@ -112119,6 +112599,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. Empresas conservadoras."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-38",
+      "Artículo 38. Ámbito de aplicación."
     ]
   ],
   "manuscritos": [
@@ -113263,6 +113749,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Voluntariedad de incorporación."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "matroneria": [
@@ -113879,6 +114371,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-15",
+      "Artículo 15. Aplicación del gas procedente del contrato"
     ]
   ],
   "majestad": [
@@ -114295,6 +114793,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización contable."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Patronato del Instituto Cer"
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanza militar."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-5",
+      "Artículo 5. Historial militar."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-6",
+      "Artículo 6. Empleos y condecoraciones extranjeras."
     ]
   ],
   "maximice": [
@@ -115285,6 +115813,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "macroprudenciales": [
@@ -115479,6 +116019,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-43",
+      "Artículo 43. Contratación."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title3",
+      "art-59",
+      "Artículo 59. Contratación."
     ]
   ],
   "manipulables": [
@@ -115529,6 +116081,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
       "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los contratos tipo."
     ]
   ],
   "magnetica": [
@@ -116339,6 +116897,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-10",
       "Artículo 10. Planificación de la red de transporte de e"
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "materializados": [
@@ -116659,6 +117223,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las zonas marítimas y clas"
     ]
   ],
   "malla": [
@@ -116777,6 +117347,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
     ]
   ],
   "mallas": [
@@ -117213,6 +117789,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "maternal": [
@@ -118627,6 +119209,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "marginalmente": [
@@ -118933,6 +119521,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "manos": [
@@ -119537,6 +120131,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "marcara": [
@@ -123171,6 +123771,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "malaguide": [
@@ -123595,6 +124201,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-16",
+      "Artículo 16. Enumeración."
     ]
   ],
   "matematicos": [
@@ -125049,6 +125661,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "maquillaje": [
@@ -128539,6 +129157,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "markina": [
@@ -128627,6 +129251,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "margalida": [
@@ -129045,6 +129675,56 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Tramitación y resolución de las solicitude"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-15",
+      "Artículo 15. Persistencia en la utilización de cláusula"
+    ]
+  ],
+  "macias": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "magina": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "marti": [
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-6",
+      "Artículo 6. Normativa aplicable."
+    ]
+  ],
+  "maniobrados": [
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

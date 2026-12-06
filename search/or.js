@@ -15261,6 +15261,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Cómputo de determinadas ayudas."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-11",
+      "Artículo 11. Deber de colaboración con las comisiones d"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-12",
+      "Artículo 12. Gastos de las actuaciones de las comisione"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía mínima del salario de los trabajado"
     ]
   ],
   "organizativos": [
@@ -22285,6 +22303,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-14",
       "Artículo 14. Ámbito científico y tecnológico."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-28",
+      "Artículo 28. Organización territorial."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-33",
+      "Artículo 33. Registro Oficial de Variedades Protegidas."
     ]
   ],
   "orientara": [
@@ -22751,6 +22781,156 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del Reglamento."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito funcional y material de actuación de"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-4",
+      "Artículo 4. Funcionarios que integran el sistema de Ins"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-5",
+      "Artículo 5. Personal de apoyo del sistema."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-6",
+      "Artículo 6. Locales y medios materiales."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-7",
+      "Artículo 7. Facultades de los inspectores de Trabajo y "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-10",
+      "Artículo 10. Deber de sigilo profesional."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-12",
+      "Artículo 12. Carácter y acreditación de los funcionario"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-13",
+      "Artículo 13. Colaboración y auxilio a la función inspec"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-16",
+      "Artículo 16. Número de funcionarios actuantes."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-19",
+      "Artículo 19. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de actuación de los inspectores de "
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-24",
+      "Artículo 24. Autonomía técnica y funcional de los inspe"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas derivadas de la actividad de los i"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios básicos."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas funcionales: unidad de función y es"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-35",
+      "Artículo 35. Coordinación y colaboración."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-37",
+      "Artículo 37. Servicios dispuestos por Órganos Territori"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-40",
+      "Artículo 40. Cauce orgánico."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-61",
+      "Artículo 61. Ámbito funcional de las actuaciones compro"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-64",
+      "Artículo 64. Modalidades y formas de actuación de los t"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-67",
+      "Artículo 67. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones en materia de inspección."
     ]
   ],
   "ordenadas": [
@@ -23949,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-12",
+      "Artículo 12. Autonomía de gestión."
     ]
   ],
   "organolepticas": [
@@ -24553,6 +24739,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-23",
       "Artículo 23. Naturaleza jurídica del Consejo General."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-9",
+      "Artículo 9. Libro Diario de Presentación."
     ]
   ],
   "ordenados": [
@@ -25143,6 +25335,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-46",
       "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "orientadores": [
@@ -28863,6 +29061,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-11",
       "Artículo 11. Organización y dirección del trabajo."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 2/1974, de 13 de fe"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-13",
+      "Artículo 13. Postcontrol de los materiales de reproducc"
     ]
   ],
   "organizarse": [
@@ -34719,6 +34929,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ascensos."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "organizados": [
@@ -37503,6 +37725,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen de Seguridad Social del personal d"
     ]
   ],
   "organiza": [
@@ -38111,6 +38339,48 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-27",
       "Artículo 27. Las zonas."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-21",
+      "Artículo 21. Instrumentación de nuevas formas de contra"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-23",
+      "Artículo 23. Reducción del importe a cobrar en concepto"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-25",
+      "Artículo 25. Derecho al cobro de la prima al consumo de"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-73",
+      "Artículo 73. Habilitación al Gobierno para la revisión "
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-22",
+      "Artículo 22. Direcciones generales."
     ]
   ],
   "organicas": [
@@ -40043,6 +40313,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-27",
       "Artículo 27. Actas de inspección y dictámenes técnicos."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-8",
+      "Artículo 8. Facultades de los Subinspectores Laborales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicio de giro postal."
     ]
   ],
   "organizaran": [
@@ -41757,6 +42045,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-28",
+      "Artículo 28. Bienes adscritos."
     ]
   ],
   "organizativa": [
@@ -43153,6 +43453,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios de gestión."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-24",
+      "Artículo 24. Órganos de dirección."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación en protección radiológica del pac"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-8",
+      "Artículo 8. Órganos de gobierno y dirección."
     ]
   ],
   "orientar": [
@@ -44363,6 +44687,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Animales de reproducción o producción."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
     ]
   ],
   "oro": [
@@ -44959,6 +45289,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "originen": [
@@ -49379,6 +49721,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "organizado": [
@@ -52969,6 +53317,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-3",
       "Artículo 3. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title1",
+      "art-2",
+      "Artículo 2. Transferencias de derechos al sistema de pr"
     ]
   ],
   "originariamente": [
@@ -53229,6 +53583,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-35",
       "Artículo 35. Entrada en servicio de los buques de pabel"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-19",
+      "Artículo 19. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ordenaran": [
@@ -54881,6 +55253,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-16",
       "Artículo 16. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "ortopedias": [
@@ -55091,6 +55475,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ortesis": [
@@ -58183,6 +58573,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-44",
       "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-31",
+      "Artículo 31. Criterios de programación de servicios."
     ]
   ],
   "orfebreria": [
@@ -60335,6 +60731,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-7",
       "Artículo 7. Evaluación."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-12",
+      "Artículo 12. Clubes de razas y asociaciones de criadore"
     ]
   ],
   "organizadora": [
@@ -61393,6 +61795,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "orales": [
@@ -62907,6 +63315,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "ordenen": [
@@ -63107,6 +63527,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de operadores, empresas opera"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "ordenare": [
@@ -63627,6 +64053,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-18",
+      "Artículo 18. Beneficios fiscales en el Impuesto sobre B"
     ]
   ],
   "orienten": [
@@ -63867,6 +64299,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "orquesta": [
@@ -64867,6 +65305,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-37",
       "Artículo 37. De las competencias específicas."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
     ]
   ],
   "ornamentales": [
@@ -65049,6 +65493,60 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title3",
+      "art-6",
+      "Artículo 6. Registro oficial de los proveedores."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-8",
+      "Artículo 8. Comercialización en lotes y etiquetado."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-9",
+      "Artículo 9. Comercialización con referencia a una varie"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title6",
+      "art-11",
+      "Artículo 11. Medidas de control sobre los proveedores."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title7",
+      "art-14",
+      "Artículo 14. Exención de requisitos de determinados gén"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "orientarse": [
@@ -66959,6 +67457,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2000-843",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ortofotografias": [
@@ -69873,6 +70377,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "oropesa": [

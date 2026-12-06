@@ -12119,6 +12119,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-14",
+      "Artículo 14. Estatutos."
     ]
   ],
   "vayan": [
@@ -23501,6 +23507,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
+      "Artículo segundo. Reducción de la jornada por motivos f"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-cuarto-excedencia-por-cuidado-de-familiares",
+      "Artículo cuarto. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title6",
+      "articulo-decimonoveno-excedencia-por-cuidado-de-familiares",
+      "Artículo decimonoveno. Excedencia por cuidado de famili"
     ]
   ],
   "valoraciones": [
@@ -25889,6 +25913,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "valorando": [
@@ -27327,6 +27357,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-31",
       "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas de referencia y definiciones."
     ]
   ],
   "vascuence": [
@@ -27555,6 +27591,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-27",
       "Artículo 27. Efectividad de servicios y méritos."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación de la Escala de Conductores "
     ]
   ],
   "vasco": [
@@ -30127,6 +30169,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-4",
+      "Artículo 4. Restricción de la capacidad de apertura de "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-16",
+      "Artículo 16. Nueva disposición transitoria en la Ley 54"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-41",
+      "Artículo 41. Comisiones de las Gestoras de Fondos de In"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title2",
+      "art-3",
+      "Artículo 3. Domicilio."
     ]
   ],
   "valorativas": [
@@ -33203,6 +33275,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de actuación."
     ]
   ],
   "valorados": [
@@ -33943,6 +34021,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-34",
+      "Artículo 34. Integración en el Cuerpo de Profesores de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-69",
+      "Artículo 69. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "valorizacion": [
@@ -36057,6 +36147,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-87",
+      "Artículo 87. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-94",
+      "Artículo 94. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
     ]
   ],
   "valenciana": [
@@ -36809,6 +36923,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
     ]
   ],
   "valenciano": [
@@ -41705,6 +41825,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "vallado": [
@@ -44117,6 +44249,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-4",
       "Artículo 4. Categorías de plantas de vivero."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-41",
+      "Artículo 41. Oposiciones a la concesión del título de o"
     ]
   ],
   "varietal": [
@@ -44197,6 +44335,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-70",
       "Artículo 70. Aprobación."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-9",
+      "Artículo 9. Comercialización con referencia a una varie"
     ]
   ],
   "vacacion": [
@@ -46285,6 +46435,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-37",
       "Artículo 37. Inspecciones y reconocimientos no programa"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "validen": [
@@ -46577,6 +46733,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "valoran": [
@@ -46955,6 +47117,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
     ]
   ],
   "vanguardia": [
@@ -48489,6 +48657,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-25",
+      "Artículo 25. Licencias obligatorias por dependencia."
     ]
   ],
   "varones": [
@@ -49437,6 +49611,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "vacas": [
@@ -51619,6 +51799,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Enseñanzas mínimas."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
     ]
   ],
   "valorizaran": [
@@ -51985,6 +52171,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "valorizarse": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -4987,6 +4987,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-12",
       "Artículo 12. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-34",
+      "Artículo 34. Régimen de información."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de posesión de aparatos sometid"
     ]
   ],
   "bolsa": [
@@ -5517,6 +5529,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Suspensión de la ejecución de la operación"
     ]
   ],
   "bolsas": [
@@ -8861,6 +8879,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-27",
       "Artículo 27. Documento informativo."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión de Protección de Obtenciones Vege"
     ]
   ],
   "botellas": [
@@ -11177,6 +11201,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "articulo-octavo-exclusiones",
       "Artículo octavo. Exclusiones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "bomberos": [
@@ -13057,6 +13087,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la exención en los supuestos"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "bovino": [
@@ -14109,6 +14151,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-8",
+      "Artículo 8. Comercialización en lotes y etiquetado."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de variedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-40",
+      "Artículo 40. Examen técnico."
     ]
   ],
   "botanicas": [
@@ -14449,6 +14509,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "articulo-noveno-incompatibilidades",
       "Artículo noveno. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "bonificado": [
@@ -14589,6 +14655,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
     ]
   ],
   "bochas": [
@@ -15465,6 +15537,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1999-18917",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "bordes": [
@@ -17085,6 +17163,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "bolera": [
@@ -18069,6 +18153,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ]
+  ],
+  "botanicamente": [
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-22",
+      "Artículo 22. Indemnización por daños y perjuicios."
     ]
   ]
 };

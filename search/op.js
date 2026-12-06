@@ -3085,6 +3085,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-12",
+      "Artículo 12. Certificados."
     ]
   ],
   "optimas": [
@@ -3261,6 +3267,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-69",
       "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-60",
+      "Artículo 60. Contrato de servicios de gestión de autoví"
     ]
   ],
   "optimizacion": [
@@ -4079,6 +4091,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-optimizacion-de-las-tareas-jurisdiccionales",
       "Artículo segundo. Optimización de las tareas jurisdicci"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-10",
+      "Artículo 10. Especialista en radiofísica hospitalaria."
     ]
   ],
   "operen": [
@@ -17971,6 +18007,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "optara": [
@@ -21479,6 +21521,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de recuperación de envíos y modific"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "opte": [
@@ -26693,6 +26747,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
       "Artículo primero. Unificación de las oposiciones a las "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-41",
+      "Artículo 41. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-42",
+      "Artículo 42. Tramitación de la oposición."
     ]
   ],
   "operaran": [
@@ -30589,6 +30655,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-5",
       "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitación a la participación en más de un"
     ]
   ],
   "opera": [
@@ -31327,6 +31399,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-9",
+      "Artículo 9. Prescripciones de seguridad de las naves de"
     ]
   ],
   "opcionalmente": [
@@ -32461,6 +32539,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento a seguir respecto de los obj"
+    ],
+    [
+      "BOE-A-1999-18393",
+      "title1",
+      "art-6",
+      "Artículo 6. Pago de la indemnización."
     ]
   ],
   "optase": [
@@ -33013,6 +33103,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title2",
+      "art-4",
+      "Artículo 4. Soporte informatizado al Registro Central d"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-7",
+      "Artículo 7. Documentos registrales."
     ]
   ],
   "opalo": [
@@ -33841,6 +33943,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-18",
+      "Artículo 18. Ámbito de aplicación de las normas especia"
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "oponga": [
@@ -35275,6 +35407,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-60",
       "Artículo 60. Tramitación de las oposiciones."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-42",
+      "Artículo 42. Tramitación de la oposición."
     ]
   ],
   "opusieren": [
@@ -36787,6 +36925,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Organización, Procedim"
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "optimicen": [
@@ -37653,6 +37797,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de seguridad ciudad"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-12",
+      "Artículo 12. Clubes de razas y asociaciones de criadore"
     ]
   ],
   "oponible": [
@@ -38655,6 +38811,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-17",
       "Artículo 17. Indemnización por daños en los bienes en l"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title3",
+      "art-11",
+      "Artículo 11. Firmeza de las órdenes de transferencia."
     ]
   ],
   "opusiera": [
@@ -41045,6 +41207,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-16",
+      "Artículo 16. Enumeración."
     ]
   ],
   "oporto": [
@@ -42251,6 +42419,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-73",
       "Artículo 73. Principios generales."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos para las exploraciones con r"
     ]
   ],
   "optometrista": [
@@ -42435,6 +42609,84 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-23",
       "Artículo 23. Notificación de una Inspección OPAQ."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-6",
+      "Artículo 6. Declaraciones y otras comunicaciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-7",
+      "Artículo 7. Límites y garantías."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización del Registro."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-12",
+      "Artículo 12. Clases de inspección."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-16",
+      "Artículo 16. Grupo de inspección de la OPAQ y grupo nac"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-17",
+      "Artículo 17. Acuerdos de instalación."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-19",
+      "Artículo 19. Facultades del grupo nacional de acompañam"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-20",
+      "Artículo 20. Equipo de inspección nacional."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-21",
+      "Artículo 21. Facultades del equipo de inspección nacion"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
     ]
   ],
   "operandose": [

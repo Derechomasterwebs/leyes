@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-1999-18917 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-1999-18917"] = {
+  "idBoe": "BOE-A-1999-18917",
+  "titulo": "Real Decreto 1461/1999, de 17 de septiembre, por el que se regula la carrera militar de Su Alteza Real el Príncipe de Asturias Don Felipe de Borbón y Grecia.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "19990917",
+  "fechaPublicacion": "19990918",
+  "fechaVigencia": "19990919",
+  "fechaActualizacionBoe": "20251218T180447Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/1999/09/17/1461",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ascensos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Condiciones para el ascenso.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Enseñanza militar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Historial militar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Empleos y condecoraciones extranjeras.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

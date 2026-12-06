@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-32",
+      "Artículo 32. Funciones."
     ]
   ],
   "oyente": [

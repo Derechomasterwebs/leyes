@@ -12315,6 +12315,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-92",
+      "Artículo 92. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "efectuara": [
@@ -23795,6 +23801,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
     ]
   ],
   "eficientes": [
@@ -25237,6 +25249,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-8",
       "Artículo 8. Destino ulterior de los bienes y efectos."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-51",
+      "Artículo 51. Verificación de la variedad."
     ]
   ],
   "efectuo": [
@@ -25671,6 +25689,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-78",
       "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-86",
+      "Artículo 86. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "efluente": [
@@ -26527,6 +26557,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "efp": [

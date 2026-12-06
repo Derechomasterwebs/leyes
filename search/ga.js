@@ -2141,6 +2141,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
     ]
   ],
   "ganancias": [
@@ -6333,6 +6339,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-8",
+      "Artículo 8. Hidrocarburos gaseosos. Régimen económico."
     ]
   ],
   "garantizan": [
@@ -20605,6 +20617,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-11",
+      "Artículo 11. Se modifica el artículo 14 del capítulo II"
     ]
   ],
   "ganaderia": [
@@ -25815,6 +25833,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-3",
       "Artículo 3. Fines de los Colegios y del Consejo General"
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title4",
+      "art-14",
+      "Artículo 14. Efectos sobre las garantías."
     ]
   ],
   "garantes": [
@@ -27281,6 +27305,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "galvanicos": [
@@ -28447,6 +28477,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-cuarto-tipo-del-impuesto-sobre-el-valor-anadido-apl",
       "Artículo cuarto. Tipo del Impuesto sobre el Valor Añadi"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
     ]
   ],
   "gaseosas": [
@@ -30263,6 +30299,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento en el Impuesto sobre la Renta "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-22",
+      "Artículo 22. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficientes de actualización del valor de"
     ]
   ],
   "gama": [
@@ -32861,6 +32909,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Habilitación para operar en instalaciones y"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-8",
+      "Artículo 8. Hidrocarburos gaseosos. Régimen económico."
     ]
   ],
   "gasista": [
@@ -33703,6 +33757,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-92",
       "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-8",
+      "Artículo 8. Hidrocarburos gaseosos. Régimen económico."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la disposición adicional un"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-10",
+      "Artículo 10. Gestor del sistema."
     ]
   ],
   "galvanica": [
@@ -34103,6 +34181,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-trigesimo-segundo-regulacion-de-cambio-de-suministr",
       "Artículo trigésimo segundo. Regulación de cambio de sum"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-15",
+      "Artículo 15. Aplicación del gas procedente del contrato"
     ]
   ],
   "gane": [
@@ -34879,6 +34969,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "gav": [
@@ -35923,6 +36019,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-32",
       "Art. 32. Señalización y marcas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "galenicos": [
@@ -36663,6 +36765,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "galisancho": [
@@ -36893,6 +37001,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-190",
       "Artículo 190."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Patronato del Instituto Cer"
     ]
   ],
   "ganos": [
@@ -37861,6 +37975,22 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ]
+  ],
+  "gaen": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "garantizo": [
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-35",
+      "Artículo 35. Adaptación de los compromisos por pensione"
     ]
   ]
 };

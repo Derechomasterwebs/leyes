@@ -4379,6 +4379,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-25",
       "Artículo 25. Ayudas no reintegrables."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "erasmus": [
@@ -6025,6 +6031,20 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-20-bis",
       "Artículo 20 bis. Desempeño de cargos académicos en la U"
+    ]
+  ],
+  "ergonomica": [
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-8",
+      "Artículo 8. Facultades de los Subinspectores Laborales."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-61",
+      "Artículo 61. Ámbito funcional de las actuaciones compro"
     ]
   ]
 };

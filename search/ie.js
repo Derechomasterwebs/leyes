@@ -845,6 +845,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-81",
       "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva de la participación"
     ]
   ]
 };

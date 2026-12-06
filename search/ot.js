@@ -6709,6 +6709,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-44",
       "Artículo 44. De los derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "otorgue": [
@@ -10963,6 +10969,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-6",
       "Artículo 6. Acta fundacional."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-35",
+      "Artículo 35. Aranceles notariales."
     ]
   ],
   "otorgaran": [
@@ -13097,6 +13109,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -14029,6 +14047,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
     ]
   ],
   "otorgarlas": [

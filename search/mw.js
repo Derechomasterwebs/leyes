@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title1",
       "art-2",
       "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-27",
+      "Artículo 27. Control de la energía para determinados co"
     ]
   ],
   "mw2": [

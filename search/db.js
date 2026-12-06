@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
+  ],
+  "dbc": [
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
+    ]
   ]
 };

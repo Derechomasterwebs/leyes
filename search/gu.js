@@ -1521,6 +1521,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "guias": [
@@ -5345,6 +5351,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-22",
+      "Artículo 22. Comunicaciones sobre el desplazamiento de "
     ]
   ],
   "guardar": [
@@ -7999,6 +8011,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-29",
       "Artículo 29. Deducción en el Impuesto sobre Sociedades "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicio de giro postal."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -10475,6 +10499,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
     ]
   ],
   "guarderia": [
@@ -11251,6 +11281,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimientos y pruebas no periódicas."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "gubernativos": [
@@ -14389,6 +14425,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-124",
       "Artículo 124. Régimen transitorio de la transferencia d"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-36",
+      "Artículo 36. Nueva denominación de la Escala de Delinea"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "guardan": [
@@ -14495,6 +14543,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios de organización del servicio de "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "guepardo": [
@@ -16635,6 +16689,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "guadalmena": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "guadalcacin": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title1",
       "art-6",
       "Artículo 6. Supresión de las limitaciones en el derecho"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "ifva": [

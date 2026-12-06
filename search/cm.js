@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones documentales de la empresa tr"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-24",
+      "Artículo 24. Control de las exclusiones de los artículo"
     ]
   ],
   "cmh": [
@@ -102,6 +114,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "

@@ -10393,6 +10393,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-17",
       "Artículo 17. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "urbana": [
@@ -11495,6 +11501,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-9",
       "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "url": [
@@ -13173,6 +13185,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
     ]
   ],
   "urbanizado": [
@@ -13505,6 +13529,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title3",
+      "art-36",
+      "Artículo 36. Aranceles registrales."
     ]
   ],
   "urbanizables": [
@@ -14003,6 +14033,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-10",
       "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes de los técnicos habilitados."
     ]
   ],
   "urda": [
@@ -14387,6 +14423,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-9",
       "Artículo 9. Lugares adicionales a los que se debe facil"
+    ],
+    [
+      "BOE-A-1999-19810",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-19810",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía del suministro."
     ]
   ],
   "urola": [

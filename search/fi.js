@@ -36149,6 +36149,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fileteados": [
@@ -36837,6 +36843,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración de los derechos por servicios p"
     ]
   ],
   "fijan": [
@@ -48951,6 +48963,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-20",
       "Artículo 20. Firma y visado de documentos."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-7",
+      "Artículo 7. Documentos registrales."
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de expedición del título."
     ]
   ],
   "firmado": [
@@ -52163,6 +52187,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de las actividades de las comision"
     ]
   ],
   "fijo": [
@@ -58783,6 +58813,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-25",
+      "Artículo 25. Cómputo del periodo de desplazamiento."
     ]
   ],
   "fijando": [
@@ -59966,6 +60002,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -62207,6 +62255,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-6",
+      "Artículo 6. Valoración de las participaciones y determi"
     ]
   ],
   "financieramente": [
@@ -62473,6 +62527,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan de financiación de las primas de cont"
     ]
   ],
   "firmante": [
@@ -63081,6 +63141,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-6",
+      "Artículo 6. Visado."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-7",
+      "Artículo 7. Certificado de conformidad del vehículo."
     ]
   ],
   "fiscalizacion": [
@@ -65395,6 +65467,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-9",
+      "Artículo 9. Emisión de los certificados de conformidad."
     ]
   ],
   "fiscalizador": [
@@ -70303,6 +70381,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-31",
       "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones documentales de la empresa tr"
     ]
   ],
   "finalizados": [
@@ -70725,6 +70809,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-109",
       "Artículo 109. Requisitos y efectos de la reducción de l"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "fiabilidad": [
@@ -73209,6 +73299,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-10",
+      "Artículo 10. Sometimiento de las controversias a las co"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "financiado": [
@@ -74039,6 +74141,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-51",
       "Artículo 51. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan de financiación de las primas de cont"
     ]
   ],
   "figurando": [
@@ -74323,6 +74437,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrucción y resolución del procedimiento "
     ]
   ],
   "fidelizacion": [
@@ -74411,6 +74531,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-6",
+      "Artículo 6. Placa de identificación y ficha de caracter"
     ]
   ],
   "filpe": [
@@ -76113,6 +76239,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligación de supervisar el cumplimiento de"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
     ]
   ],
   "financien": [
@@ -80057,6 +80189,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-6",
       "Artículo 6. Deducción por inversiones en el Impuesto so"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-77",
+      "Artículo 77. Modificación de la Ley 25/1990, de 20 de d"
     ]
   ],
   "finca": [
@@ -82043,6 +82181,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title4",
+      "art-8",
+      "Artículo 8. Comercialización en lotes y etiquetado."
     ]
   ],
   "fiscalmente": [
@@ -82711,6 +82855,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho de rescate."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-31",
+      "Artículo 31. Participación en beneficios."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos económicos en caso de cese o exti"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-35",
+      "Artículo 35. Adaptación de los compromisos por pensione"
     ]
   ],
   "firmadas": [
@@ -83553,6 +83721,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas derivadas de la actividad de los S"
     ]
   ],
   "filatelico": [
@@ -83617,6 +83791,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Cumplimiento de las condiciones de etiquet"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-9",
+      "Artículo 9. Artes y aparejos."
     ]
   ],
   "filosofia": [
@@ -86457,6 +86637,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-septimo-funciones-de-los-secretarios-en-las-seccion",
       "Artículo séptimo. Funciones de los Secretarios en las S"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones de los miembros de las Carre"
     ]
   ],
   "finalizare": [
@@ -87209,6 +87395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-82",
       "Artículo 82. Gastos de Asambleas y Reuniones nacionales"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-36",
+      "Artículo 36. Funcionamiento."
     ]
   ],
   "fiador": [
@@ -87833,6 +88025,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "fijase": [
@@ -90205,6 +90403,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "fiscalizando": [
@@ -91339,6 +91543,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-4",
+      "Artículo 4. Aparatos sometidos a inventario."
     ]
   ],
   "fisiologicas": [
@@ -91509,6 +91725,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de seguridad ciudad"
     ]
   ],
   "fitogeneticos": [
@@ -92226,6 +92448,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
@@ -92985,6 +93213,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-9",
+      "Artículo 9. Cooperación con las Administraciones públic"
     ]
   ],
   "fitosanidad": [
@@ -93011,6 +93245,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-13",
       "Artículo 13. Comisión Nacional de Producción Integrada."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title5",
+      "art-10",
+      "Artículo 10. Importación de los materiales de reproducc"
     ]
   ],
   "financiaria": [
@@ -95141,6 +95381,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "ficticia": [
@@ -96299,6 +96545,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "ficticiamente": [
@@ -96407,6 +96659,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "fidedignamente": [
@@ -97135,6 +97393,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Corte de hojas y numeración de cartografía "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
     ]
   ],
   "fiiapp": [
@@ -98207,6 +98471,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-34",
       "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-28",
+      "Artículo 28. Junta Asistencial."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
     ]
   ],
   "filantropicas": [
@@ -98589,6 +98865,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Práctica de la inscripción."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-14",
+      "Artículo 14. Tasa por derechos de examen."
     ]
   ],
   "fipros": [

@@ -5605,6 +5605,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro de la denominación."
     ]
   ],
   "utiles": [
@@ -8541,6 +8547,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Indicación de los precios y excepciones."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "utilizan": [
@@ -17877,6 +17889,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-9",
       "Artículo 9. Premoriencia del marido."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-7",
+      "Artículo 7. Dosis impartidas y niveles de radiación."
     ]
   ],
   "utm": [
@@ -18609,6 +18627,14 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayudas a la primera instalación."
+    ]
+  ],
+  "uts": [
+    [
+      "BOE-A-1999-19810",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía del suministro."
     ]
   ]
 };

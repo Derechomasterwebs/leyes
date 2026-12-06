@@ -1497,6 +1497,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación del accionariado de la Compañía "
     ]
   ],
   "lograr": [
@@ -2725,6 +2731,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-18",
+      "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
     ]
   ],
   "localizada": [
@@ -5003,6 +5027,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "lote": [
@@ -6003,6 +6033,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1999-24005",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "loncheados": [
@@ -7891,6 +7927,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-28",
       "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-6",
+      "Artículo 6. Locales y medios materiales."
     ]
   ],
   "logico": [
@@ -10445,6 +10487,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Vocales."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-21",
+      "Artículo 21. Facultades del equipo de inspección nacion"
     ]
   ],
   "localizarse": [
@@ -11269,6 +11317,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "logra": [
@@ -12221,6 +12275,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-49",
       "Artículo 49. Conservación de documentos y justificantes"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de empleo público."
     ]
   ],
   "logopedas": [
@@ -13579,6 +13639,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-14",
       "Artículo 14. Efectos del cumplimiento de los planes de "
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-10",
+      "Artículo 10. Controversias."
     ]
   ],
   "longitudinal": [
@@ -17909,6 +17975,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "loteria": [
@@ -18339,6 +18411,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-8",
+      "Artículo 8. Propiedad de los envíos postales."
     ]
   ],
   "logrando": [
@@ -19199,6 +19277,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-51",
       "Artículo 51. Dictamen de la comisión."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-15",
+      "Artículo 15. Arbitraje."
     ]
   ],
   "loe": [
@@ -19320,6 +19404,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-42",
+      "Artículo 42. Aplicación al personal docente laboral fij"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"

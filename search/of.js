@@ -10473,6 +10473,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos del usuario."
     ]
   ],
   "oficina": [
@@ -12593,6 +12599,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-11",
       "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-1999-18393",
+      "title1",
+      "art-4",
+      "Artículo 4. Cobertura de operaciones en divisas."
     ]
   ],
   "ofertadas": [
@@ -13207,6 +13219,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso a la formación en especialidades de "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-21",
+      "Artículo 21. Responsabilidad de los operadores postales"
     ]
   ],
   "ofertada": [
@@ -14563,6 +14581,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "ofensas": [
@@ -14679,6 +14703,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos laborales."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title2",
+      "art-3",
+      "Artículo 3. Condiciones de trabajo de los trabajadores "
     ]
   ],
   "ofrezca": [
@@ -17085,6 +17115,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title5",
+      "art-10",
+      "Artículo 10. Importación de los materiales de reproducc"
     ]
   ],
   "oferentes": [
@@ -19451,6 +19487,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
     ]
   ],
   "oficinales": [
@@ -20991,6 +21033,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-28",
       "Artículo 28. Del Secretario."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-7",
+      "Artículo 7. Categorías de material impreso."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofimaticos": [
@@ -23719,6 +23773,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-40",
+      "Artículo 40. Faltas sancionables."
     ]
   ],
   "oficioal": [

@@ -3007,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
       "Artículo primero. Unificación de las oposiciones a las "
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "agrupar": [
@@ -10857,6 +10863,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Los agregados."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-20",
+      "Artículo 20. Reducción de requisitos para ejercer la co"
     ]
   ],
   "agroalimentario": [
@@ -11321,6 +11333,84 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de homologación."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title1",
+      "art-4",
+      "Artículo 4. Plazo de presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de la prórroga de la homologación"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrucción y resolución del procedimiento "
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title3",
+      "art-10",
+      "Artículo 10. Sometimiento de las controversias a las co"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-18",
+      "Artículo 18. Constitución."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de las actividades de las comision"
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-20",
+      "Artículo 20. Subcomisiones."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-2",
+      "Artículo 2. El contrato-tipo agroalimentario."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones de seguimiento."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de homologación."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-9",
+      "Artículo 9. Prórroga de la homologación."
     ]
   ],
   "agrario": [
@@ -14937,6 +15027,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-38",
       "Artículo 38. De la obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-3",
+      "Artículo 3. Alcance."
     ]
   ],
   "agilidad": [
@@ -19145,6 +19241,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "agota": [
@@ -20151,6 +20253,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-29",
+      "Artículo 29. Programas generales de objetivos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "agregada": [
@@ -22537,6 +22651,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones de suministro al por menor de"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-37",
+      "Artículo 37. Entrega de envíos postales en entornos esp"
     ]
   ],
   "agiles": [
@@ -26327,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-1",
       "Artículo 1. De la naturaleza jurídica de los Colegios y"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-45",
+      "Artículo 45. Consejos Autonómicos."
     ]
   ],
   "agricultores": [
@@ -27943,6 +28075,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-57",
       "Artículo 57. Principios generales."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title5",
+      "articulo-decimoctavo-modificaciones-que-se-introducen-al-rea",
+      "Artículo decimoctavo. Modificaciones que se introducen "
     ]
   ],
   "agresion": [
@@ -28531,6 +28669,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-65",
       "Artículo 65. Recursos."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-30",
+      "Artículo 30. Impugnación de los acuerdos."
     ]
   ],
   "agregarla": [
@@ -32855,6 +32999,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-15",
       "Artículo 15. Rehabilitación."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-33",
+      "Artículo 33. Composición."
     ]
   ],
   "agricultora": [
@@ -35509,6 +35659,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Contratos."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title1",
+      "art-6",
+      "Artículo 6. Resolución."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrucción y resolución del procedimiento "
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title4",
+      "art-16",
+      "Artículo 16. Concepto."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los contratos tipo."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2000-413",
+      "title1",
+      "art-10",
+      "Artículo 10. Controversias."
     ]
   ],
   "agrifish": [
@@ -35771,6 +35969,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-44",
+      "Artículo 44. Recursos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimientos de resolución de conflictos"
     ]
   ],
   "agotasen": [
@@ -36791,6 +37001,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-55",
       "Artículo 55. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "agotase": [
@@ -37671,6 +37887,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-87",
       "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-95",
+      "Artículo 95. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "aglutina": [
@@ -37775,6 +37997,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de las sanciones"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-7",
+      "Artículo 7. Adiestramiento."
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-12",
+      "Artículo 12. Clubes de razas y asociaciones de criadore"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "agredirlos": [
@@ -38375,6 +38621,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el reconocimiento oficial d"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title2",
+      "art-12",
+      "Artículo 12. Clubes de razas y asociaciones de criadore"
     ]
   ],
   "aglutine": [
@@ -39709,6 +39961,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Animales de la especie canina potencialment"
+    ],
+    [
+      "BOE-A-1999-24419",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "agency": [

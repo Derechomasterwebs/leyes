@@ -557,6 +557,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-1999-19810",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía del suministro."
     ]
   ],
   "oxigeno": [
@@ -947,6 +953,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "oxigenoterapia": [

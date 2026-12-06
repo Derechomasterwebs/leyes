@@ -457,6 +457,36 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "art-6",
       "Artículo 6. Precio medio previsto del mercado de produc"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligación de determinadas instalaciones d"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-18",
+      "Artículo 18. Cesión a las empresas distribuidoras de lo"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-23",
+      "Artículo 23. Reducción del importe a cobrar en concepto"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-25",
+      "Artículo 25. Derecho al cobro de la prima al consumo de"
     ]
   ],
   "kwe": [

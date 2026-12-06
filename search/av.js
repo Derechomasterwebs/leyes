@@ -255,6 +255,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
+    ],
+    [
+      "BOE-A-2000-11834",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
     ]
   ],
   "avales": [
@@ -4101,6 +4107,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-63",
       "Artículo 63. Competencias."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-17",
+      "Artículo 17. Delegación, avocación y encomienda de gest"
     ]
   ],
   "avocado": [
@@ -4225,6 +4237,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-25",
       "Artículo 25. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-20193",
+      "title2",
+      "art-17",
+      "Artículo 17. Delegación, avocación y encomienda de gest"
     ]
   ],
   "avalada": [
@@ -5569,6 +5593,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-15",
       "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "avalista": [
@@ -7447,6 +7477,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-11",
+      "Artículo 11. Reconocimientos."
     ]
   ],
   "aviones": [
@@ -9297,6 +9333,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "avanzar": [
@@ -11345,6 +11387,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-11534",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-25",
+      "Artículo 25. Licencias obligatorias por dependencia."
     ]
   ],
   "avanzados": [
@@ -12271,6 +12325,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-12",
       "Artículo 12. Información contenida en las inscripciones"
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
     ]
   ],
   "averiguar": [
@@ -12507,6 +12567,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-49",
       "Artículo 49. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-14",
+      "Artículo 14. Programa de control de calidad del equipam"
     ]
   ],
   "avalistas": [
@@ -14357,6 +14423,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-39",
       "Artículo 39. Inspección y reconocimiento en puertos ext"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-15",
+      "Artículo 15. Intervención y reparación de los equipos."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avanzaran": [
@@ -14477,6 +14555,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "averien": [
@@ -15713,6 +15797,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-51",
       "Artículo 51. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "avise": [
@@ -16003,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "averiguando": [
@@ -16215,6 +16311,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-36",
       "Artículo 36. Programación de inversiones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-32",
+      "Artículo 32. Entrega de los envíos postales. Normas gen"
     ]
   ],
   "averiados": [
@@ -16851,6 +16953,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de distribución."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "avd": [

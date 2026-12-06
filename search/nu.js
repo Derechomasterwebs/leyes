@@ -7971,6 +7971,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-septimo-extincion-del-contrato-de-trabajo",
+      "Artículo séptimo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-octavo-extincion-del-contrato-de-trabajo",
+      "Artículo octavo. Extinción del contrato de trabajo."
     ]
   ],
   "nula": [
@@ -8705,6 +8717,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-53",
       "Artículo 53. Ausencia de carácter distintivo o de renom"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-27",
+      "Artículo 27. Nulidad del derecho."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-septimo-extincion-del-contrato-de-trabajo",
+      "Artículo séptimo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-octavo-extincion-del-contrato-de-trabajo",
+      "Artículo octavo. Extinción del contrato de trabajo."
     ]
   ],
   "nulas": [
@@ -9307,6 +9337,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-15",
+      "Artículo 15. Persistencia en la utilización de cláusula"
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-17",
+      "Artículo 17. Efectos de la inscripción."
     ]
   ],
   "nulos": [
@@ -14577,6 +14625,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de envíos postales mediante depósi"
     ]
   ],
   "numismatico": [
@@ -14633,6 +14693,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-59",
       "Artículo 59. Exención en operaciones interiores."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "nueces": [
@@ -15725,6 +15797,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
     ]
   ],
   "numeradas": [
@@ -18403,6 +18487,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-40",
+      "Artículo 40. Admisión de notificaciones de órganos admi"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nutren": [
@@ -18949,6 +19051,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 19/1991, de 6 de jun"
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-4",
+      "Artículo 4. Participaciones en entidades."
     ]
   ],
   "nudo": [
@@ -19287,6 +19395,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-21571",
+      "title2",
+      "art-4",
+      "Artículo 4. Participaciones en entidades."
     ]
   ],
   "numeral": [
@@ -19917,6 +20031,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "numericamente": [
@@ -20143,6 +20263,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "nube": [
@@ -20611,6 +20737,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
     ]
   ],
   "numera": [
@@ -21085,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title4",
+      "articulo-decimoquinto-adaptaciones-en-la-ley-general-de-la-s",
+      "Artículo decimoquinto. Adaptaciones en la Ley General d"
     ]
   ],
   "numerarios": [
@@ -21635,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-18",
       "Artículo 18. Albarán."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title4",
+      "articulo-decimoquinto-adaptaciones-en-la-ley-general-de-la-s",
+      "Artículo decimoquinto. Adaptaciones en la Ley General d"
     ]
   ],
   "numeraran": [
@@ -22107,6 +22257,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración y composición."
     ]
   ],
   "nutritivas": [

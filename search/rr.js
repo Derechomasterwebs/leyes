@@ -154,5 +154,13 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "art-54-ter",
       "Artículo 54 ter. Ajuste a consumo por el Impuesto sobre"
     ]
+  ],
+  "rrc": [
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ]
   ]
 };

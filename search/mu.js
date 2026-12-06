@@ -9081,6 +9081,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "muladares": [
@@ -21247,6 +21253,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-58",
+      "Artículo 58. Recintos aduaneros fiscales y de inspecció"
     ]
   ],
   "museos": [
@@ -28013,6 +28025,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota tributaria."
     ]
   ],
   "mutual": [
@@ -31023,6 +31047,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-23",
       "Artículo 23. Modificación de la Ley 53/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-80",
+      "Artículo 80. Subvenciones a las Entidades locales por s"
     ]
   ],
   "mutilacion": [
@@ -31601,6 +31643,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
     ]
   ],
   "mutualismo": [
@@ -32191,6 +32245,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title7",
+      "articulo-vigesimo-primero-licencia-por-riesgo-durante-el-emb",
+      "Artículo vigésimo primero. Licencia por riesgo durante "
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title8",
+      "articulo-vigesimo-segundo-situacion-de-riesgo-durante-el-emb",
+      "Artículo vigésimo segundo. Situación de riesgo durante "
     ]
   ],
   "multisectoriales": [
@@ -34917,6 +34983,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Ley aplicable. Reglas especiales."
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de enajenación."
     ]
   ],
   "mutualista": [
@@ -35911,6 +35983,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-88",
       "Artículo 88. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-96",
+      "Artículo 96. Cotización a las Mutualidades Generales de"
     ]
   ],
   "mutilaciones": [
@@ -36557,6 +36635,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-88",
       "Artículo 88. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title8",
+      "art-96",
+      "Artículo 96. Cotización a las Mutualidades Generales de"
     ]
   ],
   "multiplicara": [
@@ -37039,6 +37123,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-85",
       "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-93",
+      "Artículo 93. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "mueran": [
@@ -37651,6 +37747,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-29",
+      "Artículo 29. Creación de Escalas en el Instituto de Tox"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "multigrupo": [
@@ -39481,6 +39595,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-27",
       "Artículo 27. Documento informativo."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-8",
+      "Artículo 8. Homogeneidad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance del derecho de obtentor."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-16",
+      "Artículo 16. Material de una variedad."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones de las licencias obligatorias."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
     ]
   ],
   "multiplicados": [
@@ -41025,6 +41181,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Área de Bienes Culturales."
+    ],
+    [
+      "BOE-A-1999-23523",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de la Comisión Permanente."
     ]
   ],
   "muchos": [
@@ -41379,6 +41541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-40-1998-de-9-de-dici",
+      "Artículo tercero. Modificación de la Ley 40/1998, de 9 "
     ]
   ],
   "mutilados": [
@@ -41741,6 +41909,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-47",
       "Artículo 47. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones no concurrentes del extinguido S"
     ]
   ],
   "mutatis": [
@@ -42761,6 +42941,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-13",
       "Artículo 13. Académicos Correspondientes."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multidonantes": [
@@ -43861,6 +44047,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "muestrarios": [
@@ -46261,6 +46453,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "mutxamel": [
@@ -46723,6 +46921,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-9",
+      "Artículo 9. Estabilidad."
     ]
   ],
   "munich": [
@@ -47791,6 +47995,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-22",
+      "Artículo 22. Comunicaciones sobre el desplazamiento de "
     ]
   ],
   "multicasco": [

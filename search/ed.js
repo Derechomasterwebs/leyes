@@ -13667,6 +13667,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "editoriales": [
@@ -15119,6 +15125,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-26",
       "Artículo 26. Normas de referencia."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title5",
+      "art-10",
+      "Artículo 10. Publicaciones y publicidad institucional."
     ]
   ],
   "editarse": [
@@ -16491,6 +16503,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-13",
+      "Artículo 13. Envíos postales."
     ]
   ],
   "edafica": [

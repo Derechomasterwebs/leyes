@@ -15379,6 +15379,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "tipicidad": [
@@ -16167,6 +16173,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-51",
+      "Artículo 51. Modificación del artículo 81 de la Ley 66/"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "tiendas": [
@@ -16735,6 +16753,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-32",
       "Artículo 32. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ticu": [
@@ -22449,6 +22473,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title14",
       "art-75",
       "Artículo 75. Posesión y duración de los cargos."
+    ],
+    [
+      "BOE-A-2000-5012",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "tie": [
@@ -25405,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-11",
+      "Artículo 11. Se modifica el artículo 14 del capítulo II"
     ]
   ],
   "titeres": [
@@ -26815,6 +26851,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tintos": [

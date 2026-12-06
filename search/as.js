@@ -6837,6 +6837,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones generales para la financiación"
     ]
   ],
   "asistencia": [
@@ -14023,6 +14035,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-30",
+      "Artículo 30. Derecho de reducción."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan de financiación de las primas de cont"
+    ],
+    [
+      "BOE-A-1999-18393",
+      "title1",
+      "art-2",
+      "Artículo 2. Porcentaje de cobertura."
     ]
   ],
   "aseguradas": [
@@ -14367,6 +14403,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto social."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-27",
+      "Artículo 27. Formalización a través de póliza o de regl"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-31",
+      "Artículo 31. Participación en beneficios."
     ]
   ],
   "asimilables": [
@@ -14783,6 +14831,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-30",
       "Artículo 30. Regulación de las asistencias de los miemb"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "asegurar": [
@@ -40009,6 +40063,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title2",
+      "art-28",
+      "Artículo 28. Programa de fomento del empleo para el año"
     ]
   ],
   "asumiendo": [
@@ -49825,6 +49885,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de los inspectores y subinspe"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-24",
+      "Artículo 24. Decano."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "asunto": [
@@ -54029,6 +54101,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "articulo-septimo-funciones-de-los-secretarios-en-las-seccion",
       "Artículo séptimo. Funciones de los Secretarios en las S"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de la acción civil al Estado."
     ]
   ],
   "asistentes": [
@@ -61189,6 +61267,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-69",
       "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-1006",
+      "title1",
+      "art-2",
+      "Artículo 2. Transferencias de derechos al sistema de pr"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-77",
+      "Artículo 77. Participación de las provincias, Comunidad"
     ]
   ],
   "ascensores": [
@@ -61895,6 +61997,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
     ]
   ],
   "asesoria": [
@@ -62701,6 +62809,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Programación Económica"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-5",
+      "Artículo 5. Junta de Enajenación de Bienes Muebles y Pr"
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-1999-21405",
+      "title1",
+      "art-7",
+      "Artículo 7. Valoración."
     ]
   ],
   "aspira": [
@@ -65391,6 +65523,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title4",
+      "art-40",
+      "Artículo 40. Información previa a la formalización de p"
     ]
   ],
   "asociativas": [
@@ -66239,6 +66377,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-49",
+      "Artículo 49. Compensaciones y retenciones con cargo a l"
     ]
   ],
   "asociativa": [
@@ -74933,6 +75077,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema de folio personal."
     ]
   ],
   "aseguradores": [
@@ -76309,6 +76459,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-68",
       "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-76",
+      "Artículo 76. Participación de los municipios en los tri"
     ]
   ],
   "asignarsele": [
@@ -77779,6 +77935,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-51",
       "Artículo 51. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "asimilaran": [
@@ -78821,6 +78983,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Destino ulterior de los bienes y efectos."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-11",
+      "Artículo 11. Se modifica el artículo 14 del capítulo II"
     ]
   ],
   "asilados": [
@@ -79655,6 +79823,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la concesión de microcréditos p"
     ]
   ],
   "astillado": [
@@ -80319,6 +80493,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-42",
       "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-13",
+      "Artículo 13. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen de compensaciones por asistencia a"
     ]
   ],
   "asentadas": [
@@ -81331,6 +81523,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-3372",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación de las solicitudes."
     ]
   ],
   "ascendiente": [
@@ -81693,6 +81897,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-66",
+      "Artículo 66. Base liquidable."
     ]
   ],
   "asegurarles": [
@@ -83335,6 +83545,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-1999-24183",
+      "title3",
+      "art-23",
+      "Artículo 23. Cooperación y asistencia."
     ]
   ],
   "asistieren": [
@@ -85363,6 +85579,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Elecciones de los miembros."
+    ],
+    [
+      "BOE-A-1999-19275",
+      "title1",
+      "art-1",
+      "Artículo 1. Requisitos de acceso al título de Médico Es"
     ]
   ],
   "aspiren": [
@@ -85883,6 +86105,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
     ]
   ],
   "asumiendolas": [
@@ -86663,6 +86891,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-27",
+      "Artículo 27. Servicio postal universal."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-22",
+      "Artículo 22. Direcciones generales."
     ]
   ],
   "astronomia": [
@@ -88157,6 +88397,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title3",
+      "art-4",
+      "Artículo 4. Objeto."
     ]
   ],
   "asalariado": [
@@ -89655,6 +89901,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-17",
       "Artículo 17. Creación de unidades o centros mixtos y as"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
     ]
   ],
   "asociase": [
@@ -89663,6 +89915,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-57",
       "Artículo 57. Utilización de la denominación."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title5",
+      "art-49",
+      "Artículo 49. Utilización de la denominación."
     ]
   ],
   "asumibles": [
@@ -90379,6 +90637,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Programas nacional y regionales"
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "asemejarse": [
@@ -90511,6 +90775,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title14",
       "art-79",
       "Artículo 79. Del Decano-Presidente del Consejo General."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-35",
+      "Artículo 35. El Presidente."
     ]
   ],
   "asequibles": [
@@ -90681,6 +90951,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-34",
       "Artículo 34. Precios."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-22",
+      "Artículo 22. Direcciones generales."
     ]
   ],
   "asesoren": [
@@ -91905,6 +92181,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción de rendimientos netos en el régim"
     ]
   ],
   "ascienden": [
@@ -92084,6 +92366,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
@@ -93345,6 +93633,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-55",
       "Artículo 55. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "asimilar": [
@@ -93694,6 +93988,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-24785",
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
@@ -94345,6 +94645,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "asimilen": [
@@ -95727,6 +96033,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Nombramiento de los aspirantes seleccionad"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación."
     ]
   ],
   "asociando": [
@@ -96067,6 +96379,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción de rendimientos netos en el régim"
     ]
   ],
   "asiente": [

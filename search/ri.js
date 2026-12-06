@@ -3079,6 +3079,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-38",
       "Artículo 38. Modificación de la Ley 12/1995, de 11 de m"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito funcional y material de actuación de"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-69",
+      "Artículo 69. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "rinones": [
@@ -4357,6 +4375,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-12",
       "Artículo 12. Seguimiento de las cartas de servicios."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-24",
+      "Artículo 24. Autonomía técnica y funcional de los inspe"
     ]
   ],
   "ritmo": [
@@ -4677,6 +4701,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "rigen": [
@@ -7149,6 +7179,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-21",
       "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de información."
     ]
   ],
   "riego": [
@@ -8077,6 +8119,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-25",
       "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-1999-20063",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rija": [
@@ -8547,6 +8595,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-3",
+      "Artículo 3. Instalaciones de suministro al por menor de"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-5",
+      "Artículo 5. Ámbito registral."
     ]
   ],
   "rite": [
@@ -9163,6 +9223,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-8",
+      "Artículo 8. Facultades de los Subinspectores Laborales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "rigiendo": [
@@ -11039,6 +11111,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "riberenos": [
@@ -11247,6 +11325,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen de adaptación."
+    ],
+    [
+      "BOE-A-1999-20936",
+      "title2",
+      "art-39",
+      "Artículo 39. Condiciones para acogerse a este régimen e"
     ]
   ],
   "rieles": [
@@ -13551,6 +13641,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-34",
+      "Artículo 34. Integración en el Cuerpo de Profesores de "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title7",
+      "art-87",
+      "Artículo 87. Porcentajes de participación de las Comuni"
     ]
   ],
   "rico": [
@@ -14113,6 +14221,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-32",
       "Artículo 32. Otras infracciones."
+    ],
+    [
+      "BOE-A-1999-20640",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rivera": [

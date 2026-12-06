@@ -6577,6 +6577,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-7",
       "Artículo 7. Fines de los Colegios Oficiales."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-9",
+      "Artículo 9. Información al paciente."
     ]
   ],
   "etiquetas": [
@@ -7467,6 +7473,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la especialidad farmacéutica "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
     ]
   ],
   "etico": [
@@ -8159,6 +8171,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-3",
       "Artículo 3. Fines de los Colegios y del Consejo General"
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-8",
+      "Artículo 8. Investigación clínica."
     ]
   ],
   "etnicas": [
@@ -9635,6 +9653,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-16",
       "Artículo 16. Exportación."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "etnica": [

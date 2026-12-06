@@ -1,0 +1,624 @@
+<!-- ART:art-1 -->
+# Artículo 1. Objeto.
+
+Este Real Decreto tiene por objeto establecer medidas para la eliminación o descontaminación de los PCB y aparatos que los contengan, con el fin de prevenir y evitar riesgos al medio ambiente y a la salud humana.
+
+<!-- ART:art-2 -->
+# Artículo 2. Definiciones.
+
+A los efectos de este Real Decreto se entenderá por:
+
+a) PCB:
+
+1.º Los policlorobifenilos.
+
+2.º Los policloroterfenilos.
+
+3.º El monometiltetraclorodifenilmetano.
+
+4.º El monometildiclorodifenilmetano.
+
+5.º El monometildibromodifenilmetano.
+
+6.º Cualquier mezcla cuyo contenido total de las sustancias anteriormente mencionadas sea superior a 0,005 por 100 en peso (50 ppm).
+
+b) «Aparatos que contienen PCB»: aquellos que contengan o hayan contenido PCB, tales como los transformadores eléctricos, resistencias, inductores, condensadores eléctricos, arrancadores, equipos con fluidos termoconductores, equipos subterráneos de minas con fluidos hidráulicos y recipientes que contengan cantidades residuales, siempre que no hayan sido descontaminados por debajo de 0,005 por 100 en peso de PCB (50 ppm).
+
+Se considera que un aparato contiene PCB si por razones de fabricación, utilización o mantenimiento puede derivarse tal circunstancia, salvo que por su historial se deduzca lo contrario o se acredite que su concentración es inferior a 0,005 por 100 en peso de PCB.
+
+c) «PCB usado»: cualquier PCB considerado como residuo peligroso con arreglo a la legislación vigente.
+
+d) «Poseedor»: la persona física o jurídica que esté en posesión de PCB, PCB usados o aparatos que contengan PCB.
+
+Cuando la propiedad de los aparatos con PCB corresponda a persona física o jurídica distinta de su poseedor, responderá también aquélla del cumplimiento de las obligaciones derivadas de este Real Decreto, en la medida en que la gestión de dichos aparatos no corresponda con carácter exclusivo a su poseedor en los términos en que se haya transferido la posesión.
+
+e) «Descontaminación»: el conjunto de operaciones que permiten que los aparatos, objetos, materiales o fluidos que contengan PCB puedan reutilizarse, reciclarse, valorizarse o eliminarse en condiciones seguras para la salud humana y el medio ambiente. La descontaminación podrá incluir la sustitución de los PCB por fluidos adecuados que no contengan PCB.
+
+f) "Eliminación": exclusivamente las operaciones D9, D10, D12 (solo de acuerdo con lo establecido en el artículo 7, apartado 4, letra b) del Reglamento (UE) 2019/1021 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, sobre contaminantes orgánicos persistentes), D14 y D15, que figuran en el anexo III de la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados. Las operaciones D14 y D15 sólo serán admisibles cuando se garantice que el residuo se elimina posteriormente mediante una operación D9, D10 o D12.
+
+g) Aparatos fabricados con fluidos de PCB: aquellos aparatos que contienen PCB debido a que han sido fabricados equipándolos desde su origen con dieléctricos o fluidos constituidos por PCB.
+
+La identificación de los dieléctricos o fluidos constituidos por PCB viene indicada generalmente en las placas o documentación de origen de los aparatos, mediante sus denominaciones comerciales, tales como piraleno, clophen, aroclor, pheneclor, solvol, etc.
+
+h) Aparatos contaminados por PCB: Aparatos que, aunque fabricados con fluidos que originariamente no contenían PCB, a lo largo de su vida se han contaminado, en alguno de sus componentes, con PCB en una concentración igual o superior a 50 ppm.
+
+i) Aparatos que pueden contener PCB: Aquellos de los que exista una razonable sospecha de que pueden haberse contaminado con PCB en su fabricación, utilización o mantenimiento (por haberse podido contaminar en fábrica durante el primer proceso de llenado o durante su servicio en operaciones de desencubados, rellenos de fluido, reparaciones, tratamientos de filtrado, etc.), salvo que por su historial, debidamente acreditado, se deduzca lo contrario o se acredite que su concentración en peso de PCB es inferior a 50 ppm mediante el correspondiente análisis químico.
+
+Los aparatos que pueden contener PCB se considerarán como aparatos con concentración superior a 500 ppm de PCB, a efectos de su inclusión en el inventario y de su descontaminación o eliminación.
+
+En el caso de que no exista información alguna sobre un aparato, perteneciente a alguno de los tipos referidos en el artículo 2 b), deberá considerarse a éste como aparato que puede contener PCB.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-29 — en vigor desde 2006-02-26 | redacción BOE-A-2006-3378 | Se añaden las letras g) a i) por el art. único.1 del Real Decreto 228/2006, de 24 de febrero. Ref. BOE-A-2006-3378.)
+
+# Artículo 2. Definiciones.
+
+A los efectos de este Real Decreto se entenderá por:
+
+a) PCB:
+
+1.º Los policlorobifenilos.
+
+2.º Los policloroterfenilos.
+
+3.º El monometiltetraclorodifenilmetano.
+
+4.º El monometildiclorodifenilmetano.
+
+5.º El monometildibromodifenilmetano.
+
+6.º Cualquier mezcla cuyo contenido total de las sustancias anteriormente mencionadas sea superior a 0,005 por 100 en peso (50 ppm).
+
+b) «Aparatos que contienen PCB»: aquellos que contengan o hayan contenido PCB, tales como los transformadores eléctricos, resistencias, inductores, condensadores eléctricos, arrancadores, equipos con fluidos termoconductores, equipos subterráneos de minas con fluidos hidráulicos y recipientes que contengan cantidades residuales, siempre que no hayan sido descontaminados por debajo de 0,005 por 100 en peso de PCB (50 ppm).
+
+Se considera que un aparato contiene PCB si por razones de fabricación, utilización o mantenimiento puede derivarse tal circunstancia, salvo que por su historial se deduzca lo contrario o se acredite que su concentración es inferior a 0,005 por 100 en peso de PCB.
+
+c) «PCB usado»: cualquier PCB considerado como residuo peligroso con arreglo a la legislación vigente.
+
+d) «Poseedor»: la persona física o jurídica que esté en posesión de PCB, PCB usados o aparatos que contengan PCB.
+
+Cuando la propiedad de los aparatos con PCB corresponda a persona física o jurídica distinta de su poseedor, responderá también aquélla del cumplimiento de las obligaciones derivadas de este Real Decreto, en la medida en que la gestión de dichos aparatos no corresponda con carácter exclusivo a su poseedor en los términos en que se haya transferido la posesión.
+
+e) «Descontaminación»: el conjunto de operaciones que permiten que los aparatos, objetos, materiales o fluidos que contengan PCB puedan reutilizarse, reciclarse, valorizarse o eliminarse en condiciones seguras para la salud humana y el medio ambiente. La descontaminación podrá incluir la sustitución de los PCB por fluidos adecuados que no contengan PCB.
+
+f) «Eliminación»: exclusivamente las operaciones D8, D9, D10, D12 (únicamente en un lugar de almacenamiento seguro, profundo, bajo tierra y en una formación rocosa seca, y sólo para aparatos que contengan PCB y PCB usados que no puedan ser descontaminados) y D15, que figuran en la tabla 2, parte A, del anexo 1 del Real Decreto 952/1997, de 20 de junio, por el que se modifica el Reglamento para la ejecución de la Ley 20/1986, de 14 de mayo, básica de Residuos Tóxicos y Peligrosos, aprobado mediante Real Decreto 833/1988, de 20 de julio.
+
+g) Aparatos fabricados con fluidos de PCB: aquellos aparatos que contienen PCB debido a que han sido fabricados equipándolos desde su origen con dieléctricos o fluidos constituidos por PCB.
+
+La identificación de los dieléctricos o fluidos constituidos por PCB viene indicada generalmente en las placas o documentación de origen de los aparatos, mediante sus denominaciones comerciales, tales como piraleno, clophen, aroclor, pheneclor, solvol, etc.
+
+h) Aparatos contaminados por PCB: Aparatos que, aunque fabricados con fluidos que originariamente no contenían PCB, a lo largo de su vida se han contaminado, en alguno de sus componentes, con PCB en una concentración igual o superior a 50 ppm.
+
+i) Aparatos que pueden contener PCB: Aquellos de los que exista una razonable sospecha de que pueden haberse contaminado con PCB en su fabricación, utilización o mantenimiento (por haberse podido contaminar en fábrica durante el primer proceso de llenado o durante su servicio en operaciones de desencubados, rellenos de fluido, reparaciones, tratamientos de filtrado, etc.), salvo que por su historial, debidamente acreditado, se deduzca lo contrario o se acredite que su concentración en peso de PCB es inferior a 50 ppm mediante el correspondiente análisis químico.
+
+Los aparatos que pueden contener PCB se considerarán como aparatos con concentración superior a 500 ppm de PCB, a efectos de su inclusión en el inventario y de su descontaminación o eliminación.
+
+En el caso de que no exista información alguna sobre un aparato, perteneciente a alguno de los tipos referidos en el artículo 2 b), deberá considerarse a éste como aparato que puede contener PCB.
+
+---
+
+### Anterior (vigente hasta el 2006-02-26 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 2. Definiciones.
+
+A los efectos de este Real Decreto se entenderá por:
+
+a) PCB:
+
+1.º Los policlorobifenilos.
+
+2.º Los policloroterfenilos.
+
+3.º El monometiltetraclorodifenilmetano.
+
+4.º El monometildiclorodifenilmetano.
+
+5.º El monometildibromodifenilmetano.
+
+6.º Cualquier mezcla cuyo contenido total de las sustancias anteriormente mencionadas sea superior a 0,005 por 100 en peso (50 ppm).
+
+b) «Aparatos que contienen PCB»: aquellos que contengan o hayan contenido PCB, tales como los transformadores eléctricos, resistencias, inductores, condensadores eléctricos, arrancadores, equipos con fluidos termoconductores, equipos subterráneos de minas con fluidos hidráulicos y recipientes que contengan cantidades residuales, siempre que no hayan sido descontaminados por debajo de 0,005 por 100 en peso de PCB (50 ppm).
+
+Se considera que un aparato contiene PCB si por razones de fabricación, utilización o mantenimiento puede derivarse tal circunstancia, salvo que por su historial se deduzca lo contrario o se acredite que su concentración es inferior a 0,005 por 100 en peso de PCB.
+
+c) «PCB usado»: cualquier PCB considerado como residuo peligroso con arreglo a la legislación vigente.
+
+d) «Poseedor»: la persona física o jurídica que esté en posesión de PCB, PCB usados o aparatos que contengan PCB.
+
+Cuando la propiedad de los aparatos con PCB corresponda a persona física o jurídica distinta de su poseedor, responderá también aquélla del cumplimiento de las obligaciones derivadas de este Real Decreto, en la medida en que la gestión de dichos aparatos no corresponda con carácter exclusivo a su poseedor en los términos en que se haya transferido la posesión.
+
+e) «Descontaminación»: el conjunto de operaciones que permiten que los aparatos, objetos, materiales o fluidos que contengan PCB puedan reutilizarse, reciclarse, valorizarse o eliminarse en condiciones seguras para la salud humana y el medio ambiente. La descontaminación podrá incluir la sustitución de los PCB por fluidos adecuados que no contengan PCB.
+
+f) «Eliminación»: exclusivamente las operaciones D8, D9, D10, D12 (únicamente en un lugar de almacenamiento seguro, profundo, bajo tierra y en una formación rocosa seca, y sólo para aparatos que contengan PCB y PCB usados que no puedan ser descontaminados) y D15, que figuran en la tabla 2, parte A, del anexo 1 del Real Decreto 952/1997, de 20 de junio, por el que se modifica el Reglamento para la ejecución de la Ley 20/1986, de 14 de mayo, básica de Residuos Tóxicos y Peligrosos, aprobado mediante Real Decreto 833/1988, de 20 de julio.
+
+<!-- ART:art-3 -->
+# Artículo 3. Obligaciones relativas a los análisis químicos y tomas de muestras.
+
+1. Los poseedores de aparatos contaminados por PCB, o que puedan contener PCB, deberán tomar las medidas necesarias para comprobar, y así poder acreditar, su contenido en los dieléctricos, aceites u otros fluidos, mediante tomas de muestras y subsiguientes análisis químicos, que se llevarán a cabo cuando sea preceptivo, así lo dispongan las autoridades competentes o sean necesarios para su identificación o catalogación.
+
+2. Las tomas de muestras deberán ser realizadas y certificadas por Organismos de Control Autorizados o Entidades Colaboradoras de la Administración en materia de medio ambiente, excepto en los casos siguientes:
+
+a) Cuando se desarrollen operaciones de descontaminación o eliminación, momento en que los gestores autorizados que las realicen podrán llevar a cabo y certificar las correspondientes tomas de muestras.
+
+b) Cuando se desarrollen las inspecciones a que se refiere la disposición adicional, en cuyo caso los Organismos de Control Autorizados en materia de reglamentación eléctrica, que realicen esas inspecciones, también podrán llevar a cabo y certificar las correspondientes tomas de muestras en el acto mismo de la inspección. En el marco de sus competencias las comunidades autónomas podrán autorizar a técnicos titulados competentes a realizar y certificar las tomas de muestras, cuando preceptivamente sean éstos quienes realicen dichas inspecciones.
+
+3. Los análisis químicos deberán ser realizados y certificados por Laboratorios Acreditados para la determinación de PCB, utilizando como método analítico la norma UNE-EN 61619 para determinar los PCB en los líquidos aislantes. Las normas UNE-EN 12766-1 y UNE-EN 12766-2 son las aplicables para determinar los PCB en los productos petrolíferos y en los aceites usados. Los resultados de estos análisis se comunicarán, una vez conocidos, a las autoridades competentes en materia de medio ambiente de las comunidades autónomas y se incluirán en la declaración de posesión referente al año en el que se hayan realizado los análisis que confirmen la concentración permanente de PCB.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2006-02-26 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 3. Medidas necesarias en relación con los PCB y aparatos que contienen PCB.
+
+1. Los poseedores de PCB, de PCB usados y de aparatos con PCB inventariados deberán entregarlos a un gestor de residuos autorizado cuando se proceda a su descontaminación o eliminación.
+
+2. La descontaminación o eliminación de transformadores con un volumen de PCB superior a 5 decímetros cúbicos y concentración superior a 500 ppm de PCB en peso, así como del resto de aparatos con un volumen de PCB superior a 5 decímetros cúbicos, y de los PCB contenidos en los mismos, se efectuará antes del 1 de enero del año 2011.
+
+3. A partir de la entrada en vigor del presente Real Decreto, los poseedores de aparatos que contengan PCB deberán justificar, cuando proceda, su contenido utilizando como método analítico la norma UNE-EN 61619.
+
+4. En la forma establecida en los artículos 5 y 7, los poseedores deberán declarar a las Comunidades Autónomas la posesión de los aparatos sometidos a inventario, comunicar las previsiones de su descontaminación o eliminación y proceder a su etiquetado y marcado.
+
+5. Corresponde a las Comunidades Autónomas la elaboración de los inventarios según lo dispuesto en el artículo 6 y adoptar las medidas necesarias para el cumplimiento de lo establecido en el apartado anterior.
+
+<!-- ART:art-3-bis -->
+# Artículo 3 bis. Obligaciones generales de los poseedores de PCB y aparatos que los contengan.
+
+1. Los poseedores de PCB, PCB usados y aparatos con PCB deberán entregarlos a un gestor de residuos autorizado cuando se proceda a su descontaminación o eliminación.
+
+La operación de sustitución de fluidos en transformadores en las propias instalaciones, si no es para su descontaminación, se podrá realizar mediante personal propio o externo capacitado para esta actividad.
+
+2. Los aparatos que, conteniendo o pudiendo contener PCB, presenten fugas de fluidos deberán ser eliminados o descontaminados lo antes posible a partir del momento en que se hayan detectado las fugas; circunstancia que, inmediatamente, deberá ser puesta en conocimiento de la comunidad autónoma que corresponda.
+
+3. Cualquier aparato que pueda contener PCB y que haya llegado al final de su vida útil sin haber sido descontaminado o eliminado, podrá ser sometido a las operaciones de toma de muestra y análisis químico en la forma establecida en el artículo 3, con el fin de decidir su forma de gestión en función de su contenido.
+
+Si realizadas estas operaciones, el resultado del análisis químico da una concentración igual o superior a 50 ppm de PCB, el poseedor deberá entregarlo inmediatamente a un gestor autorizado de PCB para su eliminación. Si la concentración resulta ser menor de 50 ppm deberá ser gestionado con arreglo a la legislación aplicable al caso, en particular la relativa a los aceites industriales usados.
+
+En el caso de que, al final de la vida útil de un aparato que pueda contener PCB, no se llevase a cabo dicho análisis químico, el poseedor deberá entregarlo, inmediatamente, a un gestor autorizado para que se proceda a su definitiva eliminación como aparato que contiene PCB.
+
+4. Tras ser sometido a una operación de descontaminación para su posterior reutilización un aparato con PCB sólo podrá ser declarado como totalmente descontaminado si la concentración en PCB de sus fluidos se mantiene por debajo de las 50 ppm transcurrido un año desde la fecha en que se realizó dicha operación. Esta condición deberá ser acreditada mediante dos análisis químicos, uno tras el tratamiento y el segundo un año después, que se realizarán de acuerdo con el artículo 3.
+
+5. Cuando un transformador con PCB sea sometido a alguna operación de tratamiento o sustitución para reducir la concentración de PCB en sus fluidos a valores comprendidos entre 50 y 500 ppm en peso, sólo podrá ser declarado transformador con concentración de PCB comprendida entre estos límites transcurrido un año desde la fecha en que se realizó dicha operación, y siempre que, analizada una nueva muestra del dieléctrico, aceites y otros fluidos del aparato un año después, se confirme que su concentración de PCB se sigue manteniendo entre 50 y 500 ppm. Estos análisis se llevarán a cabo de acuerdo con el artículo 3.
+
+6. Un aparato con PCB que sea sometido a una operación de eliminación no podrá ser declarado como totalmente eliminado hasta que el poseedor disponga del correspondiente certificado de eliminación o destrucción del aparato, emitido por el gestor autorizado responsable de dicha operación. En este certificado se deberá acreditar que los PCB que contenía han sido definitivamente eliminados y que los componentes y materiales que lo componían han sido descontaminados, reciclados y en su caso eliminados, en plantas autorizadas de gestión, conforme a lo establecido en el presente real decreto.
+
+<!-- ART:art-3-ter -->
+# Artículo 3 ter. Obligaciones específicas de los poseedores de PCB y aparatos que los contengan.
+
+1. La descontaminación o eliminación de transformadores eléctricos con concentración de PCB superior a 500 ppm, la de los restantes tipos de aparatos con concentración de PCB igual o superior a 50 ppm y la de los PCB contenidos en los mismos deberá realizarse antes del 1 de enero del año 2011; a excepción de los aparatos con volumen de PCB inferior a un decímetro cúbico.
+
+Sin perjuicio de lo establecido en el párrafo anterior, los equipos (por ejemplo, transformadores, condensadores u otros receptáculos que contengan material líquido) que contengan más de 0,005 % de PCB y un volumen superior a 0,05 dm3, deberán ser retirados del uso tan pronto como sea posible, y antes del 31 de diciembre de 2025, y posteriormente serán eliminados o descontaminados como residuos peligrosos en un plazo máximo de seis meses. En supuestos excepcionales, la comunidad autónoma competente podrá modificar este plazo por causas debidamente justificadas y siempre que se garantice la protección de la salud humana y el medio ambiente.
+
+Sin perjuicio de lo establecido en el siguiente apartado, los poseedores de aparatos con PCB deberán dar prioridad, en el orden de descontaminación o eliminación, a aquellos cuyas condiciones los hagan especialmente peligrosos, ya sea por su alto contenido en PCB como por su ubicación u otra circunstancia que implique mayor riesgo para las personas o el medio ambiente.
+
+2. Los poseedores de los PCB y aparatos con PCB a que hace referencia el primer párrafo del apartado anterior estarán obligados a descontaminarlos o eliminarlos, en las fechas que se indican a continuación:
+
+a) Aparatos fabricados con fluidos de PCB:
+
+| En fecha de fabricación desconocida. | Antes del 1-1-2007. |
+| --- | --- |
+| En fecha de fabricación anterior al año 1965. | Antes del 1-1-2007. |
+| En fecha de fabricación comprendida entre los años 1965 y 1969, ambos inclusive. | Antes del 1-1-2008. |
+| En fecha de fabricación comprendida entre los años 1970 y 1974, ambos inclusive. | Antes del 1-1-2009. |
+| En fecha de fabricación comprendida entre los años 1975 y 1980, ambos inclusive. | Antes del 1-1-2010. |
+| En fecha de fabricación posterior al año 1980. | Antes del 1-1-2011. |
+
+Si un aparato fabricado con fluido de PCB, que no haya sido inventariado, apareciese en fecha posterior a la que le corresponde para su eliminación/descontaminación, su poseedor deberá inmediatamente dar cuenta de ello a la autoridad competente de la comunidad autónoma que corresponda, explicando las razones por las que ese aparato era desconocido. Asimismo deberá entregarlo, inmediatamente, a un gestor autorizado para que se proceda a su debida eliminación, dándolo de alta en el inventario referente al año de su aparición.
+
+Teniendo en cuenta las circunstancias de cada caso, la comunidad autónoma correspondiente establecerá el plazo máximo para la citada entrega, que deberá ser el más corto posible.
+
+b) Aparatos contaminados por PCB:
+
+Se eliminarán o descontaminarán en los años y porcentajes mínimos siguientes, referidos a la cantidad total en peso (sólido más líquido) de los mismos que posean al comienzo de cada año:
+
+| Año 2006 | 20 % |
+| --- | --- |
+| Año 2007 | 25 % |
+| Año 2008 | 33 % |
+| Año 2009 | 50 % |
+| Año 2010 | 100 % |
+
+En el caso de que, a lo largo de los próximos años, aparezcan aparatos contaminados por PCB que no estén comprendidos en los correspondientes inventarios, las cantidades de estos aparatos y los PCB que contengan se sumarán a las cantidades a descontaminar/eliminar ese mismo año, o el siguiente año si no hubiese tiempo para ello, que resulten de la aplicación de los porcentajes citados a las cantidades correspondientes ya inventariadas y a continuación se darán de alta en el inventario referente al año de su aparición, consignándose en el mismo esta circunstancia.
+
+Si la aparición de aparatos contaminados por PCB no inventariados se hubiese producido por razones debidamente justificadas ante la autoridad competente de la comunidad autónoma que corresponda, ésta, si lo considerase procedente, podrá permitir que su eliminación o descontaminación se realice sumando los pesos de los mismos a los de los aparatos existentes ya inventariados y aplicando a la cantidad total resultante los porcentajes de eliminación establecidos en el presente apartado.
+
+Si los aparatos contaminados por PCB no inventariados apareciesen en el año 2010, deberán ser descontaminados o eliminados en ese mismo año.
+
+Los poseedores de un número de aparatos contaminados inferior a seis podrán descontaminar o eliminar uno por año siempre que el último se elimine antes del año 2011.
+
+3. Los poseedores de aparatos que puedan contener PCB estarán obligados a someterlos a los análisis químicos a que hace referencia el artículo 3, en los años y porcentajes mínimos que se indican a continuación, referidos a la cantidad total en peso (sólido más líquido) de los mismos que posean al comienzo de cada año:
+
+| Año 2006 | 33 % |
+| --- | --- |
+| Año 2007 | 50 % |
+| Año 2008 | 100 % |
+
+Los poseedores de un número de aparatos inferior a cuatro que puedan contener PCB, podrán analizar uno por año siempre que el último se analice antes del año 2009.
+
+Los aparatos cuyos análisis químicos hayan revelado que su concentración real de PCB es igual o superior a 50 ppm deberán ser declarados como aparatos contaminados por PCB en la declaración referente al año en que se ha realizado el análisis, o como aparatos eliminados o descontaminados si así lo fuesen durante dicho año. Si por el contrario los análisis químicos revelasen que su concentración real de PCB es inferior a 50 ppm deberán darse de baja del inventario en dicha declaración y no se contabilizarán, en ningún caso, como aparatos descontaminados o eliminados.
+
+Los aparatos que puedan contener PCB poseídos en el año 2008, que por causas de fuerza mayor debidamente justificadas no hayan podido ser analizados durante ese año, podrán ser analizados antes del 1 de abril de 2009; en el caso de no ser analizados antes de esta fecha, deberán ser declarados como aparatos contaminados con concentración de PCB superior a 500 ppm en la declaración correspondiente al año 2009, o como aparatos eliminados o descontaminados si así lo fuesen durante dicho año.
+
+4. Las Administraciones Públicas podrán establecer medidas de fomento dirigidas a los poseedores de PCB y aparatos que los contengan, siempre que justifiquen debidamente que el ritmo de descontaminación o eliminación de los aparatos que posean supera la cadencia media contemplada en el Plan Nacional y las cuotas de eliminación establecidas en el presente real decreto.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-29 — en vigor desde 2006-02-26 | redacción BOE-A-2006-3378 | Se añade por el art. único.2 del Real Decreto 228/2006, de 24 de febrero. Ref. BOE-A-2006-3378.)
+
+# Artículo 3 ter. Obligaciones específicas de los poseedores de PCB y aparatos que los contengan.
+
+1. La descontaminación o eliminación de transformadores eléctricos con concentración de PCB superior a 500 ppm, la de los restantes tipos de aparatos con concentración de PCB igual o superior a 50 ppm y la de los PCB contenidos en los mismos deberá realizarse antes del 1 de enero del año 2011; a excepción de los aparatos con volumen de PCB inferior a un decímetro cúbico, que deberán ser descontaminados o eliminados al final de su vida útil.
+
+Sin perjuicio de lo establecido en el siguiente apartado, los poseedores de aparatos con PCB deberán dar prioridad, en el orden de descontaminación o eliminación, a aquellos cuyas condiciones los hagan especialmente peligrosos, ya sea por su alto contenido en PCB como por su ubicación u otra circunstancia que implique mayor riesgo para las personas o el medio ambiente.
+
+2. Los poseedores de los PCB y aparatos con PCB a que hace referencia el primer párrafo del apartado anterior estarán obligados a descontaminarlos o eliminarlos, en las fechas que se indican a continuación:
+
+a) Aparatos fabricados con fluidos de PCB:
+
+| En fecha de fabricación desconocida. | Antes del 1-1-2007. |
+| --- | --- |
+| En fecha de fabricación anterior al año 1965. | Antes del 1-1-2007. |
+| En fecha de fabricación comprendida entre los años 1965 y 1969, ambos inclusive. | Antes del 1-1-2008. |
+| En fecha de fabricación comprendida entre los años 1970 y 1974, ambos inclusive. | Antes del 1-1-2009. |
+| En fecha de fabricación comprendida entre los años 1975 y 1980, ambos inclusive. | Antes del 1-1-2010. |
+| En fecha de fabricación posterior al año 1980. | Antes del 1-1-2011. |
+
+Si un aparato fabricado con fluido de PCB, que no haya sido inventariado, apareciese en fecha posterior a la que le corresponde para su eliminación/descontaminación, su poseedor deberá inmediatamente dar cuenta de ello a la autoridad competente de la comunidad autónoma que corresponda, explicando las razones por las que ese aparato era desconocido. Asimismo deberá entregarlo, inmediatamente, a un gestor autorizado para que se proceda a su debida eliminación, dándolo de alta en el inventario referente al año de su aparición.
+
+Teniendo en cuenta las circunstancias de cada caso, la comunidad autónoma correspondiente establecerá el plazo máximo para la citada entrega, que deberá ser el más corto posible.
+
+b) Aparatos contaminados por PCB:
+
+Se eliminarán o descontaminarán en los años y porcentajes mínimos siguientes, referidos a la cantidad total en peso (sólido más líquido) de los mismos que posean al comienzo de cada año:
+
+| Año 2006 | 20 % |
+| --- | --- |
+| Año 2007 | 25 % |
+| Año 2008 | 33 % |
+| Año 2009 | 50 % |
+| Año 2010 | 100 % |
+
+En el caso de que, a lo largo de los próximos años, aparezcan aparatos contaminados por PCB que no estén comprendidos en los correspondientes inventarios, las cantidades de estos aparatos y los PCB que contengan se sumarán a las cantidades a descontaminar/eliminar ese mismo año, o el siguiente año si no hubiese tiempo para ello, que resulten de la aplicación de los porcentajes citados a las cantidades correspondientes ya inventariadas y a continuación se darán de alta en el inventario referente al año de su aparición, consignándose en el mismo esta circunstancia.
+
+Si la aparición de aparatos contaminados por PCB no inventariados se hubiese producido por razones debidamente justificadas ante la autoridad competente de la comunidad autónoma que corresponda, ésta, si lo considerase procedente, podrá permitir que su eliminación o descontaminación se realice sumando los pesos de los mismos a los de los aparatos existentes ya inventariados y aplicando a la cantidad total resultante los porcentajes de eliminación establecidos en el presente apartado.
+
+Si los aparatos contaminados por PCB no inventariados apareciesen en el año 2010, deberán ser descontaminados o eliminados en ese mismo año.
+
+Los poseedores de un número de aparatos contaminados inferior a seis podrán descontaminar o eliminar uno por año siempre que el último se elimine antes del año 2011.
+
+3. Los poseedores de aparatos que puedan contener PCB estarán obligados a someterlos a los análisis químicos a que hace referencia el artículo 3, en los años y porcentajes mínimos que se indican a continuación, referidos a la cantidad total en peso (sólido más líquido) de los mismos que posean al comienzo de cada año:
+
+| Año 2006 | 33 % |
+| --- | --- |
+| Año 2007 | 50 % |
+| Año 2008 | 100 % |
+
+Los poseedores de un número de aparatos inferior a cuatro que puedan contener PCB, podrán analizar uno por año siempre que el último se analice antes del año 2009.
+
+Los aparatos cuyos análisis químicos hayan revelado que su concentración real de PCB es igual o superior a 50 ppm deberán ser declarados como aparatos contaminados por PCB en la declaración referente al año en que se ha realizado el análisis, o como aparatos eliminados o descontaminados si así lo fuesen durante dicho año. Si por el contrario los análisis químicos revelasen que su concentración real de PCB es inferior a 50 ppm deberán darse de baja del inventario en dicha declaración y no se contabilizarán, en ningún caso, como aparatos descontaminados o eliminados.
+
+Los aparatos que puedan contener PCB poseídos en el año 2008, que por causas de fuerza mayor debidamente justificadas no hayan podido ser analizados durante ese año, podrán ser analizados antes del 1 de abril de 2009; en el caso de no ser analizados antes de esta fecha, deberán ser declarados como aparatos contaminados con concentración de PCB superior a 500 ppm en la declaración correspondiente al año 2009, o como aparatos eliminados o descontaminados si así lo fuesen durante dicho año.
+
+4. Las Administraciones Públicas podrán establecer medidas de fomento dirigidas a los poseedores de PCB y aparatos que los contengan, siempre que justifiquen debidamente que el ritmo de descontaminación o eliminación de los aparatos que posean supera la cadencia media contemplada en el Plan Nacional y las cuotas de eliminación establecidas en el presente real decreto.
+
+<!-- ART:art-4 -->
+# Artículo 4. Aparatos sometidos a inventario.
+
+1. Deberán ser inventariados los siguientes aparatos:
+
+a) Aquellos que tengan un volumen de PCB superior a 5 decímetros cúbicos.
+
+b) Los que tengan un volumen de PCB comprendido entre1y5decímetros cúbicos.
+
+2. Para los aparatos con un volumen de PCB superior a 5 decímetros cúbicos, a su vez, deberán distinguirse los dos grupos siguientes:
+
+a) Aquellos que tengan una concentración de PCB en el fluido aislante superior a 500 ppm en peso. Además, se presume dicha concentración, salvo acreditación en contrario, en los siguientes casos:
+
+1.º Los fabricados con un fluido aislante diferente del PCB que hayan sido desencubados para su reparación o reconversión, o que hayan sido sometidos a tratamiento de filtrado.
+
+2.º Los que hayan sido objeto de operaciones de mantenimiento u otra manipulación que haya ocasionado su contaminación.
+
+b) Aparatos cuya concentración de PCB en su fluido aislante esté comprendida entre 50 y 500 ppm en peso.
+
+3. En el caso de los condensadores eléctricos, la estimación del volumen de PCB debe incluir el conjunto de los distintos elementos de una unidad completa.
+
+<!-- ART:art-5 -->
+# Artículo 5. Declaración de posesión de aparatos sometidos a inventario y comunicación de previsiones para descontaminación o eliminación.
+
+1. Los poseedores de PCB deberán declarar anualmente a las comunidades autónomas los aparatos sometidos a inventario que posean, las previsiones para su descontaminación o eliminación y la identificación de los aparatos ya descontaminados o eliminados, aportando la documentación acreditativa correspondiente.
+
+2. En el plazo de dos meses a partir del 1 de enero de cada año, los poseedores de aparatos sometidos a inventario deberán acreditar el cumplimiento de lo establecido en los artículos 3 bis y 3 ter, presentando, ante el órgano competente de las comunidades autónomas donde se encuentren ubicados, las declaraciones anuales a que hace referencia el apartado anterior, debidamente actualizadas.
+
+3. Las declaraciones anuales deberán referirse siempre al año anterior a su fecha de presentación y deberán incluir información detallada y cuantificada tanto de los aparatos con PCB y que puedan contener PCB, existentes a 31 de diciembre de dicho año, como de los eliminados o descontaminados desde la fecha de entrada en vigor del Real Decreto 1378/1999, así como las previsiones anuales de descontaminación o eliminación de los aparatos poseídos.
+
+4. Los poseedores deberán aportar la información a que se refiere el apartado anterior, incluyendo, como mínimo, los datos que figuran en el Anexo.
+
+5. Las declaraciones anuales correspondientes, deberán ir acompañadas de la siguiente documentación:
+
+a) Los Documentos de Control y Seguimiento de los aparatos declarados que hayan sido entregados a un gestor autorizado, para su posterior eliminación o descontaminación, durante el año al que se refiere la declaración.
+
+b) Los Certificados de Eliminación o Destrucción, a que hace referencia el apartado 6 del artículo 3 bis, de los aparatos declarados que hayan sido definitivamente eliminados durante el año al que se refiere la declaración.
+
+c) Los Certificados de Descontaminación de los aparatos declarados que hayan sido descontaminados para su posterior reutilización, emitidos por el gestor que haya realizado las operaciones de descontaminación, así como las Actas o Certificados de tomas de muestras y los Boletines o Informes de resultados de los análisis químicos en los que se acredite que su concentración en PCB se ha mantenido por debajo de 50 ppm en el año siguiente a dichas operaciones de descontaminación.
+
+d) Los Certificados de Reducción de PCB de los transformadores declarados que hayan sido sometidos a operaciones de reducción de la concentración de PCB a valores entre 50 y 500 ppm, emitidos por el gestor que haya realizado las operaciones, así como las Actas o Certificados de tomas de muestras y los Informes o Boletines de resultados de los análisis químicos en los que se acredite que su concentración en PCB se ha mantenido en valores comprendidos entre 50 y 500 ppm en el año siguiente a dichas operaciones de reducción.
+
+e) Las Actas o Certificados de tomas de muestras y los Informes o Boletines de resultados de los análisis químicos de los aparatos que, habiendo sido previamente inventariados como aparatos que pueden contener PCB, hayan sido finalmente dados de baja del inventario del poseedor durante el año al que se refiere la declaración como consecuencia de que los resultados de dichos análisis hayan dado valores permanentes de la concentración de PCB inferiores a 50 ppm.
+
+f) Las Actas o Certificados de inspección ocular de los aparatos declarados, tanto de las inspecciones preceptivas como de las no preceptivas, en las que se evalúe su estado y el riesgo de posibles fugas.
+
+6. Los poseedores de PCB deberán identificar y declarar a las comunidades autónomas los aparatos que contengan más de 0,005 % de PCB y un volumen entre 0,05 dm³ y 1 dm³ de PCB que posean tan pronto como sea posible, y antes del 1 de julio de 2023. Asimismo, deberán declarar anualmente, en el plazo de dos meses a partir del 1 de enero de cada año, los aparatos de este tipo que hayan sido descontaminados o eliminados, aportando la documentación acreditativa correspondiente. Las declaraciones anuales incluirán la documentación contenida en las letras a), b) c) y f) del apartado anterior.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-29 — en vigor desde 2006-02-26 | redacción BOE-A-2006-3378 | Se modifica por el art. único.3 del Real Decreto 228/2006, de 24 de febrero. Ref. BOE-A-2006-3378.)
+
+# Artículo 5. Declaración de posesión de aparatos sometidos a inventario y comunicación de previsiones para descontaminación o eliminación.
+
+1. Los poseedores de PCB deberán declarar anualmente a las comunidades autónomas los aparatos sometidos a inventario que posean, las previsiones para su descontaminación o eliminación y la identificación de los aparatos ya descontaminados o eliminados, aportando la documentación acreditativa correspondiente.
+
+2. En el plazo de dos meses a partir del 1 de enero de cada año, los poseedores de aparatos sometidos a inventario deberán acreditar el cumplimiento de lo establecido en los artículos 3 bis y 3 ter, presentando, ante el órgano competente de las comunidades autónomas donde se encuentren ubicados, las declaraciones anuales a que hace referencia el apartado anterior, debidamente actualizadas.
+
+3. Las declaraciones anuales deberán referirse siempre al año anterior a su fecha de presentación y deberán incluir información detallada y cuantificada tanto de los aparatos con PCB y que puedan contener PCB, existentes a 31 de diciembre de dicho año, como de los eliminados o descontaminados desde la fecha de entrada en vigor del Real Decreto 1378/1999, así como las previsiones anuales de descontaminación o eliminación de los aparatos poseídos.
+
+4. Los poseedores deberán aportar la información a que se refiere el apartado anterior, incluyendo, como mínimo, los datos que figuran en el Anexo.
+
+5. Las declaraciones anuales correspondientes, deberán ir acompañadas de la siguiente documentación:
+
+a) Los Documentos de Control y Seguimiento de los aparatos declarados que hayan sido entregados a un gestor autorizado, para su posterior eliminación o descontaminación, durante el año al que se refiere la declaración.
+
+b) Los Certificados de Eliminación o Destrucción, a que hace referencia el apartado 6 del artículo 3 bis, de los aparatos declarados que hayan sido definitivamente eliminados durante el año al que se refiere la declaración.
+
+c) Los Certificados de Descontaminación de los aparatos declarados que hayan sido descontaminados para su posterior reutilización, emitidos por el gestor que haya realizado las operaciones de descontaminación, así como las Actas o Certificados de tomas de muestras y los Boletines o Informes de resultados de los análisis químicos en los que se acredite que su concentración en PCB se ha mantenido por debajo de 50 ppm en el año siguiente a dichas operaciones de descontaminación.
+
+d) Los Certificados de Reducción de PCB de los transformadores declarados que hayan sido sometidos a operaciones de reducción de la concentración de PCB a valores entre 50 y 500 ppm, emitidos por el gestor que haya realizado las operaciones, así como las Actas o Certificados de tomas de muestras y los Informes o Boletines de resultados de los análisis químicos en los que se acredite que su concentración en PCB se ha mantenido en valores comprendidos entre 50 y 500 ppm en el año siguiente a dichas operaciones de reducción.
+
+e) Las Actas o Certificados de tomas de muestras y los Informes o Boletines de resultados de los análisis químicos de los aparatos que, habiendo sido previamente inventariados como aparatos que pueden contener PCB, hayan sido finalmente dados de baja del inventario del poseedor durante el año al que se refiere la declaración como consecuencia de que los resultados de dichos análisis hayan dado valores permanentes de la concentración de PCB inferiores a 50 ppm.
+
+f) Las Actas o Certificados de inspección ocular de los aparatos declarados, tanto de las inspecciones preceptivas como de las no preceptivas, en las que se evalúe su estado y el riesgo de posibles fugas.
+
+---
+
+### Anterior (vigente hasta el 2006-02-26 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 5. Declaración de posesión de aparatos sometidos a inventario y comunicación de previsiones para descontaminar o eliminar.
+
+1. Antes del 1 de septiembre del año 2000, los poseedores de los aparatos señalados en el artículo anterior deberán declarar su posesión a las Comunidades Autónomas competentes en razón del lugar donde se encuentren emplazados. La primera declaración incluirá también la identificación y previsión anual de los aparatos que serán sometidos a descontaminación o eliminación en los tres años siguientes. Las previsiones posteriores se comunicarán cada tres años.
+
+Los datos de los aparatos que hayan sido descontaminados o eliminados deberán comunicarse en el mes siguiente a la realización de dichas operaciones.
+
+Asimismo, deberán comunicarse en el mes siguiente a su realización las operaciones de mantenimiento o manipulación que afecten al fluido aislante, acompañándose del correspondiente análisis justificativo de la concentración de PCB.
+
+2. La declaración de posesión contendrá, al menos, los datos que figuran en el anexo I.
+
+3. En la declaración de los aparatos a que se refiere el párrafo b) del artículo 4.2 podrá omitirse la cantidad de PCB contenido en los mismos, así como las fechas y tipos de tratamiento o sustitución realizados o previstos.
+
+4. En la declaración de los aparatos incluidos en el párrafo b) del artículo 4.1 podrá omitirse la concentración total de sustancias PCB, fechas y tipos de tratamiento o sustitución realizados o previstos y peso total del aparato.
+
+5. Corresponde a las Comunidades Autónomas el control de las cantidades de PCB declaradas.
+
+<!-- ART:art-6 -->
+# Artículo 6. Inventarios.
+
+1. Corresponde a las comunidades autónomas la elaboración de los inventarios de aparatos, el control de las cantidades de PCB declaradas y aparatos que los contengan, así como la vigilancia e inspección de las instalaciones pertenecientes a los potenciales poseedores de estos residuos.
+
+2. A partir de los datos suministrados por los poseedores en sus declaraciones, las comunidades autónomas elaborarán anualmente inventarios de los aparatos relacionados en el artículo 4 que se encuentren ubicados en su ámbito territorial. Dichos inventarios incluirán, al menos, los datos que para cada caso figuran en el Anexo.
+
+3. Anualmente, y antes del 1 de mayo de cada año, las comunidades autónomas remitirán a la Dirección General de Calidad y Evaluación Ambiental el inventario correspondiente al año anterior debidamente actualizado, desglosado por empresas o poseedores, a efectos de su comunicación a la Comisión Europea a través del cauce reglamentario.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2006-02-26 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 6. Inventarios.
+
+1. A partir de los datos suministrados por los poseedores, las Comunidades Autónomas elaborarán anualmente inventarios de los aparatos relacionados en el artículo 4. Dichos inventarios incluirán, al menos, los datos que para cada caso figuran en los apartados 2, 3 y 4 del artículo 5.
+
+2. Anualmente, y antes del 1 de marzo del año siguiente a su realización, las Comunidades Autónomas remitirán a la Dirección General de Calidad y Evaluación Ambiental del Ministerio de Medio Ambiente un resumen actualizado de dicho inventario, desglosado por empresas o poseedores, a efectos de su comunicación a la Comisión Europea a través del cauce correspondiente.
+
+<!-- ART:art-7 -->
+# Artículo 7. Etiquetado y marcado.
+
+1. Los poseedores de PCB deberán proceder al etiquetado y marcado de todos los aparatos en su posesión sometidos a inventario, precisando como mínimo los siguientes datos:
+
+Fecha del marcado (día, mes y año).
+
+Aparato (número de identificación asignado y modelo de serie si se conoce).
+
+Tipo de aparato (transformador, condensador, recipiente, arrancador, etc.).
+
+Fecha de fabricación del aparato (día, mes y año, o desconocida).
+
+Volumen del fluido/PCB en decímetros cúbicos.
+
+Concentración de PCB en ppm (real o > 500 ppm si es un aparato que puede contener PCB).
+
+Grupo (fabricado con PCB, contaminado por PCB o aparato que puede contener PCB).
+
+Peso total del aparato, en Kilogramos (sólido más líquido).
+
+Los poseedores de los aparatos con volumen de PCB superior a 5 decímetros cúbicos deberán poner, además, una etiqueta en las puertas de los locales donde se encuentren dichos aparatos.
+
+Cuando los datos correspondientes a la concentración de PCB y al grupo al que pertenece el aparato cambien por haberse reducido la concentración o por haberse identificado su contenido, se añadirá, en el marcado del aparato, la nueva concentración de PCB, el nuevo grupo al que pertenece y la fecha en que se incorporen estas nuevas informaciones en la etiqueta de marcado.
+
+2. Los poseedores de aparatos con PCB que hayan sido descontaminados los marcarán con las determinaciones fijadas en el Anexo II del Real Decreto 1378/1999.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2006-02-26 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 7. Etiquetado y marcado.
+
+1. Los poseedores de los aparatos sometidos a inventario según el párrafo a) del artículo 4.1 deberán etiquetarlos, haciendo constar esta circunstancia. Asimismo, deberán poner una etiqueta en las puertas de los locales donde se encuentren dichos aparatos.
+
+2. Los poseedores de aparatos con PCB que hayan sido descontaminados los marcarán con las determinaciones fijadas en el anexo II de este Real Decreto.
+
+<!-- ART:art-8 -->
+# Artículo 8. Normas especiales relativas a los transformadores.
+
+1. La descontaminación de los transformadores cuyos fluidos contengan más de 0,05 por 100 de su peso de PCB (más de 500 ppm) se realizará en las siguientes condiciones:
+
+a) Debería reducirse el nivel de PCB a menos del 0,05 por 100 en peso y, si es posible, por debajo del 0,005 por 100 en peso.
+
+b) El fluido de sustitución no contendrá PCB ni entrañará riesgos para el medio ambiente, o, al menos, éstos serán menores que los provocados por los PCB.
+
+c) La sustitución del fluido no deberá obstaculizar la posterior eliminación de los PCB.
+
+d) El etiquetado del transformador será sustituido después de su descontaminación por el etiquetado especificado en el anexo II de este Real Decreto.
+
+2. Los transformadores cuyos fluidos contengan una concentración entre 50 y 500 ppm, en peso de PCB deberán ser retirados del uso tan pronto como sea posible, y antes del 31 de diciembre de 2025, y posteriormente serán eliminados o descontaminados como residuos peligrosos en un plazo máximo de seis meses. En supuestos excepcionales, la comunidad autónoma competente podrá modificar este plazo por causas debidamente justificadas y siempre que se garantice la protección de la salud humana y el medio ambiente. La descontaminación se realizará en las mismas condiciones establecidas en los párrafos b) y d) del apartado 1.
+
+3. Hasta que sean descontaminados, puestos fuera de servicio o eliminados podrá realizarse el mantenimiento de transformadores que contengan PCB sólo cuando tenga por objeto que los PCB que contienen cumplan con las normas o especificaciones técnicas relativas a la calidad dieléctrica, y siempre que los transformadores se encuentren en buen estado de funcionamiento y no presenten fugas.
+
+4. Corresponde a las Comunidades Autónomas verificar que la descontaminación y el mantenimiento de los transformadores se realice según lo establecido en los apartados anteriores.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-29 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 8. Normas especiales relativas a los transformadores.
+
+1. La descontaminación de los transformadores cuyos fluidos contengan más de 0,05 por 100 de su peso de PCB (más de 500 ppm) se realizará en las siguientes condiciones:
+
+a) Debería reducirse el nivel de PCB a menos del 0,05 por 100 en peso y, si es posible, por debajo del 0,005 por 100 en peso.
+
+b) El fluido de sustitución no contendrá PCB ni entrañará riesgos para el medio ambiente, o, al menos, éstos serán menores que los provocados por los PCB.
+
+c) La sustitución del fluido no deberá obstaculizar la posterior eliminación de los PCB.
+
+d) El etiquetado del transformador será sustituido después de su descontaminación por el etiquetado especificado en el anexo II de este Real Decreto.
+
+2. Los transformadores cuyos fluidos contengan una concentración entre 50 y 500 ppm, en peso de PCB se podrán mantener hasta el final de su vida útil y posteriormente serán eliminados o descontaminados. La descontaminación se realizará en las mismas condiciones establecidas en los párrafos b) y d) del apartado 1.
+
+3. Hasta que sean descontaminados, puestos fuera de servicio o eliminados podrá realizarse el mantenimiento de transformadores que contengan PCB sólo cuando tenga por objeto que los PCB que contienen cumplan con las normas o especificaciones técnicas relativas a la calidad dieléctrica, y siempre que los transformadores se encuentren en buen estado de funcionamiento y no presenten fugas.
+
+4. Corresponde a las Comunidades Autónomas verificar que la descontaminación y el mantenimiento de los transformadores se realice según lo establecido en los apartados anteriores.
+
+<!-- ART:art-9 -->
+# Artículo 9. Limitaciones en el uso de aparatos con PCB.
+
+Queda prohibido separar los PCB de otras sustancias a efectos de su reutilización, completar el nivel de los aparatos que contienen PCB utilizando PCB, así como rellenar un equipo unitario, situado cerca de otros aparatos que contengan PCB, con un líquido de sustitución que tenga un punto de inflamación inferior a 300 grados centígrados.
+
+<!-- ART:art-10 -->
+# Artículo 10. Condiciones de manipulación y almacenamiento.
+
+1. Los aparatos con PCB que no estén sometidos a inventario y que formen parte de otro aparato deberán retirarse y recogerse por separado cuando este último se ponga fuera de uso, se recicle o se elimine.
+
+2. Hasta que los PCB, PCB usados y aparatos que los contengan sean recogidos para su eliminación o descontaminación, el poseedor adoptará las medidas de precaución necesarias para evitar todo riesgo de incendio, almacenándolos alejados de cualquier producto inflamable.
+
+3. No se podrá manipular o almacenar PCB junto a explosivos, sustancias inflamables, agentes oxidantes o corrosivos o productos alimenticios. Las zonas en las que se manipulen o almacenen envases, materiales o aparatos con PCB tendrán suelos estancos, capaces de soportar todas las cargas previsibles y de retener todas las fugas de PCB.
+
+La capacidad de retención de las fugas será igual o superior a la mitad de la capacidad máxima de almacenamiento de PCB y superior al volumen total de la masa de PCB contenida en el mayor de los equipos.
+
+4. En las zonas indicadas en el apartado anterior se cumplirán las vigentes normas de prevención y de protección contra incendios. Los envases de PCB deberán ser impermeables, tener paredes dobles y estar etiquetados.
+
+5. Las estructuras para la recogida y almacenamiento de PCB y aparatos que contengan PCB se cubrirán de forma impermeable, dotándolas además de un sistema especial de recogida de todos los líquidos contaminados, para evitar su vertido al sistema de evacuación de las aguas.
+
+<!-- ART:art-11-bis -->
+# Artículo 11 bis. Obligaciones en materia de información sobre PCB.
+
+Los Organismos de Control Autorizados o Entidades Colaboradoras de la Administración en materia de medio ambiente, así como en materia de reglamentación eléctrica, que detecten, en las analíticas que realicen, concentraciones de PCB que obliguen a la descontaminación o eliminación de los aparatos que los contienen conforme a lo establecido en el artículo 3 ter y el apartado 2 del artículo 8, deberán comunicarlo de manera inmediata a las autoridades competentes en materia de medio ambiente e industria, identificando los datos relativos al aparato en el que se han detectado dichas concentraciones: titular del aparato, tipo de aparato (marca, modelo y número de serie) y ubicación, y concentraciones de PCB en el mismo.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-29 — en vigor desde 2010-03-28 | redacción BOE-A-2010-5037 | Se modifica el apartado 1 por el art. 9 del Real Decreto 367/2010, de 26 de marzo. Ref. BOE-A-2010-5037.)
+
+# Artículo 11. Obligaciones de los gestores de residuos.
+
+1. Las empresas de recogida, descontaminación y eliminación de PCB usados, PCB y aparatos que contengan PCB dispondrán de autorización otorgada por el órgano competente de la comunidad autónoma que la inscribirá en el Registro de producción y gestión de residuos previsto en la Ley 10/1998, de 21 de abril, de Residuos. La determinación del órgano competente se realizará en los términos previstos en el artículo 13 de la Ley 10/1998, de 21 de abril.
+
+Estas empresas llevarán un Libro-registro de su actividad, cuyo contenido se ajustará a lo prevenido en el artículo 13.3 de la Ley 10/1998, de 21 de abril, de Residuos. Dichas empresas deberán facilitar los datos registrados al órgano competente de la respectiva comunidad autónoma antes del 1 de marzo de cada año.
+
+2. La entrada en el territorio nacional de PCB, PCB usados y aparatos que contengan PCB, para su descontaminación o eliminación, se ajustará a las normas sobre traslados de residuos establecidos en la citada Ley 10/1998 y en el Reglamento (CEE) 259/1993, del Consejo, de 1 de febrero, relativo a la vigilancia y control de los traslados de residuos en el interior, a la entrada y a la salida de la Comunidad Europea, y en particular, en lo que se refiere a la disponibilidad de instalaciones fijas de descontaminación o eliminación.
+
+---
+
+### Anterior (vigente hasta el 2010-03-28 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 11. Obligaciones de los gestores de residuos.
+
+1. Las empresas de recogida, descontaminación y eliminación de PCB usados, PCB y aparatos que contengan PCB dispondrán de autorización otorgada por el órgano competente de la Comunidad Autónoma y llevarán un Libro Registro de su actividad, cuyo contenido se ajustará a lo prevenido en el artículo 13.3 de la Ley 10/1998, de 21 de abril, de Residuos. Dichas empresas deberán facilitar los datos registrados al órgano competente de la respectiva Comunidad Autónoma antes del 1 de marzo de cada año.
+
+2. La entrada en el territorio nacional de PCB, PCB usados y aparatos que contengan PCB, para su descontaminación o eliminación, se ajustará a las normas sobre traslados de residuos establecidos en la citada Ley 10/1998 y en el Reglamento (CEE) 259/1993, del Consejo, de 1 de febrero, relativo a la vigilancia y control de los traslados de residuos en el interior, a la entrada y a la salida de la Comunidad Europea, y en particular, en lo que se refiere a la disponibilidad de instalaciones fijas de descontaminación o eliminación.
+
+<!-- ART:art-12 -->
+# Artículo 12. Normas relativas a la eliminación de los PCB y aparatos que los contengan.
+
+1. La eliminación de los PCB, PCB usados y aparatos que los contengan se realizará mediante incineración, de acuerdo con lo regulado en el Real Decreto 1217/1997, de 18 de julio, sobre incineración de residuos peligrosos.
+
+2. No obstante podrán utilizarse otros métodos de eliminación, de conformidad con lo establecido en el artículo 19.1 de la Ley 10/1998, siempre que éstos garanticen niveles de protección ambiental similares a los exigidos en el Real Decreto citado en el apartado anterior y cumplan los requisitos técnicos considerados como las mejores técnicas disponibles.
+
+3. Las instalaciones que eliminen o descontaminen PCB o aparatos que los contengan, cumplirán lo establecido en el artículo 7 apartados 1, 2, 3 y 4 del Reglamento (UE) 2019/1021 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, sobre contaminantes orgánicos persistentes.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-29 — en vigor desde 2006-02-26 | redacción BOE-A-2006-3378 | Se añade el apartado 3 por el art. único.6 del Real Decreto 228/2006, de 24 de febrero. Ref. BOE-A-2006-3378.)
+
+# Artículo 12. Normas relativas a la eliminación de los PCB y aparatos que los contengan.
+
+1. La eliminación de los PCB, PCB usados y aparatos que los contengan se realizará mediante incineración, de acuerdo con lo regulado en el Real Decreto 1217/1997, de 18 de julio, sobre incineración de residuos peligrosos.
+
+2. No obstante podrán utilizarse otros métodos de eliminación, de conformidad con lo establecido en el artículo 19.1 de la Ley 10/1998, siempre que éstos garanticen niveles de protección ambiental similares a los exigidos en el Real Decreto citado en el apartado anterior y cumplan los requisitos técnicos considerados como las mejores técnicas disponibles.
+
+3. Las instalaciones que eliminen o descontaminen PCB o aparatos que los contengan, cumplirán lo establecido en los artículos 6.1 d) i) e ii) del Convenio sobre Contaminantes Orgánicos Persistentes, hecho en Estocolmo el 22 de mayo de 2001.
+
+---
+
+### Anterior (vigente hasta el 2006-02-26 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 12. Normas relativas a la eliminación de los PCB y aparatos que los contengan.
+
+1. La eliminación de los PCB, PCB usados y aparatos que los contengan se realizará mediante incineración, de acuerdo con lo regulado en el Real Decreto 1217/1997, de 18 de julio, sobre incineración de residuos peligrosos.
+
+2. No obstante podrán utilizarse otros métodos de eliminación, de conformidad con lo establecido en el artículo 19.1 de la Ley 10/1998, siempre que éstos garanticen niveles de protección ambiental similares a los exigidos en el Real Decreto citado en el apartado anterior y cumplan los requisitos técnicos considerados como las mejores técnicas disponibles.
+
+<!-- ART:art-13 -->
+# Artículo 13. Plan Nacional de descontaminación y eliminación de PCB.
+
+1. Durante el año 2001 la Administración General del Estado, mediante la integración de los respectivos planes autonómicos de descontaminación y eliminación, elaborará el Plan Nacional de descontaminación y eliminación, contemplando y cuantificando por separado los aparatos con más de 500 ppm y los aparatos y aceites con menos de 500 ppm de PCB.
+
+El Plan Nacional establecerá objetivos, medidas para alcanzarlos, medios de financiación y procedimiento de revisión.
+
+2. Corresponde al Consejo de Ministros la aprobación del Plan Nacional, previo informe del Ministerio de Sanidad y Consumo y posterior deliberación de la Conferencia Sectorial del Medio Ambiente. En su elaboración deberá incluirse un trámite de información pública.
+
+3. El Plan Nacional será revisado cada cuatro años y podrá articularse, en su caso, mediante convenios de colaboración suscritos por la Administración General del Estado y las Comunidades Autónomas.
+
+<!-- ART:art-14 -->
+# Artículo 14. Planes autonómicos de descontaminación y eliminación de PCB.
+
+1. Las Comunidades Autónomas, a partir de las previsiones de descontaminación o eliminación que realicen los poseedores, elaborarán los planes autonómicos de descontaminación y eliminación, que contendrán la cuantificación de aparatos incluidos, la estimación de los costes de recogida, los objetivos anuales de descontaminación y eliminación así como los lugares e instalaciones apropiadas. Los planes autonómicos se revisarán cada cuatro años.
+
+2. Las Comunidades Autónomas, antes del 31 de agosto del año 2001, remitirán a la Dirección General de Calidad y Evaluación Ambiental del Ministerio de Medio Ambiente sus respectivos planes autonómicos. Las revisiones de dichos planes autonómicos deberán remitirse asimismo al citado órgano directivo.
+
+<!-- ART:art-15 -->
+# Artículo 15. Régimen sancionador.
+
+El incumplimiento de lo establecido en este real decreto será sancionado con arreglo a lo dispuesto en el capítulo II título IX de la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular, así como en el capítulo VI del título I de la Ley 14/1986, de 25 de abril, General de Sanidad y en el título V de la Ley 21/1992, de 16 de julio, de Industria.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-29 — en vigor desde 1999-08-29 | redacción BOE-A-1999-18193)
+
+# Artículo 15. Régimen sancionador.
+
+El incumplimiento de lo establecido en este Real Decreto será sancionado con arreglo a lo dispuesto en el capítulo II título VI de la Ley 10/1998, de 21 de abril, de Residuos, sin perjuicio de las medidas provisionales establecidas en el capítulo III, así como en el capítulo VI del título I de la Ley 14/1986, de 25 de abril, General de Sanidad, y, en su caso, en el título V de la Ley 21/1992, de 16 de julio, de Industria.

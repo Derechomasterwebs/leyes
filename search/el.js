@@ -6875,6 +6875,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Servicios Jurídicos delegados provinciales"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-33",
+      "Artículo 33. Opiniones y sugerencias de los ciudadanos."
     ]
   ],
   "elaboracion": [
@@ -10569,6 +10581,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "elaboraran": [
@@ -25923,6 +25941,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidad de los inspectores y subin"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title3",
+      "art-6",
+      "Artículo 6. Utilización de lenguas cooficiales en señal"
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title4",
+      "art-9",
+      "Artículo 9. Catálogo de modelos de solicitud."
+    ],
+    [
+      "BOE-A-1999-19277",
+      "title5",
+      "art-10",
+      "Artículo 10. Publicaciones y publicidad institucional."
     ]
   ],
   "elegir": [
@@ -27337,6 +27385,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Información posterior a la celebración del"
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-21",
+      "Artículo 21. Capacidad de obrar ante la inspección."
     ]
   ],
   "elegiran": [
@@ -27855,6 +27909,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-33",
       "Artículo 33. Mesa del Consejo."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
     ]
   ],
   "electorales": [
@@ -29191,6 +29251,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Códigos de conducta."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-11",
+      "Artículo 11. Libro de Depósito de Condiciones Generales"
     ]
   ],
   "electoral": [
@@ -34383,6 +34449,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-24",
       "Artículo 24. De la constitución de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-29",
+      "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-30",
+      "Artículo 30. Comisión de Cuidados."
     ]
   ],
   "electronicamente": [
@@ -35617,6 +35695,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Aprobación de los programas de actividades "
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title2",
+      "art-33",
+      "Artículo 33. Plazo para la decisión del Gobierno."
     ]
   ],
   "eluda": [
@@ -37657,6 +37741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "els": [
@@ -39689,6 +39779,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Aplicación de remanentes de tesorería en e"
+    ],
+    [
+      "BOE-A-2000-1484",
+      "title2",
+      "art-25",
+      "Artículo 25. Nombramiento y cese de directivos."
     ]
   ],
   "eleven": [
@@ -41165,6 +41261,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-55",
       "Artículo 55. Presupuestos."
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "elevado": [
@@ -46057,6 +46165,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-34",
       "Artículo 34. Normas aplicables al fondo de la controver"
+    ],
+    [
+      "BOE-A-2000-13866",
+      "title2",
+      "art-20",
+      "Artículo 20. La Junta de Gobierno."
     ]
   ],
   "elevados": [
@@ -49645,6 +49759,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-81",
       "Artículo 81. Estado de flujos de efectivo consolidado."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "elevaciones": [
@@ -49799,6 +49919,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-31",
       "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas relativas a la eliminación de los P"
     ]
   ],
   "eliminando": [
@@ -51289,6 +51415,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
     ]
   ],
   "eliminarse": [
@@ -51447,6 +51579,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elevandose": [
@@ -52733,6 +52871,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2000-3010",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de posesión de aparatos sometid"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-8",
+      "Artículo 8. Normas especiales relativas a los transform"
     ]
   ],
   "eliminado": [
@@ -52921,6 +53095,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Examen y resolución de las oposiciones."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Obligaciones generales de los poseedore"
     ]
   ],
   "elor": [
@@ -53607,6 +53787,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones de manipulación y almacenamien"
     ]
   ],
   "electrodomesticos": [
@@ -54615,6 +54807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-27",
       "Artículo 27. Información estadística."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title2",
+      "articulo-octavo-extincion-del-contrato-de-trabajo",
+      "Artículo octavo. Extinción del contrato de trabajo."
     ]
   ],
   "elite": [
@@ -56191,6 +56389,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
       "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eligio": [
@@ -56275,6 +56479,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Obligaciones específicas de los poseedo"
     ]
   ],
   "eludirlo": [
@@ -57285,6 +57495,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-32",
       "Artículo 32. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-1999-20006",
+      "title6",
+      "art-29",
+      "Artículo 29. Programa de actuación plurianual. Plan anu"
     ]
   ],
   "elaborase": [

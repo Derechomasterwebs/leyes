@@ -3011,5 +3011,77 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2000-18294": {
     "fechaAct": "20251218T184041Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-12326": {
+    "fechaAct": "20251218T184011Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-12322": {
+    "fechaAct": "20251218T184000Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-10783": {
+    "fechaAct": "20251218T183956Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-7644": {
+    "fechaAct": "20251218T183947Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-727": {
+    "fechaAct": "20251218T183933Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-79": {
+    "fechaAct": "20251218T183931Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-4916": {
+    "fechaAct": "20251218T183928Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-5013": {
+    "fechaAct": "20251218T183928Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-4447": {
+    "fechaAct": "20251218T183925Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2000-1546": {
+    "fechaAct": "20251218T183913Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-24718": {
+    "fechaAct": "20251218T180517Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-24267": {
+    "fechaAct": "20251218T180514Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-23713": {
+    "fechaAct": "20251218T180512Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-22670": {
+    "fechaAct": "20251218T180507Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-21483": {
+    "fechaAct": "20251218T180501Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-20641": {
+    "fechaAct": "20251218T180455Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-20642": {
+    "fechaAct": "20251218T180455Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1999-19445": {
+    "fechaAct": "20251218T180448Z",
+    "motivo": "sin fecha informada"
   }
 };

@@ -5357,6 +5357,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title3",
+      "articulo-decimo-proteccion-de-la-maternidad",
+      "Artículo décimo. Protección de la maternidad."
     ]
   ],
   "necesario": [
@@ -13581,6 +13587,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1999-24356",
+      "title1",
+      "art-7",
+      "Artículo 7. Libertad de forma."
     ]
   ],
   "negociados": [
@@ -15372,6 +15384,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     ],
     [
       "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1999-24785",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -17889,6 +17907,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-39",
       "Artículo 39. Inspección y reconocimiento en puertos ext"
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-15",
+      "Artículo 15. Limitaciones al derecho del obtentor."
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-primero-permisos-retribuidos",
+      "Artículo primero. Permisos retribuidos."
     ]
   ],
   "negociar": [
@@ -26061,6 +26097,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y fines del Registro Central de "
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-18",
+      "Artículo 18. Expedientes personales, certificaciones y "
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-30",
+      "Artículo 30. Depósito en buzones."
     ]
   ],
   "netos": [
@@ -28289,6 +28349,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-51",
       "Artículo 51. Domicilio durante las salidas y permisos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-18",
+      "Artículo 18. Comprobación del contenido de los envíos."
     ]
   ],
   "negada": [
@@ -30163,6 +30229,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-11836",
+      "title1",
+      "art-22",
+      "Artículo 22. Aplicación de la tarifa de acceso del esca"
     ]
   ],
   "negociable": [
@@ -31151,6 +31223,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-414",
+      "title2",
+      "art-24",
+      "Artículo 24. Licencias obligatorias."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-14",
+      "Artículo 14. Tasa por derechos de examen."
     ]
   ],
   "negrita": [
@@ -32405,6 +32489,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-1999-21980",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "necesitase": [
@@ -35317,6 +35413,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-55",
       "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
+    ]
+  ],
+  "negatoscopios": [
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
     ]
   ]
 };

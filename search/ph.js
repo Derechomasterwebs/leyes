@@ -108,5 +108,13 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "art-1",
       "Artículo 1. Ámbito de aplicación."
     ]
+  ],
+  "pheneclor": [
+    [
+      "BOE-A-1999-18193",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

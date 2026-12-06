@@ -6321,6 +6321,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-82",
       "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
+    ],
+    [
+      "BOE-A-1999-21568",
+      "title1",
+      "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
+      "Artículo segundo. Reducción de la jornada por motivos f"
     ]
   ],
   "fraccionada": [
@@ -6485,6 +6491,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen jurídico del convenio especial a su"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "fraccionaria": [
@@ -6855,6 +6867,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title2",
+      "art-12",
+      "Artículo 12. Intervención de los envíos postales."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title3",
+      "art-30",
+      "Artículo 30. Integración de los funcionarios del Cuerpo"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-58",
+      "Artículo 58. Recintos aduaneros fiscales y de inspecció"
     ]
   ],
   "fraudulentos": [
@@ -7363,6 +7393,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2000-11832",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
+      "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-58",
+      "Artículo 58. Recintos aduaneros fiscales y de inspecció"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-1",
+      "Artículo 1. Alcance de la presente disposición."
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-2",
+      "Artículo 2. Implantación del recurso y establecimiento "
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del recurso."
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplicación del recurso."
     ]
   ],
   "fronterizos": [
@@ -7799,6 +7865,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2000-1007",
+      "title3",
+      "art-9",
+      "Artículo 9. El número de identificación personal."
     ]
   ],
   "fraudes": [
@@ -9773,6 +9845,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-24717",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad."
     ]
   ],
   "francesa": [
@@ -11049,6 +11127,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificación de conformidad de tipo."
     ]
   ],
   "fronteriza": [
@@ -11545,6 +11629,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Exenciones a la obligación de transmitir la"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-59",
+      "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-4",
+      "Artículo 4. Delimitación del recurso para entidades y g"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del Impuesto sobre Sociedades corre"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de liquidación del recurso al"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de cálculo del recurso en los"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplicación del recurso."
     ]
   ],
   "frutos": [
@@ -13575,6 +13695,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-30",
+      "Artículo 30. Depósito en buzones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-59",
+      "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-76",
+      "Artículo 76. Insuficiencia de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones en materia de franqueo."
     ]
   ],
   "frecuentado": [
@@ -14925,6 +15075,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-19",
+      "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title5",
+      "art-20",
+      "Artículo 20. Exclusiones en el transporte internacional"
     ]
   ],
   "fronterizo": [
@@ -16109,6 +16271,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2000-3088",
+      "title3",
+      "art-17",
+      "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-1999-22895",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis."
     ]
   ],
   "fraccionados": [
@@ -16933,6 +17107,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-39",
       "Artículo 39. Consecuencias del cambio de residencia."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción de rendimientos netos en el régim"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-62",
+      "Artículo 62. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del recurso."
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de liquidación del recurso al"
+    ],
+    [
+      "BOE-A-1999-24570",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de cálculo del recurso en los"
     ]
   ],
   "frustrado": [
@@ -17585,6 +17789,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
+    ],
+    [
+      "BOE-A-1999-24785",
+      "title6",
+      "art-62",
+      "Artículo 62. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "franjas": [
@@ -19699,6 +19909,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-1",
+      "Artículo 1. Normas de referencia y definiciones."
     ]
   ],
   "frigorificas": [
@@ -22507,6 +22723,96 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-59",
+      "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-61",
+      "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-62",
+      "Artículo 62. Sellos u otros signos distintivos previame"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-63",
+      "Artículo 63. Emisiones de signos de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-64",
+      "Artículo 64. Medios de pago alternativos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-66",
+      "Artículo 66. Estampillas de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-67",
+      "Artículo 67. Franqueo de pago diferido."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-68",
+      "Artículo 68. Franqueo en destino."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-73",
+      "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-76",
+      "Artículo 76. Insuficiencia de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones en materia de franqueo."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-78",
+      "Artículo 78. Derecho exclusivo de distribución."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-79",
+      "Artículo 79. Distribución de sellos u otros medios de f"
     ]
   ],
   "fregeneda": [
@@ -24553,6 +24859,66 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-60",
+      "Artículo 60. Sistemas de pago."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-64",
+      "Artículo 64. Medios de pago alternativos."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-65",
+      "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-71",
+      "Artículo 71. Autorizaciones."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-72",
+      "Artículo 72. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-73",
+      "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-74",
+      "Artículo 74. Revocación."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-75",
+      "Artículo 75. Garantías de uso."
+    ],
+    [
+      "BOE-A-1999-24919",
+      "title4",
+      "art-76",
+      "Artículo 76. Insuficiencia de franqueo."
     ]
   ],
   "frigiliana": [
@@ -24611,6 +24977,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ],
   "fragmentadas": [
@@ -25173,6 +25545,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-31",
       "Artículo 31. Tratamiento especifico de RAEE."
+    ],
+    [
+      "BOE-A-1999-24786",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de la Ley"
     ]
   ],
   "frecuenta": [
@@ -25377,6 +25755,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ]
+  ],
+  "frf": [
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ]
+  ],
+  "frc": [
+    [
+      "BOE-A-2000-5011",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones de los vehículos."
+    ]
+  ],
+  "frontis": [
+    [
+      "BOE-A-1999-24786",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de interés general de determin"
     ]
   ]
 };

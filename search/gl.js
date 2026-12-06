@@ -2643,6 +2643,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-7",
       "Artículo 7. Mantenimiento de instalaciones y aparatos. "
+    ],
+    [
+      "BOE-A-1999-19686",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "globos": [
