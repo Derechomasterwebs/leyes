@@ -1507,6 +1507,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zambrano": [

@@ -13221,6 +13221,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Consultas previas de carácter potestativo."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ampliando": [
@@ -13903,6 +13909,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Técnicos sin dedicación profesional."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-57",
+      "Artículo 57. Comité de Recursos."
     ]
   ],
   "ampliables": [
@@ -15257,6 +15269,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-205",
+      "Artículo 205. Infracciones graves en materia de calidad"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-9",
+      "Artículo 9. Carácter preferente y de urgencia de los pr"
     ]
   ],
   "ampliaciones": [
@@ -21661,6 +21685,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ampliados": [
@@ -26813,6 +26843,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "amparado": [
@@ -27673,6 +27709,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-137",
+      "Artículo 137. Extinción del reconocimiento de la figura"
     ]
   ],
   "amparara": [
@@ -30235,6 +30277,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrumentos de ordenación de los recursos "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-46",
+      "Artículo 46. Declaración de utilidad pública y urgente "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-201",
+      "Artículo 201. Infracciones en materia de concentración "
     ]
   ],
   "amarres": [
@@ -31669,6 +31723,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especies pescables."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title1",
+      "art-3",
+      "Artículo 3. Colaboración institucional."
     ]
   ],
   "amplian": [
@@ -31899,6 +31965,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "amparen": [
@@ -34375,6 +34447,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción y revocación de la autorización."
     ]
   ],
   "amparadas": [
@@ -37071,6 +37149,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "amenace": [
@@ -37663,6 +37753,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
     ]
   ],
   "amiotrofica": [
@@ -42691,6 +42787,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "ambientalmente": [
@@ -43419,6 +43521,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-39",
+      "Artículo 39. Integración ambiental de la concentración "
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de cierre de parques eólicos."
     ]
   ],
   "amplificacion": [
@@ -46131,6 +46245,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
     ]
   ],
   "amc": [
@@ -46701,6 +46821,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-42",
       "Artículo 42. Proyectos sometidos a evaluación ambiental"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
     ]
   ],
   "americanos": [
@@ -47085,6 +47211,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-106",
       "Artículo 106. Comunicación en materia de salud pública."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-45",
+      "Artículo 45. Emisión de comunicados y recomendaciones."
     ]
   ],
   "aminoraciones": [
@@ -47675,6 +47807,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "am0409": [
@@ -47707,6 +47845,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0104": [
@@ -47731,6 +47875,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0432": [
@@ -47781,6 +47931,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0301": [
@@ -47795,6 +47951,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0418": [
@@ -47809,6 +47971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0402": [
@@ -47825,6 +47993,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0401": [
@@ -47833,6 +48007,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0414": [
@@ -47861,6 +48041,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0421": [
@@ -47869,6 +48055,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0404": [
@@ -47877,6 +48069,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0423": [
@@ -47899,6 +48097,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0103": [
@@ -47907,6 +48111,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0201": [
@@ -47915,6 +48125,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0406": [
@@ -47939,6 +48155,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0415": [
@@ -47953,6 +48175,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0413": [
@@ -47961,6 +48189,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "aminolevulinico": [
@@ -48039,6 +48273,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "amniocentesis": [
@@ -48773,6 +49013,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am403": [
@@ -48805,6 +49051,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0417": [
@@ -48813,6 +49065,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "am0420": [
@@ -48821,6 +49079,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ]
 };

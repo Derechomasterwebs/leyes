@@ -23741,6 +23741,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "jugadores": [
@@ -24481,6 +24487,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title14",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-54",
+      "Artículo 54. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificaciones relativas a los Tributos sob"
     ]
   ],
   "jugada": [
@@ -24549,6 +24609,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-28",
       "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "jugadas": [
@@ -36365,6 +36437,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-35",
       "Artículo 35. Retribuciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de la ley."
     ]
   ],
   "justificando": [
@@ -38987,6 +39065,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-43",
+      "Artículo 43. Colaboración y coordinación entre Administ"
     ]
   ],
   "jueces": [
@@ -45573,6 +45663,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición y composición de la Comisión de"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros y su designación"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title4",
+      "art-13",
+      "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
     ]
   ],
   "jurisdiccionalmente": [
@@ -49103,6 +49205,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-34",
       "Artículo 34. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "justificante": [
@@ -59341,6 +59449,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-36",
       "Artículo 36. Recogida de firmas."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "justificarla": [
@@ -60577,6 +60691,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-12",
       "Artículo 12. Identificación de los animales de compañía"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-39",
+      "Artículo 39. Educación para la salud."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-81",
+      "Artículo 81. Autorización o ratificación judicial."
     ]
   ],
   "juzguen": [
@@ -62587,6 +62713,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-126",
       "Artículo 126. Diligencias previas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición del tramo personal y familiar."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-52",
+      "Artículo 52. Resolución, forma de pago y justificación."
     ]
   ],
   "justipreciados": [
@@ -63025,6 +63169,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "justos": [
@@ -63891,6 +64041,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-48",
+      "Artículo 48. Expropiación de la finca."
     ]
   ],
   "justipreciaran": [
@@ -63975,6 +64131,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-23",
       "Artículo 23. Pago en especie de los justiprecios exprop"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "justificare": [
@@ -64427,6 +64589,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-80",
       "Artículo 80. Agentes de vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-8",
+      "Artículo 8. Simplificación de procedimientos."
     ]
   ],
   "junco": [
@@ -66227,6 +66395,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Socios."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de acceso."
     ]
   ],
   "jubilen": [
@@ -66453,6 +66627,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-28",
       "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "justiciable": [
@@ -66817,6 +66997,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-54",
       "Artículo 54. Participación que no determina la integrac"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la garantía."
     ]
   ],
   "julios": [
@@ -67287,6 +67473,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-45",
       "Artículo 45. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
     ]
   ],
   "judicializados": [
@@ -67377,6 +67569,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-27",
       "Artículo 27. Compensación de gastos en determinados sup"
+    ]
+  ],
+  "justificadoras": [
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-15",
+      "Artículo 15. Estatutos sociales."
     ]
   ]
 };

@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ts0005": [
@@ -129,6 +135,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "tsuga": [
@@ -177,6 +189,14 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title1",
       "art-1",
       "Artículo 1. Complemento de productividad extraordinario"
+    ]
+  ],
+  "ts0001": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ]
 };

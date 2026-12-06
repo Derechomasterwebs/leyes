@@ -14867,6 +14867,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-36",
       "Artículo 36. Protección civil."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-26",
+      "Artículo 26. Combatir el acoso y favorecer la visibilid"
     ]
   ],
   "notificado": [
@@ -28395,6 +28401,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
     ]
   ],
   "noventa": [
@@ -30645,6 +30657,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Orden de la Consejería d"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "normalmente": [
@@ -42529,6 +42547,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-56",
+      "Artículo 56. Patrimonio documental integrante del Patri"
     ]
   ],
   "nombren": [
@@ -45761,6 +45785,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
     ]
   ],
   "notablemente": [
@@ -48489,6 +48519,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-31",
       "Artículo 31. Plazo de resolución del expediente y órgan"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-12",
+      "Artículo 12. Notificación y publicación de la iniciació"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-16",
+      "Artículo 16. Notificación y publicación de la declaraci"
     ]
   ],
   "notoriamente": [
@@ -49323,6 +49365,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-94",
       "Artículo 94. Competencia."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-9",
+      "Artículo 9. Otras modificaciones sobre acceso a las viv"
     ]
   ],
   "nominales": [
@@ -49865,6 +49913,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Garantías procedimentales."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del régimen concertado."
     ]
   ],
   "notificados": [
@@ -51719,6 +51773,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-27",
       "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "noches": [
@@ -54383,6 +54443,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10-2",
       "Articulo 10 nonies. Acto de seguimiento e impulso de lo"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "novovicies": [
@@ -57947,6 +58013,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Cese del personal funcionario interino."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de abstención e inhibición."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-28",
+      "Artículo 28. Deberes de abstención y lealtad."
     ]
   ],
   "nombrada": [
@@ -59997,6 +60075,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-39",
       "Artículo 39. Sociedades anónimas deportivas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "notificandolo": [
@@ -61697,6 +61781,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Calificación de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 3/1999, de 10 de ma"
     ]
   ],
   "nocivos": [
@@ -63045,6 +63135,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-28",
+      "Artículo 28. Normas de disciplina social."
     ]
   ],
   "notificante": [
@@ -64209,6 +64305,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la disposición adicional oc"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-9",
+      "Artículo 9. Otras modificaciones sobre acceso a las viv"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-26",
+      "Artículo 26. Reducción de la duración del régimen legal"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-27",
+      "Artículo 27. Descalificación."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-34",
+      "Artículo 34. Duración del contrato."
     ]
   ],
   "notoriedad": [
@@ -66685,6 +66805,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-43",
       "Artículo 43. Medidas en materia de formación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "novedoso": [
@@ -67949,6 +68075,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de las campañas institucionales "
     ]
   ],
   "novedosas": [
@@ -68383,6 +68515,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-49",
       "Artículo 49. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-172",
+      "Artículo 172. Del Defensor de la cadena alimentaria."
     ]
   ],
   "nominaciones": [
@@ -69787,6 +69925,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Publicidad exterior e interior en materia "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
     ]
   ],
   "novedosa": [
@@ -71269,6 +71413,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos humanos del sistema de I+D+i de C"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-45",
+      "Artículo 45. Formación y divulgación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-46",
+      "Artículo 46. Aulas del río."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la figura del emprendedor en el "
     ]
   ],
   "novarse": [
@@ -73651,6 +73813,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-52",
       "Artículo 52. Vertebración del sector."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas de información y formación del per"
     ]
   ],
   "nom": [

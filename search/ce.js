@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
     ]
   ],
   "ceuta": [
@@ -15881,6 +15887,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
     ]
   ],
   "cebo": [
@@ -16339,6 +16351,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-56",
+      "Artículo 56. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-64",
+      "Artículo 64. Presas y pasos piscícolas."
     ]
   ],
   "censo": [
@@ -20103,6 +20127,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Organización."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-27",
+      "Artículo 27. Creación."
     ]
   ],
   "certificar": [
@@ -21799,6 +21829,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Información sobre altos cargos y sobre el "
+    ],
+    [
+      "BOE-A-2013-11336",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cedidas": [
@@ -27723,6 +27759,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-42",
       "Artículo 42. Registro de Instalaciones Deportivas de la"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "celeridad": [
@@ -30449,6 +30491,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesionario": [
@@ -32145,6 +32193,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Elección y cese."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-34",
+      "Artículo 34. Convocatoria de la asamblea general."
     ]
   ],
   "cesar": [
@@ -34395,6 +34449,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-36",
+      "Artículo 36. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-45",
+      "Artículo 45. Elección de los consejeros."
     ]
   ],
   "cerrado": [
@@ -36981,6 +37053,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos."
     ]
   ],
   "cesado": [
@@ -38329,6 +38407,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-156",
       "Artículo 156. Régimen económico."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-111",
+      "Artículo 111. Régimen económico."
     ]
   ],
   "cesionarias": [
@@ -39823,6 +39925,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-13",
+      "Artículo 13. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-40",
+      "Artículo 40. Acta de la asamblea general."
     ]
   ],
   "celebrarlo": [
@@ -42395,6 +42509,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-59",
       "Artículo 59. Elección y nombramiento del comisionado o "
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-4",
+      "Artículo 4. Duración del mandato y sustitución."
     ]
   ],
   "cesa": [
@@ -43279,6 +43399,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-45",
       "Artículo 45. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-107",
+      "Artículo 107. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-11",
+      "Artículo 11. Trabajos agrícolas."
     ]
   ],
   "cedido": [
@@ -44981,6 +45113,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-30",
+      "Artículo 30. Concepto."
     ]
   ],
   "certificaran": [
@@ -45115,6 +45259,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-49",
       "Artículo 49. Funcionamiento."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-61",
+      "Artículo 61. Aspectos generales de coordinación."
     ]
   ],
   "centrales": [
@@ -58035,6 +58185,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-36",
       "Artículo 36. Parque público de vivienda en alquiler."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "cero": [
@@ -59415,6 +59571,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Sistema de gestión de la accesibilidad uni"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-12",
+      "Artículo 12. Anulación de distinciones, nombramientos, "
     ]
   ],
   "certifique": [
@@ -60125,6 +60287,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-61",
+      "Artículo 61. Aspectos generales de coordinación."
     ]
   ],
   "centesima": [
@@ -62275,6 +62443,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-49",
       "Artículo 49. Investigación e innovación en servicios so"
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-31",
+      "Artículo 31. Evaluación de las políticas públicas: conc"
     ]
   ],
   "cesaran": [
@@ -63847,6 +64021,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-21",
       "Artículo 21. Marca de garantía Alimentos del Paraíso Na"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-154",
+      "Artículo 154. Marca de garantía «Tierra de Sabor»."
     ]
   ],
   "cesare": [
@@ -66183,6 +66363,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-16",
+      "Artículo 16. Penal del Fuerte Alfonso XII."
     ]
   ],
   "cesan": [
@@ -67751,6 +67937,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Priorización de la prevención y protección "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones de vacunación y programas de dete"
     ]
   ],
   "celebran": [
@@ -67939,6 +68131,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y deberes del presidente."
     ]
   ],
   "cerebrales": [
@@ -68441,6 +68639,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley y conceptos utilizados."
     ]
   ],
   "cederse": [
@@ -69037,6 +69241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-56",
       "Artículo 56. Confidencialidad."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-33",
+      "Artículo 33. Cambios de titularidad: supuestos especial"
     ]
   ],
   "cercanas": [
@@ -69727,6 +69937,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "ceso": [
@@ -70101,6 +70317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-71",
       "Artículo 71. Iniciación."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-62",
+      "Artículo 62. Prescripción de las infracciones."
     ]
   ],
   "cercas": [
@@ -70951,6 +71173,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-63",
+      "Artículo 63. Canales de derivación."
     ]
   ],
   "cervezas": [
@@ -71039,6 +71267,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-33",
+      "Artículo 33. Clases de asamblea general."
     ]
   ],
   "ceros": [
@@ -75345,6 +75579,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "certificable": [
@@ -77109,6 +77349,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones sanitarias específicas para lo"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-44",
+      "Artículo 44. Transmisión ínter vivos del derecho del ar"
     ]
   ],
   "centimos": [
@@ -78173,6 +78419,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho y la acción de pescar."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-56",
+      "Artículo 56. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-61",
+      "Artículo 61. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "centralizadamente": [
@@ -79043,6 +79319,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-142",
       "Artículo 142. Mandato."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-104",
+      "Artículo 104. Baja obligatoria por causas económicas, t"
     ]
   ],
   "censados": [
@@ -80671,6 +80953,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-140",
+      "Artículo 140. Verificación del cumplimiento del pliego "
     ]
   ],
   "centrifugacion": [
@@ -81189,6 +81477,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "cestones": [
@@ -81723,6 +82023,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-126",
       "Artículo 126. Extinción."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-82",
+      "Artículo 82. Información a los socios sobre la fusión."
     ]
   ],
   "cenelec": [
@@ -83019,6 +83325,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-91",
       "Artículo 91. Planes de inspección deportiva."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-26",
+      "Artículo 26. Combatir el acoso y favorecer la visibilid"
     ]
   ],
   "certificante": [
@@ -86477,6 +86789,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Contratación accesible a las pymes y empre"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "cerrarlas": [
@@ -86937,6 +87255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-153",
       "Artículo 153. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto y ámbito."
     ]
   ],
   "centrar": [
@@ -87993,6 +88317,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas específicas para las competiciones"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-54",
+      "Artículo 54. Cebado de las aguas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "certera": [
@@ -88475,6 +88811,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Domicilio social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y domicilio social."
     ]
   ],
   "censurados": [
@@ -88507,6 +88849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-125",
       "Artículo 125. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-56",
+      "Artículo 56. Cuentas anuales e informe de gestión."
     ]
   ],
   "cetareas": [
@@ -88885,6 +89233,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-121",
       "Artículo 121. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
     ]
   ],
   "ceacog": [
@@ -89285,6 +89639,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title14",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-53",
+      "Artículo 53. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-55",
+      "Artículo 55. Competencia para el ejercicio de la potest"
     ]
   ],
   "centralizan": [
@@ -90497,6 +90863,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "centilitro": [
@@ -90645,6 +91023,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
     ]
   ],
   "cercenen": [
@@ -91535,6 +91919,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "cefaleas": [
@@ -92439,6 +92829,50 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "certero": [
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-85",
+      "Artículo 85. Registro de establecimientos alimentarios."
+    ]
+  ],
+  "cequiaje": [
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-32",
+      "Artículo 32. Objeto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-38",
+      "Artículo 38. Otras obligaciones económicas."
+    ]
+  ],
+  "censataria": [
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
+    ]
+  ],
+  "ceb": [
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del capítulo I del título II d"
     ]
   ]
 };

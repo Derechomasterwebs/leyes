@@ -2067,6 +2067,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "umbilicales": [

@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "oxodegradable": [
@@ -1279,6 +1285,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "oxidados": [

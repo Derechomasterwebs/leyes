@@ -5485,6 +5485,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "isquemia": [

@@ -601,6 +601,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-65",
       "Artículo 65. Incrementos retributivos."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title5",
+      "art-24",
+      "Artículo 24. Preferencia del uso de los medios electrón"
     ]
   ],
   "globales": [

@@ -4627,6 +4627,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-21",
       "Artículo 21. Obligaciones de los usuarios de las biblio"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-89",
+      "Artículo 89. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen del personal al servicio de las ma"
     ]
   ],
   "guardadoras": [
@@ -12803,6 +12815,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de las y los artistas, intérprete"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y deberes del presidente."
     ]
   ],
   "guarderia": [
@@ -15403,6 +15421,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
     ]
   ],
   "guiara": [
@@ -16539,6 +16563,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-77",
       "Artículo 77. De los guardas de caza de los cotos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-71",
+      "Artículo 71. Guardas Particulares de Campo."
     ]
   ],
   "guinovart": [
@@ -16773,6 +16809,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-38",
+      "Artículo 38. Otras obligaciones económicas."
     ]
   ],
   "guarismos": [

@@ -19559,6 +19559,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-40",
       "Artículo 40. Designación de varios comisarios."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-43",
+      "Artículo 43. Naturaleza, competencias y representación "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-49",
+      "Artículo 49. Delegación de facultades del consejo recto"
     ]
   ],
   "maniobras": [
@@ -25947,6 +25965,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-9",
       "Artículo 9. Financiación y aplicación de las posibles d"
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-9",
+      "Artículo 9. Memoria de las actividades."
     ]
   ],
   "marcadas": [
@@ -26567,6 +26591,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Planes Sectoriales y/o territoriales de Se"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión privada de los mercados y mercadil"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title4",
+      "art-40",
+      "Artículo 40. El sistema integrado de orientación a lo l"
     ]
   ],
   "matricula": [
@@ -35349,6 +35385,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
     ]
   ],
   "manejo": [
@@ -61575,6 +61623,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-4",
       "Artículo 4. Objetivos de la actividad urbanística públi"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-129",
+      "Artículo 129. Objeto y normas aplicables."
     ]
   ],
   "mandatarios": [
@@ -77893,6 +77947,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-27",
       "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-16",
+      "Artículo 16. Personas obligadas a prestar alimentos."
     ]
   ],
   "madres": [
@@ -81677,6 +81737,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-36",
       "Artículo 36. Características del cargo de comisario y p"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-41",
+      "Artículo 41. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen del personal al servicio de las ma"
     ]
   ],
   "manteniendose": [
@@ -82453,6 +82525,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-59",
       "Artículo 59. Modificación del artículo 114 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-19",
+      "Artículo 19. Ampliación del periodo de amortización de "
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-17",
+      "Artículo 17. Agrupaciones para el sostenimiento de Cuer"
     ]
   ],
   "mantenidos": [
@@ -86413,6 +86503,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Adaptación de convenios, acuerdos y demás i"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "malversacion": [
@@ -86691,6 +86787,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones."
     ]
   ],
   "matematica": [
@@ -87095,6 +87203,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del capítulo I del título II d"
     ]
   ],
   "materializacion": [
@@ -90363,6 +90477,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-38",
       "Artículo 38. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-74",
+      "Artículo 74. Fondo de Formación y Promoción."
     ]
   ],
   "marcan": [
@@ -91461,6 +91587,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-16",
       "Artículo 16. Aceptación y renuncia de los miembros del "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "maestranzas": [
@@ -93009,6 +93147,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Órganos sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-36",
+      "Artículo 36. Constitución de la asamblea general."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-43",
+      "Artículo 43. Naturaleza, competencias y representación "
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-44",
+      "Artículo 44. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen del personal al servicio de las ma"
     ]
   ],
   "manifestados": [
@@ -95107,6 +95269,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-9",
       "Artículo 9. Guarda y custodia de los hijos e hijas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-85",
+      "Artículo 85. Infrautilización del suelo agrario."
     ]
   ],
   "manuales": [
@@ -102181,6 +102349,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Coordinación y colaboración entre los ámbi"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de aplicación e interp"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "maltratadas": [
@@ -102371,6 +102551,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-25",
       "Artículo 25. Reconocimiento como gran mecenas."
+    ],
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Fernando "
     ]
   ],
   "manutencion": [
@@ -104267,6 +104453,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-122",
       "Artículo 122. Modificación del acogimiento."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "masiva": [
@@ -104647,6 +104839,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "materializar": [
@@ -110417,6 +110615,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "mallorca": [
@@ -113193,6 +113397,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-56",
+      "Artículo 56. Patrimonio documental integrante del Patri"
     ]
   ],
   "mareografos": [
@@ -114309,6 +114519,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
     ]
   ],
   "mantenerlo": [
@@ -117817,6 +118033,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Ejercicio de la coordinación de servicios m"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-55",
+      "Artículo 55. Naturaleza y funciones del órgano de inter"
     ]
   ],
   "materializaciones": [
@@ -122253,6 +122475,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-30",
       "Artículo 30. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-27",
+      "Artículo 27. Mandatario o mandataria."
     ]
   ],
   "mandara": [
@@ -124533,6 +124761,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-25",
+      "Artículo 25. Sistemas de información."
     ]
   ],
   "maeztu": [
@@ -125421,6 +125655,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-31",
+      "Artículo 31. Premios o distinciones a la artesanía de l"
     ]
   ],
   "maestros": [
@@ -128141,6 +128381,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-29",
       "Artículo 29. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
     ]
   ],
   "marquista": [
@@ -128185,6 +128431,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-62",
       "Artículo 62. Toma de muestras."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
     ]
   ],
   "marquistas": [
@@ -133155,6 +133407,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-61",
+      "Artículo 61. Obligaciones de los propietarios y poseedo"
     ]
   ],
   "manuscritos": [
@@ -134163,6 +134427,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-11",
       "Artículo 11. Instrucciones previas."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-21",
+      "Artículo 21. Garantía de cumplimiento de las instruccio"
     ]
   ],
   "mama": [
@@ -134219,6 +134489,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "manifestarse": [
@@ -135989,6 +136265,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-34",
       "Artículo 34. Apoyo a la internacionalización de la soci"
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-2",
+      "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
     ]
   ],
   "maestras": [
@@ -137589,6 +137871,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-17",
       "Artículo 17. Sistemas generales en asentamientos rurale"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
     ]
   ],
   "manipulables": [
@@ -142085,6 +142373,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-148",
+      "Artículo 148. Funciones."
     ]
   ],
   "marchamadores": [
@@ -143655,6 +143949,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "manteniendolos": [
@@ -146495,6 +146795,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Escolarización en centros de educación esp"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "mangueras": [
@@ -148753,6 +149059,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento oficial de la condición de m"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "marchas": [
@@ -151197,6 +151509,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el ejercicio de la activida"
     ]
   ],
   "marchar": [
@@ -151591,6 +151909,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación del personal docente."
     ]
   ],
   "materializandose": [
@@ -152927,6 +153251,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-83",
       "Artículo 83. Documentación."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-27",
+      "Artículo 27. Mandatario o mandataria."
     ]
   ],
   "maut": [
@@ -155659,6 +155989,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "market": [
@@ -157457,6 +157793,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-3",
       "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación del personal docente."
     ]
   ],
   "matematicamente": [
@@ -159999,6 +160341,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title1",
+      "art-3",
+      "Artículo 3. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo Regional del Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-23",
+      "Artículo 23. Deber de conservación y uso."
     ]
   ],
   "mafias": [
@@ -160153,6 +160513,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantía de la segunda opinión médica."
     ]
   ],
   "maligna": [
@@ -160173,6 +160539,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "malignidad": [
@@ -160215,6 +160587,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "macroglobulina": [
@@ -162219,6 +162597,22 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio, por las Entidades Locales, de co"
+    ]
+  ],
+  "malfuncion": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "manipularla": [
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-22",
+      "Artículo 22. Pago del precio."
     ]
   ]
 };

@@ -6663,6 +6663,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Entidades."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-11",
+      "Artículo 11. Tutorización."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-35",
+      "Artículo 35. Programas de apoyo."
     ]
   ],
   "tutorizado": [
@@ -7495,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-34",
+      "Artículo 34. Medidas de apoyo."
     ]
   ],
   "tutora": [
@@ -20495,6 +20513,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-26",
       "Artículo 26. Infraestructuras en túnel."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "turquesa": [
@@ -21627,6 +21651,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-21",
+      "Artículo 21. Declaración de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-22",
+      "Artículo 22. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-23",
+      "Artículo 23. Control y gestión de valores y de activos "
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-30",
+      "Artículo 30. Alcance de la incompatibilidad."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de convivencia. Criterios y reglas "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-15",
+      "Artículo 15. Edad."
     ]
   ],
   "tutelando": [
@@ -24377,6 +24437,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title18",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "tutelante": [
@@ -25885,6 +25951,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "tutoras": [
@@ -26721,6 +26799,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-93",
       "Artículo 93. Sustitución de sanciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-31",
+      "Artículo 31. Capacidad."
     ]
   ],
   "turbinacion": [
@@ -27629,6 +27713,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "tuberosum": [
@@ -28271,6 +28361,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "tupidos": [
@@ -28553,6 +28649,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-15",
       "Artículo 15. Tutela de una institución museística."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "turnada": [
@@ -30765,6 +30867,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

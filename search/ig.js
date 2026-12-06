@@ -4651,6 +4651,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-32",
       "Artículo 32. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-131",
+      "Artículo 131. Objeto y régimen jurídico."
     ]
   ],
   "iglesia": [
@@ -5373,6 +5385,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-10",
       "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 6/1986, de 28 de no"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "ignorancia": [
@@ -5543,6 +5567,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-60",
       "Artículo 60. Responsabilidades de las infracciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-29",
+      "Artículo 29. Responsabilidad por el cálculo alzado o al"
     ]
   ],
   "igualitaria": [
@@ -6163,6 +6193,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidad del Sistema Público de Servicios "
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-31",
+      "Artículo 31. Fomento de la igualdad en los medios de co"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la igualdad en las nuevas tecno"
     ]
   ],
   "igc": [
@@ -9055,6 +9097,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "iga": [
@@ -9071,6 +9119,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "igf1": [

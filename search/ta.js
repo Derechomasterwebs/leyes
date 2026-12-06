@@ -7175,6 +7175,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-51",
       "Artículo 51. Apartamiento y preterición de legitimarios"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-61",
+      "Artículo 61. Personas responsables."
     ]
   ],
   "tareas": [
@@ -12199,6 +12205,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo electoral."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-57",
+      "Artículo 57. Declaración de utilidad pública y urgente "
+    ],
+    [
+      "BOE-A-2013-11336",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos en el ejercicio de la función doce"
     ]
   ],
   "tasacion": [
@@ -18345,6 +18363,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-29",
       "Artículo 29. Tasaciones, valoraciones e informes técnic"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-29",
+      "Artículo 29. Peritaciones y tasaciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-52",
+      "Artículo 52. Junta de Valoración y Adquisición de Biene"
     ]
   ],
   "tarifa": [
@@ -32345,6 +32375,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Información personalizada."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-31",
+      "Artículo 31. Naturaleza, requisitos específicos y durac"
     ]
   ],
   "tasan": [
@@ -33711,6 +33747,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-201",
+      "Artículo 201. Infracciones en materia de concentración "
     ]
   ],
   "tarifados": [
@@ -33989,6 +34031,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Reconocimiento de la condición de autoridad"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-18",
+      "Artículo 18. Aforos."
     ]
   ],
   "tas": [
@@ -36677,6 +36725,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-59",
+      "Artículo 59. Tallas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "tallas": [
@@ -36781,6 +36841,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-59",
+      "Artículo 59. Tallas."
     ]
   ],
   "tacos": [
@@ -37081,6 +37147,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-42",
       "Artículo 42. Proyectos sometidos a evaluación ambiental"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-35",
+      "Artículo 35. Modificación de la Ley 7/2006, de 22 de ju"
     ]
   ],
   "tarifican": [
@@ -38953,6 +39025,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Tasa 05 por servicios en"
     ]
   ],
   "taludes": [

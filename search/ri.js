@@ -4183,6 +4183,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 10/2013, de 16 de d"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title5",
+      "art-26",
+      "Artículo 26. Secciones."
+    ],
+    [
+      "BOE-A-2014-7326",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Colegio Profesional de Educado"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-131-quater",
+      "Artículo 131 quater. Registro de operadores de establec"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-99",
+      "Artículo 99. Clasificación y normas generales."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-23",
+      "Artículo 23. Deber de conservación y uso."
     ]
   ],
   "rinones": [
@@ -5695,6 +5731,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-46",
+      "Artículo 46. Prevención de la enfermedad."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title3",
+      "art-11",
+      "Artículo 11. Dictámenes."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "ritmo": [
@@ -6237,6 +6303,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. El control parlamentario."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-69",
+      "Artículo 69. Visita a las instalaciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-71",
+      "Artículo 71. Prueba del instrumental."
     ]
   ],
   "rigen": [
@@ -11493,6 +11571,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-25",
       "Artículo 25. Fianza en suministros y servicios."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-50",
+      "Artículo 50. Declaración judicial o administrativa."
     ]
   ],
   "rigurosa": [
@@ -11783,6 +11867,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-15",
       "Artículo 15. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito educativo."
     ]
   ],
   "riqueza": [
@@ -13371,6 +13461,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
     ]
   ],
   "rio": [
@@ -14571,6 +14667,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "rieles": [
@@ -15463,6 +15565,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "ritmos": [
@@ -16821,6 +16929,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-17",
       "Artículo 17. Tasa por servicios administrativos inheren"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de juegos y apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la Tasa 19 por prestación "
     ]
   ],
   "rinda": [
@@ -17105,6 +17237,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperativas y economatos."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "rina": [
@@ -18489,6 +18627,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "rindio": [
@@ -19547,6 +19691,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-72",
       "Artículo 72. Subrogación de derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-105",
+      "Artículo 105. De la subasta pública."
     ]
   ],
   "riojanos": [
@@ -19741,6 +19891,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la innovación."
     ]
   ],
   "riojanas": [
@@ -21877,6 +22039,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-15",
       "Artículo 15. Órganos competentes para la resolución del"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
     ]
   ],
   "rivadedeva": [
@@ -22665,6 +22839,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "rizolisis": [
@@ -22987,6 +23167,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-15",
       "Artículo 15. Prestación: alcance y procedimiento."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-33",
+      "Artículo 33. Criterios de aplicación en el caso de acce"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-37",
+      "Artículo 37. Resolución."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-41",
+      "Artículo 41. Tramitación abreviada."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-54",
+      "Artículo 54. Proyecto de integración social."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-59",
+      "Artículo 59. Funciones de los equipos."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title6",
+      "art-80",
+      "Artículo 80. Seguimiento."
     ]
   ],
   "ris3": [
@@ -23015,6 +23237,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ]
+  ],
+  "rinoplastia": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

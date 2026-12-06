@@ -13359,6 +13359,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-24",
       "Artículo 24. Derecho de información y grabación."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "grabacion": [
@@ -19465,6 +19471,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title13",
       "art-141",
       "Artículo 141. Composición."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección de los Servicios Jurídicos."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "grabarse": [
@@ -21983,6 +22007,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-58",
       "Artículo 58. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title4",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-72",
+      "Artículo 72. Concepto de infracción y clasificación."
     ]
   ],
   "grandes": [
@@ -29861,6 +29903,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "gratuitamente": [
@@ -32811,6 +32859,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-108",
+      "Artículo 108. Condiciones de alzado."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
     ]
   ],
   "gravadas": [
@@ -33671,6 +33731,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-19",
       "Artículo 19. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones sobre prohibiciones y limit"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ],
   "gravado": [
@@ -34063,6 +34135,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-29",
       "Artículo 29. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-37",
+      "Artículo 37. Actualización y revisión de la renta."
     ]
   ],
   "graven": [
@@ -34959,6 +35037,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-26",
       "Artículo 26. Tasas y precios públicos."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-21",
+      "Artículo 21. Declaración de bienes y derechos patrimoni"
     ]
   ],
   "granalla": [
@@ -38841,6 +38925,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-34",
       "Artículo 34. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-31",
+      "Artículo 31. Naturaleza, requisitos específicos y durac"
     ]
   ],
   "granjas": [
@@ -39775,6 +39865,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Tasas y precios públicos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-38",
+      "Artículo 38. Otras obligaciones económicas."
     ]
   ],
   "grad": [
@@ -41705,6 +41801,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-24",
       "Artículo 24. Derecho de información y grabación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-154",
+      "Artículo 154. Marca de garantía «Tierra de Sabor»."
     ]
   ],
   "granada": [
@@ -44373,6 +44475,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "gramanet": [
@@ -45173,6 +45281,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-42",
+      "Artículo 42. De las obligaciones de las personas benefi"
     ]
   ],
   "grifos": [
@@ -46633,6 +46747,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-98",
       "Artículo 98. Composición."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-65",
+      "Artículo 65. Criterios para la graduación de las sancio"
     ]
   ],
   "gravasen": [
@@ -47853,6 +47973,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title6",
+      "art-65",
+      "Artículo 65. Graduación de las sanciones."
     ]
   ],
   "grgs": [
@@ -48839,6 +48965,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd951": [
@@ -48867,6 +48999,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd482": [
@@ -48895,6 +49033,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd198": [
@@ -48923,6 +49067,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd163": [
@@ -48971,6 +49121,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd120": [
@@ -49005,6 +49161,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd607": [
@@ -49061,6 +49223,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd057": [
@@ -49081,6 +49249,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd261": [
@@ -49095,6 +49269,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd861": [
@@ -49123,6 +49303,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd740": [
@@ -49137,6 +49323,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd588": [
@@ -49157,6 +49349,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd220": [
@@ -49191,6 +49389,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd511": [
@@ -49239,6 +49443,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd005": [
@@ -49335,6 +49545,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd041": [
@@ -49411,6 +49627,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd135": [
@@ -49439,6 +49661,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd424": [
@@ -49453,6 +49681,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd193": [
@@ -49523,6 +49757,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd481": [
@@ -49557,6 +49797,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd023": [
@@ -49851,6 +50097,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd140": [
@@ -49899,6 +50151,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd248": [
@@ -49947,6 +50205,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd426": [
@@ -50015,6 +50279,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd483": [
@@ -50057,6 +50327,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd320": [
@@ -50139,6 +50415,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd246": [
@@ -50229,6 +50511,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd753": [
@@ -50249,6 +50537,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd048": [
@@ -50289,6 +50583,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd221": [
@@ -50303,6 +50603,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd309": [
@@ -50317,6 +50623,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd447": [
@@ -50413,6 +50725,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd623": [
@@ -50433,6 +50751,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd004": [
@@ -50469,6 +50793,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd693": [
@@ -50525,6 +50855,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd691": [
@@ -50567,6 +50903,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd310": [
@@ -50581,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd812": [
@@ -50663,6 +51011,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd911": [
@@ -50691,6 +51045,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd752": [
@@ -50705,6 +51065,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd759": [
@@ -50779,6 +51145,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd813": [
@@ -50813,6 +51185,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd143": [
@@ -50847,6 +51225,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd095": [
@@ -50875,6 +51259,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd563": [
@@ -50889,6 +51279,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd070": [
@@ -51033,6 +51429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd625": [
@@ -51067,6 +51469,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd225": [
@@ -51115,6 +51523,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd205": [
@@ -51169,6 +51583,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd614": [
@@ -51197,6 +51617,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd811": [
@@ -51329,6 +51755,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd470": [
@@ -51405,6 +51837,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd020": [
@@ -51461,6 +51899,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd383": [
@@ -51489,6 +51933,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd621": [
@@ -51531,6 +51981,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd161": [
@@ -51545,6 +52001,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd226": [
@@ -51559,6 +52021,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd930": [
@@ -51661,6 +52129,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd518": [
@@ -51869,6 +52343,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd315": [
@@ -51883,6 +52363,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd724": [
@@ -51967,6 +52453,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd542": [
@@ -52063,6 +52555,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd530": [
@@ -52181,6 +52679,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd484": [
@@ -52345,6 +52849,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd384": [
@@ -52497,6 +53007,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd229": [
@@ -52799,6 +53315,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd636": [
@@ -52893,6 +53415,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd093": [
@@ -52983,6 +53511,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd082": [
@@ -53025,6 +53559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd792": [
@@ -53135,6 +53675,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd097": [
@@ -53183,6 +53729,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd517": [
@@ -53347,6 +53899,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd793": [
@@ -53361,6 +53919,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd514": [
@@ -53431,6 +53995,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd589": [
@@ -53451,6 +54021,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd776": [
@@ -53499,6 +54075,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd775": [
@@ -53593,6 +54175,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd446": [
@@ -53607,6 +54195,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd203": [
@@ -53677,6 +54271,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd362": [
@@ -53691,6 +54291,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd460": [
@@ -53781,6 +54387,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd228": [
@@ -53803,6 +54415,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd139": [
@@ -53837,6 +54455,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd480": [
@@ -53867,6 +54491,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd241": [
@@ -53935,6 +54565,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd098": [
@@ -54425,6 +55061,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd806": [
@@ -54593,6 +55235,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd702": [
@@ -54657,6 +55305,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd125": [
@@ -54697,6 +55351,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd629": [
@@ -54769,6 +55429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd366": [
@@ -54825,6 +55491,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd559": [
@@ -54865,6 +55537,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd586": [
@@ -54993,6 +55671,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd323": [
@@ -55001,6 +55685,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd706": [
@@ -55025,6 +55715,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd014": [
@@ -55097,6 +55793,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd329": [
@@ -55137,6 +55839,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd101": [
@@ -55201,6 +55909,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd209": [
@@ -55209,6 +55923,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd584": [
@@ -55217,6 +55937,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd619": [
@@ -55345,6 +56071,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd562": [
@@ -55353,6 +56085,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd036": [
@@ -55369,6 +56107,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd901": [
@@ -55481,6 +56225,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd888": [
@@ -55553,6 +56303,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd398": [
@@ -55569,6 +56325,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd373": [
@@ -55697,6 +56459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd567": [
@@ -55705,6 +56473,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "grd450": [
@@ -55753,6 +56527,886 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "grd491": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd063": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd877": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd168": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd628": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd585": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd006": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd289": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd369": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd064": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd339": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd568": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd783": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd582": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd250": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd638": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd072": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd106": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd641": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd878": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd378": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd129": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd268": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd606": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd800": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd078": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd543": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd790": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd778": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd219": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd083": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd822": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd187": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd455": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd761": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd579": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd538": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd293": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd319": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd887": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd819": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd712": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd578": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd328": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd533": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd352": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd615": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd266": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd539": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd572": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd408": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd898": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd274": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd556": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd553": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd195": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd159": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd715": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd799": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd617": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd587": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd265": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd414": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd573": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd292": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd744": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd011": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd820": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd096": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd112": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd801": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd493": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd787": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd610": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd605": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd627": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd440": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd212": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd879": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd330": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd439": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd624": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd730": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd551": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd797": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd062": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd152": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd153": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd821": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd157": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd239": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd084": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd269": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd616": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd077": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd780": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd275": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd576": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd432": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd823": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd882": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd552": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd635": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd555": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd880": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd900": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd701": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd881": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd703": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "grd737": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

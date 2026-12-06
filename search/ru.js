@@ -4121,6 +4121,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-30",
       "Artículo 30. Modificación de la Ley 9/2010, de 30 de ag"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "rurales": [
@@ -6761,6 +6767,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-25",
       "Artículo 25. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-35",
+      "Artículo 35. Autorización de demolición en bienes catal"
     ]
   ],
   "ruptura": [
@@ -12273,6 +12291,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-34",
+      "Artículo 34. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-35",
+      "Artículo 35. Tipos de concentración parcelaria."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-32",
+      "Artículo 32. Objeto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-38",
+      "Artículo 38. Otras obligaciones económicas."
     ]
   ],
   "ruinas": [
@@ -13563,6 +13611,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-64",
       "Artículo 64. Actividades arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "ruralidad": [
@@ -13665,6 +13719,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-132",
       "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de riesgos."
     ]
   ],
   "rusia": [
@@ -14641,6 +14701,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "rutina": [

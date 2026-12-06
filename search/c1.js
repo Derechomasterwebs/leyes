@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["c1"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "c1i": [

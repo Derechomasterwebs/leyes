@@ -7083,6 +7083,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de valoración y justificación de"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros museísticos dependientes de la Com"
     ]
   ],
   "asistencia": [
@@ -15641,6 +15647,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
     ]
   ],
   "asegurar": [
@@ -30063,6 +30075,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-69",
       "Artículo 69. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-58",
+      "Artículo 58. Territorialización."
     ]
   ],
   "aspecto": [
@@ -41779,6 +41797,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestación del servicio."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-71",
+      "Artículo 71. Distribución de excedentes."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-102",
+      "Artículo 102. Periodo de prueba para nuevos socios."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema educativo no universitario."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "asumiendo": [
@@ -65321,6 +65375,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-27",
       "Artículo 27. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-39",
+      "Artículo 39. Programas de apoyo."
     ]
   ],
   "asesoria": [
@@ -66579,6 +66639,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-61",
       "Artículo 61. Retribuciones del personal funcionario en "
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
     ]
   ],
   "asignen": [
@@ -72779,6 +72845,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-47",
       "Artículo 47. Potestades."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-149",
+      "Artículo 149. Principios generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-150",
+      "Artículo 150. Uniones de cooperativas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-17",
+      "Artículo 17. Agrupaciones para el sostenimiento de Cuer"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-42",
+      "Artículo 42. Las mancomunidades de interés general urba"
     ]
   ],
   "asume": [
@@ -76305,6 +76401,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-117",
       "Artículo 117. Marco de relación financiera."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-49",
+      "Artículo 49. Proyecto de reordenación."
     ]
   ],
   "asamblearios": [
@@ -82571,6 +82673,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Financiación institucional de las actuacio"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor Regional de Artesanía."
     ]
   ],
   "asignable": [
@@ -84293,6 +84401,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10-decies",
       "Articulo 10 decies. Carpeta Digital UNAI"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-4",
+      "Artículo 4. Defensa de autoridades y empleados públicos"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-66",
+      "Artículo 66. Itinerario de inserción sociolaboral."
     ]
   ],
   "asegurables": [
@@ -89045,6 +89165,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. Asentamientos irregulares."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-36",
+      "Artículo 36. Modificación de la Ley 15/2006, de 28 de d"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "asilo": [
@@ -90687,6 +90819,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-48",
       "Artículo 48. Familias con personas con discapacidad."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "asegurarles": [
@@ -93295,6 +93433,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-61",
+      "Artículo 61. Adopción de medidas urgentes."
     ]
   ],
   "ascienda": [
@@ -93429,6 +93573,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-251",
       "Artículo 251. Pago en metálico de los costes de la actu"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
     ]
   ],
   "ascender": [
@@ -95301,6 +95451,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Igualdad de género y composición equilibrad"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
     ]
   ],
   "asignarle": [
@@ -95557,6 +95713,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title13",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los pacientes inscritos en"
     ]
   ],
   "asocios": [
@@ -95571,6 +95733,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-37",
+      "Artículo 37. Las mancomunidades de interés general rura"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-58",
+      "Artículo 58. Apoyo económico a las mancomunidades de in"
     ]
   ],
   "aspiraciones": [
@@ -96125,6 +96299,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-3",
       "Artículo 3. Ejercicio de competencias propias de los Mu"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones de los servicios de orientación."
     ]
   ],
   "asumiendolas": [
@@ -101599,6 +101785,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestación del servicio."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
     ]
   ],
   "aseguraba": [
@@ -102125,6 +102317,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-42",
+      "Artículo 42. Grupo Auxiliar de Trabajo."
     ]
   ],
   "asignandoseles": [
@@ -103393,6 +103591,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Del Consejo Asesor Regional de la Actividad"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-14",
+      "Artículo 14. Órganos colegiados y unipersonales"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-17",
+      "Artículo 17. Las comisiones de trabajo o asesoras."
     ]
   ],
   "asumirse": [
@@ -104211,6 +104427,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
     ]
   ],
   "asociase": [
@@ -109213,6 +109435,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-36",
       "Artículo 36. Símbolo internacional de accesibilidad."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "aspiradoras": [
@@ -111207,6 +111435,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-196",
       "Artículo 196. Fines."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-150",
+      "Artículo 150. Uniones de cooperativas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-152",
+      "Artículo 152. Confederación de Cooperativas de Cantabri"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
     ]
   ],
   "asesoraran": [
@@ -111457,6 +111703,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-42",
+      "Artículo 42. Las mancomunidades de interés general urba"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-44",
+      "Artículo 44. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-50",
+      "Artículo 50. Constitución de los consorcios provinciale"
     ]
   ],
   "asimilen": [
@@ -111755,6 +112019,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-22",
+      "Artículo 22. Órgano de participación y consulta."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-142",
+      "Artículo 142. Fines y funciones."
     ]
   ],
   "asilada": [
@@ -112305,6 +112581,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-24",
       "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title2",
+      "art-15",
+      "Artículo 15. Consejo del Juego del Principado de Asturi"
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title1",
+      "art-12",
+      "Artículo 12. Composición."
     ]
   ],
   "asturianos": [
@@ -113981,6 +114269,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title1",
+      "art-1",
+      "Artículo 1. Instituto Asturiano de Estadística."
     ]
   ],
   "asumiere": [
@@ -114079,6 +114373,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1-bis",
       "Artículo 1 bis. Concepto de víctima de violencia de gén"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "asumible": [
@@ -114777,6 +115077,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. La presidencia de la entidad."
+    ],
+    [
+      "BOE-A-2013-11336",
+      "title2",
+      "art-9",
+      "Artículo 9. Reparación del daño."
     ]
   ],
   "asocian": [
@@ -115181,6 +115487,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-172",
       "Artículo 172. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-122",
+      "Artículo 122. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-123",
+      "Artículo 123. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-124",
+      "Artículo 124. Objeto."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
     ]
   ],
   "asesorias": [
@@ -115315,6 +115675,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-67-bis",
       "Artículo 67 bis. Asesorías propias en el ámbito de la j"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-6",
+      "Artículo 6. Las unidades de los Servicios Jurídicos de "
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Asesoramiento jurídico de las Instituci"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-11",
+      "Artículo 11. Asesoramiento en derecho a las Consejerías"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title4",
+      "art-13",
+      "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title4",
+      "art-14",
+      "Artículo 14. Designación de las Jefaturas de las asesor"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-15",
+      "Artículo 15. Instrucciones y autorizaciones."
     ]
   ],
   "asegurarle": [
@@ -115901,6 +116309,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-59",
       "Artículo 59. Auditorías."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto y ámbito."
     ]
   ],
   "asesinato": [
@@ -116289,6 +116703,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-60",
       "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
     ]
   ],
   "asesoran": [
@@ -116767,6 +117187,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones exigibles."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "asiente": [
@@ -118699,6 +119125,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asfaltadas": [
@@ -119111,6 +119543,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "ascas": [
@@ -119223,6 +119661,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-35-bis",
       "Artículo 35 bis. Declaración de reconocimiento y repara"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la exhumación de las personas ase"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "assesor": [

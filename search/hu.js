@@ -9667,6 +9667,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "humedad": [
@@ -13213,6 +13219,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "humanitarias": [
@@ -13767,6 +13785,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Exenciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-13",
+      "Artículo 13. Residencia y empadronamiento."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-14",
+      "Artículo 14. Residencia legal."
     ]
   ],
   "huevos": [
@@ -15979,6 +16009,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-3",
       "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-2",
+      "Artículo 2. Crímenes contra la Humanidad."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "humillen": [
@@ -16235,6 +16277,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-36",
       "Artículo 36. Composición de la Comisión del Agua de Ara"
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director del Instituto."
     ]
   ],
   "humedales": [
@@ -16807,6 +16855,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-42",
       "Artículo 42. Proyectos sometidos a evaluación ambiental"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
     ]
   ],
   "huerfanos": [
@@ -17985,6 +18039,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de planificación y desarrollo "
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-12",
+      "Artículo 12. Programas."
     ]
   ],
   "humedas": [
@@ -19379,6 +19439,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-18",
       "Artículo 18. Objeto y datos del Registro."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
     ]
   ],
   "hulla": [
@@ -21597,6 +21663,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de discriminación."
     ]
   ],
   "huertas": [
@@ -21741,6 +21813,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title15",
       "art-168",
       "Artículo 168. Comercialización y transporte de los recu"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-56",
+      "Artículo 56. Cebos y señuelos prohibidos."
     ]
   ],
   "hubs": [
@@ -22609,6 +22687,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-22",
       "Artículo 22. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "huerfana": [
@@ -22937,6 +23027,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-26",
       "Artículo 26. La Subdirección de Certificación, Evaluaci"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-35",
+      "Artículo 35. Centros y ámbitos de formación, fines y of"
     ]
   ],
   "humedecida": [
@@ -23877,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-9",
       "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
     ]
   ],
   "huercanos": [

@@ -5659,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "eruptivos": [
@@ -6335,6 +6341,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-31",
       "Artículo 31. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-65",
+      "Artículo 65. Transmisión de las aportaciones."
     ]
   ],
   "erasmus": [
@@ -8901,6 +8919,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
     ]
   ],
   "ervilia": [

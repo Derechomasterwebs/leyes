@@ -883,6 +883,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-11",
+      "Artículo 11. Documentación."
     ]
   ],
   "dnsh": [

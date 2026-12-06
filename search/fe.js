@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-66",
       "Artículo 66. Comercio y consumo."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
     ]
   ],
   "ferroviarias": [
@@ -4523,6 +4535,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-52",
       "Artículo 52. Observatorio sobre Drogas y adicción a las"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas de juego responsable."
     ]
   ],
   "fermentacion": [
@@ -18185,6 +18203,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-23",
       "Artículo 23. Testamento en peligro de muerte o «hilburu"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-29",
+      "Artículo 29. Titulares de las autorizaciones."
     ]
   ],
   "federal": [
@@ -20469,6 +20493,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-132",
+      "Artículo 132. Conceptos en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-133",
+      "Artículo 133. Figuras de Calidad Diferenciada de Produc"
     ]
   ],
   "feto": [
@@ -20959,6 +20995,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-135",
       "Artículo 135. Condecoraciones honoríficas."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-29",
+      "Artículo 29. Distinciones y condecoraciones."
     ]
   ],
   "federativas": [
@@ -24871,6 +24919,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-200",
       "Artículo 200. Clases de infracciones administrativas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-24",
+      "Artículo 24. Escenarios deportivo-sociales de pesca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-66",
+      "Artículo 66. Competiciones deportivas y eventos sociale"
     ]
   ],
   "federatario": [
@@ -25793,6 +25853,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "fehacientes": [
@@ -26511,6 +26577,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "ferreas": [
@@ -28151,6 +28223,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos consultivos."
+    ],
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Fernando "
+    ],
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad Fern"
+    ],
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de actos y negocios jurídicos."
+    ],
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la puesta en funcionamien"
     ]
   ],
   "feminista": [
@@ -32851,6 +32947,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-14",
       "Artículo 14. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración artesana."
     ]
   ],
   "fermentados": [
@@ -35895,6 +35997,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-33",
       "Artículo 33. Composición, competencias, organización y "
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title5",
+      "art-28",
+      "Artículo 28. Composición."
     ]
   ],
   "ferreterias": [
@@ -35937,6 +36045,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-10",
       "Artículo 10. Comisión Canaria por el Derecho a la Ident"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title5",
+      "art-28",
+      "Artículo 28. Composición."
     ]
   ],
   "feminismos": [
@@ -36263,6 +36377,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "femur": [
@@ -36283,6 +36403,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "fevi": [
@@ -36561,6 +36687,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "feriantes": [

@@ -179,6 +179,12 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "shoot": [

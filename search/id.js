@@ -15153,6 +15153,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de apoyo al desarrollo inicial de "
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-18",
+      "Artículo 18. Infraestructuras para el desarrollo de pro"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "identificarse": [
@@ -23911,6 +23941,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-11",
       "Artículo 11. Unidades de paisaje."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-78",
+      "Artículo 78. Responsabilidad en la comisión de infracci"
     ]
   ],
   "idiomas": [
@@ -25133,6 +25169,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de apoyo al desarrollo inicial de "
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a la consolidación del pr"
     ]
   ],
   "identidades": [
@@ -25591,6 +25639,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-26",
+      "Artículo 26. Combatir el acoso y favorecer la visibilid"
     ]
   ],
   "identificadores": [
@@ -26079,6 +26133,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
     ]
   ],
   "identificador": [
@@ -30699,6 +30759,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-12",
+      "Artículo 12. Salud pública y Sistema de Salud de Aragón"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
     ]
   ],
   "ideales": [
@@ -31453,6 +31525,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. Estudios de paisaje."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
     ]
   ],
   "identification": [
@@ -32703,6 +32781,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. El Registro de participación en consultas p"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "identificarlas": [

@@ -3693,6 +3693,78 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica de la institución."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title2",
+      "art-6",
+      "Artículo 6. Promoción, asesoramiento y consulta."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-9",
+      "Artículo 9. Nombramiento."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-14",
+      "Artículo 14. Órganos colegiados y unipersonales"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-17",
+      "Artículo 17. Las comisiones de trabajo o asesoras."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title5",
+      "art-23",
+      "Artículo 23. Dictámenes y recomendaciones."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title5",
+      "art-25",
+      "Artículo 25. Reglamento de Organización y Funcionamient"
     ]
   ],
   "economicas": [
@@ -7133,6 +7205,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-41",
       "Artículo 41. Promoción interna."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-8",
+      "Artículo 8. Flexibilidad y conexiones del sistema."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "ecologia": [
@@ -7225,6 +7309,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-24",
       "Artículo 24. Educación Secundaria y Formación Profesion"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
     ]
   ],
   "ecosistemas": [
@@ -8761,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-8",
       "Artículo 8. Parques móviles oficiales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "ecologicas": [
@@ -9579,6 +9693,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrumentos de ordenación de los recursos "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
     ]
   ],
   "ecologicos": [
@@ -10859,6 +10979,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-36",
       "Artículo 36. De los archivos privados."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-33",
+      "Artículo 33. Cambios de titularidad: supuestos especial"
     ]
   ],
   "eclesiastica": [
@@ -17595,6 +17721,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
     ]
   ],
   "ecvet": [
@@ -18603,6 +18735,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "ecmo": [
@@ -19273,6 +19411,40 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
+    ]
+  ],
+  "ecap": [
+    [
+      "BOE-A-2013-10415",
+      "title8",
+      "art-83",
+      "Artículo 83. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title8",
+      "art-84",
+      "Artículo 84. Funciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title8",
+      "art-85",
+      "Artículo 85. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title8",
+      "art-86",
+      "Artículo 86. Autorización e inscripción en el Registro."
+    ]
+  ],
+  "ecoindustrias": [
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
     ]
   ]
 };

@@ -643,6 +643,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
     ]
   ],
   "lecho": [
@@ -12009,6 +12015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
     ]
   ],
   "legible": [
@@ -14397,6 +14409,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-35",
       "Artículo 35. Inspecciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-40",
+      "Artículo 40. Acta de la asamblea general."
     ]
   ],
   "lenguaje": [
@@ -26075,6 +26093,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuestas e informes."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-21",
+      "Artículo 21. Sección de Estudios e Informes."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-24",
+      "Artículo 24. Plazos."
     ]
   ],
   "legislador": [
@@ -27803,6 +27839,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
     ]
   ],
   "legados": [
@@ -31383,6 +31425,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición y composición de la Comisión de"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a la información."
     ]
   ],
   "legitimos": [
@@ -33039,6 +33087,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-35",
       "Artículo 35. Restauración de fondos museísticos."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito competencial."
     ]
   ],
   "leve": [
@@ -35181,6 +35235,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-14",
       "Artículo 14. Secciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-75",
+      "Artículo 75. Documentación social."
     ]
   ],
   "lege": [
@@ -35455,6 +35515,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas en materia de Renta Básica Extremeñ"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "levantarse": [
@@ -35943,6 +36009,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "levantandose": [
@@ -36131,6 +36203,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-154",
       "Artículo 154. Resoluciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-115",
+      "Artículo 115. Construcciones por fases o promociones."
     ]
   ],
   "lenas": [
@@ -37421,6 +37505,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-10",
+      "Artículo 10. Censo de símbolos, leyendas y menciones fr"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "legumbres": [
@@ -39377,6 +39479,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-85",
+      "Artículo 85. Infrautilización del suelo agrario."
     ]
   ],
   "letrada": [
@@ -43911,6 +44019,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-28",
+      "Artículo 28. Comunicación en materia de salud pública."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-58",
+      "Artículo 58. Comunicación de datos personales a la dire"
     ]
   ],
   "lesionen": [
@@ -44417,6 +44537,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones de supervisión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-42",
+      "Artículo 42. Impugnación de los acuerdos de la asamblea"
     ]
   ],
   "legitime": [
@@ -48085,6 +48211,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-53",
       "Artículo 53. Cumplimiento forzoso del restablecimiento "
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title6",
+      "art-38",
+      "Artículo 38. Actas de la inspección."
     ]
   ],
   "legatarios": [
@@ -49423,6 +49555,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Incentivos al personal docente participant"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-17",
+      "Artículo 17. Compatibilidad con el ejercicio de la doce"
+    ],
+    [
+      "BOE-A-2014-5596",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-5596",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos en el ejercicio de la función doce"
     ]
   ],
   "lechos": [
@@ -52409,6 +52559,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-137",
+      "Artículo 137. Extinción del reconocimiento de la figura"
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
     ]
   ],
   "legitiman": [
@@ -53037,6 +53205,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-38",
       "Artículo 38. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-8",
+      "Artículo 8. Servicio de apoyo y mediación LGTBI."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-26",
+      "Artículo 26. Combatir el acoso y favorecer la visibilid"
     ]
   ],
   "legatario": [
@@ -56055,6 +56241,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-56",
+      "Artículo 56. Cebos y señuelos prohibidos."
     ]
   ],
   "lecciones": [
@@ -56403,6 +56601,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-119",
       "Artículo 119. Promoción por fases."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-25",
+      "Artículo 25. Comercio de bienes muebles."
     ]
   ],
   "lex": [
@@ -56483,6 +56693,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones en torno a la toma de decisio"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-21",
+      "Artículo 21. Garantía de cumplimiento de las instruccio"
     ]
   ],
   "leidos": [
@@ -57055,6 +57271,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-47",
       "Artículo 47. Destino de los objetos o productos inmovil"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "leader": [
@@ -58145,6 +58367,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-60",
       "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-10",
+      "Artículo 10. Inscripciones registrales y declaraciones "
     ]
   ],
   "legalizables": [
@@ -58859,6 +59087,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Medida en relación con la legalización de l"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-137",
+      "Artículo 137. Funciones."
     ]
   ],
   "lejona": [
@@ -59597,6 +59831,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-83",
+      "Artículo 83. Deber de tutelar la salud pública."
     ]
   ],
   "lema": [
@@ -60693,6 +60933,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-334",
       "Artículo 334. Actuaciones promovidas por las administra"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-1",
+      "Artículo 1. Competencias propias de los municipios atri"
     ]
   ],
   "lesiva": [
@@ -62013,6 +62259,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-91",
+      "Artículo 91. Medidas provisionales."
     ]
   ],
   "leales": [
@@ -64047,6 +64299,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
     ]
   ],
   "lesionada": [
@@ -64665,6 +64923,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sobre el patrimonio natural."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
     ]
   ],
   "leoneses": [
@@ -64805,6 +65069,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones de las comunidades castellanas y"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-47",
+      "Artículo 47. Investigación y análisis."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-13",
+      "Artículo 13. Igualdad de acceso de los ciudadanos a los"
     ]
   ],
   "leonesa": [
@@ -64879,6 +65161,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-16",
+      "Artículo 16. Asociaciones de pescadores."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
     ]
   ],
   "lesionare": [
@@ -65559,6 +65853,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-452-5",
       "Artículo 452-5. Reducción o supresión de legados y dona"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "legataria": [
@@ -65585,6 +65885,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-151",
       "Artículo 151. Premio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "leerlos": [
@@ -65785,6 +66091,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-50",
       "Artículo 50. Restablecimiento de la legalidad urbanísti"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "lesbofobia": [
@@ -66137,6 +66449,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "legrado": [
@@ -66157,6 +66475,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "leiomioma": [
@@ -66265,6 +66589,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "leucorreducidos": [
@@ -66587,6 +66917,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-35",
       "Artículo 35. Declaración de situación de emergencia cat"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones al ámbito de aplicación de la l"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de abstención e inhibición."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-15",
+      "Artículo 15. Compatibilidad con actividades públicas."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-16",
+      "Artículo 16. Compatibilidad con cargos electivos."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title6",
+      "art-32",
+      "Artículo 32. Órgano competente para la incoación y reso"
     ]
   ],
   "legem": [

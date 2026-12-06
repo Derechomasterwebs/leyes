@@ -5875,6 +5875,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a disponer de abastecimiento de agu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-22",
+      "Artículo 22. Programa de Viabilidad."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-44",
+      "Artículo 44. De la promoción de la pesca."
     ]
   ],
   "libremente": [
@@ -15161,6 +15173,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-74",
       "Artículo 74. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-36",
+      "Artículo 36. Pago de la renta."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-44",
+      "Artículo 44. Transmisión ínter vivos del derecho del ar"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-46",
+      "Artículo 46. Ejercicio del derecho de recuperación."
     ]
   ],
   "licencia": [
@@ -22511,6 +22547,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "ligados": [
@@ -23847,6 +23913,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-38",
+      "Artículo 38. Otras obligaciones económicas."
     ]
   ],
   "limitada": [
@@ -31479,6 +31551,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección de los Servicios Jurídicos."
     ]
   ],
   "limiten": [
@@ -32869,6 +32947,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-94",
+      "Artículo 94. Período de liquidación."
     ]
   ],
   "liquidables": [
@@ -36137,6 +36221,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-125",
       "Artículo 125. Actos anulables."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-99",
+      "Artículo 99. Clasificación y normas generales."
     ]
   ],
   "liquidar": [
@@ -38767,6 +38869,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-27",
       "Artículo 27. Relación y colaboración con organizaciones"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-8",
+      "Artículo 8. Centros de interpretación del patrimonio cu"
     ]
   ],
   "linguistica": [
@@ -42177,6 +42291,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de cobertura."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-5",
+      "Artículo 5. Características de los planes y programas."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-9",
+      "Artículo 9. Movilidad y cooperación."
     ]
   ],
   "litoral": [
@@ -43501,6 +43627,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-29",
       "Artículo 29. Vigencia y adecuación de los PORN."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "licuados": [
@@ -47299,6 +47431,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-36",
       "Artículo 36. Modificación del objeto social de la Socie"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-71",
+      "Artículo 71. Guardas Particulares de Campo."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-45",
+      "Artículo 45. Elección de los consejeros."
     ]
   ],
   "licitacion": [
@@ -52279,6 +52423,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Información relevante."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-35",
+      "Artículo 35. Acreditación de no incompatibilidad en lic"
     ]
   ],
   "licitadores": [
@@ -53681,6 +53831,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades compatibles."
     ]
   ],
   "litigiosas": [
@@ -54025,6 +54193,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title14",
       "art-159",
       "Artículo 159. Sección arbitral y de mediación del Comit"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-171",
+      "Artículo 171. Junta de Arbitraje y Mediación para los c"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-143",
+      "Artículo 143. Funciones, composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title5",
+      "art-59",
+      "Artículo 59. Fomento del arbitraje y la mediación en el"
     ]
   ],
   "licitadoras": [
@@ -55515,6 +55701,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "licitante": [
@@ -57299,6 +57491,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios generales para el caso específic"
     ]
   ],
   "literarios": [
@@ -63345,6 +63543,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-31",
       "Artículo 31. Resolución y pago."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-97",
+      "Artículo 97. Adjudicación del haber social."
     ]
   ],
   "literatura": [
@@ -63943,6 +64147,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-72",
       "Artículo 72. Aportaciones de los asociados."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones y responsabilidades de los so"
     ]
   ],
   "liquidadoras": [
@@ -66559,6 +66769,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-63",
+      "Artículo 63. Remuneración de las aportaciones."
     ]
   ],
   "litigar": [
@@ -68553,6 +68769,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones y responsabilidades de los so"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
     ]
   ],
   "librara": [
@@ -72375,6 +72603,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-26",
       "Artículo 26. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-41",
+      "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "limpias": [
@@ -75019,6 +75265,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title10",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "liquidan": [
@@ -75515,6 +75773,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-138",
       "Artículo 138. Deudas y obligaciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
     ]
   ],
   "liquidable": [
@@ -83579,6 +83849,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-233-6",
       "Artículo 233-6. Mediación."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-17",
+      "Artículo 17. Contraposición de intereses."
     ]
   ],
   "literales": [
@@ -84241,6 +84517,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a la consolidación del pr"
     ]
   ],
   "liberalizadas": [
@@ -85243,6 +85525,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title2",
+      "art-3",
+      "Artículo 3. Inexigibilidad de licencia."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración responsable o comunicación prev"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de control."
     ]
   ],
   "liberaliza": [
@@ -86813,6 +87113,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-33",
       "Artículo 33. Secretaría."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-22",
+      "Artículo 22. Secretaría General y Secretaría del Pleno "
     ]
   ],
   "licenciaturas": [
@@ -87061,6 +87367,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios complementarios y otros usos."
     ]
   ],
   "licitas": [
@@ -87287,6 +87599,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios generales para el caso específic"
     ]
   ],
   "literalmente": [
@@ -87719,6 +88037,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Concepto de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-14",
+      "Artículo 14. Modalidades."
     ]
   ],
   "licitadas": [
@@ -89683,6 +90007,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
     ]
   ],
   "listadas": [
@@ -91831,6 +92167,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-18",
       "Artículo 18. Particularidades en la tramitación."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "libra": [
@@ -93689,6 +94031,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-31",
       "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
     ]
   ],
   "lisimetricas": [
@@ -93791,6 +94139,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "litiga": [
@@ -96407,6 +96761,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-168",
       "Artículo 168. Contenido de las proposiciones jurídico-e"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-11",
+      "Artículo 11. Ética empresarial, responsabilidad social "
     ]
   ],
   "limonero": [
@@ -97033,6 +97393,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-17",
+      "Artículo 17. Contraposición de intereses."
     ]
   ],
   "limpiadoras": [
@@ -97565,6 +97931,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "linfaticos": [
@@ -97623,6 +97995,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "lipasa": [
@@ -98295,6 +98679,20 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "lideran": [
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de calidad institucional."
     ]
   ]
 };

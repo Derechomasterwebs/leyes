@@ -237,6 +237,12 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "aarhus": [

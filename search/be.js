@@ -7217,6 +7217,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-17",
       "Artículo 17. Venta de entradas y localidades."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-32",
+      "Artículo 32. Titulares de bingos."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "benefico": [
@@ -7585,6 +7603,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades del cargo y declaracione"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos, deberes e incompatibilidades."
     ]
   ],
   "becas": [
@@ -13807,6 +13837,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-46",
       "Artículo 46. La tecnificación deportiva."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-25",
+      "Artículo 25. Fomento de la incorporación a la actividad"
     ]
   ],
   "benefician": [
@@ -14049,6 +14091,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de aplicación e interp"
     ]
   ],
   "beneficiara": [
@@ -17121,6 +17169,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-37",
       "Artículo 37. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -17429,6 +17483,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "belleza": [
@@ -20167,6 +20227,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la exhumación de las personas ase"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-8",
+      "Artículo 8. Banco de ADN."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
     ]
   ],
   "beps": [
@@ -21613,6 +21703,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de medidas de eficiencia energética."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones comunes."
     ]
   ],
   "betren": [

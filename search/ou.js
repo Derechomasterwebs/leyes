@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title2",
       "art-27",
       "Artículo 27. Venta de artículos fuera de temporada (out"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
     ]
   ],
   "oulet": [

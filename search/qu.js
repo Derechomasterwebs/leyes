@@ -9055,6 +9055,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibiciones posteriores al cese como car"
     ]
   ],
   "quality": [
@@ -9503,6 +9509,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-6",
+      "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los pacientes inscritos en"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-11",
+      "Artículo 11. Garantía de libre elección de profesionale"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-12",
+      "Artículo 12. Ejercicio del derecho a la libre elección."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-29",
+      "Artículo 29. Registro de Pacientes en Espera de Galicia"
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "quinientos": [
@@ -10063,6 +10117,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-126",
       "Artículo 126. Sanciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-35",
+      "Artículo 35. Forma y contenido de convocatoria de la as"
     ]
   ],
   "quorum": [
@@ -17103,6 +17163,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-29",
       "Artículo 29. Mapa de la Red de Servicios Públicos de Le"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantías."
     ]
   ],
   "quinquenal": [
@@ -17869,6 +17935,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Elección, nombramiento y duración del mand"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros y su designación"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title5",
+      "art-21",
+      "Artículo 21. Acuerdos y deliberaciones."
     ]
   ],
   "quieran": [
@@ -19401,6 +19479,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-17",
       "Artículo 17. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración, cese y vacantes de los consejero"
     ]
   ],
   "quedado": [
@@ -24419,6 +24503,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. Terminación del procedimiento de mediación"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "querella": [
@@ -29247,6 +29337,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Canon del agua."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-208",
+      "Artículo 208. Sanciones en materia de calidad diferenci"
     ]
   ],
   "quincena": [
@@ -29977,6 +30079,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "quirurgicas": [
@@ -30411,6 +30519,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-5",
+      "Artículo 5. Fijación de tiempos máximos de acceso."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "queriendo": [
@@ -30823,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Reingreso."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-34",
+      "Artículo 34. Limitaciones al ejercicio de actividades t"
     ]
   ],
   "quisiere": [
@@ -32025,6 +32151,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-44",
       "Artículo 44. Irrevocabilidad de las disposiciones del c"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "quemador": [
@@ -32399,6 +32531,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "quedaria": [
@@ -33709,6 +33847,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen sancionador derivado de plantacione"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-208",
+      "Artículo 208. Sanciones en materia de calidad diferenci"
     ]
   ],
   "quedasen": [
@@ -33915,6 +34059,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-72",
+      "Artículo 72. Imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -34225,6 +34375,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-91",
       "Artículo 91. Multas coercitivas y prohibición de obtene"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-35",
+      "Artículo 35. Forma y contenido de convocatoria de la as"
     ]
   ],
   "quedarian": [
@@ -34879,6 +35035,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "quitarle": [
@@ -35039,6 +35201,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "quitar": [
@@ -36779,6 +36947,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-14-26",
       "Artículo 14.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "quimioterapia": [
@@ -36831,6 +37005,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "quistoduodenostomia": [

@@ -71,6 +71,12 @@ window.BOE_SEARCH_SHARDS["hs"] = {
       "title29",
       "art-29-8",
       "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "hs0109": [
@@ -79,6 +85,12 @@ window.BOE_SEARCH_SHARDS["hs"] = {
       "title29",
       "art-29-8",
       "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "hs0001": [
@@ -109,6 +121,12 @@ window.BOE_SEARCH_SHARDS["hs"] = {
       "title29",
       "art-29-8",
       "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "hs0108": [
@@ -157,6 +175,22 @@ window.BOE_SEARCH_SHARDS["hs"] = {
       "title10",
       "art-71",
       "Artículo 71. Acceso a la información contenida en la HS"
+    ]
+  ],
+  "hsh": [
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de educación sexual."
+    ]
+  ],
+  "hs0107": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ]
 };

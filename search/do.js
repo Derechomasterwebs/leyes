@@ -217,6 +217,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-78",
       "Artículo 78. Calificación ambiental."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "doce": [
@@ -23913,6 +23925,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title5",
+      "art-23",
+      "Artículo 23. Dictámenes y recomendaciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-55",
+      "Artículo 55. Acuerdo para la integración socioeducativa"
     ]
   ],
   "domingos": [
@@ -24377,6 +24401,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-17",
       "Artículo 17. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "domingo": [
@@ -24685,6 +24715,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "domiciliario": [
@@ -25311,6 +25347,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-39",
       "Artículo 39. Compatibilidad con otros ingresos tributar"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "dotados": [
@@ -29107,6 +29149,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "domestico": [
@@ -30701,6 +30749,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. La jurisprudencia."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-2",
+      "Artículo 2. Crímenes contra la Humanidad."
     ]
   ],
   "documentales": [
@@ -32543,6 +32597,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-73",
       "Artículo 73. Zonas periféricas de protección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-71",
+      "Artículo 71. Guardas Particulares de Campo."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-55",
+      "Artículo 55. Naturaleza y funciones del órgano de inter"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-15",
+      "Artículo 15. Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-33",
+      "Artículo 33. Declaración de las mancomunidades de inter"
     ]
   ],
   "documentar": [
@@ -35505,6 +35583,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-11",
+      "Artículo 11. Garantía de libre elección de profesionale"
     ]
   ],
   "domiciliada": [
@@ -37105,6 +37189,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-61",
       "Artículo 61. Documentación de inspecciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-74",
+      "Artículo 74. Acta de inspección."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-54",
+      "Artículo 54. Proyecto de integración social."
     ]
   ],
   "doloso": [
@@ -41071,6 +41167,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-132",
+      "Artículo 132. Conceptos en materia de calidad diferenci"
     ]
   ],
   "documentada": [
@@ -41907,6 +42015,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-74",
       "Artículo 74. Modificación sustancial de actividades."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-30",
+      "Artículo 30. Criterios de intervención en bienes mueble"
     ]
   ],
   "dolosa": [
@@ -42737,6 +42863,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-21",
+      "Artículo 21. Responsables."
     ]
   ],
   "dotandola": [
@@ -43211,6 +43343,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-71",
       "Artículo 71. Procedimiento de elaboración de los proyec"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los órganos de control de "
     ]
   ],
   "donativos": [
@@ -43879,6 +44017,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-60",
       "Artículo 60. Ingresos de las cámaras."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-151",
+      "Artículo 151. Financiación de los consejos reguladores."
     ]
   ],
   "documenten": [
@@ -44385,6 +44529,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-25",
       "Artículo 25. Limitaciones y prohibiciones a la facultad"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-30",
+      "Artículo 30. Criterios de intervención en bienes mueble"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las dis"
     ]
   ],
   "dominante": [
@@ -48117,6 +48279,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-114",
       "Artículo 114. Registros de entrada y salida de document"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-10",
+      "Artículo 10. Enseñanza universitaria."
     ]
   ],
   "dotado": [
@@ -55375,6 +55543,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Museos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
     ]
   ],
   "domiciliarias": [
@@ -57365,6 +57539,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro de instalaciones técnicas de segur"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "donantes": [
@@ -58153,6 +58339,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-5",
+      "Artículo 5. Código de Buenas Prácticas para el aprovech"
     ]
   ],
   "dote": [
@@ -60891,6 +61083,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-28",
       "Artículo 28. Otras medidas de simplificación administra"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
     ]
   ],
   "dorado": [
@@ -61601,6 +61799,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-46",
       "Artículo 46. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-13",
+      "Artículo 13. Igualdad de acceso de los ciudadanos a los"
     ]
   ],
   "dops": [
@@ -63587,6 +63791,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
     ]
   ],
   "dorso": [

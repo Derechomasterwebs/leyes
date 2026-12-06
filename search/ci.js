@@ -32339,6 +32339,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-29",
       "Artículo 29. Ámbito objetivo y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-135",
+      "Artículo 135. Fomento del cooperativismo."
     ]
   ],
   "civica": [
@@ -36399,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Plazos máximos de respuesta."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "circulares": [
@@ -37549,6 +37561,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-38",
       "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "citacion": [
@@ -41521,6 +41539,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-144",
       "Artículo 144. Contenido."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
     ]
   ],
   "cigarrillos": [
@@ -47343,6 +47367,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-73",
       "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "cios": [
@@ -50197,6 +50227,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las entidades locales disti"
     ]
   ],
   "cinematografia": [
@@ -55287,6 +55323,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-17",
       "Artículo 17. Cita previa."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-40",
+      "Artículo 40. Confidencialidad, protección y comprobació"
     ]
   ],
   "cite": [
@@ -59413,6 +59455,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title13",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cierres": [
@@ -62955,6 +63003,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramo de inserción."
     ]
   ],
   "cinematograficos": [
@@ -64205,6 +64259,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho a pedir una segunda "
     ]
   ],
   "ciprian": [
@@ -67945,6 +68005,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "cis": [
@@ -69059,6 +69125,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-17",
+      "Artículo 17. Contrato sobre parte de los frutos."
     ]
   ],
   "cicera": [
@@ -70183,6 +70255,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de las campañas institucionales "
     ]
   ],
   "ciberamenaza": [
@@ -70943,6 +71021,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "circulatoria": [
@@ -71387,6 +71471,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-35",
+      "Artículo 35. Contenido y vigencia del PORA."
     ]
   ],
   "ciri": [
@@ -71763,6 +71853,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "cistacina": [
@@ -71881,6 +71977,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title12",
       "art-118",
       "Artículo 118. Distancias de pesca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
     ]
   ],
   "civeta": [

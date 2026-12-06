@@ -6001,6 +6001,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-23",
       "Artículo 23. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de convivencia. Criterios y reglas "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de apoyo, compromisos de las perso"
     ]
   ],
   "equidad": [
@@ -8979,6 +8991,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-47",
       "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-16",
+      "Artículo 16. Flexibilización de la vida familiar, labor"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
     ]
   ],
   "equivalentes": [
@@ -16845,6 +16875,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-48",
       "Artículo 48. Modificación de la Ley 1/2006, de 28 de fe"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
     ]
   ],
   "equiparable": [
@@ -18369,6 +18405,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
     ]
   ],
   "equitativos": [
@@ -19283,6 +19325,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-33",
       "Artículo 33. Reducción propia por la donación de vivien"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title4",
+      "art-54",
+      "Artículo 54. Derecho al tornallom."
     ]
   ],
   "equiparen": [
@@ -22129,6 +22177,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title4",
+      "art-23",
+      "Artículo 23. Proporcionalidad."
     ]
   ],
   "equivalen": [
@@ -24895,6 +24949,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
     ]
   ],
   "equinos": [
@@ -25437,6 +25503,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "equinococus": [

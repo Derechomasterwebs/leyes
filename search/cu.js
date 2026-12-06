@@ -29803,6 +29803,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Paisajes relevantes."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "cubierto": [
@@ -46555,6 +46573,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-24",
       "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "cuentan": [
@@ -52823,6 +52847,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-14",
+      "Artículo 14. Tipos de permisos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-60",
+      "Artículo 60. Cupos de captura."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-61",
+      "Artículo 61. Adopción de medidas urgentes."
     ]
   ],
   "culminara": [
@@ -53445,6 +53487,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title28",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-35",
+      "Artículo 35. Inicio del procedimiento para la concesión"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-51",
+      "Artículo 51. Tramitación."
     ]
   ],
   "cumplimentaran": [
@@ -58633,6 +58687,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-149",
+      "Artículo 149. Estructura y composición."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-41",
+      "Artículo 41. Asamblea general de delegados."
     ]
   ],
   "cumpliran": [
@@ -67053,6 +67119,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-65",
+      "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-99",
+      "Artículo 99. Clasificación y normas generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "culpa": [
@@ -71829,6 +71913,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
     ]
   ],
   "custodiar": [
@@ -75535,6 +75625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-77",
+      "Artículo 77. Sanciones."
     ]
   ],
   "cubiertos": [
@@ -82031,6 +82127,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-69",
       "Artículo 69. Estadísticas."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento del Consejo de Di"
     ]
   ],
   "cumplimentarse": [
@@ -82767,6 +82869,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-41",
       "Artículo 41. Los archivos históricos provinciales."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-8",
+      "Artículo 8. Centros de interpretación del patrimonio cu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-14",
+      "Artículo 14. Supresión de los centros museísticos titul"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de acceso."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-42",
+      "Artículo 42. Obtención de imágenes, y realización de re"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "cuartas": [
@@ -83441,6 +83579,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-16",
       "Artículo 16. El Presidente."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-9",
+      "Artículo 9. Nombramiento."
     ]
   ],
   "curador": [
@@ -89085,6 +89229,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-91",
       "Artículo 91. Adquisiciones sometidas a legislación espe"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-50",
+      "Artículo 50. Multas coercitivas."
     ]
   ],
   "cuantitativas": [
@@ -89821,6 +89971,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "cumplimente": [
@@ -89913,6 +90075,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-40",
+      "Artículo 40. Las actuaciones inspectoras y su formaliza"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "cubrirse": [
@@ -92699,6 +92873,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-8",
+      "Artículo 8. Flexibilidad y conexiones del sistema."
     ]
   ],
   "cuidar": [
@@ -94383,6 +94563,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-113",
       "Artículo 113. Medidas restauradoras de la legalidad."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de abstención e inhibición."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-28",
+      "Artículo 28. Deberes de abstención y lealtad."
     ]
   ],
   "cuantificandolos": [
@@ -96139,6 +96331,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-36",
       "Artículo 36. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-21",
+      "Artículo 21. Responsables."
     ]
   ],
   "cuantificar": [
@@ -96663,6 +96861,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-31",
       "Artículo 31. Contabilidad."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones y responsabilidades de los so"
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "cuadernos": [
@@ -97195,6 +97405,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-79",
+      "Artículo 79. Creación y características del Fondo de Ti"
     ]
   ],
   "cuarter": [
@@ -100011,6 +100227,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho a pedir una segunda "
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "culto": [
@@ -101517,6 +101745,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines."
     ]
   ],
   "cubriran": [
@@ -102215,6 +102449,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-57",
       "Artículo 57. Pleno de las cámaras."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración, cese y vacantes de los consejero"
     ]
   ],
   "cubre": [
@@ -103615,6 +103855,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-192",
       "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-36",
+      "Artículo 36. Modificación de la Ley 15/2006, de 28 de d"
     ]
   ],
   "cuartel": [
@@ -106315,6 +106561,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "cuidando": [
@@ -106647,6 +106899,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-31",
       "Artículo 31. Personas bajo custodia."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de emprendedores y reemprendedore"
     ]
   ],
   "cuantificado": [
@@ -108927,6 +109185,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-46",
       "Artículo 46. Operadores agroambientales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "cubrirla": [
@@ -109123,6 +109387,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "cumplio": [
@@ -109357,6 +109627,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-48",
       "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "cunetas": [
@@ -109789,6 +110065,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones del personal al servicio del"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cosecha y perfección de"
     ]
   ],
   "cuatrienal": [
@@ -110337,6 +110619,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Plan estratégico de acción exterior y de r"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-19",
+      "Artículo 19. Plan de Apoyo al emprendimiento, trabajo a"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
     ]
   ],
   "cuadriciclos": [
@@ -110835,6 +111141,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y deberes del presidente."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos, deberes e incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos, deberes e incompatibilidades."
     ]
   ],
   "cumplimentarlo": [
@@ -111057,6 +111381,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-42",
       "Artículo 42. El Archivo de Galicia."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-8",
+      "Artículo 8. Centros de interpretación del patrimonio cu"
     ]
   ],
   "cuestionada": [
@@ -113973,6 +114303,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "cultivado": [
@@ -115155,6 +115491,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-41",
       "Artículo 41. Modalidades."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-19",
+      "Artículo 19. Disolución de los centros museísticos auto"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "cualificar": [
@@ -116051,6 +116399,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Registro de las Instituciones Museísticas "
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-24",
+      "Artículo 24. Programa de Accesibilidad."
     ]
   ],
   "cumplirlo": [
@@ -116251,6 +116611,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-50",
+      "Artículo 50. Multas coercitivas."
     ]
   ],
   "curiosidad": [
@@ -117849,6 +118221,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de miembro."
     ]
   ],
   "cuestan": [
@@ -118435,6 +118813,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas en materia de servicios sanitarios"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del capítulo I del título II d"
     ]
   ],
   "cundo": [
@@ -120289,6 +120679,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-46",
+      "Artículo 46. Declaración de utilidad pública y urgente "
     ]
   ],
   "cuarentena": [
@@ -121561,6 +121957,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "culos": [
@@ -122115,6 +122517,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "cuatrocientos": [
@@ -122605,6 +123013,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "cura": [
@@ -123365,6 +123779,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-25",
       "Artículo 25. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "cuasi": [
@@ -123717,6 +124137,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-13",
+      "Artículo 13. La sociedad cooperativa en constitución."
     ]
   ],
   "cuadruplicado": [
@@ -124323,6 +124749,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "cuernos": [
@@ -125357,6 +125789,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. Creación del Banco de Tierras."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-79",
+      "Artículo 79. Creación y características del Fondo de Ti"
     ]
   ],
   "cultivar": [
@@ -125479,6 +125917,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-39",
+      "Artículo 39. Derecho y deber de cultivo."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-46",
+      "Artículo 46. Ejercicio del derecho de recuperación."
     ]
   ],
   "cultivan": [
@@ -125953,6 +126415,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-11",
+      "Artículo 11. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "cubrirlos": [
@@ -127275,6 +127749,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-16",
+      "Artículo 16. Elementos formales."
     ]
   ],
   "cuaternario": [
@@ -127683,6 +128163,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
     ]
   ],
   "cul": [
@@ -129727,6 +130213,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-23",
+      "Artículo 23. Deber de conservación y uso."
     ]
   ],
   "culares": [
@@ -129813,6 +130305,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "culturarts": [
@@ -130067,6 +130565,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-46",
+      "Artículo 46. Ejercicio del derecho de recuperación."
     ]
   ],
   "cualificadoras": [
@@ -130323,6 +130827,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ]
+  ],
+  "cutaneo": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

@@ -2465,6 +2465,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "aereas": [
@@ -14529,6 +14535,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aerogeneradores": [
@@ -14771,6 +14789,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de un proyecto y efectos adver"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aeroespacial": [
@@ -17487,6 +17523,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "aeronautico": [

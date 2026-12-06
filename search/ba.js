@@ -5821,6 +5821,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-57",
       "Artículo 57. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-17",
+      "Artículo 17. Criterios de cómputo de recursos económico"
     ]
   ],
   "baja": [
@@ -23321,6 +23327,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "bancaria": [
@@ -24771,6 +24789,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "barras": [
@@ -25295,6 +25325,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
     ]
   ],
   "barcelona": [
@@ -29549,6 +29585,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-21",
       "Artículo 21. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title2",
+      "art-6",
+      "Artículo 6. Transformación de cajas de ahorros en funda"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura e inscripción de la fusión."
     ]
   ],
   "bancarias": [
@@ -32213,6 +32261,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-59",
       "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "bastantes": [
@@ -33979,6 +34033,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-18",
       "Artículo 18. Garantías para la participación de la ciud"
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title5",
+      "art-26",
+      "Artículo 26. Diseño y aprobación de aplicaciones."
     ]
   ],
   "bandas": [
@@ -37651,6 +37711,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-38",
       "Artículo 38. Grupos y subgrupos de clasificación profes"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "bachillerato": [
@@ -41649,6 +41715,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-124",
       "Artículo 124. Actos nulos."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "bastar": [
@@ -43511,6 +43583,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-30",
       "Artículo 30. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "bateas": [
@@ -45197,6 +45275,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-25",
       "Artículo 25. Cadena de valor del transporte y la movili"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-56",
+      "Artículo 56. Cebos y señuelos prohibidos."
     ]
   ],
   "bajada": [
@@ -46101,6 +46185,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "basilea": [
@@ -47711,6 +47801,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "ballenera": [
@@ -47787,6 +47883,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-103",
       "Artículo 103. Aprovechamientos en circunstancias especi"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "baggiolini": [
@@ -50443,6 +50551,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. La bandera de Aragón."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "balancin": [
@@ -51195,6 +51309,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-34",
+      "Artículo 34. Instrumentos para la Internacionalización."
     ]
   ],
   "bastado": [
@@ -51343,6 +51463,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
     ]
   ],
   "batiduras": [
@@ -52671,6 +52797,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-25",
       "Artículo 25. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
     ]
   ],
   "banistas": [
@@ -52785,6 +52917,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "bacteriano": [
@@ -56201,6 +56339,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "bacteriostaticos": [
@@ -57495,6 +57639,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "bal": [
@@ -57861,6 +58011,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Juegos de casino."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "baccara": [

@@ -4353,6 +4353,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-10-octies",
       "Artículo 10 octies. Subcomisión Técnica de Inversiones "
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
     ]
   ],
   "ubicaciones": [
@@ -4829,6 +4835,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-16",
       "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "ubiquen": [
@@ -9827,6 +9845,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de colaboración interadministrativ"
     ]
   ],
   "ubicuidad": [

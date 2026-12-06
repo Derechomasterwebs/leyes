@@ -2527,6 +2527,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-26",
       "Artículo 26. Derechos de adquisición preferente: tanteo"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
     ]
   ],
   "ibaizabal": [

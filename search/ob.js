@@ -17979,6 +17979,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
     ]
   ],
   "obstaculizar": [
@@ -33155,6 +33161,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25. Oficina de defensa de las personas usuaria"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
     ]
   ],
   "obrantes": [
@@ -48541,6 +48553,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-40",
       "Artículo 40. Liquidación de los presupuestos."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-24",
+      "Artículo 24. Plazos."
     ]
   ],
   "obligarse": [
@@ -48975,6 +48993,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-18",
       "Artículo 18. Naturaleza."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "objeciones": [
@@ -52025,6 +52049,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-161",
       "Artículo 161. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-78",
+      "Artículo 78. Responsabilidad en la comisión de infracci"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-82",
+      "Artículo 82. Registro Regional de Infractores."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "obtuviese": [
@@ -55945,6 +55993,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-99",
       "Artículo 99. Denuncia de deficiencias en funcionamiento"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-35",
+      "Artículo 35. Forma y contenido de convocatoria de la as"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración de los particulares."
     ]
   ],
   "obre": [
@@ -61381,6 +61447,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre contratos y convenios."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
     ]
   ],
   "observaren": [
@@ -63549,6 +63621,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-13",
       "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
     ]
   ],
   "obtuvo": [
@@ -64823,6 +64901,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-153",
       "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "obtuviere": [
@@ -65647,6 +65731,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Artículo 21. Intervención administrativa en los órganos"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-20",
+      "Artículo 20. Armamento."
     ]
   ],
   "obstaculizado": [
@@ -67641,6 +67731,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-26",
       "Artículo 26. Derechos de adquisición preferente: tanteo"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
     ]
   ],
   "obtienen": [
@@ -71709,6 +71805,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -74731,6 +74833,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-116",
       "Artículo 116. Contenido y efectos del informe de superv"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los pacientes inscritos en"
     ]
   ],
   "obsequie": [
@@ -75827,6 +75935,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-145",
       "Artículo 145. De los derechos y las obligaciones de las"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "obstruyan": [
@@ -76397,6 +76511,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "obstaculizando": [
@@ -77453,6 +77573,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-15",
+      "Artículo 15. Acreditación y reconocimiento."
     ]
   ],
   "objetivando": [

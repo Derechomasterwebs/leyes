@@ -6623,6 +6623,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-51",
       "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-9",
+      "Artículo 9. Bienes de interés patrimonial."
     ]
   ],
   "eticos": [
@@ -10493,6 +10505,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros museísticos dependientes de la Com"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "etias": [
@@ -12019,6 +12043,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para la valoración de la situació"
     ]
   ],
   "etnicidad": [
@@ -12431,6 +12461,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-36",
+      "Artículo 36. Sistema de garantía de calidad."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "etanol": [
@@ -13351,6 +13393,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de las personas y de las famili"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-13",
+      "Artículo 13. Organizaciones sindicales y empresariales."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "etnicos": [
@@ -13487,6 +13541,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-27",
       "Artículo 27. Parlamento Joven de Navarra."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de asignación por el Servicio Ga"
     ]
   ],
   "etiquetara": [
@@ -14515,6 +14575,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-9",
       "Artículo 9. Registros para la protección animal."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-47",
+      "Artículo 47. Investigación y análisis."
     ]
   ],
   "etnograficos": [
@@ -16129,6 +16195,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicaciones promovidas por el departamen"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-52",
+      "Artículo 52. Junta de Valoración y Adquisición de Biene"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
     ]
   ],
   "etnologica": [

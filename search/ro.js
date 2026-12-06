@@ -2245,6 +2245,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Grupos políticos y grupo mixto local."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title6",
+      "art-60",
+      "Artículo 60. Régimen de las fusiones de municipios."
     ]
   ],
   "roles": [
@@ -3441,6 +3447,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-37",
+      "Artículo 37. Las mancomunidades de interés general rura"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "robos": [
@@ -3485,6 +3503,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-170",
       "Artículo 170. Fuerza mayor."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
     ]
   ],
   "rotulaciones": [
@@ -4187,6 +4211,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-81",
       "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-8",
+      "Artículo 8. Banco de ADN."
     ]
   ],
   "rodio": [
@@ -5349,6 +5391,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-96",
       "Artículo 96. Representación y gobierno."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title6",
+      "art-60",
+      "Artículo 60. Régimen de las fusiones de municipios."
     ]
   ],
   "rotulacion": [
@@ -5633,6 +5681,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Imagen de los vehículos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-214",
+      "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "roca": [
@@ -6231,6 +6297,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-52",
       "Artículo 52. Instrucción de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "rodaje": [
@@ -8719,6 +8791,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-72",
       "Artículo 72. Autorización comercial autonómica."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-16",
+      "Artículo 16. Mercadillos en suelo privado."
     ]
   ],
   "rotulo": [
@@ -10049,6 +10133,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la exhumación de las personas ase"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
     ]
   ],
   "roma": [
@@ -14083,6 +14179,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rostochiensis": [
@@ -14119,6 +14221,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rompera": [
@@ -14403,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "rotularse": [
@@ -14951,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "robledas": [
@@ -15101,6 +15221,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "rotar": [
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la Presidencia."
     ]
   ]
 };

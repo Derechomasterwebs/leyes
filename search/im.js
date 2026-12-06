@@ -35441,6 +35441,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-23",
       "Artículo 23. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title5",
+      "art-23",
+      "Artículo 23. Implantación de medios electrónicos en la "
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-5",
+      "Artículo 5. Fijación de tiempos máximos de acceso."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-57",
+      "Artículo 57. Naturaleza."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-13",
+      "Artículo 13. Simplificación de procedimientos administr"
     ]
   ],
   "impidan": [
@@ -38009,6 +38033,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-72",
       "Artículo 72. La Escuela de Administración Pública de Ex"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos para el desarrollo de los progr"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-17",
+      "Artículo 17. Creación del Instituto Vasco de Educación "
     ]
   ],
   "impartirse": [
@@ -39033,6 +39075,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-90",
       "Artículo 90. Política en materia de prevención y lucha "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-33",
+      "Artículo 33. Artesanía y docencia."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "implicadas": [
@@ -43973,6 +44027,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-55",
       "Artículo 55. De las enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-39",
+      "Artículo 39. Educación para la salud."
     ]
   ],
   "implicada": [
@@ -47267,6 +47327,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Igualdad de mujeres y hombres."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones dirigidas a la incorporación de"
     ]
   ],
   "impugnado": [
@@ -61779,6 +61845,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-178",
       "Artículo 178. Funciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-57",
+      "Artículo 57. Comité de Recursos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-98",
+      "Artículo 98. Extinción."
     ]
   ],
   "imponerse": [
@@ -66973,6 +67051,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos para el desarrollo de los progr"
     ]
   ],
   "impulsara": [
@@ -71929,6 +72013,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-37",
       "Artículo 37. Actos y disposiciones no impugnables."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-59",
+      "Artículo 59. El letrado asesor."
     ]
   ],
   "imperativo": [
@@ -72627,6 +72723,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-33",
       "Artículo 33. Orden de sustitución y precedencias."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-41",
+      "Artículo 41. Asamblea general de delegados."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-139",
+      "Artículo 139. Calificación."
     ]
   ],
   "implicito": [
@@ -72989,6 +73103,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-162",
+      "Artículo 162. Reconocimiento de las organizaciones inte"
+    ],
+    [
+      "BOE-A-2014-838",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y régimen jurídico."
     ]
   ],
   "imparcial": [
@@ -77981,6 +78107,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-58",
       "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-15",
+      "Artículo 15. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-61",
+      "Artículo 61. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
     ]
   ],
   "imposible": [
@@ -82347,6 +82491,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-58",
       "Artículo 58. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas y sujetos res"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-213",
+      "Artículo 213. Sanciones en materia de ordenación de los"
     ]
   ],
   "imputadas": [
@@ -83183,6 +83339,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-66",
+      "Artículo 66. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-72",
+      "Artículo 72. Imputación de pérdidas."
     ]
   ],
   "imprescindibles": [
@@ -84201,6 +84375,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-55",
       "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "impersonal": [
@@ -85075,6 +85255,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-31",
       "Artículo 31. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-72",
+      "Artículo 72. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-77",
+      "Artículo 77. Auditoría de cuentas."
     ]
   ],
   "imputados": [
@@ -86123,6 +86315,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-112",
       "Artículo 112. Sujetos legitimados y requisitos para sol"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "impedido": [
@@ -88293,6 +88491,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de la tasación pericial contr"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición, objetivos y naturaleza jurídica"
     ]
   ],
   "imposibilitado": [
@@ -88915,6 +89119,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-165",
       "Artículo 165. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-83",
+      "Artículo 83. Indemnizaciones y obligación de reponer."
     ]
   ],
   "imposibilitada": [
@@ -93145,6 +93355,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-11",
+      "Artículo 11. Deber de comunicación."
     ]
   ],
   "impresa": [
@@ -93705,6 +93921,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "importaciones": [
@@ -104799,6 +105021,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-56",
       "Artículo 56. Régimen jurídico de las obras de interés d"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-9",
+      "Artículo 9. Carácter preferente y de urgencia de los pr"
     ]
   ],
   "implantadas": [
@@ -105389,6 +105617,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-33",
       "Artículo 33. Control interno."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-36",
+      "Artículo 36. Instrumentos para la innovación y el I+D+i"
     ]
   ],
   "implicitas": [
@@ -105967,6 +106219,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-15",
+      "Artículo 15. Instrucciones y autorizaciones."
     ]
   ],
   "imputado": [
@@ -106815,6 +107073,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-54",
       "Artículo 54. Imputados por delitos de corrupción."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "imposibilitare": [
@@ -107367,6 +107637,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-97",
       "Artículo 97. Órganos de selección."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-55",
+      "Artículo 55. Naturaleza y funciones del órgano de inter"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-94",
+      "Artículo 94. Período de liquidación."
     ]
   ],
   "imputa": [
@@ -107735,6 +108017,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-27",
       "Artículo 27. Escisión, fusión y extinción de las organi"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "imprevista": [
@@ -108545,6 +108833,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación de empleados públicos."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la universidad."
     ]
   ],
   "implicado": [
@@ -110575,6 +110869,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-42",
       "Artículo 42. Efectos económicos de la baja."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-66",
+      "Artículo 66. Liquidación y reembolso de las aportacione"
     ]
   ],
   "impulsan": [
@@ -110733,6 +111033,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Censo de organizaciones del tercer sector s"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "imprescriptibles": [
@@ -111053,6 +111359,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Inalienabilidad, imprescriptibilidad e inem"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-33",
+      "Artículo 33. Cambios de titularidad: supuestos especial"
     ]
   ],
   "imputan": [
@@ -112619,6 +112931,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-44",
       "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-9",
+      "Artículo 9. Carácter preferente y de urgencia de los pr"
     ]
   ],
   "impidiendo": [
@@ -113365,6 +113683,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-29",
       "Artículo 29. Infracciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
     ]
   ],
   "impulsados": [
@@ -114839,6 +115163,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-35",
       "Artículo 35. Proyección internacional de la ciudadanía "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de aplicación e interp"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title8",
+      "art-85",
+      "Artículo 85. De la colaboración entre administraciones "
     ]
   ],
   "imdg": [
@@ -116359,6 +116695,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-33",
       "Artículo 33. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-147",
+      "Artículo 147. Sanciones y procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-148",
+      "Artículo 148. Descalificación de sociedades cooperativa"
     ]
   ],
   "imputara": [
@@ -117237,6 +117591,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-59",
       "Artículo 59. Modificación del artículo 114 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-72",
+      "Artículo 72. Imputación de pérdidas."
     ]
   ],
   "impedida": [
@@ -119973,6 +120345,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-67",
       "Artículo 67. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de los acuerdos del consejo re"
     ]
   ],
   "improrrogabilidad": [
@@ -120745,6 +121123,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-22",
       "Artículo 22. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-11",
+      "Artículo 11. Trabajos agrícolas."
     ]
   ],
   "imponerlas": [
@@ -121309,6 +121693,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-105-ter",
       "Artículo 105 ter. Adscripción temporal."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de riesgos."
     ]
   ],
   "impagos": [
@@ -121587,6 +121977,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de las entidades colaboradora"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Orden de 27 de junio de "
     ]
   ],
   "imposibilitar": [
@@ -122909,6 +123305,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-41",
       "Artículo 41. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-24",
+      "Artículo 24. Concepto de tutela a emprendedores."
     ]
   ],
   "imparte": [
@@ -124657,6 +125059,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-113",
       "Artículo 113. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "implementando": [
@@ -124809,6 +125217,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "imposibilidades": [
@@ -125461,6 +125875,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-210",
+      "Artículo 210. Infracciones en materia de comercializaci"
     ]
   ],
   "imponiendoles": [
@@ -125873,6 +126293,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-67",
       "Artículo 67. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de los acuerdos del consejo re"
     ]
   ],
   "imprecisiones": [
@@ -126241,6 +126667,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-8",
       "Artículo 8. Órdenes e instrucciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
     ]
   ],
   "impositiva": [
@@ -126977,6 +127415,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Denegación de la calificación definitiva."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-79",
+      "Artículo 79. Forma de las medidas especiales y cautelar"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones sobre la calificación y sus "
     ]
   ],
   "impusiera": [
@@ -128151,6 +128601,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido económico del tramo personal y f"
     ]
   ],
   "importasen": [
@@ -131095,6 +131551,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones en materia de documentación."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-10",
+      "Artículo 10. Material para la práctica de juego y apues"
     ]
   ],
   "imprescindibilidad": [
@@ -132119,6 +132581,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-92",
       "Artículo 92. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
     ]
   ],
   "imputarlas": [
@@ -132163,6 +132631,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-94",
       "Artículo 94. Imputación de las pérdidas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-72",
+      "Artículo 72. Imputación de pérdidas."
     ]
   ],
   "impugnadores": [
@@ -132489,6 +132963,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-21",
       "Artículo 21. Principios del proceso de participación."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "impuberes": [
@@ -134729,6 +135209,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-28",
       "Artículo 28. Procedimiento de extinción del Servicio de"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Orden de 27 de junio de "
     ]
   ],
   "impermeabilicen": [

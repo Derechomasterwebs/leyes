@@ -1561,6 +1561,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-38",
       "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "jardineria": [
@@ -3865,6 +3871,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "jarreta": [

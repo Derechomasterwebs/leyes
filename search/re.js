@@ -34097,6 +34097,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title5",
+      "art-26",
+      "Artículo 26. Secciones."
     ]
   ],
   "requisitos": [
@@ -157465,6 +157471,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Adaptación de estatutos sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-91",
+      "Artículo 91. Causas de disolución."
     ]
   ],
   "restablecer": [
@@ -168663,6 +168675,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "reglamentario": [
@@ -179849,6 +179873,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones del Laboratorio de salud pública"
     ]
   ],
   "reciban": [
@@ -192525,6 +192555,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas para reforzar la cobertura."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-69",
+      "Artículo 69. Programas específicos de formación para el"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-12",
+      "Artículo 12. Programas."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-16",
+      "Artículo 16. Aprendizaje a distancia."
     ]
   ],
   "regulado": [
@@ -196037,6 +196085,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title5",
+      "art-26",
+      "Artículo 26. Secciones."
     ]
   ],
   "respetando": [
@@ -198269,6 +198323,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-135",
+      "Artículo 135. Fomento y promoción de la calidad agroali"
     ]
   ],
   "recibiran": [
@@ -200013,6 +200073,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-127",
       "Artículo 127. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para la valoración de la situació"
     ]
   ],
   "recogida": [
@@ -205861,6 +205927,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-110",
       "Artículo 110. Parques zoológicos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-51",
+      "Artículo 51. Acta de reordenación de la propiedad."
     ]
   ],
   "referido": [
@@ -214967,6 +215039,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del artículo 8 del Texto Refun"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "reponerlos": [
@@ -229857,6 +229935,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-69",
       "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-30",
+      "Artículo 30. Datos registrables."
     ]
   ],
   "recuperacion": [
@@ -234947,6 +235031,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-69",
       "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-1",
+      "Artículo 1. Competencias propias de los municipios atri"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-2",
+      "Artículo 2. Delegación de competencias en los municipio"
     ]
   ],
   "remitidas": [
@@ -236487,6 +236583,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-35",
       "Artículo 35. Disposición de bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-28",
+      "Artículo 28. Coordinación de ayudas públicas."
     ]
   ],
   "resuelva": [
@@ -241731,6 +241833,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Base de datos del sistema de redes."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
     ]
   ],
   "retirar": [
@@ -249985,6 +250099,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-44",
+      "Artículo 44. Medidas obligatorias de protección."
     ]
   ],
   "redireccionadas": [
@@ -254013,6 +254133,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-20",
+      "Artículo 20. La Secretaría."
     ]
   ],
   "reconstruccion": [
@@ -264723,6 +264849,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "reflejarse": [
@@ -265451,6 +265583,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Efectos de la aprobación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-43",
+      "Artículo 43. Colaboración y coordinación entre Administ"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "recoger": [
@@ -266853,6 +266997,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-14",
+      "Artículo 14. Reserva para el parque público de alquiler"
     ]
   ],
   "reforzar": [
@@ -276513,6 +276663,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-33",
+      "Artículo 33. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsabilidad social."
     ]
   ],
   "renovar": [
@@ -278205,6 +278367,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-93",
       "Artículo 93. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "resuelvan": [
@@ -286567,6 +286741,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección contra represalias."
     ]
   ],
   "recibe": [
@@ -291697,6 +291883,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "retribuido": [
@@ -297899,6 +298091,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Trámite de admisión."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-61",
+      "Artículo 61. Aspectos generales de coordinación."
     ]
   ],
   "resumenes": [
@@ -302791,6 +302989,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre contratos y convenios."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-4",
+      "Artículo 4. Mecanismos de coordinación administrativa."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-8",
+      "Artículo 8. Flexibilidad y conexiones del sistema."
     ]
   ],
   "recuperar": [
@@ -304031,6 +304241,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones de la Dirección Gerencia y de la"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de riesgos."
     ]
   ],
   "realmente": [
@@ -307665,6 +307881,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-8",
+      "Artículo 8. Centros de interpretación del patrimonio cu"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-22",
+      "Artículo 22. Acceso al Catálogo del Patrimonio Cultural"
     ]
   ],
   "retrasare": [
@@ -326537,6 +326771,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-21",
       "Articulo 21. Comité de Actividad Física y Deporte en Ed"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-50",
+      "Artículo 50. Acuerdo de reordenación parcelaria."
     ]
   ],
   "repuesto": [
@@ -330393,6 +330633,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento de elaboración del Plan."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-38",
+      "Artículo 38. Procedimiento de constitución."
     ]
   ],
   "responderan": [
@@ -337951,6 +338197,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Reingreso."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-34",
+      "Artículo 34. Limitaciones al ejercicio de actividades t"
     ]
   ],
   "reservado": [
@@ -347125,6 +347377,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-91",
+      "Artículo 91. Causas de disolución."
     ]
   ],
   "revisables": [
@@ -347391,6 +347649,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-22",
       "Artículo 22. Revisión."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-55",
+      "Artículo 55. Acuerdo para la integración socioeducativa"
     ]
   ],
   "retributiva": [
@@ -349407,6 +349671,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Exención de devolución de ayudas para la ad"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del departamento responsable "
     ]
   ],
   "repercusion": [
@@ -354511,6 +354781,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-79",
       "Artículo 79. Destino de los recursos económicos y regla"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-127",
+      "Artículo 127. Requisitos comunes para estas cooperativa"
     ]
   ],
   "resultaren": [
@@ -368455,6 +368731,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-25",
       "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-47",
+      "Artículo 47. Bases Provisionales."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-56",
+      "Artículo 56. Patrimonio documental integrante del Patri"
     ]
   ],
   "relacionarse": [
@@ -371931,6 +372219,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title12",
       "art-138",
       "Artículo 138. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-14",
+      "Artículo 14. Modalidades."
     ]
   ],
   "recusado": [
@@ -386347,6 +386641,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-70",
+      "Artículo 70. Vigilantes de Pesca."
     ]
   ],
   "repite": [
@@ -391557,6 +391857,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-165",
       "Artículo 165. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-45",
+      "Artículo 45. Suspensión."
     ]
   ],
   "realizare": [
@@ -392239,6 +392545,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-38",
       "Artículo 38. Fusión."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-21",
+      "Artículo 21. Garantía de cumplimiento de las instruccio"
     ]
   ],
   "reiteradas": [
@@ -393117,6 +393435,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de suministro de información d"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones y su graduación."
     ]
   ],
   "resistencia": [
@@ -394669,6 +394993,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "requeridas": [
@@ -399727,6 +400057,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Procesos electorales y de referéndum."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-9",
+      "Artículo 9. Procesos electorales y de referéndum."
     ]
   ],
   "regido": [
@@ -402533,6 +402869,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Inicio de los procesos de participación ci"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de asignación por el Servicio Ga"
     ]
   ],
   "revocara": [
@@ -403123,6 +403465,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-165",
+      "Artículo 165. Revocación del reconocimiento de una orga"
     ]
   ],
   "recopilaciones": [
@@ -403523,6 +403871,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "representa": [
@@ -405979,6 +406333,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Adaptación de la regulación vigente a los "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-53",
+      "Artículo 53. Tramitación por el procedimiento abreviado"
     ]
   ],
   "refundir": [
@@ -409393,6 +409753,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title4",
+      "art-30",
+      "Artículo 30. Delegación de competencias y funciones ent"
     ]
   ],
   "regiones": [
@@ -410831,6 +411203,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-45",
       "Artículo 45. Medidas de promoción y protección."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Libertad de establecimiento y libre circula"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-64",
+      "Artículo 64. Infraestructuras agrarias de titularidad p"
     ]
   ],
   "reunida": [
@@ -411419,6 +411803,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-23",
       "Artículo 23. Documentación de los acuerdos alcanzados."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen concertado."
     ]
   ],
   "recargos": [
@@ -414703,6 +415093,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. De la creación, modificación y extinción d"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-120",
+      "Artículo 120. Renuncia."
     ]
   ],
   "representarle": [
@@ -414777,6 +415173,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-46",
       "Artículo 46. Representación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-38",
+      "Artículo 38. Voto por representación."
     ]
   ],
   "represente": [
@@ -417745,6 +418147,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-29",
       "Artículo 29. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "receptoras": [
@@ -421011,6 +421419,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title12",
       "art-139",
       "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "respetuosa": [
@@ -423461,6 +423875,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-50",
       "Artículo 50. Los archivos de instituciones políticas, s"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-56",
+      "Artículo 56. Patrimonio documental integrante del Patri"
     ]
   ],
   "requieren": [
@@ -425893,6 +426319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-80",
       "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas de pastos."
     ]
   ],
   "recreativa": [
@@ -429415,6 +429847,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. Objeto."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes de los servicios de salud pública."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de educación sexual."
     ]
   ],
   "rectoras": [
@@ -433283,6 +433727,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades del cargo y declaracione"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos, deberes e incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-66",
+      "Artículo 66. Itinerario de inserción sociolaboral."
     ]
   ],
   "reclusa": [
@@ -437849,6 +438311,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-49",
+      "Artículo 49. Delegación de facultades del consejo recto"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-27",
+      "Artículo 27. Autorización de intervenciones en bienes i"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-29",
+      "Artículo 29. Autorización de intervenciones en bienes m"
     ]
   ],
   "reclamantes": [
@@ -440993,6 +441479,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-29",
       "Artículo 29. Adjudicación y pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación a presentar junto con la soli"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-36",
+      "Artículo 36. Informes preceptivos y determinantes emiti"
     ]
   ],
   "remitirla": [
@@ -451229,6 +451727,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "repercusiones": [
@@ -452889,6 +453393,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-74",
       "Artículo 74. Modificación sustancial de actividades."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de asignación por el Servicio Ga"
     ]
   ],
   "recaen": [
@@ -453475,6 +453985,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
     ]
   ],
   "reequilibrio": [
@@ -454065,6 +454581,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de aplicación e interp"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title3",
+      "art-28",
+      "Artículo 28. Destino."
     ]
   ],
   "reiterar": [
@@ -454517,6 +455045,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-40",
+      "Artículo 40. Plazo y forma de presentación de las decla"
     ]
   ],
   "rebase": [
@@ -454993,6 +455527,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-214",
+      "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "retirado": [
@@ -461033,6 +461579,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-42",
       "Artículo 42. Contratos mixtos."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 16/2006, de 28 de d"
     ]
   ],
   "reanudar": [
@@ -463369,6 +463921,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title5",
+      "art-27",
+      "Artículo 27. Comprobación e información."
     ]
   ],
   "reiterada": [
@@ -467645,6 +468203,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-46",
       "Artículo 46. Composición."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración, cese y vacantes de los consejero"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-55",
+      "Artículo 55. Naturaleza y funciones del órgano de inter"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-57",
+      "Artículo 57. Comité de Recursos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-77",
+      "Artículo 77. Auditoría de cuentas."
     ]
   ],
   "reproduccion": [
@@ -470001,6 +470583,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-17",
       "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "restituir": [
@@ -472739,6 +473327,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-73",
       "Artículo 73. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-25",
+      "Artículo 25. Socio temporal."
     ]
   ],
   "reestructurarse": [
@@ -472929,6 +473523,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-31",
       "Artículo 31. Otorgamiento de licencias y documentación "
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
     ]
   ],
   "recompra": [
@@ -474559,6 +475159,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-216",
+      "Artículo 216. Infracciones muy graves."
     ]
   ],
   "recompras": [
@@ -475277,6 +475883,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-41",
       "Artículo 41. Los archivos históricos provinciales."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-36",
+      "Artículo 36. Órganos de gobierno de las mancomunidades "
     ]
   ],
   "reproduzca": [
@@ -480555,6 +481167,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-23",
       "Artículo 23. Actuaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "repercutir": [
@@ -481779,6 +482397,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-74",
       "Artículo 74. Organización de competiciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-51",
+      "Artículo 51. Concurrencia de infracciones."
     ]
   ],
   "reservara": [
@@ -483387,6 +484011,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
     ]
   ],
   "rechazando": [
@@ -484123,6 +484753,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-35",
       "Artículo 35. Declaración de situación de emergencia cat"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-24",
+      "Artículo 24. Concepto de tutela a emprendedores."
     ]
   ],
   "recaigan": [
@@ -488351,6 +488987,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "recupere": [
@@ -489209,6 +489851,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-105",
+      "Artículo 105. Régimen disciplinario."
     ]
   ],
   "restituirse": [
@@ -490889,6 +491537,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-50",
+      "Artículo 50. Acuerdo de reordenación parcelaria."
     ]
   ],
   "removidos": [
@@ -493233,6 +493887,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-132",
       "Artículo 132. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-67",
+      "Artículo 67. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-38",
+      "Artículo 38. Impugnación."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-53",
+      "Artículo 53. Impugnación."
     ]
   ],
   "reclamara": [
@@ -497755,6 +498433,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-53",
       "Artículo 53. Creación del artículo 19 quáter de la Ley "
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-32",
+      "Artículo 32. Acceso para la investigación y estudio."
     ]
   ],
   "reemplazada": [
@@ -497799,6 +498483,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-85",
       "Artículo 85. Suspensión de otorgamiento de licencias, a"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-17",
+      "Artículo 17. Presidencia."
     ]
   ],
   "responsabilicen": [
@@ -498487,6 +499177,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-41",
       "Artículo 41. Intervención del gestor del servicio en el"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-76",
+      "Artículo 76. Aplicación de los recursos obtenidos."
     ]
   ],
   "reciproca": [
@@ -499729,6 +500431,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-66",
+      "Artículo 66. Itinerario de inserción sociolaboral."
     ]
   ],
   "respuestas": [
@@ -501419,6 +502127,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-27",
       "Artículo 27. Procedimiento de evaluación ambiental estr"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-107",
+      "Artículo 107. Modificaciones normativas en el ámbito de"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title1",
+      "art-6",
+      "Artículo 6. Instituciones con funciones consultivas."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-26",
+      "Artículo 26. Instrumentos de ordenación territorial y u"
     ]
   ],
   "reduciran": [
@@ -503021,6 +503747,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Rendición de cuentas a la ciudadanía."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title5",
+      "art-19",
+      "Artículo 19. Rendición de cuentas."
     ]
   ],
   "repetida": [
@@ -504437,6 +505169,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-37",
       "Artículo 37. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-28",
+      "Artículo 28. Normas de disciplina social."
     ]
   ],
   "restringidos": [
@@ -505701,6 +506439,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-54",
       "Artículo 54. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 5/2006, de 22 de ju"
     ]
   ],
   "recogerse": [
@@ -507231,6 +507975,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
     ]
   ],
   "recambios": [
@@ -509765,6 +510515,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento de acceso."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de convivencia. Criterios y reglas "
     ]
   ],
   "recibiera": [
@@ -510031,6 +510787,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-30",
       "Artículo 30. Financiación y actividades económicas y me"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de garantías."
     ]
   ],
   "resuelve": [
@@ -512585,6 +513347,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-31",
       "Artículo 31. Contabilidad."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de las "
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "revelara": [
@@ -513057,6 +513831,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones de las personas obligadas al "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-7",
+      "Artículo 7. Protocolo de exhumaciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-16",
+      "Artículo 16. Penal del Fuerte Alfonso XII."
     ]
   ],
   "rebajar": [
@@ -516249,6 +517035,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-27",
       "Artículo 27. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de asignación por el Servicio Ga"
     ]
   ],
   "reiterarse": [
@@ -519859,6 +520651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title22",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "restan": [
@@ -524381,6 +525179,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-27",
       "Artículo 27. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-26",
+      "Artículo 26. Movilidad."
     ]
   ],
   "reflejada": [
@@ -526421,6 +527225,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2013-11499",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
     ]
   ],
   "reclame": [
@@ -528307,6 +529123,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-74",
       "Artículo 74. Contenido."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "rembolsar": [
@@ -528989,6 +529811,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-76",
       "Artículo 76. Responsabilidad."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones y responsabilidades de los so"
     ]
   ],
   "remate": [
@@ -529585,6 +530413,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-26",
       "Artículo 26. Derechos de adquisición preferente: tanteo"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
     ]
   ],
   "rematante": [
@@ -530519,6 +531353,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "regantes": [
@@ -531109,6 +531949,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-36",
       "Artículo 36. Composición de la Comisión del Agua de Ara"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
     ]
   ],
   "redistribucion": [
@@ -532977,6 +533823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-72",
       "Artículo 72. Derecho de baja justificada."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-78",
+      "Artículo 78. Responsabilidad en la comisión de infracci"
     ]
   ],
   "refrigeracion": [
@@ -535009,6 +535861,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "recorrido": [
@@ -538473,6 +539331,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-30",
       "Artículo 30. Liquidación."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-36",
+      "Artículo 36. Pago de la renta."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-44",
+      "Artículo 44. Transmisión ínter vivos del derecho del ar"
     ]
   ],
   "reduciendo": [
@@ -539321,6 +540191,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Naturaleza del Sistema Público de Servicio"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinación de las políticas de apoyo a l"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-18",
+      "Artículo 18. Acuerdos con los ayuntamientos."
     ]
   ],
   "repostar": [
@@ -545761,6 +546649,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
     ]
   ],
   "reexportados": [
@@ -547749,6 +548643,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Actividad comercial minorista."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
     ]
   ],
   "retenidas": [
@@ -549179,6 +550079,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de la ley."
     ]
   ],
   "recortes": [
@@ -551507,6 +552413,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-58",
       "Artículo 58. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
     ]
   ],
   "residencial": [
@@ -558341,6 +559253,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-76",
       "Artículo 76. Documentos de control del transporte."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sobre la duración del régime"
     ]
   ],
   "revocarla": [
@@ -559851,6 +560769,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-64",
+      "Artículo 64. Calificación y registro de las empresas de"
     ]
   ],
   "remota": [
@@ -560731,6 +561655,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-92",
       "Artículo 92. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-57",
+      "Artículo 57. Efectos accesorios de las sanciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-77",
+      "Artículo 77. Sanciones."
     ]
   ],
   "recaudara": [
@@ -562575,6 +563511,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-69",
       "Artículo 69.–Infracciones y sanciones administrativas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "remunerara": [
@@ -563035,6 +563977,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras retribuciones."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "restrictivas": [
@@ -567317,6 +568265,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Acceso a los espacios y terrenos."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuación ante un riesgo de salud pública."
     ]
   ],
   "restaurara": [
@@ -568693,6 +569647,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de acceso."
     ]
   ],
   "revisandose": [
@@ -570823,6 +571789,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13",
       "Artículo 13. Educación y voluntariado ambiental."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-56",
+      "Artículo 56. Convenio de inclusión sociolaboral con com"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-60",
+      "Artículo 60. Fomento de proyectos de capacitación de la"
     ]
   ],
   "residido": [
@@ -571185,6 +572169,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "rechazable": [
@@ -572281,6 +573271,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-41",
+      "Artículo 41. Sueltas."
     ]
   ],
   "reuniendo": [
@@ -574089,6 +575085,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "reagrupados": [
@@ -575433,6 +576435,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-88",
       "Artículo 88. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración, cese y vacantes de los consejero"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-55",
+      "Artículo 55. Naturaleza y funciones del órgano de inter"
     ]
   ],
   "retorna": [
@@ -576075,6 +577089,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-143",
+      "Artículo 143. Funciones, composición y funcionamiento."
     ]
   ],
   "retrotraera": [
@@ -576591,6 +577611,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Declaraciones responsables."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title6",
+      "art-38",
+      "Artículo 38. Actas de la inspección."
     ]
   ],
   "reflexion": [
@@ -577439,6 +578465,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "regrese": [
@@ -577719,6 +578751,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-35",
       "Artículo 35. Personas en situación de exclusión social "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-13",
+      "Artículo 13. Residencia y empadronamiento."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "recibiendo": [
@@ -579031,6 +580075,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para la valoración de la situació"
     ]
   ],
   "reconocio": [
@@ -581947,6 +582997,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Retribución de la carrera profesional."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuestas e informes."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-53",
+      "Artículo 53. Tramitación por el procedimiento abreviado"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-12",
+      "Artículo 12. Elevar consulta."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "recaida": [
@@ -586531,6 +587605,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-52",
       "Artículo 52. Gestión del servicio museístico."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-50",
+      "Artículo 50. Acuerdo de reordenación parcelaria."
     ]
   ],
   "repartiendo": [
@@ -587385,6 +588465,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-20",
       "Artículo 20. La custodia de los documentos de titularid"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-36",
+      "Artículo 36. Informes preceptivos y determinantes emiti"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-51",
+      "Artículo 51. Tramitación."
     ]
   ],
   "refiriendolos": [
@@ -588541,6 +589633,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-16",
       "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
     ]
   ],
   "resena": [
@@ -591673,6 +592771,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-38",
       "Artículo 38. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-42",
+      "Artículo 42. Obtención de imágenes, y realización de re"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto y clasificación."
     ]
   ],
   "repetirlo": [
@@ -592401,6 +593511,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-48",
       "Artículo 48. Familias con personas con discapacidad."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-79",
+      "Artículo 79. Forma de las medidas especiales y cautelar"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-8",
+      "Artículo 8. Las áreas funcionales estables."
     ]
   ],
   "renunciante": [
@@ -593571,6 +594693,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-122",
       "Artículo 122. Vía de apremio."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-53",
+      "Artículo 53. Dominio Público."
     ]
   ],
   "reingresen": [
@@ -595141,6 +596275,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-4",
+      "Artículo 4. Defensa de autoridades y empleados públicos"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la iniciación del procedimiento"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "renuncian": [
@@ -596647,6 +597799,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-61",
       "Artículo 61. Retribuciones del personal funcionario en "
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "reproducido": [
@@ -597251,6 +598409,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-41",
       "Artículo 41. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-14",
+      "Artículo 14. Reserva para el parque público de alquiler"
     ]
   ],
   "removido": [
@@ -598481,6 +599645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-34",
       "Artículo 34. Superficie construida ponderada de las áre"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-15",
+      "Artículo 15. Reducción de los precios máximos de venta "
     ]
   ],
   "reemplazar": [
@@ -599333,6 +600503,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-11",
       "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "relacione": [
@@ -599749,6 +600925,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-152",
       "Artículo 152. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones en materia de contratación ag"
     ]
   ],
   "recopilacion": [
@@ -602599,6 +603781,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-38",
+      "Artículo 38. Voto por representación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
     ]
   ],
   "reservistas": [
@@ -604357,6 +605551,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Naturaleza."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "relevantemente": [
@@ -605423,6 +606623,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-159",
       "Artículo 159. Reglas comunes."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "requerirla": [
@@ -606559,6 +607765,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-26",
       "Artículo 26. Asamblea de las personas y entidades socia"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-23",
+      "Artículo 23. Bases y programas mínimos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "regadio": [
@@ -609621,6 +610839,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-82",
       "Artículo 82. Relación entre las partes intervinientes."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-25",
+      "Artículo 25. Socio temporal."
     ]
   ],
   "retenerse": [
@@ -611493,6 +612717,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-125",
       "Artículo 125. Renuncia o incumplimiento."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la garantía."
     ]
   ],
   "rebasarse": [
@@ -611633,6 +612863,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-38",
       "Artículo 38. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-208",
+      "Artículo 208. Sanciones en materia de calidad diferenci"
     ]
   ],
   "rebasado": [
@@ -613837,6 +615073,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-61",
       "Artículo 61. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-9",
+      "Artículo 9. Carácter preferente y de urgencia de los pr"
     ]
   ],
   "reconsiderar": [
@@ -614309,6 +615551,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de asistencia sanitaria ante e"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de aplicación e interp"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-10",
+      "Artículo 10. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
     ]
   ],
   "revierta": [
@@ -615153,6 +616419,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
     ]
   ],
   "rebaja": [
@@ -615461,6 +616733,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la disposición adicional oc"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-16",
+      "Artículo 16. Pago anticipado de viviendas de la Adminis"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-17",
+      "Artículo 17. Compra de viviendas en arrendamiento de la"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-28",
+      "Artículo 28. Retribución."
     ]
   ],
   "reforzara": [
@@ -615757,6 +617047,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Impulso y apoyo público a la I+D+i aragone"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title6",
+      "art-80",
+      "Artículo 80. Seguimiento."
     ]
   ],
   "resiliencia": [
@@ -618721,6 +620017,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "respecte": [
@@ -619567,6 +620869,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-120",
       "Artículo 120. Planes de manejo de hábitats."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "reglamentara": [
@@ -620365,6 +621679,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-35",
       "Artículo 35. Abono."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-77",
+      "Artículo 77. Imposición."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-97",
+      "Artículo 97. Adjudicación del haber social."
     ]
   ],
   "retracto": [
@@ -625785,6 +627111,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. Relación entre las personas voluntarias y "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-67",
+      "Artículo 67. Aportaciones no integradas en el capital s"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-68",
+      "Artículo 68. Participaciones especiales."
     ]
   ],
   "representarse": [
@@ -627603,6 +628941,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "referenciados": [
@@ -628245,6 +629589,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-40-bis",
       "Artículo 40 bis. Consejo Asesor Regional de Participaci"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-31",
+      "Artículo 31. Naturaleza, requisitos específicos y durac"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-32",
+      "Artículo 32. Contenido prestacional del tramo."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Orden de 27 de junio de "
     ]
   ],
   "recomiende": [
@@ -628713,6 +630081,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Práctica de las pruebas analíticas."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de garantías."
     ]
   ],
   "represalias": [
@@ -629399,6 +630773,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-31",
       "Artículo 31. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección contra represalias."
     ]
   ],
   "restituidos": [
@@ -629637,6 +631017,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de educación sexual."
     ]
   ],
   "recomendarle": [
@@ -630679,6 +632065,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-66",
       "Artículo 66. Cese de la actividad."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "remitirsele": [
@@ -632297,6 +633689,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-129",
       "Artículo 129. Aplazamiento del pago."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-23",
+      "Artículo 23. Condiciones especiales para adquirentes de"
     ]
   ],
   "resolutorias": [
@@ -632605,6 +634009,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisiones de Trabajo."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-8",
+      "Artículo 8. El Presidente."
     ]
   ],
   "reconocimentos": [
@@ -633111,6 +634521,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
     ]
   ],
   "representantivos": [
@@ -633615,6 +635031,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del artículo 8 del Texto Refun"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "reactivacion": [
@@ -636087,6 +637509,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Preparador Físico."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-13",
+      "Artículo 13. Formación continua."
     ]
   ],
   "recarga": [
@@ -637873,6 +639307,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-64",
       "Artículo 64. Repoblación y suelta de piezas de caza."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-65",
+      "Artículo 65. Autorizaciones excepcionales."
     ]
   ],
   "retornados": [
@@ -638325,6 +639771,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
     ]
   ],
   "revoca": [
@@ -638495,6 +639947,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-22",
+      "Artículo 22. Formalización y registro de las instruccio"
     ]
   ],
   "regar": [
@@ -638805,6 +640263,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-129",
       "Artículo 129. Extinción del derecho de superficie."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-8",
+      "Artículo 8. Microempresas, pequeñas y medianas empresas"
     ]
   ],
   "revertido": [
@@ -641427,6 +642891,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-29",
       "Artículo 29. Obtención y destino de ingresos y rentas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
     ]
   ],
   "reintegren": [
@@ -641971,6 +643441,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "reapertura": [
@@ -646065,6 +647547,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-56",
       "Artículo 56. Creación del artículo 23 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "retenido": [
@@ -649753,6 +651247,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-103",
       "Artículo 103. Modificación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-2",
+      "Artículo 2. Delegación de competencias en los municipio"
     ]
   ],
   "reafirmara": [
@@ -650557,6 +652057,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-39",
+      "Artículo 39. Adopción de acuerdos en la asamblea genera"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
     ]
   ],
   "redondeado": [
@@ -650975,6 +652487,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Cierre de la situación de riesgo sanitario"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la garantía."
     ]
   ],
   "realizandolo": [
@@ -651197,6 +652715,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-28",
       "Artículo 28. Junta Electoral."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-21",
+      "Artículo 21. Responsables."
     ]
   ],
   "recaudan": [
@@ -653643,6 +655167,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-100",
       "Artículo 100. De las indemnizaciones por razón de la ca"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-97",
+      "Artículo 97. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Orden de 27 de junio de "
     ]
   ],
   "recurre": [
@@ -654825,6 +656361,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-75",
+      "Artículo 75. Elementos cuantitativos."
     ]
   ],
   "reavales": [
@@ -656157,6 +657699,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title2",
+      "art-9",
+      "Artículo 9. Comercialización de especies pescables."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "repercutible": [
@@ -657473,6 +659039,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-39",
       "Artículo 39. Modelo de evaluación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "rechazandola": [
@@ -659431,6 +661003,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-109",
       "Artículo 109. Reintroducción de especies extinguidas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-65",
+      "Artículo 65. Autorizaciones excepcionales."
     ]
   ],
   "recuperadas": [
@@ -663127,6 +664705,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-33",
       "Artículo 33. Procedimiento para declarar la resolución "
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-7",
+      "Artículo 7. Inspección y control."
     ]
   ],
   "regulariza": [
@@ -663769,6 +665353,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-26",
       "Artículo 26. Extinción provisional de la deuda."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-14",
+      "Artículo 14. Reserva para el parque público de alquiler"
     ]
   ],
   "recabe": [
@@ -664391,6 +665981,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Libre elección del dentista personal."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-20",
+      "Artículo 20. Selección, pesaje o cómputo del fruto."
     ]
   ],
   "resolutorio": [
@@ -667511,6 +669107,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
     ]
   ],
   "requiriendole": [
@@ -668629,6 +670231,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-27",
       "Artículo 27. Revocación o modificación unilateral en vi"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-44",
+      "Artículo 44. Composición del consejo rector."
     ]
   ],
   "reproducirse": [
@@ -670731,6 +672339,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-99",
       "Artículo 99. Simultaneidad y aceptación de la atribució"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-28",
+      "Artículo 28. Retribución."
     ]
   ],
   "reclaman": [
@@ -671173,6 +672787,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen excepcional de renuncia al régimen "
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción y revocación de la autorización."
     ]
   ],
   "repeler": [
@@ -671523,6 +673143,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-63",
+      "Artículo 63. Remuneración de las aportaciones."
     ]
   ],
   "reconvencional": [
@@ -674137,6 +675769,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-158",
       "Artículo 158. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-114",
+      "Artículo 114. Régimen general."
     ]
   ],
   "redimibles": [
@@ -675739,6 +677377,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title13",
       "art-96",
       "Artículo 96. Infracciones en materia de abastecimiento,"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "recabando": [
@@ -676485,6 +678129,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10. Unidades responsables de la información pú"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-46",
+      "Artículo 46. Ejercicio del derecho de recuperación."
     ]
   ],
   "reteniendo": [
@@ -676547,6 +678203,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-32",
       "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-50",
+      "Artículo 50. Pesca sin muerte."
     ]
   ],
   "residieran": [
@@ -678961,6 +680623,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
     ]
   ],
   "respetada": [
@@ -680447,6 +682115,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de las autorizaciones."
     ]
   ],
   "respetuosos": [
@@ -680923,6 +682597,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-25",
       "Artículo 25. Destino."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-161",
+      "Artículo 161. Finalidades de las organizaciones interpr"
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de soportes respetuosos con el medi"
     ]
   ],
   "reparadoras": [
@@ -681673,6 +683365,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-118",
       "Artículo 118. Eficacia de la disolución."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-35",
+      "Artículo 35. Inicio del procedimiento para la concesión"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-51",
+      "Artículo 51. Tramitación."
     ]
   ],
   "repositorio": [
@@ -684563,6 +686267,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-54",
       "Artículo 54. Obligaciones de comunicación relativas a l"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "rellenado": [
@@ -686765,6 +688475,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-51",
       "Artículo 51. Información pública y emisión de informes."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-34",
+      "Artículo 34. Limitaciones al ejercicio de actividades t"
     ]
   ],
   "repercutan": [
@@ -687391,6 +689107,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Ejecución de los programas de actividad fí"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-47",
+      "Artículo 47. Objeto y naturaleza."
     ]
   ],
   "recorre": [
@@ -687975,6 +689697,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-16",
       "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
     ]
   ],
   "recubierta": [
@@ -690775,6 +692503,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-42",
       "Artículo 42. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "rechazos": [
@@ -691581,6 +693315,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-49",
       "Artículo 49. Criterios de intervención en los Bienes de"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "regasificacion": [
@@ -692431,6 +694171,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "referenciada": [
@@ -693299,6 +695045,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Efectos de la aprobación."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-5",
+      "Artículo 5. Precio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
     ]
   ],
   "repercutiendo": [
@@ -695177,6 +696935,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-23",
       "Artículo 23. Relación con otras instituciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-70",
+      "Artículo 70. Colaboración entre Administraciones Públic"
     ]
   ],
   "reubicacion": [
@@ -696627,6 +698391,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de aprendizaje a lo largo de la "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-52",
+      "Artículo 52. Fincas de titularidad desconocida."
     ]
   ],
   "restrictivo": [
@@ -697781,6 +699551,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de prevención y a favor de la visi"
     ]
   ],
   "regladas": [
@@ -698143,6 +699919,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Controles administrativos."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-27",
+      "Artículo 27. Colaboración de las empresas y entidades e"
     ]
   ],
   "reservarle": [
@@ -698395,6 +700177,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-29",
       "Artículo 29. Fines."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
     ]
   ],
   "responsabilizando": [
@@ -698599,6 +700387,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de concertación, procedimientos y c"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-30",
+      "Artículo 30. Alcance de la incompatibilidad."
     ]
   ],
   "remodelaciones": [
@@ -699109,6 +700903,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-267",
       "Artículo 267. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
     ]
   ],
   "resarcidos": [
@@ -699815,6 +701615,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Cese del personal funcionario interino."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-17",
+      "Artículo 17. Retribuciones e indemnizaciones."
     ]
   ],
   "reincorporase": [
@@ -702223,6 +704029,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes de los servicios asistenciales."
     ]
   ],
   "reparado": [
@@ -704675,6 +706487,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Cooperación en la provisión de servicios d"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
     ]
   ],
   "recogiese": [
@@ -706403,6 +708227,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-49",
+      "Artículo 49. Proyecto de reordenación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-50",
+      "Artículo 50. Acuerdo de reordenación parcelaria."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-51",
+      "Artículo 51. Acta de reordenación de la propiedad."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-81",
+      "Artículo 81. Contenido del Fondo de Tierras Disponibles"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-201",
+      "Artículo 201. Infracciones en materia de concentración "
     ]
   ],
   "redondearse": [
@@ -706871,6 +708725,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-74",
       "Artículo 74. Ferias de oportunidades."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "retrocesiones": [
@@ -708007,6 +709867,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "reconocerla": [
@@ -708271,6 +710137,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
     ]
   ],
   "recopilada": [
@@ -710433,6 +712305,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-159",
       "Artículo 159. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-114",
+      "Artículo 114. Régimen general."
     ]
   ],
   "reconstituir": [
@@ -710515,6 +712393,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-72",
       "Artículo 72. Obligación del ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de garantías."
     ]
   ],
   "reevaluaran": [
@@ -711381,6 +713265,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "remitirles": [
@@ -714261,6 +716157,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-124",
       "Artículo 124. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-97",
+      "Artículo 97. Adjudicación del haber social."
     ]
   ],
   "representaba": [
@@ -715073,6 +716975,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones sobre intervención en el uso"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "redimible": [
@@ -715295,6 +717209,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Ampliación del compromiso."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-27",
+      "Artículo 27. Autorización de intervenciones en bienes i"
     ]
   ],
   "reglamentarlas": [
@@ -715759,6 +717679,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-124",
       "Artículo 124. Computación de los bienes objeto de rever"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "representasen": [
@@ -718187,6 +720113,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las dis"
     ]
   ],
   "restituirlos": [
@@ -719799,6 +721731,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-172",
+      "Artículo 172. Del Defensor de la cadena alimentaria."
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de colaboración."
     ]
   ],
   "recurran": [
@@ -722169,6 +724113,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-73",
       "Artículo 73. Explotación de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-80",
+      "Artículo 80. Finalidades."
     ]
   ],
   "reordenaciones": [
@@ -722779,6 +724729,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-173",
       "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-151",
+      "Artículo 151. Financiación de los consejos reguladores."
     ]
   ],
   "remolcados": [
@@ -723329,6 +725285,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-23",
       "Artículo 23. Día de recuerdo a las víctimas."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-42",
+      "Artículo 42. Obtención de imágenes, y realización de re"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
     ]
   ],
   "retranqueo": [
@@ -727451,6 +729419,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "readmitidas": [
@@ -729495,6 +731469,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "reorganizar": [
@@ -734141,6 +736121,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "rebasando": [
@@ -734821,6 +736813,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-129",
+      "Artículo 129. Obligaciones y prestaciones en materia de"
     ]
   ],
   "rechazamos": [
@@ -737051,6 +739049,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-42",
       "Artículo 42. Títulos de formación profesional y certifi"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
     ]
   ],
   "resultaba": [
@@ -740211,6 +742221,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-120",
       "Artículo 120. Planes de manejo de hábitats."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-135",
+      "Artículo 135. Fomento y promoción de la calidad agroali"
     ]
   ],
   "revalorizada": [
@@ -740539,6 +742555,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y deberes del presidente."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos, deberes e incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos, deberes e incompatibilidades."
     ]
   ],
   "reev": [
@@ -740963,6 +742997,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-93",
       "Artículo 93. Cumplimiento del objetivo de estabilidad p"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 5/2012, de 7 de jun"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-135",
+      "Artículo 135. Fomento del cooperativismo."
     ]
   ],
   "removiendo": [
@@ -741551,6 +743597,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-13",
+      "Artículo 13. Residencia y empadronamiento."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-14",
+      "Artículo 14. Residencia legal."
     ]
   ],
   "recogiere": [
@@ -741835,6 +743893,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-51",
       "Artículo 51. Comisiones locales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ],
   "renumera": [
@@ -742013,6 +744077,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones."
     ]
   ],
   "relegar": [
@@ -742413,6 +744489,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-18",
       "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-62",
+      "Artículo 62. Depósito de documentos."
     ]
   ],
   "reactor": [
@@ -743993,6 +746075,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Arrendamiento de viviendas nuevas o rehabi"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-14",
+      "Artículo 14. Reserva para el parque público de alquiler"
     ]
   ],
   "recaudaran": [
@@ -744673,6 +746773,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-77",
       "Artículo 77. Tipificación de sanciones."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "recayendo": [
@@ -745737,6 +747843,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-27",
+      "Artículo 27. Aguas no pescables."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-28",
+      "Artículo 28. Refugios de pesca."
     ]
   ],
   "resaltando": [
@@ -746533,6 +748651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno de los adiest"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para la valoración de la situació"
     ]
   ],
   "reclamos": [
@@ -747569,6 +749693,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificaciones sobre gestión urbanística."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-25",
+      "Artículo 25. Diagnóstico de empleabilidad."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title6",
+      "art-80",
+      "Artículo 80. Seguimiento."
     ]
   ],
   "realojos": [
@@ -747953,6 +750089,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de suelo urbanizable directam"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
     ]
   ],
   "reformada": [
@@ -748319,6 +750461,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "reintegrase": [
@@ -748895,6 +751043,84 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-61",
       "Artículo 61. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Tasa 15 por servicios de"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Tasa 23 por inscripción"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Tasa 32 por actuaciones"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Tasa 39 por inscripción"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 5/2012, de 7 de jun"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "retrocedidos": [
@@ -751813,6 +754039,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-50",
       "Artículo 50. Prohibición de instalación de elementos qu"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-30",
+      "Artículo 30. Criterios de intervención en bienes mueble"
     ]
   ],
   "respaldos": [
@@ -752713,6 +754945,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Gestión sostenible del regadío."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
     ]
   ],
   "regadas": [
@@ -754557,6 +756795,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-192",
       "Artículo 192. Subrogación de la diputación foral en la "
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos de la iniciación del procedimiento"
     ]
   ],
   "revelarian": [
@@ -755183,6 +757427,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "rejillas": [
@@ -756281,6 +758531,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-25",
       "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title5",
+      "art-26",
+      "Artículo 26. Diseño y aprobación de aplicaciones."
     ]
   ],
   "redotacion": [
@@ -756647,6 +758903,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "refinada": [
@@ -756961,6 +759223,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-36",
+      "Artículo 36. Informes preceptivos y determinantes emiti"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
     ]
   ],
   "revestida": [
@@ -757449,6 +759723,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-93",
       "Artículo 93. Sustitución de sanciones."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la garantía."
     ]
   ],
   "reabrirse": [
@@ -760313,6 +762593,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
     ]
   ],
   "resumira": [
@@ -762487,6 +764773,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-68",
       "Artículo 68. Documentación de los planes parciales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-38",
+      "Artículo 38. Otras obligaciones económicas."
     ]
   ],
   "rehumectacion": [
@@ -764177,6 +766469,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-49",
+      "Artículo 49. Pesca con muerte."
     ]
   ],
   "referenciando": [
@@ -764377,6 +766675,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "recopilando": [
@@ -765945,6 +768249,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Inspección y acceso a los bienes."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-43",
+      "Artículo 43. Prohibición del subarriendo."
     ]
   ],
   "revivir": [
@@ -767115,6 +769425,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-16",
       "Artículo 16. Requisitos de la solicitud de autorización"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-167",
+      "Artículo 167. Extensión de norma."
     ]
   ],
   "rezo": [
@@ -767355,6 +769671,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-35",
+      "Artículo 35. Acreditación de no incompatibilidad en lic"
     ]
   ],
   "reg": [
@@ -768239,6 +770561,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la disposición adicional oc"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
     ]
   ],
   "reparara": [
@@ -769027,6 +771355,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-23",
       "Artículo 23. Alcance y contenido de la potestad inspect"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-59",
+      "Artículo 59. Registros de enfermedades y determinantes "
     ]
   ],
   "revalidarlo": [
@@ -769639,6 +771973,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-74",
       "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
     ]
   ],
   "redondear": [
@@ -769691,6 +772043,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-57",
       "Artículo 57. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-17",
+      "Artículo 17. Criterios de cómputo de recursos económico"
     ]
   ],
   "remunere": [
@@ -770777,6 +773135,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad en espacios públicos urbaniza"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de cierre de parques eólicos."
     ]
   ],
   "repago": [
@@ -771297,6 +773661,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-54",
       "Artículo 54. Determinación de las infracciones administ"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "retorsion": [
@@ -772167,6 +774543,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
     ]
   ],
   "resarcirla": [
@@ -772243,6 +774625,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-96",
       "Artículo 96. Fondo de educación y promoción."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-74",
+      "Artículo 74. Fondo de Formación y Promoción."
     ]
   ],
   "repartible": [
@@ -772443,6 +774831,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-124",
       "Artículo 124. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-71",
+      "Artículo 71. Distribución de excedentes."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-89",
+      "Artículo 89. Transformación de cooperativas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-97",
+      "Artículo 97. Adjudicación del haber social."
     ]
   ],
   "repartibles": [
@@ -772675,6 +775087,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-118",
       "Artículo 118. Eficacia de la disolución."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-93",
+      "Artículo 93. Reactivación de la sociedad cooperativa di"
     ]
   ],
   "revaluacion": [
@@ -774457,6 +776875,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-103",
       "Artículo 103. Aprovechamientos en circunstancias especi"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
     ]
   ],
   "reprograficos": [
@@ -774887,6 +777311,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-311-4",
       "Artículo 311-4. Denominación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "reaparezcan": [
@@ -776855,6 +779285,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-43",
       "Artículo 43. Especialidades en la recaudación de los tr"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-53",
+      "Artículo 53. Tramitación por el procedimiento abreviado"
     ]
   ],
   "rendiciones": [
@@ -777491,6 +779927,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Tasa 24 por derechos de"
     ]
   ],
   "reasignado": [
@@ -778217,6 +780659,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-27",
+      "Artículo 27. Prohibición de remuneraciones o pensiones."
     ]
   ],
   "realizandolos": [
@@ -779593,6 +782041,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "recibia": [
@@ -783165,6 +785619,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Justificación."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la garantía."
     ]
   ],
   "repara": [
@@ -784153,6 +786613,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-64",
       "Artículo 64. Acuerdo de reordenación parcelaria."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-50",
+      "Artículo 50. Acuerdo de reordenación parcelaria."
     ]
   ],
   "recaladas": [
@@ -784893,6 +787359,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "reedicion": [
@@ -785809,6 +788281,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "recompensadas": [
@@ -785921,6 +788405,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "reduciendolas": [
@@ -786711,6 +789201,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-65",
       "Artículo 65. Contenido de los planes de sectorización."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-12",
+      "Artículo 12. Ámbito territorial de actuación."
     ]
   ],
   "restableciendose": [
@@ -787463,6 +789959,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-23",
       "Artículo 23. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración, cese y vacantes de los consejero"
     ]
   ],
   "reprobados": [
@@ -788493,6 +790995,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-84",
       "Artículo 84. Ayudas."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
     ]
   ],
   "restaurarlos": [
@@ -788605,6 +791113,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Actuaciones administrativas y régimen de tu"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "reconstructivo": [
@@ -788671,6 +791185,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-221-36",
       "Artículo 221-36. Causas de remoción."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-5",
+      "Artículo 5. Inmovilidad y cese."
     ]
   ],
   "redenciones": [
@@ -789603,6 +792123,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-75",
       "Artículo 75. Medidas económicas de fomento."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas económicas de fomento."
     ]
   ],
   "remanufacturacion": [
@@ -789775,6 +792301,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Ordenanzas Municipales."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-14",
+      "Artículo 14. Ordenanzas municipales reguladoras de la v"
     ]
   ],
   "reconvierta": [
@@ -791129,6 +793661,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-155",
       "Artículo 155. Cooperativas mixtas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-129",
+      "Artículo 129. Objeto y normas aplicables."
     ]
   ],
   "reembolsasen": [
@@ -791335,6 +793873,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-33",
       "Artículo 33. Horario de los espectáculos y actividades."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-24",
+      "Artículo 24. SRT y RECREA."
     ]
   ],
   "restableci": [
@@ -791615,6 +794159,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "redmo": [
@@ -791680,6 +794230,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
   "rehabilitando": [
     [
       "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -791837,6 +794393,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones dirigidas a la incorporación de"
     ]
   ],
   "recorra": [
@@ -792027,6 +794589,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Responsabilidad por la gestión: evaluación"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad por la gestión y evaluació"
     ]
   ],
   "represaliado": [
@@ -792327,6 +794895,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-20",
       "Artículo 20. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-52",
+      "Artículo 52. Uso del retel."
     ]
   ],
   "remangas": [
@@ -792483,6 +795057,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-65",
       "Artículo 65. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-172",
+      "Artículo 172. Del Defensor de la cadena alimentaria."
     ]
   ],
   "retornandose": [
@@ -792581,6 +795161,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-114",
       "Artículo 114. Exoneración de condiciones urbanísticas."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a la información."
     ]
   ],
   "reiterativos": [
@@ -793037,6 +795623,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-136",
       "Artículo 136. Situaciones administrativas del personal "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-208",
+      "Artículo 208. Sanciones en materia de calidad diferenci"
     ]
   ],
   "restituirle": [
@@ -794053,6 +796645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "reduccionista": [
@@ -794359,6 +796957,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-22",
       "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-52",
+      "Artículo 52. Uso del retel."
     ]
   ],
   "repelente": [
@@ -794653,6 +797263,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-59",
       "Artículo 59. De otras obligaciones."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-23",
+      "Artículo 23. Control y gestión de valores y de activos "
     ]
   ],
   "remitiesen": [
@@ -795745,6 +798361,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
     ]
   ],
   "reversio": [
@@ -795897,6 +798519,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas de incentivo del emprendimiento in"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
     ]
   ],
   "reaccional": [
@@ -796263,6 +798891,124 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos ambientales en materia de agua."
+    ]
+  ],
+  "reemplazarlo": [
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-5",
+      "Artículo 5. Inmovilidad y cese."
+    ]
+  ],
+  "reorganizando": [
+    [
+      "BOE-A-2014-3719",
+      "title5",
+      "art-23",
+      "Artículo 23. Implantación de medios electrónicos en la "
+    ]
+  ],
+  "regado": [
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ]
+  ],
+  "revascularizacion": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "realize": [
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ]
+  ],
+  "regulo": [
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ]
+  ],
+  "reemprendedores": [
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación de emprendedores y reemprendedor"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación de emprendedores y reemprendedore"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-17",
+      "Artículo 17. Colaboración con los ayuntamientos."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-32",
+      "Artículo 32. Inversores privados."
+    ]
+  ],
+  "recurrirlos": [
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-57",
+      "Artículo 57. Comité de Recursos."
+    ]
+  ],
+  "retomarlos": [
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ]
+  ],
+  "remediarlas": [
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
+    ]
+  ],
+  "revendiera": [
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-22",
+      "Artículo 22. Pago del precio."
     ]
   ]
 };

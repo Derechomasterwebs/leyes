@@ -2285,6 +2285,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-19",
       "Artículo 19. Ejercicio del voto."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "uso": [
@@ -5563,6 +5569,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title11",
       "art-93",
       "Artículo 93. De la retirada de las armas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "usados": [
@@ -7843,6 +7855,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-36",
       "Artículo 36. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "usando": [
@@ -8085,6 +8103,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-26",
+      "Artículo 26. Coordinación de los servicios de salud púb"
     ]
   ],
   "usufructo": [
@@ -12395,6 +12419,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-10",
+      "Artículo 10. Material para la práctica de juego y apues"
     ]
   ],
   "usual": [
@@ -12763,6 +12793,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-111",
+      "Artículo 111. Régimen económico."
     ]
   ],
   "usura": [
@@ -13057,6 +13093,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-17",
       "Artículo 17. Campaña electoral."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "usa": [
@@ -13391,6 +13433,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-12",
       "Artículo 12. Accesibilidad y claridad de la identificac"
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title5",
+      "art-24",
+      "Artículo 24. Preferencia del uso de los medios electrón"
     ]
   ],
   "usurarios": [
@@ -14967,6 +15015,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "usurpados": [

@@ -17457,6 +17457,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
     ]
   ],
   "planteadas": [
@@ -20651,6 +20663,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Naturaleza de la función de asesoramiento j"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Comunicación y Publicidad Inst"
     ]
   ],
   "planteara": [
@@ -21615,6 +21639,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-55",
       "Artículo 55. Información y participación pública e info"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Técnica de Coordinación en materia"
     ]
   ],
   "plantearse": [
@@ -24195,6 +24225,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-47",
       "Artículo 47. Funciones."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-24",
+      "Artículo 24. Plazos."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-25",
+      "Artículo 25. Documentación."
     ]
   ],
   "pluralidad": [
@@ -28619,6 +28661,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
     ]
   ],
   "pluralismo": [
@@ -32233,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
     ]
   ],
   "planteado": [
@@ -34853,6 +34907,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "plasticos": [
@@ -35317,6 +35377,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "plasma": [
@@ -35553,6 +35619,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "plasmaticas": [
@@ -42921,6 +42993,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-122",
+      "Artículo 122. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-125",
+      "Artículo 125. Planificación de la protección y lucha co"
     ]
   ],
   "pluripatologias": [
@@ -44615,6 +44699,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-109",
       "Artículo 109. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "plano": [
@@ -45933,6 +46023,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-41",
       "Artículo 41. Juventud y medio rural."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-32",
+      "Artículo 32. Planificación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos de coordinación."
     ]
   ],
   "plenario": [
@@ -46589,6 +46697,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-23",
+      "Artículo 23. Bases y programas mínimos."
     ]
   ],
   "plural": [
@@ -47455,6 +47569,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. Foros de participación."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-31",
+      "Artículo 31. Fomento de la igualdad en los medios de co"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la igualdad en las nuevas tecno"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-128",
+      "Artículo 128. Objeto y normas aplicables."
     ]
   ],
   "plenarias": [
@@ -49331,6 +49469,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-107",
       "Artículo 107. Formalización de los conciertos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-18",
+      "Artículo 18. Planificación en materia de desarrollo rur"
     ]
   ],
   "planificadas": [
@@ -49873,6 +50017,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
     ]
   ],
   "pluviales": [
@@ -50953,6 +51103,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Duración de planes y programas autonómicos"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización de los servicios de salud púb"
     ]
   ],
   "pluriactividad": [
@@ -51839,6 +51995,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-47",
       "Artículo 47. Destino de rentas e ingresos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-64",
+      "Artículo 64. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
     ]
   ],
   "playa": [
@@ -55117,6 +55285,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-32",
+      "Artículo 32. Oferta integrada de formación profesional."
     ]
   ],
   "pleamar": [
@@ -55299,6 +55473,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de las campañas institucionales "
     ]
   ],
   "pliegue": [
@@ -56093,6 +56273,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-116",
       "Artículo 116. Control de plagas ocasionadas por la faun"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-126",
+      "Artículo 126. Declaración de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-127",
+      "Artículo 127. Exclusión del sometimiento al procedimien"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-128",
+      "Artículo 128. Coordinación de actuaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-129",
+      "Artículo 129. Obligaciones y prestaciones en materia de"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-131",
+      "Artículo 131. Contratación urgente de personal."
     ]
   ],
   "plasmen": [
@@ -56651,6 +56861,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas de incentivo del emprendimiento in"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
     ]
   ],
   "plumas": [
@@ -56867,6 +57083,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21. Entidades socialmente responsables de la C"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-45",
+      "Artículo 45. Formación y divulgación."
     ]
   ],
   "planificado": [
@@ -57325,6 +57547,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de convivencia. Criterios y reglas "
     ]
   ],
   "pluma": [
@@ -58953,6 +59181,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas generales de la acción exterior gall"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y finalidad."
     ]
   ],
   "pluvio": [
@@ -59761,6 +59995,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-54",
       "Artículo 54. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-47",
+      "Artículo 47. Inventario del Patrimonio Cultural de Cast"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "plantearen": [
@@ -60349,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "pluralista": [
@@ -60575,6 +60833,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "plantes": [
@@ -61799,6 +62063,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Estudios de paisaje."
+    ]
+  ],
+  "plasia": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "plusvalor": [
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ]
 };

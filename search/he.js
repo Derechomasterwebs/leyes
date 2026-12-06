@@ -6575,6 +6575,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-14",
       "Artículo 14. Las bibliotecas de los centros universitar"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "herederos": [
@@ -11159,6 +11165,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-108",
+      "Artículo 108. Condiciones de alzado."
     ]
   ],
   "heraldica": [
@@ -12263,6 +12275,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "hemofilia": [
@@ -12325,6 +12343,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley del Principado de As"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "heredad": [
@@ -14669,6 +14693,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-22",
+      "Artículo 22. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-33",
+      "Artículo 33. Consecuencias de las situaciones de incomp"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "hereditario": [
@@ -15495,6 +15543,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-22",
       "Artículo 22. Efectos de la declaración de heredera lega"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "helvetica": [
@@ -16009,6 +16063,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-43",
       "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-21",
+      "Artículo 21. Responsables."
     ]
   ],
   "hermanas": [
@@ -19679,6 +19739,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "herido": [
@@ -22775,6 +22841,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos y homologación del material y e"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "hematopoyeticas": [
@@ -22835,6 +22907,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "hematologia": [
@@ -22885,6 +22963,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "hemocomponentes": [
@@ -23249,6 +23333,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "heniles": [
@@ -23481,6 +23571,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hernia": [
@@ -23495,6 +23591,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hepatica": [
@@ -23523,6 +23625,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hepatico": [
@@ -23555,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hemorragia": [
@@ -24155,6 +24269,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-113",
       "Artículo 113. Sucesores por derecho propio o por derech"
+    ]
+  ],
+  "hemodinamica": [
+    [
+      "BOE-A-2014-886",
+      "title7",
+      "art-32",
+      "Artículo 32. Garantía de disponibilidad de determinados"
     ]
   ]
 };

@@ -4465,6 +4465,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-32",
       "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "drogadiccion": [
@@ -5081,6 +5087,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de las campañas institucionales "
     ]
   ]
 };

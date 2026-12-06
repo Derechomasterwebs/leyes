@@ -2393,6 +2393,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-25",
+      "Artículo 25. Integración contractual."
     ]
   ],
   "uniformes": [
@@ -19723,6 +19729,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-10",
       "Artículo 10. Funcionamiento de la Comisión Mixta de Fin"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-33",
+      "Artículo 33. Clases de asamblea general."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-47",
+      "Artículo 47. Funcionamiento del consejo rector."
     ]
   ],
   "unidas": [
@@ -22363,6 +22387,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-18",
       "Artículo 18. Principios que debe garantizar la Administ"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "unificacion": [
@@ -24613,6 +24643,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
     ]
   ],
   "univocamente": [
@@ -27105,6 +27141,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-42",
       "Artículo 42. Requisitos para ser beneficiarias de las s"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-38",
+      "Artículo 38. Voto por representación."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "unido": [
@@ -27809,6 +27857,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-136",
       "Artículo 136. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión privada de los mercados y mercadil"
     ]
   ],
   "unipersonales": [
@@ -31827,6 +31881,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-43",
       "Artículo 43. Parcelario."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación del cumplimiento de la obligac"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "undecies": [
@@ -34531,6 +34597,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-40",
+      "Artículo 40. Las actuaciones inspectoras y su formaliza"
     ]
   ],
   "uniforme": [
@@ -36957,6 +37029,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-12",
+      "Artículo 12. Licencia de pesca."
     ]
   ],
   "unira": [
@@ -40949,6 +41027,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "unicliente": [
@@ -41369,6 +41453,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Actuaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
     ]
   ],
   "uniformados": [
@@ -42453,6 +42549,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Uniformidad."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación."
     ]
   ],
   "unado": [

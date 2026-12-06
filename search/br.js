@@ -3385,6 +3385,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "bruselas": [
@@ -8839,6 +8845,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias profesionales."
     ]
   ],
   "bromo": [
@@ -10727,6 +10739,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "broncoalveolar": [

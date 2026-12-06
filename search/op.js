@@ -3549,6 +3549,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-11",
+      "Artículo 11. Efectos de los informes."
     ]
   ],
   "optimizacion": [
@@ -18889,6 +18895,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-24",
       "Artículo 24. Atención en red."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones sobre la calificación y sus "
     ]
   ],
   "optara": [
@@ -33307,6 +33319,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
     ]
   ],
   "opcionalmente": [
@@ -34831,6 +34849,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-16",
       "Artículo 16. Censo de entidades juveniles de Aragón."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-66",
+      "Artículo 66. Inspecciones ordinarias y extraordinarias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-77",
+      "Artículo 77. Auditoría de cuentas."
     ]
   ],
   "optase": [
@@ -35007,6 +35037,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-54",
       "Artículo 54. Órganos especiales de administración."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la garantía."
     ]
   ],
   "opticos": [
@@ -38409,6 +38445,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-61",
       "Artículo 61. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
     ]
   ],
   "optimizar": [
@@ -41111,6 +41153,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-33",
+      "Artículo 33. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title5",
+      "art-36",
+      "Artículo 36. Prohibiciones de práctica."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificaciones relativas a los Tributos sob"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones en materia de contratación ag"
     ]
   ],
   "operadora": [
@@ -41935,6 +42007,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-50",
       "Artículo 50. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones en materia de contratación ag"
     ]
   ],
   "optima": [
@@ -43217,6 +43295,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-49",
       "Artículo 49. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-43",
+      "Artículo 43. Naturaleza, competencias y representación "
     ]
   ],
   "opis": [
@@ -44079,6 +44163,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-32",
+      "Artículo 32. Evaluación de la calidad de los servicios "
     ]
   ],
   "opusieron": [
@@ -46307,6 +46397,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-45",
       "Artículo 45. Medidas de promoción y protección."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-30",
+      "Artículo 30. Juventud."
     ]
   ],
   "opcionales": [
@@ -47219,6 +47315,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Integración de Cámaras."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-120",
+      "Artículo 120. Renuncia."
     ]
   ],
   "operantes": [
@@ -47901,6 +48003,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-51",
       "Artículo 51. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-51",
+      "Artículo 51. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "opi": [
@@ -48241,6 +48349,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-144",
       "Artículo 144. Contenido."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-39",
+      "Artículo 39. Educación para la salud."
     ]
   ],
   "opiaceos": [
@@ -48309,6 +48423,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "optimiza": [
@@ -50549,6 +50669,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-92",
       "Artículo 92. Formación continua del personal docente en"
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-31",
+      "Artículo 31. Evaluación de las políticas públicas: conc"
     ]
   ],
   "opresiones": [

@@ -4413,6 +4413,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title18",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-10",
+      "Artículo 10. Agentes del sistema vasco de aprendizaje a"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-16",
+      "Artículo 16. Aprendizaje a distancia."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-19",
+      "Artículo 19. Centros colaboradores."
     ]
   ],
   "ofrecer": [
@@ -5425,6 +5443,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-24",
       "Artículo 24. Estatus jurídico del catalán en la Unión E"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión de autorizacione"
     ]
   ],
   "oficinas": [
@@ -16271,6 +16295,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Ejercicio de la libre elección."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-17",
+      "Artículo 17. Creación del Instituto Vasco de Educación "
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-32",
+      "Artículo 32. Oferta integrada de formación profesional."
     ]
   ],
   "ofrecido": [
@@ -22851,6 +22905,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-23",
       "Artículo 23. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "ofrecidas": [
@@ -24525,6 +24585,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-26",
+      "Artículo 26. Movilidad."
     ]
   ],
   "ofendida": [
@@ -24671,6 +24737,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2014-5596",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidad y reparación."
     ]
   ],
   "ofertaran": [
@@ -24961,6 +25033,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-56",
       "Artículo 56. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title4",
+      "art-41",
+      "Artículo 41. Principios del sistema integrado de orient"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-23",
+      "Artículo 23. Bases y programas mínimos."
     ]
   ],
   "ofendido": [
@@ -25355,6 +25439,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2013-11336",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos en el ejercicio de la función doce"
     ]
   ],
   "ofertarse": [
@@ -26367,6 +26463,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-59",
       "Artículo 59. Funciones de las Escalas y Subescalas del "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-33",
+      "Artículo 33. Artesanía y docencia."
     ]
   ],
   "ofimaticos": [
@@ -27939,6 +28059,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-39",
       "Artículo 39. Coordinación sociosanitaria."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-28",
+      "Artículo 28. Coordinación de ayudas públicas."
     ]
   ],
   "ofrecerla": [
@@ -27973,6 +28099,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-20",
       "Artículo 20. Creación o participación en sociedades mer"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "ofreciendoles": [
@@ -28315,6 +28447,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-27",
       "Artículo 27. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de garantías."
     ]
   ],
   "ofrecerles": [
@@ -28961,6 +29099,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de discriminación."
     ]
   ],
   "off": [
@@ -29035,6 +29179,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-36",
+      "Artículo 36. Instrumentos para la innovación y el I+D+i"
     ]
   ],
   "ofertantes": [

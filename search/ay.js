@@ -5439,6 +5439,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-231-2",
       "Artículo 231-2. Matrimonio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title4",
+      "art-54",
+      "Artículo 54. Derecho al tornallom."
     ]
   ],
   "ayi": [
@@ -6341,6 +6347,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines."
     ]
   ],
   "ayudara": [

@@ -3715,6 +3715,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-40",
       "Artículo 40. Vaciado de embalses, canales y obras de de"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de riesgos."
     ]
   ],
   "ostentaran": [
@@ -7361,6 +7367,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-47",
       "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y afectación de los ingresos con"
+    ],
+    [
+      "BOE-A-2014-838",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración, cese y vacantes de los consejero"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-57",
+      "Artículo 57. Aportaciones económicas de los municipios "
     ]
   ],
   "ostentaria": [
@@ -7561,6 +7591,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-26",
       "Artículo 26. Atribución del impuesto complementario pri"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-19",
+      "Artículo 19. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-26",
+      "Artículo 26. Infraestructuras para la incubación y el d"
     ]
   ],
   "ostentado": [
@@ -7827,6 +7869,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-16",
       "Artículo 16. Informe provisional."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title3",
+      "art-23",
+      "Artículo 23. Disponibilidad."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title3",
+      "art-24",
+      "Artículo 24. Medios personales y materiales."
     ]
   ],
   "oscilara": [
@@ -9121,6 +9175,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-12",
       "Artículo 12. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-8",
+      "Artículo 8. Banco de ADN."
     ]
   ],
   "oscuras": [
@@ -9745,6 +9805,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "oseo": [
@@ -9875,6 +9941,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-10",
       "Artículo 10. Terrenos cinegéticos sometidos a régimen e"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-17",
+      "Artículo 17. Contraposición de intereses."
     ]
   ],
   "ostentarlo": [
@@ -10387,6 +10459,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "osakidetza": [
@@ -10595,6 +10673,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "osteocalcina": [

@@ -4003,6 +4003,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio, por las Entidades Locales, de co"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-4",
+      "Artículo 4. Apreciación de la inexistencia de duplicida"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-11",
+      "Artículo 11. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-17",
+      "Artículo 17. Duplicidad de competencias o funciones."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-59",
+      "Artículo 59. Coordinación y garantía de eficiencia en e"
     ]
   ],
   "duplicidades": [
@@ -5243,6 +5267,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-186",
       "Artículo 186. Sanciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-213",
+      "Artículo 213. Sanciones en materia de ordenación de los"
     ]
   ],
   "dudas": [
@@ -12521,6 +12557,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title3",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title10",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "duplicadas": [
@@ -14899,6 +14947,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-155",
       "Artículo 155. Plazo para el pago e intereses de demora."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title3",
+      "art-14",
+      "Artículo 14. Propuestas e informes."
     ]
   ],
   "dudoso": [
@@ -16693,6 +16747,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-521-5",
       "Artículo 521-5. Coposesión."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "dulces": [
@@ -16819,6 +16879,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-23",
       "Artículo 23. Abandono de animales domésticos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-41",
+      "Artículo 41. Transmisión y división de la finca."
     ]
   ],
   "duplicandose": [
@@ -18459,6 +18525,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "durmientes": [
@@ -18479,6 +18551,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "durables": [

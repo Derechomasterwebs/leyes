@@ -3453,6 +3453,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-35",
       "Artículo 35. Subcontratación."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-4",
+      "Artículo 4. Las unidades básicas de ordenación y servic"
     ]
   ],
   "kilotoneladas": [

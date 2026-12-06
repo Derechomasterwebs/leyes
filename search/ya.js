@@ -1275,6 +1275,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-72",
+      "Artículo 72. Sujeto pasivo."
     ]
   ],
   "yacente": [
@@ -1891,6 +1903,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-9",
+      "Artículo 9. Bienes de interés patrimonial."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-34",
+      "Artículo 34. Expropiación forzosa."
     ]
   ],
   "yacijas": [

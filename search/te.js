@@ -38783,6 +38783,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "terminales": [
@@ -42705,6 +42711,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-12",
+      "Artículo 12. Programas."
     ]
   ],
   "teoricas": [
@@ -44591,6 +44603,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-41",
       "Artículo 41. Financiación."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación de centros museísticos titularida"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento para la creación de centros "
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-51",
+      "Artículo 51. Centros museísticos cabecera de la Red Mus"
     ]
   ],
   "tercio": [
@@ -47371,6 +47413,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-18",
       "Artículo 18. Personal técnico e investigación."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
     ]
   ],
   "tenido": [
@@ -54311,6 +54359,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de prestación de los servicios de "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "temas": [
@@ -57777,6 +57831,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "tecnologicos": [
@@ -61701,6 +61761,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "terminando": [
@@ -68927,6 +68993,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-40",
       "Artículo 40. Obligación de información y colaboración d"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
     ]
   ],
   "tenerse": [
@@ -70691,6 +70763,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Concepto."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-29",
+      "Artículo 29. Titulares de las autorizaciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-53",
+      "Artículo 53. Sistema de información en salud pública de"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title4",
+      "art-41",
+      "Artículo 41. Principios del sistema integrado de orient"
     ]
   ],
   "telematicamente": [
@@ -72039,6 +72129,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-53",
+      "Artículo 53. Sistema de información en salud pública de"
     ]
   ],
   "tendranla": [
@@ -72931,6 +73027,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-43",
       "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
     ]
   ],
   "terminados": [
@@ -75279,6 +75381,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "telefono": [
@@ -79077,6 +79185,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Informe valorativo."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-52",
+      "Artículo 52. Resolución, forma de pago y justificación."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones sobre la calificación y sus "
     ]
   ],
   "tenedores": [
@@ -88123,6 +88255,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-15",
+      "Artículo 15. Comisiones Provinciales de Colaboración de"
     ]
   ],
   "tervicies": [
@@ -95977,6 +96115,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "ternas": [
@@ -99817,6 +99961,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-36",
       "Artículo 36. Composición de la Comisión del Agua de Ara"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director del Instituto."
     ]
   ],
   "tendente": [
@@ -100701,6 +100857,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
     ]
   ],
   "terrenales": [
@@ -102021,6 +102183,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "testificales": [
@@ -102089,6 +102257,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-82",
       "Artículo 82. Indicios de no habitación."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "tematicos": [
@@ -104199,6 +104373,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Escisión, fusión y extinción de las organi"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-50",
+      "Artículo 50. Acuerdo de reordenación parcelaria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
     ]
   ],
   "tenderse": [
@@ -108333,6 +108519,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "terraplenes": [
@@ -111617,6 +111809,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "telegrama": [
@@ -116047,6 +116245,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-37",
       "Artículo 37. Escala de letrados de la Xunta de Galicia."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-10",
+      "Artículo 10. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema educativo no universitario."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "teleformacion": [
@@ -118859,6 +119087,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Promoción de la salud y prevención de las "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes de los servicios asistenciales."
     ]
   ],
   "teoricamente": [
@@ -120641,6 +120875,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la adecuación del esfue"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-20",
+      "Artículo 20. Transexualidad."
     ]
   ],
   "tecnologos": [
@@ -123195,6 +123435,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-37",
       "Artículo 37. Del plan técnico de caza."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas de pastos."
     ]
   ],
   "telescopicas": [
@@ -123441,6 +123693,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "tendida": [
@@ -123997,6 +124255,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-31",
       "Artículo 31. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "techos": [
@@ -124975,6 +125239,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "terremoto": [
@@ -125147,6 +125417,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-14",
       "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-113",
+      "Artículo 113. Subarriendo del aprovechamiento."
     ]
   ],
   "tenirlos": [
@@ -125639,6 +125921,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "televisivos": [
@@ -125893,6 +126181,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tenadas": [
@@ -126911,6 +127205,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tecleando": [
@@ -127281,6 +127581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tender": [
@@ -127731,6 +128037,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-70",
       "Artículo 70. Derecho a la formación."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-58",
+      "Artículo 58. Territorialización."
     ]
   ],
   "terraza": [
@@ -130631,6 +130943,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-5",
+      "Artículo 5. Fijación de tiempos máximos de acceso."
     ]
   ],
   "techa": [
@@ -133855,6 +134173,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "tendinosa": [

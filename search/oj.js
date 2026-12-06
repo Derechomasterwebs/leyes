@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ojiva": [

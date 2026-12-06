@@ -7383,6 +7383,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-66",
       "Artículo 66. Derechos y deberes del voluntariado."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto y naturaleza jurídica."
     ]
   ],
   "jeep": [

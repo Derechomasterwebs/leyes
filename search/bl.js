@@ -2603,6 +2603,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title11",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-116",
+      "Artículo 116. Auditoría."
     ]
   ],
   "bloqueada": [
@@ -5029,6 +5035,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "blancas": [
@@ -6435,6 +6447,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "blaine": [

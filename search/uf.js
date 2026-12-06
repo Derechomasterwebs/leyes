@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["uf"] = {
       "art-24",
       "Artículo 24. Asociaciones de federaciones deportivas ga"
     ]
+  ],
+  "ufp": [
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Fernando "
+    ]
   ]
 };

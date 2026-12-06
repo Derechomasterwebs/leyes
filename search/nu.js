@@ -4655,6 +4655,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-34",
+      "Artículo 34. Instrumentos para la Internacionalización."
     ]
   ],
   "numeracion": [
@@ -16053,6 +16059,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-112",
       "Artículo 112. Forma de los actos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "numismatico": [
@@ -17725,6 +17737,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-17",
       "Artículo 17. Venta de entradas y localidades."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-205",
+      "Artículo 205. Infracciones graves en materia de calidad"
     ]
   ],
   "numericas": [
@@ -20671,6 +20689,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nutren": [
@@ -21013,6 +21037,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "number": [
@@ -21365,6 +21395,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-51",
+      "Artículo 51. Acta de reordenación de la propiedad."
     ]
   ],
   "nuda": [
@@ -25237,6 +25273,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "numerarios": [
@@ -26229,6 +26271,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "numeraciones": [
@@ -26703,6 +26751,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios orientadores de la investigación"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "nutritivas": [
@@ -27217,6 +27277,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Uso del gallego en las comunicaciones,"
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
     ]
   ],
   "nutrir": [
@@ -27327,6 +27417,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-130",
       "Artículo 130. Recursos financieros de las entidades loc"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones del Laboratorio de salud pública"
     ]
   ],
   "nules": [
@@ -27705,6 +27801,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-135",
       "Artículo 135. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-43",
+      "Artículo 43. Fondo para la gestión de la pesca."
     ]
   ],
   "nucleido": [
@@ -27887,6 +27989,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ],
   "nutriendose": [
@@ -27947,6 +28061,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-37",
       "Artículo 37. Graduación de las sanciones."
+    ]
+  ],
+  "numerus": [
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ]
 };

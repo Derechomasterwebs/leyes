@@ -6573,6 +6573,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-4",
+      "Artículo 4. Duración del mandato y sustitución."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-5",
+      "Artículo 5. Inmovilidad y cese."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-17",
+      "Artículo 17. Presidencia."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-21",
+      "Artículo 21. Sección de Estudios e Informes."
     ]
   ],
   "elaborando": [
@@ -10989,6 +11019,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Participación sectorial y territorial."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director del Instituto."
     ]
   ],
   "elaboraran": [
@@ -17701,6 +17737,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Adición del artículo 9 bis a la Ley 23/199"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-154",
+      "Artículo 154. Marca de garantía «Tierra de Sabor»."
     ]
   ],
   "eliminar": [
@@ -28411,6 +28453,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-65",
+      "Artículo 65. Transmisión de las aportaciones."
     ]
   ],
   "elegiran": [
@@ -29199,6 +29253,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-40",
+      "Artículo 40. Reglas de adopción de acuerdos."
     ]
   ],
   "electorales": [
@@ -43471,6 +43531,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisiones de estudio."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-11",
+      "Artículo 11. Asesoramiento en derecho a las Consejerías"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-37",
+      "Artículo 37. Programas de apoyo."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-38",
+      "Artículo 38. Instrumentos para impulsar la cooperación "
     ]
   ],
   "elegible": [
@@ -44229,6 +44307,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Electores y elegibles."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "elevaran": [
@@ -46691,6 +46775,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Comunicación previa."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-19",
+      "Artículo 19. Las Vicepresidencias."
     ]
   ],
   "electivos": [
@@ -47479,6 +47569,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-59",
       "Artículo 59. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-29",
+      "Artículo 29. Titulares de las autorizaciones."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-16",
+      "Artículo 16. Compatibilidad con cargos electivos."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros y su designación"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-4",
+      "Artículo 4. Duración del mandato y sustitución."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-10",
+      "Artículo 10. Renovación de las consejeras y consejeros "
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-17",
+      "Artículo 17. Presidencia."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-19",
+      "Artículo 19. El Pleno."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-20",
+      "Artículo 20. Sección de Dictámenes."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-21",
+      "Artículo 21. Sección de Estudios e Informes."
     ]
   ],
   "elaborarlo": [
@@ -50573,6 +50717,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-54",
       "Artículo 54. Modificación en la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-20",
+      "Artículo 20. Acciones coordinadas de ámbito supramunici"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-12",
+      "Artículo 12. Elevar consulta."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-132",
+      "Artículo 132. Concepto y régimen jurídico."
     ]
   ],
   "elegidas": [
@@ -52323,6 +52485,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-22",
       "Artículo 22. Control de la transmisión y ocupación de v"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-11",
+      "Artículo 11. Asesoramiento en derecho a las Consejerías"
     ]
   ],
   "elevando": [
@@ -53439,6 +53613,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-54",
       "Artículo 54. Imputados por delitos de corrupción."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-16",
+      "Artículo 16. Compatibilidad con cargos electivos."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-44",
+      "Artículo 44. Reglas de adopción de acuerdos."
     ]
   ],
   "eliminatorias": [
@@ -56303,6 +56495,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-109",
+      "Artículo 109. Condiciones para la eliminación de rastro"
     ]
   ],
   "eliminando": [
@@ -59055,6 +59253,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
     ]
   ],
   "electroliticos": [
@@ -59203,6 +59407,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "electrotecnico": [
@@ -61071,6 +61281,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "electromecanicos": [
@@ -62523,6 +62739,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
     ]
   ],
   "elaboradores": [
@@ -62687,6 +62909,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-149",
+      "Artículo 149. Estructura y composición."
     ]
   ],
   "elprimer": [
@@ -62903,6 +63131,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Desarrollo y promoción de los productos al"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-135",
+      "Artículo 135. Fomento y promoción de la calidad agroali"
     ]
   ],
   "electromovilidad": [
@@ -64361,6 +64595,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
     ]
   ],
   "elevo": [
@@ -66187,6 +66427,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-61",
+      "Artículo 61. Obligaciones de los propietarios y poseedo"
     ]
   ],
   "eludirlo": [
@@ -67193,6 +67439,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-70",
       "Artículo 70. Efectos de la inscripción en el registro."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-15",
+      "Artículo 15. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-13",
+      "Artículo 13. Simplificación de procedimientos administr"
     ]
   ],
   "ela": [
@@ -67985,6 +68243,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-86",
       "Artículo 86. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-62",
+      "Artículo 62. Prescripción de las infracciones."
     ]
   ],
   "eligiese": [
@@ -68369,6 +68633,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-148",
       "Artículo 148. Confederación de Cooperativas de Cataluña"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-41",
+      "Artículo 41. Asamblea general de delegados."
     ]
   ],
   "elparrafo": [
@@ -68435,6 +68705,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-69",
       "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-21",
+      "Artículo 21. Sección de Estudios e Informes."
     ]
   ],
   "elb": [
@@ -68615,6 +68891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "elec": [
@@ -68701,6 +68983,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "electroretinograma": [

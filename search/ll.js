@@ -14281,6 +14281,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de las instalaciones."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title4",
+      "art-31",
+      "Artículo 31. Encomienda de gestión entre administracion"
     ]
   ],
   "llegasen": [
@@ -22961,6 +22973,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Entes locales."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-31",
+      "Artículo 31. Evaluación de las políticas públicas: conc"
     ]
   ],
   "llevare": [
@@ -24739,6 +24757,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsables."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-24",
+      "Artículo 24. Socio de trabajo."
     ]
   ],
   "llano": [
@@ -28209,6 +28233,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-86",
       "Artículo 86. Información de los resultados provisionale"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-22",
+      "Artículo 22. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuación ante un riesgo de salud pública."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-58",
+      "Artículo 58. Apoyo económico a las mancomunidades de in"
     ]
   ],
   "llevaba": [
@@ -28759,6 +28801,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-19",
       "Artículo 19. Responsabilidad personal."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "llamativos": [
@@ -29493,6 +29541,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "llu": [
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ]
 };

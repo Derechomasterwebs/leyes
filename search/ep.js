@@ -1347,6 +1347,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividades deportivas ordinarias."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-9",
+      "Artículo 9. Lugares de la Memoria."
     ]
   ],
   "epidemiologica": [
@@ -4805,6 +4817,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-48",
       "Artículo 48. Condiciones y normas de las zonas de adies"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-61",
+      "Artículo 61. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "epidemiologicas": [
@@ -5071,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-149",
       "Artículo 149. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-56",
+      "Artículo 56. Datos e historias, obtención y seguridad."
     ]
   ],
   "epidemiologicos": [
@@ -5499,6 +5535,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-62",
       "Artículo 62. Investigación."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-53",
+      "Artículo 53. Sistema de información en salud pública de"
     ]
   ],
   "epizootias": [
@@ -6077,6 +6119,54 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-121",
+      "Artículo 121. Importancia de la protección y lucha cont"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-122",
+      "Artículo 122. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-123",
+      "Artículo 123. Principios orientadores."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-124",
+      "Artículo 124. Investigación y desarrollo en la protecci"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-125",
+      "Artículo 125. Planificación de la protección y lucha co"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-129",
+      "Artículo 129. Obligaciones y prestaciones en materia de"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-130",
+      "Artículo 130. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-65",
+      "Artículo 65. Autorizaciones excepcionales."
     ]
   ],
   "episiotomia": [
@@ -6407,6 +6497,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "epidemiologia": [
@@ -6511,6 +6607,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-14",
       "Artículo 14. Escalas de los cuerpos especiales."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes de los servicios asistenciales."
     ]
   ],
   "epidemiologico": [
@@ -6753,6 +6855,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-30",
       "Artículo 30. Atención de las urgencias y emergencias."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-53",
+      "Artículo 53. Sistema de información en salud pública de"
     ]
   ],
   "epresa": [
@@ -7231,6 +7339,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-58",
       "Artículo 58. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-126",
+      "Artículo 126. Declaración de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-127",
+      "Artículo 127. Exclusión del sometimiento al procedimien"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-128",
+      "Artículo 128. Coordinación de actuaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-129",
+      "Artículo 129. Obligaciones y prestaciones en materia de"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-131",
+      "Artículo 131. Contratación urgente de personal."
     ]
   ],
   "epizootico": [
@@ -7521,6 +7659,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-78",
       "Artículo 78. Los transportes sanitarios."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la garantía."
     ]
   ],
   "epitome": [
@@ -8171,6 +8315,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias profesionales."
     ]
   ],
   "epidemica": [

@@ -11681,6 +11681,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-113",
       "Artículo 113. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-18",
+      "Artículo 18. Autorización y emisión de la segunda opini"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación del Decreto 74/2011, de 20 de "
     ]
   ],
   "dada": [
@@ -14175,6 +14187,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-48",
       "Artículo 48. Control de los medios propios y servicios "
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "daria": [
@@ -14467,6 +14485,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "dandosele": [
@@ -16041,6 +16089,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-43",
       "Artículo 43. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios orientadores de la investigación"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho a la exhumación de las personas ase"
     ]
   ],
   "dacion": [
@@ -16559,6 +16625,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-60",
       "Artículo 60. Oficina de Intermediación Hipotecaria y de"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen excepcional de no devolución de ay"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-26",
+      "Artículo 26. Reducción de la duración del régimen legal"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-27",
+      "Artículo 27. Descalificación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title6",
+      "art-67",
+      "Artículo 67. Pagos con bienes culturales."
     ]
   ],
   "danosa": [
@@ -17581,6 +17683,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-31",
+      "Artículo 31. Señalización de las masas de agua."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "danando": [
@@ -19173,6 +19293,270 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-18",
       "Artículo 18. Sustitución de los municipios por la Comun"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de abstención e inhibición."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title6",
+      "art-30",
+      "Artículo 30. Informaciones previas."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-28",
+      "Artículo 28. Deberes de abstención y lealtad."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "danen": [
@@ -20551,6 +20935,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-23",
       "Artículo 23. Apertura de datos."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "daten": [

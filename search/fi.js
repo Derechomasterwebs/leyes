@@ -46261,6 +46261,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-56",
       "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones del Laboratorio de salud pública"
     ]
   ],
   "fiel": [
@@ -53213,6 +53225,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen jurídico de las infraestructuras de"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-40",
+      "Artículo 40. Acta de la asamblea general."
     ]
   ],
   "fijo": [
@@ -56389,6 +56407,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de acceso."
     ]
   ],
   "finalizara": [
@@ -63947,6 +63971,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Información económica, presupuestaria y es"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-6",
+      "Artículo 6. Pago del precio."
     ]
   ],
   "ficheros": [
@@ -66437,6 +66467,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-45",
+      "Artículo 45. Emisión de comunicados y recomendaciones."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "financieramente": [
@@ -66799,6 +66841,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-11",
+      "Artículo 11. Efectos de los informes."
     ]
   ],
   "firmante": [
@@ -67599,6 +67647,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-47",
       "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-133",
+      "Artículo 133. Concepto y caracteres."
     ]
   ],
   "fiscalizacion": [
@@ -69905,6 +69959,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-58",
       "Artículo 58. Financiación de infraestructuras hidráulic"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-77",
+      "Artículo 77. Imposición."
     ]
   ],
   "firmara": [
@@ -70639,6 +70699,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-40",
+      "Artículo 40. Las actuaciones inspectoras y su formaliza"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-7",
+      "Artículo 7. Protocolo de exhumaciones."
     ]
   ],
   "fiscalizador": [
@@ -74663,6 +74735,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-22",
       "Artículo 22. Información de los contratos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-139",
+      "Artículo 139. Calificación."
     ]
   ],
   "finanzas": [
@@ -77353,6 +77431,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-54",
       "Artículo 54. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "finalizados": [
@@ -85663,6 +85753,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-44",
       "Artículo 44. Funcionamiento de la asamblea."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-35",
+      "Artículo 35. Forma y contenido de convocatoria de la as"
     ]
   ],
   "filial": [
@@ -86947,6 +87043,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-21",
       "Artículo 21. Electores y elegibles."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-74",
+      "Artículo 74. Devengo."
     ]
   ],
   "fianza": [
@@ -96613,6 +96715,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-17",
       "Artículo 17. Estatuto personal."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-50",
+      "Artículo 50. Dirección de la cooperativa."
     ]
   ],
   "ficticios": [
@@ -97003,6 +97111,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentación de las operaciones con soci"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
     ]
   ],
   "fiscalice": [
@@ -98081,6 +98195,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-82",
       "Artículo 82. Formas de finalización de los procedimient"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fijase": [
@@ -99833,6 +99953,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-57",
       "Artículo 57. Nulidad de obligaciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "financia": [
@@ -100811,6 +100937,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-72",
+      "Artículo 72. Sujeto pasivo."
     ]
   ],
   "filas": [
@@ -102025,6 +102157,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-36",
       "Artículo 36. Difusión en acceso abierto."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "filmacion": [
@@ -104363,6 +104501,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-161",
+      "Artículo 161. Finalidades de las organizaciones interpr"
     ]
   ],
   "fitopatologia": [
@@ -105195,6 +105339,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-90",
       "Artículo 90. Otras asignaciones o participaciones en la"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 5/2012, de 7 de jun"
     ]
   ],
   "fisionables": [
@@ -107115,6 +107265,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al rechazo de intervenciones y a la"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
     ]
   ],
   "fitosanitarios": [
@@ -109457,6 +109613,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-80",
+      "Artículo 80. Finalidades."
     ]
   ],
   "ficticia": [
@@ -109847,6 +110009,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-23",
       "Artículo 23. Documentación de los acuerdos alcanzados."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
     ]
   ],
   "fijarlas": [
@@ -111349,6 +111517,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-185",
       "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
     ]
   ],
   "financiandose": [
@@ -113155,6 +113329,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "firmarlas": [
@@ -114887,6 +115067,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fijaciones": [
@@ -115207,6 +115393,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "figurare": [
@@ -115559,6 +115751,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-202",
       "Artículo 202. Suficiencia financiera y autonomía."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-11",
+      "Artículo 11. Efectos de los informes."
     ]
   ],
   "fidi": [
@@ -116781,6 +116979,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-30",
+      "Artículo 30. Criterios de intervención en bienes mueble"
     ]
   ],
   "filio": [
@@ -116861,6 +117065,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "fish": [
@@ -116869,6 +117079,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "fibrina": [
@@ -116973,6 +117189,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "fitoparasito": [
@@ -117013,6 +117235,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-52",
       "Artículo 52. De las operaciones de crédito del sector p"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "filoparental": [
@@ -117427,6 +117661,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-46",
       "Artículo 46. Red sísmica."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title17",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "field": [

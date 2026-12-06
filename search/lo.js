@@ -8467,6 +8467,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-75",
+      "Artículo 75. Beneficios."
     ]
   ],
   "localizara": [
@@ -13711,6 +13717,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
     ]
   ],
   "logra": [
@@ -15371,6 +15383,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-11",
       "Artículo 11. Tipo de gravamen aplicable en los juegos d"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de juegos y apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la Tasa 19 por prestación "
     ]
   ],
   "logopedas": [
@@ -16875,6 +16911,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-32",
       "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "lograre": [
@@ -17233,6 +17275,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Persona representante designada en el docum"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-47",
+      "Artículo 47. Funcionamiento del consejo rector."
     ]
   ],
   "longitudinal": [
@@ -17969,6 +18017,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. Campaña electoral."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "locomocion": [
@@ -19979,6 +20039,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-27",
+      "Artículo 27. Autorización de intervenciones en bienes i"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-39",
+      "Artículo 39. Conservación de Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-41",
+      "Artículo 41. Conservación de Sitios Históricos, Zonas A"
     ]
   ],
   "losas": [
@@ -21819,6 +21903,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-16",
       "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 3/1999, de 10 de ma"
     ]
   ],
   "logo": [
@@ -22091,6 +22187,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-24",
       "Artículo 24. Requisitos de integración en la Red de Bib"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los órganos de control de "
     ]
   ],
   "logos": [
@@ -24433,6 +24535,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
     ]
   ],
   "locuciones": [
@@ -25253,6 +25361,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "lorenzo": [
@@ -26167,6 +26281,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "login": [
@@ -26597,6 +26717,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Procesos electorales y de referéndum."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-9",
+      "Artículo 9. Procesos electorales y de referéndum."
     ]
   ],
   "lostrabajadores": [
@@ -26897,6 +27023,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "lobectomia": [

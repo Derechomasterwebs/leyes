@@ -4175,6 +4175,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-135",
       "Artículo 135. Servicios especiales."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria del socio."
     ]
   ],
   "piden": [
@@ -4905,6 +4917,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-23",
+      "Artículo 23. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-58",
+      "Artículo 58. Horario de pesca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-64",
+      "Artículo 64. Presas y pasos piscícolas."
     ]
   ],
   "pisos": [
@@ -6629,6 +6665,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-27",
       "Artículo 27. Escisión, fusión y extinción de las organi"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de socio."
     ]
   ],
   "pignoracion": [
@@ -10165,6 +10207,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-838",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
     ]
   ],
   "piedra": [
@@ -14087,6 +14141,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-56",
+      "Artículo 56. Cebos y señuelos prohibidos."
     ]
   ],
   "pidan": [
@@ -15175,6 +15235,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-84",
       "Artículo 84. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-74",
+      "Artículo 74. Fondo de Formación y Promoción."
     ]
   ],
   "pidiere": [
@@ -17391,6 +17457,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-21",
+      "Artículo 21. Hipódromos, pistas hípicas y canódromos."
     ]
   ],
   "pignorado": [
@@ -18973,6 +19051,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "picadas": [
@@ -22059,6 +22143,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "pistolas": [
@@ -24815,6 +24905,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "picking": [
@@ -26679,6 +26775,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-37",
       "Artículo 37. Comunicación exterior del Gobierno."
+    ]
+  ],
+  "pignorara": [
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ]
 };

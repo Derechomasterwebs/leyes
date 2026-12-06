@@ -3037,6 +3037,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-72",
       "Artículo 72. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-23",
+      "Artículo 23. Cotos de pesca."
     ]
   ],
   "clausulas": [
@@ -6889,6 +6913,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-10",
+      "Artículo 10. Material para la práctica de juego y apues"
     ]
   ],
   "cliente": [
@@ -20097,6 +20127,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Junta Electoral."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
     ]
   ],
   "clave": [
@@ -25901,6 +25937,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión de autorizacione"
     ]
   ],
   "claro": [
@@ -32837,6 +32879,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-87",
       "Artículo 87. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
     ]
   ],
   "climaticamente": [
@@ -35779,6 +35827,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-37",
       "Artículo 37. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a la información."
     ]
   ],
   "cloro": [
@@ -36599,6 +36653,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-24",
       "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a la consolidación del pr"
     ]
   ],
   "clasica": [
@@ -36967,6 +37027,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. La promoción y reconocimiento de los produc"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-135",
+      "Artículo 135. Fomento y promoción de la calidad agroali"
     ]
   ],
   "clerigos": [
@@ -38285,6 +38351,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title13",
       "art-121",
       "Artículo 121. Disposiciones disciplinarias en el ámbito"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title5",
+      "art-27",
+      "Artículo 27. Comprobación e información."
     ]
   ],
   "climas": [
@@ -39803,6 +39875,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-81",
       "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title6",
+      "art-37",
+      "Artículo 37. Inspección del juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-57",
+      "Artículo 57. Efectos accesorios de las sanciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "cl2006m": [
@@ -40301,6 +40391,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "cl2012m": [
@@ -40705,6 +40801,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-139",
       "Artículo 139. Objeto."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
     ]
   ],
   "clusters": [
@@ -40855,6 +40957,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-40",
       "Artículo 40. Principios de buen gobierno."
+    ]
+  ],
+  "clausus": [
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ]
 };

@@ -3825,6 +3825,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-102",
       "Artículo 102. Planes de manejo."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-159",
+      "Artículo 159. Integración de cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-25",
+      "Artículo 25. Inversores privados o business angels."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-4",
+      "Artículo 4. Las unidades básicas de ordenación y servic"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-15",
+      "Artículo 15. Plataforma del Emprendedor y de la Pyme."
     ]
   ],
   "agente": [
@@ -6857,6 +6887,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-121",
       "Artículo 121. Causas modificativas y extintivas de la r"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 16/2006, de 28 de d"
     ]
   ],
   "agencias": [
@@ -10713,6 +10749,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Mesas electorales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-131",
+      "Artículo 131. Objeto y régimen jurídico."
     ]
   ],
   "agroalimentaria": [
@@ -12025,6 +12067,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-19",
       "Artículo 19. Actuaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "agregados": [
@@ -17607,6 +17661,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-95",
       "Artículo 95. Concepto."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a la información."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho de participación."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-46",
+      "Artículo 46. Prevención de la enfermedad."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-4",
+      "Artículo 4. Las unidades básicas de ordenación y servic"
     ]
   ],
   "agilidad": [
@@ -28657,6 +28741,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Compromisos del Ayuntamiento de Mérida deri"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-11",
+      "Artículo 11. Registros del juego y apuestas del Princip"
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-35",
+      "Artículo 35. Observatorio de la Calidad de los Servicio"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-53",
+      "Artículo 53. Tramitación por el procedimiento abreviado"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title8",
+      "art-83",
+      "Artículo 83. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title8",
+      "art-85",
+      "Artículo 85. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "agrupa": [
@@ -29001,6 +29121,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-37",
       "Artículo 37. Cuerpos y escalas de funcionarios."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización de los servicios de salud púb"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-4",
+      "Artículo 4. Las unidades básicas de ordenación y servic"
     ]
   ],
   "agenda": [
@@ -31227,6 +31359,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-53",
       "Artículo 53. Prioridad en subvenciones y bonificaciones"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-87",
+      "Artículo 87. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-90",
+      "Artículo 90. Funciones de las Juntas Agrarias Locales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-91",
+      "Artículo 91. Órganos sustitutorios."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title13",
+      "art-183",
+      "Artículo 183. Composición y funciones de los Consejos A"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-213",
+      "Artículo 213. Sanciones en materia de ordenación de los"
     ]
   ],
   "agraria": [
@@ -34013,6 +34193,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-125",
       "Artículo 125. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-96",
+      "Artículo 96. Balance final."
     ]
   ],
   "agresor": [
@@ -39237,6 +39423,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Concertación territorial."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-39",
+      "Artículo 39. Conservación de Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-40",
+      "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
     ]
   ],
   "agil": [
@@ -40121,6 +40319,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-60",
       "Artículo 60. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuación ante un riesgo de salud pública."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-30",
+      "Artículo 30. Organización del Registro."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-122",
+      "Artículo 122. Objetivos estratégicos."
     ]
   ],
   "agotamiento": [
@@ -42665,6 +42881,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Recursos."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director del Instituto."
     ]
   ],
   "agruparan": [
@@ -43449,6 +43671,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-62",
       "Artículo 62. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-23",
+      "Artículo 23. Agravación de la calificación."
     ]
   ],
   "agotar": [
@@ -44119,6 +44347,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a acceder a la titularidad."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "agricultor": [
@@ -45179,6 +45419,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "agrupada": [
@@ -45559,6 +45805,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-131",
+      "Artículo 131. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-27",
+      "Artículo 27. Colaboración de las empresas y entidades e"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-38",
+      "Artículo 38. Colaboración de las empresas y entidades e"
     ]
   ],
   "agraviada": [
@@ -47035,6 +47299,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
     ]
   ],
   "agronomica": [
@@ -47205,6 +47475,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-36",
       "Artículo 36. Cuerpos especiales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligaciones del titular de la explotación"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-85",
+      "Artículo 85. Infrautilización del suelo agrario."
     ]
   ],
   "agrupadoras": [
@@ -48839,6 +49121,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-32",
       "Artículo 32. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-79",
+      "Artículo 79. Forma de las medidas especiales y cautelar"
     ]
   ],
   "agotasen": [
@@ -50909,6 +51197,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-63",
       "Artículo 63. Atenuantes y agravantes."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-77",
+      "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-78",
+      "Artículo 78. Atenuantes y agravantes."
     ]
   ],
   "agonistas": [
@@ -51321,6 +51621,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-28",
       "Artículo 28. Estudios, investigaciones y estadísticas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title4",
+      "art-54",
+      "Artículo 54. Derecho al tornallom."
     ]
   ],
   "agregara": [
@@ -51841,6 +52147,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-62",
+      "Artículo 62. Clasificación de infraestructuras agrarias"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-65",
+      "Artículo 65. Planes de obras."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-87",
+      "Artículo 87. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-112",
+      "Artículo 112. Acuerdos particulares."
     ]
   ],
   "agotando": [
@@ -52241,6 +52571,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-94",
       "Artículo 94. Promoción industrial."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "agaete": [
@@ -54035,6 +54371,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "agroclimatologicas": [
@@ -54675,6 +55017,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. La actividad agropecuaria."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-62",
+      "Artículo 62. Clasificación de infraestructuras agrarias"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-91",
+      "Artículo 91. Órganos sustitutorios."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-118",
+      "Artículo 118. Deducciones del precio."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "agresivas": [
@@ -56213,6 +56585,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "agoncillo": [
@@ -57077,6 +57455,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-8",
+      "Artículo 8. Banco de ADN."
     ]
   ],
   "agrupables": [
@@ -58411,6 +58795,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "agradecida": [
@@ -58779,6 +59169,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
     ]
   ],
   "agrovoltaismo": [
@@ -59777,6 +60173,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-38",
+      "Artículo 38. Procedimiento de constitución."
     ]
   ],
   "agroalimentacion": [
@@ -59997,6 +60399,28 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "agasp": [
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-10",
+      "Artículo 10. Formación de los cuerpos y fuerzas de segu"
+    ]
+  ],
+  "agrodiversidad": [
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
     ]
   ]
 };

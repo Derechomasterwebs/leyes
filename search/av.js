@@ -6063,6 +6063,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-30",
+      "Artículo 30. Alcance de la incompatibilidad."
     ]
   ],
   "avalar": [
@@ -7107,6 +7113,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Evaluación de la solvencia."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "avances": [
@@ -11163,6 +11175,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Tasa 15 por servicios de"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "avanzar": [
@@ -15601,6 +15637,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-96",
       "Artículo 96. Actas de inspección."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-79",
+      "Artículo 79. Forma de las medidas especiales y cautelar"
     ]
   ],
   "averiguar": [
@@ -15939,6 +15981,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-131",
       "Artículo 131. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-40",
+      "Artículo 40. Las actuaciones inspectoras y su formaliza"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-80",
+      "Artículo 80. Competencia y procedimiento"
     ]
   ],
   "avalistas": [
@@ -22245,6 +22299,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-44",
       "Artículo 44. Líneas de transporte y distribución de ene"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "aviar": [
@@ -22703,6 +22763,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
     ]
   ],
   "average": [
@@ -23333,6 +23399,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avellanos": [

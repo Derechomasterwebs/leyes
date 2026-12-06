@@ -23343,6 +23343,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-27",
       "Artículo 27. El Plan Director de Promoción Industrial d"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-11",
+      "Artículo 11. Incorporación de las mujeres al empleo y e"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-71",
+      "Artículo 71. Incentivos a la contratación."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-10",
+      "Artículo 10. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
     ]
   ],
   "autonomicos": [
@@ -25135,6 +25183,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-100",
       "Artículo 100. Deberes de comunicación."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la inspección en materia de s"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-83",
+      "Artículo 83. Deber de tutelar la salud pública."
     ]
   ],
   "automatico": [
@@ -29333,6 +29393,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. Colaboración con el Protectorado y con el "
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-11",
+      "Artículo 11. Documentación."
     ]
   ],
   "autos": [
@@ -37075,6 +37147,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de acción positiva en la edificació"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-46",
+      "Artículo 46. Aulas del río."
     ]
   ],
   "audiovisuales": [
@@ -39091,6 +39175,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-44",
       "Artículo 44. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "auxiliar": [
@@ -41775,6 +41865,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Clases."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-53",
+      "Artículo 53. Sistema de información en salud pública de"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "automaticamente": [
@@ -48883,6 +48985,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-29",
       "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "autentican": [
@@ -50369,6 +50477,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-89",
       "Artículo 89. El Fondo para la financiación del Consejo "
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
     ]
   ],
   "auditors": [
@@ -52061,6 +52175,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-95",
       "Artículo 95. Autorización y régimen de actuación de los"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
     ]
   ],
   "auditados": [
@@ -54829,6 +54949,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance de la transparencia."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-77",
+      "Artículo 77. Auditoría de cuentas."
     ]
   ],
   "automoviles": [
@@ -57771,6 +57897,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-56",
       "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "autores": [
@@ -63247,6 +63379,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-31",
+      "Artículo 31. Profesionales de salud pública."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-5",
+      "Artículo 5. Fijación de tiempos máximos de acceso."
     ]
   ],
   "autorizarla": [
@@ -66525,6 +66669,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Estructura y composición."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
     ]
   ],
   "auditiva": [
@@ -68171,6 +68321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-122",
       "Artículo 122. Comisión de servicios."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "autorizare": [
@@ -68241,6 +68397,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "auxiliara": [
@@ -68685,6 +68847,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de las campañas institucionales "
     ]
   ],
   "autoctona": [
@@ -70195,6 +70369,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-36",
       "Artículo 36. Recogida de firmas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-139",
+      "Artículo 139. Calificación."
     ]
   ],
   "auditada": [
@@ -71129,6 +71309,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-11",
+      "Artículo 11. Ética empresarial, responsabilidad social "
     ]
   ],
   "autoliquidaran": [
@@ -71717,6 +71903,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-35",
       "Artículo 35. Responsabilidad social empresarial."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-32",
+      "Artículo 32. Evaluación de la calidad de los servicios "
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-33",
+      "Artículo 33. Desarrollo de la evaluación de la calidad "
     ]
   ],
   "autosuficiencia": [
@@ -72079,6 +72277,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "automatizacion": [
@@ -72459,6 +72663,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-7",
+      "Artículo 7. Principio general."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-11",
+      "Artículo 11. La administración electrónica."
     ]
   ],
   "autofinanciacion": [
@@ -72703,6 +72919,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-24",
+      "Artículo 24. Garantía de información."
     ]
   ],
   "auditora": [
@@ -73781,6 +74003,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-68",
       "Artículo 68. Cese definitivo de la actividad y cierre d"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title6",
+      "art-37",
+      "Artículo 37. Inspección del juego."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-56",
+      "Artículo 56. Resolución administrativa."
     ]
   ],
   "autocartera": [
@@ -75883,6 +76117,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen especial de autoprestación de serv"
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-26",
+      "Artículo 26. GITPA."
     ]
   ],
   "autorizarlas": [
@@ -76005,6 +76245,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-20",
+      "Artículo 20. La Secretaría."
     ]
   ],
   "auditado": [
@@ -76547,6 +76793,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-164",
+      "Artículo 164. Envío de documentación a la consejería co"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-82",
+      "Artículo 82. Información a los socios sobre la fusión."
     ]
   ],
   "autoconsumidos": [
@@ -77409,6 +77667,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-78",
+      "Artículo 78. Responsabilidad en la comisión de infracci"
     ]
   ],
   "autoliquidada": [
@@ -78303,6 +78567,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-37",
       "Artículo 37. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-42",
+      "Artículo 42. Impugnación de los acuerdos de la asamblea"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-78",
+      "Artículo 78. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
     ]
   ],
   "autoproductores": [
@@ -82397,6 +82685,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la manifestación anticip"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "autocontratacion": [
@@ -83153,6 +83447,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Principios generales."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-31",
+      "Artículo 31. Fomento de la igualdad en los medios de co"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-45",
+      "Artículo 45. Elección de los consejeros."
     ]
   ],
   "autoctonos": [
@@ -83599,6 +83905,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Incumplimientos y colaboración entre las Ad"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
     ]
   ],
   "automocion": [
@@ -83925,6 +84249,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias y funciones."
     ]
   ],
   "audicion": [
@@ -85461,6 +85791,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-72",
+      "Artículo 72. Sujeto pasivo."
     ]
   ],
   "autoliquidando": [
@@ -86681,6 +87017,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-24",
+      "Artículo 24. Fraccionamiento de explotaciones agrarias."
     ]
   ],
   "aumentadas": [
@@ -86765,6 +87107,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Promoción por las Administraciones pública"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title5",
+      "art-34",
+      "Artículo 34. Regulación de la representación, participa"
     ]
   ],
   "autista": [
@@ -87807,6 +88155,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-54",
       "Artículo 54. Calificación."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-19",
+      "Artículo 19. Ampliación del periodo de amortización de "
     ]
   ],
   "audiodescripcion": [
@@ -88401,6 +88755,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15.–Deporte para personas mayores."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios orientadores de la investigación"
     ]
   ],
   "auricular": [
@@ -92053,6 +92413,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
     ]
   ],
   "autoadhesivo": [
@@ -93227,6 +93593,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-34",
+      "Artículo 34. Instrumentos para la Internacionalización."
     ]
   ],
   "autonomicamente": [
@@ -93687,6 +94065,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-21",
+      "Artículo 21. Responsables."
     ]
   ],
   "autosostenida": [
@@ -93795,6 +94185,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-175",
       "Artículo 175. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-129",
+      "Artículo 129. Objeto y normas aplicables."
     ]
   ],
   "autorreactivas": [
@@ -94109,6 +94505,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Evaluación de la calidad."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-32",
+      "Artículo 32. Evaluación de la calidad de los servicios "
     ]
   ],
   "auspiciados": [
@@ -96681,6 +97083,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-132",
       "Artículo 132. Requisitos para transmitir o ceder el uso"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
     ]
   ],
   "aujezsky": [
@@ -98777,6 +99185,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title13",
       "art-115",
       "Artículo 115."
+    ]
+  ],
+  "autoritat": [
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ]
+  ],
+  "autopromovidas": [
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen excepcional de no devolución de ay"
+    ]
+  ],
+  "autopromoverlas": [
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen excepcional de no devolución de ay"
     ]
   ]
 };

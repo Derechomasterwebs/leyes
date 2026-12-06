@@ -13185,6 +13185,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
     ]
   ],
   "atiendan": [
@@ -16499,6 +16505,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-72",
       "Artículo 72. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-46",
+      "Artículo 46. Prevención de la enfermedad."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-65",
+      "Artículo 65. Criterios para la graduación de las sancio"
     ]
   ],
   "atribuir": [
@@ -18035,6 +18059,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-37",
       "Artículo 37. Adecuación de la estructura a las obligaci"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-40",
+      "Artículo 40. Reglas de adopción de acuerdos."
     ]
   ],
   "atribuira": [
@@ -20717,6 +20753,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
     ]
   ],
   "atendera": [
@@ -29285,6 +29333,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-63",
       "Artículo 63. Atenuantes y agravantes."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 16/2006, de 28 de d"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-77",
+      "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-78",
+      "Artículo 78. Atenuantes y agravantes."
     ]
   ],
   "atribuible": [
@@ -33119,6 +33185,66 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación de actos y negocios jurídicos."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la universidad."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen Jurídico aplicable a la universidad"
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-6",
+      "Artículo 6. Plazo de funcionamiento de la universidad p"
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-7",
+      "Artículo 7. Inspección y control."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-8",
+      "Artículo 8. Variación de las condiciones de reconocimie"
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-9",
+      "Artículo 9. Memoria de las actividades."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-10",
+      "Artículo 10. Financiación."
     ]
   ],
   "atomica": [
@@ -35655,6 +35781,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-50",
+      "Artículo 50. Dirección de la cooperativa."
     ]
   ],
   "atenten": [
@@ -40373,6 +40505,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de discriminación."
     ]
   ],
   "atane": [
@@ -40969,6 +41107,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-55",
       "Artículo 55. Funciones de la Secretaría General."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-28",
+      "Artículo 28. Comunicación en materia de salud pública."
     ]
   ],
   "atraviesen": [
@@ -42395,6 +42539,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-38",
       "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-4",
+      "Artículo 4. Defensa de autoridades y empleados públicos"
     ]
   ],
   "atenderles": [
@@ -43425,6 +43575,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-43",
       "Artículo 43. Autorización de tráficos coincidentes."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la garantía."
     ]
   ],
   "atractivo": [
@@ -43769,6 +43925,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-17",
       "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "atraer": [
@@ -44401,6 +44569,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de las campañas institucionales "
     ]
   ],
   "atenuacion": [
@@ -45389,6 +45563,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-59",
       "Artículo 59. Parques de instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
     ]
   ],
   "atendiendose": [
@@ -45487,6 +45667,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-57",
       "Artículo 57. Funcionamiento."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución de las cantidades depositadas."
     ]
   ],
   "atributo": [
@@ -45519,6 +45705,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Comprobación de la identidad y otras circun"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
     ]
   ],
   "atrasados": [
@@ -46076,6 +46268,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2015-5014",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11336",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -48085,6 +48289,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "aterricen": [
@@ -50303,6 +50513,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "atenuara": [
@@ -50823,6 +51039,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-37",
       "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atravesadas": [
@@ -52303,6 +52525,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-92",
       "Artículo 92. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-129",
+      "Artículo 129. Obligaciones y prestaciones en materia de"
     ]
   ],
   "atestaciones": [
@@ -52917,6 +53145,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-120",
       "Artículo 120. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-106",
+      "Artículo 106. Cuestiones contenciosas."
     ]
   ],
   "atar": [
@@ -54121,6 +54355,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-23",
       "Artículo 23. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "atravesarlos": [
@@ -55447,6 +55687,22 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22. Distribución de lugares para la campaña el"
+    ]
+  ],
+  "atapuerca": [
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-48",
+      "Artículo 48. Composición de la Red Museística de Castil"
+    ]
+  ],
+  "atce": [
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
     ]
   ]
 };

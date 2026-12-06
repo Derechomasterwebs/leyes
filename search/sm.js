@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title1",
       "art-23",
       "Artículo 23. Colaboración de la Comunitat Valenciana en"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ],
   "smn": [

@@ -1773,6 +1773,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-49",
       "Artículo 49. Obtención de copias."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-10",
+      "Artículo 10. Material para la práctica de juego y apues"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-31",
+      "Artículo 31. Fomento de la igualdad en los medios de co"
     ]
   ],
   "vulnerado": [
@@ -2207,6 +2219,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-153",
       "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title6",
+      "art-29",
+      "Artículo 29. Sanciones."
     ]
   ],
   "vuelva": [
@@ -2781,6 +2799,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-9",
       "Artículo 9. Vulneración del derecho a la igualdad de op"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibiciones posteriores al cese como car"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-34",
+      "Artículo 34. Limitaciones al ejercicio de actividades t"
     ]
   ],
   "vulneracion": [
@@ -9509,6 +9539,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "vuelvan": [
@@ -9769,6 +9805,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-13",
+      "Artículo 13. Residencia y empadronamiento."
     ]
   ],
   "vuelen": [
@@ -11673,6 +11715,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-75",
       "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "vuelto": [

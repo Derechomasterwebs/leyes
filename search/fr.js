@@ -3423,6 +3423,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "frondosas": [
@@ -7925,6 +7931,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-52",
+      "Artículo 52. Resolución, forma de pago y justificación."
     ]
   ],
   "fraccionaria": [
@@ -9961,6 +9973,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-29",
       "Artículo 29. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
     ]
   ],
   "frecuencia": [
@@ -11811,6 +11829,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "frecuentes": [
@@ -12439,6 +12463,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "francia": [
@@ -13821,6 +13851,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-2",
+      "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
     ]
   ],
   "fronteriza": [
@@ -18207,6 +18243,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. La responsabilidad social y la cooperación"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "fronterizo": [
@@ -19907,6 +19949,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-42",
+      "Artículo 42. De las obligaciones de las personas benefi"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-46",
+      "Artículo 46. Extinción."
     ]
   ],
   "fraccionados": [
@@ -23627,6 +23693,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-123",
       "Artículo 123. Especialidades en los casos de adopción o"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-74",
+      "Artículo 74. Devengo."
     ]
   ],
   "fraccionar": [
@@ -23875,6 +23947,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "fraccionamientos": [
@@ -24243,6 +24321,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-37",
       "Artículo 37. Gestión tributaria."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones y su graduación."
     ]
   ],
   "fraudulento": [
@@ -25599,6 +25683,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "frenar": [
@@ -25763,6 +25853,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Flexibilización de forma temporal del uso d"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-80",
+      "Artículo 80. Finalidades."
     ]
   ],
   "frutales": [
@@ -25945,6 +26041,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-69",
       "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
     ]
   ],
   "fructificaciones": [
@@ -26763,6 +26865,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-12",
       "Artículo 12. Paisajes relevantes."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-14",
+      "Artículo 14. Modalidades."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-15",
+      "Artículo 15. Perfección del contrato."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-16",
+      "Artículo 16. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-18",
+      "Artículo 18. Aforos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-19",
+      "Artículo 19. Entrega de la cosa."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-20",
+      "Artículo 20. Selección, pesaje o cómputo del fruto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
     ]
   ],
   "fracturacion": [
@@ -29877,6 +30033,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
     ]
   ],
   "freir": [
@@ -30891,6 +31053,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
       "Artículo único. Reparación jurídica de las víctimas del"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-7",
+      "Artículo 7. Protocolo de exhumaciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-9",
+      "Artículo 9. Lugares de la Memoria."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-12",
+      "Artículo 12. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "franquistas": [
@@ -30941,6 +31145,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-10",
+      "Artículo 10. Censo de símbolos, leyendas y menciones fr"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "franquismo": [
@@ -31297,6 +31525,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-reparacion-juridica-de-las-victimas-del-franq",
       "Artículo único. Reparación jurídica de las víctimas del"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-7",
+      "Artículo 7. Protocolo de exhumaciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-17",
+      "Artículo 17. Esclavos del franquismo."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "fragiles": [
@@ -33357,6 +33627,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "fraganti": [
@@ -33509,6 +33785,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "franquiciador": [
@@ -34063,6 +34345,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "fraccionarla": [
@@ -34335,6 +34623,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-31",
       "Artículo 31. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-37",
+      "Artículo 37. El Estatuto del Inspector de Artesanía."
     ]
   ],
   "fracasadas": [
@@ -34477,6 +34771,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-40",
+      "Artículo 40. Gestión del hábitat."
     ]
   ],
   "freza": [

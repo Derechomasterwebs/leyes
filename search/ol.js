@@ -2221,6 +2221,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-31",
+      "Artículo 31. Profesionales de salud pública."
     ]
   ],
   "olivenza": [

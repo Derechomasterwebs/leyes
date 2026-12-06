@@ -183,6 +183,12 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley del Principado de As"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "vhs": [
@@ -207,6 +213,14 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "vha": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ]
 };

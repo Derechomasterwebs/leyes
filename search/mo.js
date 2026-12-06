@@ -12105,6 +12105,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-57",
       "Artículo 57. Creación del artículo 23 ter de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-78",
+      "Artículo 78. Proporcionalidad y duración."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-41",
+      "Artículo 41. Asamblea general de delegados."
     ]
   ],
   "motivo": [
@@ -22645,6 +22657,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-59",
       "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
     ]
   ],
   "modulos": [
@@ -33509,6 +33527,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-66",
       "Artículo 66. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-61",
+      "Artículo 61. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
     ]
   ],
   "motivaran": [
@@ -37151,6 +37181,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. El síndico."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-18",
+      "Artículo 18. La Presidencia."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title1",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "motivar": [
@@ -51179,6 +51221,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-3",
       "Artículo 3. Programas y servicios."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "modifiquen": [
@@ -53273,6 +53327,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-135",
       "Artículo 135. Actos de disposición de bienes."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-39",
+      "Artículo 39. Declaraciones de rentas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-69",
+      "Artículo 69. Otros medios de financiación."
     ]
   ],
   "motivados": [
@@ -59145,6 +59211,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-43",
       "Artículo 43. Informe sobre planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "monte": [
@@ -65663,6 +65735,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Recursos de la Hacienda autonómica."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-30",
+      "Artículo 30. Alcance de la incompatibilidad."
     ]
   ],
   "modular": [
@@ -66559,6 +66637,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Naturaleza y organización."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
     ]
   ],
   "mostrado": [
@@ -67163,6 +67247,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
     ]
   ],
   "monitor": [
@@ -69169,6 +69259,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-12",
+      "Artículo 12. Elevar consulta."
     ]
   ],
   "mojones": [
@@ -69967,6 +70063,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-42",
+      "Artículo 42. De las obligaciones de las personas benefi"
     ]
   ],
   "motivaba": [
@@ -70481,6 +70583,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Moratoria de la emisión de liquidaciones de"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas para facilitar el pago de la cuota"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas para facilitar el pago del alquile"
     ]
   ],
   "modulo": [
@@ -72589,6 +72703,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. El Plan Director de Promoción Industrial d"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-37",
+      "Artículo 37. Supuestos de necesidad de los procesos de "
     ]
   ],
   "moratorias": [
@@ -75883,6 +76009,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos para la creación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "modularse": [
@@ -76625,6 +76763,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "motos": [
@@ -77225,6 +77369,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-66",
       "Artículo 66. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-61",
+      "Artículo 61. Aportaciones obligatorias."
     ]
   ],
   "moderacion": [
@@ -80729,6 +80879,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-16",
       "Artículo 16. Sanciones y principios para su aplicación."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title6",
+      "art-29",
+      "Artículo 29. Sanciones."
     ]
   ],
   "mostraran": [
@@ -83391,6 +83547,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-28",
+      "Artículo 28. Contenido económico del tramo de inserción"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "monetarios": [
@@ -84797,6 +84965,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-166",
       "Artículo 166. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones y su graduación."
     ]
   ],
   "moluscos": [
@@ -85697,6 +85871,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-51",
       "Artículo 51. Declaración de ruina de los bienes cultura"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto y normativa aplicable."
     ]
   ],
   "mostraren": [
@@ -86277,6 +86457,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-68",
       "Artículo 68. Requisitos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "moruha": [
@@ -87199,6 +87391,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-40",
+      "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
     ]
   ],
   "modificarlas": [
@@ -89085,6 +89283,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title10",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "mostoles": [
@@ -89573,6 +89777,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-79",
       "Artículo 79. Los transportes funerarios."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones esenciales de salud pública."
     ]
   ],
   "moderado": [
@@ -89983,6 +90193,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción."
     ]
   ],
   "motociclismo": [
@@ -90899,6 +91121,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-69",
       "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-68",
+      "Artículo 68. Financiación de las infraestructuras agrar"
     ]
   ],
   "momentaneas": [
@@ -91261,6 +91489,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-85",
       "Artículo 85. Denegación del reconocimiento y la ejecuci"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-26",
+      "Artículo 26. Audiencias."
     ]
   ],
   "movilizables": [
@@ -91951,6 +92185,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "modelado": [
@@ -94405,6 +94645,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Control oficial."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
     ]
   ],
   "monografia": [
@@ -95339,6 +95585,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "monetizarse": [
@@ -96287,6 +96539,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "moverlos": [
@@ -100235,6 +100493,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "mortalidades": [
@@ -100355,6 +100619,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title14",
       "art-140",
       "Artículo 140. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-41",
+      "Artículo 41. Sueltas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
     ]
   ],
   "monocombustibles": [

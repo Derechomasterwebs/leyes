@@ -25489,6 +25489,126 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas en materia de empleo."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-30",
+      "Artículo 30. Medidas de apoyo, compromisos de las perso"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-6",
+      "Artículo 6. Emprendedores."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-11",
+      "Artículo 11. Tutorización."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-14",
+      "Artículo 14. Emprendedores éticos y socialmente respons"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-22",
+      "Artículo 22. Capitalización íntegra de la prestación po"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-23",
+      "Artículo 23. Precios públicos y tasas municipales."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-24",
+      "Artículo 24. Medidas de apoyo al emprendimiento."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema educativo no universitario."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo a la internacionalización"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-25",
+      "Artículo 25. Asociacionismo como medio de tutela de emp"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-28",
+      "Artículo 28. Coordinación de ayudas públicas."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-30",
+      "Artículo 30. Créditos, garantías y líneas de apoyo."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-34",
+      "Artículo 34. Instrumentos para la Internacionalización."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-38",
+      "Artículo 38. Instrumentos para impulsar la cooperación "
     ]
   ],
   "emprendimiento": [
@@ -28575,6 +28695,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-55",
       "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-54",
+      "Artículo 54. Proyecto de integración social."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-56",
+      "Artículo 56. Convenio de inclusión sociolaboral con com"
     ]
   ],
   "embutida": [
@@ -31495,6 +31627,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-92",
       "Artículo 92. Planificación de las inspecciones."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "emitidas": [
@@ -35237,6 +35375,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Del acceso y el tránsito por el medio natur"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-8",
+      "Artículo 8. Derecho a la intimidad, confidencialidad y "
     ]
   ],
   "empleara": [
@@ -39051,6 +39195,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "emitirse": [
@@ -42853,6 +43003,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-54",
       "Artículo 54. Prioridad de atención a mujeres embarazada"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-89",
+      "Artículo 89. Graduación de las sanciones."
     ]
   ],
   "embriaguez": [
@@ -43083,6 +43239,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
     ]
   ],
   "empate": [
@@ -47519,6 +47681,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito de participación a través de los órg"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-13",
+      "Artículo 13. Residencia y empadronamiento."
     ]
   ],
   "emitan": [
@@ -51075,6 +51243,150 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-15",
+      "Artículo 15. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinación de las políticas de apoyo a l"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema educativo universitario."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-8",
+      "Artículo 8. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de apoyo al desarrollo inicial de "
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a la consolidación del pr"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones de promoción y sensibilización."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la figura del emprendedor en el "
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-12",
+      "Artículo 12. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-15",
+      "Artículo 15. Plataforma del Emprendedor y de la Pyme."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina de Atención del Emprendedor y de l"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19",
+      "Artículo 19. Municipio emprendedor."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
     ]
   ],
   "emprendedores": [
@@ -57569,6 +57881,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-43",
       "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "emisor": [
@@ -62915,6 +63233,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-38",
       "Artículo 38. Juventud."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
     ]
   ],
   "eminentemente": [
@@ -63303,6 +63627,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
     ]
   ],
   "embarcar": [
@@ -66333,6 +66663,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de prevención en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "empresarias": [
@@ -66821,6 +67157,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos de asesoramiento y comisiones de t"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de promoción de igualdad de trato "
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-38",
+      "Artículo 38. Instrumentos para impulsar la cooperación "
     ]
   ],
   "empezada": [
@@ -68999,6 +69347,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales de acceso a la renta "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-49",
+      "Artículo 49. Requisitos."
     ]
   ],
   "empadronados": [
@@ -69187,6 +69547,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Titulares de Derecho."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-83",
+      "Artículo 83. Gestión del Fondo de Tierras Disponibles d"
     ]
   ],
   "emanar": [
@@ -70623,6 +70989,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-123",
       "Artículo 123. Protección del nombre."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
     ]
   ],
   "emblema": [
@@ -73013,6 +73385,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-28",
       "Artículo 28. Aparatos de flotación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-53",
+      "Artículo 53. Aparatos de flotación."
     ]
   ],
   "embalsada": [
@@ -73203,6 +73581,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-65",
+      "Artículo 65. Transmisión de las aportaciones."
     ]
   ],
   "empaquetado": [
@@ -74003,6 +74387,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales de acceso a la renta "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-49",
+      "Artículo 49. Requisitos."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "embotellado": [
@@ -75819,6 +76221,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-56",
       "Artículo 56. Creación del artículo 23 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-67",
+      "Artículo 67. Aportaciones no integradas en el capital s"
     ]
   ],
   "embargada": [
@@ -76549,6 +76957,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-23",
+      "Artículo 23. Control y gestión de valores y de activos "
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-12",
+      "Artículo 12. Ejercicio del derecho a la libre elección."
     ]
   ],
   "emplazando": [
@@ -78905,6 +79325,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-59",
       "Artículo 59. Responsabilidad y prescripción de las infr"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-24",
+      "Artículo 24. Plazos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-28",
+      "Artículo 28. Normas de disciplina social."
     ]
   ],
   "embarazos": [
@@ -80793,6 +81225,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanza no universitaria."
     ]
   ],
   "emancipado": [
@@ -85829,6 +86267,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "empleare": [
@@ -86751,6 +87195,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas destinatarias."
     ]
   ],
   "emitirla": [
@@ -87137,6 +87587,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para la valoración de la situació"
     ]
   ],
   "emplease": [
@@ -88243,6 +88699,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "emg": [
@@ -88729,6 +89191,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "emulsibilidad": [
@@ -89107,6 +89575,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ]
+  ],
+  "empacar": [
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
     ]
   ]
 };

@@ -3739,6 +3739,36 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Reuniones."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro municipal de venta ambulante o no"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
     ]
   ],
   "ites": [

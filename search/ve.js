@@ -3229,6 +3229,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title3",
+      "art-28",
+      "Artículo 28. Destino."
     ]
   ],
   "velar": [
@@ -13783,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-38",
       "Artículo 38. Aplicación de la normativa de instalacione"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
     ]
   ],
   "verificacion": [
@@ -20991,6 +21003,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de los usuarios del agua."
+    ],
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la puesta en funcionamien"
     ]
   ],
   "veracidad": [
@@ -31453,6 +31477,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-32",
       "Artículo 32. Tarjetas de accesibilidad."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
     ]
   ],
   "veintidos": [
@@ -34713,6 +34743,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración entre Administraciones para e"
     ]
   ],
   "veintiuno": [
@@ -39109,6 +39145,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-11",
       "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "veintiseis": [
@@ -49479,6 +49521,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "vencimientos": [
@@ -50551,6 +50599,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-15",
       "Artículo 15. Autorizaciones interurbanas de taxi con sa"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-16",
+      "Artículo 16. Pago anticipado de viviendas de la Adminis"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-23",
+      "Artículo 23. Condiciones especiales para adquirentes de"
     ]
   ],
   "venido": [
@@ -51405,6 +51465,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-76",
       "Artículo 76. Calificación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos de los patronos."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-50",
+      "Artículo 50. Declaración judicial o administrativa."
     ]
   ],
   "versen": [
@@ -52217,6 +52295,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "vendedores": [
@@ -52747,6 +52831,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-156",
+      "Artículo 156. Finalidades."
     ]
   ],
   "ventajosa": [
@@ -56807,6 +56897,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Consentimiento para la toma de decisiones y"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos."
     ]
   ],
   "vencida": [
@@ -61077,6 +61173,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-74",
       "Artículo 74. Ferias de oportunidades."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-22",
+      "Artículo 22. Capitalización íntegra de la prestación po"
     ]
   ],
   "verbal": [
@@ -69069,6 +69177,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "versan": [
@@ -69643,6 +69757,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "verificarlos": [
@@ -70123,6 +70249,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-72",
       "Artículo 72. Prevención y extinción de incendios, emerg"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-8",
+      "Artículo 8. Designación."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title8",
+      "art-83",
+      "Artículo 83. Competencias de la Xunta de Galicia."
     ]
   ],
   "vertederos": [
@@ -71019,6 +71163,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-72",
       "Artículo 72. Declaración responsable."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "veintinueve": [
@@ -71903,6 +72053,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "veintiocho": [
@@ -73647,6 +73803,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de las campañas institucionales "
     ]
   ],
   "versaran": [
@@ -77053,6 +77215,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Consejos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "ventanilla": [
@@ -78725,6 +78893,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-158",
+      "Artículo 158. Promoción del cooperativismo agrario."
     ]
   ],
   "velando": [
@@ -79899,6 +80073,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "verificando": [
@@ -81015,6 +81195,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-138",
       "Artículo 138. Deudas y obligaciones."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "venderse": [
@@ -83685,6 +83889,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-61",
+      "Artículo 61. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -86043,6 +86259,72 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cosecha y perfección de"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-5",
+      "Artículo 5. Precio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-11",
+      "Artículo 11. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-14",
+      "Artículo 14. Modalidades."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-19",
+      "Artículo 19. Entrega de la cosa."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-20",
+      "Artículo 20. Selección, pesaje o cómputo del fruto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-22",
+      "Artículo 22. Pago del precio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
     ]
   ],
   "ventanillas": [
@@ -86171,6 +86453,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-15",
+      "Artículo 15. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-12",
+      "Artículo 12. Puntos de Atención al Emprendedor."
     ]
   ],
   "verticalmente": [
@@ -86365,6 +86659,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-58",
       "Artículo 58. Investigaciones analíticas de la calidad d"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
     ]
   ],
   "ventanas": [
@@ -89317,6 +89617,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-15",
       "Artículo 15. Ordenación de los suelos rústicos de asent"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
     ]
   ],
   "vegetativa": [
@@ -90459,6 +90765,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "venideras": [
@@ -90509,6 +90821,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Deberes de conservación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "veterindustria": [
@@ -91395,6 +91713,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-38",
       "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
     ]
   ],
   "venteada": [
@@ -92767,6 +93091,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-54",
       "Artículo 54. Investigación y formación."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
     ]
   ],
   "vertidas": [
@@ -93451,6 +93781,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-9",
+      "Artículo 9. Bienes de interés patrimonial."
     ]
   ],
   "versa": [
@@ -94451,6 +94793,114 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-73",
       "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cosecha y perfección de"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-6",
+      "Artículo 6. Pago del precio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-7",
+      "Artículo 7. Pago mediante efectos cambiarios."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-9",
+      "Artículo 9. Cesión de los derechos de compra."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-11",
+      "Artículo 11. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-16",
+      "Artículo 16. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-18",
+      "Artículo 18. Aforos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-19",
+      "Artículo 19. Entrega de la cosa."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-20",
+      "Artículo 20. Selección, pesaje o cómputo del fruto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-22",
+      "Artículo 22. Pago del precio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-27",
+      "Artículo 27. Mandatario o mandataria."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-28",
+      "Artículo 28. Retribución."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-29",
+      "Artículo 29. Responsabilidad por el cálculo alzado o al"
     ]
   ],
   "venceran": [
@@ -98139,6 +98589,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-73",
       "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
     ]
   ],
   "ventilados": [
@@ -98811,6 +99267,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-39",
       "Artículo 39. Instrumentos de Ordenación del Territorio."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
     ]
   ],
   "vecina": [
@@ -99283,6 +99745,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "vegas": [
@@ -100057,6 +100525,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "vedamiento": [
@@ -100273,6 +100747,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-52",
+      "Artículo 52. Resolución, forma de pago y justificación."
     ]
   ],
   "vendiere": [
@@ -101123,6 +101609,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-69",
       "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-27",
+      "Artículo 27. Aguas no pescables."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-29",
+      "Artículo 29. Vedados."
     ]
   ],
   "venganza": [
@@ -101241,6 +101739,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "vejada": [
@@ -101365,6 +101869,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "venturimetricos": [
@@ -101865,6 +102375,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "vehiculadas": [
@@ -102453,6 +102969,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
     ]
   ],
   "ventajosos": [
@@ -103359,6 +103881,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "vesicula": [
@@ -103399,6 +103927,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "venografia": [
@@ -104109,6 +104643,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ]
+  ],
+  "vertebraran": [
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesionalidad, competencia y plena dedic"
     ]
   ]
 };

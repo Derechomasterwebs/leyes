@@ -150,5 +150,13 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
     ]
+  ],
+  "mvc": [
+    [
+      "BOE-A-2013-11797",
+      "title5",
+      "art-47",
+      "Artículo 47. Funciones."
+    ]
   ]
 };

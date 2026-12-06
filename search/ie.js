@@ -457,6 +457,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-140",
+      "Artículo 140. Verificación del cumplimiento del pliego "
     ]
   ],
   "iet": [

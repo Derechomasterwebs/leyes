@@ -174,5 +174,39 @@ window.BOE_SEARCH_SHARDS["sr"] = {
       "art-20",
       "Artículo 20."
     ]
+  ],
+  "srp": [
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-23",
+      "Artículo 23. SEDES, S.A."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-24",
+      "Artículo 24. SRT y RECREA."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-25",
+      "Artículo 25. DITASA."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-27",
+      "Artículo 27. Parque de la Prehistoria, S.A.U."
+    ]
+  ],
+  "srt": [
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-24",
+      "Artículo 24. SRT y RECREA."
+    ]
   ]
 };

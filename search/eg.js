@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title4",
       "art-24",
       "Artículo 24. Competencias."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-10",
+      "Artículo 10. Enseñanza universitaria."
     ]
   ],
   "egbcj": [

@@ -462,5 +462,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-107",
       "Artículo 107. Tipología de centros públicos."
     ]
+  ],
+  "cmax": [
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del capítulo I del título II d"
+    ]
   ]
 };

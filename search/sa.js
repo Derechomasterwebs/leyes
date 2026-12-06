@@ -13301,6 +13301,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-201",
+      "Artículo 201. Infracciones en materia de concentración "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
     ]
   ],
   "salido": [
@@ -32583,6 +32595,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-51",
+      "Artículo 51. Concurrencia de infracciones."
     ]
   ],
   "satisfaga": [
@@ -43119,6 +43137,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-72",
+      "Artículo 72. Imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -48111,6 +48135,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "satisfagan": [
@@ -49923,6 +49953,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "sanatorios": [
@@ -50691,6 +50733,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-48",
       "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-205",
+      "Artículo 205. Infracciones graves en materia de calidad"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-214",
+      "Artículo 214. Infracciones leves."
     ]
   ],
   "sake": [
@@ -51461,6 +51515,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-19",
+      "Artículo 19. Salones de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-20",
+      "Artículo 20. Salones recreativos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-33",
+      "Artículo 33. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la Tasa 19 por prestación "
     ]
   ],
   "sabia": [
@@ -53621,6 +53711,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2014-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Fernando "
     ]
   ],
   "salvoconductos": [
@@ -59525,6 +59621,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios del control económico interno."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-52",
+      "Artículo 52. Responsables."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "saneen": [
@@ -62393,6 +62501,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de las "
     ]
   ],
   "sad": [
@@ -63787,6 +63901,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-13",
       "Artículo 13. Definición, régimen jurídico y naturaleza."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la universidad."
     ]
   ],
   "santidad": [
@@ -64011,6 +64131,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "salvamentos": [
@@ -64265,6 +64391,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-37",
       "Artículo 37. Extinción de incendios y salvamentos."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2013-8930",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "sacas": [
@@ -64565,6 +64703,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
     ]
   ],
   "sabor": [
@@ -64753,6 +64903,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-133",
+      "Artículo 133. Figuras de Calidad Diferenciada de Produc"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-154",
+      "Artículo 154. Marca de garantía «Tierra de Sabor»."
     ]
   ],
   "sanciona": [
@@ -65193,6 +65361,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-168",
       "Artículo 168. Muerte o extinción de los responsables."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Orden de 27 de junio de "
     ]
   ],
   "sacros": [
@@ -65887,6 +66061,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-61",
       "Artículo 61. Apoyo en el proceso de toma de decisiones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-63",
+      "Artículo 63. Salida de archivos y documentos del Patrim"
     ]
   ],
   "sabores": [
@@ -66609,6 +66789,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-33",
       "Artículo 33. Infracciones de particulares."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title6",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "sanos": [
@@ -66911,6 +67097,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-37",
+      "Artículo 37. Políticas públicas saludables."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-38",
+      "Artículo 38. Entornos sanos, seguros y sostenibles."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-39",
+      "Artículo 39. Educación para la salud."
     ]
   ],
   "sanas": [
@@ -67593,6 +67797,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimientos o centros de recogida de "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
     ]
   ],
   "satisfacen": [
@@ -70589,6 +70799,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-42",
       "Artículo 42. El Archivo de Galicia."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "salamanca": [
@@ -72159,6 +72375,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-31",
       "Artículo 31. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-43",
+      "Artículo 43. Colaboración y coordinación entre Administ"
     ]
   ],
   "sarrollo": [
@@ -73103,6 +73325,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-64-ter",
       "Artículo 64 ter. Especies catalogadas como exóticas inv"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title2",
+      "art-6",
+      "Artículo 6. Especies de interés preferente."
     ]
   ],
   "saler": [
@@ -74133,6 +74361,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-35",
+      "Artículo 35. Contenido y vigencia del PORA."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-50",
+      "Artículo 50. Pesca sin muerte."
     ]
   ],
   "salinizacion": [
@@ -77619,6 +77859,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-50",
       "Artículo 50. Modificación de la Ley 3/2003, de 3 de mar"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
     ]
   ],
   "salda": [
@@ -77757,6 +78003,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "sanchez": [
@@ -80437,6 +80689,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-34",
       "Artículo 34. Artes, medios y modalidades de pesca permi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
     ]
   ],
   "salvacamas": [
@@ -81495,6 +81753,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Territorio."
+    ]
+  ],
+  "saneadas": [
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-107",
+      "Artículo 107. Condiciones sanitarias generales."
+    ]
+  ],
+  "sartaguda": [
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-15",
+      "Artículo 15. Parque de la Memoria."
     ]
   ]
 };

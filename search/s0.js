@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["s0"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title10",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "s0022": [

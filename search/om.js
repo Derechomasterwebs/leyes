@@ -3135,6 +3135,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-55",
       "Artículo 55. Publicidad de retribuciones, actividades, "
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-38",
+      "Artículo 38. Declaración de bienes, derechos e interese"
     ]
   ],
   "omitido": [
@@ -4437,6 +4449,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-78",
+      "Artículo 78. Responsabilidad en la comisión de infracci"
     ]
   ],
   "omitirse": [
@@ -4871,6 +4889,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-26",
       "Artículo 26. Planes navarros de salud y encuestas."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas de información y formación del per"
     ]
   ],
   "omitira": [

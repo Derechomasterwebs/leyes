@@ -13277,6 +13277,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Protocolo de puesta en conocimientopor ind"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-37",
+      "Artículo 37. Colección Museística de Castilla y León."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 3/1999, de 10 de ma"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-53",
+      "Artículo 53. Dominio Público."
     ]
   ],
   "halle": [
@@ -27791,6 +27815,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de convivencia. Criterios y reglas "
     ]
   ],
   "habilitantes": [
@@ -33851,6 +33887,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-60",
       "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
     ]
   ],
   "haberla": [
@@ -36681,6 +36723,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-136",
       "Artículo 136. Servicio en otras Administraciones Públic"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
     ]
   ],
   "habituales": [
@@ -40387,6 +40435,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-18",
       "Artículo 18. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-76",
+      "Artículo 76. Contabilidad y cuentas anuales."
     ]
   ],
   "haberle": [
@@ -41539,6 +41593,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-23",
       "Artículo 23. Subvenciones."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "habilitado": [
@@ -42991,6 +43051,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
     ]
   ],
   "habilitada": [
@@ -45139,6 +45205,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-24",
       "Artículo 24. Votación presencial ordinaria."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición del tramo personal y familiar."
     ]
   ],
   "habitaciones": [
@@ -47389,6 +47461,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-44",
       "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria del socio."
     ]
   ],
   "hallarse": [
@@ -51359,6 +51437,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-152",
       "Artículo 152. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-18",
+      "Artículo 18. Infraestructuras para el desarrollo de pro"
     ]
   ],
   "habersela": [
@@ -53101,6 +53191,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-107",
+      "Artículo 107. Sucesión de empresas, contratas y concesi"
     ]
   ],
   "habida": [
@@ -54653,6 +54749,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
     ]
   ],
   "hayanse": [
@@ -54945,6 +55047,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19",
       "Artículo 19. Hacinamiento."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
     ]
   ],
   "harinas": [
@@ -55669,6 +55777,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Destino y ocupación de las viviendas proteg"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "habiendolos": [
@@ -55725,6 +55839,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-28",
       "Artículo 28. Inhumaciones y columbarios de la dignidad."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
     ]
   ],
   "habidos": [
@@ -56165,6 +56285,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-119",
       "Artículo 119. Reserva de bienes raíces donados para un "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a la información."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-17",
+      "Artículo 17. Contrato sobre parte de los frutos."
     ]
   ],
   "habria": [
@@ -57759,6 +57891,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-16",
       "Artículo 16. Garantía del abastecimiento por circunstan"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-40",
+      "Artículo 40. Reglas de adopción de acuerdos."
     ]
   ],
   "hallada": [
@@ -59161,6 +59299,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47",
       "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-19",
+      "Artículo 19. Clasificación de las masas de agua por sus"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "habilitando": [
@@ -59505,6 +59655,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "habilitaran": [
@@ -63091,6 +63247,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios generales de la prestación de s"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas para facilitar el pago de la cuota"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas para facilitar el pago del alquile"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-17",
+      "Artículo 17. Compra de viviendas en arrendamiento de la"
     ]
   ],
   "hacerla": [
@@ -64289,6 +64469,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-64",
       "Artículo 64. Medios para acreditar el uso inadecuado de"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para la valoración de la situació"
     ]
   ],
   "hacerles": [
@@ -66179,6 +66365,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-61",
       "Artículo 61. Ayudas en situación de emergencia habitaci"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "habilitare": [
@@ -66685,6 +66877,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Socios."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las entidades locales disti"
     ]
   ],
   "habitando": [
@@ -66723,6 +66921,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-57",
       "Artículo 57. Situaciones de emergencia Habitacional."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "halones": [
@@ -67223,6 +67427,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-57",
       "Artículo 57. Actividades asociadas a la locomoción."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
     ]
   ],
   "hacerle": [
@@ -67983,6 +68193,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-66",
       "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 3/1999, de 10 de ma"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-53",
+      "Artículo 53. Dominio Público."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "hablen": [
@@ -68607,6 +68853,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "hac": [
@@ -69327,6 +69579,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Creación del Fondo para el fomento de la d"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterio de competencia."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-40",
+      "Artículo 40. Obras de reparación, mejoras e inversiones"
     ]
   ],
   "habilitarla": [
@@ -70873,6 +71137,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-38",
       "Artículo 38. Otros deberes específicos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
     ]
   ],
   "habitasen": [
@@ -71883,6 +72153,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-25",
       "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-65",
+      "Artículo 65. Transmisión de las aportaciones."
     ]
   ],
   "habilitase": [
@@ -72621,6 +72897,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-24",
+      "Artículo 24. Programa de Accesibilidad."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "haciendolas": [
@@ -73149,6 +73443,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para las empresas de inserción."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-66",
+      "Artículo 66. Itinerario de inserción sociolaboral."
     ]
   ],
   "haptic": [
@@ -73745,6 +74045,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-27",
       "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-10",
+      "Artículo 10. Agentes del sistema vasco de aprendizaje a"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-17",
+      "Artículo 17. Creación del Instituto Vasco de Educación "
     ]
   ],
   "harremanen": [

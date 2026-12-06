@@ -6317,6 +6317,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-21",
       "Artículo 21. Fomento de las asociaciones de consumidore"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de promoción de igualdad de trato "
     ]
   ],
   "lugano": [
@@ -7131,6 +7137,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-28",
+      "Artículo 28. Deberes de abstención y lealtad."
     ]
   ],
   "lubricantes": [
@@ -9061,6 +9079,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-31",
       "Artículo 31. Reducción de la base imponible del Impuest"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-51",
+      "Artículo 51. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "luminica": [
@@ -11143,6 +11179,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-185",
       "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
     ]
   ],
   "lucharan": [
@@ -11429,6 +11471,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "luna": [
@@ -12241,6 +12289,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title2",
+      "art-15",
+      "Artículo 15. Consejo del Juego del Principado de Asturi"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-57",
+      "Artículo 57. Efectos accesorios de las sanciones."
     ]
   ],
   "luminosa": [
@@ -13355,6 +13421,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-106",
       "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-56",
+      "Artículo 56. Cebos y señuelos prohibidos."
     ]
   ],
   "luchan": [
@@ -13467,6 +13539,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "luteinizante": [
@@ -13723,6 +13801,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-27",
       "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "lusofono": [
@@ -13753,6 +13837,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Sector público de Aragón."
+    ]
+  ],
+  "ludopata": [
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
+    ]
+  ],
+  "lusofonas": [
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

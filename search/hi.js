@@ -8443,6 +8443,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-17",
+      "Artículo 17. Criterios de cómputo de recursos económico"
     ]
   ],
   "historica": [
@@ -11143,6 +11149,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Colecciones históricas de centros docentes"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-4",
+      "Artículo 4. Las unidades básicas de ordenación y servic"
     ]
   ],
   "hidraulicos": [
@@ -12437,6 +12449,60 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones dirigidas a la incorporación de"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-87",
+      "Artículo 87. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-90",
+      "Artículo 90. Funciones de las Juntas Agrarias Locales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-92",
+      "Artículo 92. Pérdida del reconocimiento como Junta Agra"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-97",
+      "Artículo 97. Concepto de pastos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-102",
+      "Artículo 102. Modalidades de aprovechamiento."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-103",
+      "Artículo 103. Adjudicación de los aprovechamientos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "higiene": [
@@ -22181,6 +22247,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-67",
       "Artículo 67. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-26",
+      "Artículo 26. Informe anual."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
     ]
   ],
   "hipotecaria": [
@@ -28087,6 +28165,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-22",
       "Artículo 22. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "hipotecado": [
@@ -28845,6 +28935,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "hicieren": [
@@ -29785,6 +29881,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
     ]
   ],
   "hitos": [
@@ -33189,6 +33291,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-77",
+      "Artículo 77. Clases de medidas especiales y cautelares."
     ]
   ],
   "hidrologico": [
@@ -38783,6 +38891,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-67",
       "Artículo 67. Admisión a trámite de solicitudes de autor"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "hibridas": [
@@ -41451,6 +41565,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-95",
       "Artículo 95. Desarrollo de la función inspectora."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-53",
+      "Artículo 53. Sistema de información en salud pública de"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-56",
+      "Artículo 56. Datos e historias, obtención y seguridad."
     ]
   ],
   "hincapie": [
@@ -43747,6 +43873,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Períodos y actividades computables para la "
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
     ]
   ],
   "hipodermicas": [
@@ -44097,6 +44229,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-21",
+      "Artículo 21. Hipódromos, pistas hípicas y canódromos."
     ]
   ],
   "hipicas": [
@@ -44399,6 +44537,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-21",
+      "Artículo 21. Hipódromos, pistas hípicas y canódromos."
     ]
   ],
   "hidromasaje": [
@@ -47213,6 +47363,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hidraulicidad": [
@@ -47507,6 +47663,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-21",
+      "Artículo 21. Hipódromos, pistas hípicas y canódromos."
     ]
   ],
   "histidina": [
@@ -48041,6 +48209,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-76",
       "Artículo 76. Selecciones canarias."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "historiae": [
@@ -48675,6 +48849,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "histologica": [
@@ -48849,6 +49029,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-56",
       "Artículo 56. Planificación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-32",
+      "Artículo 32. Planificación."
     ]
   ],
   "hidrobombeo": [
@@ -48967,6 +49153,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-50",
       "Artículo 50. Reservas piscícolas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-29",
+      "Artículo 29. Vedados."
     ]
   ],
   "hidrometricos": [
@@ -49201,6 +49393,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hipema": [
@@ -49209,6 +49407,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

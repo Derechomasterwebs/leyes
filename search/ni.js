@@ -15195,6 +15195,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "nicaragua": [

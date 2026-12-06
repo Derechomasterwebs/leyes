@@ -11431,6 +11431,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "negarse": [
@@ -20317,6 +20323,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "negocios": [
@@ -25433,6 +25445,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-39",
       "Artículo 39. Actas de inspección."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title6",
+      "art-38",
+      "Artículo 38. Actas de la inspección."
     ]
   ],
   "necesitados": [
@@ -30915,6 +30933,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-2",
+      "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
     ]
   ],
   "negase": [
@@ -32569,6 +32599,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-40",
+      "Artículo 40. Las actuaciones inspectoras y su formaliza"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "negocial": [
@@ -33455,6 +33497,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2014-5596",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-25",
+      "Artículo 25. Inversores privados o business angels."
     ]
   ],
   "negar": [
@@ -34045,6 +34099,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "negociable": [
@@ -35503,6 +35563,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-20",
       "Artículo 20. Instrucción."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-27",
+      "Artículo 27. Mandatario o mandataria."
     ]
   ],
   "negros": [
@@ -36095,6 +36161,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
     ]
   ],
   "negrita": [
@@ -37193,6 +37265,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de discriminación."
     ]
   ],
   "neonatal": [
@@ -38369,6 +38447,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-25",
       "Artículo 25. Gestión del alta y finalización de la pres"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "neos": [
@@ -39881,6 +39965,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "neurologicas": [
@@ -39937,6 +40027,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos en la atención temprana."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantía de la segunda opinión médica."
     ]
   ],
   "nested": [
@@ -40577,6 +40673,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title6",
+      "art-38",
+      "Artículo 38. Actas de la inspección."
     ]
   ],
   "negandose": [
@@ -41647,6 +41749,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-15",
+      "Artículo 15. Comisiones Provinciales de Colaboración de"
     ]
   ],
   "neae": [
@@ -41775,6 +41883,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-40",
       "Artículo 40. Investigación de conductas individuales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
     ]
   ],
   "nerales": [
@@ -41921,6 +42035,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "necrologicas": [
@@ -42219,6 +42339,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, ámbito de aplicación y definiciones"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantía de la segunda opinión médica."
     ]
   ],
   "neurociencias": [
@@ -42357,6 +42483,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "nefelometrica": [
@@ -42915,6 +43047,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "neurosis": [
@@ -42935,6 +43073,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "nefritis": [
@@ -43597,6 +43741,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "neutralizada": [
@@ -43605,6 +43755,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio, por las Entidades Locales, de co"
+    ]
+  ],
+  "neumopatia": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

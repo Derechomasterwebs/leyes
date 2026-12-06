@@ -3265,6 +3265,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-9",
       "Artículo 9. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen concertado."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "aislada": [
@@ -6391,6 +6403,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "aireacion": [
@@ -6567,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title6",
+      "art-80",
+      "Artículo 80. Seguimiento."
     ]
   ],
   "aida": [

@@ -1257,6 +1257,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "odontologo": [

@@ -23367,6 +23367,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Fomento del crecimiento compacto."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-9",
+      "Artículo 9. Movilidad y cooperación."
     ]
   ],
   "ordenadora": [
@@ -23771,6 +23777,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-76",
       "Artículo 76. Los transportes privados."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Tasa 05 por servicios en"
     ]
   ],
   "ordenadas": [
@@ -28133,6 +28145,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-46",
       "Artículo 46. Finalidades del registro."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios orientadores de la investigación"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios orientadores de la investigación"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-123",
+      "Artículo 123. Principios orientadores."
     ]
   ],
   "ordenara": [
@@ -32475,6 +32505,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-113",
       "Artículo 113. Derechos de las personas con licencia fed"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-58",
+      "Artículo 58. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-16",
+      "Artículo 16. Jefe del Cuerpo."
     ]
   ],
   "organizarse": [
@@ -33041,6 +33095,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "organizan": [
@@ -34671,6 +34731,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-83",
       "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title6",
+      "art-30",
+      "Artículo 30. Informaciones previas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-15",
+      "Artículo 15. Terminación del procedimiento."
     ]
   ],
   "ordenado": [
@@ -42419,6 +42497,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Deber de abstención."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de abstención e inhibición."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-28",
+      "Artículo 28. Deberes de abstención y lealtad."
     ]
   ],
   "originario": [
@@ -43821,6 +43911,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-93",
       "Artículo 93. Cumplimiento del objetivo de estabilidad p"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "organiza": [
@@ -57681,6 +57783,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-16",
       "Artículo 16. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "originar": [
@@ -62441,6 +62549,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-43",
       "Artículo 43. Fiestas de interés turístico de la Comunid"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-30",
+      "Artículo 30. Acontecimiento de Interés Artesano Regiona"
     ]
   ],
   "originara": [
@@ -65423,6 +65537,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-5",
+      "Artículo 5. Fijación de tiempos máximos de acceso."
     ]
   ],
   "ortopedias": [
@@ -68747,6 +68867,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "originadas": [
@@ -70993,6 +71119,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Encargos a medios propios personificados de"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "ordinales": [
@@ -71837,6 +71969,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-49",
       "Artículo 49. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Tasa 32 por actuaciones"
     ]
   ],
   "originarias": [
@@ -73127,6 +73271,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-30",
+      "Artículo 30. Garantías."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title5",
+      "art-36",
+      "Artículo 36. Prohibiciones de práctica."
     ]
   ],
   "organizadora": [
@@ -73813,6 +73975,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas de protección comunes a todos los "
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
     ]
   ],
   "organizada": [
@@ -75645,6 +75819,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de secreto."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "originaron": [
@@ -76097,6 +76283,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title28",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-23",
+      "Artículo 23. Deber de conservación y uso."
     ]
   ],
   "ordeno": [
@@ -77519,6 +77711,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Promoción de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-16",
+      "Artículo 16. Colaboración interorgánica."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-78",
+      "Artículo 78. Responsabilidad en la comisión de infracci"
     ]
   ],
   "ordenare": [
@@ -79775,6 +79979,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-52",
       "Artículo 52. Instrucción de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-77",
+      "Artículo 77. Clases de medidas especiales y cautelares."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-72",
+      "Artículo 72. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-211",
+      "Artículo 211. Sanciones en materia de comercialización "
     ]
   ],
   "orientativo": [
@@ -81003,6 +81225,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones de los usuarios del agua."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "orientarse": [
@@ -82383,6 +82611,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-41",
+      "Artículo 41. Asamblea general de delegados."
     ]
   ],
   "ortopedica": [
@@ -82777,6 +83011,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-5",
+      "Artículo 5. Características de los planes y programas."
     ]
   ],
   "orientadora": [
@@ -83685,6 +83925,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-155",
+      "Artículo 155. Mercados de productos agrarios en origen "
     ]
   ],
   "origenes": [
@@ -86193,6 +86439,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-71",
       "Artículo 71. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-170",
+      "Artículo 170. Fomento del arbitraje y la mediación en e"
     ]
   ],
   "oran": [
@@ -88339,6 +88591,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director del Instituto."
     ]
   ],
   "ordenarlo": [
@@ -88525,6 +88789,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-11",
       "Artículo 11. Prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title31",
+      "art-162",
+      "Artículo 162."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title31",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title31",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title31",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "ortoprotesicas": [
@@ -91167,6 +91455,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-12",
       "Artículo 12. El profesional de referencia."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-34",
+      "Artículo 34. Instrumentos para la Internacionalización."
     ]
   ],
   "ortografia": [

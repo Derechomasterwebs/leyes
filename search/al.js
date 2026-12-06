@@ -17523,6 +17523,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Comunicación horizontal."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-36",
+      "Artículo 36. Planes Técnicos de Gestión de Cuenca."
     ]
   ],
   "alimenticias": [
@@ -24597,6 +24603,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-10",
       "Artículo 10. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones comunes."
     ]
   ],
   "alegado": [
@@ -29325,6 +29337,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-34",
       "Artículo 34. Recusación."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-51",
+      "Artículo 51. Prescripción de las sanciones."
     ]
   ],
   "altere": [
@@ -32003,6 +32021,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones del Laboratorio de salud pública"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
     ]
   ],
   "alteren": [
@@ -35365,6 +35401,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-37",
+      "Artículo 37. Colección Museística de Castilla y León."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
     ]
   ],
   "alegar": [
@@ -38931,6 +38979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-15",
       "Artículo 15. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-8",
+      "Artículo 8. Banco de ADN."
     ]
   ],
   "almacenaran": [
@@ -47043,6 +47097,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-19",
+      "Artículo 19. Ampliación del periodo de amortización de "
     ]
   ],
   "alcaldesa": [
@@ -47909,6 +47969,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-16",
+      "Artículo 16. Compatibilidad con cargos electivos."
     ]
   ],
   "alcalde": [
@@ -51091,6 +51157,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Apertura de datos y condiciones de reutili"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-16",
+      "Artículo 16. Pago anticipado de viviendas de la Adminis"
     ]
   ],
   "alentara": [
@@ -59685,6 +59757,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-122",
       "Artículo 122. Medidas y procedimientos de intermediació"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-17",
+      "Artículo 17. Criterios de cómputo de recursos económico"
     ]
   ],
   "alcanzasen": [
@@ -64427,6 +64505,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Tasa por servicios administrativos inheren"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de juegos y apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "alcohol": [
@@ -66891,6 +66999,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "alquilados": [
@@ -70313,6 +70427,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-132",
+      "Artículo 132. Conceptos en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "alhajas": [
@@ -72475,6 +72601,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-58",
       "Artículo 58. Puntos de lactancia."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
     ]
   ],
   "alumno": [
@@ -74671,6 +74809,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Salud y seguridad en el trabajo."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
     ]
   ],
   "alcanzando": [
@@ -76619,6 +76763,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-31",
       "Artículo 31. Infracciones con abuso del cargo."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-7",
+      "Artículo 7. Protocolo de exhumaciones."
     ]
   ],
   "alcanzarla": [
@@ -77201,6 +77351,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-27",
       "Artículo 27. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-8",
+      "Artículo 8. Servicio de apoyo y mediación LGTBI."
     ]
   ],
   "alcaldes": [
@@ -82245,6 +82401,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-31",
       "Artículo 31. Competencias del Alcalde."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de acciones."
     ]
   ],
   "altamente": [
@@ -82721,6 +82883,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-38",
+      "Artículo 38. Aspectos generales."
     ]
   ],
   "alquilen": [
@@ -90023,6 +90191,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Productos no conformes."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-59",
+      "Artículo 59. Registros de enfermedades y determinantes "
     ]
   ],
   "alambiques": [
@@ -91267,6 +91441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-101",
       "Artículo 101. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-9",
+      "Artículo 9. Lugares de la Memoria."
     ]
   ],
   "alegaren": [
@@ -91381,6 +91561,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-119",
       "Artículo 119. Cómputo del tiempo."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la garantía."
     ]
   ],
   "allanado": [
@@ -91865,6 +92051,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-16",
       "Artículo 16. Base imponible."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-12",
+      "Artículo 12. Licencia de pesca."
     ]
   ],
   "alienables": [
@@ -92979,6 +93171,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-24",
       "Artículo 24. Ordenanzas municipales sobre venta ambulan"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-132",
+      "Artículo 132. Conceptos en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-137",
+      "Artículo 137. Extinción del reconocimiento de la figura"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-215",
+      "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición, objetivos y naturaleza jurídica"
     ]
   ],
   "albergar": [
@@ -93659,6 +93881,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios complementarios y otros usos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-19",
+      "Artículo 19. Clasificación de las masas de agua por sus"
     ]
   ],
   "alimentarias": [
@@ -96471,6 +96705,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-31",
       "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "alineamiento": [
@@ -96599,6 +96839,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-80",
       "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de calidad institucional."
     ]
   ],
   "alternandola": [
@@ -98449,6 +98695,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-60",
       "Artículo 60. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alimentado": [
@@ -98951,6 +99203,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-25",
+      "Artículo 25. Diagnóstico de empleabilidad."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-54",
+      "Artículo 54. Proyecto de integración social."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-10",
+      "Artículo 10. Agentes del sistema vasco de aprendizaje a"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-12",
+      "Artículo 12. Programas."
     ]
   ],
   "alternando": [
@@ -99813,6 +100089,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-39",
+      "Artículo 39. Conservación de Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-40",
+      "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
     ]
   ],
   "alfabeto": [
@@ -104917,6 +105205,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-81",
       "Artículo 81. Objetivos de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "alzadamente": [
@@ -105449,6 +105743,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "alambre": [
@@ -105567,6 +105867,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-15",
       "Artículo 15. Indicios de falta de uso habitacional."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
     ]
   ],
   "alicuotas": [
@@ -106441,6 +106747,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-16",
+      "Artículo 16. Mercadillos en suelo privado."
     ]
   ],
   "alba": [
@@ -106935,6 +107247,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-56",
       "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-40",
+      "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
     ]
   ],
   "albergue": [
@@ -110407,6 +110725,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-126-quater",
       "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
     ]
   ],
   "aleado": [
@@ -111843,6 +112173,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-104",
       "Artículo 104. Supuestos en que no se aplican los proced"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-21",
+      "Artículo 21. Flexibilización de los requisitos de los a"
     ]
   ],
   "alineada": [
@@ -120663,6 +120999,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "aldehidos": [
@@ -121435,6 +121777,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-8",
+      "Artículo 8. Las áreas funcionales estables."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-42",
+      "Artículo 42. Las mancomunidades de interés general urba"
     ]
   ],
   "alfarr": [
@@ -121443,6 +121797,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-29",
+      "Artículo 29. Responsabilidad por el cálculo alzado o al"
     ]
   ],
   "almunia": [
@@ -122797,6 +123157,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "alergia": [
@@ -122827,6 +123193,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "aluminosis": [
@@ -124009,6 +124381,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ]
+  ],
+  "alfonso": [
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-16",
+      "Artículo 16. Penal del Fuerte Alfonso XII."
+    ]
+  ],
+  "alfarrassador": [
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-26",
+      "Artículo 26. Intervención contractual."
+    ]
+  ],
+  "alfarrassadora": [
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-26",
+      "Artículo 26. Intervención contractual."
     ]
   ]
 };

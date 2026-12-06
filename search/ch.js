@@ -1051,6 +1051,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-25",
+      "Artículo 25. Aguas de pesca privada."
     ]
   ],
   "champinon": [
@@ -2289,6 +2301,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas en el ámbito de la vivienda."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title6",
+      "art-77",
+      "Artículo 77. Zonas de intervención social especial."
     ]
   ],
   "chabolas": [
@@ -2309,6 +2327,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-123",
       "Artículo 123. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "chimenea": [
@@ -2715,6 +2739,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "chera": [
@@ -5009,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-39",
       "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title6",
+      "art-80",
+      "Artículo 80. Seguimiento."
     ]
   ],
   "charangas": [
@@ -5065,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "chatelier": [
@@ -5163,6 +5205,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ]
+  ],
+  "chabolista": [
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-25",
+      "Artículo 25. Diagnóstico de empleabilidad."
     ]
   ]
 };

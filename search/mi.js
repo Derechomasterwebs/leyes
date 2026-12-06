@@ -13147,6 +13147,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-31",
+      "Artículo 31. Titulares de casinos."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-8",
+      "Artículo 8. El Presidente."
     ]
   ],
   "mientras": [
@@ -34317,6 +34335,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-112-bis",
       "Artículo 112 bis. Carrera profesional y promoción de lo"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de acceso."
     ]
   ],
   "minorias": [
@@ -35363,6 +35387,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-83",
       "Artículo 83. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "minoraciones": [
@@ -38471,6 +38501,78 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica de la institución."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title2",
+      "art-6",
+      "Artículo 6. Promoción, asesoramiento y consulta."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-9",
+      "Artículo 9. Nombramiento."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-14",
+      "Artículo 14. Órganos colegiados y unipersonales"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-17",
+      "Artículo 17. Las comisiones de trabajo o asesoras."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title5",
+      "art-23",
+      "Artículo 23. Dictámenes y recomendaciones."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title5",
+      "art-25",
+      "Artículo 25. Reglamento de Organización y Funcionamient"
     ]
   ],
   "misiones": [
@@ -41263,6 +41365,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Inicio de la mediación."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para la valoración de la situació"
     ]
   ],
   "miras": [
@@ -43281,6 +43389,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-8",
+      "Artículo 8. Microempresas, pequeñas y medianas empresas"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-15",
+      "Artículo 15. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinación de las políticas de apoyo a l"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-20",
+      "Artículo 20. Morosidad de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-21",
+      "Artículo 21. Licitación pública."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-23",
+      "Artículo 23. Precios públicos y tasas municipales."
     ]
   ],
   "miento": [
@@ -44851,6 +45001,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Disolución."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-8",
+      "Artículo 8. Microempresas, pequeñas y medianas empresas"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-20",
+      "Artículo 20. Morosidad de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "minimizacion": [
@@ -46785,6 +46959,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-149",
+      "Artículo 149. Estructura y composición."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-129",
+      "Artículo 129. Objeto y normas aplicables."
     ]
   ],
   "minorando": [
@@ -47199,6 +47385,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-125",
       "Artículo 125. Limitación en la deducibilidad de gastos "
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "minusvalido": [
@@ -47363,6 +47555,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-segundo-reduccion-de-la-jornada-por-motivos-familia",
       "Artículo segundo. Reducción de la jornada por motivos f"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-27",
+      "Artículo 27. Prohibición de remuneraciones o pensiones."
     ]
   ],
   "minoren": [
@@ -48165,6 +48363,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-56",
       "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de las "
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "mililitros": [
@@ -52321,6 +52531,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-110",
       "Artículo 110. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-123",
+      "Artículo 123. Principios orientadores."
     ]
   ],
   "minimizados": [
@@ -53085,6 +53301,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-39",
       "Artículo 39. Fondos a los emprendimientos culturales y "
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "minoritarias": [
@@ -53285,6 +53519,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-30",
       "Artículo 30. Financiación y actividades económicas y me"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-25",
+      "Artículo 25. Inversores privados o business angels."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-32",
+      "Artículo 32. Inversores privados."
     ]
   ],
   "minimizaran": [
@@ -53727,6 +53973,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-78",
+      "Artículo 78. Proporcionalidad y duración."
     ]
   ],
   "mimeticas": [
@@ -53795,6 +54047,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-49",
       "Artículo 49. Criterios de intervención en los Bienes de"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "mitades": [
@@ -56303,6 +56561,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-17",
       "Artículo 17. Lanzamiento de nuevas iniciativas de econo"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "midan": [
@@ -58023,6 +58293,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-15",
+      "Artículo 15. Comisiones Provinciales de Colaboración de"
     ]
   ],
   "minos": [
@@ -58737,6 +59013,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "minucioso": [
@@ -60125,6 +60407,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones del Laboratorio de salud pública"
     ]
   ],
   "microcredencial": [
@@ -60635,6 +60923,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-84",
       "Artículo 84. Actuaciones a desarrollar por el Laborator"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones del Laboratorio de salud pública"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias profesionales."
     ]
   ],
   "miera": [
@@ -64195,6 +64495,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "mieloma": [
@@ -64867,6 +65173,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-25",
       "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-31",
+      "Artículo 31. Medidas de impulso a la financiación de lo"
     ]
   ],
   "militen": [
@@ -65729,6 +66047,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "mimetizados": [
@@ -65737,6 +66061,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ]
+  ],
+  "mieloproliferativos": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "miringotomia": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "micropoligonos": [
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-15",
+      "Artículo 15. Comisiones Provinciales de Colaboración de"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencias y funciones de los consorcios"
     ]
   ]
 };

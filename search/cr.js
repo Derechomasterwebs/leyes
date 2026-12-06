@@ -13027,6 +13027,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-29",
       "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
     ]
   ],
   "criticos": [
@@ -15487,6 +15493,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Operaciones con la cooperativa."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "criterio": [
@@ -25773,6 +25791,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-28",
       "Artículo 28. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-118",
+      "Artículo 118. Objeto y normativa aplicable."
     ]
   ],
   "criticas": [
@@ -28743,6 +28767,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "crmf": [
@@ -30523,6 +30553,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-68",
+      "Artículo 68. Deberes del personal inspector."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-37",
+      "Artículo 37. El Estatuto del Inspector de Artesanía."
     ]
   ],
   "creaciones": [
@@ -30885,6 +30927,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "creibles": [
@@ -31479,6 +31527,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Libros de registro."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-39",
+      "Artículo 39. Instrumentos documentales."
     ]
   ],
   "creciente": [
@@ -33657,6 +33711,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-94",
       "Artículo 94. Inspección en materia de aguas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-55",
+      "Artículo 55. Solicitud y documentación técnica."
     ]
   ],
   "crediticio": [
@@ -34125,6 +34185,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantía de la segunda opinión médica."
     ]
   ],
   "criaderos": [
@@ -34385,6 +34451,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-21",
       "Artículo 21. Contenido básico del Plan Regional de Inve"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-27",
+      "Artículo 27. Plan de apoyo a emprendedores."
     ]
   ],
   "cruzado": [
@@ -36339,6 +36411,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "creativa": [
@@ -36563,6 +36647,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-35",
       "Artículo 35. Criterios comunes de evaluación de actuaci"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
     ]
   ],
   "criticamente": [
@@ -37037,6 +37133,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-39",
+      "Artículo 39. Educación para la salud."
     ]
   ],
   "crece": [
@@ -38697,6 +38799,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-10",
       "Artículo 10. Cribados con PCR en grupos específicos."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
     ]
   ],
   "cruda": [
@@ -40295,6 +40403,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-42",
       "Artículo 42. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title34",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-9",
+      "Artículo 9. Las áreas funcionales estratégicas."
     ]
   ],
   "cronico": [
@@ -41253,6 +41373,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "crien": [
@@ -42331,6 +42457,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-107",
       "Artículo 107. De la cría de las especies de la fauna si"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas de pastos."
     ]
   ],
   "criadora": [
@@ -43645,6 +43777,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-2",
+      "Artículo 2. Crímenes contra la Humanidad."
     ]
   ],
   "crearla": [
@@ -45161,6 +45299,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-26",
+      "Artículo 26. Apuestas."
     ]
   ],
   "cruzandola": [
@@ -45529,6 +45673,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-16",
+      "Artículo 16. Penal del Fuerte Alfonso XII."
     ]
   ],
   "criogenico": [
@@ -46195,6 +46345,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "criptohumedales": [
@@ -47069,6 +47225,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "craneal": [
@@ -47227,6 +47389,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "cripta": [
@@ -47533,6 +47701,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "creaf": [
@@ -47667,6 +47841,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio, por las Entidades Locales, de co"
+    ]
+  ],
+  "cruzii": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ]
 };

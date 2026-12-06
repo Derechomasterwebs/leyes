@@ -9241,6 +9241,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-4",
+      "Artículo 4. Duración del mandato y sustitución."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-8",
+      "Artículo 8. El Presidente."
     ]
   ],
   "naviero": [
@@ -17621,6 +17633,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-13",
+      "Artículo 13. Residencia y empadronamiento."
     ]
   ],
   "nacido": [
@@ -20219,6 +20237,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-59",
       "Artículo 59. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros y su designación"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-4",
+      "Artículo 4. Duración del mandato y sustitución."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-19",
+      "Artículo 19. El Pleno."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-21",
+      "Artículo 21. Sección de Estudios e Informes."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
     ]
   ],
   "nauticos": [
@@ -26003,6 +26051,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "nacidos": [
@@ -27259,6 +27319,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-52",
       "Artículo 52. Derecho a la autonomía de decisión."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-13",
+      "Artículo 13. Centro Documental de la Memoria Histórica "
     ]
   ],
   "naturalmente": [
@@ -27939,6 +28005,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias del consejero o de la consejer"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuación ante un riesgo de salud pública."
     ]
   ],
   "narraran": [
@@ -28023,6 +28095,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "nariz": [
@@ -28067,6 +28145,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "nalgas": [
@@ -29423,6 +29507,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "naranja": [
@@ -31651,6 +31741,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "naufragada": [

@@ -12555,6 +12555,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-26",
       "Artículo 26. Actos de disposición o gravamen."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-156",
+      "Artículo 156. Finalidades."
     ]
   ],
   "efectuara": [
@@ -24749,6 +24755,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos para la creación."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la inspección en materia de s"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-132",
+      "Artículo 132. Conceptos en materia de calidad diferenci"
     ]
   ],
   "eficientes": [
@@ -26295,6 +26313,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title3",
+      "art-23",
+      "Artículo 23. Disponibilidad."
     ]
   ],
   "efectuarlas": [

@@ -12733,6 +12733,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10-octies",
       "Artículo 10 octies. Subcomisión Técnica de Inversiones "
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ocupados": [
@@ -15427,6 +15433,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-59",
       "Artículo 59. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-26",
+      "Artículo 26. Organización de los centros museísticos."
     ]
   ],
   "ocupe": [
@@ -16931,6 +16943,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
     ]
   ],
   "ochenta": [
@@ -24655,6 +24673,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-20",
       "Artículo 20. Concepto de personal directivo profesional"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "oculten": [
@@ -30731,6 +30755,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title13",
       "art-96",
       "Artículo 96. Infracciones en materia de abastecimiento,"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "ocasionan": [
@@ -31495,6 +31525,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias municipales."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title3",
+      "art-22",
+      "Artículo 22. Tratamiento y honores."
     ]
   ],
   "ocuparen": [
@@ -34835,6 +34871,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-9",
+      "Artículo 9. Lugares de la Memoria."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito educativo."
     ]
   ],
   "ocean": [
@@ -37187,6 +37235,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-39",
       "Artículo 39. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
     ]
   ],
   "ocuparse": [
@@ -40085,6 +40139,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitudes de ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-132",
+      "Artículo 132. Conceptos en materia de calidad diferenci"
     ]
   ],
   "oculto": [
@@ -40513,6 +40573,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Destino de la subvención."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
     ]
   ],
   "ocasionase": [
@@ -41473,6 +41539,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "ocultados": [
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ]
 };

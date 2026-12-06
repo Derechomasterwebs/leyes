@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eolicidad": [
@@ -961,6 +967,48 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-20",
+      "Artículo 20. Autorización administrativa previa."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-24",
+      "Artículo 24. Autorización de transmisión de parques eól"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de cierre de parques eólicos."
     ]
   ],
   "eolicas": [
@@ -1125,6 +1173,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "eod": [
@@ -1603,6 +1657,60 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantías."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-8",
+      "Artículo 8. Incumplimiento de las condiciones estableci"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización administrativa de construcció"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-22",
+      "Artículo 22. Autorización de explotación."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de las instalaciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-24",
+      "Artículo 24. Autorización de transmisión de parques eól"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorización de cierre de parques eólicos."
     ]
   ],
   "eot": [

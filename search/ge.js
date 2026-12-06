@@ -11347,6 +11347,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Estatuto del Servicio Cán"
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "geograficos": [
@@ -19003,6 +19015,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-49",
       "Artículo 49. Plan Aragonés de Saneamiento y Depuración."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "gestionan": [
@@ -24605,6 +24623,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title6",
+      "art-28",
+      "Artículo 28. Coordinación de ayudas públicas."
     ]
   ],
   "generalista": [
@@ -30049,6 +30079,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-146",
+      "Artículo 146. Infracciones."
     ]
   ],
   "generalizado": [
@@ -30711,6 +30747,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-135",
+      "Artículo 135. Fomento del cooperativismo."
     ]
   ],
   "generada": [
@@ -32299,6 +32341,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Contrato-programa."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "geotermicos": [
@@ -48465,6 +48519,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-3",
+      "Artículo 3. Las unidades básicas de ordenación y servic"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-7",
+      "Artículo 7. Las áreas funcionales."
     ]
   ],
   "genital": [
@@ -48947,6 +49013,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "genocidio": [
@@ -50489,6 +50561,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/2001, de 5 de dici"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Asesoramiento jurídico de las Instituci"
     ]
   ],
   "gestionaran": [
@@ -51851,6 +51929,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinación de las políticas de apoyo a l"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-18",
+      "Artículo 18. Acuerdos con los ayuntamientos."
     ]
   ],
   "generaria": [
@@ -52293,6 +52383,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-142",
+      "Artículo 142. Fines y funciones."
     ]
   ],
   "genericamente": [
@@ -53977,6 +54085,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-45",
       "Artículo 45. Personal de alta dirección y personal dire"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
     ]
   ],
   "geologicas": [
@@ -56017,6 +56131,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-51",
       "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-9",
+      "Artículo 9. Bienes de interés patrimonial."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "generaran": [
@@ -56619,6 +56751,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Informe de inexistencia de duplicidades."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
     ]
   ],
   "generarse": [
@@ -60143,6 +60281,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Registro general de fondos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-8",
+      "Artículo 8. Simplificación de procedimientos."
     ]
   ],
   "generalizaran": [
@@ -60919,6 +61069,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-107",
       "Artículo 107. De la cría de las especies de la fauna si"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-28",
+      "Artículo 28. Refugios de pesca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-42",
+      "Artículo 42. Repoblaciones."
     ]
   ],
   "gerontologica": [
@@ -65389,6 +65551,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-54",
       "Artículo 54. Órganos especiales de administración."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de la Orden de 27 de junio de "
     ]
   ],
   "geotecnica": [
@@ -67665,6 +67833,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas en materia de empleo."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones dirigidas a la incorporación de"
     ]
   ],
   "genica": [
@@ -68867,6 +69047,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
     ]
   ],
   "geografos": [
@@ -69931,6 +70117,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "genitografia": [
@@ -70617,6 +70809,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-70",
       "Artículo 70."
+    ]
+  ],
+  "gentilicio": [
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ]
 };

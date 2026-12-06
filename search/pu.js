@@ -21787,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "publicitarias": [
@@ -30053,6 +30059,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantías."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-7",
+      "Artículo 7. Contratos."
     ]
   ],
   "pura": [
@@ -30577,6 +30595,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "puntual": [
@@ -32725,6 +32761,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22. Obligaciones de los deportistas."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "publicandose": [
@@ -37145,6 +37187,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la acción exterior y"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "pueblo": [
@@ -44223,6 +44271,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-28",
       "Artículo 28. Publicidad exterior e interior en materia "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-82",
+      "Artículo 82. Acciones de responsabilidad social de los "
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "puros": [
@@ -49033,6 +49093,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
     ]
   ],
   "pudo": [
@@ -50831,6 +50897,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-148",
+      "Artículo 148. Descalificación de sociedades cooperativa"
     ]
   ],
   "purificado": [
@@ -51899,6 +51971,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-26",
       "Artículo 26. Beneficios del otorgamiento de la declarac"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "publicandolas": [
@@ -57117,6 +57201,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "pua": [
@@ -57239,6 +57329,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "putos": [
@@ -58905,6 +59001,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-26",
       "Artículo 26. El Consejo General de Arán."
+    ]
+  ],
+  "puedo": [
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
     ]
   ]
 };

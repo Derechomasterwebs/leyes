@@ -159,6 +159,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title5",
       "art-38",
       "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el ejercicio de la activida"
     ]
   ],
   "ia2023": [

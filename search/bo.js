@@ -9137,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-125",
       "Artículo 125. Propagación de las especies silvestres in"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "botella": [
@@ -12061,6 +12067,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-41",
       "Artículo 41. Privación de ayudas y subvenciones pública"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "bombeo": [
@@ -13877,6 +13889,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-45",
       "Artículo 45. Formación del personal de atención al públ"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "bomberos": [
@@ -16277,6 +16295,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "bombeos": [
@@ -19747,6 +19771,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-26",
       "Artículo 26. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
     ]
   ],
   "boletos": [
@@ -20067,6 +20097,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title14",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-23",
+      "Artículo 23. Otros establecimientos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la Tasa 19 por prestación "
     ]
   ],
   "bocadillos": [
@@ -21953,6 +22007,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "borrones": [
@@ -22955,6 +23015,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-59",
       "Artículo 59. Fiscalidad en materia de transición energé"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "bombon": [
@@ -23225,6 +23291,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-7",
       "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 1/2013, de 7 de mar"
     ]
   ],
   "bompus": [
@@ -23463,6 +23535,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "borgona": [
@@ -24305,6 +24383,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "botulinum": [
@@ -24591,6 +24675,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "bocaminas": [
@@ -24773,6 +24863,20 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Territorio."
+    ]
+  ],
+  "bolsillos": [
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ]
 };

@@ -10913,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-40",
+      "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
     ]
   ],
   "edificar": [
@@ -13451,6 +13457,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-60",
       "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "editores": [
@@ -16133,6 +16151,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "edictal": [
@@ -20169,6 +20199,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2014-7326",
+      "title1",
+      "art-4",
+      "Artículo 4. Carácter voluntario de la colegiación."
     ]
   ],
   "educadores": [
@@ -20513,6 +20549,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-37",
       "Artículo 37. Juventud, salud y prevención."
+    ],
+    [
+      "BOE-A-2014-7326",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Colegio Profesional de Educado"
+    ],
+    [
+      "BOE-A-2014-7326",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
     ]
   ],
   "ede": [
@@ -23667,6 +23715,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-39",
+      "Artículo 39. Conservación de Conjuntos Históricos."
     ]
   ],
   "edafologia": [
@@ -24165,6 +24219,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "edifact": [
@@ -24857,6 +24917,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2014-7326",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Colegio Profesional de Educado"
+    ],
+    [
+      "BOE-A-2014-7326",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación académica habilitante para la co"
     ]
   ],
   "edic": [
@@ -26095,6 +26167,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "educando": [
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones esenciales de salud pública."
     ]
   ]
 };

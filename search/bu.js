@@ -3699,6 +3699,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-44",
       "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
     ]
   ],
   "buenas": [
@@ -7923,6 +7929,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho Imponible."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la innovación."
     ]
   ],
   "busquen": [
@@ -11951,6 +11963,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-43",
       "Artículo 43. Objetivos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-21",
+      "Artículo 21. Directrices."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "buscaran": [
@@ -12127,6 +12157,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-28",
       "Artículo 28. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-6",
+      "Artículo 6. Derecho de participación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la innovación."
     ]
   ],
   "burunduky": [
@@ -13557,6 +13599,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
       "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "bujias": [
@@ -14255,6 +14303,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "bucodentales": [
@@ -15521,6 +15575,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-25",
+      "Artículo 25. Inversores privados o business angels."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-32",
+      "Artículo 32. Inversores privados."
     ]
   ],
   "buk": [
@@ -15995,6 +16061,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "burundiky": [

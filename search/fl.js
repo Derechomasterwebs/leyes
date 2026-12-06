@@ -3337,6 +3337,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-64",
       "Artículo 64. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines."
     ]
   ],
   "flexibilidad": [
@@ -7289,6 +7295,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de accesibilidad en el transpor"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-35",
+      "Artículo 35. Contenido y vigencia del PORA."
     ]
   ],
   "flujo": [
@@ -9595,6 +9607,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
     ]
   ],
   "fletamiento": [
@@ -10047,6 +10065,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "flexibilidades": [
@@ -10939,6 +10963,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-11",
       "Artículo 11. Sector público."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-21",
+      "Artículo 21. Flexibilización de los requisitos de los a"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-16",
+      "Artículo 16. Flexibilización de la vida familiar, labor"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "flexibles": [
@@ -11547,6 +11589,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-11",
       "Artículo 11. Sector público."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "fluye": [
@@ -11899,6 +11947,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-53",
+      "Artículo 53. Aparatos de flotación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "fluido": [
@@ -12363,6 +12423,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-37",
       "Artículo 37. Comunicación exterior del Gobierno."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen concertado."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-7",
+      "Artículo 7. Asociaciones, organizaciones y colectivos L"
     ]
   ],
   "flexibilizarse": [
@@ -13185,6 +13257,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
     ]
   ],
   "fluctuacion": [
@@ -15019,6 +15097,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "flag": [
@@ -15413,6 +15497,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-40",
+      "Artículo 40. Obras de reparación, mejoras e inversiones"
     ]
   ],
   "flecha": [
@@ -16771,6 +16867,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeto pasivo."
+    ]
+  ],
+  "fluorocromos": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ]
 };

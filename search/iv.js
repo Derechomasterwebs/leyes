@@ -1469,6 +1469,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title5",
       "art-91",
       "Artículo 91. De los avales a prestar por el sector públ"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "ivafiq": [
@@ -1653,6 +1659,14 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title34",
       "art-183",
       "Artículo 183. Creación del Centro Especial de Empleo de"
+    ]
+  ],
+  "ived": [
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-17",
+      "Artículo 17. Creación del Instituto Vasco de Educación "
     ]
   ]
 };

@@ -2219,6 +2219,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-68",
       "Artículo 68. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-10",
+      "Artículo 10. Material para la práctica de juego y apues"
     ]
   ],
   "homologacion": [
@@ -8443,6 +8449,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de asignación por el Servicio Ga"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-31",
+      "Artículo 31. Documento acreditativo."
     ]
   ],
   "homogeneidad": [
@@ -18343,6 +18361,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-6",
+      "Artículo 6. Exclusiones."
     ]
   ],
   "hospitalizados": [
@@ -30651,6 +30681,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "homologada": [
@@ -30980,6 +31022,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2014-9899",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2013-11499",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -31673,6 +31727,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Día de recuerdo a las víctimas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-16",
+      "Artículo 16. Penal del Fuerte Alfonso XII."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "hoteleras": [
@@ -38671,6 +38737,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title13",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-12",
+      "Artículo 12. Anulación de distinciones, nombramientos, "
     ]
   ],
   "homologo": [
@@ -39493,6 +39565,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title13",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-10",
+      "Artículo 10. Material para la práctica de juego y apues"
     ]
   ],
   "homologarse": [
@@ -41387,6 +41465,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de discriminación."
     ]
   ],
   "hostiles": [
@@ -42329,6 +42413,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios y valores"
     ]
   ],
   "hollin": [
@@ -42805,6 +42895,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de convivencia. Criterios y reglas "
     ]
   ],
   "homogeneizados": [
@@ -43869,6 +43965,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Requisitos para la autorización de instala"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title34",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "homenajes": [
@@ -43997,6 +44099,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "hongos": [
@@ -44961,6 +45075,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
     ]
   ],
   "hormigonado": [
@@ -46285,6 +46405,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "holistica": [
@@ -46361,6 +46487,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "homoparentales": [
@@ -46455,6 +46587,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-22",
+      "Artículo 22. Inclusión de la realidad LGTBI en los plan"
     ]
   ],
   "hormonales": [
@@ -47973,6 +48111,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas de información y formación del per"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-28",
+      "Artículo 28. Impulso a producciones culturales."
     ]
   ],
   "homofobica": [
@@ -48065,6 +48215,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-49",
       "Artículo 49. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de asistencia."
     ]
   ],
   "horreos": [
@@ -48119,6 +48275,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "homonima": [
@@ -48205,6 +48367,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Consejo Regional de Mecenazgo Cultural y D"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de colaboración interadministrativ"
     ]
   ],
   "homogeneizarse": [

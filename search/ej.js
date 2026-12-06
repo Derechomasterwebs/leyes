@@ -14357,6 +14357,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-66",
       "Artículo 66. Potestades y competencias de las Áreas met"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "ejes": [
@@ -25429,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-83",
       "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-28",
+      "Artículo 28. Arrendamiento de viviendas de protección p"
     ]
   ],
   "ejercerlos": [
@@ -25713,6 +25725,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas en materia de consumo."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-34",
+      "Artículo 34. Limitaciones al ejercicio de actividades t"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-24",
+      "Artículo 24. Garantía de información."
     ]
   ],
   "ejercerla": [
@@ -26159,6 +26183,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-93",
       "Artículo 93. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-17",
+      "Artículo 17. Duplicidad de competencias o funciones."
     ]
   ],
   "ejecutarse": [
@@ -32083,6 +32113,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la toma de decisiones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-132",
+      "Artículo 132. Concepto y régimen jurídico."
     ]
   ],
   "ejecutoriedad": [
@@ -41935,6 +41971,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-42",
+      "Artículo 42. Impugnación de los acuerdos de la asamblea"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "ejerciten": [
@@ -42959,6 +43007,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Programas y servicios."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho a pedir una segunda "
     ]
   ],
   "ejecutables": [
@@ -44219,6 +44273,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-49",
+      "Artículo 49. Publicidad de las sanciones."
     ]
   ],
   "ejercientes": [
@@ -45875,6 +45935,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-19",
       "Artículo 19. Acciones preventivas."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-8",
+      "Artículo 8. El Presidente."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
     ]
   ],
   "ejercitasen": [
@@ -46047,6 +46125,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-26",
       "Artículo 26. Derechos de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "ejercitase": [
@@ -47701,6 +47785,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-25",
       "Artículo 25. Adscripción."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-92",
+      "Artículo 92. Pérdida del reconocimiento como Junta Agra"
     ]
   ],
   "ejercitados": [
@@ -47799,6 +47889,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-136",
       "Artículo 136. Derechos de crédito."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "ejercitandose": [
@@ -49079,6 +49175,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-21",
       "Artículo 21. Protección de la legalidad."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-11",
+      "Artículo 11. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "ejecutor": [
@@ -49213,6 +49321,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-25",
       "Artículo 25. Plan Riojano de Impulso de la Economía Soc"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-78",
+      "Artículo 78. Responsabilidad en la comisión de infracci"
     ]
   ],
   "ejecutores": [
@@ -52191,6 +52305,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-14",
       "Artículo 14. Limitaciones derivadas del cese."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros y su designación"
     ]
   ],
   "ejecutandose": [
@@ -52711,6 +52831,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "ejecutaren": [

@@ -33807,6 +33807,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Criterios de cálculo de la compensación fi"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
     ]
   ],
   "sorteos": [
@@ -35619,6 +35625,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-203",
       "Artículo 203. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-75",
+      "Artículo 75. Elementos cuantitativos."
     ]
   ],
   "solvencia": [
@@ -46741,6 +46753,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-76",
       "Artículo 76. Extinción y liquidación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-51",
+      "Artículo 51. Acta de reordenación de la propiedad."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-81",
+      "Artículo 81. Contenido del Fondo de Tierras Disponibles"
     ]
   ],
   "sola": [
@@ -53095,6 +53119,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Estímulos al empleo."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-754",
+      "title2",
+      "art-12",
+      "Artículo 12. Campañas no previstas en el plan anual."
     ]
   ],
   "solidaridad": [
@@ -67483,6 +67519,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "socavar": [
@@ -69551,6 +69593,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Cese del personal funcionario interino."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-34",
+      "Artículo 34. Duración del contrato."
     ]
   ],
   "sobrevaloracion": [
@@ -70679,6 +70733,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-116",
+      "Artículo 116. Auditoría."
     ]
   ],
   "sobrepase": [
@@ -74795,6 +74855,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-14",
       "Artículo 14. Pérdida de la condición de miembros del Pl"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-100",
+      "Artículo 100. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-103",
+      "Artículo 103. Régimen de trabajo de los socios trabajad"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-111",
+      "Artículo 111. Régimen económico."
     ]
   ],
   "solucionar": [
@@ -78089,6 +78167,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-197",
       "Artículo 197. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
     ]
   ],
   "sondeos": [
@@ -78649,6 +78733,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "solicitase": [
@@ -79095,6 +79185,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-15",
+      "Artículo 15. Terminación del procedimiento."
     ]
   ],
   "solicitarla": [
@@ -79499,6 +79601,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-14",
       "Artículo 14. Supuestos de falta de autorización interur"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-34",
+      "Artículo 34. Convocatoria de la asamblea general."
     ]
   ],
   "solar": [
@@ -81141,6 +81249,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-43",
       "Artículo 43. Destino del patrimonio sobrante."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-96",
+      "Artículo 96. Balance final."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-97",
+      "Artículo 97. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-98",
+      "Artículo 98. Extinción."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-131",
+      "Artículo 131. Objeto y régimen jurídico."
     ]
   ],
   "soportaron": [
@@ -85203,6 +85335,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-47",
       "Artículo 47. Fomento del empleo."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "socioformativo": [
@@ -87743,6 +87887,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios relativos a los funcionarios con"
     ]
   ],
   "sordas": [
@@ -89285,6 +89435,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-55",
+      "Artículo 55. Acuerdo para la integración socioeducativa"
     ]
   ],
   "societario": [
@@ -90327,6 +90483,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones."
     ]
   ],
   "socioambiental": [
@@ -92925,6 +93087,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-36",
       "Artículo 36. Delegación de tareas de control."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "sospechosas": [
@@ -95691,6 +95859,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-58",
+      "Artículo 58. Horario de pesca."
     ]
   ],
   "solemnidades": [
@@ -98143,6 +98317,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "sobrepasare": [
@@ -99413,6 +99605,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Gastos preparatorios del préstamo hipoteca"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "sometiendose": [
@@ -99799,6 +99997,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-23",
       "Artículo 23. La nulidad de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-83",
+      "Artículo 83. Deber de tutelar la salud pública."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-84",
+      "Artículo 84. Publicidad de los bienes del Fondo de Tier"
     ]
   ],
   "sospechas": [
@@ -100431,6 +100641,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de actuación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-129",
+      "Artículo 129. Obligaciones y prestaciones en materia de"
     ]
   ],
   "someterlo": [
@@ -100885,6 +101101,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-25",
       "Artículo 25. Análisis de impacto paisajístico de activi"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "solemnidad": [
@@ -101423,6 +101651,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-54",
       "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-36",
+      "Artículo 36. Informes preceptivos y determinantes emiti"
     ]
   ],
   "socioprofesionales": [
@@ -101859,6 +102093,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Medidas en materia de nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos específicos del tramo personal "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-22",
+      "Artículo 22. Duración del derecho de percepción del tra"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-36",
+      "Artículo 36. Informes preceptivos y determinantes emiti"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-41",
+      "Artículo 41. Tramitación abreviada."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-42",
+      "Artículo 42. De las obligaciones de las personas benefi"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-55",
+      "Artículo 55. Acuerdo para la integración socioeducativa"
     ]
   ],
   "sofia": [
@@ -102303,6 +102573,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-39",
       "Artículo 39. Servicios a la comunidad y programas socio"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-47",
+      "Artículo 47. Objeto y naturaleza."
     ]
   ],
   "sociocultural": [
@@ -102695,6 +102971,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las instituciones museísticas."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-35",
+      "Artículo 35. Centros y ámbitos de formación, fines y of"
     ]
   ],
   "socioeducativas": [
@@ -104811,6 +105093,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-12",
+      "Artículo 12. Elevar consulta."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-55",
+      "Artículo 55. Personal auxiliar de apoyo al puesto de fu"
     ]
   ],
   "sociosanitaria": [
@@ -105605,6 +105899,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-20",
       "Artículo 20. Colaboración sociosanitaria."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipología."
     ]
   ],
   "sociosanitarias": [
@@ -108037,6 +108337,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title33",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "soportarlos": [
@@ -109063,6 +109369,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title26",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-9",
+      "Artículo 9. Movilidad y cooperación."
     ]
   ],
   "solados": [
@@ -110673,6 +110985,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "soltas": [
@@ -116651,6 +116969,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-43",
       "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-8",
+      "Artículo 8. Tramo personal y familiar."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-36",
+      "Artículo 36. Informes preceptivos y determinantes emiti"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title8",
+      "art-84",
+      "Artículo 84. Competencias de los ayuntamientos."
     ]
   ],
   "sometiera": [
@@ -119341,6 +119677,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
     ]
   ],
   "sobreviniesen": [
@@ -119707,6 +120049,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimientos de aprobación de la directr"
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-22",
+      "Artículo 22. Secretaría General y Secretaría del Pleno "
     ]
   ],
   "sorcio": [
@@ -123613,6 +123961,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-16",
       "Artículo 16. Programa de Deporte en Edad Escolar."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-60",
+      "Artículo 60. Fomento de proyectos de capacitación de la"
     ]
   ],
   "sociorecreativa": [
@@ -124709,6 +125063,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-31",
       "Artículo 31. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "sobrecargadas": [
@@ -125237,6 +125597,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrumentos de participación ciudadana."
+    ]
+  ],
+  "sobrerrenta": [
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ]
+  ],
+  "so4": [
+    [
+      "BOE-A-2014-970",
+      "title10",
+      "art-97",
+      "Artículo 97."
     ]
   ]
 };

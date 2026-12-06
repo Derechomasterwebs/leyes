@@ -765,6 +765,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-27",
       "Artículo 27. El órgano de administración de las seccion"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-9",
+      "Artículo 9. Secciones."
     ]
   ],
   "girar": [
@@ -1007,6 +1013,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "giros": [
@@ -4629,6 +4641,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title9",
       "art-136",
       "Artículo 136. Conceptos básicos."
+    ]
+  ],
+  "gitpa": [
+    [
+      "BOE-A-2013-8930",
+      "title2",
+      "art-26",
+      "Artículo 26. GITPA."
     ]
   ]
 };

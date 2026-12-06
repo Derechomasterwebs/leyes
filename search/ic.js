@@ -3362,5 +3362,13 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-10",
       "Artículo 10."
     ]
+  ],
+  "icomos": [
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
+    ]
   ]
 };

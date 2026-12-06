@@ -16947,6 +16947,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title14",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "tipificar": [
@@ -17285,6 +17291,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title13",
       "art-107",
       "Artículo 107. Potestad sancionadora de los entes locale"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-48",
+      "Artículo 48. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
     ]
   ],
   "tir": [
@@ -18581,6 +18599,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios complementarios y otros usos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "tiendan": [
@@ -19327,6 +19363,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-7",
       "Artículo 7. Máxima proximidad."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las entidades locales disti"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "ticu": [
@@ -28537,6 +28585,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
     ]
   ],
   "tipologicas": [
@@ -29309,6 +29369,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-86",
+      "Artículo 86. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "titularidades": [
@@ -29953,6 +30025,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-137",
       "Artículo 137. Titularidades y usos de las instalaciones"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comunidad Autónoma en re"
     ]
   ],
   "tireostatico": [
@@ -30979,6 +31057,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-20",
+      "Artículo 20. Armamento."
     ]
   ],
   "titeres": [
@@ -31827,6 +31911,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "tipografica": [
@@ -32457,6 +32547,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-24",
       "Artículo 24. Clasificación de las máquinas recreativas "
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los comerciantes."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title4",
+      "art-22",
+      "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "tiem": [
@@ -33583,6 +33691,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-40",
+      "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
     ]
   ],
   "tica": [

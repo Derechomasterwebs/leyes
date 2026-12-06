@@ -43333,6 +43333,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-31",
+      "Artículo 31. Evaluación de las políticas públicas: conc"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-64",
+      "Artículo 64. Presas y pasos piscícolas."
     ]
   ],
   "metodologicas": [
@@ -45625,6 +45637,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-71",
       "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ],
   "mediacion": [
@@ -55787,6 +55811,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
     ]
   ],
   "mesas": [
@@ -57113,6 +57143,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Planes territoriales de ordenación."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
     ]
   ],
   "medirlos": [
@@ -71371,6 +71407,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de accesibilidad en el transpor"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-14",
+      "Artículo 14. Compatibilidad con actividades privadas."
     ]
   ],
   "meramente": [
@@ -77227,6 +77269,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-32",
       "Artículo 32. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "mencionar": [
@@ -82491,6 +82545,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mentalmente": [
@@ -85189,6 +85249,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "mezclados": [
@@ -87809,6 +87875,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicidad de bebidas alcohólicas en medio"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-45",
+      "Artículo 45. Emisión de comunicados y recomendaciones."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "mencione": [
@@ -92315,6 +92393,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-38",
+      "Artículo 38. Prohibiciones en inmuebles declarados de I"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "merman": [
@@ -93067,6 +93163,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-33",
       "Artículo 33. Colaboración con la Comunidad Autónoma y l"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-42",
+      "Artículo 42. Las mancomunidades de interés general urba"
     ]
   ],
   "menosprecien": [
@@ -93551,6 +93653,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
     ]
   ],
   "medioambiente": [
@@ -94563,6 +94671,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-31",
+      "Artículo 31. Evaluación de las políticas públicas: conc"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-55",
+      "Artículo 55. Acuerdo para la integración socioeducativa"
     ]
   ],
   "mezclas": [
@@ -96223,6 +96343,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-59",
+      "Artículo 59. Registros de enfermedades y determinantes "
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "mejoraran": [
@@ -97501,6 +97633,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. El Plan de Atención Social."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title2",
+      "art-16",
+      "Artículo 16. Responsabilidad por la gestión y evaluació"
     ]
   ],
   "mediatica": [
@@ -99117,6 +99255,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-30",
+      "Artículo 30. Datos registrables."
     ]
   ],
   "mentoria": [
@@ -100589,6 +100733,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "medicamento": [
@@ -104461,6 +104611,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-17",
       "Artículo 17. Declaración de especial interés público, s"
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-13232",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantías."
     ]
   ],
   "mencionarlo": [
@@ -104865,6 +105027,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-83",
+      "Artículo 83. Acuerdo de fusión."
     ]
   ],
   "meros": [
@@ -105473,6 +105641,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Declaración de zonas de protección agraria"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-7",
+      "Artículo 7. Protocolo de exhumaciones."
     ]
   ],
   "medidos": [
@@ -106827,6 +107001,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligaciones del titular de la explotación"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-85",
+      "Artículo 85. Infrautilización del suelo agrario."
     ]
   ],
   "mezclaran": [
@@ -107259,6 +107445,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "mec": [
@@ -107677,6 +107875,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones dirigidas a la incorporación de"
     ]
   ],
   "metalicas": [
@@ -108885,6 +109089,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "menopausia": [
@@ -111923,6 +112133,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-13652",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "metropolitanos": [
@@ -112241,6 +112457,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de consolidación de la actividad e"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a la consolidación del pr"
     ]
   ],
   "merced": [
@@ -112525,6 +112747,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "merluza": [
@@ -113583,6 +113811,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-46",
       "Artículo 46. Derechos individuales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-123",
+      "Artículo 123. Objeto y normas generales."
     ]
   ],
   "mezcladas": [
@@ -114417,6 +114657,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "mercadillos": [
@@ -114647,6 +114893,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las administraciones públic"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación y suspensión temporal de la v"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión privada de los mercados y mercadil"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-16",
+      "Artículo 16. Mercadillos en suelo privado."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro municipal de venta ambulante o no"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "mejorandolas": [
@@ -115075,6 +115363,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "menosprecio": [
@@ -115371,6 +115665,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "mercadotecnia": [
@@ -116003,6 +116303,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
     ]
   ],
   "metanfetaminas": [
@@ -116141,6 +116447,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "menus": [
@@ -117759,6 +118071,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-50",
       "Artículo 50. El Consejo Valenciano de la Memoria Democr"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "memoriales": [
@@ -119035,6 +119353,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema público de servicios sociales."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-56",
+      "Artículo 56. Convenio de inclusión sociolaboral con com"
     ]
   ],
   "mentalidad": [
@@ -119363,6 +119687,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title4",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "menoscabos": [
@@ -121139,6 +121469,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-177",
       "Artículo 177. Acción administrativa e interés público."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-135",
+      "Artículo 135. Fomento del cooperativismo."
     ]
   ],
   "medevac": [
@@ -121569,6 +121905,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
     ]
   ],
   "mediadas": [
@@ -122149,6 +122491,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "metafilaxis": [
@@ -122351,6 +122699,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "mecha": [
@@ -124245,6 +124599,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones para la consideración de comerc"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los comerciantes."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-14",
+      "Artículo 14. Ordenanzas municipales reguladoras de la v"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión privada de los mercados y mercadil"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-16",
+      "Artículo 16. Mercadillos en suelo privado."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-17",
+      "Artículo 17. Los comerciantes en mercadillo privado."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro municipal de venta ambulante o no"
     ]
   ],
   "mentoras": [
@@ -124615,6 +125011,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ],
   "menorquina": [
@@ -125067,6 +125469,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Hecho imponible."
+    ]
+  ],
+  "mercaderia": [
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-172",
+      "Artículo 172. Del Defensor de la cadena alimentaria."
     ]
   ]
 };

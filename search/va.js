@@ -29715,6 +29715,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-36",
+      "Artículo 36. Modificación de la Ley 15/2006, de 28 de d"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-35",
+      "Artículo 35. Procedimiento de la pérdida de calificació"
     ]
   ],
   "vasco": [
@@ -33217,6 +33229,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-45",
       "Artículo 45. Zonas de planificación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-61",
+      "Artículo 61. Adopción de medidas urgentes."
     ]
   ],
   "valorativas": [
@@ -33387,6 +33405,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-154",
       "Artículo 154. Adquisición."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de secreto."
     ]
   ],
   "valiendose": [
@@ -33659,6 +33683,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15. El cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "valer": [
@@ -34911,6 +34941,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Artículo 14. Vigencia, modificación, y revisión."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-32",
+      "Artículo 32. Contenido prestacional del tramo."
     ]
   ],
   "validas": [
@@ -36711,6 +36747,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-24",
       "Artículo 24. Patrimonio."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title4",
+      "art-14",
+      "Artículo 14. Patrimonio."
     ]
   ],
   "valorarse": [
@@ -43299,6 +43341,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19. Promoción y protección de artistas, intérp"
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title4",
+      "art-17",
+      "Artículo 17. Las comisiones de trabajo o asesoras."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-50",
+      "Artículo 50. Declaración judicial o administrativa."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ],
   "valencianidad": [
@@ -47045,6 +47105,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipo de gravamen general para los document"
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las dis"
     ]
   ],
   "vaciado": [
@@ -51735,6 +51801,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-44",
       "Artículo 44. Consejo Asesor en Investigación e Innovaci"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-8",
+      "Artículo 8. Centros de interpretación del patrimonio cu"
     ]
   ],
   "vainilla": [
@@ -54953,6 +55025,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones de vacunación y programas de dete"
     ]
   ],
   "variados": [
@@ -55883,6 +55961,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Ventas con prima."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-16",
+      "Artículo 16. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-18",
+      "Artículo 18. Aforos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title5",
+      "art-56",
+      "Artículo 56. Necesidad de registro de los contratos."
     ]
   ],
   "vacunacion": [
@@ -56521,6 +56623,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-12",
       "Artículo 12. Promoción de la salud y prevención de las "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-46",
+      "Artículo 46. Prevención de la enfermedad."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones de vacunación y programas de dete"
     ]
   ],
   "varsovia": [
@@ -59165,6 +59285,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-20",
+      "Artículo 20. Selección, pesaje o cómputo del fruto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
     ]
   ],
   "vanguardia": [
@@ -61361,6 +61499,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-117",
       "Artículo 117. Méritos valorables."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-77",
+      "Artículo 77. Sanciones."
     ]
   ],
   "validara": [
@@ -61769,6 +61913,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones de vacunación y programas de dete"
     ]
   ],
   "vaga": [
@@ -62131,6 +62281,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-12",
+      "Artículo 12. Programas."
     ]
   ],
   "vascos": [
@@ -62755,6 +62911,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "vasca": [
@@ -65817,6 +65979,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones de vacunación y programas de dete"
     ]
   ],
   "vao": [
@@ -67909,6 +68077,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Plan de Mecenazgo Cultural de la Generalit"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title17",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "valorizaran": [
@@ -69031,6 +69223,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
     ]
   ],
   "valladas": [
@@ -69445,6 +69643,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "vagina": [

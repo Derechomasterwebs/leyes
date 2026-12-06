@@ -279,6 +279,12 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del capítulo I del título II d"
     ]
   ],
   "cpll": [

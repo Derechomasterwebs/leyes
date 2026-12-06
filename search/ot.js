@@ -7183,6 +7183,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-11",
       "Artículo 11. Medios económicos."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "otorgue": [
@@ -10805,6 +10811,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones exigibles."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-27",
+      "Artículo 27. Mandatario o mandataria."
     ]
   ],
   "otorgaron": [
@@ -11679,6 +11703,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-25",
       "Artículo 25. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-20",
+      "Artículo 20. Derecho a manifestar las instrucciones pre"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-21",
+      "Artículo 21. Garantía de cumplimiento de las instruccio"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-22",
+      "Artículo 22. Formalización y registro de las instruccio"
     ]
   ],
   "otorgandole": [
@@ -12697,6 +12739,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-109",
       "Artículo 109. Resolución del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-92",
+      "Artículo 92. Acuerdo de disolución o de solicitud de de"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-139",
+      "Artículo 139. Calificación."
     ]
   ],
   "otorgaran": [
@@ -15053,6 +15119,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-64",
       "Artículo 64. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-73",
+      "Artículo 73. Base imponible."
     ]
   ],
   "otorgando": [
@@ -15679,6 +15751,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-58",
       "Artículo 58. Resolución."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title5",
+      "art-27",
+      "Artículo 27. Comprobación e información."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "otorgaren": [
@@ -17145,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "otorgacion": [
@@ -17177,6 +17267,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "otris": [
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-36",
+      "Artículo 36. Instrumentos para la innovación y el I+D+i"
     ]
   ]
 };

@@ -10095,6 +10095,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "laborable": [
@@ -11925,6 +11931,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
     ]
   ],
   "lagunas": [
@@ -12473,6 +12485,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
     ]
   ],
   "laboratorio": [
@@ -18007,6 +18025,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-9",
+      "Artículo 9. Procesos electorales y de referéndum."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-41",
+      "Artículo 41. Sueltas."
     ]
   ],
   "laminada": [
@@ -18479,6 +18509,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-53",
       "Artículo 53. Medidas frente a vertidos irregulares."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones y su graduación."
     ]
   ],
   "laboratoriales": [
@@ -18933,6 +18969,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-108",
+      "Artículo 108. Condiciones de alzado."
     ]
   ],
   "laboreo": [
@@ -22317,6 +22359,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Espacios controlados de pruebas para la int"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-43",
+      "Artículo 43. La promoción de la salud en el ámbito audi"
     ]
   ],
   "lada": [
@@ -23247,6 +23295,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-10",
+      "Artículo 10. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title5",
+      "art-28",
+      "Artículo 28. Composición."
     ]
   ],
   "lanos": [
@@ -24267,6 +24327,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-55",
       "Artículo 55. Promoción de servicios juveniles."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "lavadero": [
@@ -26225,6 +26291,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "lancaster": [
@@ -26311,6 +26383,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-103",
       "Artículo 103. Aprovechamientos en circunstancias especi"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-108",
+      "Artículo 108. Condiciones de alzado."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "laminar": [
@@ -27071,6 +27161,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-23",
       "Artículo 23. Consideración de la contribución del terce"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos para el desarrollo de los progr"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-32",
+      "Artículo 32. Oferta integrada de formación profesional."
     ]
   ],
   "lapuebla": [
@@ -27619,6 +27727,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "labren": [
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-108",
+      "Artículo 108. Condiciones de alzado."
     ]
   ]
 };

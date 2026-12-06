@@ -5313,6 +5313,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-48",
+      "Artículo 48. La salud laboral."
     ]
   ],
   "psiquicamente": [
@@ -6729,6 +6735,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title6",
+      "art-24",
+      "Artículo 24. Garantía de información."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-33",
+      "Artículo 33. Salud laboral."
     ]
   ],
   "psiquicos": [
@@ -8761,6 +8779,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-38",
       "Artículo 38. Segunda actividad. Naturaleza y régimen ju"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-34",
+      "Artículo 34. Segunda actividad."
     ]
   ],
   "psicofisicas": [
@@ -11025,6 +11049,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-34",
       "Artículo 34. Salud laboral."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-33",
+      "Artículo 33. Salud laboral."
     ]
   ],
   "psicoactivas": [
@@ -12741,6 +12771,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación del personal docente."
     ]
   ],
   "psicofarmacos": [
@@ -13299,6 +13335,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "psicogeriatria": [

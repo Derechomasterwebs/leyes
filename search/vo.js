@@ -12039,6 +12039,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-58",
       "Artículo 58. Funciones del registro."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title3",
+      "art-9",
+      "Artículo 9. Nombramiento."
     ]
   ],
   "volviendo": [
@@ -16915,6 +16921,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la acción exterior y"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "volcanicas": [
@@ -17813,6 +17825,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-76",
       "Artículo 76. Calificación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-35",
+      "Artículo 35. Procedimiento de la pérdida de calificació"
     ]
   ],
   "volado": [
@@ -20609,6 +20627,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
     ]
   ],
   "votarse": [
@@ -21005,6 +21029,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea de ratificación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-39",
+      "Artículo 39. Adopción de acuerdos en la asamblea genera"
     ]
   ],
   "votaron": [
@@ -21037,6 +21067,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-60",
       "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
     ]
   ],
   "volveran": [
@@ -24805,6 +24841,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-48",
       "Artículo 48. Finalidad de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "voltio": [
@@ -27607,6 +27649,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "volumetrias": [
@@ -27795,6 +27843,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad."
     ]
   ],
   "vo2019": [

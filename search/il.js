@@ -1491,6 +1491,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-27",
       "Artículo 27. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-29",
+      "Artículo 29. Expulsión de los socios."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones ilícitas."
     ]
   ],
   "ilegal": [
@@ -5293,6 +5311,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-50",
       "Artículo 50. Restablecimiento de la legalidad urbanísti"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-91",
+      "Artículo 91. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "ilicitos": [
@@ -6063,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-26",
       "Artículo 26. Prestación del servicio."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-57",
+      "Artículo 57. Efectos accesorios de las sanciones."
     ]
   ],
   "ilustrisima": [
@@ -8105,6 +8141,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-37",
       "Artículo 37. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-42",
+      "Artículo 42. Impugnación de los acuerdos de la asamblea"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de los acuerdos del consejo re"
     ]
   ],
   "ilicitud": [
@@ -10643,6 +10691,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-81",
+      "Artículo 81. Autorización o ratificación judicial."
     ]
   ],
   "ilimitados": [

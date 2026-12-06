@@ -8539,6 +8539,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-44",
       "Artículo 44. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-38",
+      "Artículo 38. Prohibiciones en inmuebles declarados de I"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "canon": [
@@ -36975,6 +36987,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-68",
+      "Artículo 68. Participaciones especiales."
     ]
   ],
   "caducados": [
@@ -37535,6 +37559,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-90",
+      "Artículo 90. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "causen": [
@@ -39743,6 +39779,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-46",
+      "Artículo 46. Documentación del Patrimonio Cultural de C"
     ]
   ],
   "cargadas": [
@@ -48411,6 +48453,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-20",
       "Artículo 20. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-24",
+      "Artículo 24. Escenarios deportivo-sociales de pesca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-62",
+      "Artículo 62. Pozas aisladas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-63",
+      "Artículo 63. Canales de derivación."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-64",
+      "Artículo 64. Presas y pasos piscícolas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "carnicas": [
@@ -48967,6 +49045,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-40",
+      "Artículo 40. Obras de reparación, mejoras e inversiones"
     ]
   ],
   "campo": [
@@ -52207,6 +52291,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-59",
+      "Artículo 59. Tallas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-132",
+      "Artículo 132. Concepto y régimen jurídico."
     ]
   ],
   "canas": [
@@ -52293,6 +52395,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
     ]
   ],
   "cancelaciones": [
@@ -55343,6 +55451,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-159",
       "Artículo 159. Criterios de graduación de las faltas y d"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "cancelaran": [
@@ -55903,6 +56017,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-27",
       "Artículo 27. Prescripción y cancelación."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura e inscripción de la fusión."
     ]
   ],
   "categoria": [
@@ -60679,6 +60799,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-33",
       "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especies pescables."
     ]
   ],
   "capturar": [
@@ -61691,6 +61817,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title5",
+      "art-47",
+      "Artículo 47. Cancelación de las sanciones."
     ]
   ],
   "campos": [
@@ -63841,6 +63973,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-33",
       "Artículo 33. Universidades."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen Jurídico aplicable a la universidad"
     ]
   ],
   "caracterizan": [
@@ -64323,6 +64461,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-36",
       "Artículo 36. Servicios de capacitación sociolaboral."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes del Gabinete Jurídico."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "calificaciones": [
@@ -75467,6 +75623,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-52",
       "Artículo 52. Permisos y reducciones de jornada por razo"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "catorce": [
@@ -79245,6 +79407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-9",
+      "Artículo 9. Cambio de categoría de los centros museísti"
     ]
   ],
   "carezca": [
@@ -80539,6 +80707,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-7",
       "Artículo 7. Incumplimientos."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimientos de compatibilidad y órganos"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-24",
+      "Artículo 24. Adelanto de opción de compra para vivienda"
     ]
   ],
   "causadas": [
@@ -88917,6 +89097,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Disposiciones comunes a las competiciones "
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación del Decreto número 306/2010, d"
     ]
   ],
   "causalidad": [
@@ -90465,6 +90651,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-25",
       "Artículo 25. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-61",
+      "Artículo 61. Multas coercitivas."
     ]
   ],
   "carentes": [
@@ -97153,6 +97345,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
     ]
   ],
   "canje": [
@@ -108777,6 +108975,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglas procesales."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "cataluna": [
@@ -123351,6 +123555,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-210",
+      "Artículo 210. Infracciones en materia de comercializaci"
     ]
   ],
   "causaren": [
@@ -124321,6 +124531,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-19",
       "Artículo 19. Adaptación de la regulación vigente a los "
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title4",
+      "art-21",
+      "Artículo 21. Ejecución de la obra social."
     ]
   ],
   "canalice": [
@@ -126717,6 +126933,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-30",
       "Artículo 30. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria del socio."
     ]
   ],
   "campana": [
@@ -128673,6 +128895,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title4",
+      "art-23",
+      "Artículo 23. Fundaciones bancarias no domiciliadas en A"
     ]
   ],
   "canalizado": [
@@ -132325,6 +132553,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-44",
       "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificaciones sobre conceptos y clases."
     ]
   ],
   "cautelares": [
@@ -136165,6 +136399,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-24",
       "Artículo 24. Supuestos excluidos de evaluación de impac"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las entidades locales disti"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la garantía."
     ]
   ],
   "calidades": [
@@ -137763,6 +138009,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-48",
       "Artículo 48. Reconocimiento de modalidades y especialid"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-139",
+      "Artículo 139. Calificación."
     ]
   ],
   "caracterizacion": [
@@ -138865,6 +139117,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho a pedir una segunda "
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
     ]
   ],
   "causales": [
@@ -143861,6 +144125,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-25",
       "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "cargaderos": [
@@ -151953,6 +152223,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-21",
+      "Artículo 21. Hipódromos, pistas hípicas y canódromos."
     ]
   ],
   "cama": [
@@ -155359,6 +155635,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
     ]
   ],
   "capturas": [
@@ -157967,6 +158249,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificaciones relativas a los Tributos sob"
     ]
   ],
   "calcularse": [
@@ -158799,6 +159093,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "calle": [
@@ -159389,6 +159689,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-14",
       "Artículo 14. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "caldera": [
@@ -160333,6 +160639,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios complementarios y otros usos."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "cadiz": [
@@ -163633,6 +163951,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-64",
       "Artículo 64. Competencia lingüística."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title4",
+      "art-13",
+      "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
     ]
   ],
   "catedraticos": [
@@ -165171,6 +165495,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-22",
       "Artículo 22. Memoria anual."
+    ],
+    [
+      "BOE-A-2014-2949",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
     ]
   ],
   "caben": [
@@ -166073,6 +166403,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido económico del tramo personal y f"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-44",
+      "Artículo 44. Transmisión ínter vivos del derecho del ar"
     ]
   ],
   "casados": [
@@ -172309,6 +172657,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title4",
+      "art-13",
+      "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
     ]
   ],
   "causarse": [
@@ -172933,6 +173287,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Renovación y cancelación de los títulos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ],
   "cabecera": [
@@ -173325,6 +173685,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-42",
       "Artículo 42. El Archivo de Galicia."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento para la creación de centros "
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-51",
+      "Artículo 51. Centros museísticos cabecera de la Red Mus"
     ]
   ],
   "cautelas": [
@@ -173813,6 +174191,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-51",
       "Artículo 51. Funciones del Consejo Gallego de Economía "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-39",
+      "Artículo 39. Adopción de acuerdos en la asamblea genera"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de los Policías Locales de Aragón."
     ]
   ],
   "carecera": [
@@ -174097,6 +174487,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-38",
       "Artículo 38. Efectos de la declaración de impacto ambie"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-16",
+      "Artículo 16. Pago anticipado de viviendas de la Adminis"
     ]
   ],
   "caserios": [
@@ -175057,6 +175453,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Tasa 40 por servicios a"
     ]
   ],
   "cartografico": [
@@ -177139,6 +177541,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-28",
       "Artículo 28. De la promoción del voluntariado desde las"
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-2",
+      "Artículo 2. Red Solidaria para el Aprovechamiento de Al"
     ]
   ],
   "canarios": [
@@ -178505,6 +178913,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2013-11336",
+      "title2",
+      "art-9",
+      "Artículo 9. Reparación del daño."
     ]
   ],
   "caudal": [
@@ -179873,6 +180287,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-64",
       "Artículo 64. Actuaciones previas: consultas a las Admin"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-11",
+      "Artículo 11. Efectos de los informes."
     ]
   ],
   "causahabientes": [
@@ -182151,6 +182571,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Educación Universitaria."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-39",
+      "Artículo 39. Medios técnicos y personales."
     ]
   ],
   "catedras": [
@@ -186321,6 +186747,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Del cazador y de las cuadrillas."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
     ]
   ],
   "canjeables": [
@@ -186479,6 +186911,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "cantado": [
@@ -187337,6 +187775,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "caducada": [
@@ -189295,6 +189739,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 6/1986, de 28 de no"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "catedraticas": [
@@ -191441,6 +191897,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación y cancelación de la inscripci"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-34",
+      "Artículo 34. Causas de la pérdida de calificación de ma"
     ]
   ],
   "causantes": [
@@ -195935,6 +196403,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-13",
+      "Artículo 13. Residencia y empadronamiento."
     ]
   ],
   "catalogada": [
@@ -198299,6 +198773,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
     ]
   ],
   "callejeras": [
@@ -199795,6 +200275,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-116",
       "Artículo 116. Colaterales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "cartilla": [
@@ -203483,6 +203975,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-77",
       "Artículo 77. El Registro de Entidades Deportivas de Can"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sobre la duración del régime"
     ]
   ],
   "cancelando": [
@@ -204255,6 +204753,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-32",
       "Artículo 32. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "catalogadas": [
@@ -205133,6 +205637,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especies pescables."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-65",
+      "Artículo 65. Autorizaciones excepcionales."
     ]
   ],
   "cargoso": [
@@ -206435,6 +206951,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
     ]
   ],
   "cajetilla": [
@@ -207749,6 +208271,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-25",
       "Artículo 25. Presupuestos y fiscalización."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-59",
+      "Artículo 59. Tallas."
     ]
   ],
   "carril": [
@@ -209345,6 +209873,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-50",
+      "Artículo 50. Pesca sin muerte."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-60",
+      "Artículo 60. Cupos de captura."
     ]
   ],
   "caramelos": [
@@ -209831,6 +210371,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines."
     ]
   ],
   "cac": [
@@ -214863,6 +215409,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13. Consejo de Participación Ciudadana."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina de Atención del Emprendedor y de l"
     ]
   ],
   "cafeteria": [
@@ -215237,6 +215789,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "casuales": [
@@ -215455,6 +216013,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-37",
+      "Artículo 37. Colección Museística de Castilla y León."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-53",
+      "Artículo 53. Dominio Público."
     ]
   ],
   "casual": [
@@ -215787,6 +216363,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-53",
+      "Artículo 53. Dominio Público."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "calificadoras": [
@@ -216183,6 +216783,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "causal": [
@@ -217403,6 +218009,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-23",
       "Artículo 23. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-12",
+      "Artículo 12. Puntos de Atención al Emprendedor."
     ]
   ],
   "cartucheria": [
@@ -221717,6 +222329,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-47",
       "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "canamo": [
@@ -222471,6 +223089,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-33",
       "Artículo 33. Casinos de juegos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "cabia": [
@@ -222629,6 +223259,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Conceptos de inversión incentivables."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-7",
+      "Artículo 7. Pago mediante efectos cambiarios."
     ]
   ],
   "cancelandose": [
@@ -227257,6 +227893,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-30",
+      "Artículo 30. Funciones del Laboratorio de salud pública"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios orientadores de la investigación"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "calzadas": [
@@ -228571,6 +229231,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Publicidad de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "carcel": [
@@ -228741,6 +229413,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
     ]
   ],
   "cadas": [
@@ -230835,6 +231513,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-136",
+      "Artículo 136. Características, estructura y ámbito comp"
     ]
   ],
   "cantabro": [
@@ -238565,6 +239255,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "castigadas": [
@@ -240363,6 +241059,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
     ]
   ],
   "capitalizada": [
@@ -241123,6 +241825,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-24",
+      "Artículo 24. Escenarios deportivo-sociales de pesca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-66",
+      "Artículo 66. Competiciones deportivas y eventos sociale"
     ]
   ],
   "causo": [
@@ -242481,6 +243195,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición y objeto del sistema."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-24",
+      "Artículo 24. Oferta formativa y de aprendizaje."
     ]
   ],
   "cacheo": [
@@ -245599,6 +246319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de situación de vulnerabilidad y"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
     ]
   ],
   "capacitada": [
@@ -247387,6 +248113,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-121",
+      "Artículo 121. Importancia de la protección y lucha cont"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-122",
+      "Artículo 122. Objetivos estratégicos."
     ]
   ],
   "caninas": [
@@ -250755,6 +251493,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-37",
       "Artículo 37. Tribunal de Justicia de la Unión Europea."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title2",
+      "art-4",
+      "Artículo 4. Especies pescables."
     ]
   ],
   "calcio": [
@@ -254131,6 +254875,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-20",
       "Artículo 20. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-52",
+      "Artículo 52. Uso del retel."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-59",
+      "Artículo 59. Tallas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "caias": [
@@ -254917,6 +255685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Paisajes relevantes."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-27",
+      "Artículo 27. Creación."
     ]
   ],
   "canalizadora": [
@@ -255833,6 +256607,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones de las comunidades castellanas y"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title1",
+      "art-3",
+      "Artículo 3. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-47",
+      "Artículo 47. Investigación y análisis."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-13",
+      "Artículo 13. Igualdad de acceso de los ciudadanos a los"
     ]
   ],
   "capellanes": [
@@ -256945,6 +257737,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Estructura del Sistema Archivístico Valenci"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 6/1986, de 28 de no"
     ]
   ],
   "carmesies": [
@@ -258187,6 +258985,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Enseñanzas mínimas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "caramelizada": [
@@ -258487,6 +259291,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-21",
+      "Artículo 21. Hipódromos, pistas hípicas y canódromos."
     ]
   ],
   "caiss": [
@@ -258873,6 +259689,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "canaricultura": [
@@ -258945,6 +259767,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "cadavericas": [
@@ -261561,6 +262389,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-55",
       "Artículo 55. Órganos competentes."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "causaban": [
@@ -261627,6 +262461,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Competiciones deportivas oficiales."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-16",
+      "Artículo 16. Asociaciones de pescadores."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-51",
+      "Artículo 51. Uso de la caña y elementos auxiliares."
     ]
   ],
   "capturarla": [
@@ -262375,6 +263221,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "calificandolas": [
@@ -262669,6 +263521,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "cateterismo": [
@@ -262771,6 +263629,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "cardiolipina": [
@@ -263189,6 +264053,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-52",
+      "Artículo 52. Uso del retel."
     ]
   ],
   "cazadoras": [
@@ -263777,6 +264647,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-50",
+      "Artículo 50. Pesca sin muerte."
     ]
   ],
   "canten": [
@@ -264269,6 +265145,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-46",
       "Artículo 46. Red sísmica."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title17",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "catalogando": [
@@ -265443,6 +266325,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificación de la Ley 8/2007, de 23 de ab"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "caminales": [
@@ -265959,6 +266847,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "campa": [
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Tasa 41 por ocupación d"
+    ]
+  ],
+  "carpiano": [
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "calificas": [
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ]
 };

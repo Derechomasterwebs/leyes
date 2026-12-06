@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title2",
       "art-6",
       "Artículo 6. Reconocimiento de la condición de autoridad"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-18",
+      "Artículo 18. Aforos."
     ]
   ],
   "iupac": [

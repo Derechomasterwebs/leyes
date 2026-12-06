@@ -4489,6 +4489,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-10",
       "Artículo 10. Evaluación de los conciertos."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-79",
+      "Artículo 79. Forma de las medidas especiales y cautelar"
     ]
   ],
   "oiran": [

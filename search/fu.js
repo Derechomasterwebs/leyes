@@ -24355,6 +24355,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento."
     ]
   ],
   "fundamento": [
@@ -31063,6 +31069,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-59",
       "Artículo 59. Medidas de fomento para las fusiones de mu"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title6",
+      "art-60",
+      "Artículo 60. Régimen de las fusiones de municipios."
     ]
   ],
   "fusionarse": [
@@ -31293,6 +31305,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-62",
       "Artículo 62. Modificación de la Ley 5/2001, de 10 de ma"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-87",
+      "Artículo 87. Fusión especial."
     ]
   ],
   "futuros": [
@@ -33567,6 +33585,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-85",
       "Artículo 85. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronos."
     ]
   ],
   "funcionalidades": [
@@ -42317,6 +42341,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-54",
+      "Artículo 54. Proyecto de integración social."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-55",
+      "Artículo 55. Acuerdo para la integración socioeducativa"
     ]
   ],
   "funde": [
@@ -44165,6 +44207,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento de acceso."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-8087",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen Jurídico aplicable a la universidad"
     ]
   ],
   "fundacionales": [
@@ -45291,6 +45351,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Disposiciones comunes de procedimiento."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación, supresión o fusión de mancom"
     ]
   ],
   "fundados": [
@@ -47463,6 +47529,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-60",
       "Artículo 60. Garantías del derecho."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-51",
+      "Artículo 51. Tramitación."
     ]
   ],
   "funerales": [
@@ -53097,6 +53169,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-27",
       "Artículo 27. Revisión de efectos del silencio administr"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-9",
+      "Artículo 9. Carácter y contenido de los informes."
     ]
   ],
   "funcionado": [
@@ -53747,6 +53825,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-99",
       "Artículo 99. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-80",
+      "Artículo 80. Modalidades y efectos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-83",
+      "Artículo 83. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-52",
+      "Artículo 52. Planificación y gestión del personal."
     ]
   ],
   "funcionen": [
@@ -54515,6 +54617,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title13",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title10",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "fundamentaron": [
@@ -55843,6 +55951,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Fusión, integración y disolución."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-87",
+      "Artículo 87. Fusión especial."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title6",
+      "art-60",
+      "Artículo 60. Régimen de las fusiones de municipios."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title6",
+      "art-63",
+      "Artículo 63. Fomento de las fusiones de municipios."
     ]
   ],
   "funcionariado": [
@@ -57305,6 +57431,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-32",
       "Artículo 32. Inclusión e igualdad."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-36",
+      "Artículo 36. Informes preceptivos y determinantes emiti"
     ]
   ],
   "fundara": [
@@ -57921,6 +58053,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-43",
       "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "funerarios": [
@@ -58333,6 +58471,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-33",
+      "Artículo 33. Desarrollo de la evaluación de la calidad "
     ]
   ],
   "fugas": [
@@ -61267,6 +61411,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-38",
+      "Artículo 38. Aspectos generales."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-23",
+      "Artículo 23. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-16",
+      "Artículo 16. Penal del Fuerte Alfonso XII."
     ]
   ],
   "fundadora": [
@@ -61633,6 +61795,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-85",
       "Artículo 85. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura e inscripción de la fusión."
     ]
   ],
   "funcione": [
@@ -64105,6 +64273,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-116",
       "Artículo 116. Presunción de vivienda protegida no habit"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "fua": [
@@ -65381,6 +65555,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "fusilados": [
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
     ]
   ]
 };

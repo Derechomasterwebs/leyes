@@ -10471,6 +10471,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "facultativo": [
@@ -28043,6 +28049,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title13",
       "art-107",
       "Artículo 107. Potestad sancionadora de los entes locale"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-53",
+      "Artículo 53. Sistema de información en salud pública de"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "factores": [
@@ -38299,6 +38317,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "falsos": [
@@ -41273,6 +41303,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-22",
       "Artículo 22. Inspección por organismos de control."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-44",
+      "Artículo 44. Acción comunitaria y trabajo en red."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-34",
+      "Artículo 34. Instrumentos para la Internacionalización."
     ]
   ],
   "facilmente": [
@@ -49339,6 +49381,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -55417,6 +55471,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Incumplimientos y colaboración entre las Ad"
     ]
   ],
   "facturacion": [
@@ -58339,6 +58399,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-40",
+      "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
     ]
   ],
   "fachada": [
@@ -58803,6 +58869,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "facial": [
@@ -59111,6 +59183,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificaciones relativas a los Tributos sob"
     ]
   ],
   "falte": [
@@ -59689,6 +59767,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido del plan personal de futuro."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-4",
+      "Artículo 4. Duración del mandato y sustitución."
     ]
   ],
   "facture": [
@@ -61905,6 +61989,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-216",
+      "Artículo 216. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -63535,6 +63631,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-43",
       "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-216",
+      "Artículo 216. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "factico": [
@@ -64671,6 +64797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-81",
       "Artículo 81. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-207",
+      "Artículo 207. Sujetos responsables en materia de calida"
     ]
   ],
   "falsas": [
@@ -71297,6 +71429,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-10",
       "Artículo 10. Convenios y consorcios."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión y subrogación de las autorizac"
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-2",
+      "Artículo 2. Delegación de competencias en los municipio"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-79",
+      "Artículo 79. Obligación de reparar el daño."
     ]
   ],
   "facilitan": [
@@ -71797,6 +71947,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-16",
       "Artículo 16. La gestión documental y la información."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-122",
+      "Artículo 122. Objeto y ámbito."
     ]
   ],
   "favorecen": [
@@ -72433,6 +72601,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-12",
+      "Artículo 12. Impulso a la financiación de proyectos emp"
     ]
   ],
   "facticos": [
@@ -73049,6 +73223,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-19",
       "Artículo 19. Reconocimiento de las cualificaciones prof"
+    ],
+    [
+      "BOE-A-2014-5874",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "farmacologicos": [
@@ -73671,6 +73851,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-10",
+      "Artículo 10. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "falsea": [
@@ -75431,6 +75623,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
     ]
   ],
   "fallecido": [
@@ -77041,6 +77239,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-120",
+      "Artículo 120. Objeto y actividades."
     ]
   ],
   "fabricarse": [
@@ -79069,6 +79279,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "fallezca": [
@@ -85091,6 +85307,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-72",
       "Artículo 72. Actuaciones de salud pública del Sespa y s"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización de los servicios de salud púb"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-35",
+      "Artículo 35. Prestaciones de la cartera de servicios en"
     ]
   ],
   "farmacoepidemiologia": [
@@ -86043,6 +86271,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Protectorado: carácter y funciones."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title6",
+      "art-25",
+      "Artículo 25. Protectorado."
     ]
   ],
   "facultan": [
@@ -86153,6 +86387,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-22",
       "Artículo 22. Obras e infraestructuras hidráulicas promo"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-23",
+      "Artículo 23. Trabajos agrícolas."
     ]
   ],
   "facilitandose": [
@@ -86541,6 +86781,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-61",
+      "Artículo 61. Actuaciones en farmacovigilancia."
     ]
   ],
   "favorecedora": [
@@ -86585,6 +86831,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-28",
       "Artículo 28. Garantías para una escolarización inclusiv"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-36",
+      "Artículo 36. Instrumentos para la innovación y el I+D+i"
     ]
   ],
   "facultar": [
@@ -86749,6 +87007,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-59",
       "Artículo 59. Planes sectoriales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-58",
+      "Artículo 58. Otros órganos colegiados."
     ]
   ],
   "facturaran": [
@@ -86853,6 +87117,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "favorecedores": [
@@ -87323,6 +87593,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones en materia de documentación."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de los Policías Locales de Aragón."
     ]
   ],
   "facilitarle": [
@@ -87793,6 +88069,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones de los organismos de control."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "facilitarlos": [
@@ -89617,6 +89899,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "falsificador": [
@@ -90399,6 +90687,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-128",
       "Artículo 128. Objeto."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-17",
+      "Artículo 17. Colaboración con los ayuntamientos."
     ]
   ],
   "facultando": [
@@ -90779,6 +91073,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
     ]
   ],
   "factibilidad": [
@@ -91059,6 +91359,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-42",
       "Artículo 42. Depósitos de medicamentos de centros penit"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title5",
+      "art-87",
+      "Artículo 87. Tipificación de las infracciones."
     ]
   ],
   "farmacologicas": [
@@ -91507,6 +91813,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-46",
       "Artículo 46. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title4",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-46",
+      "Artículo 46. Tipología de las sanciones."
     ]
   ],
   "farolas": [
@@ -91595,6 +91913,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones económicas del Principado de "
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-35",
+      "Artículo 35. Inicio del procedimiento para la concesión"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title3",
+      "art-51",
+      "Artículo 51. Tramitación."
     ]
   ],
   "fallarlo": [
@@ -93413,6 +93743,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "facturae": [
@@ -94215,6 +94557,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
     ]
   ],
   "favoritismos": [
@@ -94981,6 +95329,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-147",
       "Artículo 147. Sanción accesoria de decomiso de mercancí"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title3",
+      "art-12",
+      "Artículo 12. Licencia de pesca."
     ]
   ],
   "fallara": [
@@ -95199,6 +95553,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "fas": [
@@ -95911,6 +96271,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-565-28",
       "Artículo 565-28. La cotitularidad del derecho de censo."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title3",
+      "art-53",
+      "Artículo 53. Censos."
     ]
   ],
   "falsearlos": [

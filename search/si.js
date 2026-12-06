@@ -18007,6 +18007,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-153",
       "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "signos": [
@@ -19339,6 +19345,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-17",
       "Artículo 17. Vino de finca o vino de parcela."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-8",
+      "Artículo 8. Elementos formales."
     ]
   ],
   "simbolos": [
@@ -21113,6 +21125,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "sitio": [
@@ -36545,6 +36563,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sindicato": [
@@ -37357,6 +37387,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-38",
       "Artículo 38. Comisionado de Transparencia de la Región "
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
     ]
   ],
   "sindicacion": [
@@ -38701,6 +38743,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del artículo 8 del Texto Refun"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "singularmente": [
@@ -59583,6 +59631,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-21",
+      "Artículo 21. Precio."
     ]
   ],
   "simplificados": [
@@ -60167,6 +60221,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "significativos": [
@@ -69983,6 +70049,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-838",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines."
     ]
   ],
   "signifiquen": [
@@ -70493,6 +70571,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-49",
       "Artículo 49. Información y acceso a la misma."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-15",
+      "Artículo 15. Plataforma del Emprendedor y de la Pyme."
     ]
   ],
   "sintetizarse": [
@@ -70887,6 +70971,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-71",
       "Artículo 71. Protección del nombre, símbolos y emblemas"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
     ]
   ],
   "siembra": [
@@ -71537,6 +71633,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-64",
       "Artículo 64. Los bienes raíces."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-112",
+      "Artículo 112. Acuerdos particulares."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "sillas": [
@@ -73045,6 +73159,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
     ]
   ],
   "simbologia": [
@@ -74807,6 +74939,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-36",
+      "Artículo 36. Pago de la renta."
     ]
   ],
   "sirviendose": [
@@ -76899,6 +77037,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
     ]
   ],
   "simplificada": [
@@ -79177,6 +79321,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-21",
       "Artículo 21. Regímenes aplicables."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-112",
+      "Artículo 112. Objeto y normas generales."
     ]
   ],
   "significa": [
@@ -80207,6 +80357,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "sistemica": [
@@ -81291,6 +81459,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-33",
       "Artículo 33. Control interno."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-64",
+      "Artículo 64. Funciones de la inspección en materia de s"
     ]
   ],
   "simplificara": [
@@ -82301,6 +82475,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-85",
       "Artículo 85. Ejercicio de los derechos de adquisición p"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria del socio."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-8",
+      "Artículo 8. Simplificación de procedimientos."
     ]
   ],
   "simulada": [
@@ -82869,6 +83055,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-151",
       "Artículo 151. Sesiones y demás actuaciones del Pleno y "
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "siguiendose": [
@@ -83195,6 +83387,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "siguiere": [
@@ -83783,6 +83981,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-24",
+      "Artículo 24. Escenarios deportivo-sociales de pesca."
     ]
   ],
   "sintesis": [
@@ -86017,6 +86221,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Orden de colocación de las banderas."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title5",
+      "art-63",
+      "Artículo 63. Entidades promotoras"
     ]
   ],
   "sincrona": [
@@ -86631,6 +86841,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-100",
       "Artículo 100. Valoración de los concursos y reglas adic"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title4",
+      "art-60",
+      "Artículo 60. Fomento de proyectos de capacitación de la"
     ]
   ],
   "simuladores": [
@@ -87431,6 +87647,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15. Contratación de servicios archivísticos."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-16",
+      "Artículo 16. Elementos formales."
     ]
   ],
   "sincrono": [
@@ -89751,6 +89973,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-48",
       "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-214",
+      "Artículo 214. Infracciones leves."
     ]
   ],
   "sinoptico": [
@@ -91171,6 +91399,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-16",
       "Artículo 16. Observatorio Extremeño de la Accesibilidad"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-15",
+      "Artículo 15. Plataforma del Emprendedor y de la Pyme."
     ]
   ],
   "simultanee": [
@@ -94577,6 +94811,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
     ]
   ],
   "silicio": [
@@ -96381,6 +96621,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-46",
       "Artículo 46. Paisajes protegidos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
     ]
   ],
   "sicti": [
@@ -96731,6 +96977,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-23",
       "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-96",
+      "Artículo 96. Balance final."
     ]
   ],
   "silenciadores": [
@@ -99973,6 +100225,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "sip": [
@@ -100787,6 +101045,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-12",
       "Artículo 12. El Consejo de participación."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "simplificarla": [
@@ -101163,6 +101427,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "siglados": [
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-50",
+      "Artículo 50. Autorizaciones."
     ]
   ]
 };

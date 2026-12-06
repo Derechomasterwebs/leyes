@@ -14085,6 +14085,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Tasa 23 por inscripción"
     ]
   ],
   "formulados": [
@@ -51559,6 +51565,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones dirigidas a la incorporación de"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la figura del emprendedor en el "
     ]
   ],
   "formalizados": [
@@ -56383,6 +56401,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title13",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Técnica de Coordinación en materia"
     ]
   ],
   "foros": [
@@ -64173,6 +64197,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-89",
       "Artículo 89. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "folios": [
@@ -69527,6 +69557,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-48",
       "Artículo 48. Usos turísticos y no consuntivos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "formulase": [
@@ -71819,6 +71855,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-56",
       "Artículo 56. Intangibilidad de la legítima."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title4",
+      "art-77",
+      "Artículo 77. Clases de medidas especiales y cautelares."
     ]
   ],
   "formalizando": [
@@ -74487,6 +74529,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-40",
       "Artículo 40. Inicio."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la Tasa 23 por inscripción"
     ]
   ],
   "fortalecimiento": [
@@ -76035,6 +76089,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-27",
       "Artículo 27. Protección de los jóvenes LGBTI."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-5",
+      "Artículo 5. Características de los planes y programas."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema educativo no universitario."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
     ]
   ],
   "fotogrametria": [
@@ -78707,6 +78779,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-74",
       "Artículo 74. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-24",
+      "Artículo 24. Régimen de riesgos."
     ]
   ],
   "forjado": [
@@ -79321,6 +79399,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "foso": [
@@ -79927,6 +80011,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-32",
       "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-6",
+      "Artículo 6. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-7",
+      "Artículo 7. Protocolo de exhumaciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title2",
+      "art-9",
+      "Artículo 9. Lugares de la Memoria."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "fomentandose": [
@@ -80015,6 +80129,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-97",
+      "Artículo 97. Concepto de pastos."
     ]
   ],
   "forraje": [
@@ -80959,6 +81079,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Eficiencia energética y energías renovable"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-49",
+      "Artículo 49. Intervenciones arqueológicas y paleontológ"
     ]
   ],
   "formador": [
@@ -81387,6 +81513,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-31",
       "Artículo 31. Formación de formadores."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-12",
+      "Artículo 12. Programas."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos para el desarrollo de los progr"
     ]
   ],
   "formadoras": [
@@ -82081,6 +82219,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-59",
       "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "foco": [
@@ -82587,6 +82731,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
     ]
   ],
   "fortaleciendo": [
@@ -82715,6 +82865,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones esenciales de salud pública."
     ]
   ],
   "formarles": [
@@ -82877,6 +83033,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-206",
+      "Artículo 206. Infracciones muy graves en materia de cal"
     ]
   ],
   "forzosamente": [
@@ -87481,6 +87649,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title18",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title3",
+      "art-15",
+      "Artículo 15. Reducción de los precios máximos de venta "
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-22",
+      "Artículo 22. Adquisición y arrendamiento de vivienda jo"
     ]
   ],
   "fosfatasa": [
@@ -87791,6 +87971,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-29",
       "Artículo 29. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "fotogramas": [
@@ -89137,6 +89323,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-52",
+      "Artículo 52. Hallazgos casuales."
     ]
   ],
   "forzamiento": [
@@ -89793,6 +89985,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-56",
+      "Artículo 56. Patrimonio documental integrante del Patri"
     ]
   ],
   "fotosensibilizantes": [
@@ -90179,6 +90377,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-9",
+      "Artículo 9. Bienes de interés patrimonial."
     ]
   ],
   "fobia": [
@@ -91495,6 +91705,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-23",
       "Artículo 23. Creación y naturaleza."
+    ]
+  ],
+  "forzarlo": [
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
     ]
   ]
 };

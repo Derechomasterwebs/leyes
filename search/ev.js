@@ -18501,6 +18501,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-33",
+      "Artículo 33. Salud laboral."
     ]
   ],
   "evita": [
@@ -18853,6 +18859,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-42",
       "Artículo 42. Tramitación."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "evaluen": [
@@ -19511,6 +19523,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-109",
       "Artículo 109. Reintroducción de especies extinguidas."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "evacuar": [
@@ -20263,6 +20281,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-178",
       "Artículo 178. Funciones."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-17",
+      "Artículo 17. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-6",
+      "Artículo 6. Elaboración del mapa de unidades básicas de"
     ]
   ],
   "evaluadas": [
@@ -21407,6 +21437,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuados": [
@@ -22023,6 +22059,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title13",
       "art-152",
       "Artículo 152. Tramitación de los expedientes."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-52",
+      "Artículo 52. La evaluación de impacto en la salud."
     ]
   ],
   "evidente": [
@@ -22841,6 +22883,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-39",
+      "Artículo 39. Instrumentos documentales."
     ]
   ],
   "evaporada": [
@@ -23843,6 +23891,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-45",
       "Artículo 45. Responsables."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-61",
+      "Artículo 61. Personas responsables."
     ]
   ],
   "evacuaran": [
@@ -30109,6 +30163,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-32",
+      "Artículo 32. Competencias profesionales."
     ]
   ],
   "evacue": [
@@ -31755,6 +31815,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios de relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "eventualidad": [
@@ -33541,6 +33625,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen jurídico y protección."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "evitables": [
@@ -35361,6 +35451,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-60",
+      "Artículo 60. Constitución del capital social."
     ]
   ],
   "evidenciando": [
@@ -35589,6 +35685,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
     ]
   ],
   "evidenciada": [

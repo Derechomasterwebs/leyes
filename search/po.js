@@ -32451,6 +32451,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-45",
       "Artículo 45. Colaboración, cooperación y coordinación c"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "porcinos": [
@@ -33469,6 +33481,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-15",
       "Artículo 15. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Tasa 39 por inscripción"
     ]
   ],
   "porciones": [
@@ -41797,6 +41815,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades compatibles."
     ]
   ],
   "posibilitan": [
@@ -43213,6 +43243,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-54",
       "Artículo 54. Investigación y formación."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-35",
+      "Artículo 35. Centros y ámbitos de formación, fines y of"
     ]
   ],
   "porcentajes": [
@@ -48363,6 +48399,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title11",
       "art-150",
       "Artículo 150. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title7",
+      "art-54",
+      "Artículo 54. Competencias locales."
     ]
   ],
   "portavoces": [
@@ -49115,6 +49157,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-102",
       "Artículo 102. Ruegos y preguntas."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title3",
+      "art-24",
+      "Artículo 24. Medios personales y materiales."
     ]
   ],
   "ponderandose": [
@@ -49737,6 +49785,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-53",
       "Artículo 53. Medidas de defensa y protección."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-39",
+      "Artículo 39. Educación para la salud."
     ]
   ],
   "polizas": [
@@ -52819,6 +52873,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución de las cantidades depositadas."
     ]
   ],
   "potenciara": [
@@ -64517,6 +64577,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-44",
+      "Artículo 44. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-50",
+      "Artículo 50. Constitución de los consorcios provinciale"
     ]
   ],
   "ponerse": [
@@ -78847,6 +78919,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones derivadas del nombramiento."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "ponderados": [
@@ -88597,6 +88675,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-27",
       "Artículo 27. Cooperación galaico-portuguesa en el ámbit"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "polivalente": [
@@ -92109,6 +92193,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Sector privado."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title5",
+      "art-52",
+      "Artículo 52. Financiación."
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo a la internacionalización"
     ]
   ],
   "potencialmente": [
@@ -93517,6 +93613,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Programas Anuales de Estadística."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-97",
+      "Artículo 97. Adjudicación del haber social."
     ]
   ],
   "posesionarse": [
@@ -93713,6 +93815,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Lugar de publicación."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "poseera": [
@@ -94137,6 +94245,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de la entidad titular de las vivi"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
     ]
   ],
   "poblado": [
@@ -97573,6 +97687,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-20",
       "Artículo 20. Segmentos de valor añadido."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-35",
+      "Artículo 35. Inicio del procedimiento para la concesión"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la figura del emprendedor en el "
     ]
   ],
   "potenciacion": [
@@ -100487,6 +100613,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Promoción y protección de artistas, intérp"
+    ],
+    [
+      "BOE-A-2013-11694",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title5",
+      "art-23",
+      "Artículo 23. Competencias y funciones."
     ]
   ],
   "potencialidades": [
@@ -100909,6 +101047,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-18",
+      "Artículo 18. Planificación en materia de desarrollo rur"
     ]
   ],
   "poseidos": [
@@ -102051,6 +102195,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title4",
+      "art-13",
+      "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
     ]
   ],
   "posposicion": [
@@ -103525,6 +103675,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-11",
       "Artículo 11. Planificación y programación."
+    ],
+    [
+      "BOE-A-2014-838",
+      "title2",
+      "art-8",
+      "Artículo 8. El Presidente."
     ]
   ],
   "posesorias": [
@@ -104771,6 +104927,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-109",
       "Artículo 109. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "poderdante": [
@@ -105827,6 +105989,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-27",
       "Artículo 27. Censo de archivos y del patrimonio documen"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-71",
+      "Artículo 71. Obligación de colaboración."
     ]
   ],
   "poseedora": [
@@ -106165,6 +106333,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-27",
       "Artículo 27. Normas generales."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-22",
+      "Artículo 22. Secretaría General y Secretaría del Pleno "
     ]
   ],
   "poderse": [
@@ -108251,6 +108425,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-52",
       "Artículo 52. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-33",
+      "Artículo 33. Consecuencias de las situaciones de incomp"
     ]
   ],
   "poseedores": [
@@ -112811,6 +112991,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-35",
       "Artículo 35. Proyección internacional de la ciudadanía "
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-19",
+      "Artículo 19. Clasificación de las masas de agua por sus"
     ]
   ],
   "postcombustion": [
@@ -116441,6 +116627,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-17",
+      "Artículo 17. Casinos de juego."
     ]
   ],
   "poblacionales": [
@@ -117205,6 +117397,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-15",
       "Artículo 15. Ordenación de los suelos rústicos de asent"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
     ]
   ],
   "postergara": [
@@ -120707,6 +120905,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-59",
       "Artículo 59. Cooperación medioambiental exterior."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "polilla": [
@@ -123225,6 +123447,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho y la acción de pescar."
     ]
   ],
   "podian": [
@@ -124601,6 +124835,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-36",
+      "Artículo 36. Planes Técnicos de Gestión de Cuenca."
     ]
   ],
   "porrino": [
@@ -126431,6 +126671,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-123",
       "Artículo 123. Reversión de los bienes donados."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title2",
+      "art-3",
+      "Artículo 3. Miembros y su designación"
     ]
   ],
   "podia": [
@@ -127517,6 +127763,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "podcast": [
@@ -127671,6 +127923,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Armamento y medios materiales."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-20",
+      "Artículo 20. Armamento."
     ]
   ],
   "poseyesen": [
@@ -128211,6 +128475,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-51",
       "Artículo 51. Modificación del artículo 81 de la Ley 66/"
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title5",
+      "art-17",
+      "Artículo 17. Contraposición de intereses."
     ]
   ],
   "portones": [
@@ -128301,6 +128571,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-54",
       "Artículo 54. Áreas de promoción económica urbana."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-5",
+      "Artículo 5. Características de los planes y programas."
     ]
   ],
   "ponderan": [
@@ -130129,6 +130405,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de voluntariado."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-46",
+      "Artículo 46. Ámbito competencial de las provincias en r"
     ]
   ],
   "policlorobifenilos": [
@@ -132299,6 +132581,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-62",
+      "Artículo 62. Pozas aisladas."
     ]
   ],
   "posicionarlos": [
@@ -132351,6 +132639,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-18",
       "Artículo 18. Planes de estudios de enseñanzas oficiales"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-5",
+      "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-7",
+      "Artículo 7. Incorporación de iniciativas en los proceso"
     ]
   ],
   "posar": [
@@ -133393,6 +133693,72 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "postsorteada": [
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
+    ]
+  ],
+  "postexposicion": [
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de educación sexual."
+    ]
+  ],
+  "pora": [
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-34",
+      "Artículo 34. Plan Regional de Ordenación de los Recurso"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-35",
+      "Artículo 35. Contenido y vigencia del PORA."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title5",
+      "art-36",
+      "Artículo 36. Planes Técnicos de Gestión de Cuenca."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-68",
+      "Artículo 68. Los Consejos Territoriales de Pesca."
+    ]
+  ],
+  "pormenorice": [
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-17",
+      "Artículo 17. Duplicidad de competencias o funciones."
+    ]
+  ],
+  "pormenorizacion": [
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pormenorización de funciones en las normas"
+    ]
+  ],
+  "pormenoricen": [
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-19",
+      "Artículo 19. Atribución de competencias."
     ]
   ]
 };

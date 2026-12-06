@@ -595,6 +595,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "iran": [
@@ -7117,6 +7123,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title31",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-16",
+      "Artículo 16. Cese."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-44",
+      "Artículo 44. Transmisión ínter vivos del derecho del ar"
     ]
   ],
   "irse": [
@@ -7585,6 +7609,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "irrelevante": [
@@ -8227,6 +8263,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-43",
       "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "irrecurribles": [
@@ -8333,6 +8381,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-60",
       "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
     ]
   ],
   "irrespetuosas": [
@@ -10491,6 +10545,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-25",
+      "Artículo 25. Inversores privados o business angels."
     ]
   ],
   "irrogase": [
@@ -10747,6 +10813,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-101",
       "Artículo 101. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-44",
+      "Artículo 44. Medidas obligatorias de protección."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto y clasificación."
     ]
   ],
   "irrecuperable": [
@@ -11103,6 +11181,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "irav": [
@@ -11907,6 +11991,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-84",
       "Artículo 84. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-71",
+      "Artículo 71. Distribución de excedentes."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-73",
+      "Artículo 73. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-74",
+      "Artículo 74. Fondo de Formación y Promoción."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-87",
+      "Artículo 87. Fusión especial."
     ]
   ],
   "iris": [
@@ -11927,6 +12041,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "irlanda": [

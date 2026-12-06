@@ -10295,6 +10295,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "abono": [
@@ -14395,6 +14401,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
     ]
   ],
   "abandona": [
@@ -26319,6 +26331,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de abstención e inhibición."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-10",
+      "Artículo 10. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-9",
+      "Artículo 9. Procesos electorales y de referéndum."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
     ]
   ],
   "abonada": [
@@ -28587,6 +28629,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Constitución."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "absorbido": [
@@ -29311,6 +29359,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Fusión, integración y disolución."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-80",
+      "Artículo 80. Modalidades y efectos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-82",
+      "Artículo 82. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-84",
+      "Artículo 84. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-87",
+      "Artículo 87. Fusión especial."
     ]
   ],
   "abiertas": [
@@ -30827,6 +30911,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title13",
       "art-152",
       "Artículo 152. Tramitación de los expedientes."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-41",
+      "Artículo 41. Tramitación abreviada."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-76",
+      "Artículo 76. Contabilidad y cuentas anuales."
     ]
   ],
   "abiotica": [
@@ -31611,6 +31707,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-172",
+      "Artículo 172. Del Defensor de la cadena alimentaria."
     ]
   ],
   "absolutos": [
@@ -32659,6 +32767,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Educación para la salud."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones sobre la calificación y sus "
     ]
   ],
   "abonado": [
@@ -35323,6 +35437,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "absorbidas": [
@@ -35625,6 +35751,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Fusión, integración y disolución."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-80",
+      "Artículo 80. Modalidades y efectos."
     ]
   ],
   "abonos": [
@@ -38629,6 +38761,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title18",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "abstractas": [
@@ -40177,6 +40315,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-56",
       "Artículo 56. Ente Público de Radio-Televisión de Castil"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title6",
+      "art-61",
+      "Artículo 61. Fusión de municipios y ordenación del terr"
     ]
   ],
   "abstenciones": [
@@ -40377,6 +40527,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Órganos sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-39",
+      "Artículo 39. Adopción de acuerdos en la asamblea genera"
     ]
   ],
   "abandonados": [
@@ -41629,6 +41785,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de micromedidas de eficiencia energéti"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-135",
+      "Artículo 135. Fomento del cooperativismo."
     ]
   ],
   "absorberan": [
@@ -41729,6 +41891,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal en régimen admi"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title11",
+      "art-98",
+      "Artículo 98. De la Agencia de Tecnología y Certificació"
     ]
   ],
   "absorben": [
@@ -44691,6 +44859,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-39",
+      "Artículo 39. Adopción de acuerdos en la asamblea genera"
     ]
   ],
   "abstendra": [
@@ -46427,6 +46601,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-37",
       "Artículo 37. Tribunal de Justicia de la Unión Europea."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-48",
+      "Artículo 48. Impugnación de los acuerdos del consejo re"
     ]
   ],
   "absueltos": [
@@ -47549,6 +47729,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes."
     ]
   ],
   "abstracta": [
@@ -47721,6 +47907,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
     ]
   ],
   "abona": [
@@ -49191,6 +49383,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-36",
       "Artículo 36. Creación de Cámaras Oficiales de Comercio,"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-162",
+      "Artículo 162. Reconocimiento de las organizaciones inte"
     ]
   ],
   "abreviados": [
@@ -49699,6 +49897,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Articulo 9. Fusión de Cámaras."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-88",
+      "Artículo 88. Clases y procedimiento."
     ]
   ],
   "abreviaturas": [
@@ -49923,6 +50127,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-30",
       "Artículo 30. Obligaciones de los operadores alimentario"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-153",
+      "Artículo 153. Normas comunes."
     ]
   ],
   "abrevadero": [
@@ -51097,6 +51313,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-36",
       "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-64",
+      "Artículo 64. Presas y pasos piscícolas."
     ]
   ],
   "abonasen": [
@@ -52113,6 +52335,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-26",
       "Artículo 26. Base imponible."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
     ]
   ],
   "absolviendo": [
@@ -53117,6 +53345,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-80",
+      "Artículo 80. Finalidades."
     ]
   ],
   "abusividad": [
@@ -55433,6 +55667,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-33",
       "Artículo 33. Protección y reparación del daño."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-21",
+      "Artículo 21. Campañas de educación sexual."
     ]
   ],
   "abandonan": [
@@ -55921,6 +56161,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-76",
       "Artículo 76. Emprendimiento."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
     ]
   ],
   "absorber": [
@@ -56657,6 +56909,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-25",
       "Artículo 25. El aprendizaje a lo largo de la vida."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "abrigos": [
@@ -57381,6 +57639,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-20",
       "Artículo 20. Guías de Recomendaciones."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-41",
+      "Artículo 41. La promoción de la salud en el ámbito comu"
     ]
   ],
   "abastecer": [
@@ -59611,6 +59875,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "abdomen": [
@@ -60799,6 +61069,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-35",
       "Artículo 35. Mantenimiento y mejora de la empleabilidad"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "abstracts": [
@@ -60969,6 +61245,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-20",
+      "Artículo 20. Acciones coordinadas de ámbito supramunici"
     ]
   ],
   "abortos": [
@@ -63529,6 +63811,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-38",
       "Artículo 38. Excepciones al sistema de alerta temprana."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de aplicación e interp"
     ]
   ],
   "abres": [
@@ -63619,6 +63907,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-88",
+      "Artículo 88. Clases y procedimiento."
     ]
   ],
   "abonarseles": [
@@ -63937,6 +64231,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-174",
       "Artículo 174. Calificación como entidades sin ánimo de "
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-127",
+      "Artículo 127. Requisitos comunes para estas cooperativa"
     ]
   ],
   "absolutorias": [
@@ -65595,6 +65895,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "abastecedores": [
@@ -65745,6 +66051,22 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ]
+  ],
+  "abogaran": [
+    [
+      "BOE-A-2014-8607",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios y valores"
+    ]
+  ],
+  "abarcare": [
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-17",
+      "Artículo 17. Contrato sobre parte de los frutos."
     ]
   ]
 };

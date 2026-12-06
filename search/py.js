@@ -721,6 +721,36 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-44",
       "Artículo 44. Consejo Asesor en Investigación e Innovaci"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones en materia de contratación ag"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-15",
+      "Artículo 15. Plataforma del Emprendedor y de la Pyme."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina de Atención del Emprendedor y de l"
     ]
   ],
   "pymes": [

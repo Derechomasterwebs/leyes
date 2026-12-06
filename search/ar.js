@@ -13687,6 +13687,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Naturaleza."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title4",
+      "art-16",
+      "Artículo 16. Clases."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title12",
+      "art-174",
+      "Artículo 174. Representación del sector agrario."
     ]
   ],
   "articule": [
@@ -13911,6 +13923,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "arbolada": [
@@ -15789,6 +15807,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-25",
       "Artículo 25. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-99",
+      "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-201",
+      "Artículo 201. Infracciones en materia de concentración "
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-11",
+      "Artículo 11. Trabajos agrícolas."
     ]
   ],
   "area": [
@@ -21661,6 +21697,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-58",
       "Artículo 58. Funciones del registro."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title5",
+      "art-24",
+      "Artículo 24. Órgano responsable de la gestión de los ex"
     ]
   ],
   "artistas": [
@@ -27209,6 +27251,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Proyectistas y directores de obra."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
     ]
   ],
   "aras": [
@@ -31021,6 +31069,174 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-67",
       "Artículo 67. Promoción de la economía."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Consultas preceptivas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Libertad de establecimiento y libre circula"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Incumplimientos y colaboración entre las Ad"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbito, contenido y vigencia."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-11",
+      "Artículo 11. Actualización de datos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-13",
+      "Artículo 13. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-15",
+      "Artículo 15. La identificación artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación del establecimiento artesan"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos de la seguridad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-21",
+      "Artículo 21. Promoción de la identificación, seguridad "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de la identificación, seguridad y "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-23",
+      "Artículo 23. Planes de control oficiales de la identifi"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los órganos de control de "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan integral para el fomento de la artesa"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros regionales de artesanía y casas ta"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-30",
+      "Artículo 30. Acontecimiento de Interés Artesano Regiona"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-31",
+      "Artículo 31. Premios o distinciones a la artesanía de l"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-33",
+      "Artículo 33. Artesanía y docencia."
     ]
   ],
   "arquitectonico": [
@@ -36287,6 +36503,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-7",
+      "Artículo 7. Descripción y objeto."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor Regional de Artesanía."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-38",
+      "Artículo 38. Facultades de la inspección de artesanía."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-135",
+      "Artículo 135. Fomento y promoción de la calidad agroali"
     ]
   ],
   "archiveros": [
@@ -38215,6 +38461,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-135",
+      "Artículo 135. Fomento del cooperativismo."
     ]
   ],
   "arbitrarse": [
@@ -38807,6 +39059,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-55",
       "Artículo 55. Colaboración entre Administraciones Públic"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-36",
+      "Artículo 36. Instrumentos para la innovación y el I+D+i"
     ]
   ],
   "armonizadas": [
@@ -40149,6 +40407,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Adjudicación de licencias de taxi."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-70",
+      "Artículo 70. Colaboración entre Administraciones Públic"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title3",
+      "art-15",
+      "Artículo 15. Plataforma del Emprendedor y de la Pyme."
     ]
   ],
   "armonizada": [
@@ -43271,6 +43541,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Uso y retirada del armamento."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-20",
+      "Artículo 20. Armamento."
     ]
   ],
   "aritmetico": [
@@ -44139,6 +44421,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-24",
+      "Artículo 24. Escenarios deportivo-sociales de pesca."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-36",
+      "Artículo 36. Sistema de garantía de calidad."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-15",
+      "Artículo 15. Comisiones Provinciales de Colaboración de"
     ]
   ],
   "arquitectura": [
@@ -46767,6 +47067,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-144",
       "Artículo 144. Contenido."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title3",
+      "art-9",
+      "Artículo 9. Patronos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
     ]
   ],
   "arte": [
@@ -48127,6 +48439,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-28",
+      "Artículo 28. Criterios de intervención en bienes inmueb"
     ]
   ],
   "arruina": [
@@ -48895,6 +49213,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-40",
+      "Artículo 40. Obras de reparación, mejoras e inversiones"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "arrendador": [
@@ -51825,6 +52161,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-30",
       "Artículo 30. Modificación de la Ley 9/2010, de 30 de ag"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación del depósito del importe d"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen concertado."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del régimen concertado."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación del cumplimiento de la obligac"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-41",
+      "Artículo 41. Transmisión y división de la finca."
     ]
   ],
   "arrendados": [
@@ -52331,6 +52703,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-25",
       "Artículo 25. Información del patrimonio."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-46",
+      "Artículo 46. Ejercicio del derecho de recuperación."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
     ]
   ],
   "arquitectonicas": [
@@ -53913,6 +54297,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-86",
       "Artículo 86. Ejercicio de los derechos de adquisición p"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-37",
+      "Artículo 37. Actualización y revisión de la renta."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-38",
+      "Artículo 38. Otras obligaciones económicas."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-41",
+      "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-47",
+      "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-48",
+      "Artículo 48. Expropiación de la finca."
     ]
   ],
   "argumento": [
@@ -56891,6 +57317,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
     ]
   ],
   "arquitectonicamente": [
@@ -58857,6 +59289,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-34",
+      "Artículo 34. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-39",
+      "Artículo 39. Conservación de Conjuntos Históricos."
     ]
   ],
   "arco": [
@@ -61667,6 +62111,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-64",
       "Artículo 64. Actividades rurales."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-30",
+      "Artículo 30. Acontecimiento de Interés Artesano Regiona"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "artesanas": [
@@ -61879,6 +62353,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Consultas preceptivas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-12",
+      "Artículo 12. Estadísticas artesanas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-31",
+      "Artículo 31. Premios o distinciones a la artesanía de l"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title5",
+      "art-34",
+      "Artículo 34. Regulación de la representación, participa"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "archipielagos": [
@@ -66037,6 +66565,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-28",
+      "Artículo 28. Comunicación en materia de salud pública."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-29",
+      "Artículo 29. Distinciones y condecoraciones."
     ]
   ],
   "aragonesas": [
@@ -70109,6 +70655,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
     ]
   ],
   "arrastren": [
@@ -76445,6 +76997,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-21",
       "Artículo 21. Transmisión."
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title4",
+      "art-25",
+      "Artículo 25. Alquiler de viviendas de protección públic"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-41",
+      "Artículo 41. Transmisión y división de la finca."
     ]
   ],
   "artificiosos": [
@@ -77735,6 +78305,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro de Fianzas."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
     ]
   ],
   "arrendaticia": [
@@ -78055,6 +78637,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-73",
       "Artículo 73. Requisitos de los compradores."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-31",
+      "Artículo 31. Capacidad."
     ]
   ],
   "arbol": [
@@ -78917,6 +79505,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title18",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido económico del tramo personal y f"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-36",
+      "Artículo 36. Pago de la renta."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-37",
+      "Artículo 37. Actualización y revisión de la renta."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-39",
+      "Artículo 39. Derecho y deber de cultivo."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-41",
+      "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-44",
+      "Artículo 44. Transmisión ínter vivos del derecho del ar"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-45",
+      "Artículo 45. Transmisión mortis causa del derecho del a"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-46",
+      "Artículo 46. Ejercicio del derecho de recuperación."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-49",
+      "Artículo 49. Resolución del contrato."
     ]
   ],
   "arrojan": [
@@ -79609,6 +80257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-123",
       "Artículo 123. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-95",
+      "Artículo 95. Estatuto jurídico y funciones de los liqui"
     ]
   ],
   "aridas": [
@@ -79717,6 +80371,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "aromas": [
@@ -81319,6 +81979,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-39",
+      "Artículo 39. Conservación de Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title4",
+      "art-53",
+      "Artículo 53. Dominio Público."
     ]
   ],
   "armonica": [
@@ -83089,6 +83761,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-51",
       "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-52",
+      "Artículo 52. Junta de Valoración y Adquisición de Biene"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Técnica de Coordinación en materia"
     ]
   ],
   "armonicos": [
@@ -83133,6 +83817,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
     ]
   ],
   "articulando": [
@@ -84827,6 +85517,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones en torno a la toma de decisio"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title5",
+      "art-21",
+      "Artículo 21. Garantía de cumplimiento de las instruccio"
     ]
   ],
   "articulados": [
@@ -86329,6 +87025,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-114",
+      "Artículo 114. Régimen general."
     ]
   ],
   "arrendando": [
@@ -88951,6 +89665,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo electoral."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-30",
+      "Artículo 30. Alcance de la incompatibilidad."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "archivistas": [
@@ -92261,6 +92993,168 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Consultas preceptivas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-5",
+      "Artículo 5. Libertad de establecimiento y libre circula"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Incumplimientos y colaboración entre las Ad"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-15",
+      "Artículo 15. La identificación artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación del establecimiento artesan"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos de la seguridad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-21",
+      "Artículo 21. Promoción de la identificación, seguridad "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los órganos de control de "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan integral para el fomento de la artesa"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros regionales de artesanía y casas ta"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-30",
+      "Artículo 30. Acontecimiento de Interés Artesano Regiona"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-31",
+      "Artículo 31. Premios o distinciones a la artesanía de l"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-33",
+      "Artículo 33. Artesanía y docencia."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title5",
+      "art-34",
+      "Artículo 34. Regulación de la representación, participa"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title7",
+      "art-54",
+      "Artículo 54. Competencias locales."
     ]
   ],
   "arreglistas": [
@@ -92961,6 +93855,144 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-12",
+      "Artículo 12. Estadísticas artesanas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-15",
+      "Artículo 15. La identificación artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación del establecimiento artesan"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos de la seguridad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-21",
+      "Artículo 21. Promoción de la identificación, seguridad "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de la identificación, seguridad y "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-23",
+      "Artículo 23. Planes de control oficiales de la identifi"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-24",
+      "Artículo 24. Órganos de control de la identificación, s"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los órganos de control de "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros regionales de artesanía y casas ta"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas y sujetos res"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-50",
+      "Artículo 50. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title7",
+      "art-56",
+      "Artículo 56. Planes sectoriales de coordinación artesan"
     ]
   ],
   "arredramiento": [
@@ -93139,6 +94171,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-126-quater",
       "Artículo 126 quater. Contenido del Mecanismo de garantí"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-41",
+      "Artículo 41. Transmisión y división de la finca."
     ]
   ],
   "arti": [
@@ -93171,6 +94209,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "arrollamientos": [
@@ -93595,6 +94639,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-43",
       "Artículo 43. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "articulo102": [
@@ -101867,6 +102917,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-111",
       "Artículo 111. Solicitud de declaración de aldeas modelo"
+    ],
+    [
+      "BOE-A-2014-375",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificaciones sobre prohibiciones y limit"
     ]
   ],
   "arrojadizos": [
@@ -102945,6 +104001,210 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-4",
+      "Artículo 4. Consultas preceptivas."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title1",
+      "art-6",
+      "Artículo 6. Incumplimientos y colaboración entre las Ad"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-7",
+      "Artículo 7. Descripción y objeto."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbito, contenido y vigencia."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-10",
+      "Artículo 10. Incorporación de datos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-11",
+      "Artículo 11. Actualización de datos."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title2",
+      "art-13",
+      "Artículo 13. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-14",
+      "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-15",
+      "Artículo 15. La identificación artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-16",
+      "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación del establecimiento artesan"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos de la seguridad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de la identificación, seguridad y "
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-24",
+      "Artículo 24. Órganos de control de la identificación, s"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros regionales de artesanía y casas ta"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-30",
+      "Artículo 30. Acontecimiento de Interés Artesano Regiona"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-31",
+      "Artículo 31. Premios o distinciones a la artesanía de l"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title5",
+      "art-34",
+      "Artículo 34. Regulación de la representación, participa"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor Regional de Artesanía."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-36",
+      "Artículo 36. Ámbito de la inspección de artesanía."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas y sujetos res"
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-46",
+      "Artículo 46. Tipología de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-47",
+      "Artículo 47. Sanciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-48",
+      "Artículo 48. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title7",
+      "art-54",
+      "Artículo 54. Competencias locales."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title7",
+      "art-56",
+      "Artículo 56. Planes sectoriales de coordinación artesan"
     ]
   ],
   "aromatizado": [
@@ -103245,6 +104505,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "arrancara": [
@@ -105411,6 +106677,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigaciones."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimientos de compatibilidad y órganos"
     ]
   ],
   "arip": [
@@ -105715,6 +106993,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "artificialidad": [
@@ -105755,6 +107039,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "artificializacio": [
@@ -106787,6 +108077,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "arritmia": [
@@ -106795,6 +108091,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "arterosclerosis": [
@@ -106819,6 +108121,26 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-declaracion-de-areas-funcionales-estables",
       "Artículo único. Declaración de áreas funcionales establ"
+    ]
+  ],
+  "arrovat": [
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-13",
+      "Artículo 13. Objeto."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-16",
+      "Artículo 16. Elementos formales."
     ]
   ]
 };

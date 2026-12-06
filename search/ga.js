@@ -27269,6 +27269,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-6",
       "Artículo 6. Explicaciones adecuadas."
+    ],
+    [
+      "BOE-A-2013-11336",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales"
     ]
   ],
   "gaciones": [
@@ -27369,6 +27375,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de juegos y apuestas."
     ]
   ],
   "ganadores": [
@@ -33697,6 +33709,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de aplicación e interp"
+    ],
+    [
+      "BOE-A-2014-884",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales de acceso a la renta "
     ]
   ],
   "gallegas": [
@@ -34909,6 +34939,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-35",
       "Artículo 35. Estructura orgánica de la Asesoría Jurídic"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "garantista": [
@@ -35869,6 +35911,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-92",
       "Artículo 92. Planificación de las inspecciones."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
     ]
   ],
   "gananciales": [
@@ -36435,6 +36483,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-138",
       "Artículo 138. Deudas y obligaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2013-8990",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
     ]
   ],
   "gastronomia": [
@@ -36593,6 +36653,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title3",
+      "art-20",
+      "Artículo 20. Objetivo de la calidad artesana."
     ]
   ],
   "ganados": [
@@ -37153,6 +37219,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-69",
       "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "garantizarlo": [
@@ -43545,6 +43617,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-107",
+      "Artículo 107. Condiciones sanitarias generales."
     ]
   ],
   "galgas": [
@@ -43803,6 +43893,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "gananciosas": [
@@ -44245,6 +44341,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-52",
       "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-21",
+      "Artículo 21. Hipódromos, pistas hípicas y canódromos."
     ]
   ],
   "gasteiz": [
@@ -45517,6 +45619,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-40",
       "Artículo 40. Incentivos al voluntariado."
+    ],
+    [
+      "BOE-A-2014-3719",
+      "title6",
+      "art-34",
+      "Artículo 34. Reconocimiento de la calidad de los servic"
     ]
   ],
   "gays": [
@@ -45561,6 +45669,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-8",
+      "Artículo 8. Servicio de apoyo y mediación LGTBI."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-26",
+      "Artículo 26. Combatir el acoso y favorecer la visibilid"
     ]
   ],
   "gazapos": [
@@ -45771,6 +45897,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "galones": [
@@ -46003,6 +46135,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "gaseta": [
@@ -46161,6 +46299,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-135",
+      "Artículo 135. Fomento y promoción de la calidad agroali"
     ]
   ],
   "gastronomicos": [
@@ -46307,6 +46451,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "gastritis": [
@@ -46439,6 +46589,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "galactografia": [
@@ -46565,6 +46721,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "garfios": [
@@ -46579,6 +46741,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "ganadas": [

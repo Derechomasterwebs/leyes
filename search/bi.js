@@ -8785,6 +8785,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-27",
+      "Artículo 27. Loterías."
     ]
   ],
   "billetes": [
@@ -10451,6 +10457,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-25",
       "Artículo 25. Observatorio Vasco del Tercer Sector Socia"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Municipio Industrial Excelente."
     ]
   ],
   "biblioteca": [
@@ -15309,6 +15321,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-36",
       "Artículo 36. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-32",
+      "Artículo 32. Acceso para la investigación y estudio."
     ]
   ],
   "biometricos": [
@@ -16823,6 +16841,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title14",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de juegos y apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-18",
+      "Artículo 18. Salas de bingo."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-32",
+      "Artículo 32. Titulares de bingos."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificaciones relativas a los Tributos sob"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la Tasa 19 por prestación "
     ]
   ],
   "bisuteria": [
@@ -19301,6 +19361,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. El Sistema de Bibliotecas de Aragón."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "bibliotecarios": [
@@ -21195,6 +21261,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "biodegradable": [
@@ -21979,6 +22057,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-38",
       "Artículo 38. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-8",
+      "Artículo 8. Servicio de apoyo y mediación LGTBI."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-26",
+      "Artículo 26. Combatir el acoso y favorecer la visibilid"
     ]
   ],
   "bilateralmente": [
@@ -25137,6 +25239,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "biopsicosocial": [
@@ -25245,6 +25353,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-43",
       "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title9",
+      "art-124",
+      "Artículo 124. Investigación y desarrollo en la protecci"
     ]
   ],
   "bioeconomia": [
@@ -27115,6 +27229,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-32",
+      "Artículo 32. Titulares de bingos."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title4",
+      "art-33",
+      "Artículo 33. Empresas operadoras de máquinas de juego."
     ]
   ],
   "bioenergia": [
@@ -28231,6 +28357,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-42",
       "Artículo 42. Proyectos sometidos a evaluación ambiental"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-35",
+      "Artículo 35. Modificación de la Ley 7/2006, de 22 de ju"
     ]
   ],
   "bilbao": [
@@ -29915,6 +30047,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "bioticos": [
@@ -31139,6 +31277,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title4",
+      "art-25",
+      "Artículo 25. Principios del gobierno abierto local."
     ]
   ],
   "bianual": [
@@ -32243,6 +32387,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-22",
+      "Artículo 22. Inclusión de la realidad LGTBI en los plan"
     ]
   ],
   "bifobia": [
@@ -32911,6 +33061,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "biotransformacion": [
@@ -33229,6 +33385,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "biobancos": [
@@ -33423,6 +33585,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "bipartitas": [
@@ -34391,6 +34559,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "bipolares": [
@@ -34493,6 +34667,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "biomicroscopia": [
@@ -34619,6 +34799,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title6",
+      "art-55",
+      "Artículo 55. Medios y procedimientos prohibidos."
     ]
   ],
   "bilinguismo": [
@@ -34781,6 +34967,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas de información y formación del per"
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-28",
+      "Artículo 28. Impulso a producciones culturales."
     ]
   ],
   "bifobica": [
@@ -34861,6 +35059,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-49",
       "Artículo 49. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas de asistencia."
     ]
   ],
   "bipolaridad": [

@@ -2681,6 +2681,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Tasa 28 por servicios a"
     ]
   ],
   "zoologia": [
@@ -4733,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title3",
+      "art-55",
+      "Artículo 55. La vigilancia en salud pública."
     ]
   ],
   "zootecnica": [
@@ -6841,6 +6853,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-161",
+      "Artículo 161. Finalidades de las organizaciones interpr"
     ]
   ],
   "zocalo": [
@@ -7263,6 +7281,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-11",
+      "Artículo 11. Prestación de los servicios autonómicos en"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title3",
+      "art-13",
+      "Artículo 13. Igualdad de acceso de los ciudadanos a los"
     ]
   ],
   "zootecnicamente": [

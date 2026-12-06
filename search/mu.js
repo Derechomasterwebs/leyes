@@ -11717,6 +11717,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "multidisciplinar": [
@@ -13175,6 +13181,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes de los servicios de salud pública."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title7",
+      "art-69",
+      "Artículo 69. Vigilancia e inspección."
     ]
   ],
   "multidisciplinares": [
@@ -25349,6 +25367,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "multilaterales": [
@@ -33199,6 +33223,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "multiplo": [
@@ -33731,6 +33761,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-29",
       "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title5",
+      "art-57",
+      "Artículo 57. Patrimonio bibliográfico integrante del Pa"
     ]
   ],
   "murales": [
@@ -39415,6 +39451,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-47",
+      "Artículo 47. Definición de Red Museística de Castilla y"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-48",
+      "Artículo 48. Composición de la Red Museística de Castil"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-49",
+      "Artículo 49. Integración en la Red Museística de Castil"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
     ]
   ],
   "mueble": [
@@ -40167,6 +40233,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title2",
+      "art-8",
+      "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-29",
+      "Artículo 29. Autorización de intervenciones en bienes m"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-30",
+      "Artículo 30. Criterios de intervención en bienes mueble"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-32",
+      "Artículo 32. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-4",
+      "Artículo 4. Entrega de la cosa y calificación jurídica "
     ]
   ],
   "mutualista": [
@@ -42559,6 +42661,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "mueran": [
@@ -46709,6 +46817,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-19",
       "Artículo 19. Tipos de redes."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-7",
+      "Artículo 7. Colecciones museográficas."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-8",
+      "Artículo 8. Centros de interpretación del patrimonio cu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Museológico."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-26",
+      "Artículo 26. Organización de los centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal técnico o cualificado de los cent"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios complementarios y otros usos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto y clasificación."
     ]
   ],
   "museologicos": [
@@ -46759,6 +46915,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Plan museológico."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Museológico."
     ]
   ],
   "museologia": [
@@ -46863,6 +47037,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-18",
       "Artículo 18. Personal técnico e investigación."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-27",
+      "Artículo 27. Director y administrador de los centros mu"
     ]
   ],
   "museal": [
@@ -47397,6 +47577,108 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-57",
       "Artículo 57. Reparación."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comunidad Autónoma en re"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-15",
+      "Artículo 15. Creación de centros museísticos que no sea"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-25",
+      "Artículo 25. Programa anual de actividades y memoria de"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-27",
+      "Artículo 27. Director y administrador de los centros mu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-34",
+      "Artículo 34. Declaración de interés social a efectos ex"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-37",
+      "Artículo 37. Colección Museística de Castilla y León."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-38",
+      "Artículo 38. Gestión documental."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-39",
+      "Artículo 39. Instrumentos documentales."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-42",
+      "Artículo 42. Obtención de imágenes, y realización de re"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-47",
+      "Artículo 47. Definición de Red Museística de Castilla y"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-48",
+      "Artículo 48. Composición de la Red Museística de Castil"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-49",
+      "Artículo 49. Integración en la Red Museística de Castil"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-51",
+      "Artículo 51. Centros museísticos cabecera de la Red Mus"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-56",
+      "Artículo 56. Deberes de los inspectores."
     ]
   ],
   "museisticos": [
@@ -48047,6 +48329,258 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comunidad Autónoma en re"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-5",
+      "Artículo 5. Centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-9",
+      "Artículo 9. Cambio de categoría de los centros museísti"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-10",
+      "Artículo 10. Otras funciones de los centros museísticos"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-11",
+      "Artículo 11. Titulares de los centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros museísticos dependientes de la Com"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación de centros museísticos titularida"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-14",
+      "Artículo 14. Supresión de los centros museísticos titul"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-15",
+      "Artículo 15. Creación de centros museísticos que no sea"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento para la creación de centros "
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-17",
+      "Artículo 17. Deberes de los titulares de los centros mu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-18",
+      "Artículo 18. Alteración de condiciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-19",
+      "Artículo 19. Disolución de los centros museísticos auto"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-20",
+      "Artículo 20. Directorio de Centros Museísticos de Casti"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Museológico."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-24",
+      "Artículo 24. Programa de Accesibilidad."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-25",
+      "Artículo 25. Programa anual de actividades y memoria de"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-26",
+      "Artículo 26. Organización de los centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-27",
+      "Artículo 27. Director y administrador de los centros mu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal técnico o cualificado de los cent"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-29",
+      "Artículo 29. Peritaciones y tasaciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de acceso."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-31",
+      "Artículo 31. Condiciones de visita pública."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-32",
+      "Artículo 32. Acceso para la investigación y estudio."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-33",
+      "Artículo 33. Financiación de los centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-34",
+      "Artículo 34. Declaración de interés social a efectos ex"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-35",
+      "Artículo 35. Bienes culturales como medio de pago."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios complementarios y otros usos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-37",
+      "Artículo 37. Colección Museística de Castilla y León."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-38",
+      "Artículo 38. Gestión documental."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-39",
+      "Artículo 39. Instrumentos documentales."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-40",
+      "Artículo 40. Seguridad y conservación de fondos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-42",
+      "Artículo 42. Obtención de imágenes, y realización de re"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitaciones por razones de seguridad y de"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-44",
+      "Artículo 44. Medidas obligatorias de protección."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-45",
+      "Artículo 45. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-46",
+      "Artículo 46. Derechos de tanteo, retracto y adquisición"
     ]
   ],
   "museistico": [
@@ -48235,6 +48769,180 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-52",
       "Artículo 52. Gestión del servicio museístico."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comunidad Autónoma en re"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-9",
+      "Artículo 9. Cambio de categoría de los centros museísti"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-11",
+      "Artículo 11. Titulares de los centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación de centros museísticos titularida"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-15",
+      "Artículo 15. Creación de centros museísticos que no sea"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento para la creación de centros "
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-18",
+      "Artículo 18. Alteración de condiciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-19",
+      "Artículo 19. Disolución de los centros museísticos auto"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-20",
+      "Artículo 20. Directorio de Centros Museísticos de Casti"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-22",
+      "Artículo 22. Programa de Viabilidad."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-23",
+      "Artículo 23. Programa de Seguridad."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-25",
+      "Artículo 25. Programa anual de actividades y memoria de"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de acceso."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-32",
+      "Artículo 32. Acceso para la investigación y estudio."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios complementarios y otros usos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-38",
+      "Artículo 38. Gestión documental."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-39",
+      "Artículo 39. Instrumentos documentales."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-40",
+      "Artículo 40. Seguridad y conservación de fondos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-42",
+      "Artículo 42. Obtención de imágenes, y realización de re"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-44",
+      "Artículo 44. Medidas obligatorias de protección."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-46",
+      "Artículo 46. Derechos de tanteo, retracto y adquisición"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title5",
+      "art-50",
+      "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-58",
+      "Artículo 58. Deberes de los interesados."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-59",
+      "Artículo 59. Derechos de los interesados."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-61",
+      "Artículo 61. Personas responsables."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-64",
+      "Artículo 64. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-67",
+      "Artículo 67. Medidas provisionales."
     ]
   ],
   "museograficos": [
@@ -48291,6 +48999,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. La financiación de restauraciones."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-6",
+      "Artículo 6. Museos."
     ]
   ],
   "muchos": [
@@ -48413,6 +49127,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-18",
+      "Artículo 18. Reconocimientos públicos."
     ]
   ],
   "multiculturales": [
@@ -50615,6 +51335,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-2014-8282",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración entre Administraciones para e"
     ]
   ],
   "multidonantes": [
@@ -54523,6 +55249,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-29",
       "Artículo 29. Ámbito objetivo y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title8",
+      "art-34",
+      "Artículo 34. Instrumentos para la Internacionalización."
     ]
   ],
   "murcianas": [
@@ -54749,6 +55481,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/2001, de 5 de dici"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title2",
+      "art-6",
+      "Artículo 6. Impulso de la figura del emprendedor en el "
     ]
   ],
   "multipantalla": [
@@ -55877,6 +56615,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-81",
+      "Artículo 81. Comisos."
     ]
   ],
   "muda": [
@@ -57681,6 +58425,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-52",
       "Artículo 52. Gestión del servicio museístico."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-5",
+      "Artículo 5. Centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-7",
+      "Artículo 7. Colecciones museográficas."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros museísticos dependientes de la Com"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación de centros museísticos titularida"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-27",
+      "Artículo 27. Director y administrador de los centros mu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title3",
+      "art-32",
+      "Artículo 32. Acceso para la investigación y estudio."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-45",
+      "Artículo 45. Expropiación forzosa."
     ]
   ],
   "muera": [
@@ -58667,6 +59453,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-63",
       "Artículo 63. Atenuantes y agravantes."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-5",
+      "Artículo 5. Centros museísticos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-7",
+      "Artículo 7. Colecciones museográficas."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros museísticos dependientes de la Com"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto y clasificación."
     ]
   ],
   "mutualizar": [
@@ -58913,6 +59729,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen general de declaraciones responsab"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-21",
+      "Artículo 21. Directrices."
     ]
   ],
   "multirriesgo": [
@@ -59801,6 +60629,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "mupiti": [
@@ -60035,6 +60869,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-27",
       "Artículo 27. Medio ambiente y cambio climático."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de la ley."
     ]
   ],
   "multilingue": [
@@ -61165,6 +62005,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-45",
       "Artículo 45. Fomento de la actividad científica y cultu"
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales de la política de promo"
     ]
   ],
   "munidad": [

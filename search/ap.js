@@ -16171,6 +16171,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglas procesales."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title3",
+      "art-12",
+      "Artículo 12. Dedicación exclusiva."
+    ],
+    [
+      "BOE-A-2014-8607",
+      "title4",
+      "art-20",
+      "Artículo 20. Declaración de actividades."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesionalidad, competencia y plena dedic"
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title4",
+      "art-37",
+      "Artículo 37. Declaración de actividades."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title4",
+      "art-13",
+      "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-50",
+      "Artículo 50. Dirección de la cooperativa."
     ]
   ],
   "aprecie": [
@@ -27885,6 +27921,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-35",
+      "Artículo 35. Tipos de concentración parcelaria."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title35",
+      "art-171",
+      "Artículo 171. Régimen jurídico del Instituto Valenciano"
     ]
   ],
   "apoyen": [
@@ -28229,6 +28277,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-25",
+      "Artículo 25. Inversores privados o business angels."
     ]
   ],
   "aprendizaje": [
@@ -35539,6 +35593,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-27",
       "Artículo 27. El Plan Director de Promoción Industrial d"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligaciones del titular de la explotación"
     ]
   ],
   "aparezca": [
@@ -40859,6 +40919,60 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-18",
+      "Artículo 18. Salas de bingo."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-19",
+      "Artículo 19. Salones de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-26",
+      "Artículo 26. Apuestas."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title5",
+      "art-35",
+      "Artículo 35. Derechos y obligaciones de las personas pa"
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title5",
+      "art-36",
+      "Artículo 36. Prohibiciones de práctica."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
     ]
   ],
   "apreciara": [
@@ -49249,6 +49363,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-30",
       "Artículo 30. Homologación, reconocimiento y equivalenci"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-8",
+      "Artículo 8. Flexibilidad y conexiones del sistema."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title3",
+      "art-33",
+      "Artículo 33. Centros integrados de formación profesiona"
     ]
   ],
   "aplicando": [
@@ -50675,6 +50807,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-42",
       "Artículo 42. Otras medidas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title3",
+      "art-140",
+      "Artículo 140. Calificación previa."
     ]
   ],
   "aprecien": [
@@ -51547,6 +51685,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-19",
       "Artículo 19. Coordinación y colaboración entre los ámbi"
+    ],
+    [
+      "BOE-A-2014-754",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantías."
     ]
   ],
   "apropiadas": [
@@ -61535,6 +61679,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-46",
       "Artículo 46. Actuaciones u omisiones infractoras."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-51",
+      "Artículo 51. Concurrencia de infracciones."
     ]
   ],
   "aprobatorio": [
@@ -63283,6 +63433,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-81",
+      "Artículo 81. Comisos."
     ]
   ],
   "aplicada": [
@@ -66045,6 +66201,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-27",
       "Artículo 27. El órgano de administración de las seccion"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-52",
+      "Artículo 52. Conflicto de intereses con la cooperativa."
     ]
   ],
   "aplicandolos": [
@@ -68045,6 +68207,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-27",
       "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "aportado": [
@@ -82001,6 +82169,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-38",
       "Artículo 38. Elaboración de los presupuestos."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-9",
+      "Artículo 9. Carácter y contenido de los informes."
+    ],
+    [
+      "BOE-A-2014-1365",
+      "title1",
+      "art-4",
+      "Artículo 4. Defensa de autoridades y empleados públicos"
     ]
   ],
   "aparicion": [
@@ -83759,6 +83939,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title5",
+      "art-73",
+      "Artículo 73. Base imponible."
     ]
   ],
   "aparejados": [
@@ -83911,6 +84097,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-24",
       "Artículo 24. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-35",
+      "Artículo 35. Forma y contenido de convocatoria de la as"
     ]
   ],
   "apartara": [
@@ -84629,6 +84821,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-18",
       "Artículo 18. Delegación de facultades y apoderamientos."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-43",
+      "Artículo 43. Naturaleza, competencias y representación "
     ]
   ],
   "aparejador": [
@@ -91069,6 +91267,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-92",
       "Artículo 92. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2383",
+      "title5",
+      "art-45",
+      "Artículo 45. Infracciones."
     ]
   ],
   "aparentemente": [
@@ -91455,6 +91659,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-5488",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de discriminación."
     ]
   ],
   "apatrida": [
@@ -95301,6 +95511,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-25",
       "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
     ]
   ],
   "apreciaciones": [
@@ -95777,6 +95993,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-11",
       "Artículo 11. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2014-7736",
+      "title1",
+      "art-9",
+      "Artículo 9. Carácter y contenido de los informes."
     ]
   ],
   "apartandose": [
@@ -101411,6 +101633,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-16",
       "Artículo 16. Cese."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title2",
+      "art-16",
+      "Artículo 16. Intereses y recargos."
     ]
   ],
   "aproxime": [
@@ -102213,6 +102441,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-32",
       "Artículo 32. Órgano de dirección, coordinación y cooper"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones dirigidas a la incorporación de"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title3",
+      "art-22",
+      "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2014-9900",
+      "title4",
+      "art-25",
+      "Artículo 25. Inversores privados o business angels."
     ]
   ],
   "aporofobia": [
@@ -104363,6 +104615,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-37",
       "Artículo 37. Gestión tributaria."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-79",
+      "Artículo 79. Sanciones y su graduación."
     ]
   ],
   "aplicabilidad": [
@@ -105111,6 +105369,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de la juventud."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title1",
+      "art-5",
+      "Artículo 5. Características de los planes y programas."
     ]
   ],
   "apoyarse": [
@@ -105953,6 +106223,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-106",
+      "Artículo 106. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "apostolico": [
@@ -106833,6 +107115,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-134",
+      "Artículo 134. Alcance de la protección."
     ]
   ],
   "aprobandola": [
@@ -109215,6 +109509,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-5",
+      "Artículo 5. Las unidades básicas de ordenación y servic"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title2",
+      "art-8",
+      "Artículo 8. Las áreas funcionales estables."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-42",
+      "Artículo 42. Las mancomunidades de interés general urba"
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento de constitución."
     ]
   ],
   "apelante": [
@@ -109985,6 +110303,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "apreciando": [
@@ -110143,6 +110467,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-60",
       "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title4",
+      "art-37",
+      "Artículo 37. Supuestos de necesidad de los procesos de "
     ]
   ],
   "apercibiendola": [
@@ -111039,6 +111369,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-66",
       "Artículo 66. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title10",
+      "art-152",
+      "Artículo 152. Suspensión y revocación del reconocimient"
     ]
   ],
   "apremie": [
@@ -111281,6 +111617,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-120",
       "Artículo 120. Planes de manejo de hábitats."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura de constitución."
     ]
   ],
   "apercibimientos": [
@@ -112655,6 +112997,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-43",
       "Artículo 43. Confederación de Federaciones Deportivas d"
+    ],
+    [
+      "BOE-A-2013-8989",
+      "title7",
+      "art-32",
+      "Artículo 32. Inversores privados."
     ]
   ],
   "aprehendidas": [
@@ -117209,6 +117557,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-60",
       "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "aproximar": [
@@ -119409,6 +119763,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos para la implantación de los p"
     ]
   ],
   "apoyadas": [
@@ -120689,6 +121049,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-121",
       "Artículo 121. Aportaciones de las personas usuarias a l"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de apoyo al desarrollo inicial de "
     ]
   ],
   "apeos": [
@@ -121027,6 +121393,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-13518",
+      "title8",
+      "art-81",
+      "Artículo 81. Comisos."
     ]
   ],
   "aperos": [
@@ -121143,6 +121515,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-40",
       "Artículo 40. Inclusión en el Banco de Explotaciones."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "apartarlo": [
@@ -121501,6 +121879,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-26",
       "Artículo 26. Quejas, reclamaciones y denuncias."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
     ]
   ],
   "apogeo": [
@@ -121739,6 +122123,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-26",
+      "Artículo 26. Apuestas."
     ]
   ],
   "apostantes": [
@@ -121825,6 +122215,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title14",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-48",
+      "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "apostante": [
@@ -124821,6 +125229,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. De la acción de cazar."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "apologia": [
@@ -125033,6 +125447,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "aplastar": [
@@ -125759,6 +126185,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-27",
       "Artículo 27. Derecho de información."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de los socios."
     ]
   ],
   "ap7": [
@@ -125823,6 +126255,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-14",
       "Artículo 14. Dictámenes."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title3",
+      "art-11",
+      "Artículo 11. Dictámenes."
     ]
   ],
   "aprobaren": [
@@ -126525,6 +126963,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-58",
       "Artículo 58. Aportaciones de nuevo ingreso."
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ],
   "apilar": [
@@ -128187,6 +128631,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de símbolos, leyendas y menciones"
     ]
   ],
   "apartarla": [
@@ -128637,6 +129087,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ]
+  ],
+  "apercibiran": [
+    [
+      "BOE-A-2014-3562",
+      "title7",
+      "art-85",
+      "Artículo 85. Infrautilización del suelo agrario."
+    ]
+  ],
+  "apf": [
+    [
+      "BOE-A-2014-970",
+      "title10",
+      "art-91",
+      "Artículo 91."
+    ]
+  ],
+  "aplazadamente": [
+    [
+      "BOE-A-2013-9579",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de adquisición preferente."
     ]
   ]
 };

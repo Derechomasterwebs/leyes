@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["hl"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-24",
+      "Artículo 24."
     ]
   ]
 };

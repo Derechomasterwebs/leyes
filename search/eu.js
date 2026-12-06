@@ -7141,6 +7141,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-28",
       "Artículo 28. Participación en redes de cooperación terr"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "eurorregionales": [
@@ -10873,6 +10879,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-5",
       "Artículo 5. Derechos lingüísticos y normalización del e"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-10",
+      "Artículo 10. Agentes del sistema vasco de aprendizaje a"
+    ],
+    [
+      "BOE-A-2013-11797",
+      "title2",
+      "art-12",
+      "Artículo 12. Programas."
     ]
   ],
   "euskaldun": [

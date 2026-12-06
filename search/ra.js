@@ -14051,6 +14051,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-5489",
+      "title5",
+      "art-23",
+      "Artículo 23. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2014-4333",
+      "title4",
+      "art-41",
+      "Artículo 41. Movimiento de fondos."
     ]
   ],
   "racionalizacion": [
@@ -20113,6 +20125,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-34",
       "Artículo 34. Duración de las medidas."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-59",
+      "Artículo 59. El letrado asesor."
     ]
   ],
   "ratificar": [
@@ -20829,6 +20859,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. El Pleno."
+    ],
+    [
+      "BOE-A-2014-8281",
+      "title2",
+      "art-5",
+      "Artículo 5. Transformación de fundaciones ordinarias en"
     ]
   ],
   "rastrojeras": [
@@ -21041,6 +21077,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title2",
+      "art-6",
+      "Artículo 6. Actuaciones dirigidas a la incorporación de"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-87",
+      "Artículo 87. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-90",
+      "Artículo 90. Funciones de las Juntas Agrarias Locales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-92",
+      "Artículo 92. Pérdida del reconocimiento como Junta Agra"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-102",
+      "Artículo 102. Modalidades de aprovechamiento."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-103",
+      "Artículo 103. Adjudicación de los aprovechamientos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-104",
+      "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "radiodifusion": [
@@ -27359,6 +27443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title13",
       "art-153",
       "Artículo 153. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title8",
+      "art-58",
+      "Artículo 58. Medidas cautelares."
     ]
   ],
   "ratificase": [
@@ -28627,6 +28717,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Registro de agentes de la seguridad industr"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-112",
+      "Artículo 112. Objeto y normas generales."
     ]
   ],
   "razonadamente": [
@@ -31889,6 +31985,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-144",
       "Artículo 144. Adjudicación de los bienes comunicados."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-13351",
+      "title5",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "racionalizar": [
@@ -32545,6 +32653,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Inspección administrativa."
+    ],
+    [
+      "BOE-A-2014-7325",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title11",
+      "art-161",
+      "Artículo 161. Finalidades de las organizaciones interpr"
     ]
   ],
   "ramos": [
@@ -34493,6 +34613,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-38",
       "Artículo 38. Interesados."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-105",
+      "Artículo 105. Régimen disciplinario."
     ]
   ],
   "radiactivas": [
@@ -35841,6 +35973,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9265",
+      "title3",
+      "art-24",
+      "Artículo 24. Máquinas de juego."
     ]
   ],
   "rapido": [
@@ -40425,6 +40563,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Cooperación y asistencia a municipios."
+    ],
+    [
+      "BOE-A-2013-11339",
+      "title6",
+      "art-60",
+      "Artículo 60. Régimen de las fusiones de municipios."
     ]
   ],
   "radioelectrico": [
@@ -43415,6 +43559,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27",
       "Artículo 27. Uso y retirada del armamento."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios básicos de actuación."
     ]
   ],
   "ratificando": [
@@ -48441,6 +48591,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-132",
       "Artículo 132. Normas especiales."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-108",
+      "Artículo 108. Condiciones de alzado."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-109",
+      "Artículo 109. Condiciones para la eliminación de rastro"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-110",
+      "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title14",
+      "art-212",
+      "Artículo 212. Infracciones en materia de ordenación de "
     ]
   ],
   "rampas": [
@@ -52155,6 +52329,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2013-10415",
+      "title3",
+      "art-39",
+      "Artículo 39. Conservación de Conjuntos Históricos."
     ]
   ],
   "ratificandolo": [
@@ -56965,6 +57145,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2014-886",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantía de la segunda opinión médica."
     ]
   ],
   "radon": [
@@ -57281,6 +57467,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2013-11691",
+      "title3",
+      "art-8",
+      "Artículo 8. Simplificación de procedimientos."
     ]
   ],
   "radiofonicas": [
@@ -57325,6 +57517,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2014-5487",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "raciones": [
@@ -58073,6 +58271,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "rads": [
@@ -60603,6 +60807,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-970",
+      "title1",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2014-886",
+      "title7",
+      "art-32",
+      "Artículo 32. Garantía de disponibilidad de determinados"
     ]
   ],
   "raimundo": [
@@ -65573,6 +65789,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ]
+  ],
+  "rastras": [
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-111",
+      "Artículo 111. Aprovechamiento de fincas no recolectadas"
     ]
   ]
 };

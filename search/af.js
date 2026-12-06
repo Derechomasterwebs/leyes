@@ -16049,6 +16049,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-25",
       "Artículo 25. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title1",
+      "art-29",
+      "Artículo 29. Expulsión de los socios."
     ]
   ],
   "afiliado": [
@@ -16841,6 +16847,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo electoral."
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title12",
+      "art-175",
+      "Artículo 175. Criterios de representatividad."
     ]
   ],
   "afirmativo": [
@@ -17637,6 +17649,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-60",
       "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2014-1510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "afiliados": [
@@ -19705,6 +19723,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8062",
+      "title2",
+      "art-16",
+      "Artículo 16. Mercadillos en suelo privado."
     ]
   ],
   "afectaran": [
@@ -23773,6 +23797,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title24",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2014-3560",
+      "title4",
+      "art-30",
+      "Artículo 30. Acontecimiento de Interés Artesano Regiona"
+    ],
+    [
+      "BOE-A-2013-10412",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
     ]
   ],
   "afirmada": [
@@ -26517,6 +26553,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-24",
       "Artículo 24. Colaboración de los poderes públicos. Part"
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title4",
+      "art-151",
+      "Artículo 151. Federaciones de cooperativas."
+    ],
+    [
+      "BOE-A-2013-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos."
     ]
   ],
   "afrontarse": [
@@ -26989,6 +27037,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2013-9579",
+      "title1",
+      "art-18",
+      "Artículo 18. Aforos."
     ]
   ],
   "afecciones": [
@@ -29591,6 +29645,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento de evaluación ambiental estr"
+    ],
+    [
+      "BOE-A-2014-3562",
+      "title8",
+      "art-120",
+      "Artículo 120. Renuncia."
     ]
   ],
   "afianzar": [
@@ -31931,6 +31991,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12424",
+      "title2",
+      "art-106",
+      "Artículo 106. Cuestiones contenciosas."
     ]
   ],
   "afectaria": [
