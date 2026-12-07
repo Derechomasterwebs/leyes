@@ -14353,6 +14353,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Fomento, alcance y difusión de la investiga"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-56",
+      "Artículo 56. Procedimiento de disolución."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-9",
+      "Artículo 9. La promoción."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
     ]
   ],
   "llegasen": [
@@ -15868,6 +15892,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
     ],
     [
       "BOE-A-2007-9936",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-79",
+      "Artículo 79. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2006-8353",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -18269,6 +18305,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-35",
       "Artículo 35. Declaración de ruina de bienes inmuebles d"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-179",
+      "Artículo 179."
     ]
   ],
   "llengua": [
@@ -21665,6 +21725,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-37",
       "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-13",
+      "Artículo 13. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-198",
+      "Artículo 198. Prescripción."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-27",
+      "Artículo 27. Indemnización a particulares."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "llamando": [
@@ -23601,6 +23685,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-135",
       "Artículo 135. Permuta por inmuebles futuros."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-79",
+      "Artículo 79. Permuta por cosa futura."
     ]
   ],
   "llevarlos": [
@@ -24817,6 +24907,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-62",
       "Artículo 62. Objeto."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-47",
+      "Artículo 47. Enajenación de bienes muebles de desecho."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-48",
+      "Artículo 48. Enajenación de títulos de sociedades merca"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title5",
+      "art-119",
+      "Artículo 119. Adquisición de títulos representativos de"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title5",
+      "art-120",
+      "Artículo 120. Enajenación de títulos representativos de"
     ]
   ],
   "llenadores": [
@@ -26179,6 +26293,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-196",
+      "Artículo 196."
     ]
   ],
   "llegase": [
@@ -26421,6 +26541,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-144",
       "Artículo 144. Resolución de la cesión."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-58",
+      "Artículo 58. Resolución de la cesión."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-75",
+      "Artículo 75. Resolución."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificado de garantía."
     ]
   ],
   "llegarse": [
@@ -27163,6 +27301,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "llego": [
@@ -28513,6 +28657,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "llevandolas": [
@@ -29419,6 +29575,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-22",
+      "Artículo 22. Reserva."
     ]
   ],
   "llamativos": [
@@ -29539,6 +29701,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "llegaron": [
@@ -30235,6 +30403,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "llirio": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

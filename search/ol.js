@@ -2035,6 +2035,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oleoducto": [
@@ -3259,6 +3265,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "olfativo": [
@@ -3969,6 +3981,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-39",
       "Artículo 39. El olivar y el patrimonio natural e histór"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ],
   "olfatometria": [

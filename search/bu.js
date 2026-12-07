@@ -8117,6 +8117,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "buscador": [
@@ -12149,6 +12155,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-44",
+      "Artículo 44. Ayuda a domicilio."
     ]
   ],
   "buscaran": [
@@ -16553,6 +16565,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "burundiky": [
@@ -16769,6 +16793,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "butanol": [
@@ -16871,6 +16901,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "buho": [

@@ -86,5 +86,13 @@ window.BOE_SEARCH_SHARDS["my"] = {
       "art-5",
       "Artículo 5."
     ]
+  ],
+  "myotis": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
   ]
 };

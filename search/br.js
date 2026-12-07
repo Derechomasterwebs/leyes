@@ -6985,6 +6985,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-7",
+      "Artículo 7. Zonificación."
     ]
   ],
   "brechas": [
@@ -10611,6 +10623,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "brindada": [
@@ -11203,6 +11221,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "brota": [

@@ -9885,6 +9885,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-47",
       "Artículo 47. Pasos superiores."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ubicara": [
@@ -10397,6 +10403,20 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "ubinas": [
+    [
+      "BOE-A-2006-14407",
+      "title1",
+      "art-2",
+      "Artículo 2. Denominación del Parque Natural."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title3",
+      "art-13",
+      "Artículo 13. Instrumentos de planificación y gestión."
     ]
   ]
 };

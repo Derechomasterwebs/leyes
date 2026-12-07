@@ -2053,6 +2053,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "icaa": [
@@ -3405,6 +3411,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title9",
       "art-113",
       "Artículo 113. Actividades."
+    ]
+  ],
+  "ictiotoxicas": [
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ]
 };

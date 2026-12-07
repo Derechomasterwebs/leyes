@@ -15391,6 +15391,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-37",
       "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-57",
+      "Artículo 57. Vertidos."
     ]
   ],
   "visualizacion": [
@@ -23361,6 +23367,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-39",
       "Artículo 39. Funciones públicas de carácter administrat"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title7",
+      "art-114",
+      "Artículo 114. Organización."
     ]
   ],
   "vinculada": [
@@ -24403,6 +24415,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-23",
+      "Artículo 23. Emisión de obras cinematográficas pornográ"
     ]
   ],
   "virtual": [
@@ -25745,6 +25763,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-213",
+      "Artículo 213. Período contable."
     ]
   ],
   "virtuales": [
@@ -52517,6 +52541,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-16",
+      "Artículo 16. Modos de adquirir bienes y derechos."
     ]
   ],
   "vicepresidencia": [
@@ -55139,6 +55169,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Información con carácter previo a la adqui"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-290",
+      "Artículo 290. Efectos de los informes de control financ"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title4",
+      "art-43",
+      "Artículo 43. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-57",
+      "Artículo 57. Interrupción del plazo de prescripción."
     ]
   ],
   "viniendo": [
@@ -61003,6 +61051,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias."
     ]
   ],
   "violentamente": [
@@ -61199,6 +61253,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "viarias": [
@@ -63395,6 +63455,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-59",
       "Artículo 59. Del Vicesecretario-Vicetesorero."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-20",
+      "Artículo 20. Otros órganos facultativos."
     ]
   ],
   "visado": [
@@ -64683,6 +64749,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Equilibrio en la atención al teatro y la da"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title5",
+      "art-24",
+      "Artículo 24. Convenios de colaboración."
     ]
   ],
   "vivas": [
@@ -65387,6 +65459,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-197",
+      "Artículo 197. Imputación al presupuesto."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-42",
+      "Artículo 42. Explotación industrial o comercial de la c"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-47",
+      "Artículo 47. Transporte, comercialización y liberación "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-91",
+      "Artículo 91. Comisos."
     ]
   ],
   "viaductos": [
@@ -73045,6 +73165,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Estatuto personal de los miembros del Conse"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "videocasetes": [
@@ -78527,6 +78653,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimientos de revisión de oficio y de "
     ]
   ],
   "viva": [
@@ -82005,6 +82137,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-37",
       "Artículo 37. Vigilancia de la contaminación acústica."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos de uso de los bienes de dominio públ"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-113",
+      "Artículo 113. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos al honor, a la intimidad y a la p"
     ]
   ],
   "vive": [
@@ -83185,6 +83335,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades prohibidas a los menores."
     ]
   ],
   "virus": [
@@ -85785,6 +85941,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-53",
       "Artículo 53. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen horario del alumbrado."
     ]
   ],
   "vision": [
@@ -90101,6 +90263,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-14",
+      "Artículo 14. Acción humanitaria."
     ]
   ],
   "viera": [
@@ -91535,6 +91715,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-90",
       "Artículo 90. Órganos unipersonales universitarios."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias."
     ]
   ],
   "vicerrectorias": [
@@ -91703,6 +91889,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-49",
       "Artículo 49. Planes y programas de inspección y control"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-42",
+      "Artículo 42. Distancias en presas y escalas."
     ]
   ],
   "viudos": [
@@ -92417,6 +92609,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-254",
+      "Artículo 254."
     ]
   ],
   "videollamada": [
@@ -93759,6 +93981,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-79",
       "Artículo 79. Efectos de la extinción de la concesión."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-84",
+      "Artículo 84. Destino de las obras a la extinción del tí"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-67",
+      "Artículo 67. Competencia."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-130",
+      "Artículo 130. Destino de las obras a la extinción del t"
     ]
   ],
   "viudo": [
@@ -94361,6 +94601,96 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Concepto."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-231",
+      "Artículo 231."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-254",
+      "Artículo 254."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-256",
+      "Artículo 256."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-302",
+      "Artículo 302."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "viuda": [
@@ -94633,6 +94963,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Única persona responsable de la unidad fami"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-256",
+      "Artículo 256."
     ]
   ],
   "visibles": [
@@ -100081,6 +100441,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-69",
       "Artículo 69. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-92",
+      "Artículo 92. Uso de la caña."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-99",
+      "Artículo 99. Establecimientos de acuicultura fluvial."
     ]
   ],
   "visitan": [
@@ -100737,6 +101121,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-62",
       "Artículo 62. Resiliencia costera."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "visualizador": [
@@ -101635,6 +102031,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "visibilizacion": [
@@ -102429,6 +102831,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-151",
+      "Artículo 151. Compromiso de gasto."
     ]
   ],
   "violento": [
@@ -102695,6 +103103,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-23",
+      "Artículo 23. Emisión de obras cinematográficas pornográ"
     ]
   ],
   "visitara": [
@@ -107509,6 +107923,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-57",
       "Artículo 57. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-118",
+      "Artículo 118. Ocupación de espacios en edificios admini"
     ]
   ],
   "viceconsejeria": [
@@ -107925,6 +108345,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2006-10424",
+      "title1",
+      "art-8",
+      "Artículo 8. Presidencia y Vicepresidencia."
     ]
   ],
   "visceras": [
@@ -111497,6 +111923,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-89",
       "Artículo 89. Servicio de intervención en medio abierto."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-57",
+      "Artículo 57. Supuestos."
     ]
   ],
   "viejos": [
@@ -112585,6 +113017,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "villafranca": [
@@ -114405,6 +114843,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
     ]
   ],
   "viviere": [
@@ -116611,6 +117055,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-30",
       "Artículo 30. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-76",
+      "Artículo 76. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-77",
+      "Artículo 77. Vigilantes de pesca."
     ]
   ],
   "virtudes": [
@@ -118733,6 +119189,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-46",
+      "Artículo 46. Enfermedades y epizootias."
     ]
   ],
   "vinieron": [
@@ -119011,6 +119473,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-77",
+      "Artículo 77. Vigilantes de pesca."
     ]
   ],
   "visiten": [
@@ -119121,6 +119589,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-139",
       "Artículo 139. Contenido mínimo del Plan de Instalacione"
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Desarrollo Sostenible."
     ]
   ],
   "visitadas": [
@@ -119247,6 +119721,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Social: composición y funciones"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-9",
+      "Artículo 9. La Comisión Académica: composición y funcio"
     ]
   ],
   "vicedecanos": [
@@ -120701,6 +121187,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2006-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "vitrina": [
@@ -125567,6 +126059,92 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-17",
       "Artículo 17. Formación del profesorado."
+    ]
+  ],
+  "vicairo": [
+    [
+      "BOE-A-2006-14563",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ]
+  ],
+  "vilar": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ]
+  ],
+  "villafafila": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "villarrin": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "villardiga": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "videograbacion": [
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
+    ]
+  ],
+  "visco": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ]
 };

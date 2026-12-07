@@ -13281,6 +13281,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Vinos de mesa con derecho a la mención «vi"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-22",
+      "Artículo 22. Consultas previas al estudio de impacto am"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-88",
+      "Artículo 88. Tramitación."
     ]
   ],
   "ampliando": [
@@ -14035,6 +14053,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-11",
+      "Artículo 11. Causas de abstención."
     ]
   ],
   "ampliables": [
@@ -17137,6 +17161,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de la Ley Foral."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-5",
+      "Artículo 5. El Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-12",
+      "Artículo 12. La Junta de Seguridad de Navarra."
     ]
   ],
   "amplien": [
@@ -26403,6 +26439,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-24",
       "Artículo 24. Ampliación de información."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-35",
+      "Artículo 35. Nuevos requerimientos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-39",
+      "Artículo 39. Duración de las medidas cautelares."
     ]
   ],
   "amortizada": [
@@ -27215,6 +27263,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "amparado": [
@@ -28857,6 +28911,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-49",
+      "Artículo 49. Catálogo Regional de Especies Amenazadas."
     ]
   ],
   "ampararan": [
@@ -30269,6 +30329,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-43",
       "Artículo 43. Inmovilización o retirada de productos o s"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "amojonamiento": [
@@ -30775,6 +30841,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-31",
       "Artículo 31. El deslinde."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-104",
+      "Artículo 104. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-24",
+      "Artículo 24. Procedimiento de deslinde."
     ]
   ],
   "amarres": [
@@ -32257,6 +32335,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-55",
       "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección preventiva de los espacios natu"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-11",
+      "Artículo 11. Exclusión de especies amenazadas."
     ]
   ],
   "amplian": [
@@ -32831,6 +32921,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-27",
       "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-134",
+      "Artículo 134. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "amateur": [
@@ -36281,6 +36383,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-142",
       "Artículo 142. Vinculación de la cesión al fin."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-56",
+      "Artículo 56. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-73",
+      "Artículo 73. Vinculación al fin."
     ]
   ],
   "ambulatorio": [
@@ -36607,6 +36721,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-89",
       "Artículo 89. Servicio de intervención en medio abierto."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "amistosos": [
@@ -37141,6 +37261,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito de actuación de las Administraciones"
     ]
   ],
   "amparar": [
@@ -37827,6 +37953,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-30",
       "Artículo 30. Excepciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "amenace": [
@@ -41245,6 +41377,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "amistosas": [
@@ -43057,6 +43195,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Actuaciones en el ámbito de la justicia ju"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-91",
+      "Artículo 91. Acogimientos residenciales especiales."
     ]
   ],
   "amarras": [
@@ -45543,6 +45687,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos básicos de los consumidores."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección preventiva de los espacios natu"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-27",
+      "Artículo 27. Ámbito de actuación de las Administracione"
     ]
   ],
   "amarilla": [
@@ -45651,6 +45813,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-23",
       "Artículo 23. Potestades para la defensa del Patrimonio."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-94",
+      "Artículo 94. Deberes, facultades y prerrogativas."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-12",
+      "Artículo 12. Facultades y prerrogativas."
     ]
   ],
   "amuradas": [
@@ -46997,6 +47171,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-48",
+      "Artículo 48. Categorías jurídicas de protección."
     ]
   ],
   "amenazan": [
@@ -47423,6 +47603,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title5",
+      "art-25",
+      "Artículo 25. Delimitación de funciones entre Policía Fo"
     ]
   ],
   "amputaciones": [
@@ -48821,6 +49007,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-37",
       "Artículo 37. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "ampliacio": [
@@ -50245,6 +50437,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-35",
+      "Artículo 35. Modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "amortiguados": [
@@ -50275,6 +50479,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Educación."
+    ]
+  ],
+  "ambien": [
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación a anexar a la solicitud."
     ]
   ]
 };

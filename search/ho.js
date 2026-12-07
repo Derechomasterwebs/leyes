@@ -2243,6 +2243,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-19",
       "Artículo 19. Titulaciones."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-37",
+      "Artículo 37. Homologaciones."
     ]
   ],
   "homologacion": [
@@ -11331,6 +11337,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-47",
       "Artículo 47. Trofeos de caza."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de las Administraciones Públi"
     ]
   ],
   "horarios": [
@@ -18891,6 +18903,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-61",
       "Artículo 61. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la educación."
     ]
   ],
   "hospitalaria": [
@@ -22207,6 +22225,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-36",
       "Artículo 36. Fines generales."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "hoteles": [
@@ -31191,6 +31215,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito material de la mediación familiar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "homologada": [
@@ -32485,6 +32515,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Centros de Ocio de Alta Capacidad."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hologramas": [
@@ -33837,6 +33873,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-46",
       "Artículo 46. Titulaciones."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las subvenciones."
     ]
   ],
   "horquilla": [
@@ -40453,6 +40495,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-68",
       "Artículo 68. Derechos y deberes de la iniciativa privad"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-54",
+      "Artículo 54. Comisión de caza mayor y homologación de t"
     ]
   ],
   "homologarse": [
@@ -42515,6 +42563,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-23",
+      "Artículo 23. Acción por responsabilidad."
     ]
   ],
   "hostiles": [
@@ -49323,6 +49377,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "hole": [
@@ -50131,6 +50191,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-37",
       "Artículo 37. Funciones."
+    ]
+  ],
+  "hospitalice": [
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la protección de la salud."
     ]
   ]
 };

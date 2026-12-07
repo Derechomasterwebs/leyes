@@ -757,6 +757,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-77",
       "Artículo 77. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-127",
+      "Artículo 127. Transmisión de derechos reales."
     ]
   ],
   "historico": [
@@ -25567,6 +25573,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-77",
       "Artículo 77. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-127",
+      "Artículo 127. Transmisión de derechos reales."
     ]
   ],
   "historial": [
@@ -28279,6 +28291,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-78",
       "Artículo 78. Titulización de derechos de cobro."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-128",
+      "Artículo 128. Titulización de derechos de cobro."
     ]
   ],
   "hipotecado": [
@@ -29387,6 +29405,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-48",
       "Artículo 48. Modificación de la Ley 1/2006, de 28 de fe"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencia sancionadora de los municipios"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-34",
+      "Artículo 34. Atención inmediata."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-73",
+      "Artículo 73. Cese de la guarda."
     ]
   ],
   "hicieran": [
@@ -30067,6 +30103,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Características de la información a suminis"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-36",
+      "Artículo 36. Responsabilidad solidaria y subsidiaria de"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligados al reintegro."
     ]
   ],
   "hitos": [
@@ -32125,6 +32173,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-109",
       "Artículo 109. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
     ]
   ],
   "hipocarbonicos": [
@@ -32713,6 +32767,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-24",
       "Artículo 24. Personal estatutario sustituto."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "higienicas": [
@@ -37035,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Implantación de equipamientos en suelo rúst"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-39",
+      "Artículo 39. Adopción de medidas urgentes."
     ]
   ],
   "hidroelectricas": [
@@ -37271,6 +37349,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-56",
+      "Artículo 56. Centrales hidroeléctricas."
     ]
   ],
   "hidroelectrico": [
@@ -39577,6 +39661,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
     ]
   ],
   "hibridos": [
@@ -43101,6 +43191,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
     ]
   ],
   "hidrogeologicos": [
@@ -43437,6 +43533,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-47",
       "Artículo 47. Protección de datos."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hipoteticamente": [
@@ -49441,6 +49543,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [
@@ -49821,6 +49929,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-32",
       "Artículo 32. Planificación."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-70",
+      "Artículo 70. Repoblaciones y sueltas."
     ]
   ],
   "hidrobombeo": [
@@ -49969,6 +50083,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección integral de los ecosistemas fluv"
     ]
   ],
   "hidrometricos": [
@@ -50267,6 +50387,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Industrias y edificios industriales."
+    ]
+  ],
+  "hipposideros": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "hieraetus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "higuerales": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ]
 };

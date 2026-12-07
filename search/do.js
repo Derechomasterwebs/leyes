@@ -6455,6 +6455,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de actuación de los po"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales y líneas fundamentales"
     ]
   ],
   "documentos": [
@@ -8843,6 +8849,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-26",
       "Artículo 26. Naturaleza de los bienes y derechos que fo"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-180",
+      "Artículo 180."
     ]
   ],
   "donaciones": [
@@ -24111,6 +24129,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-49",
       "Artículo 49. Recepción de los bienes."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-108",
+      "Artículo 108. Recepción de los bienes."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-110",
+      "Artículo 110. Procedimiento para la incorporación de bi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "domingos": [
@@ -31181,6 +31217,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-36",
       "Artículo 36. Recurso extraordinario para la unificación"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "documentales": [
@@ -35371,6 +35413,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-45",
       "Artículo 45. Tarjeta de salud de deportista."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la educación."
     ]
   ],
   "domiciliaria": [
@@ -37843,6 +37891,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-30",
       "Artículo 30. Defensa de las infraestructuras ferroviari"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-270",
+      "Artículo 270. Informes de control financiero permanente"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-289",
+      "Artículo 289. Documentación de las actuaciones de contr"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title4",
+      "art-42",
+      "Artículo 42. Documentación de las actuaciones de contro"
     ]
   ],
   "doloso": [
@@ -40173,6 +40239,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-33",
       "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "dotar": [
@@ -41863,6 +41941,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "documentada": [
@@ -44863,6 +44947,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "documenten": [
@@ -51521,6 +51611,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-68",
       "Artículo 68. Lucha y control."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "dominada": [
@@ -54411,6 +54507,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-36",
       "Artículo 36. La restitución subsiguiente a la revocació"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-180",
+      "Artículo 180."
     ]
   ],
   "donativo": [
@@ -54775,6 +54877,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Donación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-176",
+      "Artículo 176."
     ]
   ],
   "donataria": [
@@ -56497,6 +56605,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-59",
+      "Artículo 59. Concepto y clases de infracciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-60",
+      "Artículo 60. Personas responsables."
     ]
   ],
   "documentandose": [
@@ -58985,6 +59105,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-8",
+      "Artículo 8. Piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "donantes": [
@@ -59827,6 +59965,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de voluntades anticipadas."
     ]
   ],
   "dote": [
@@ -60591,6 +60741,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Centro de Estudios de Opinión"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-111",
+      "Artículo 111. Autorizaciones y compromisos de gastos co"
     ]
   ],
   "dor": [
@@ -65889,6 +66045,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-64",
       "Artículo 64. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-18",
+      "Artículo 18. El Secretario General."
     ]
   ],
   "domicliaria": [
@@ -66603,6 +66765,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-33",
       "Artículo 33. Comités profesionales."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución y fines."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido de los planes estratégicos."
     ]
   ],
   "donasen": [
@@ -67057,6 +67231,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-62",
+      "Artículo 62. Animales domésticos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "doblada": [
@@ -67511,6 +67697,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de las entidades de acción vo"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-27",
+      "Artículo 27. Ámbito de actuación de las Administracione"
     ]
   ],
   "domiciliarla": [
@@ -67815,6 +68007,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-22",
       "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-19",
+      "Artículo 19. Convenios de adscripción."
     ]
   ],
   "download": [
@@ -69293,6 +69491,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-8",
+      "Artículo 8. Piezas de caza."
     ]
   ],
   "donar": [
@@ -71581,6 +71785,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-21",
       "Artículo 21. Arbitraje. Sistema arbitral de consumo."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-13",
+      "Artículo 13. Arbitraje de consumo."
     ]
   ],
   "doblamiento": [

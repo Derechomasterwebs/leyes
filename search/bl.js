@@ -5527,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-37",
       "Artículo 37. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "bloquearan": [
@@ -6635,6 +6641,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ]
+  ],
+  "blythi": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

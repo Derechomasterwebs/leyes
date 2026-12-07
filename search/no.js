@@ -13471,6 +13471,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-32",
       "Artículo 32. Agotamiento o variación notable de los cau"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "notorio": [
@@ -14151,6 +14163,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos no amparados por el secreto estadíst"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "normalidad": [
@@ -19745,6 +19763,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title14",
       "art-131",
       "Artículo 131. Vinculación con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "notificacion": [
@@ -26035,6 +26059,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-95",
       "Artículo 95. Obligación de comunicar."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title8",
+      "art-297",
+      "Artículo 297. Diligencias previas."
     ]
   ],
   "notaria": [
@@ -26565,6 +26601,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "notificar": [
@@ -28689,6 +28731,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-104",
       "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen horario del alumbrado."
     ]
   ],
   "noventa": [
@@ -36791,6 +36839,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-29",
       "Artículo 29. Subvenciones nominativas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-260",
+      "Artículo 260. Supuestos de no sujeción a la fiscalizaci"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-23",
+      "Artículo 23. Concesión directa."
     ]
   ],
   "notificaciones": [
@@ -39053,6 +39113,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-16",
       "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title5",
+      "art-45",
+      "Artículo 45. Órganos competentes."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de designación."
     ]
   ],
   "nominativas": [
@@ -46639,6 +46711,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-32",
       "Artículo 32. Agotamiento o variación notable de los cau"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-104",
+      "Artículo 104. Aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-38",
+      "Artículo 38. Daños en las especies objeto de pesca."
     ]
   ],
   "notificarlo": [
@@ -47313,6 +47397,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-27",
       "Artículo 27. Deberes de los destinatarios de la acción "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-104",
+      "Artículo 104. Aprovechamiento hidráulico."
     ]
   ],
   "normalizados": [
@@ -49967,6 +50057,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-28",
       "Artículo 28. Condecoraciones, honores y distinciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "notifican": [
@@ -51897,6 +51993,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-70",
       "Artículo 70. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-86",
+      "Artículo 86. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-124",
+      "Artículo 124. Autorización de las transferencias de cré"
     ]
   ],
   "norte": [
@@ -52637,6 +52745,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Formación e investigación para el desarrol"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "noches": [
@@ -57317,6 +57431,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición del Consejo, y nombramiento y c"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title5",
+      "art-73",
+      "Artículo 73. Gestión de los espacios protegidos y espec"
     ]
   ],
   "nombradas": [
@@ -58857,6 +58977,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-99",
+      "Artículo 99. Competencia."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-103",
+      "Artículo 103. Competencia."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "nombro": [
@@ -60523,6 +60661,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-71",
       "Artículo 71. Extinción del permiso de actividad."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-53",
+      "Artículo 53. Declaración de la situación de desamparo e"
     ]
   ],
   "normalizadoras": [
@@ -61787,6 +61949,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las partes en conflicto."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-290",
+      "Artículo 290. Efectos de los informes de control financ"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title4",
+      "art-43",
+      "Artículo 43. Efectos de los informes de control financi"
     ]
   ],
   "nomenclator": [
@@ -63179,6 +63353,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-80",
       "Artículo 80. Plazo máximo del procedimiento para la apr"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-60",
+      "Artículo 60. Afectación de bienes y derechos patrimonia"
     ]
   ],
   "nocivos": [
@@ -64593,6 +64773,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-32",
       "Artículo 32. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "notificante": [
@@ -65817,6 +66003,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-109",
       "Artículo 109. Procedimiento para el arrendamiento de in"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-30",
+      "Artículo 30. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-34",
+      "Artículo 34. Resolución anticipada del contrato."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-39",
+      "Artículo 39. Expediente patrimonial."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-86",
+      "Artículo 86. Arrendamiento de inmuebles por la Administ"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-87",
+      "Artículo 87. Arrendamiento de inmuebles por organismos "
     ]
   ],
   "notoriedad": [
@@ -66155,6 +66371,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-18",
       "Artículo 18. Tracto sucesivo."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "nobiliarios": [
@@ -67169,6 +67391,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen del personal."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-111",
+      "Artículo 111. Autorizaciones y compromisos de gastos co"
     ]
   ],
   "notifico": [
@@ -67327,6 +67555,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-112",
       "Artículo 112. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-289",
+      "Artículo 289."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
     ]
   ],
   "notarialmente": [
@@ -67839,6 +68079,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-17",
       "Artículo 17. Registro de Cooperativas de Navarra."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "notificase": [
@@ -68357,6 +68609,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-43",
       "Artículo 43. Actividades con música, entretenimiento u "
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "novedosos": [
@@ -68795,6 +69059,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "nociva": [
@@ -69483,6 +69765,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-76",
       "Artículo 76. Infracciones en materia de protección a la"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-101",
+      "Artículo 101. Contaminación de aguas."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-23",
+      "Artículo 23. Tabaco, alcohol y otras sustancias nocivas"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-38",
+      "Artículo 38. Daños en las especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "novedad": [
@@ -69833,6 +70145,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "novedosas": [
@@ -70321,6 +70639,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-172",
       "Artículo 172. Del Defensor de la cadena alimentaria."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de las quejas."
     ]
   ],
   "nominaciones": [
@@ -70723,6 +71047,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen horario del alumbrado."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
     ]
   ],
   "novatorios": [
@@ -71621,6 +71963,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Actividades y proyectos sujetos a autoriza"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Generalitat."
     ]
   ],
   "notificarselos": [
@@ -73843,6 +74191,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas legitimadas."
     ]
   ],
   "norteamerica": [
@@ -74593,6 +74947,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-56",
       "Artículo 56. Sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de sanciones."
     ]
   ],
   "novillos": [

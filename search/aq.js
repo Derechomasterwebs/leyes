@@ -167,6 +167,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "aquerenciamiento": [

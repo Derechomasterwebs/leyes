@@ -28391,6 +28391,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y competencias."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-57",
+      "Artículo 57. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-141",
+      "Artículo 141. Principios orientadores de la gestión eco"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-12",
+      "Artículo 12. De la formación para la ocupación."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-24",
+      "Artículo 24. Del personal docente y no docente."
     ]
   ],
   "ordenara": [
@@ -33485,6 +33521,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Programas y proyectos."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición de las academias."
     ]
   ],
   "organizan": [
@@ -47741,6 +47783,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Conceptos de fondo y colección."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title4",
+      "art-17",
+      "Artículo 17. Planes de seguridad."
     ]
   ],
   "organizaran": [
@@ -54809,6 +54857,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-48",
       "Artículo 48. Voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-6",
+      "Artículo 6. Consejo Académico."
     ]
   ],
   "oralmente": [
@@ -58695,6 +58749,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-157",
+      "Artículo 157. Expedición de las órdenes de pago."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-184",
+      "Artículo 184. Criterios de ordenación de pagos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title8",
+      "art-296",
+      "Artículo 296. Responsabilidad de los interventores y or"
     ]
   ],
   "originar": [
@@ -63175,6 +63253,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-156",
+      "Artículo 156. Competencias para la ordenación de pagos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-160",
+      "Artículo 160. Pagos indebidos."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-30",
+      "Artículo 30. Retención de pagos."
     ]
   ],
   "ordenandose": [
@@ -73417,6 +73513,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-30",
       "Artículo 30. Revocación de la autorización de los banco"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "ordenaciones": [
@@ -73665,6 +73773,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-31",
       "Artículo 31. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-156",
+      "Artículo 156. Competencias para la ordenación de pagos."
     ]
   ],
   "organizadoras": [
@@ -77241,6 +77355,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. El aprendizaje de la lengua de signos catal"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-14",
+      "Artículo 14. Presentación de la queja."
     ]
   ],
   "originaron": [
@@ -77735,6 +77855,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-40",
       "Artículo 40. Retención de pagos."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-30",
+      "Artículo 30. Retención de pagos."
     ]
   ],
   "ordeno": [
@@ -79241,6 +79367,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-57",
       "Artículo 57. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "ordenare": [
@@ -80507,6 +80645,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
     ]
   ],
   "originando": [
@@ -80581,6 +80725,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Calificación de las infracciones."
     ]
   ],
   "orientativa": [
@@ -80691,6 +80841,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Programación de actuaciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
     ]
   ],
   "orquesta": [
@@ -81629,6 +81785,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-52",
+      "Artículo 52. Procedimiento sancionador."
     ]
   ],
   "orientativo": [
@@ -84537,6 +84705,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-16",
       "Artículo 16. Asesoramiento y asistencia jurídica, socia"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-104",
+      "Artículo 104. Preparación del estado de ingresos."
     ]
   ],
   "ortopedica": [
@@ -85083,6 +85257,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-12",
+      "Artículo 12. De la formación para la ocupación."
     ]
   ],
   "organigrama": [
@@ -86705,6 +86885,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Sujetos de la mediación familiar."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-93",
+      "Artículo 93. Tratamiento de la información."
     ]
   ],
   "orlada": [
@@ -88041,6 +88233,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-42",
+      "Artículo 42. Medidas de protección en situaciones de ri"
     ]
   ],
   "ordenandole": [
@@ -88343,6 +88541,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-35",
+      "Artículo 35. Períodos hábiles."
     ]
   ],
   "ortoprotesicos": [
@@ -88737,6 +88941,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-58",
       "Artículo 58. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito de actuación de las Administraciones"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
     ]
   ],
   "oran": [
@@ -88927,6 +89143,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "orotava": [
@@ -89067,6 +89307,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-57",
       "Artículo 57. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "orece": [
@@ -91063,6 +91309,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen de personal."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-8",
+      "Artículo 8. Dirección General."
     ]
   ],
   "ordenarlo": [
@@ -91943,6 +92195,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-9",
+      "Artículo 9. La promoción."
     ]
   ],
   "orientandoles": [
@@ -92033,6 +92291,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-49",
       "Artículo 49. Inspección en materia de protección civil."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-33",
+      "Artículo 33. Inspección de consumo."
     ]
   ],
   "ornitologia": [
@@ -92481,6 +92745,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-68",
+      "Artículo 68. Régimen de visitas."
     ]
   ],
   "organizaren": [
@@ -92761,6 +93031,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "ortoprotesis": [

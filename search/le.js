@@ -1167,6 +1167,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-16",
       "Artículo 16. Bienes especiales."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-54",
+      "Artículo 54. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "les": [
@@ -14649,6 +14673,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-53",
       "Artículo 53. Inspección, vigilancia y control."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-23",
+      "Artículo 23. Resultado de las consultas previas."
     ]
   ],
   "lenguaje": [
@@ -29463,6 +29493,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-168",
       "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title5",
+      "art-121",
+      "Artículo 121. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-160",
+      "Artículo 160. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Calificación de las infracciones."
     ]
   ],
   "lenguas": [
@@ -32043,6 +32091,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title2",
+      "art-6",
+      "Artículo 6. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title4",
+      "art-15",
+      "Artículo 15. Mantenimiento de la iniciativa en caso de "
     ]
   ],
   "legitimos": [
@@ -36843,6 +36903,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-95",
       "Artículo 95. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-74",
+      "Artículo 74. Suministro de agua y energía."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-30",
+      "Artículo 30. Retención de pagos."
     ]
   ],
   "levantandose": [
@@ -41739,6 +41811,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-40",
       "Artículo 40. Apertura de botiquines farmacéuticos."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title6",
+      "art-26",
+      "Artículo 26. De la educación y la formación no presenci"
     ]
   ],
   "lesa": [
@@ -45051,6 +45129,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-282",
+      "Artículo 282."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-305",
+      "Artículo 305."
     ]
   ],
   "lesionen": [
@@ -49465,6 +49597,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. Recepción de los bienes."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-65",
+      "Artículo 65. Procedimiento para la desafectación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-70",
+      "Artículo 70. Desadscripción."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-99",
+      "Artículo 99. Procedimiento para la desafectación de los"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-108",
+      "Artículo 108. Recepción de los bienes."
     ]
   ],
   "legatarios": [
@@ -51063,6 +51219,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-35",
       "Artículo 35. Alteración de fondos, márgenes y riberas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "levantarla": [
@@ -53363,6 +53525,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-30",
       "Artículo 30. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-112",
+      "Artículo 112. Colaboración del personal al servicio de "
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title4",
+      "art-134",
+      "Artículo 134. Colaboración del personal al servicio de "
     ]
   ],
   "lento": [
@@ -54011,6 +54185,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Daños en las viviendas de las personas fís"
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "legitiman": [
@@ -55379,6 +55559,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Sucesión universal y particular."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "leidas": [
@@ -55423,6 +55609,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-14",
+      "Artículo 14. Presentación de la queja."
     ]
   ],
   "lecturas": [
@@ -59011,6 +59203,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-89",
       "Artículo 89. Inicio de la actividad."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-26",
+      "Artículo 26. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-36",
+      "Artículo 36. Colaboración con la inspección de consumo."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-91",
+      "Artículo 91. Comisos."
     ]
   ],
   "leader": [
@@ -59287,6 +59497,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyectos ejecutables."
     ]
   ],
   "levantase": [
@@ -59837,6 +60053,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-39",
       "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de la Junta."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición de la Comisión Rectora."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "ley38": [
@@ -61817,6 +62057,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos y Apuestas de Navarra."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes de los presentadores y directores "
     ]
   ],
   "lema": [
@@ -63095,6 +63341,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-34",
       "Artículo 34. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes de los presentadores y directores "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-101",
+      "Artículo 101. Contaminación de aguas."
     ]
   ],
   "leonardo": [
@@ -63583,6 +63841,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-39",
       "Artículo 39. Potestad de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-109",
+      "Artículo 109. Potestad de desahucio."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-30",
+      "Artículo 30. Potestad de desahucio."
     ]
   ],
   "legionaria": [
@@ -65281,6 +65551,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-114",
       "Artículo 114. Cónyuge viudo o miembro superviviente de "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-227",
+      "Artículo 227."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-245",
+      "Artículo 245."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-278",
+      "Artículo 278."
     ]
   ],
   "legarse": [
@@ -65543,6 +65855,78 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-70",
       "Artículo 70. Troncalidad y sucesión forzosa."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-224",
+      "Artículo 224."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-226",
+      "Artículo 226."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-231",
+      "Artículo 231."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-245",
+      "Artículo 245."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-247",
+      "Artículo 247."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-262",
+      "Artículo 262."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "legarla": [
@@ -65719,6 +66103,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-451-7",
       "Artículo 451-7. Atribución a título de herencia o de le"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-207",
+      "Artículo 207."
     ]
   ],
   "legare": [
@@ -68807,6 +69197,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-54",
       "Artículo 54. Adopción."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-48",
+      "Artículo 48. Medidas preventivas."
     ]
   ],
   "lesbofeministas": [
@@ -69319,6 +69715,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-48",
       "Artículo 48. Proyecto de ruta senderista."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-45",
+      "Artículo 45. Informe ambiental y evaluación de repercus"
     ]
   ],
   "legalizarlas": [
@@ -70425,6 +70827,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "legio": [
@@ -70511,6 +70919,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. De los lectores y lectoras."
+    ]
+  ],
+  "legislar": [
+    [
+      "BOE-A-2006-4591",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la iniciativa legislativa popular"
     ]
   ]
 };

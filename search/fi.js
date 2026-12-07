@@ -41293,6 +41293,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes de los voluntarios."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "firmeza": [
@@ -61125,6 +61131,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-42",
       "Artículo 42. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
     ]
   ],
   "firmas": [
@@ -62815,6 +62827,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Duración del mandato de los miembros del Co"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-86",
+      "Artículo 86. Fase de informe de sostenibilidad ambienta"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-10",
+      "Artículo 10. Duración del mandato."
     ]
   ],
   "fijando": [
@@ -68025,6 +68049,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-81",
       "Artículo 81. Cooperativas de segundo y ulterior grado. "
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "fiscalizacion": [
@@ -68983,6 +69013,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-97",
       "Artículo 97. Contenido de los estatutos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-131",
+      "Artículo 131. Créditos extraordinarios y suplementos de"
     ]
   ],
   "financiarse": [
@@ -71155,6 +71191,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Acta final de la mediación familiar."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title5",
+      "art-16",
+      "Artículo 16. Desarrollo del procedimiento."
     ]
   ],
   "fiscalizador": [
@@ -71337,6 +71379,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title6",
+      "art-63",
+      "Artículo 63. Ejecución y control presupuestario."
     ]
   ],
   "fiscalizadora": [
@@ -71999,6 +72047,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-29",
       "Artículo 29. Auditores."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title7",
+      "art-68",
+      "Artículo 68. Régimen económico."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia para la resolución del procedi"
     ]
   ],
   "filosoficas": [
@@ -72615,6 +72675,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Materias."
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Pleno."
     ]
   ],
   "figuras": [
@@ -78855,6 +78921,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-65",
       "Artículo 65. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-61",
+      "Artículo 61. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-66",
+      "Artículo 66. Normas de Protección."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-70",
+      "Artículo 70. Procedimiento de aprobación."
     ]
   ],
   "fiabilidad": [
@@ -91035,6 +91119,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-16",
       "Artículo 16. Cooperación en la edición."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-26",
+      "Artículo 26. Publicidad dirigida a menores."
     ]
   ],
   "fitosanitario": [
@@ -94439,6 +94535,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-53",
       "Artículo 53. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-7",
+      "Artículo 7. Zonificación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-8",
+      "Artículo 8. Ayudas públicas al audiovisual."
     ]
   ],
   "finalizada": [
@@ -98991,6 +99099,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-37",
       "Artículo 37. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia para la resolución del procedi"
     ]
   ],
   "finalizaran": [
@@ -99239,6 +99353,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Modalidades del procedimiento."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title4",
+      "art-41",
+      "Artículo 41. Del procedimiento de control financiero."
     ]
   ],
   "fijase": [
@@ -101635,6 +101755,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-29",
       "Artículo 29. Presupuesto."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "finalizando": [
@@ -101861,6 +101987,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
     ]
   ],
   "finalizase": [
@@ -102441,6 +102573,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Informes."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-258",
+      "Artículo 258. Fiscalización e intervención previas de r"
     ]
   ],
   "fiscalizaciones": [
@@ -103551,6 +103689,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sobre el patrimonio natural."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-40",
+      "Artículo 40. Caza con fines científicos."
     ]
   ],
   "filmaciones": [
@@ -106593,6 +106743,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-70",
       "Artículo 70. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-107",
+      "Artículo 107. Prórroga de los presupuestos generales."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-110",
+      "Artículo 110. Contabilización presupuestaria de los gas"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-111",
+      "Artículo 111. Autorizaciones y compromisos de gastos co"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-123",
+      "Artículo 123. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-128",
+      "Artículo 128. Minoraciones de crédito."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title6",
+      "art-60",
+      "Artículo 60. El Plan de inversiones universitarias."
     ]
   ],
   "fisionables": [
@@ -107559,6 +107745,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-32",
       "Artículo 32. Capacidad jurídica y ejercicio del poder t"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-241",
+      "Artículo 241."
     ]
   ],
   "fiduciario": [
@@ -112475,6 +112667,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Información personalizada."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "firmando": [
@@ -118653,6 +118851,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Criterios de intervención en bienes mueble"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "filio": [
@@ -118945,6 +119149,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "files": [
@@ -119005,6 +119221,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title2",
+      "art-7",
+      "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
     ]
   ],
   "fijaron": [
@@ -119717,6 +119939,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "fitogeograficas": [

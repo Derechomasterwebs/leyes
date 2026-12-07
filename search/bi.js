@@ -15885,6 +15885,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-53",
       "Artículo 53. Depósito forzoso de fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-27",
+      "Artículo 27. Extinción de las academias."
     ]
   ],
   "biometricos": [
@@ -32085,6 +32091,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de la protección de los espacios "
     ]
   ],
   "bioquimica": [
@@ -32627,6 +32639,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-92",
       "Artículo 92. Caracterización y delimitación de los hábi"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-22",
+      "Artículo 22. Declaración de Zonas de Especial Protecció"
     ]
   ],
   "big": [
@@ -35103,6 +35121,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Guía técnica para la mejora de la eficienci"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento e impulso de la calidad"
     ]
   ],
   "bigote": [
@@ -35341,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes comarcales de aprovechamiento cineg"
     ]
   ],
   "biotransformacion": [
@@ -37507,6 +37537,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-23",
+      "Artículo 23. Refugios de fauna."
     ]
   ],
   "biometanizables": [
@@ -37827,6 +37863,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-43",
       "Artículo 43. De la pesca intensiva."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de las aguas por su régimen "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-38",
+      "Artículo 38. Daños en las especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-58",
+      "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "bizkargi": [
@@ -37931,6 +37997,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-38",
       "Artículo 38. La Comisión Técnica de Bibliotecas de las "
+    ]
+  ],
+  "bioecologico": [
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-51",
+      "Artículo 51. Caudal ecológico mínimo."
     ]
   ]
 };

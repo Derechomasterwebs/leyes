@@ -3465,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "localizacion": [
@@ -8521,6 +8527,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-56",
       "Artículo 56. Principios de actuación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "localizara": [
@@ -10597,6 +10615,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Contrato de gestión y plan de acción anual."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-278-bis",
+      "Artículo 278 bis. Supervisión continua del sector públi"
     ]
   ],
   "logro": [
@@ -12319,6 +12343,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitud de aprobación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "lonjas": [
@@ -13571,6 +13601,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-47",
       "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-15",
+      "Artículo 15. Cotos sociales."
     ]
   ],
   "localizadas": [
@@ -14059,6 +14095,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-21",
       "Artículo 21. Horario de atención al público."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencia sancionadora de los municipios"
     ]
   ],
   "logra": [
@@ -16039,6 +16081,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-14943",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-14943",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "log": [
@@ -17869,6 +17923,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-37",
       "Artículo 37. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-9",
+      "Artículo 9. Estímulo de la investigación y la formación"
     ]
   ],
   "longitudinal": [
@@ -18671,6 +18731,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. El Consejo Asesor en materia de Ahorro y C"
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "locomocion": [
@@ -19251,6 +19323,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-10",
+      "Artículo 10. Extinción de la garantía."
     ]
   ],
   "longitud": [
@@ -20753,6 +20831,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-63",
       "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-20",
+      "Artículo 20. Permisos de pesca para cotos."
     ]
   ],
   "losas": [
@@ -24591,6 +24675,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-35",
       "Artículo 35. Prohibición de procedimientos masivos o no"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-38",
+      "Artículo 38. Prohibición de instrumentos de captura y m"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "locomotores": [
@@ -25905,6 +26013,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "logrando": [
@@ -26229,6 +26343,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Voluntariedad de la colegiación."
+    ],
+    [
+      "BOE-A-2006-14943",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "logopedia": [
@@ -26366,6 +26486,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     ],
     [
       "BOE-A-2010-4677",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-14943",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -27325,6 +27451,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-5",
+      "Artículo 5. Perfil de calidad."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title4",
+      "art-28",
+      "Artículo 28. Clases de Infracciones."
     ]
   ],
   "login": [
@@ -28623,6 +28767,22 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "lose": [
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-171",
+      "Artículo 171. Caja General de Depósitos."
+    ]
+  ],
+  "losetas": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ]
 };

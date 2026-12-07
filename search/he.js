@@ -12845,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-118",
       "Artículo 118. Reserva sobre bienes adquiridos de descen"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-103",
+      "Artículo 103. Criterios de selección entre solicitantes"
     ]
   ],
   "heligoland": [
@@ -14367,6 +14373,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-96",
       "Artículo 96. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "hereditaria": [
@@ -14849,6 +14867,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-70",
       "Artículo 70. Autoliquidaciones parciales a cuenta."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-296",
+      "Artículo 296."
     ]
   ],
   "hereditario": [
@@ -15475,6 +15523,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-21",
       "Artículo 21. Derecho de preferente adjudicación del uso"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-243",
+      "Artículo 243."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-304",
+      "Artículo 304."
     ]
   ],
   "heredera": [
@@ -16213,6 +16291,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-21",
       "Artículo 21. Responsables."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-246",
+      "Artículo 246."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-304",
+      "Artículo 304."
     ]
   ],
   "hermanas": [
@@ -18203,6 +18293,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 11/1986, de 11 de di"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "heridas": [
@@ -19173,6 +19269,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Universitario Valenciano."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "hembra": [
@@ -20051,6 +20153,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "herido": [
@@ -20571,6 +20685,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-70",
       "Artículo 70. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-267",
+      "Artículo 267."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-268",
+      "Artículo 268."
     ]
   ],
   "hermetica": [
@@ -20781,6 +20907,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
     ]
   ],
   "heterogeneo": [
@@ -21705,6 +21837,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title25",
       "art-956",
       "Artículo 956."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-267",
+      "Artículo 267."
     ]
   ],
   "heredados": [
@@ -21755,6 +21893,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-21",
       "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-269",
+      "Artículo 269."
     ]
   ],
   "heredado": [
@@ -21927,6 +22071,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "hevc": [
@@ -23055,6 +23205,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-22",
       "Artículo 22. Tipificación y prescripción de infraccione"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
     ]
   ],
   "henos": [
@@ -23467,6 +23641,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "hemocomponentes": [
@@ -24235,6 +24415,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-46",
+      "Artículo 46. Enfermedades y epizootias."
     ]
   ],
   "hematoma": [
@@ -24935,6 +25121,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-19",
       "Artículo 19. Medios para hacer efectivas las modalidade"
+    ]
+  ],
+  "herdeiros": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ]
+  ],
+  "herreruela": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

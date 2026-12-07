@@ -40007,6 +40007,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-48",
+      "Artículo 48. Categorías jurídicas de protección."
     ]
   ],
   "cargadas": [
@@ -48789,6 +48795,84 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Captura y suelta."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-92",
+      "Artículo 92. Uso de la caña."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-106",
+      "Artículo 106. Distancias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-18",
+      "Artículo 18. Autorizaciones para artes y medios especia"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-28",
+      "Artículo 28. Formas de practicar la pesca. Pesca tradic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-41",
+      "Artículo 41. Pesca en canales de derivación."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-42",
+      "Artículo 42. Distancias en presas y escalas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-45",
+      "Artículo 45. Pesca con red."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "carnicas": [
@@ -50315,6 +50399,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "carne": [
@@ -52639,6 +52735,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-82",
       "Artículo 82. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-36",
+      "Artículo 36. Dimensiones mínimas."
     ]
   ],
   "canas": [
@@ -52761,6 +52863,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-92",
+      "Artículo 92. Uso de la caña."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-91",
+      "Artículo 91. Comisos."
     ]
   ],
   "cancelaciones": [
@@ -61231,6 +61387,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-11",
+      "Artículo 11. Exclusión de especies amenazadas."
     ]
   ],
   "capturar": [
@@ -61581,6 +61743,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-77",
+      "Artículo 77. Pesca fluvial."
     ]
   ],
   "canceladas": [
@@ -64519,6 +64705,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Los principios rectores del sistema educati"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-19",
+      "Artículo 19. Convenios de adscripción."
     ]
   ],
   "caracterizan": [
@@ -65055,6 +65253,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-25",
       "Artículo 25. Procedimientos de modificación de los dato"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de profesión titulada."
     ]
   ],
   "calificaciones": [
@@ -67185,6 +67389,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "calendario": [
@@ -69837,6 +70047,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "capaciten": [
@@ -81403,6 +81625,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-46",
+      "Artículo 46. Aprobación y modificación de los estatutos"
     ]
   ],
   "causadas": [
@@ -93001,6 +93229,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-63",
       "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas de conservación de la Red Ecológic"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-103",
+      "Artículo 103. Criterios de selección entre solicitantes"
     ]
   ],
   "carpetas": [
@@ -93075,6 +93315,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Colaboración."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "caravana": [
@@ -98161,6 +98407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-57",
       "Artículo 57. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-118",
+      "Artículo 118. Ocupación de espacios en edificios admini"
     ]
   ],
   "canje": [
@@ -109941,6 +110193,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen General de Garantías."
     ]
   ],
   "cataluna": [
@@ -113009,6 +113267,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-24",
       "Artículo 24. Obligación de financiación de películas y "
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas legitimadas."
     ]
   ],
   "catalanas": [
@@ -121017,6 +121281,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calcular": [
@@ -124859,6 +125129,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-30",
+      "Artículo 30. Costas y gastos."
     ]
   ],
   "carencias": [
@@ -137893,6 +138169,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "calidades": [
@@ -138799,6 +139081,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-9",
+      "Artículo 9. Deducciones de la cuota y cuota líquida."
     ]
   ],
   "calificara": [
@@ -140761,6 +141049,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-76",
+      "Artículo 76. Autoridades competentes."
     ]
   ],
   "causales": [
@@ -144309,6 +144603,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen patrimonial de las instituciones pr"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica de los recursos piscíco"
     ]
   ],
   "cancelen": [
@@ -151943,6 +152243,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades autorizables. Régimen d"
     ]
   ],
   "carpinteria": [
@@ -159835,6 +160141,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-12",
+      "Artículo 12. Entrega de las firmas."
     ]
   ],
   "cargados": [
@@ -160173,6 +160485,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "cartones": [
@@ -161427,6 +161745,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la Tasa 41 por ocupación d"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "calle": [
@@ -163081,6 +163405,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-57",
       "Artículo 57. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-118",
+      "Artículo 118. Ocupación de espacios en edificios admini"
     ]
   ],
   "cadiz": [
@@ -163659,6 +163989,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2006-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "cartulinas": [
@@ -166343,6 +166679,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-29",
       "Artículo 29. Fomento de la cooperación al desarrollo en"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-7",
+      "Artículo 7. De la igualdad."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito de actuación de las Administracione"
     ]
   ],
   "calificador": [
@@ -168189,6 +168537,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Proyecto Cultural de Castellón, SA (PCC)."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-27",
+      "Artículo 27. Comisión."
     ]
   ],
   "caben": [
@@ -169205,6 +169559,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-12",
+      "Artículo 12. De la formación para la ocupación."
     ]
   ],
   "casados": [
@@ -170681,6 +171047,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-28",
       "Artículo 28. Información en materia de vivienda."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "califiquen": [
@@ -171211,6 +171583,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-59",
       "Artículo 59. Medidas de promoción y fomento."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "castigado": [
@@ -180325,6 +180703,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10-decies",
       "Articulo 10 decies. Carpeta Digital UNAI"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de control de calidad."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-16",
+      "Artículo 16. Carpeta de la Calidad."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-17",
+      "Artículo 17. Carpeta de Uso, Mantenimiento y Emergencia"
     ]
   ],
   "cabrera": [
@@ -180375,6 +180771,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "castillo": [
@@ -180601,6 +181003,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-37",
       "Artículo 37. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-23",
+      "Artículo 23. Concesión directa."
     ]
   ],
   "canarios": [
@@ -183491,6 +183899,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Consentimiento informado por representación"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligados al reintegro."
     ]
   ],
   "causahabientes": [
@@ -185847,6 +186261,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title5",
+      "art-53",
+      "Artículo 53. Otras medidas."
     ]
   ],
   "catedras": [
@@ -188953,6 +189373,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-48",
       "Artículo 48. Sistema de Información sobre servicios soc"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-62",
+      "Artículo 62. Vigencia y revisión."
     ]
   ],
   "cartograficas": [
@@ -190395,6 +190821,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-29",
       "Artículo 29. Derecho de rescate."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-213",
+      "Artículo 213."
     ]
   ],
   "calamidad": [
@@ -191839,6 +192277,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "caducado": [
@@ -193345,6 +193789,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento de Integración en el Sistema"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-2",
+      "Artículo 2. El sistema universitario de la Región de Mu"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "catedraticas": [
@@ -195629,6 +196085,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-28",
       "Artículo 28. Plan Forestal de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-46",
+      "Artículo 46. Seguimiento y ejecución."
     ]
   ],
   "causantes": [
@@ -197549,6 +198011,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "cante": [
@@ -198131,6 +198599,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "calculadas": [
@@ -205357,6 +205831,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuación pública en materia de gestión de "
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-18",
+      "Artículo 18. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-33",
+      "Artículo 33. Sensibilización de la población."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "carbonico": [
@@ -205951,6 +206449,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "carroceria": [
@@ -207043,6 +207553,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de fomento e impulso de la calidad"
     ]
   ],
   "calculan": [
@@ -207277,6 +207793,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-39",
       "Artículo 39. Inscripción de las sanciones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title8",
+      "art-300",
+      "Artículo 300. Régimen de la indemnización."
     ]
   ],
   "cambiasen": [
@@ -207695,6 +208217,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-12442",
+      "title1",
+      "art-9",
+      "Artículo 9. Extinción de las Cámaras de la Propiedad Ur"
     ]
   ],
   "calcularla": [
@@ -208767,6 +209295,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "cambiaria": [
@@ -213889,6 +214447,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
     ]
   ],
   "caracterizaciones": [
@@ -214415,6 +214985,66 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-39",
+      "Artículo 39. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de emergencia cinegética temporal."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-97",
+      "Artículo 97. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-12",
+      "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-28",
+      "Artículo 28. Formas de practicar la pesca. Pesca tradic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-91",
+      "Artículo 91. Comisos."
     ]
   ],
   "caramelos": [
@@ -219629,6 +220259,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-39",
       "Artículo 39. Información e investigación piscícolas."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-46",
+      "Artículo 46. Naturalización de ejemplares de fauna silv"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-40",
+      "Artículo 40. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-48",
+      "Artículo 48. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-12",
+      "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "canalizados": [
@@ -220227,6 +220899,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Sistema de Información al Ciudadano."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de participación y colaboración."
     ]
   ],
   "cafeteria": [
@@ -220555,6 +221233,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-9",
+      "Artículo 9. Estímulo de la investigación y la formación"
     ]
   ],
   "cableados": [
@@ -223831,6 +224515,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "cantabrico": [
@@ -225777,6 +226467,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de parcelas inedificables y f"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-19",
+      "Artículo 19. Procedimiento de investigación."
     ]
   ],
   "castigo": [
@@ -227513,6 +228209,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección integral de los ecosistemas fluv"
     ]
   ],
   "canamo": [
@@ -229221,6 +229923,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. El catálogo de servicios sociales de Casti"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-49",
+      "Artículo 49. Concepto."
     ]
   ],
   "canalizan": [
@@ -233503,6 +234211,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-48",
+      "Artículo 48. Procedimiento."
     ]
   ],
   "calzadas": [
@@ -233931,6 +234645,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-47",
       "Artículo 47. Pasos superiores."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Características fotométricas de los pavimen"
     ]
   ],
   "carecieren": [
@@ -235085,6 +235805,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-48",
       "Artículo 48. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones propias."
     ]
   ],
   "carguero": [
@@ -238811,6 +239537,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "cardumenes": [
@@ -238977,6 +239709,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "calarse": [
@@ -239275,6 +240019,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-91",
+      "Artículo 91. Comisos."
     ]
   ],
   "carnosos": [
@@ -242079,6 +242829,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido del Patrimonio Documental de Extr"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cargamentos": [
@@ -242365,6 +243121,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-155",
       "Artículo 155. Socios, órganos y derecho de voto."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "canela": [
@@ -242917,6 +243679,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "cargando": [
@@ -243691,6 +244459,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. La Red de Carreteras del Principado de Astu"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-46",
+      "Artículo 46. Transición progresiva hacia la tecnología "
     ]
   ],
   "careciesen": [
@@ -243797,6 +244571,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "canoas": [
@@ -244661,6 +245441,96 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-89",
+      "Artículo 89. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-3",
+      "Artículo 3. Titularidad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-6",
+      "Artículo 6. Cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-28",
+      "Artículo 28. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-45",
+      "Artículo 45. Protección de los cultivos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-58",
+      "Artículo 58. Ejercicio de la caza por parte del persona"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "cacle": [
@@ -244765,6 +245635,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-35",
+      "Artículo 35. Modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "calculase": [
@@ -247543,6 +248443,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cachorros": [
@@ -249085,6 +249991,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-9",
+      "Artículo 9. Deducciones de la cuota y cuota líquida."
     ]
   ],
   "capitalinas": [
@@ -250291,6 +251203,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "capitalicen": [
@@ -251109,6 +252027,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción de pescar."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cazadores": [
@@ -251885,6 +252815,108 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-6",
+      "Artículo 6. Cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-13",
+      "Artículo 13. Cotos de sociedades locales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-14",
+      "Artículo 14. Cotos particulares."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-15",
+      "Artículo 15. Cotos sociales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-16",
+      "Artículo 16. Cotos públicos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-18",
+      "Artículo 18. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-19",
+      "Artículo 19. Terrenos gestionados de aprovechamiento co"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-30",
+      "Artículo 30. Pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-46",
+      "Artículo 46. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-50",
+      "Artículo 50. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-55",
+      "Artículo 55. De las entidades colaboradoras, asociacion"
     ]
   ],
   "campeo": [
@@ -251941,6 +252973,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "cabaneras": [
@@ -252387,6 +253431,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
     ]
   ],
   "cancerigeno": [
@@ -256211,6 +257261,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de árboles monumentales y singular"
     ]
   ],
   "capte": [
@@ -256981,6 +258037,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "cazadas": [
@@ -257669,6 +258731,102 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-92",
       "Artículo 92. Retirada y devolución de armas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-3",
+      "Artículo 3. Titularidad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-6",
+      "Artículo 6. Cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y deberes del cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-27",
+      "Artículo 27. Orden general y resolución anual de vedas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-28",
+      "Artículo 28. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-50",
+      "Artículo 50. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-51",
+      "Artículo 51. Seguro obligatorio."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "caceria": [
@@ -258447,6 +259605,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18",
       "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo de Seguridad Ciudadana."
     ]
   ],
   "catadores": [
@@ -258573,6 +259737,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-127",
       "Artículo 127. Requisitos de organización y funcionamien"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "casaran": [
@@ -258657,6 +259827,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-39",
+      "Artículo 39. Recursos e intervención judicial."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-11",
+      "Artículo 11. Exclusión de especies amenazadas."
     ]
   ],
   "calcio": [
@@ -258965,6 +260147,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-41",
       "Artículo 41. Anillamiento y marcado de especies cinegét"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "calostro": [
@@ -259947,6 +261135,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
     ]
   ],
   "causarlo": [
@@ -260803,6 +261997,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "caed": [
@@ -262291,6 +263503,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-28",
       "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-96",
+      "Artículo 96. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-36",
+      "Artículo 36. Dimensiones mínimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-41",
+      "Artículo 41. Pesca en canales de derivación."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "caias": [
@@ -262707,6 +263973,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y deberes del cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "calumniare": [
@@ -263309,6 +264587,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "caballista": [
@@ -265061,6 +266351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "campesinas": [
@@ -265465,6 +266761,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "catenarias": [
@@ -265999,6 +267301,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "calibradores": [
@@ -267821,6 +269129,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "capataces": [
@@ -269183,6 +270497,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-274",
+      "Artículo 274. Objeto de la auditoría pública."
     ]
   ],
   "calc": [
@@ -271079,6 +272399,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-23",
       "Artículo 23. Plan de Atención Social."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-43",
+      "Artículo 43. Prestaciones económicas o en especie."
     ]
   ],
   "callejones": [
@@ -271765,6 +273091,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
     ]
   ],
   "caran": [
@@ -272483,6 +273815,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "cazadoras": [
@@ -273137,6 +274481,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-28",
       "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-12",
+      "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-28",
+      "Artículo 28. Formas de practicar la pesca. Pesca tradic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "canten": [
@@ -275451,6 +276819,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "campa": [
@@ -275527,6 +276901,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
     ]
   ],
   "carmenes": [
@@ -275727,6 +277107,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-40",
+      "Artículo 40. Caza con fines científicos."
     ]
   ],
   "castellfollit": [
@@ -275851,6 +277237,80 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-38",
       "Artículo 38. La Comisión Técnica de Bibliotecas de las "
+    ]
+  ],
+  "canizo": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "carbajo": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "cabrerae": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "calatrucha": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "carriego": [
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ]
+  ],
+  "calen": [
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-18",
+      "Artículo 18. Autorizaciones para artes y medios especia"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-45",
+      "Artículo 45. Pesca con red."
+    ]
+  ],
+  "candiles": [
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ]
 };

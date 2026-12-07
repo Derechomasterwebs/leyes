@@ -1041,6 +1041,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-94",
       "Artículo 94. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-47",
+      "Artículo 47. Adquisiciones mediante herencia, legado o "
     ]
   ],
   "oneroso": [
@@ -5197,6 +5203,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantía del pluralismo y de la participac"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-39",
+      "Artículo 39. Canales de Televisión Digital Local."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-43",
+      "Artículo 43. Programas en régimen de gestión indirecta."
     ]
   ],
   "ondeara": [
@@ -5609,6 +5627,42 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-40",
       "Artículo 40. Los agentes de la cooperación en la Región"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-19",
+      "Artículo 19. La Agencia Asturiana de Cooperación al Des"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-20",
+      "Artículo 20. El Consejo Asturiano de Cooperación al Des"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-23",
+      "Artículo 23. Agentes de cooperación."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-24",
+      "Artículo 24. Las ONGD."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-26",
+      "Artículo 26. Educación, sensibilización e información."
     ]
   ],
   "ona2": [
@@ -6047,6 +6101,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "oncologica": [

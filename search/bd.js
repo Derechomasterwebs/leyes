@@ -337,6 +337,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title5",
       "art-21",
       "Artículo 21. Seguimiento de los proyectos."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
     ]
   ],
   "bda": [

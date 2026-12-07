@@ -17935,6 +17935,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos de los locales de las oficinas "
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-45",
+      "Artículo 45. Autonomía estatutaria y democracia interna"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-62",
+      "Artículo 62. Autonomía estatutaria y contenido de los e"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title7",
+      "art-68",
+      "Artículo 68. Régimen económico."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-20",
+      "Artículo 20. Clases de planes."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-45",
+      "Artículo 45. Los municipios."
     ]
   ],
   "eliminar": [
@@ -28729,6 +28759,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-87",
       "Artículo 87. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "elegiran": [
@@ -38587,6 +38623,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Autorización de instalaciones de interés g"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-20",
+      "Artículo 20"
     ]
   ],
   "eluda": [
@@ -44131,6 +44173,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-57",
       "Artículo 57. Tarifa."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-4",
+      "Artículo 4. El Director General: nombramiento y funcion"
     ]
   ],
   "elegible": [
@@ -57243,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones en materia de documentación, "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-129",
+      "Artículo 129. Ampliaciones de crédito."
     ]
   ],
   "eliminen": [
@@ -59049,6 +59103,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Proposición de candidaturas y paridad."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de elegibilidad."
     ]
   ],
   "elusion": [
@@ -59917,6 +59977,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-53",
       "Artículo 53. Estatutos."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-9",
+      "Artículo 9. La Comisión Académica: composición y funcio"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-42",
+      "Artículo 42. Consejería competente en materia de emerge"
     ]
   ],
   "eliminarse": [
@@ -60579,6 +60651,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
     ]
   ],
   "electroliticos": [
@@ -64787,6 +64865,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-16",
       "Artículo 16. Elaboración de los estudios de opinión ele"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-87",
+      "Artículo 87. Procedimiento de preparación de los escena"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes territoriales."
     ]
   ],
   "eligiendo": [
@@ -70287,6 +70377,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-26",
       "Artículo 26. Obligaciones de los importadores privados."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title3",
+      "art-31",
+      "Artículo 31. El presupuesto."
     ]
   ],
   "elaboraron": [
@@ -70697,6 +70793,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "elec": [
@@ -71259,6 +71385,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "electroencefalogramas": [
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ]
 };

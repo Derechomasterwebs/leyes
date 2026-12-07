@@ -6105,6 +6105,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Industrias y edificios industriales."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-60",
+      "Artículo 60. Lavado de objetos y vehículos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "laboratorios": [
@@ -12081,6 +12099,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos y masas de agua."
     ]
   ],
   "lagunas": [
@@ -12689,6 +12713,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos y masas de agua."
     ]
   ],
   "laboratorio": [
@@ -14967,6 +15021,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación y categorización de suelos c"
+    ],
+    [
+      "BOE-A-2006-8646",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2006-8646",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "lanzamientos": [
@@ -15761,6 +15827,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "lamina": [
@@ -18445,6 +18529,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-38",
       "Artículo 38. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-60",
+      "Artículo 60. Multas coercitivas."
     ]
   ],
   "laminada": [
@@ -18499,6 +18595,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "lacas": [
@@ -19019,6 +19127,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-90",
       "Artículo 90. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-78",
+      "Artículo 78. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-95",
+      "Artículo 95. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-23",
+      "Artículo 23. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-72",
+      "Artículo 72. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-89",
+      "Artículo 89. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -19411,6 +19549,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-35",
+      "Artículo 35. Modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "labrar": [
@@ -19479,6 +19641,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-108",
       "Artículo 108. Condiciones de alzado."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-213",
+      "Artículo 213."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-222",
+      "Artículo 222."
     ]
   ],
   "laboreo": [
@@ -21569,6 +21743,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-24",
       "Artículo 24. Obligación de financiación de películas y "
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "lacustres": [
@@ -22103,6 +22283,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Inmersión, traslado y suelta de especie"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
     ]
   ],
   "lazaretos": [
@@ -22315,6 +22507,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Usos permitidos en el área de interés arqu"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "lanzadera": [
@@ -24193,6 +24391,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "late": [
@@ -24579,6 +24783,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "labrantias": [
@@ -25151,6 +25367,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "laringotraqueitis": [
@@ -27227,6 +27449,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "lamparillas": [
@@ -28737,6 +28965,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-13",
       "Artículo 13. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
     ]
   ],
   "lavan": [
@@ -28753,6 +28987,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-15",
       "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ]
+  ],
+  "lampreana": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "lacerta": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "lazadas": [
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

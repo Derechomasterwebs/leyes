@@ -5601,6 +5601,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-119",
       "Artículo 119. Enajenación mediante adjudicación directa"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-2",
+      "Artículo 2. El sistema universitario de la Región de Mu"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios aplicables a las universidades p"
     ]
   ],
   "ignorancia": [
@@ -6559,6 +6589,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-6",
       "Artículo 6. Diseño, elaboración y difusión de campañas."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "igc": [
@@ -7621,6 +7657,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-12",
+      "Artículo 12. Especies pescables."
     ]
   ],
   "igualen": [
@@ -7755,6 +7797,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-10",
       "Artículo 10. Importe."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-12",
+      "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-37",
+      "Artículo 37. Número máximo de capturas por pescador."
     ]
   ],
   "igd": [
@@ -9047,6 +9107,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "igualados": [

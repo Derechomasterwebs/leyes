@@ -1319,6 +1319,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "jardin": [
@@ -2765,6 +2777,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "jarcia": [
@@ -4057,6 +4075,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ]
+  ],
+  "japonesas": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ]
 };

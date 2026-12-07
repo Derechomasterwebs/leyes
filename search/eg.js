@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title2",
       "art-10",
       "Artículo 10. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-14",
+      "Artículo 14. Creación y reconocimiento de universidades"
     ]
   ],
   "egbcj": [

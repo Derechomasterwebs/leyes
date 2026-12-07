@@ -4779,6 +4779,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-40-bis",
       "Artículo 40 bis. Gastos de tramitación anticipada."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-117",
+      "Artículo 117. Tramitación anticipada de expedientes de "
     ]
   ],
   "ulteriores": [
@@ -6069,6 +6075,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-17",
       "Artículo 17. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-58",
+      "Artículo 58. Competencia administrativa."
     ]
   ],
   "ultimacion": [
@@ -8749,6 +8761,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title9",
       "art-207",
       "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-11",
+      "Artículo 11. Impactos acumulativos o sinérgicos."
     ]
   ],
   "ultrapasarse": [
@@ -8879,6 +8897,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "ultrapasado": [
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-44",
+      "Artículo 44. Decisión."
     ]
   ]
 };

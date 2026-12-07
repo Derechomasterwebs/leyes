@@ -2339,6 +2339,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-14",
       "Artículo 14. Denominación de la asociación."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-200",
+      "Artículo 200. Avales de la Administración General."
     ]
   ],
   "uso": [
@@ -8217,6 +8223,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-6",
       "Artículo 6. Características de la información a suminis"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "usufructo": [
@@ -9333,6 +9351,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "usaran": [
@@ -11735,6 +11765,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-23",
       "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-233",
+      "Artículo 233."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-235",
+      "Artículo 235."
     ]
   ],
   "usufructos": [
@@ -12629,6 +12683,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-62",
       "Artículo 62. Contenido del acuerdo de autorización de u"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-76",
+      "Artículo 76. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-121",
+      "Artículo 121. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usual": [
@@ -13039,6 +13117,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-115-bis",
       "Artículo 115 bis. Aplazamiento de pago."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-60",
+      "Artículo 60. Aplazamiento de pago."
     ]
   ],
   "usura": [
@@ -13345,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-5",
       "Artículo 5. Ejercicio de la participación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "usa": [
@@ -14291,6 +14381,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-32",
       "Artículo 32. Recuperación de la posesión de los bienes "
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-28",
+      "Artículo 28. Ejercicio de la potestad de recuperación."
     ]
   ],
   "usarlas": [
@@ -14963,6 +15065,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-47",
       "Artículo 47. Los legitimarios."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-257",
+      "Artículo 257."
     ]
   ],
   "usarlo": [
@@ -15423,6 +15537,54 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-154",
       "Artículo 154. Infracciones."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-102",
+      "Artículo 102. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-106",
+      "Artículo 106. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-22",
+      "Artículo 22. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-27",
+      "Artículo 27. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-28",
+      "Artículo 28. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title5",
+      "art-138",
+      "Artículo 138. Infracciones."
     ]
   ],
   "usurpados": [
@@ -15479,6 +15641,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-32",
       "Artículo 32. Recuperación de la posesión de los bienes "
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-28",
+      "Artículo 28. Ejercicio de la potestad de recuperación."
     ]
   ],
   "usucapion": [
@@ -15709,6 +15883,54 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-35",
       "Artículo 35. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-16",
+      "Artículo 16. Modos de adquirir bienes y derechos."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-61",
+      "Artículo 61. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-42",
+      "Artículo 42. Modos de adquirir."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-44",
+      "Artículo 44. Adquisición por usucapión."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-95",
+      "Artículo 95. Forma de la afectación."
     ]
   ],
   "usuj": [
@@ -15815,6 +16037,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-561-23",
       "Artículo 561-23. Disposición en caso de necesidad."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-231",
+      "Artículo 231."
     ]
   ],
   "usufructuada": [
@@ -15881,6 +16109,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title19",
       "art-507",
       "Artículo 507."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-235",
+      "Artículo 235."
     ]
   ],
   "usare": [

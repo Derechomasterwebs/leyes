@@ -2535,6 +2535,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-78",
       "Artículo 78. Comunicación de la información y control a"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuota íntegra y tipos de gravamen."
     ]
   ],
   "kioto": [

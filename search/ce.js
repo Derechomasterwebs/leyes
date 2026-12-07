@@ -595,6 +595,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "ceuta": [
@@ -16549,6 +16555,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "censo": [
@@ -19777,6 +19831,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "certificara": [
@@ -30857,6 +30917,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-119",
       "Artículo 119. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-38",
+      "Artículo 38. Toma de muestras."
     ]
   ],
   "cesionario": [
@@ -34225,6 +34291,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-18",
       "Artículo 18. Delegación y apoderamientos."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title2",
+      "art-15",
+      "Artículo 15. Elección, duración y separación del cargo."
     ]
   ],
   "cerradas": [
@@ -39073,6 +39145,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-120",
       "Artículo 120. Régimen económico."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "cesionarias": [
@@ -40627,6 +40705,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-258",
+      "Artículo 258. Fiscalización e intervención previas de r"
     ]
   ],
   "celebrarlo": [
@@ -48889,6 +48973,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-79",
       "Artículo 79. Características de la formación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-19",
+      "Artículo 19. Adquisición onerosa de bienes y derechos."
     ]
   ],
   "cederan": [
@@ -49089,6 +49179,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "ceder": [
@@ -51195,6 +51291,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Zona Básica de servicios sociales."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-47",
+      "Artículo 47. Enajenación de bienes muebles de desecho."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-225",
+      "Artículo 225. Competencias de la Intervención General c"
     ]
   ],
   "centralizacion": [
@@ -51761,6 +51869,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-169",
+      "Artículo 169. Funciones del Tesoro."
     ]
   ],
   "celebro": [
@@ -55679,6 +55793,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "cerveza": [
@@ -58951,6 +59071,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-146",
       "Artículo 146. Cesión de bienes de las entidades institu"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-56",
+      "Artículo 56. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-86",
+      "Artículo 86. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-70",
+      "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-72",
+      "Artículo 72. Cesión de bienes de los organismos público"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-73",
+      "Artículo 73. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-132",
+      "Artículo 132. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "cedan": [
@@ -61529,6 +61697,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Etiqueta verde de productor de energía elé"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
     ]
   ],
   "centesima": [
@@ -65949,6 +66123,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Registro Regional de Entidades de Voluntar"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-48",
+      "Artículo 48. Medidas preventivas."
     ]
   ],
   "cesaron": [
@@ -68179,6 +68359,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-8",
+      "Artículo 8. Defensa de los derechos del menor."
     ]
   ],
   "celulares": [
@@ -69321,6 +69507,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Persona titular de la Dirección General de"
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-8",
+      "Artículo 8. Dirección General."
     ]
   ],
   "centraran": [
@@ -70891,6 +71083,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-140",
       "Artículo 140. Cesiones gratuitas de bienes muebles y de"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title2",
+      "art-7",
+      "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
     ]
   ],
   "cercanas": [
@@ -72871,6 +73069,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Usos permitidos en el área de interés arqu"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "cervezas": [
@@ -74505,6 +74715,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-226",
+      "Artículo 226. Organización contable."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "celestes": [
@@ -77875,6 +78097,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones formativas."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title3",
+      "art-16",
+      "Artículo 16. La Comisión de Coordinación de Policías Lo"
     ]
   ],
   "cerrara": [
@@ -79145,6 +79373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-41",
       "Artículo 41. Vinculación y titularidad del botiquín."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de las aguas por su régimen "
     ]
   ],
   "cederlas": [
@@ -80537,6 +80771,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title5",
+      "art-32",
+      "Artículo 32. Planes de aprovechamiento de las aguas lib"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title5",
+      "art-34",
+      "Artículo 34. Orden anual de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-35",
+      "Artículo 35. Períodos hábiles."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-39",
+      "Artículo 39. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "centralizadamente": [
@@ -83531,6 +83813,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
     ]
   ],
   "cerraran": [
@@ -83751,6 +84039,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos para el ejercicio de la pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "cestones": [
@@ -85517,6 +85817,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-36",
+      "Artículo 36. Otras modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "cer": [
@@ -86003,6 +86327,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-48",
       "Artículo 48. Expedición de certificados por los Ayuntam"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-33",
+      "Artículo 33. El Secretario."
     ]
   ],
   "cevhc": [
@@ -87197,6 +87527,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
     ]
   ],
   "cenira": [
@@ -87271,6 +87613,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen jurídico de las infraestructuras de"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de aprobación del gasto."
     ]
   ],
   "ceee": [
@@ -87673,6 +88021,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
     ]
   ],
   "centigramos": [
@@ -89065,6 +89419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-53",
       "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cebaderos": [
@@ -89181,6 +89541,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de emergencia cinegética temporal."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "cepa": [
@@ -89693,6 +90071,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad en televisión y televenta de be"
     ]
   ],
   "certificarlos": [
@@ -91607,6 +91991,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Domicilio social."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-45",
+      "Artículo 45. Enajenación onerosa de bienes muebles."
     ]
   ],
   "censurados": [
@@ -92047,6 +92437,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-69",
       "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-56",
+      "Artículo 56. Autoridades competentes y personal colabor"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-57",
+      "Artículo 57. Celadores privados de caza y celadores fed"
     ]
   ],
   "ceacog": [
@@ -92139,6 +92541,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "cesario": [
@@ -92483,6 +92897,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-53",
       "Artículo 53. Descripción de sanciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-88",
+      "Artículo 88. Tipificación de sanciones."
     ]
   ],
   "centralizan": [
@@ -93761,6 +94181,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "centilitro": [
@@ -94685,6 +95117,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "cerealistas": [
@@ -95053,6 +95491,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title3",
+      "art-40",
+      "Artículo 40. SEIB-112."
     ]
   ],
   "cecir": [
@@ -95573,6 +96017,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title3",
+      "art-40",
+      "Artículo 40. SEIB-112."
     ]
   ],
   "cecom": [
@@ -95933,6 +96383,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición del Consejo Asesor Regional de "
+    ]
+  ],
+  "cerecinos": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "cedillo": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "cepib": [
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación de los planes. Publicación y pu"
     ]
   ]
 };

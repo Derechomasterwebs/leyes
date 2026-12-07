@@ -11529,6 +11529,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-9",
       "Artículo 9. Derechos colectivos."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "huespedes": [
@@ -11899,6 +11905,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-37",
       "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "humos": [
@@ -13387,6 +13411,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "humanitarias": [
@@ -15079,6 +15109,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-31",
       "Artículo 31. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza, denominación y fines."
     ]
   ],
   "humanitarios": [
@@ -15755,6 +15791,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-12",
       "Artículo 12. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-14",
+      "Artículo 14. Acción humanitaria."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-23",
+      "Artículo 23. Concesión directa."
     ]
   ],
   "humanidad": [
@@ -17215,6 +17263,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los planes hidrológicos y red "
     ]
   ],
   "huerfanos": [
@@ -18995,6 +19049,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-13",
       "Artículo 13. Coordinación con el Organismo de cuenca."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-44",
+      "Artículo 44. Decisión."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-23",
+      "Artículo 23. Refugios de fauna."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "huerfano": [
@@ -19901,6 +19979,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-220",
+      "Artículo 220."
     ]
   ],
   "hulla": [
@@ -20795,6 +20879,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2006-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "huella": [
@@ -22959,6 +23049,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-91",
       "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "huron": [
@@ -23015,6 +23123,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-36",
+      "Artículo 36. Otras modalidades tradicionales."
     ]
   ],
   "humedo": [
@@ -23585,6 +23699,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-17",
       "Articulo 17. Reservas de la Biosfera."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "humedal": [
@@ -24987,6 +25107,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "huerga": [
@@ -25239,6 +25365,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "hubbard": [

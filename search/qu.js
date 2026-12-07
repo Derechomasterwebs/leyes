@@ -6609,6 +6609,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-65",
       "Artículo 65. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-44",
+      "Artículo 44. Dispensa de garantías de los pagos aplazad"
     ]
   ],
   "quedara": [
@@ -7525,6 +7531,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "quercineas": [
@@ -9695,6 +9707,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-75",
       "Artículo 75. Mutilaciones genitales femeninas."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "quinientos": [
@@ -10303,6 +10333,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-23",
       "Artículo 23. Módulos poblacionales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-67",
+      "Artículo 67. Competencia."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-88",
+      "Artículo 88. Tipificación de sanciones."
     ]
   ],
   "quorum": [
@@ -15621,6 +15663,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
     ]
   ],
   "queja": [
@@ -18319,6 +18367,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-19",
       "Artículo 19. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-12",
+      "Artículo 12. Finalización de funciones."
     ]
   ],
   "quieran": [
@@ -19391,6 +19445,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-27",
       "Artículo 27. Modo de ejercicio."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-262",
+      "Artículo 262. Supuestos en que el reparo suspende la tr"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-263",
+      "Artículo 263. Reparos en el régimen de fiscalización de"
     ]
   ],
   "quebrados": [
@@ -19899,6 +19965,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-51",
       "Artículo 51. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Social: composición y funciones"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-9",
+      "Artículo 9. La Comisión Académica: composición y funcio"
     ]
   ],
   "quedado": [
@@ -21249,6 +21327,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-37",
       "Artículo 37. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-60",
+      "Artículo 60. Recurso extraordinario de revisión."
     ]
   ],
   "quirofano": [
@@ -21293,6 +21377,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "quimicamente": [
@@ -21484,6 +21574,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
     ],
     [
       "BOE-A-2016-11095",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-11581",
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
@@ -29253,6 +29355,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-60",
       "Artículo 60. Disolución."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-29",
+      "Artículo 29. Pago de las subvenciones."
     ]
   ],
   "quieres": [
@@ -30709,6 +30823,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-56",
       "Artículo 56. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-5",
+      "Artículo 5. Tiempos máximos de respuesta."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios de priorización de listas de espe"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de garantías."
     ]
   ],
   "quirurgicas": [
@@ -31209,6 +31347,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-41",
       "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "queriendo": [
@@ -32151,6 +32295,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-81",
       "Artículo 81. Atribuciones de la Junta Vecinal."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-29",
+      "Artículo 29. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-20",
+      "Artículo 20. De las clases de centros."
     ]
   ],
   "quebrantare": [
@@ -33389,6 +33545,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de Pacientes en Lista de Espera d"
     ]
   ],
   "quedaria": [
@@ -35237,6 +35405,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-65",
       "Artículo 65. Reparación del daño."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
     ]
   ],
   "quincenal": [
@@ -36105,6 +36279,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones muy graves."
     ]
   ],
   "quemados": [
@@ -36211,6 +36391,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-29",
+      "Artículo 29. Señalización de cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "queserias": [
@@ -36433,6 +36631,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de la Junta."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición de la Comisión Rectora."
     ]
   ],
   "quetre": [
@@ -37125,6 +37335,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title17",
       "art-273",
       "Artículo 273."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
     ]
   ],
   "querellados": [
@@ -37413,6 +37629,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-7-2",
       "Artículo 7. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-24",
+      "Artículo 24. Ejercicio de acciones."
     ]
   ],
   "quem": [
@@ -38429,6 +38651,38 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "quinon": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-308",
+      "Artículo 308."
+    ]
+  ],
+  "quinones": [
+    [
+      "BOE-A-2006-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ]
+  ],
+  "quejigo": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "quisquilla": [
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

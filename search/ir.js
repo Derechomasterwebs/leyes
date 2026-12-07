@@ -685,6 +685,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-156",
       "Artículo 156. Reparación de daños."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title6",
+      "art-125",
+      "Artículo 125. Sanciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title5",
+      "art-139",
+      "Artículo 139. Sanciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-42",
+      "Artículo 42. Procedimiento."
     ]
   ],
   "iran": [
@@ -3931,6 +3955,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-86",
       "Artículo 86. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title4",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
     ]
   ],
   "irregulares": [
@@ -4521,6 +4557,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-12",
       "Artículo 12. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-7",
+      "Artículo 7. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-11",
+      "Artículo 11. Intrusismo y actuaciones profesionales irr"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-39",
+      "Artículo 39. Funciones públicas de los colegios profesi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "irregularidades": [
@@ -5629,6 +5689,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-44",
       "Artículo 44. Irrevocabilidad de las disposiciones del c"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-191",
+      "Artículo 191"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-200",
+      "Artículo 200."
     ]
   ],
   "irrevocabilidad": [
@@ -7315,6 +7387,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-224",
+      "Artículo 224."
     ]
   ],
   "irse": [
@@ -8133,6 +8211,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-99",
       "Artículo 99. Prescripción."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-76",
+      "Artículo 76. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-77",
+      "Artículo 77. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-121",
+      "Artículo 121. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-122",
+      "Artículo 122. Concesiones demaniales."
     ]
   ],
   "irroguen": [
@@ -9423,6 +9525,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Desafectación de montes demaniales."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
     ]
   ],
   "irrogarian": [
@@ -9861,6 +9975,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-55",
       "Artículo 55. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
     ]
   ],
   "irrenunciables": [
@@ -11197,6 +11323,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-154",
       "Artículo 154. Infracciones."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title6",
+      "art-124",
+      "Artículo 124. Infracciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title5",
+      "art-138",
+      "Artículo 138. Infracciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "irrecuperable": [
@@ -11571,6 +11715,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "irav": [
@@ -12545,6 +12695,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-29",
       "Artículo 29. Pesca controlada intensiva y escenarios de"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "irlanda": [

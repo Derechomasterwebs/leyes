@@ -1066,5 +1066,21 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-5",
       "Artículo 5. Definiciones."
     ]
+  ],
+  "schreiberi": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "schreibersii": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
   ]
 };

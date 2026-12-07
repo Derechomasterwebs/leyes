@@ -12599,6 +12599,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "negro": [
@@ -12943,6 +12949,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "negociaciones": [
@@ -14745,6 +14757,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-23",
       "Artículo 23. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-10",
+      "Artículo 10. Órganos competentes para la concesión de s"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-16",
+      "Artículo 16. Licencia de pesca."
     ]
   ],
   "negociados": [
@@ -25295,6 +25319,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-32",
       "Artículo 32. La actividad estadística no incluida en el"
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencia y estructura."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-2",
+      "Artículo 2. El sistema universitario de la Región de Mu"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación de los planes. Publicación y pu"
     ]
   ],
   "negociadores": [
@@ -25781,6 +25823,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-262",
+      "Artículo 262."
     ]
   ],
   "necesitados": [
@@ -26131,6 +26179,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-47",
       "Artículo 47. Áreas o materias instrumentales."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-9",
+      "Artículo 9. De las personas adultas."
     ]
   ],
   "negociara": [
@@ -26731,6 +26785,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-25",
       "Artículo 25. Servicio de mediación familiar."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "negocian": [
@@ -31413,6 +31479,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de la protección de los espacios "
     ]
   ],
   "negase": [
@@ -35201,6 +35273,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-14",
       "Artículo 14. Ordenación de los Recursos Humanos en los "
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
     ]
   ],
   "neutralizacion": [
@@ -36319,6 +36397,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-13",
       "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuerpos de Policía de Navarra."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-6",
+      "Artículo 6. Cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
     ]
   ],
   "negros": [
@@ -36941,6 +37043,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "negrita": [
@@ -37333,6 +37441,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-31",
       "Artículo 31. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-95",
+      "Artículo 95. De las denuncias de las autoridades compet"
     ]
   ],
   "negociada": [
@@ -39671,6 +39785,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-139",
       "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "negocia": [
@@ -39771,6 +39891,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
     ]
   ],
   "nevado": [
@@ -40835,6 +40967,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "neonatos": [
@@ -42657,6 +42795,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-544-7",
       "Artículo 544-7. Prescripción."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "nectar": [
@@ -43197,6 +43341,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title20",
       "art-482",
       "Artículo 482."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-48",
+      "Artículo 48. Menores emancipados y habilitados de edad."
     ]
   ],
   "neteo": [
@@ -43401,6 +43551,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "neurologia": [
@@ -43409,6 +43565,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "nesas": [
@@ -44037,6 +44199,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "ner": [
@@ -44835,6 +45003,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "neophron": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

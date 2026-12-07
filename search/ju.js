@@ -32759,6 +32759,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-118",
       "Artículo 118. Enajenación de bienes muebles."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-259",
+      "Artículo 259. Fiscalización previa de pagos a justifica"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de colaboración."
     ]
   ],
   "juntas": [
@@ -34751,6 +34763,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-122",
       "Artículo 122. Iniciación del procedimiento de enajenaci"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-64",
+      "Artículo 64. Procedimiento de enajenación."
     ]
   ],
   "jueza": [
@@ -35473,6 +35497,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-115",
       "Artículo 115. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "justa": [
@@ -36731,6 +36761,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "justificando": [
@@ -44735,6 +44777,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-50",
       "Artículo 50. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-9",
+      "Artículo 9. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-77",
+      "Artículo 77. Vigilantes de pesca."
     ]
   ],
   "juventud": [
@@ -46125,6 +46179,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-14",
       "Artículo 14. Nombramiento."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-4",
+      "Artículo 4. El Director General: nombramiento y funcion"
     ]
   ],
   "jurisdiccionalmente": [
@@ -53393,6 +53453,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-23",
       "Artículo 23. Jurados ciudadanos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "justifica": [
@@ -58245,6 +58317,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de acceso a la casación ante el "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "juicios": [
@@ -59743,6 +59821,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-24",
       "Artículo 24. Profesoras y profesores eméritos y visitan"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
     ]
   ],
   "jurista": [
@@ -60445,6 +60529,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-37",
       "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "juzgar": [
@@ -60693,6 +60783,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-28",
       "Artículo 28. Convocatorias."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-2",
+      "Artículo 2. Del concepto."
     ]
   ],
   "jurisprudencial": [
@@ -61399,6 +61495,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-70",
       "Artículo 70. Transmisión."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes comarcales de aprovechamiento cineg"
     ]
   ],
   "juzguen": [
@@ -62561,6 +62663,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-50-ter",
       "Artículo 50 ter. Cultura."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "juan": [
@@ -63503,6 +63611,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Régimen de funcionamiento del Consejo de A"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-57",
+      "Artículo 57. Procedimiento."
     ]
   ],
   "justificasen": [
@@ -64057,6 +64171,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
     ]
   ],
   "justos": [
@@ -64261,6 +64381,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-232",
       "Artículo 232. Tramitación de la declaración."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
     ]
   ],
   "juegan": [
@@ -64335,6 +64461,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "jucar": [
@@ -64765,6 +64897,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo de Seguridad Ciudadana."
     ]
   ],
   "justificable": [
@@ -64951,6 +65089,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-104",
       "Artículo 104. Objeto."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-238",
+      "Artículo 238."
     ]
   ],
   "justipreciada": [
@@ -65061,6 +65211,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-129",
+      "Artículo 129. Ampliaciones de crédito."
     ]
   ],
   "justificare": [
@@ -68399,6 +68555,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "junteros": [
@@ -68603,6 +68765,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-18",
       "Artículo 18. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "juvenils": [

@@ -14465,6 +14465,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-115-bis",
       "Artículo 115 bis. Aplazamiento de pago."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-48",
+      "Artículo 48. Menores emancipados y habilitados de edad."
     ]
   ],
   "ofertadas": [
@@ -22275,6 +22281,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "ofreceran": [
@@ -23343,6 +23355,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-79",
+      "Artículo 79. Finalidad."
     ]
   ],
   "ofrecidas": [
@@ -25161,6 +25179,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "ofendida": [
@@ -25917,6 +25941,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-265",
+      "Artículo 265."
     ]
   ],
   "ofensivas": [
@@ -28851,6 +28881,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los operadores alimentarios"
+    ],
+    [
+      "BOE-A-2006-12442",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "ofrecerla": [
@@ -31359,6 +31395,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-48",
+      "Artículo 48. Régimen disciplinario colegial."
     ]
   ],
   "oftalmologo": [
@@ -31653,6 +31695,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-265",
+      "Artículo 265."
     ]
   ],
   "ofreciendose": [
@@ -32217,6 +32265,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "oftalmologica": [

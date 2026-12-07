@@ -4295,6 +4295,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de intervención."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-102",
+      "Artículo 102. Procedimiento de elaboración del anteproy"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "ajena": [

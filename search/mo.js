@@ -12165,6 +12165,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Calificación de las viviendas libres como p"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "motivo": [
@@ -18717,6 +18723,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Libertad de prestación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "modifica": [
@@ -22735,6 +22747,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-23-bis",
+      "Artículo 23 bis. El Observatorio de Movilidad."
     ]
   ],
   "modulos": [
@@ -33787,6 +33805,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-31",
+      "Artículo 31. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-29",
+      "Artículo 29. Fases de activación."
     ]
   ],
   "monotono": [
@@ -37451,6 +37481,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. La Presidencia."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-6",
+      "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-17",
+      "Artículo 17. El Presidente o Director."
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Presidente."
     ]
   ],
   "motivar": [
@@ -45613,6 +45661,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "monumental": [
@@ -45987,6 +46041,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-50",
       "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Generalitat."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-15",
+      "Artículo 15. Uso educativo."
     ]
   ],
   "montana": [
@@ -51671,6 +51743,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "modifiquen": [
@@ -53831,6 +53909,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-9",
+      "Artículo 9. Inventario patrimonial."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-11",
+      "Artículo 11. Del Inventario General de Bienes y Derecho"
     ]
   ],
   "motivados": [
@@ -55461,6 +55551,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Régimen de ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-17",
+      "Artículo 17. Denuncias."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-6",
+      "Artículo 6. Cumplimiento de las instrucciones."
     ]
   ],
   "movilizarlo": [
@@ -55617,6 +55725,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-octavo-formalidades",
       "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-30",
+      "Artículo 30. Activación de los planes de protección civ"
     ]
   ],
   "modificado": [
@@ -57233,6 +57347,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Acuerdos y compromisos de solidaridad de es"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-183",
+      "Artículo 183. Presupuesto monetario."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-184",
+      "Artículo 184. Criterios de ordenación de pagos."
     ]
   ],
   "mostrando": [
@@ -64993,6 +65119,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Actuaciones territoriales estratégicas. Def"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "moldes": [
@@ -69731,6 +69863,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "motivaciones": [
@@ -73977,6 +74115,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-31",
       "Artículo 31. Situaciones excepcionales de daño o riesgo"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-41",
+      "Artículo 41. Situaciones excepcionales de riesgo para l"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-27",
+      "Artículo 27. Límites a la disposición de los derechos."
     ]
   ],
   "mobiliarias": [
@@ -76963,6 +77119,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-42",
       "Artículo 42. Entorno de los monumentos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title5",
+      "art-73",
+      "Artículo 73. Gestión de los espacios protegidos y espec"
     ]
   ],
   "modularse": [
@@ -79083,6 +79245,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-27",
       "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes territoriales."
     ]
   ],
   "mostrasen": [
@@ -83967,6 +84135,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los planes hidrológicos y red "
     ]
   ],
   "modulados": [
@@ -85121,6 +85295,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-169",
+      "Artículo 169. Funciones del Tesoro."
     ]
   ],
   "monitorizables": [
@@ -85917,6 +86097,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-122",
+      "Artículo 122. Graduación de sanciones."
     ]
   ],
   "modifico": [
@@ -86303,6 +86489,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-30",
       "Artículo 30. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "moluscos": [
@@ -93537,6 +93729,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Los municipios."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-23",
+      "Artículo 23. Asignación de recursos a los planes."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-42",
+      "Artículo 42. Consejería competente en materia de emerge"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-45",
+      "Artículo 45. Los municipios."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-46",
+      "Artículo 46. Las islas."
     ]
   ],
   "monarquia": [
@@ -94463,6 +94679,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición de Municipio Turístico de Andal"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Generalitat."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección expresa por los ayuntamientos."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-16",
+      "Artículo 16. Conservación del germoplasma."
     ]
   ],
   "molestar": [
@@ -94567,6 +94819,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
     ]
   ],
   "molestarlos": [
@@ -94611,6 +94869,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
     ]
   ],
   "monosexo": [
@@ -94783,6 +95047,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-96",
       "Artículo 96. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas especiales para las adquisiciones h"
     ]
   ],
   "modelizando": [
@@ -95653,6 +95923,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los planes hidrológicos y red "
     ]
   ],
   "molinos": [
@@ -95781,6 +96057,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-55",
+      "Artículo 55. Dispositivos de protección de fauna piscíc"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "modelaciones": [
@@ -96141,6 +96429,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-18",
+      "Artículo 18. Ordenación del territorio y urbanismo."
     ]
   ],
   "moratalla": [
@@ -96533,6 +96827,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Eficacia de los procesos de participación "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-265",
+      "Artículo 265. Discrepancias."
     ]
   ],
   "molturar": [
@@ -98889,6 +99189,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-76",
       "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "modepran": [
@@ -99735,6 +100041,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "moratorio": [
@@ -102359,6 +102671,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-39",
       "Artículo 39. El olivar y el patrimonio natural e histór"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección expresa por la Generalitat."
     ]
   ],
   "montanana": [
@@ -103087,6 +103411,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-38",
+      "Artículo 38. Daños en las especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "modulando": [
@@ -103115,6 +103451,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "moscas": [
@@ -103137,6 +103479,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes de los presentadores y directores "
     ]
   ],
   "montear": [
@@ -103225,6 +103573,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos para el ejercicio de la pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "motivantes": [
@@ -103667,6 +104027,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "motobomba": [
@@ -103867,6 +104239,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "mobilitat": [
@@ -104137,6 +104515,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
     ]
   ],
   "monocromaticos": [
@@ -104199,6 +104583,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-23",
       "Artículo 23. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos para el ejercicio de la pesca."
     ]
   ],
   "morunas": [
@@ -104223,6 +104613,66 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Afección especial de los bienes de los cóny"
+    ]
+  ],
+  "monetariamente": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-245",
+      "Artículo 245."
+    ]
+  ],
+  "montpellier": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "monachus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "monspessulanus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "morenell": [
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-91",
+      "Artículo 91. Nasas para anguila."
+    ]
+  ],
+  "morenells": [
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ]
 };

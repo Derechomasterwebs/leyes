@@ -491,6 +491,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title4",
       "art-38",
       "Artículo 38. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title4",
+      "art-19",
+      "Artículo 19. Del asesoramiento, la participación y la c"
     ]
   ]
 };

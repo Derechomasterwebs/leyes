@@ -32563,6 +32563,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-29",
       "Artículo 29. Racionalización del uso de los medios de d"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "actualizara": [
@@ -41669,6 +41675,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-39",
       "Artículo 39. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title6",
+      "art-150",
+      "Artículo 150. Régimen urbanístico de los inmuebles públ"
     ]
   ],
   "acceder": [
@@ -69869,6 +69881,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-22",
       "Artículo 22. Delimitación y señalización."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-52",
+      "Artículo 52. Aprovechamientos cinegéticos y piscícolas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-37",
+      "Artículo 37. Número máximo de capturas por pescador."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "accede": [
@@ -78495,6 +78525,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-40",
       "Artículo 40. Equipos de coordinación interadministrativ"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-14",
+      "Artículo 14. Enumeración."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-43",
+      "Artículo 43. Autoridades autonómicas de emergencias."
     ]
   ],
   "academica": [
@@ -81063,6 +81105,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-53",
       "Artículo 53. Inspección, vigilancia y control."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-23",
+      "Artículo 23. Concesión directa."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-8",
+      "Artículo 8. Ejercicio de la mediación."
     ]
   ],
   "academicos": [
@@ -95055,6 +95115,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-12",
+      "Artículo 12. Prohibición de fraccionamiento."
     ]
   ],
   "acumularlo": [
@@ -97395,6 +97461,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-69",
       "Artículo 69. Criterios de aplicación."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-67",
+      "Artículo 67. Determinación de la modalidad de acogimien"
     ]
   ],
   "acogedores": [
@@ -97919,6 +97991,66 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-17",
       "Artículo 17. Formación y orientación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-20",
+      "Artículo 20"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-66",
+      "Artículo 66. Contenido de la guarda en las situaciones "
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-67",
+      "Artículo 67. Determinación de la modalidad de acogimien"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-68",
+      "Artículo 68. Régimen de visitas."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-71",
+      "Artículo 71. Resolución y formalización."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguimiento."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-78",
+      "Artículo 78. Cese y modificación del acogimiento."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-79",
+      "Artículo 79. Finalidad."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-82",
+      "Artículo 82. Acogimiento familiar profesionalizado."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-84",
+      "Artículo 84. Selección de acogedores."
     ]
   ],
   "actuales": [
@@ -101335,6 +101467,54 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-79",
       "Artículo 79. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de cumplimiento de los requerimientos"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestaciones personales."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisas."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-30",
+      "Artículo 30. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-31",
+      "Artículo 31. Rehabilitación y restablecimiento de los s"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-32",
+      "Artículo 32. Planes de recuperación."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title3",
+      "art-40",
+      "Artículo 40. SEIB-112."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "acumulada": [
@@ -106949,6 +107129,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-15",
       "Artículo 15. Recaudación en período ejecutivo."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes."
     ]
   ],
   "acusar": [
@@ -107155,6 +107341,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-29",
       "Artículo 29. Funciones de las oficinas de información a"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-30",
+      "Artículo 30. Retención de pagos."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de las quejas."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-17",
+      "Artículo 17. Oficinas de información."
     ]
   ],
   "actuando": [
@@ -109893,6 +110097,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-8",
       "Artículo 8. Asamblea general."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-207",
+      "Artículo 207."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-98",
+      "Artículo 98. Resolución sobre idoneidad."
     ]
   ],
   "accederse": [
@@ -114373,6 +114595,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-46",
       "Artículo 46. Funciones relativas al cumplimiento de fin"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-15",
+      "Artículo 15. Informe no preceptivo."
     ]
   ],
   "aceptaciones": [
@@ -115133,6 +115361,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-13",
       "Artículo 13. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-296",
+      "Artículo 296."
     ]
   ],
   "acuicultura": [
@@ -119191,6 +119431,132 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del director/a general."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza, denominación y fines."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-4",
+      "Artículo 4. Creación."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen estatutario."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglamento de Régimen Interior."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios económicos y presupuesto de las acad"
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-10",
+      "Artículo 10. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios humanos."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-12",
+      "Artículo 12. Atribuciones de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición de las academias."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-14",
+      "Artículo 14. Órganos de las academias."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-15",
+      "Artículo 15. El Pleno o Junta General."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-17",
+      "Artículo 17. El Presidente o Director."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-18",
+      "Artículo 18. El Secretario General."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-19",
+      "Artículo 19. El Tesorero."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-21",
+      "Artículo 21. Requisitos para ser académico."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-22",
+      "Artículo 22. Clases de académicos."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-26",
+      "Artículo 26. Fusión y segregación de las academias."
     ]
   ],
   "acuatico": [
@@ -119997,6 +120363,102 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-74",
       "Artículo 74. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-18",
+      "Artículo 18. Autorizaciones para artes y medios especia"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-38",
+      "Artículo 38. Daños en las especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-51",
+      "Artículo 51. Caudal ecológico mínimo."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-52",
+      "Artículo 52. Actuación directa, autorizaciones y conces"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-56",
+      "Artículo 56. Centrales hidroeléctricas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-57",
+      "Artículo 57. Vertidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-58",
+      "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-60",
+      "Artículo 60. Lavado de objetos y vehículos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-62",
+      "Artículo 62. Animales domésticos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-63",
+      "Artículo 63. Zonas de baño y actividades deportivas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "acompana": [
@@ -124159,6 +124621,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-112",
       "Artículo 112. Principios."
+    ],
+    [
+      "BOE-A-2006-12374",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
     ]
   ],
   "acompanando": [
@@ -129013,6 +129487,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-91",
       "Artículo 91. Reversión de bienes expropiados."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-18",
+      "Artículo 18. Adquisiciones derivadas del ejercicio de l"
     ]
   ],
   "acreditables": [
@@ -129087,6 +129567,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-13",
+      "Artículo 13. De las actuaciones."
     ]
   ],
   "acontecimiento": [
@@ -143703,6 +144189,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-60",
       "Artículo 60. Coordinación mediante operación específica"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-18",
+      "Artículo 18. Inicio de la investigación."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-23",
+      "Artículo 23. Acción por responsabilidad."
     ]
   ],
   "aconsejan": [
@@ -144335,6 +144833,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-15",
       "Artículo 15. Información pública."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title5",
+      "art-75",
+      "Artículo 75. Programa Director de Conservación de la Na"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title4",
+      "art-19",
+      "Artículo 19. Del asesoramiento, la participación y la c"
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de admisión."
     ]
   ],
   "acudira": [
@@ -144649,6 +145165,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-14",
       "Artículo 14. Valoración de la situación de dependencia."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-26",
+      "Artículo 26. Sobrantes de deslindes de dominio público."
     ]
   ],
   "accidentales": [
@@ -145329,6 +145851,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-16",
       "Artículo 16. Actos dispositivos sobre la vivienda habit"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-12",
+      "Artículo 12. La Construcción."
     ]
   ],
   "acopio": [
@@ -149737,6 +150265,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de emergencia cinegética temporal."
     ]
   ],
   "accesorios": [
@@ -151061,6 +151595,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-18",
       "Artículo 18. Centros de emergencia."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-14",
+      "Artículo 14. Cotos particulares."
     ]
   ],
   "acondicionamiento": [
@@ -154929,6 +155469,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-158",
       "Artículo 158. Evaluación de los centros docentes sosten"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-82",
+      "Artículo 82. Acogimiento familiar profesionalizado."
     ]
   ],
   "acabe": [
@@ -155371,6 +155917,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "acoja": [
@@ -156951,6 +157503,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title10",
       "art-91",
       "Artículo 91. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-149",
+      "Artículo 149. Procedimiento de gestión de los gastos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-121",
+      "Artículo 121. Acumulación de sanciones."
     ]
   ],
   "aceptandose": [
@@ -158547,6 +159111,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-11",
+      "Artículo 11. Gastos de desplazamiento."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "acontecido": [
@@ -159259,6 +159841,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-71",
       "Artículo 71. Reservas demaniales."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-74",
+      "Artículo 74. Reservas demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-133",
+      "Artículo 133. Reservas demaniales."
     ]
   ],
   "acompanen": [
@@ -161499,6 +162093,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-40",
       "Artículo 40. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-132",
+      "Artículo 132. Créditos extraordinarios y suplementos de"
     ]
   ],
   "actualizaran": [
@@ -162887,6 +163487,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-138",
+      "Artículo 138. Régimen de las variaciones de los presupu"
     ]
   ],
   "accione": [
@@ -164101,6 +164707,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-53",
       "Artículo 53. Operaciones de liquidación."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title3",
+      "art-21",
+      "Artículo 21. Operaciones de liquidación."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-88",
+      "Artículo 88. Tipificación de sanciones."
     ]
   ],
   "acusacion": [
@@ -166357,6 +166975,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-94",
       "Artículo 94. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-47",
+      "Artículo 47. Adquisiciones mediante herencia, legado o "
     ]
   ],
   "accedieran": [
@@ -167441,6 +168065,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-40",
       "Artículo 40. Procedimiento de reconocimiento como bibli"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-55",
+      "Artículo 55. Competencia."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-157",
+      "Artículo 157. Constitución de sociedades públicas."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación, modificación, supresión."
     ]
   ],
   "acumule": [
@@ -172077,6 +172719,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Interpretación de las normas tributarias."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-29",
+      "Artículo 29. Disposiciones interpretativas en materia t"
     ]
   ],
   "acepcion": [
@@ -172669,6 +173317,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-35",
       "Artículo 35. Funcionamiento."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo de Seguridad Ciudadana."
     ]
   ],
   "acaecidas": [
@@ -174073,6 +174727,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-16",
       "Artículo 16. Convocatoria de subvenciones."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
     ]
   ],
   "acumulen": [
@@ -174249,6 +174909,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title2",
+      "art-6",
+      "Artículo 6. Admisión a trámite."
     ]
   ],
   "acompanase": [
@@ -178423,6 +179089,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-91",
+      "Artículo 91. Nasas para anguila."
     ]
   ],
   "acuicola": [
@@ -179825,6 +180497,48 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-58",
+      "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "acondicionar": [
@@ -180441,6 +181155,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-116",
       "Artículo 116. Enajenaciones a colindantes."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-103",
+      "Artículo 103. Rejas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-55",
+      "Artículo 55. Dispositivos de protección de fauna piscíc"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "acaecidos": [
@@ -185277,6 +186015,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-87",
       "Artículo 87. Red Extremeña de Atención a las Víctimas d"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-71",
+      "Artículo 71. Resolución y formalización."
     ]
   ],
   "acordare": [
@@ -186411,6 +187155,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-28",
+      "Artículo 28. Formas de practicar la pesca. Pesca tradic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-37",
+      "Artículo 37. Número máximo de capturas por pescador."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "acaecido": [
@@ -187445,6 +188207,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-87",
       "Artículo 87. Relaciones de cooperación."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-30",
+      "Artículo 30. Activación de los planes de protección civ"
     ]
   ],
   "acordasen": [
@@ -188239,6 +189007,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-27",
       "Artículo 27. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-9",
+      "Artículo 9. Nombramiento y toma de posesión."
     ]
   ],
   "aconsejaran": [
@@ -189123,6 +189897,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-19",
       "Artículo 19. Contratos de obligación de servicio públic"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
     ]
   ],
   "acometer": [
@@ -190831,6 +191617,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de la Comisión de Calidad."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ],
   "actitud": [
@@ -191887,6 +192679,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "activada": [
@@ -193409,6 +194207,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-39",
       "Artículo 39. El olivar y el patrimonio natural e histór"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ],
   "acumuladores": [
@@ -194547,6 +195351,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-11",
+      "Artículo 11. Impactos acumulativos o sinérgicos."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-87",
+      "Artículo 87. Contenido del informe de sostenibilidad am"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-37",
+      "Artículo 37. Número máximo de capturas por pescador."
     ]
   ],
   "acuses": [
@@ -195803,6 +196625,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-29",
       "Artículo 29. Fomento de la cooperación al desarrollo en"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "acepto": [
@@ -196379,6 +197207,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-23",
       "Artículo 23. Control del impacto de los desarrollos urb"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-97",
+      "Artículo 97. Criterios para determinar los efectos sign"
     ]
   ],
   "actitudes": [
@@ -197579,6 +198413,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "acentos": [
@@ -199753,6 +200599,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-77",
+      "Artículo 77. Régimen de presupuesto anual."
     ]
   ],
   "aceptasen": [
@@ -201141,6 +201993,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-51",
       "Artículo 51. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-87",
+      "Artículo 87. Contenido del informe de sostenibilidad am"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "acusticos": [
@@ -201827,6 +202691,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-55",
       "Artículo 55. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-87",
+      "Artículo 87. Contenido del informe de sostenibilidad am"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-26",
+      "Artículo 26. Tiempo de emisión dedicado a la publicidad"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-25",
+      "Artículo 25. Programas de radio y televisión."
     ]
   ],
   "aclaratorio": [
@@ -205637,6 +206531,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-98",
       "Artículo 98. Adquisición por usucapión, accesión u ocup"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-42",
+      "Artículo 42. Modos de adquirir."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-45",
+      "Artículo 45. Adquisición por ocupación y accesión."
     ]
   ],
   "acudiesen": [
@@ -205801,6 +206707,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-9",
       "Artículo 9. Niveles de perturbación. Normas generales."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "actuare": [
@@ -206059,6 +206971,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-51",
       "Artículo 51. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title3",
+      "art-40",
+      "Artículo 40. SEIB-112."
     ]
   ],
   "acontecida": [
@@ -206097,6 +207015,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-18",
       "Artículo 18. Determinación de las medidas a adoptar en "
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "accediera": [
@@ -206467,6 +207391,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-25",
       "Artículo 25. Entidades tecnológicas."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-11",
+      "Articulo 11. Acreditación de la inscripción en el padró"
     ]
   ],
   "actiri": [
@@ -206613,6 +207543,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-35",
       "Artículo 35. Requisitos previos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acudieron": [
@@ -206875,6 +207811,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "acudiere": [
@@ -207295,6 +208237,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-38",
       "Artículo 38. Contratación pública."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "acordaron": [
@@ -207919,6 +208867,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
     ]
   ],
   "acompasada": [
@@ -208587,6 +209541,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Agilización de la tramitación."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
     ]
   ],
   "acatado": [
@@ -209811,6 +210771,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones relativas a las actividades de oc"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "acampada": [
@@ -210221,6 +211187,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "achique": [
@@ -210327,6 +211299,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-32",
+      "Artículo 32. Planes de recuperación."
     ]
   ],
   "aconsejadas": [
@@ -212189,6 +213167,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-16",
       "Artículo 16. Finalización del procedimiento de mediació"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-54",
+      "Artículo 54. Informes periódicos."
     ]
   ],
   "acreditarles": [
@@ -212761,6 +213745,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito material de la mediación familiar."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-81",
+      "Artículo 81. Apoyo técnico y económico en el acogimient"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-91",
+      "Artículo 91. Acogimientos residenciales especiales."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title7",
+      "art-113",
+      "Artículo 113. Objeto."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title7",
+      "art-114",
+      "Artículo 114. Organización."
     ]
   ],
   "aceptarian": [
@@ -213013,6 +214021,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "acostumbro": [
@@ -213543,6 +214557,48 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-11",
+      "Artículo 11. Exclusión de especies amenazadas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-27",
+      "Artículo 27. Refugios de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-39",
+      "Artículo 39. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "acidificadas": [
@@ -214084,6 +215140,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
     ],
     [
       "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8353",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -214675,6 +215737,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acoplado": [
@@ -218281,6 +219349,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-27",
       "Artículo 27. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-30",
+      "Artículo 30. Activación de los planes de protección civ"
     ]
   ],
   "acrece": [
@@ -218727,6 +219801,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-50",
+      "Artículo 50. Contenido."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-62",
+      "Artículo 62. Autonomía estatutaria y contenido de los e"
     ]
   ],
   "acil": [
@@ -219595,6 +220681,102 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-220",
+      "Artículo 220."
     ]
   ],
   "acebuches": [
@@ -219723,6 +220905,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acosadoras": [
@@ -219909,6 +221097,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Incorporación de la perspectiva demográfica"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "actius": [
@@ -220253,6 +221447,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-37-bis",
       "Artículo 37 bis. Elaboración, aprobación, publicación, "
+    ]
+  ],
+  "acostumbrado": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ]
+  ],
+  "acompa": [
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
+    ]
+  ],
+  "acreditandolas": [
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-11",
+      "Articulo 11. Acreditación de la inscripción en el padró"
     ]
   ]
 };

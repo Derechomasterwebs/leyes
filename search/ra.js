@@ -721,6 +721,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y principios."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-14",
+      "Artículo 14. Control de rendimientos de las obras cinem"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "razon": [
@@ -14219,6 +14237,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de información."
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Pleno."
     ]
   ],
   "racionalizacion": [
@@ -21219,6 +21243,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-83",
       "Artículo 83. Medidas Cautelares."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-83",
+      "Artículo 83. Principios de la potestad y procedimiento "
     ]
   ],
   "rastrojeras": [
@@ -27935,6 +27965,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-37",
       "Artículo 37. Convocatoria."
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisiones de Trabajo."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-48",
+      "Artículo 48. Medidas preventivas."
     ]
   ],
   "ratificase": [
@@ -29347,6 +29389,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-72",
       "Artículo 72. Cooperativas de enseñanza."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "razonadamente": [
@@ -30039,6 +30087,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-47",
       "Artículo 47. Procedimiento de autorización ambiental se"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-159",
+      "Artículo 159. Procedimiento para la enajenación de títu"
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
     ]
   ],
   "ratio": [
@@ -31917,6 +31983,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Fuentes de los criterios de distribución."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-51",
+      "Artículo 51. Importe de las sanciones."
     ]
   ],
   "raiz": [
@@ -35555,6 +35633,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-24",
+      "Artículo 24. Ejercicio de acciones."
     ]
   ],
   "radiactivas": [
@@ -38879,6 +38963,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación ambiental de las modificaciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-96",
+      "Artículo 96. Consulta a las administraciones públicas a"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-9",
+      "Artículo 9. Definición."
     ]
   ],
   "racionalidad": [
@@ -41455,6 +41551,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-43",
       "Artículo 43. Inmovilización o retirada de productos o s"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen General de Garantías."
     ]
   ],
   "radicara": [
@@ -44831,6 +44933,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-135",
       "Artículo 135. Permuta por inmuebles futuros."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-79",
+      "Artículo 79. Permuta por cosa futura."
     ]
   ],
   "ratificando": [
@@ -46793,6 +46901,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "radiactivos": [
@@ -51621,6 +51747,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes de los presentadores y directores "
     ]
   ],
   "radicalizacion": [
@@ -52303,6 +52435,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radican": [
@@ -57873,6 +58011,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Ley 18/2003, de 29 de diciembre, por la que"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "radiactiva": [
@@ -59209,6 +59353,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicios de carácter general."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "raciones": [
@@ -59793,6 +59943,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-7",
+      "Artículo 7. Espacios naturales protegibles."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-11",
+      "Artículo 11. Reservas Naturales."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-12",
+      "Artículo 12. Monumentos Naturales."
     ]
   ],
   "radicase": [
@@ -62709,6 +62877,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "racionalizaran": [
@@ -63329,6 +63509,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "radiada": [
@@ -65841,6 +66033,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "radioterapeuticas": [
@@ -65947,6 +66145,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "raton": [
@@ -66363,6 +66567,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "racionalicen": [
@@ -67681,6 +67891,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "radioyente": [
@@ -67849,6 +68065,38 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ]
+  ],
+  "ratifico": [
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos transfronterizos."
+    ]
+  ],
+  "ratonero": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "radiotelevisio": [
+    [
+      "BOE-A-2006-10084",
+      "title2",
+      "art-7",
+      "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
+    ]
+  ],
+  "rater": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
     ]
   ]
 };

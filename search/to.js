@@ -673,6 +673,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-9",
       "Artículo 9. Concepto, contenido y competencia sobre la "
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-28",
+      "Artículo 28. Información pública."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-191",
+      "Artículo 191. Definición de la Deuda de la Comunidad."
     ]
   ],
   "totalidad": [
@@ -23521,6 +23533,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuota íntegra y tipos de gravamen."
     ]
   ],
   "toponimia": [
@@ -24665,6 +24683,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-31",
       "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-35",
+      "Artículo 35. Períodos hábiles."
     ]
   ],
   "toxicos": [
@@ -25357,6 +25381,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-23",
+      "Artículo 23. Tabaco, alcohol y otras sustancias nocivas"
     ]
   ],
   "totalizacion": [
@@ -26519,6 +26549,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-56",
       "Artículo 56. Consumo de drogas, estupefacientes y susta"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "totalizados": [
@@ -29477,6 +29519,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-104",
       "Artículo 104. Transparencia y buen gobierno."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "tornilleria": [
@@ -30435,6 +30489,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-20",
       "Artículo 20. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "tomate": [
@@ -33287,6 +33347,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-7",
       "Artículo 7. Configuración del Sistema Valenciano de Sal"
+    ],
+    [
+      "BOE-A-2006-14667",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "totalizada": [
@@ -34683,6 +34749,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "tomates": [
@@ -34861,6 +34933,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades autorizables. Régimen d"
     ]
   ],
   "toleradas": [
@@ -35081,6 +35159,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "tostones": [
@@ -35239,6 +35323,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "torrente": [
@@ -35265,6 +35361,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "tolerarla": [
@@ -35997,6 +36099,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-55",
       "Artículo 55. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "tomarla": [
@@ -36503,6 +36611,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "topillos": [
@@ -36627,6 +36741,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-93",
+      "Artículo 93. Fase de ejecución y seguimiento ambiental."
     ]
   ],
   "torcidas": [
@@ -37991,6 +38111,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "torial": [
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-47",
+      "Artículo 47. Contenido de los estatutos."
+    ]
+  ],
+  "tordos": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-35",
+      "Artículo 35. Modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ]
+  ],
+  "tordo": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ]
 };

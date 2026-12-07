@@ -8885,6 +8885,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
     ]
   ],
   "francas": [
@@ -9845,6 +9851,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-27",
       "Artículo 27. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "fraudes": [
@@ -12087,6 +12099,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-74",
       "Artículo 74. Fraccionamiento de la liquidación por segu"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-43",
+      "Artículo 43. Aplazamiento o fraccionamiento del pago de"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-63",
+      "Artículo 63. Aplazamiento o fraccionamiento del pago de"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-112",
+      "Artículo 112. Adquisiciones, obras con pago aplazado y "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-185",
+      "Artículo 185. Fraccionamiento de pagos."
     ]
   ],
   "frecuentes": [
@@ -21567,6 +21603,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-40",
       "Artículo 40. Retención de pagos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-30",
+      "Artículo 30. Retención de pagos."
     ]
   ],
   "fraccionado": [
@@ -22397,6 +22445,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-44",
       "Artículo 44. Derecho de voto."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-48",
+      "Artículo 48. Categorías jurídicas de protección."
     ]
   ],
   "franjas": [
@@ -23185,6 +23239,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-16",
       "Artículo 16. Actividades recreativas y espectáculos púb"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen horario del alumbrado."
     ]
   ],
   "frustrar": [
@@ -24649,6 +24709,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-80",
+      "Artículo 80. Aplicación de derechos y obligaciones al p"
     ]
   ],
   "fraccionamientos": [
@@ -26663,6 +26729,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-15",
       "Artículo 15. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad del impuesto."
     ]
   ],
   "frutales": [
@@ -29747,6 +29819,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-44",
       "Artículo 44. Acceso público a los montes."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-7",
+      "Artículo 7. Espacios naturales protegibles."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-11",
+      "Artículo 11. Reservas Naturales."
     ]
   ],
   "franquicias": [
@@ -32679,6 +32763,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-42",
       "Artículo 42. Fundaciones y asociaciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-63",
+      "Artículo 63. Ejercicio."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-75",
+      "Artículo 75. Criterios generales."
     ]
   ],
   "frenados": [
@@ -35641,6 +35737,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-14",
       "Artículo 14. Trabajos de mejora de la explotación."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ],
   "fracking": [
@@ -35751,6 +35853,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-67",
       "Artículo 67. Realización de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-35",
+      "Artículo 35. Los inspectores de consumo."
     ]
   ],
   "fracasadas": [
@@ -35911,6 +36019,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-61",
+      "Artículo 61. Frezaderos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "freza": [
@@ -35985,6 +36111,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-31",
       "Artículo 31. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-61",
+      "Artículo 61. Frezaderos."
     ]
   ],
   "frondosidades": [
@@ -36341,6 +36473,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. Aprovechamientos resineros."
+    ]
+  ],
+  "frezando": [
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ]
 };

@@ -6533,6 +6533,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-13",
       "Artículo 13. El Circuito Valenciano de Teatro y Danza."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "ayudara": [

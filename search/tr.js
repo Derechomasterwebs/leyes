@@ -8745,6 +8745,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de reintegro."
     ]
   ],
   "tramos": [
@@ -18433,6 +18439,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-109",
       "Artículo 109. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-48",
+      "Artículo 48. Transporte y comercialización de piezas de"
     ]
   ],
   "transmita": [
@@ -53299,6 +53311,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-11",
+      "Artículo 11. Liquidación y pago del impuesto."
     ]
   ],
   "trimestralmente": [
@@ -75197,6 +75215,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "transitar": [
@@ -77213,6 +77237,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-63",
       "Artículo 63. Sanciones por infracciones del artículo 61"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-90",
+      "Artículo 90. Competencia sancionadora."
     ]
   ],
   "transmisiones": [
@@ -81165,6 +81195,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-76",
       "Artículo 76. Infracciones en materia de protección a la"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "trabajan": [
@@ -82789,6 +82825,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-64",
       "Artículo 64. Prescripción."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "tramitaran": [
@@ -85233,6 +85275,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-32",
+      "Artículo 32. Representación y defensa de las personas m"
     ]
   ],
   "trabajarse": [
@@ -96625,6 +96673,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Servicio de atención psicológica a hombres"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-102",
+      "Artículo 102. Menores con características, circunstanci"
     ]
   ],
   "transborden": [
@@ -106493,6 +106553,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la integración en el Sistema de"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-68",
+      "Artículo 68. Transporte de ejemplares vivos procedentes"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-70",
+      "Artículo 70. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "transcurran": [
@@ -113643,6 +113721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas en materia de endeudamiento y finan"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-30",
+      "Artículo 30. Pruebas de aptitud."
     ]
   ],
   "transferido": [
@@ -116325,6 +116409,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-28",
+      "Artículo 28. Información pública."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-30",
+      "Artículo 30. Consultas transfronterizas."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-90",
+      "Artículo 90. Consultas transfronterizas."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-92",
+      "Artículo 92. Fase de toma de decisión."
     ]
   ],
   "transposicion": [
@@ -120049,6 +120157,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-42",
       "Artículo 42. Transferencias al Archivo General de Extre"
+    ],
+    [
+      "BOE-A-2006-14194",
+      "title1",
+      "art-7",
+      "Artículo 7. Adscripción de bienes."
     ]
   ],
   "transformarlo": [
@@ -122009,6 +122123,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-133",
+      "Artículo 133. Anticipos de tesorería."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
     ]
   ],
   "transmitido": [
@@ -126783,6 +126909,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-20",
       "Artículo 20. Transacción y sometimiento a arbitraje."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-36",
+      "Artículo 36. Transacción y sometimiento a arbitraje."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-27",
+      "Artículo 27. Límites a la disposición de los derechos."
     ]
   ],
   "traspasa": [
@@ -128643,6 +128781,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-145",
+      "Artículo 145. Utilización de medios electrónicos, infor"
     ]
   ],
   "tributacion": [
@@ -133871,6 +134015,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-24",
       "Artículo 24. Medios personales adscritos a los servicio"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-16",
+      "Artículo 16. Modos de adquirir bienes y derechos."
     ]
   ],
   "trofeos": [
@@ -134185,6 +134335,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-48",
+      "Artículo 48. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-54",
+      "Artículo 54. Comisión de caza mayor y homologación de t"
     ]
   ],
   "tramitarlos": [
@@ -138951,6 +139113,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos transfronterizos."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-51",
+      "Artículo 51. Importe de las sanciones."
     ]
   ],
   "transfronterizo": [
@@ -139445,6 +139619,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. La persona titular de la consellería compe"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-14",
+      "Artículo 14. Efectos transfronterizos."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-44",
+      "Artículo 44. Decisión."
     ]
   ],
   "trasbordo": [
@@ -140741,6 +140927,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-66",
       "Artículo 66. Condiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-10",
+      "Artículo 10. Parques Naturales."
     ]
   ],
   "transportistas": [
@@ -144461,6 +144653,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-34",
       "Artículo 34. Ponencias de Valoración."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-95",
+      "Artículo 95. Número de solicitudes."
     ]
   ],
   "transitos": [
@@ -146601,6 +146805,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-25",
       "Artículo 25. La actividad investigadora."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-14",
+      "Artículo 14. Ejercicio ocasional de una actividad profe"
     ]
   ],
   "tramitarlas": [
@@ -146681,6 +146891,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de las quejas."
     ]
   ],
   "trabaja": [
@@ -147049,6 +147265,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la cooperación al desarrollo."
     ]
   ],
   "traducida": [
@@ -148089,6 +148311,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Tramitación de los dictámenes relativo"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "tramitarla": [
@@ -149211,6 +149439,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
     ]
   ],
   "transcribirse": [
@@ -151735,6 +151969,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-31",
       "Artículo 31. Alcance del régimen sancionador en materia"
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title2",
+      "art-6",
+      "Artículo 6. Admisión a trámite."
     ]
   ],
   "trienio": [
@@ -153369,6 +153609,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligaciones y acreditación del personal i"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-197",
+      "Artículo 197. Imputación al presupuesto."
     ]
   ],
   "trebep": [
@@ -155087,6 +155333,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-48",
       "Artículo 48. Trabajos en la vía pública, obras públicas"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "trajera": [
@@ -155813,6 +156083,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-42",
       "Artículo 42. Fusión."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligados al reintegro."
     ]
   ],
   "trasladarlas": [
@@ -155899,6 +156175,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title4",
+      "art-43",
+      "Artículo 43. Efectos de los informes de control financi"
     ]
   ],
   "transversales": [
@@ -159027,6 +159309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-30",
       "Artículo 30. Gradación de las sanciones al mediador o l"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-212",
+      "Artículo 212. El sistema contable del sector público de"
     ]
   ],
   "transforman": [
@@ -160823,6 +161111,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-132",
       "Artículo 132. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-120",
+      "Artículo 120. Condiciones de las autorizaciones y conce"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-159",
+      "Artículo 159. Procedimiento para la enajenación de títu"
     ]
   ],
   "traspasen": [
@@ -164509,6 +164809,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de árboles monumentales y singular"
     ]
   ],
   "tropa": [
@@ -166057,6 +166369,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. De la forma."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-14",
+      "Artículo 14. Presentación de la queja."
     ]
   ],
   "trasmitirla": [
@@ -166493,6 +166811,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-142",
       "Artículo 142. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-10424",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de igualdad de oportunidades."
     ]
   ],
   "trb": [
@@ -170557,6 +170881,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-80",
       "Artículo 80. Definición."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-198",
+      "Artículo 198. Prescripción."
     ]
   ],
   "tratare": [
@@ -171093,6 +171423,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-50",
       "Artículo 50. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-88-bis",
+      "Artículo 88 bis. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujetos."
     ]
   ],
   "trabajase": [
@@ -171519,6 +171861,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes comarcales de aprovechamiento cineg"
     ]
   ],
   "trascender": [
@@ -172037,6 +172385,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Funcionamiento del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
     ]
   ],
   "transferira": [
@@ -172615,6 +172969,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-133",
       "Artículo 133. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-14",
+      "Artículo 14. Cotos particulares."
     ]
   ],
   "trabara": [
@@ -176183,6 +176543,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title1",
+      "art-4",
+      "Artículo 4. Colectivos especialmente protegidos."
     ]
   ],
   "traduzca": [
@@ -177177,6 +177543,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ],
   "transmitirlas": [
@@ -178159,6 +178537,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "trasferencia": [
@@ -180781,6 +181165,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-162",
       "Artículo 162. Caducidad del procedimiento."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-59",
+      "Artículo 59. Procedimiento."
     ]
   ],
   "transmitirlo": [
@@ -181659,6 +182049,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de apoyo a la mujer embarazad"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "triplicado": [
@@ -181979,6 +182381,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-69",
       "Artículo 69. Toma de muestras."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-39",
+      "Artículo 39. Actas de inspección."
     ]
   ],
   "transmitiera": [
@@ -184063,6 +184471,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. La unidad de la lengua occitana."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "traccionadas": [
@@ -184269,6 +184695,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "trasmallos": [
@@ -184307,6 +184751,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "traslacional": [
@@ -185733,6 +186189,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "trasladan": [
@@ -186135,6 +186615,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-122",
       "Artículo 122. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Pleno."
     ]
   ],
   "tra": [
@@ -186658,6 +187144,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -188801,6 +189293,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-73",
+      "Artículo 73. Suspensión."
     ]
   ],
   "transferibles": [
@@ -189705,6 +190203,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-115",
       "Artículo 115. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-37",
+      "Artículo 37. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-58",
+      "Artículo 58. Negocios jurídicos de enajenación."
     ]
   ],
   "transparencias": [
@@ -193725,6 +194241,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-29",
       "Artículo 29. Pesca controlada intensiva y escenarios de"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-21",
+      "Artículo 21. Clasificación de las aguas por sus especie"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "traviesas": [
@@ -196031,6 +196559,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-55",
       "Artículo 55. Utilización de perros y de otros medios au"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
     ]
   ],
   "transceptores": [
@@ -198023,6 +198557,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-24",
       "Artículo 24. Comisos."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-24",
+      "Artículo 24. Comisos."
     ]
   ],
   "trisodio": [
@@ -198429,6 +198975,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "tractocamiones": [
@@ -198537,6 +199089,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "trasponer": [
@@ -199129,6 +199687,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title25",
       "art-1050",
       "Artículo 1050."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-227",
+      "Artículo 227."
     ]
   ],
   "transigido": [
@@ -199211,6 +199775,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-102",
+      "Artículo 102. Menores con características, circunstanci"
     ]
   ],
   "trauma": [
@@ -201199,6 +201769,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-39",
       "Artículo 39. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-48",
+      "Artículo 48. Medidas preventivas."
     ]
   ],
   "transexual": [
@@ -201525,6 +202101,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
     ]
   ],
   "trafiquen": [
@@ -201825,6 +202407,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
     ]
   ],
   "treboles": [
@@ -206731,6 +207319,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "trasmitirsela": [
@@ -207245,6 +207839,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
     ]
   ],
   "trasmitente": [
@@ -208279,6 +208891,60 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-40",
       "Artículo 40. Señuelos y cebado de las aguas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-21",
+      "Artículo 21. Clasificación de las aguas por sus especie"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-45",
+      "Artículo 45. Pesca con red."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-46",
+      "Artículo 46. Pesca desde embarcaciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-54",
+      "Artículo 54. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "tridentes": [
@@ -208293,6 +208959,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "transcriben": [
@@ -209011,6 +209695,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "tranquilizante": [
@@ -209025,6 +209715,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "tramitadoras": [
@@ -209607,6 +210303,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "transplantar": [
@@ -209615,11 +210317,23 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "transplantados": [
     [
       "BOE-A-2016-11095",
+      "title1",
+      "art-24",
+      "Artículo 24. Comisos."
+    ],
+    [
+      "BOE-A-2006-11581",
       "title1",
       "art-24",
       "Artículo 24. Comisos."
@@ -209861,6 +210575,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "trienalmente": [
@@ -209909,6 +210635,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "trucheros": [
@@ -210231,6 +210963,38 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-50",
       "Artículo 50. Supuestos de incorporación."
+    ]
+  ],
+  "trasmisibilidad": [
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-75",
+      "Artículo 75. Competencia y condiciones de las autorizac"
+    ]
+  ],
+  "truncarse": [
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ]
+  ],
+  "tramitaria": [
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-122",
+      "Artículo 122. Modificación de los créditos iniciales."
+    ]
+  ],
+  "trasmitidos": [
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-9",
+      "Artículo 9. Deducciones de la cuota y cuota líquida."
     ]
   ]
 };

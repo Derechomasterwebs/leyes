@@ -5899,6 +5899,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Productos, bienes y servicios objeto de esp"
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-19",
+      "Artículo 19. El Tesorero."
     ]
   ],
   "baja": [
@@ -8559,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-36",
       "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-63",
+      "Artículo 63. Zonas de baño y actividades deportivas."
     ]
   ],
   "balizadas": [
@@ -20027,6 +20039,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-34",
       "Artículo 34. Ponencias de Valoración."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-14",
+      "Artículo 14. Presentación de la queja."
     ]
   ],
   "bajas": [
@@ -29999,6 +30017,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-57",
       "Artículo 57. Escritura de fusión."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-278",
+      "Artículo 278. Auditoría operativa."
     ]
   ],
   "bancarias": [
@@ -32687,6 +32711,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-73",
       "Artículo 73. Organización."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del uso del agua."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-40",
+      "Artículo 40. Preservación de la diversidad genética del"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-22",
+      "Artículo 22. De las enseñanzas impartidas."
     ]
   ],
   "bastantes": [
@@ -34489,6 +34531,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-17",
       "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-58",
+      "Artículo 58. Principios."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-86",
+      "Artículo 86. Programas de actuación de las empresas púb"
     ]
   ],
   "bandas": [
@@ -43639,6 +43693,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-26",
       "Artículo 26. Participación de las empresas y organizaci"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-12",
+      "Artículo 12. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-24",
+      "Artículo 24. Las ONGD."
     ]
   ],
   "baile": [
@@ -45193,6 +45259,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "bastando": [
@@ -46199,6 +46277,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-56",
       "Artículo 56. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "bajada": [
@@ -47789,6 +47879,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-48",
       "Artículo 48. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title3",
+      "art-21",
+      "Artículo 21. Programa de incentivos."
     ]
   ],
   "barrera": [
@@ -48315,6 +48411,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Planes y programas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-224",
+      "Artículo 224. Competencias de la Intervención General c"
     ]
   ],
   "bar": [
@@ -50389,6 +50491,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "bastare": [
@@ -52627,6 +52741,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-9",
+      "Artículo 9. Definición."
     ]
   ],
   "batiduras": [
@@ -54045,6 +54165,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-57",
+      "Artículo 57. Vertidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
     ]
   ],
   "banistas": [
@@ -54349,6 +54493,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "banderolas": [
@@ -55437,6 +55587,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-74",
       "Artículo 74. Elementos para la determinación del requer"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-52",
+      "Artículo 52. Competencia."
     ]
   ],
   "barna": [
@@ -55579,6 +55735,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Vehículos de alquiler."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bajadas": [
@@ -57309,6 +57471,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-55",
       "Artículo 55. Funciones de la Secretaría General."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-18",
+      "Artículo 18. Bastanteos."
     ]
   ],
   "bastanteos": [
@@ -57335,6 +57503,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-31",
       "Artículo 31. Verificación de documentos."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-18",
+      "Artículo 18. Bastanteos."
     ]
   ],
   "batimetria": [
@@ -57627,6 +57801,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "balling": [
@@ -57677,6 +57875,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-14",
       "Artículo 14. Exportación de determinados objetos metrol"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "bae": [
@@ -58099,6 +58309,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "baranain": [
@@ -59019,6 +59235,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-18",
       "Artículo 18. Actividad cinegética en pastos permanentes"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
     ]
   ],
   "bario": [
@@ -59137,6 +59359,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "batidores": [
@@ -59199,6 +59427,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-48",
       "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "bagaje": [
@@ -59829,6 +60063,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-10",
+      "Artículo 10. De las enseñanzas formales."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-22",
+      "Artículo 22. De las enseñanzas impartidas."
     ]
   ],
   "bassetja": [
@@ -60253,6 +60505,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "bastanteadas": [
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-18",
+      "Artículo 18. Bastanteos."
+    ]
+  ],
+  "bateadores": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ]
+  ],
+  "bagues": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-35",
+      "Artículo 35. Modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ]
 };

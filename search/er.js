@@ -4823,6 +4823,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-69",
       "Artículo 69. Extinción de concesiones y autorizaciones "
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-85",
+      "Artículo 85. Liquidación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-131",
+      "Artículo 131. Liquidación de concesiones y autorizacion"
     ]
   ],
   "erupciones": [
@@ -5327,6 +5345,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-19",
       "Artículo 19. Supuestos de adopción."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-28",
+      "Artículo 28. Ámbito de actuación de las organizaciones "
     ]
   ],
   "erronea": [
@@ -5749,6 +5773,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-56",
       "Artículo 56. Constancia notarial y advertencias legales"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-51",
+      "Artículo 51. Responsabilidad por la comisión de infracc"
     ]
   ],
   "eruptivos": [
@@ -6467,6 +6497,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-70",
       "Artículo 70. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-220",
+      "Artículo 220."
     ]
   ],
   "erasmus": [
@@ -9587,6 +9623,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-50",
       "Artículo 50. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-88",
+      "Artículo 88. Presupuestos que integran los generales de"
     ]
   ],
   "erev": [
@@ -10047,6 +10089,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "eritroblastos": [
@@ -10621,6 +10669,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ]
+  ],
+  "erjas": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

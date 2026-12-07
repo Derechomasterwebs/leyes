@@ -8431,6 +8431,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-33",
       "Artículo 33. Locales en los que se produzcan ruidos de "
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "funcionarios": [
@@ -26861,6 +26867,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-24",
       "Artículo 24. Inscripciones y su variación."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
     ]
   ],
   "funcionalmente": [
@@ -31539,6 +31551,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-42",
       "Artículo 42. Fusión."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-52",
+      "Artículo 52. Modificaciones de ámbito territorial por v"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-54",
+      "Artículo 54. Fusión o segregación."
     ]
   ],
   "futuros": [
@@ -36941,6 +36965,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Prerrogativas y garantías."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title1",
+      "art-4",
+      "Artículo 4. Inviolabilidad y fuero judicial."
     ]
   ],
   "funcionara": [
@@ -39359,6 +39389,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-89",
       "Artículo 89. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-41",
+      "Artículo 41. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de emergencia cinegética temporal."
     ]
   ],
   "funciona": [
@@ -39697,6 +39745,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-41",
       "Artículo 41. Condiciones acústicas de las actividades c"
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de voluntades anticipadas."
     ]
   ],
   "fundacional": [
@@ -44855,6 +44915,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-28",
       "Artículo 28. Transmisión de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-265",
+      "Artículo 265. Discrepancias."
     ]
   ],
   "fundacionales": [
@@ -48269,6 +48335,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Reuniones sociales."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-233",
+      "Artículo 233."
     ]
   ],
   "fundadores": [
@@ -51317,6 +51389,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-37",
       "Artículo 37. Convocatoria y resolución del concurso de "
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-48",
+      "Artículo 48. Régimen disciplinario colegial."
     ]
   ],
   "fundamentarlo": [
@@ -54433,6 +54511,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales de la mediación famili"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-50",
+      "Artículo 50. Procedimiento de catalogación."
     ]
   ],
   "fusionado": [
@@ -55267,6 +55357,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Industrias y edificios industriales."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglamentación técnica."
     ]
   ],
   "funerarias": [
@@ -57389,6 +57485,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Nulidad del derecho."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "fundamentados": [
@@ -58373,6 +58493,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "fumarse": [
@@ -58495,6 +58621,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-13",
+      "Artículo 13. Carácter de los informes."
     ]
   ],
   "fundamentarlas": [
@@ -65457,6 +65589,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-201",
+      "Artículo 201."
     ]
   ],
   "fumador": [
@@ -65573,6 +65711,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "fuertemente": [
@@ -65659,6 +65803,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Régimen y aplicación de la sanción."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "fumigenos": [
@@ -66697,6 +66847,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Catálogos del paisaje."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "funicular": [
@@ -66843,6 +66999,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-85",
       "Artículo 85. Relación con las entidades financieras."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-27",
+      "Artículo 27. El estudio de impacto ambiental."
     ]
   ],
   "furfural": [
@@ -67177,6 +67339,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas."
+    ]
+  ],
+  "fulvus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

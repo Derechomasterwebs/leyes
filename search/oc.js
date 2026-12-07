@@ -24919,6 +24919,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-57",
       "Artículo 57. Proceso electoral del Consejo Rector y la "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "oculten": [
@@ -28041,6 +28047,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación del Colegio Oficial."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "occitano": [
@@ -28831,6 +28885,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-119",
       "Artículo 119. Enajenación mediante adjudicación directa"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-30",
+      "Artículo 30. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-28",
+      "Artículo 28. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-86",
+      "Artículo 86. Arrendamiento de inmuebles por la Administ"
     ]
   ],
   "ocde": [
@@ -30539,6 +30629,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-44",
+      "Artículo 44. Incorporación y baja."
     ]
   ],
   "octiesdecies": [
@@ -34945,6 +35041,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-126",
       "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-288",
+      "Artículo 288. Duración de las actuaciones de control fi"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title4",
+      "art-41",
+      "Artículo 41. Del procedimiento de control financiero."
     ]
   ],
   "ocurrira": [
@@ -37751,6 +37859,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "ocasionara": [
@@ -39265,6 +39385,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23-quater",
       "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-35",
+      "Artículo 35. Períodos hábiles."
     ]
   ],
   "oceanografica": [
@@ -40791,6 +40917,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes, protocolos de actuación y coordina"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad del impuesto."
     ]
   ],
   "oct": [

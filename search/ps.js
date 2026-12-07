@@ -1623,6 +1623,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-18",
       "Artículo 18. Centros de emergencia."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "psicologica": [
@@ -5595,6 +5601,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-116",
       "Artículo 116. Profesorado y personal de atención educat"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-27",
+      "Artículo 27. Telecomunicaciones."
     ]
   ],
   "psiquicamente": [
@@ -7889,6 +7907,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-87",
       "Artículo 87. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title1",
+      "art-4",
+      "Artículo 4. Colectivos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
     ]
   ],
   "psicotecnicas": [
@@ -12777,6 +12807,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios generales."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-21",
+      "Artículo 21. De la creación y la autorización de centro"
     ]
   ],
   "psicopedagogia": [
@@ -12911,6 +12953,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-9",
       "Artículo 9. De las personas mediadoras."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-8",
+      "Artículo 8. Ejercicio de la mediación."
     ]
   ],
   "psicomotriz": [
@@ -13557,6 +13605,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. La condición del mediador familiar."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-8",
+      "Artículo 8. Ejercicio de la mediación."
     ]
   ],
   "psicofarmacos": [
@@ -13991,6 +14045,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "psicopedagogico": [
@@ -14281,6 +14341,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-91",
+      "Artículo 91. Acogimientos residenciales especiales."
     ]
   ],
   "psics": [
@@ -16467,6 +16533,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ]
+  ],
+  "pseudosanadora": [
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito de actuación de las Administracione"
+    ]
+  ],
+  "pseudocientifica": [
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito de actuación de las Administracione"
     ]
   ]
 };

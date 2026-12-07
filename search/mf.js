@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["mf"] = {
       "art-11",
       "Artículo 11. Tipos de productores."
     ]
+  ],
+  "mfn": [
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-32",
+      "Artículo 32. Canales de cobertura autonómica."
+    ]
   ]
 };

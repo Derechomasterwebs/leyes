@@ -37425,6 +37425,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "objetividad": [
@@ -46663,6 +46669,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-68",
       "Artículo 68. Obligaciones de la persona titular del per"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "observado": [
@@ -48937,6 +48949,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Modificación de local."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-6",
+      "Artículo 6. Cumplimiento de las instrucciones."
     ]
   ],
   "obligarse": [
@@ -49395,6 +49413,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-60",
       "Artículo 60. Conflicto de intereses con la sociedad coo"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "objeciones": [
@@ -52619,6 +52649,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-81",
       "Artículo 81. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-76",
+      "Artículo 76. Cuantía de las sanciones de caza e inhabil"
     ]
   ],
   "obtuviese": [
@@ -55841,6 +55877,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-29",
       "Artículo 29. Exhibición de precios."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-16",
+      "Artículo 16. Riesgos."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-49",
+      "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de sanciones."
     ]
   ],
   "observen": [
@@ -56725,6 +56779,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-66",
+      "Artículo 66. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-57",
+      "Artículo 57. Celadores privados de caza y celadores fed"
     ]
   ],
   "obre": [
@@ -60301,6 +60367,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la protección de la salud."
     ]
   ],
   "obrase": [
@@ -61371,6 +61449,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-43",
       "Artículo 43. Inmovilización o retirada de productos o s"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "obstaculizada": [
@@ -62317,6 +62401,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-55",
       "Artículo 55. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-87",
+      "Artículo 87. Criterios para la graduación de las sancio"
     ]
   ],
   "observaren": [
@@ -62397,6 +62499,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-54",
       "Artículo 54. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-44",
+      "Artículo 44. Control de especies invasoras."
     ]
   ],
   "obligo": [
@@ -62527,6 +62635,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "obsequio": [
@@ -63481,6 +63595,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-43",
       "Artículo 43. Criterios especiales."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-278",
+      "Artículo 278. Auditoría operativa."
     ]
   ],
   "obliterados": [
@@ -64285,6 +64405,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-40",
       "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "obstaculicen": [
@@ -64647,6 +64779,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines generales del voluntariado."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-23",
+      "Artículo 23. Acción por responsabilidad."
     ]
   ],
   "obtuvo": [
@@ -67787,6 +67925,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-44",
       "Artículo 44. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido."
     ]
   ],
   "obligacionistas": [
@@ -70609,6 +70753,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-64",
+      "Artículo 64. Procedimiento de enajenación."
     ]
   ],
   "objetivadas": [
@@ -70883,6 +71033,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Proceso de selección y requisitos de las co"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "obste": [
@@ -71817,6 +71979,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-49",
       "Artículo 49. Excepciones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-200",
+      "Artículo 200. Avales de la Administración General."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-207",
+      "Artículo 207. Control de las operaciones avaladas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-264",
+      "Artículo 264. Informes favorables condicionados."
     ]
   ],
   "obtendria": [
@@ -73479,6 +73659,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "observadora": [
@@ -73719,6 +73917,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de elección de facultativo y centr"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "obstetrica": [
@@ -77543,6 +77747,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-128",
       "Artículo 128. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-68",
+      "Artículo 68. Procedimiento."
     ]
   ],
   "obvio": [
@@ -79115,6 +79325,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
     ]
   ],
   "obstaculizare": [
@@ -79817,6 +80033,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
     ]
   ],
   "obligasen": [
@@ -79895,6 +80117,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencia sancionadora de los municipios"
     ]
   ],
   "objectos": [

@@ -6731,6 +6731,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos para el reconocimiento como col"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "eticos": [
@@ -10817,6 +10823,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
     ]
   ],
   "etias": [
@@ -14151,6 +14163,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-87",
       "Artículo 87. Principios generales."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "etarias": [
@@ -15441,6 +15459,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-11",
       "Artículo 11. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del Parque."
     ]
   ],
   "etcs": [
@@ -16651,6 +16675,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-47",
+      "Artículo 47. Transporte, comercialización y liberación "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-48",
+      "Artículo 48. Transporte y comercialización de piezas de"
     ]
   ],
   "eta": [

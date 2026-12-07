@@ -4829,6 +4829,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-14",
       "Artículo 14. Titularidad de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso de la denominación de las academias."
     ]
   ],
   "ostenta": [
@@ -8007,6 +8013,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-26",
       "Artículo 26. Concesión."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso de la denominación de las academias."
     ]
   ],
   "oscilara": [
@@ -8791,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-57",
       "Artículo 57. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-78",
+      "Artículo 78. Multas coercitivas."
     ]
   ],
   "ostentare": [
@@ -9065,6 +9083,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "oscile": [
@@ -9809,6 +9833,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-55",
       "Artículo 55. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de sanciones."
     ]
   ],
   "osce": [
@@ -10199,6 +10235,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-20",
+      "Artículo 20. Contraposición de intereses."
     ]
   ],
   "ostentarlo": [

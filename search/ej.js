@@ -9773,6 +9773,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del artículo 47 del texto ref"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-58",
+      "Artículo 58. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -14423,6 +14429,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-29",
+      "Artículo 29. Ejecutividad."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-35",
+      "Artículo 35. Régimen jurídico de los acuerdos."
     ]
   ],
   "ejes": [
@@ -26339,6 +26357,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title14",
       "art-128",
       "Artículo 128. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de adquisición de inmuebles "
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencias sancionadoras."
     ]
   ],
   "ejecutarse": [
@@ -32335,6 +32365,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-134",
       "Artículo 134. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ejecutoriedad": [
@@ -33017,6 +33053,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-35",
       "Artículo 35. Planes de Ordenación de los Recursos Fores"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-45",
+      "Artículo 45. Los municipios."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "ejercerse": [
@@ -38131,6 +38179,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-146",
       "Artículo 146. Coordinación y colaboración."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-18",
+      "Artículo 18. La Consejería competente en materia de coo"
     ]
   ],
   "ejecutase": [
@@ -41625,6 +41679,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias municipales. Principios gener"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-284",
+      "Artículo 284."
     ]
   ],
   "ejercio": [
@@ -42337,6 +42397,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-47",
       "Artículo 47. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "ejerciten": [
@@ -43409,6 +43487,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-17",
       "Artículo 17. Ejercicio del derecho a pedir una segunda "
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-20",
+      "Artículo 20. El Director Gerente."
     ]
   ],
   "ejecutables": [
@@ -43567,6 +43651,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyectos ejecutables."
     ]
   ],
   "ejecutoria": [
@@ -44801,6 +44897,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-56",
       "Artículo 56. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-125",
+      "Artículo 125. Publicidad de las sanciones."
     ]
   ],
   "ejercientes": [
@@ -45643,6 +45745,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-38",
       "Artículo 38. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-44",
+      "Artículo 44. Incorporación y baja."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-49",
+      "Artículo 49. Órgano plenario."
     ]
   ],
   "ejerciente": [
@@ -46125,6 +46239,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios del control económico interno."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-49",
+      "Artículo 49. Órgano plenario."
     ]
   ],
   "ejercitando": [
@@ -47107,6 +47227,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-59",
       "Artículo 59. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos de uso de los bienes de dominio públ"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-113",
+      "Artículo 113. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos al honor, a la intimidad y a la p"
     ]
   ],
   "ejecutoriados": [
@@ -47291,6 +47429,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-156",
       "Artículo 156. Reparación de daños."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title6",
+      "art-125",
+      "Artículo 125. Sanciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title5",
+      "art-139",
+      "Artículo 139. Sanciones."
     ]
   ],
   "ejecutaba": [
@@ -48421,6 +48571,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-92",
       "Artículo 92. Pérdida del reconocimiento como Junta Agra"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-257",
+      "Artículo 257."
     ]
   ],
   "ejercitados": [
@@ -48531,6 +48687,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-23",
       "Artículo 23. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "ejercitandose": [
@@ -50387,6 +50561,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-231",
       "Artículo 231."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-66",
+      "Artículo 66. Contenido de la guarda en las situaciones "
     ]
   ],
   "ejercitables": [
@@ -51925,6 +52105,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejecución de las funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-284",
+      "Artículo 284."
     ]
   ],
   "ejecutora": [

@@ -7267,6 +7267,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorizaciones para la prestación de servi"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-6",
+      "Artículo 6. El Departamento competente en materia de se"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-15",
+      "Artículo 15. Cotos sociales."
     ]
   ],
   "otorgue": [
@@ -10967,6 +10979,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-40",
       "Artículo 40. Liquidación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-83",
+      "Artículo 83. Extinción de las autorizaciones y concesio"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-85",
+      "Artículo 85. Liquidación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-129",
+      "Artículo 129. Extinción de las autorizaciones y concesi"
     ]
   ],
   "otorgaron": [
@@ -11089,6 +11119,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-11",
       "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "otorgante": [
@@ -11955,6 +11991,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-107",
       "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-5",
+      "Artículo 5. Representantes."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-6",
+      "Artículo 6. Cumplimiento de las instrucciones."
     ]
   ],
   "otorgandole": [
@@ -13105,6 +13177,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-16",
       "Artículo 16. Inscripción."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-193",
+      "Artículo 193."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-195",
+      "Artículo 195."
     ]
   ],
   "otorgaran": [
@@ -15075,6 +15177,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-85",
       "Artículo 85. Tramitación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-21",
+      "Artículo 21. Reformulación de las solicitudes."
     ]
   ],
   "otan": [
@@ -15447,6 +15555,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-159",
       "Artículo 159. Régimen urbanístico de la desafectación d"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title6",
+      "art-150",
+      "Artículo 150. Régimen urbanístico de los inmuebles públ"
     ]
   ],
   "otorgasen": [
@@ -16469,6 +16583,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-36",
       "Artículo 36. Transmisión."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
     ]
   ],
   "otorgandose": [
@@ -17109,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-53",
       "Artículo 53. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de aprobación del gasto."
     ]
   ],
   "otorgare": [
@@ -17437,6 +17563,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-33",
       "Artículo 33. El desahucio administrativo."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-111",
+      "Artículo 111. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-31",
+      "Artículo 31. Ejercicio de la potestad de desahucio."
     ]
   ],
   "otor": [
@@ -17545,6 +17683,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "other": [

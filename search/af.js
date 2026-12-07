@@ -16085,6 +16085,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-33",
       "Artículo 33. Expulsión de los socios."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
     ]
   ],
   "afiliado": [
@@ -17467,6 +17479,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-33",
+      "Artículo 33. Contenido."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title5",
+      "art-16",
+      "Artículo 16. Desarrollo del procedimiento."
     ]
   ],
   "afectarse": [
@@ -17733,6 +17763,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-41",
       "Artículo 41. Mutación demanial por afectación a otras A"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-100",
+      "Artículo 100. Mutaciones demaniales."
     ]
   ],
   "afiliados": [
@@ -21879,6 +21915,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-153",
       "Artículo 153. Comisión Coordinadora de Edificios Admini"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-62",
+      "Artículo 62. Afectaciones concurrentes."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-96",
+      "Artículo 96. Afectaciones concurrentes."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title6",
+      "art-145",
+      "Artículo 145. Iniciativa de la Comunidad Autónoma de Ca"
     ]
   ],
   "afectarlo": [
@@ -22449,6 +22503,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-20",
       "Artículo 20. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "afectividad": [
@@ -24229,6 +24289,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-19",
       "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios del Sistema Público de Protecció"
     ]
   ],
   "afirmada": [
@@ -25377,6 +25443,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-39",
       "Artículo 39. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title2",
+      "art-10",
+      "Artículo 10. Adopción de acuerdos."
     ]
   ],
   "aforo": [
@@ -27607,6 +27679,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-33",
       "Artículo 33. Control de usos."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "afecciones": [
@@ -29431,6 +29509,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "afirma": [
@@ -30661,6 +30751,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-39",
       "Artículo 39. Promoción artística y cultural."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-200",
+      "Artículo 200. Avales de la Administración General."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "afinidades": [
@@ -32071,6 +32173,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-90",
+      "Artículo 90. Organización de los centros de acogimiento"
     ]
   ],
   "afianzando": [
@@ -32171,6 +32279,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información."
     ]
   ],
   "africa": [
@@ -33765,6 +33879,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-44",
       "Artículo 44. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "afrontando": [
@@ -34097,6 +34217,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-13",
       "Artículo 13. Integración con otros instrumentos de plan"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido de los planes."
     ]
   ],
   "afiliaran": [
@@ -34193,6 +34319,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-34",
       "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "aficionada": [
@@ -34403,6 +34535,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho de la ciudadanía."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-284",
+      "Artículo 284. Actuaciones que comprende el control fina"
     ]
   ],
   "afd612": [
@@ -35111,6 +35249,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-147",
       "Artículo 147. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title8",
+      "art-30",
+      "Artículo 30. De la contribución del Gobierno."
     ]
   ],
   "afeitado": [
@@ -35895,6 +36039,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-52",
       "Artículo 52. Forma de coordinación."
+    ]
+  ],
+  "afectandolos": [
+    [
+      "BOE-A-2006-12862",
+      "title3",
+      "art-24",
+      "Artículo 24. El patrimonio."
     ]
   ]
 };

@@ -10429,6 +10429,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-112",
       "Artículo 112. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-51",
+      "Artículo 51. Importe de las sanciones."
     ]
   ],
   "equipajes": [
@@ -11307,6 +11313,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y ámbito de aplicación."
     ]
   ],
   "equipamiento": [
@@ -14701,6 +14713,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-26",
       "Artículo 26. Mejora de las reducciones de la base impon"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "equitativo": [
@@ -17651,6 +17669,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title5",
+      "art-24",
+      "Artículo 24. Convenios de colaboración."
     ]
   ],
   "equiparado": [
@@ -18935,6 +18959,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios comunes."
     ]
   ],
   "equiparara": [
@@ -21145,6 +21175,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "equivocada": [
@@ -22381,6 +22417,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-40",
+      "Artículo 40. Preservación de la diversidad genética del"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-81",
+      "Artículo 81. Escenarios presupuestarios plurianuales."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-70",
+      "Artículo 70. Repoblaciones y sueltas."
     ]
   ],
   "equivalga": [
@@ -24937,6 +24997,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-102",
       "Artículo 102. Ejecución del planeamiento."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title6",
+      "art-150",
+      "Artículo 150. Régimen urbanístico de los inmuebles públ"
     ]
   ],
   "equitativamente": [
@@ -25263,6 +25329,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-65",
       "Artículo 65. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-60",
+      "Artículo 60. Funciones."
     ]
   ],
   "equitacion": [
@@ -26453,6 +26525,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-80",
       "Artículo 80. Objetivos."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuerpo de Letrados."
     ]
   ],
   "equipamien": [

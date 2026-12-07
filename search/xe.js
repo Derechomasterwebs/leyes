@@ -1181,6 +1181,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title6",
       "art-65",
       "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes de los presentadores y directores "
     ]
   ],
   "xenofobas": [

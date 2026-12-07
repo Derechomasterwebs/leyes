@@ -261,6 +261,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "iberico": [
@@ -3365,6 +3371,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-33",
       "Artículo 33. Instituciones consultivas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-35",
+      "Artículo 35. Modalidades tradicionales."
     ]
   ],
   "ibones": [

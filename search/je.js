@@ -7071,6 +7071,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title13",
       "art-87",
       "Artículo 87. Plan de prevención de riesgos laborales, e"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-84",
+      "Artículo 84. Concurrencia y jerarquía de planes y progr"
     ]
   ],
   "jefa": [
@@ -9383,6 +9389,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-87",
       "Artículo 87. Promoción de la actividad física en el med"
+    ]
+  ],
+  "jerarqui": [
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-97",
+      "Artículo 97. Criterios para determinar los efectos sign"
     ]
   ]
 };

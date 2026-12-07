@@ -4685,6 +4685,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-20",
       "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios del Sistema Público de Protecció"
     ]
   ],
   "numeracion": [
@@ -18311,6 +18317,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-44",
       "Artículo 44. El régimen legal supletorio del matrimonio"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-236",
+      "Artículo 236."
     ]
   ],
   "nuestro": [
@@ -21689,6 +21701,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-51",
       "Artículo 51. Acta de reordenación de la propiedad."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title4",
+      "art-14",
+      "Artículo 14. Fondo económico."
     ]
   ],
   "nuda": [
@@ -25121,6 +25139,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "numerar": [
@@ -25207,6 +25231,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de recogida, autenticación, "
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-8",
+      "Artículo 8. Pliegos para la recogida de firmas."
     ]
   ],
   "nutrirse": [
@@ -25233,6 +25263,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-58",
       "Artículo 58. Financiación."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title4",
+      "art-21",
+      "Artículo 21. Recursos materiales."
     ]
   ],
   "numerario": [
@@ -28607,6 +28643,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-22",
       "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nutridos": [

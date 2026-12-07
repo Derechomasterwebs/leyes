@@ -1437,6 +1437,48 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuota íntegra y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-9",
+      "Artículo 9. Deducciones de la cuota y cuota líquida."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-10",
+      "Artículo 10. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-11",
+      "Artículo 11. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión, recaudación e inspección del impu"
     ]
   ],
   "oxidado": [
@@ -1511,6 +1553,22 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "oxicedrus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "oxigenado": [
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ]
 };

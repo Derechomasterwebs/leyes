@@ -1129,6 +1129,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "zar": [
@@ -1333,6 +1339,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "zafra": [
@@ -1401,6 +1419,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "zanahorias": [
@@ -2099,6 +2123,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "zados": [
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-97",
+      "Artículo 97. Criterios para determinar los efectos sign"
     ]
   ]
 };

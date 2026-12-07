@@ -3899,6 +3899,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-64",
       "Artículo 64. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-266",
+      "Artículo 266. Consecuencias de la omisión de la fiscali"
     ]
   ],
   "omitida": [
@@ -4497,6 +4503,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-78",
       "Artículo 78. Responsabilidad en la comisión de infracci"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-262",
+      "Artículo 262. Supuestos en que el reparo suspende la tr"
     ]
   ],
   "omitirse": [
@@ -4799,6 +4811,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-34",
       "Artículo 34. Medidas cautelares durante la instrucción "
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-13",
+      "Artículo 13. Bases reguladoras de la concesión de las s"
     ]
   ],
   "omfn": [
@@ -5761,6 +5785,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "ombudsperson": [

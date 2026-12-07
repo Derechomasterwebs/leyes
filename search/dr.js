@@ -1975,6 +1975,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title8",
       "art-56",
       "Artículo 56. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Características fotométricas de los pavimen"
     ]
   ],
   "dragados": [
@@ -2175,6 +2181,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorizaciones y concesiones sobre el domin"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-58",
+      "Artículo 58. Alteración de cauces y márgenes."
     ]
   ],
   "dramaticas": [
@@ -4779,6 +4791,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-32",
       "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
     ]
   ],
   "dragonera": [

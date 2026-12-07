@@ -19825,6 +19825,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones de los organizadore"
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title3",
+      "art-28",
+      "Artículo 28. Recursos económicos."
     ]
   ],
   "autonomo": [
@@ -36647,6 +36653,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "aulas": [
@@ -39583,6 +39595,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico administrativo de la activ"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "auxiliar": [
@@ -48321,6 +48339,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-38",
       "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-14",
+      "Artículo 14. Control de rendimientos de las obras cinem"
     ]
   ],
   "autobuses": [
@@ -49679,6 +49703,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "autenticara": [
@@ -58701,6 +58731,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-56",
       "Artículo 56. Sanciones."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-32",
+      "Artículo 32. Planes de recuperación."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "autores": [
@@ -64905,6 +64947,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-45",
       "Artículo 45. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title1",
+      "art-3",
+      "Artículo 3. Prerrogativas."
     ]
   ],
   "autorizaran": [
@@ -66259,6 +66307,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-43",
       "Artículo 43. Acceso a datos protegidos sin consentimien"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-175",
+      "Artículo 175. Régimen de las cuentas."
     ]
   ],
   "ausentado": [
@@ -67695,6 +67755,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Del Adjunto."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-23",
+      "Artículo 23. Potestad de inspección y control."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title6",
+      "art-37",
+      "Artículo 37. El Adjunto al Defensor del Pueblo Riojano."
     ]
   ],
   "auditiva": [
@@ -69401,6 +69473,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "autorizare": [
@@ -69635,6 +69731,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "autoadministre": [
@@ -70691,6 +70793,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-69",
       "Artículo 69. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autorizan": [
@@ -72291,6 +72399,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-106",
       "Artículo 106. Fiscalización de cuentas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-279",
+      "Artículo 279. Plan anual de auditorías."
     ]
   ],
   "aumentando": [
@@ -72587,6 +72701,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "autoliquidaran": [
@@ -73283,6 +73403,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la programación general de la "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-278",
+      "Artículo 278. Auditoría operativa."
     ]
   ],
   "autosuficiencia": [
@@ -76369,6 +76495,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Cesión e intercambio de muestras biológica"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-152",
+      "Artículo 152. Reconocimiento de la obligación."
     ]
   ],
   "autonomamente": [
@@ -76491,6 +76623,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-96",
       "Artículo 96. Concurso de infracciones."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-45",
+      "Artículo 45. Autonomía estatutaria y democracia interna"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-62",
+      "Artículo 62. Autonomía estatutaria y contenido de los e"
     ]
   ],
   "aumenta": [
@@ -77023,6 +77167,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-11",
+      "Artículo 11. Liquidación y pago del impuesto."
     ]
   ],
   "aumentarse": [
@@ -80611,6 +80761,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Traslados provisionales."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "auditable": [
@@ -80941,6 +81097,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-19",
+      "Artículo 19. Convenios de adscripción."
     ]
   ],
   "autoseguimiento": [
@@ -82477,6 +82639,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-5",
+      "Artículo 5. De la finalidad y los objetivos de la educa"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-13",
+      "Artículo 13. De las actuaciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
     ]
   ],
   "autogestion": [
@@ -83943,6 +84123,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-73",
       "Artículo 73. Organización."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-22",
+      "Artículo 22. De las enseñanzas impartidas."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title6",
+      "art-26",
+      "Artículo 26. De la educación y la formación no presenci"
     ]
   ],
   "automatizado": [
@@ -85499,6 +85691,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-23",
       "Artículo 23. Las organizaciones no gubernamentales de d"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-49",
+      "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-51",
+      "Artículo 51. Responsabilidad por la comisión de infracc"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-32",
+      "Artículo 32. Vigilancia, control e inspección."
     ]
   ],
   "autoctonos": [
@@ -85993,6 +86203,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "automocion": [
@@ -86343,6 +86559,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-17",
       "Artículo 17. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-9",
+      "Artículo 9. Estímulo de la investigación y la formación"
     ]
   ],
   "audicion": [
@@ -87565,6 +87787,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-17",
       "Artículo 17. Registro de Cooperativas de Navarra."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title1",
+      "art-3",
+      "Artículo 3. Medio para el ejercicio de la iniciativa le"
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-12",
+      "Artículo 12. Entrega de las firmas."
     ]
   ],
   "autoliquidado": [
@@ -87939,6 +88173,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de especies."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-43",
+      "Artículo 43. Programas en régimen de gestión indirecta."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "autoliquidando": [
@@ -89023,6 +89275,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Control analítico en laboratorios."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-12",
+      "Artículo 12. La Construcción."
     ]
   ],
   "autenticado": [
@@ -89203,6 +89461,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-123",
+      "Artículo 123. Transferencias de crédito."
     ]
   ],
   "autentificado": [
@@ -90483,6 +90747,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Ampliación del periodo de amortización de "
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-26",
+      "Artículo 26. Tiempo de emisión dedicado a la publicidad"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-27",
+      "Artículo 27. Canales de televenta y autopromoción."
     ]
   ],
   "audiodescripcion": [
@@ -91119,6 +91395,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "auricular": [
@@ -93809,6 +94091,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-46",
       "Artículo 46. Edificios e instalaciones colindantes con "
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-30",
+      "Artículo 30. Régimen general de los usos y actividades."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-31",
+      "Artículo 31. Usos y actividades permitidos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-65",
+      "Artículo 65. Planes Rectores de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "autentificacion": [
@@ -93999,6 +94317,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "aumentativas": [
@@ -97095,6 +97419,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. El Director de Gestión."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de auxilio."
     ]
   ],
   "autorizandolas": [
@@ -98263,6 +98593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autodesinfectantes": [
@@ -100873,6 +101209,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-98",
       "Artículo 98. Guardas de pesca marítima."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-57",
+      "Artículo 57. Celadores privados de caza y celadores fed"
     ]
   ],
   "audioguias": [
@@ -102173,6 +102515,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-36",
       "Artículo 36. Recogida de firmas."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "autenticarse": [
@@ -102181,6 +102529,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-36",
       "Artículo 36. Recogida de firmas."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "aubort": [
@@ -102337,6 +102691,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-63",
       "Artículo 63. Servicios de Inspección de Consumo."
+    ]
+  ],
+  "auruela": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "austropotamobius": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "audiodescribir": [
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-19",
+      "Artículo 19. Comunicaciones de interés público."
     ]
   ]
 };

@@ -661,6 +661,36 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-88",
+      "Artículo 88. Presupuestos que integran los generales de"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-89",
+      "Artículo 89. Contenido de los presupuestos generales."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-135",
+      "Artículo 135. Presupuestos de las empresas y las fundac"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title4",
+      "art-18",
+      "Artículo 18. De la coordinación general."
     ]
   ],
   "globales": [

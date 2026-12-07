@@ -1130,5 +1130,43 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-13",
       "Artículo 13. Directrices para la mejora de equipamiento"
     ]
+  ],
+  "ier": [
+    [
+      "BOE-A-2006-8718",
+      "title2",
+      "art-4",
+      "Artículo 4. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title2",
+      "art-5",
+      "Artículo 5. El Gerente."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-6",
+      "Artículo 6. Consejo Académico."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-7",
+      "Artículo 7. La Dirección Académica."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-9",
+      "Artículo 9. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title4",
+      "art-10",
+      "Artículo 10. Personal."
+    ]
   ]
 };

@@ -1242,5 +1242,13 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "art-99",
       "Artículo 99. Tarifas."
     ]
+  ],
+  "wendland": [
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
   ]
 };

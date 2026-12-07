@@ -22829,6 +22829,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "creencias": [
@@ -29049,6 +29055,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-20",
       "Artículo 20. Carné de extremeño en el exterior."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-36",
+      "Artículo 36. Otras modalidades tradicionales."
     ]
   ],
   "crmf": [
@@ -30407,6 +30419,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-17",
+      "Artículo 17. Rechazo de las quejas."
     ]
   ],
   "credenciales": [
@@ -37227,6 +37245,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-229",
+      "Artículo 229. Documentación que integra la Cuenta Gener"
     ]
   ],
   "creativa": [
@@ -37481,6 +37505,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-5",
+      "Artículo 5. De la finalidad y los objetivos de la educa"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-13",
+      "Artículo 13. De las actuaciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
     ]
   ],
   "criticamente": [
@@ -39247,6 +39289,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "criminalizacion": [
@@ -41255,6 +41315,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-79",
+      "Artículo 79. Piezas de pesca fluvial."
     ]
   ],
   "cruciales": [
@@ -43391,6 +43463,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-19",
       "Artículo 19. Zonas de caza industrial."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-17",
+      "Artículo 17. Cotos intensivos."
     ]
   ],
   "criaran": [
@@ -43861,6 +43939,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-40",
+      "Artículo 40. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "criadora": [
@@ -43955,6 +44069,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-26",
+      "Artículo 26. Publicidad dirigida a menores."
     ]
   ],
   "creencia": [
@@ -46223,6 +46349,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-14",
+      "Artículo 14. Acción humanitaria."
     ]
   ],
   "cristianas": [
@@ -47231,6 +47363,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-36",
       "Artículo 36. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-123",
+      "Artículo 123. Transferencias de crédito."
     ]
   ],
   "criminalistica": [
@@ -47787,6 +47925,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Planes y programas sometidos a evaluación a"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-98",
+      "Artículo 98. Resolución sobre idoneidad."
     ]
   ],
   "crt": [
@@ -49061,6 +49211,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "crecido": [

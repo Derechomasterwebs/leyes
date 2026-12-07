@@ -2217,6 +2217,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-66",
       "Artículo 66. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "ahonden": [

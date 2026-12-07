@@ -219,6 +219,30 @@ window.BOE_SEARCH_SHARDS["ls"] = {
       "title3",
       "art-17",
       "Artículo 17. De la Investigación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-13",
+      "Artículo 13. Programación accesible."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-37",
+      "Artículo 37. Obligaciones de los concesionarios de Tele"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "lsovalerica": [

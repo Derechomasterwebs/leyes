@@ -15809,6 +15809,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de profesión titulada."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de ejercicio."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-7",
+      "Artículo 7. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestaciones profesionales obligatorias."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-15",
+      "Artículo 15. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-16",
+      "Artículo 16. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title4",
+      "art-30",
+      "Artículo 30. Constitución y régimen jurídico."
     ]
   ],
   "tipificacion": [
@@ -17109,6 +17157,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-86",
       "Artículo 86. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
     ]
   ],
   "tipificar": [
@@ -17507,6 +17561,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-19",
+      "Artículo 19. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-48",
+      "Artículo 48. Régimen disciplinario colegial."
     ]
   ],
   "tir": [
@@ -19747,6 +19813,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-30",
       "Artículo 30. Defensa de las infraestructuras ferroviari"
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title6",
+      "art-36",
+      "Artículo 36. Declaración."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-16",
+      "Artículo 16. Riesgos."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos y fines."
     ]
   ],
   "ticu": [
@@ -21723,6 +21807,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencia sancionadora de los municipios"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-47",
+      "Artículo 47. Lugar de comisión de la infracción."
     ]
   ],
   "titulizaciones": [
@@ -22221,6 +22317,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-93",
       "Artículo 93. Adquisiciones a título oneroso."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-24",
+      "Artículo 24. Negocios jurídicos de adquisición."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-49",
+      "Artículo 49. Adquisiciones onerosas de inmuebles y dere"
     ]
   ],
   "tic": [
@@ -27443,6 +27551,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones y composición."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de profesión titulada."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso al ejercicio."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de ejercicio."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-9",
+      "Artículo 9. Seguro."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-57",
+      "Artículo 57. Creación de los consejos de colegios profe"
     ]
   ],
   "tintas": [
@@ -29179,6 +29317,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-72",
+      "Artículo 72. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "tipologicas": [
@@ -30089,6 +30239,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-21",
       "Artículo 21. Infracciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-58",
+      "Artículo 58. Principios."
     ]
   ],
   "titularidades": [
@@ -30805,6 +30961,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de control judicial."
     ]
   ],
   "tireostatico": [
@@ -31009,6 +31171,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-62",
       "Artículo 62. Presupuesto de explotación y capital."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyectos ejecutables."
     ]
   ],
   "tipico": [
@@ -31197,6 +31365,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-109",
       "Artículo 109. Normas generales."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-37",
+      "Artículo 37. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-90",
+      "Artículo 90. Contratos para la explotación de bienes pa"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-58",
+      "Artículo 58. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-82",
+      "Artículo 82. Contratos para la explotación de bienes pa"
     ]
   ],
   "tipifi": [
@@ -31879,6 +32071,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8. Armamento."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "titeres": [
@@ -32557,6 +32761,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-28",
       "Artículo 28. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-19",
+      "Artículo 19. Ordenanzas municipales."
     ]
   ],
   "tipograficamente": [
@@ -34373,6 +34583,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
     ]
   ],
   "tipo1": [
@@ -34605,6 +34821,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-162",
       "Artículo 162. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-94",
+      "Artículo 94. Deberes, facultades y prerrogativas."
     ]
   ],
   "tipomorfologia": [
@@ -35339,6 +35561,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-16",
       "Artículo 16. Actos dispositivos sobre la vivienda habit"
+    ]
+  ],
+  "titularizacion": [
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-82",
+      "Artículo 82. Titularización de derechos de cobro."
     ]
   ]
 };

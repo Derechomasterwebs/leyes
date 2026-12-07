@@ -9837,6 +9837,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-30",
       "Artículo 30. La gestión forestal sostenible."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas de conservación de la Red Ecológic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de las aguas por su régimen "
     ]
   ],
   "ecologicos": [
@@ -12605,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación del artículo 11 del texto refu"
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "ecodiseno": [
@@ -15719,6 +15737,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "echazon": [
@@ -17009,6 +17033,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-13",
       "Artículo 13. Otros aprovechamientos."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
     ]
   ],
   "ecosocial": [
@@ -17041,6 +17071,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-14",
       "Artículo 14. Cooperación en materia de transición energ"
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del uso del agua."
     ]
   ],
   "echa": [
@@ -18623,6 +18659,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-15",
       "Artículo 15. Uso educativo."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-15",
+      "Artículo 15. Uso educativo."
     ]
   ],
   "ecofisiologicos": [
@@ -19817,6 +19859,22 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Acreditaciones de formación académico-profe"
+    ]
+  ],
+  "ecocardiogramas": [
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ]
+  ],
+  "ecografias": [
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ]
 };

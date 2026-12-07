@@ -9827,6 +9827,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-47",
       "Artículo 47. Recuperación de zonas ambientalmente degra"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "muerto": [
@@ -10303,6 +10309,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "muestreo": [
@@ -11819,6 +11843,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-65",
       "Artículo 65. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-92",
+      "Artículo 92. Reducción de la cuantía de la sanción por "
     ]
   ],
   "multidisciplinar": [
@@ -25757,6 +25787,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-25",
       "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "multilaterales": [
@@ -28385,6 +28445,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-14",
       "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title5",
+      "art-23",
+      "Artículo 23. Informaciones policiales."
     ]
   ],
   "mutua": [
@@ -41073,6 +41139,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-47",
       "Artículo 47. Autorización de intervenciones en bienes m"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-52",
+      "Artículo 52. Adquisición onerosa de derechos de propied"
     ]
   ],
   "mutualista": [
@@ -44505,6 +44577,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-160",
       "Artículo 160. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-229",
+      "Artículo 229. Documentación que integra la Cuenta Gener"
     ]
   ],
   "multado": [
@@ -44525,6 +44603,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title1",
+      "art-4",
+      "Artículo 4. Inviolabilidad y fuero judicial."
     ]
   ],
   "muestran": [
@@ -45081,6 +45165,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "muelle": [
@@ -50661,6 +50751,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
     ]
   ],
   "mutilados": [
@@ -51065,6 +51161,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "mutatis": [
@@ -52417,6 +52525,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-41",
       "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-42",
+      "Artículo 42. Explotación industrial o comercial de la c"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-48",
+      "Artículo 48. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-91",
+      "Artículo 91. Comisos."
     ]
   ],
   "multidivisa": [
@@ -53099,6 +53243,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-80",
       "Artículo 80. Definición y clasificación de las estacion"
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title3",
+      "art-28",
+      "Artículo 28. Recursos económicos."
     ]
   ],
   "multiviaje": [
@@ -53915,6 +54065,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
     ]
   ],
   "muchas": [
@@ -54351,6 +54507,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la acción exterior y"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-6",
+      "Artículo 6. De la lengua, la cultura y la sociedad de l"
     ]
   ],
   "multisectorial": [
@@ -54579,6 +54741,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Sobre el registro de músicos y formaciones"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
     ]
   ],
   "muestreos": [
@@ -55239,6 +55407,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "mutacion": [
@@ -55781,6 +55955,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-43",
       "Artículo 43. Destino de los bienes en el caso de reestr"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-18",
+      "Artículo 18. Adquisiciones derivadas del ejercicio de l"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-66",
+      "Artículo 66. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-67",
+      "Artículo 67. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-70",
+      "Artículo 70. Desadscripción."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-46",
+      "Artículo 46. Adquisiciones derivadas del ejercicio de l"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-100",
+      "Artículo 100. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-101",
+      "Artículo 101. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-111",
+      "Artículo 111. Constancia en el inventario."
     ]
   ],
   "mutilado": [
@@ -56145,6 +56367,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "multipunto": [
@@ -58319,6 +58571,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-62",
       "Artículo 62. Decomisos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "muda": [
@@ -58419,6 +58683,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-74",
       "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
     ]
   ],
   "mutaciones": [
@@ -58613,6 +58883,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-153",
       "Artículo 153. Comisión Coordinadora de Edificios Admini"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-66",
+      "Artículo 66. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-100",
+      "Artículo 100. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-101",
+      "Artículo 101. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title6",
+      "art-145",
+      "Artículo 145. Iniciativa de la Comunidad Autónoma de Ca"
     ]
   ],
   "musicas": [
@@ -62987,6 +63281,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "multitroficos": [
@@ -64059,6 +64359,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-39",
       "Artículo 39. Creación, modificación y disolución."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-25",
+      "Artículo 25. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title5",
+      "art-37",
+      "Artículo 37. La comunidad universitaria."
     ]
   ],
   "multicanales": [
@@ -64605,6 +64917,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "multifondo": [
@@ -64751,6 +65075,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-14",
       "Artículo 14. Aprovechamiento agrícola y fomento."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
     ]
   ],
   "musimon": [
@@ -64871,6 +65201,38 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-32",
       "Artículo 32. La coordinación de la política de cooperac"
+    ]
+  ],
+  "muinos": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ]
+  ],
+  "multiforme": [
+    [
+      "BOE-A-2006-13099",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores."
+    ]
+  ],
+  "multifrecuencia": [
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-32",
+      "Artículo 32. Canales de cobertura autonómica."
+    ]
+  ],
+  "muerde": [
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

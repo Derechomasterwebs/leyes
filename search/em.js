@@ -29623,6 +29623,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Funciones del Consejo Escolar de Castilla-"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empleen": [
@@ -35789,6 +35795,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-141",
+      "Artículo 141. Principios orientadores de la gestión eco"
     ]
   ],
   "empleara": [
@@ -43779,6 +43791,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-32",
       "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "empate": [
@@ -54141,6 +54171,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-24",
       "Artículo 24. Principios generales."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguimiento."
     ]
   ],
   "embalajes": [
@@ -56319,6 +56355,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-25",
       "Artículo 25. Anuncio de comparecencia para notificación"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-23",
+      "Artículo 23. Inhabilitación profesional."
     ]
   ],
   "emiten": [
@@ -56753,6 +56795,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-45",
       "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "embargables": [
@@ -58655,6 +58703,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Modificación relativa al método de estimac"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuota íntegra y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-9",
+      "Artículo 9. Deducciones de la cuota y cuota líquida."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-10",
+      "Artículo 10. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-11",
+      "Artículo 11. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión, recaudación e inspección del impu"
     ]
   ],
   "emisor": [
@@ -61811,6 +61895,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-20",
       "Artículo 20. De la revocación de actos nulos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-265",
+      "Artículo 265. Discrepancias."
     ]
   ],
   "empleadora": [
@@ -64489,6 +64579,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Atención prioritaria a la actividad escénic"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido de los planes."
     ]
   ],
   "emprestitos": [
@@ -64665,6 +64761,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-22",
       "Artículo 22. Régimen económico."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-11",
+      "Artículo 11. Recursos económicos."
     ]
   ],
   "embarcar": [
@@ -68991,6 +69093,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Embargo de bienes o derechos de reducido v"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-39",
+      "Artículo 39. Duración de las medidas cautelares."
     ]
   ],
   "empezando": [
@@ -69505,6 +69613,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-55",
       "Artículo 55. Asociaciones infantiles y juveniles."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y finalidad."
     ]
   ],
   "empadronamiento": [
@@ -70601,6 +70715,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "empadronados": [
@@ -70831,6 +70951,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias de los servicios soc"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-20",
+      "Artículo 20. Permisos de pesca para cotos."
     ]
   ],
   "emanar": [
@@ -71027,6 +71153,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-19",
       "Articulo 19. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "emitiera": [
@@ -77261,6 +77393,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-20",
       "Artículo 20. Deber de conservación."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-25",
+      "Artículo 25. Oposición a demandas."
     ]
   ],
   "emplazaran": [
@@ -78973,6 +79111,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Consentimiento informado por representación"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-294",
+      "Artículo 294."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-48",
+      "Artículo 48. Menores emancipados y habilitados de edad."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-61",
+      "Artículo 61. Promoción de la tutela ordinaria de menore"
     ]
   ],
   "emplazando": [
@@ -80929,6 +81097,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-11",
+      "Articulo 11. Acreditación de la inscripción en el padró"
     ]
   ],
   "emprendidas": [
@@ -81213,6 +81387,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-24",
       "Artículo 24. Otras acciones de promoción y fomento."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito de actuación de las Administraciones"
     ]
   ],
   "empezaran": [
@@ -84017,6 +84197,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-15",
       "Artículo 15. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-6",
+      "Artículo 6. Cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-16",
+      "Artículo 16. Licencia de pesca."
     ]
   ],
   "empeorado": [
@@ -85063,6 +85261,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title4",
+      "art-29",
+      "Artículo 29. Recurso de inconstitucionalidad."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title5",
+      "art-36",
+      "Artículo 36. Recomendaciones al Gobierno de La Rioja."
     ]
   ],
   "emitiesen": [
@@ -85693,6 +85903,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
     ]
   ],
   "embriones": [
@@ -87153,6 +87369,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la cooperación al desarrollo."
     ]
   ],
   "embriagado": [
@@ -87199,6 +87421,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Orden."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza, denominación y fines."
     ]
   ],
   "embates": [
@@ -87371,6 +87599,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Coordinación entre los departamentos de la"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title5",
+      "art-76",
+      "Artículo 76. Imagen institucional."
     ]
   ],
   "emprendida": [
@@ -87775,6 +88009,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de seguridad."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido de los planes."
     ]
   ],
   "embalen": [
@@ -88371,6 +88611,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title35",
       "art-1741",
       "Artículo 1741."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-12",
+      "Artículo 12. Equipos de personas mediadoras."
     ]
   ],
   "empena": [
@@ -88719,6 +88965,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-29",
       "Artículo 29. Fomento de la cooperación al desarrollo en"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-24",
+      "Artículo 24. Las ONGD."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-26",
+      "Artículo 26. Educación, sensibilización e información."
     ]
   ],
   "emporda": [
@@ -89651,6 +89915,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-54",
       "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-6",
+      "Artículo 6. Cumplimiento de las instrucciones."
     ]
   ],
   "embragarlo": [
@@ -90123,6 +90393,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de fondeo."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-45",
+      "Artículo 45. Pesca con red."
     ]
   ],
   "emanando": [
@@ -90317,6 +90593,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-26",
       "Artículo 26. Plazo de emisión de los dictámenes."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-24",
+      "Artículo 24. Prescripción."
     ]
   ],
   "embarcarlos": [
@@ -91087,6 +91369,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "emi": [
@@ -91591,6 +91879,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades geográficas."
     ]
   ],
   "embolado": [
@@ -92251,6 +92551,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
     ]
   ],
   "emulsibilidad": [
@@ -92689,6 +92995,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-32",
       "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ]
+  ],
+  "emancipare": [
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-48",
+      "Artículo 48. Menores emancipados y habilitados de edad."
     ]
   ]
 };

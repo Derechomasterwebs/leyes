@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["ax"] = {
       "title1",
       "art-7",
       "Artículo 7. Niveles de intervención."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "axpe": [

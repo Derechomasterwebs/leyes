@@ -5765,6 +5765,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de promoción de las energías renova"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-55",
+      "Artículo 55. De las entidades colaboradoras, asociacion"
     ]
   ],
   "beneficioso": [
@@ -7397,6 +7403,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-18",
       "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-38",
+      "Artículo 38. Toma de muestras."
     ]
   ],
   "benefico": [
@@ -7939,6 +7951,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-51",
       "Artículo 51. De los fondos obligatorios."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-26",
+      "Artículo 26. Tiempo de emisión dedicado a la publicidad"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "becas": [
@@ -14905,6 +14929,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-29",
       "Artículo 29. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "beneficiados": [
@@ -17943,6 +17973,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-40",
       "Artículo 40. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-51",
+      "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-52",
+      "Artículo 52. Circunstancias agravantes y atenuantes."
     ]
   ],
   "beneficiosas": [
@@ -18281,6 +18323,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito de actuación de las Administracione"
     ]
   ],
   "belleza": [
@@ -18637,6 +18685,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-23",
       "Artículo 23. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-10",
+      "Artículo 10. Parques Naturales."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-12",
+      "Artículo 12. Monumentos Naturales."
     ]
   ],
   "becario": [
@@ -19459,6 +19525,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-27",
       "Artículo 27. Investigación, desarrollo, innovación y fo"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "beneficiase": [
@@ -20729,6 +20801,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "beneficiarlos": [
@@ -22931,6 +23015,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "bebedero": [
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

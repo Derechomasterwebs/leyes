@@ -135,6 +135,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title3",
       "art-19",
       "Artículo 19. Tamaños de captura de peces y de crustáceo"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-36",
+      "Artículo 36. Dimensiones mínimas."
     ]
   ],
   "oja": [
@@ -427,6 +433,18 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "ojeador": [
@@ -521,6 +539,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-48",
       "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "ojrm": [

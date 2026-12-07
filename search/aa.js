@@ -300,5 +300,13 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "art-2",
       "Artículo 2. Aprobación de los estados de gastos e ingre"
     ]
+  ],
+  "aahrus": [
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-6",
+      "Artículo 6. Participación ciudadana en las políticas de"
+    ]
   ]
 };

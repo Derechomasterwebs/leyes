@@ -9937,6 +9937,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-155",
       "Artículo 155. Sanciones."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title6",
+      "art-125",
+      "Artículo 125. Sanciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title5",
+      "art-139",
+      "Artículo 139. Sanciones."
     ]
   ],
   "atender": [
@@ -18497,6 +18509,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "atribuira": [
@@ -24079,6 +24097,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-57",
       "Artículo 57. Funciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-19",
+      "Artículo 19. La Agencia Asturiana de Cooperación al Des"
     ]
   ],
   "atendidas": [
@@ -25505,6 +25541,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22. Consultas y solicitudes específicas de inf"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "atmosferico": [
@@ -28537,6 +28579,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos y deberes de los ciudadanos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atribuibles": [
@@ -30089,6 +30137,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-94",
       "Artículo 94. Graduación de las sanciones. Circunstancia"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-52",
+      "Artículo 52. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "atribuible": [
@@ -32793,6 +32853,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-181",
+      "Artículo 181. Necesidades transitorias de tesorería."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación de las Administracione"
     ]
   ],
   "atribuyendola": [
@@ -35497,6 +35569,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión de Comunicación Institucional."
     ]
   ],
   "atravesar": [
@@ -36669,6 +36747,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22. Plan de ordenación de recursos humanos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-255",
+      "Artículo 255."
     ]
   ],
   "atenten": [
@@ -39453,6 +39537,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-22",
+      "Artículo 22. Declaración de Zonas de Especial Protecció"
     ]
   ],
   "atribuirsele": [
@@ -43443,6 +43533,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal laboral."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-116",
+      "Artículo 116. Imputación de obligaciones generadas en e"
     ]
   ],
   "atipicas": [
@@ -43833,6 +43929,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-125",
       "Artículo 125. Renuncia o incumplimiento."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
     ]
   ],
   "atribuirseles": [
@@ -44029,6 +44131,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-32",
       "Artículo 32. Recuperación de la posesión de los bienes "
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-28",
+      "Artículo 28. Ejercicio de la potestad de recuperación."
     ]
   ],
   "atendiera": [
@@ -44187,6 +44301,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-33",
       "Artículo 33. El desahucio administrativo."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-111",
+      "Artículo 111. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-31",
+      "Artículo 31. Ejercicio de la potestad de desahucio."
     ]
   ],
   "atrasadas": [
@@ -44775,6 +44901,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-69",
       "Artículo 69. Guarda."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-131",
+      "Artículo 131. Créditos extraordinarios y suplementos de"
     ]
   ],
   "atractivo": [
@@ -45889,6 +46021,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "atenuacion": [
@@ -51335,6 +51485,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-93",
       "Artículo 93. Adquisiciones a título oneroso."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-24",
+      "Artículo 24. Negocios jurídicos de adquisición."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-49",
+      "Artículo 49. Adquisiciones onerosas de inmuebles y dere"
     ]
   ],
   "atentados": [
@@ -51951,6 +52113,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-18",
       "Artículo 18. Equipamientos industriales y logística (B)"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "atestados": [
@@ -52079,6 +52247,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones de los Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title5",
+      "art-25",
+      "Artículo 25. Delimitación de funciones entre Policía Fo"
     ]
   ],
   "atenuara": [
@@ -52861,6 +53035,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "atenderle": [
@@ -53189,6 +53375,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-109",
       "Artículo 109. Normas generales."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-37",
+      "Artículo 37. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-90",
+      "Artículo 90. Contratos para la explotación de bienes pa"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-58",
+      "Artículo 58. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-82",
+      "Artículo 82. Contratos para la explotación de bienes pa"
     ]
   ],
   "atado": [
@@ -53283,6 +53493,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-30",
       "Artículo 30. Excepciones al deber de indicación directa"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-162",
+      "Artículo 162. Pagos a justificar."
     ]
   ],
   "atendimiento": [
@@ -54113,6 +54329,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-21",
       "Artículo 21. Prevención en el ámbito de los medios de c"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "atropello": [
@@ -54751,6 +54973,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-137",
       "Artículo 137. Modificación de la tasa de carga, descarg"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atestigue": [
@@ -56355,6 +56583,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atajar": [
@@ -56707,6 +56941,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-8",
+      "Artículo 8. Defensa de los derechos del menor."
     ]
   ],
   "atpc": [
@@ -56729,6 +56969,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-50-quater",
       "Artículo 50 quater. Causas de revocación, ejercicio de "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "atributario": [
@@ -56935,6 +57193,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "atraidas": [
@@ -57633,6 +57897,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-54",
       "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
     ]
   ]
 };

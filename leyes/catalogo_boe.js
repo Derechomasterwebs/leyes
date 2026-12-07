@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-07T00:05:32.119023+00:00",
-  "totalNormas": 5130,
+  "actualizado": "2026-12-07T01:05:17.627423+00:00",
+  "totalNormas": 5180,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -681355,6 +681355,7110 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "6/2006"
+      ]
+    },
+    "BOE-A-2006-19502": {
+      "idBoe": "BOE-A-2006-19502",
+      "titulo": "Ley 4/2006, de 10 de octubre, por la que se crea el Colegio Profesional de Terapeutas Ocupacionales de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061010",
+      "fechaPublicacion": "20061110",
+      "fechaActualizacionBoe": "20251218T213607Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20061022",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2006/10/10/4",
+      "indiceScript": "leyes/BOE-A-2006-19502/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2006-19502 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-19502 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2006-19502 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2006-19502 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2006-19502 (vigencia 2006-10-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2006-19503": {
+      "idBoe": "BOE-A-2006-19503",
+      "titulo": "Ley 5/2006, de 10 de octubre, por la que se crea el Colegio Profesional de Ingenieros en Informática de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061010",
+      "fechaPublicacion": "20061110",
+      "fechaActualizacionBoe": "20251218T213607Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20061022",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2006/10/10/5",
+      "indiceScript": "leyes/BOE-A-2006-19503/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2006-19503 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-19503 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2006-19503 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2006-19503 (vigencia 2006-10-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2006-19503 (vigencia 2006-10-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2006"
+      ]
+    },
+    "BOE-A-2006-17875": {
+      "idBoe": "BOE-A-2006-17875",
+      "titulo": "Ley 11/2006, de 14 de septiembre, de evaluaciones de impacto ambiental y evaluaciones ambientales estratégicas en las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060914",
+      "fechaPublicacion": "20061013",
+      "fechaActualizacionBoe": "20251218T213559Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060922",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2006/09/14/11",
+      "indiceScript": "leyes/BOE-A-2006-17875/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 102,
+      "totalBloques": 3,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 102,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifica la letra k) por el art. 2 de la Ley 6/2009, de 17 de noviembre. Ref. BOE-A-2009-20658.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Confidencialidad y derecho de acceso a la información en materia de medio ambiente.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nulidad.",
+          "nota": "Se modifica por el art. 3 de la Ley 6/2009, de 17 de noviembre. Ref. BOE-A-2009-20658.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acción pública.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis. Tramitación de urgencia.",
+          "nota": "Se añade por el art. 4 de la Ley 6/2009, de 17 de noviembre. Ref. BOE-A-2009-20658.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Suspensión del procedimiento sustantivo.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incorporación de medios técnicos.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objeto.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Proyectos sujetos.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Impactos acumulativos o sinérgicos.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prohibición de fraccionamiento.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Proyectos ejecutables.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Efectos transfronterizos.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Informes ambientales.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Planes y programas sujetos.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Planes y programas de reducido ámbito territorial, modificaciones menores y planes y programas marco de futuros proyectos.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Delimitación negativa del ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Órgano ambiental.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Consulta preceptiva.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Criterios técnicos y/o interpretativos.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Consultas previas al estudio de impacto ambiental.",
+          "nota": "Se modifican los apartados 1 y 2 por el art. 5 de la Ley 6/2009, de 17 de noviembre. Ref. BOE-A-2009-20658.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Resultado de las consultas previas.",
+          "nota": "Ref. BOE-A-2006-17875 (vigencia 2006-09-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La solicitud de inicio.",
+          "nota": "Se modifica el apartado 1 por el art. 6 de la Ley 6/2009, de 17 de noviembre. Ref. BOE-A-2009-20658.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2006"
+      ]
+    },
+    "BOE-A-2006-15139": {
+      "idBoe": "BOE-A-2006-15139",
+      "titulo": "Ley 11/2006, de 17 de julio, de organización y funcionamiento del Servicio Jurídico.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060717",
+      "fechaPublicacion": "20060826",
+      "fechaActualizacionBoe": "20251218T213546Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060801",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2006/07/17/11",
+      "indiceScript": "leyes/BOE-A-2006-15139/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 4,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Se modifica por el art. 7.1 y 2 de la Ley 12/2020, de 28 de diciembre. Ref. BOE-A-2021-842",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La Dirección General del Servicio Jurídico.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Director General: nombramiento y funciones.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuerpo de Letrados.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Organización.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Unidad de criterio.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comisión de Coordinación Jurídica.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Definición.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contratos de asesoramiento externo.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos que pueden solicitar informe.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Solicitud.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Carácter de los informes.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Informe preceptivo.",
+          "nota": "Se modifica por el art. 17 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-3297",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Informe no preceptivo.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Representación y defensa en procedimientos no judiciales.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asistencia a órganos colegiados.",
+          "nota": "Se modifica el apartado 2 por el art. 2 de la Ley 1/2010, de 27 de abril. Ref. BOE-A-2010-8506",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Bastanteos.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ámbito de la función contenciosa.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contraposición de intereses.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Representación y defensa.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Letrados habilitados.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Abogados y procuradores colegiados.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ejercicio de acciones.",
+          "nota": "Se modifica el apartado 2 por la disposición final 5.7 de la Ley 5/2018, de 22 de noviembre. Ref. BOE-A-2018-17138#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Oposición a demandas.",
+          "nota": "Ref. BOE-A-2006-15139 (vigencia 2006-08-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2006"
+      ]
+    },
+    "BOE-A-2006-14943": {
+      "idBoe": "BOE-A-2006-14943",
+      "titulo": "Ley 3/2006, de 30 de junio, de creación del Colegio Profesional de Logopedas de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060630",
+      "fechaPublicacion": "20060819",
+      "fechaActualizacionBoe": "20251218T213545Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2006/06/30/3",
+      "indiceScript": "leyes/BOE-A-2006-14943/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-14943 (vigencia 2006-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2006-14943 (vigencia 2006-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Se declara inconstitucional y nulo el apartado 3 en la redacción dada por el art. 3 de la Ley 1/2010, de 11 de febrero, por Sentencia del TC 62/2017, de 25 de mayo. Ref. BOE-A-2017-7638",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la lengua en las comunicaciones.",
+          "nota": "Ref. BOE-A-2006-14943 (vigencia 2006-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2006"
+      ]
+    },
+    "BOE-A-2006-14945": {
+      "idBoe": "BOE-A-2006-14945",
+      "titulo": "Ley 5/2006, de 30 de junio, para la protección, la conservación y la mejora de los ríos gallegos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060630",
+      "fechaPublicacion": "20060819",
+      "fechaActualizacionBoe": "20251218T213545Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060718",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2006/06/30/5",
+      "indiceScript": "leyes/BOE-A-2006-14945/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Principios generales.",
+          "nota": "Ref. BOE-A-2006-14945 (vigencia 2006-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Planificación hidrológica.",
+          "nota": "Ref. BOE-A-2006-14945 (vigencia 2006-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenido de los planes hidrológicos y red de vigilancia y control del estado ecológico de los ríos.",
+          "nota": "Ref. BOE-A-2006-14945 (vigencia 2006-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Protección integral de los ecosistemas fluviales.",
+          "nota": "Ref. BOE-A-2006-14945 (vigencia 2006-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gestión del uso del agua.",
+          "nota": "Ref. BOE-A-2006-14945 (vigencia 2006-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Participación ciudadana en las políticas del agua.",
+          "nota": "Ref. BOE-A-2006-14945 (vigencia 2006-07-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Educación ambiental y capacitación técnica del personal de la administración.",
+          "nota": "Ref. BOE-A-2006-14945 (vigencia 2006-07-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2006"
+      ]
+    },
+    "BOE-A-2006-14968": {
+      "idBoe": "BOE-A-2006-14968",
+      "titulo": "Ley 6/2006, de 17 de julio, del Patrimonio de la Comunidad Autónoma de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060717",
+      "fechaPublicacion": "20060821",
+      "fechaActualizacionBoe": "20251218T213545Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2006/07/17/6",
+      "indiceScript": "leyes/BOE-A-2006-14968/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 129,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 129,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la ley.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de patrimonio de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación de los bienes que integran el patrimonio de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bienes y derechos de dominio público o demaniales.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios relativos a los bienes y derechos de dominio público.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Bienes y derechos de dominio privado o patrimoniales.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios relativos a los bienes y derechos patrimoniales.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Inventario patrimonial.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inscripciones registrales.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen jurídico de los negocios patrimoniales.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Libertad de pactos.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Expediente patrimonial.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Formalización.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Tasaciones periciales e informes técnicos.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modos de adquirir bienes y derechos.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adjudicaciones de bienes y derechos en procedimientos judiciales o administrativos.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adquisiciones derivadas del ejercicio de la potestad expropiatoria.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adquisición onerosa de bienes y derechos.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Adquisiciones a título gratuito.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Normas especiales para las adquisiciones hereditarias.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prescripción adquisitiva.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ocupación de bienes muebles.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Negocios jurídicos de adquisición.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento de adquisición de inmuebles o derechos sobre los mismos.",
+          "nota": "Ref. BOE-A-2006-14968 (vigencia 2006-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2006"
+      ]
+    },
+    "BOE-A-2006-14563": {
+      "idBoe": "BOE-A-2006-14563",
+      "titulo": "Ley 2/2006, de 14 de junio, de derecho civil de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060614",
+      "fechaPublicacion": "20060811",
+      "fechaActualizacionBoe": "20251218T213543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060719",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2006/06/14/2",
+      "indiceScript": "leyes/BOE-A-2006-14563/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 289,
+      "totalBloques": 9,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 289,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifica por la disposición adicional 3 de la Ley autonómica 3/2011, de 30 de junio. Ref. BOE-A-2011-13120#datercera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2006-14563 (vigencia 2006-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se modifica por la disposición adicional 3 de la Ley autonómica 3/2011, de 30 de junio. Ref. BOE-A-2011-13120#datercera.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2006"
+      ]
+    },
+    "BOE-A-2006-14667": {
+      "idBoe": "BOE-A-2006-14667",
+      "titulo": "Ley 8/2006, de 14 de julio, por la que se establece la aplicación al municipio de Torrevieja del régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060714",
+      "fechaPublicacion": "20060814",
+      "fechaActualizacionBoe": "20251218T213543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060718",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2006/07/14/8",
+      "indiceScript": "leyes/BOE-A-2006-14667/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2006-14667 (vigencia 2006-07-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2006"
+      ]
+    },
+    "BOE-A-2006-14704": {
+      "idBoe": "BOE-A-2006-14704",
+      "titulo": "Ley 6/2006, de 20 de junio, de Comunicación y Publicidad Institucionales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060620",
+      "fechaPublicacion": "20060815",
+      "fechaActualizacionBoe": "20251218T213543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2006/06/20/6",
+      "indiceScript": "leyes/BOE-A-2006-14704/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prohibiciones.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contratación.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión de Comunicación Institucional.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acción de cesación o rectificación.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicación institucional en períodos electorales.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Informe anual.",
+          "nota": "Ref. BOE-A-2006-14704 (vigencia 2006-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2006"
+      ]
+    },
+    "BOE-A-2006-14407": {
+      "idBoe": "BOE-A-2006-14407",
+      "titulo": "Ley 5/2006, de 30 de mayo, del Parque Natural de Las Ubiñas-La Mesa.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060530",
+      "fechaPublicacion": "20060808",
+      "fechaActualizacionBoe": "20251218T213542Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2006/05/30/5",
+      "indiceScript": "leyes/BOE-A-2006-14407/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Declaración de Parque Natural.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Denominación del Parque Natural.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades del Parque.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos de gestión.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de la Junta.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición de la Junta.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funcionamiento de la Junta.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones de la Comisión Rectora.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Composición de la Comisión Rectora.",
+          "nota": "Se modifica el apartado 1 por la disposición final 5 de la Ley 10/2017, de 24 de noviembre. Ref. BOE-A-2017-15287",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funcionamiento de la Comisión Rectora.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones del Conservador.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Nombramiento del Conservador.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley autonómica 9/2006, de 22 de diciembre. Ref. BOE-A-2007-5589.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Instrumentos de planificación y gestión.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Plan Rector de Uso y Gestión.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Plan de Desarrollo Sostenible.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento de aprobación del Plan Rector de Uso y Gestión y del Plan de Desarrollo Sostenible.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Programa Anual de Gestión.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento de aprobación del Programa Anual de Gestión.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Declaración de utilidad pública.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Acción pública.",
+          "nota": "Ref. BOE-A-2006-14407 (vigencia 2006-06-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2006"
+      ]
+    },
+    "BOE-A-2006-14408": {
+      "idBoe": "BOE-A-2006-14408",
+      "titulo": "Ley 6/2006, de 5 de julio, de declaración de la Reserva Natural de Lagunas de Villafáfila (Zamora).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060705",
+      "fechaPublicacion": "20060808",
+      "fechaActualizacionBoe": "20251218T213542Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060715",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2006/07/05/6",
+      "indiceScript": "leyes/BOE-A-2006-14408/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2006-14408 (vigencia 2006-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2006-14408 (vigencia 2006-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2006-14408 (vigencia 2006-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2006-14408 (vigencia 2006-07-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2006"
+      ]
+    },
+    "BOE-A-2006-14194": {
+      "idBoe": "BOE-A-2006-14194",
+      "titulo": "Ley 3/2006, de 19 de junio, de creación de la Empresa Pública Sanitaria Bajo Guadalquivir.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060619",
+      "fechaPublicacion": "20060804",
+      "fechaActualizacionBoe": "20251218T213541Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2006/06/19/3",
+      "indiceScript": "leyes/BOE-A-2006-14194/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Constitución.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines generales.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Recursos.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adscripción de bienes.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Control de eficacia.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Integración en el Sistema Sanitario Público de Andalucía.",
+          "nota": "Ref. BOE-A-2006-14194 (vigencia 2006-07-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2006"
+      ]
+    },
+    "BOE-A-2006-14195": {
+      "idBoe": "BOE-A-2006-14195",
+      "titulo": "Ley 4/2006, de 23 de junio, de Asociaciones de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060623",
+      "fechaPublicacion": "20060804",
+      "fechaActualizacionBoe": "20251218T213541Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060803",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2006/06/23/4",
+      "indiceScript": "leyes/BOE-A-2006-14195/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Constitución y fines.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad jurídica.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones documentales y contables.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Domicilio.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Convocatoria y constitución.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho de voto.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actas.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencia y estructura.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funcionamiento.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Elección, duración y separación del cargo.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ejercicio del cargo.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Delegaciones.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación de los estatutos.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Disolución de la asociación.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Liquidación.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Operaciones de liquidación.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Separación voluntaria.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento disciplinario.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Objeto y funcionamiento.",
+          "nota": "Ref. BOE-A-2006-14195 (vigencia 2006-08-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2006-14318": {
+      "idBoe": "BOE-A-2006-14318",
+      "titulo": "Ley 1/2006, de 7 de julio, por la que se declara el Parque Natural del «Tajo internacional».",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060707",
+      "fechaPublicacion": "20060805",
+      "fechaActualizacionBoe": "20251218T213541Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060709",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2006/07/07/1",
+      "indiceScript": "leyes/BOE-A-2006-14318/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2006-14318 (vigencia 2006-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2006-14318 (vigencia 2006-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2006-14318 (vigencia 2006-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2006-14318 (vigencia 2006-07-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
+      ]
+    },
+    "BOE-A-2006-14082": {
+      "idBoe": "BOE-A-2006-14082",
+      "titulo": "Ley 3/2006, de 18 de abril, del Patrimonio de la Comunidad Autónoma de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060418",
+      "fechaPublicacion": "20060803",
+      "fechaActualizacionBoe": "20251218T213539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2006/04/18/3",
+      "indiceScript": "leyes/BOE-A-2006-14082/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 162,
+      "totalBloques": 7,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 162,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 1 por la disposición final 2 de la Ley 5/2018, de 22 de noviembre. Ref. BOE-A-2018-17138#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bienes y derechos de dominio público o demaniales.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bienes y derechos de dominio privado o patrimoniales.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Propiedades administrativas especiales.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Bienes y derechos de las sociedades públicas y fundaciones.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Desconcentración, descentralización y avocación de competencias.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuación frente a terceros.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Del Inventario General de Bienes y Derechos.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Facultades y prerrogativas.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Adopción de medidas cautelares.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de control judicial.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comunicación de hechos punibles.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Riesgos.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Facultad de investigación.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Órganos competentes.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento de investigación.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Premio por denuncia.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Asignación de fincas de reemplazo en procedimientos de concentración parcelaria.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Potestad de deslinde.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Órganos competentes.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento de deslinde.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Inscripción.",
+          "nota": "Ref. BOE-A-2006-14082 (vigencia 2006-04-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2006"
+      ]
+    },
+    "BOE-A-2006-14083": {
+      "idBoe": "BOE-A-2006-14083",
+      "titulo": "Ley 4/2006, de 19 de mayo, de Conservación de la Naturaleza de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060519",
+      "fechaPublicacion": "20060803",
+      "fechaActualizacionBoe": "20251218T213539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060602",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2006/05/19/4",
+      "indiceScript": "leyes/BOE-A-2006-14083/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 98,
+      "totalBloques": 7,
+      "articulosConHistorial": 21,
+      "modificadosUltimaPasada": 98,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y competencia.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deberes de conservación y colaboración.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Usos recreativos y no consuntivos del medio natural.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objetivos de la protección de los espacios naturales.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Espacios naturales protegibles.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Categorías jurídicas de protección.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Parques Nacionales.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Parques Naturales.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reservas Naturales.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Monumentos Naturales.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Paisajes Protegidos.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Zonas de la Red Ecológica Europea Natura 2000.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Áreas Naturales de Especial Interés.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Denominación.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Protección preventiva de los espacios naturales.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Acuerdos para la conservación de los Espacios Naturales Protegidos.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencia para la declaración de Espacios Naturales Protegidos.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento de declaración.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Propuesta de declaración de Parques Nacionales.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Declaración de Zonas de Especial Protección para las Aves y de Lugares de Importancia Comunitaria.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Declaración de las Áreas Naturales de Especial Interés.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Superposición de categorías jurídicas de protección.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Red de Espacios Naturales Protegidos de Cantabria.",
+          "nota": "Ref. BOE-A-2006-14083 (vigencia 2006-06-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2006-14085": {
+      "idBoe": "BOE-A-2006-14085",
+      "titulo": "Ley 6/2006, de 9 de junio, de prevención de la Contaminación Lumínica.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060609",
+      "fechaPublicacion": "20060803",
+      "fechaActualizacionBoe": "20251218T213539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060916",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2006/06/09/6",
+      "indiceScript": "leyes/BOE-A-2006-14085/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios generales de competencia municipal.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Nivel lumínico de referencia.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Zonificación.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reglamentación técnica.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Características fotométricas de los pavimentos.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen horario del alumbrado.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Prohibiciones generales.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de intervención.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fondo económico.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen de ayudas.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Tipificación de infracciones.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Sanciones.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ordenanzas municipales.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Potestad sancionadora y órganos competentes.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Multas coercitivas y reparación de los daños.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Potestad de inspección y control.",
+          "nota": "Ref. BOE-A-2006-14085 (vigencia 2006-09-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2006"
+      ]
+    },
+    "BOE-A-2006-13099": {
+      "idBoe": "BOE-A-2006-13099",
+      "titulo": "Ley Foral 8/2006, de 20 de junio, de Seguridad Pública de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060620",
+      "fechaPublicacion": "20060720",
+      "fechaActualizacionBoe": "20251218T213535Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2006/06/20/8",
+      "indiceScript": "leyes/BOE-A-2006-13099/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 6,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidades.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema de seguridad pública.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Gobierno de Navarra.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Departamento competente en materia de seguridad pública.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autoridades públicas en materia de seguridad pública.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuerpos de Policía de Navarra.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Consejo de Seguridad Ciudadana.",
+          "nota": "Se modifica el apartado 3 por el art. único.1 de la Ley Foral 17/2018, de 3 de julio. Ref. BOE-A-2018-10584",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consejos locales de seguridad ciudadana.",
+          "nota": "Se suprime por el art. único.2 de la Ley Foral 17/2018, de 3 de julio. Ref. BOE-A-2018-10584",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Comisión Interdepartamental para la Seguridad Pública.",
+          "nota": "Se suprime por el art. único.3 de la Ley Foral 17/2018, de 3 de julio. Ref. BOE-A-2018-10584",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Junta de Seguridad de Navarra.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Las Juntas Locales de Seguridad.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La coordinación.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Comisión de Coordinación de Policías Locales de Navarra.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Planes de seguridad.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Plan General de Seguridad de Navarra.",
+          "nota": "Se modifica el apartado 3 por el art. único.4 de la Ley Foral 17/2018, de 3 de julio. Ref. BOE-A-2018-10584",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Aprobación de los planes.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contenido de los planes.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Información estadística.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 de la Ley Foral 17/2018, de 3 de julio. Ref. BOE-A-2018-10584",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Informaciones policiales.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Convenios de colaboración.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Delimitación de funciones entre Policía Foral y policías locales.",
+          "nota": "Ref. BOE-A-2006-13099 (vigencia 2006-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2006"
+      ]
+    },
+    "BOE-A-2006-12862": {
+      "idBoe": "BOE-A-2006-12862",
+      "titulo": "Ley 8/2006, de 14 de junio, de Creación del Consorcio de Transportes de Mallorca.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060614",
+      "fechaPublicacion": "20060717",
+      "fechaActualizacionBoe": "20251218T213533Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2006/06/14/8",
+      "indiceScript": "leyes/BOE-A-2006-12862/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 4,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución.",
+          "nota": "Se modifica el apartado 1 por el art. 31.1 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto y ámbito de aplicación.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 31.2 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza jurídica.",
+          "nota": "Se modifica por la disposición final 6 de la Ley 4/2014, de 20 de junio. Ref. BOE-A-2014-7536#df-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Finalidades.",
+          "nota": "Se modifica por el art. 31.3. de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias.",
+          "nota": "Se modifica por el art. 31.4 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones.",
+          "nota": "Se modifican las letras d), e), t), u) y v) por el art. 31.5 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Expropiación, autorizaciones y licencias.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Consorcio.",
+          "nota": "Se modifica el apartado 3 por el art. 31.6 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sesiones.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El Presidente.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Vicepresidente.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Composición y funciones.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El Director Gerente.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones.",
+          "nota": "Ref. BOE-A-2006-12862 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. La Ponencia de Operadores de Transporte Público Regular de Viajeros.",
+          "nota": "Se modifica el título y el apartado 1 por el art. 31.7 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-22-bis",
+          "titulo": "Artículo 22 bis. La Ponencia de Titulares de Taxis.",
+          "nota": "Se modifica por el art. 31.8 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-22-ter",
+          "titulo": "Artículo 22 ter. La Ponencia de Titulares de Vehículos de Arrendamiento con Conductor.",
+          "nota": "Se modifica por el art. 31.9 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. La Ponencia de Usuarios.",
+          "nota": "Se modifica el título y el apartado 1 por el art. 31.10 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a3-3",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2006"
+      ]
+    },
+    "BOE-A-2006-12691": {
+      "idBoe": "BOE-A-2006-12691",
+      "titulo": "Ley 7/2006, de 15 de junio, de garantías de tiempos máximos de respuesta en atención sanitaria especializada en el sistema sanitario público de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060615",
+      "fechaPublicacion": "20060714",
+      "fechaActualizacionBoe": "20251218T213529Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2006/06/15/7",
+      "indiceScript": "leyes/BOE-A-2006-12691/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prestaciones objeto de garantía en la atención sanitaria especializada.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tiempos máximos de respuesta.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Criterios de priorización de listas de espera.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Causas de suspensión.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sistema de garantías.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Certificado de garantía.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Extinción de la garantía.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gastos de desplazamiento.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Información sobre listas de espera.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro de Pacientes en Lista de Espera de Cantabria.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Informe anual.",
+          "nota": "Ref. BOE-A-2006-12691 (vigencia 2006-06-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2006"
+      ]
+    },
+    "BOE-A-2006-12374": {
+      "idBoe": "BOE-A-2006-12374",
+      "titulo": "Ley 1/2006, de 5 de junio, del Consejo Agrario Gallego.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060605",
+      "fechaPublicacion": "20060710",
+      "fechaActualizacionBoe": "20251218T213528Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060615",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2006/06/05/1",
+      "indiceScript": "leyes/BOE-A-2006-12374/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-12374 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-12374 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2006-12374 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Se modifica por el art. 17 de la Ley 10/2023, de 28 de diciembre. Ref. BOE-A-2024-2777",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2006-12374 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Nombramiento y mandato.",
+          "nota": "Ref. BOE-A-2006-12374 (vigencia 2006-06-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
+      ]
+    },
+    "BOE-A-2006-12442": {
+      "idBoe": "BOE-A-2006-12442",
+      "titulo": "Ley 5/2006, de 16 de junio, de Cámaras de la Propiedad Urbana de Castilla y León y su Consejo General.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060616",
+      "fechaPublicacion": "20060711",
+      "fechaActualizacionBoe": "20251218T213528Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2006/06/16/5",
+      "indiceScript": "leyes/BOE-A-2006-12442/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto y Naturaleza.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estatutos.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Fines.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro de Cámaras de la Propiedad Urbana.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen Económico.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Extinción de las Cámaras de la Propiedad Urbana y del Consejo General.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Naturaleza.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones.",
+          "nota": "Ref. BOE-A-2006-12442 (vigencia 2006-06-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2006"
+      ]
+    },
+    "BOE-A-2006-12151": {
+      "idBoe": "BOE-A-2006-12151",
+      "titulo": "Ley 7/2006, de 31 de mayo, del ejercicio de profesiones tituladas y de los colegios profesionales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060531",
+      "fechaPublicacion": "20060706",
+      "fechaActualizacionBoe": "20251218T213527Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060909",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2006/05/31/7",
+      "indiceScript": "leyes/BOE-A-2006-12151/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 77,
+      "totalBloques": 8,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 77,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de profesión titulada.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen de ejercicio.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ejercicio profesional.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acceso al ejercicio.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de ejercicio.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos y deberes.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Seguro.",
+          "nota": "Se modifica el apartado 1 por el art. 66 del Decreto Legislativo 3/2010, de 5 de octubre. Ref. BOE-A-2010-16139.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Secreto profesional.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Intrusismo y actuaciones profesionales irregulares.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prestaciones profesionales obligatorias.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Servicios y prestaciones exigidos en situaciones excepcionales.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejercicio ocasional de una actividad profesional.",
+          "nota": "Se modifica el apartado 1 por el art. 67 del Decreto Legislativo 3/2010, de 5 de octubre. Ref. BOE-A-2010-16139.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Potestad disciplinaria.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones graves.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones leves.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Potestad normativa de los colegios profesionales.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado por Sentencia TC 201/2013, de 5 de diciembre. Ref. BOE-A-2014-218.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sanciones.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inhabilitación profesional.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prescripción.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento.",
+          "nota": "Ref. BOE-A-2006-12151 (vigencia 2006-09-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2006"
+      ]
+    },
+    "BOE-A-2006-12316": {
+      "idBoe": "BOE-A-2006-12316",
+      "titulo": "Ley 4/2006, de 5 de mayo, de Cooperación al Desarrollo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060505",
+      "fechaPublicacion": "20060708",
+      "fechaActualizacionBoe": "20251218T213527Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060608",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2006/05/05/4",
+      "indiceScript": "leyes/BOE-A-2006-12316/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios orientadores de la política de cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos de la cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prioridades geográficas.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prioridades sectoriales.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Valores transversales en las actuaciones de cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Plan Director de Cooperación: objetivos y contenido.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Plan Director de Cooperación: elaboración y aprobación.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Memoria Anual.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Coordinación de la política de cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modalidades.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Asistencia técnica.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Subvenciones.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acción humanitaria.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Educación y sensibilización social.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Evaluación de las acciones de cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Consejo de Gobierno del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. La Consejería competente en materia de cooperación al desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La Agencia Asturiana de Cooperación al Desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El Consejo Asturiano de Cooperación al Desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Recursos materiales.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medios humanos.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Agentes de cooperación.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Las ONGD.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Personal de la Cooperación al Desarrollo.",
+          "nota": "Ref. BOE-A-2006-12316 (vigencia 2006-06-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2006-11581": {
+      "idBoe": "BOE-A-2006-11581",
+      "titulo": "Ley 4/2006, de 19 de mayo, de patrimonio arbóreo monumental.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060519",
+      "fechaPublicacion": "20060629",
+      "fechaActualizacionBoe": "20251218T213526Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060525",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2006/05/19/4",
+      "indiceScript": "leyes/BOE-A-2006-11581/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se añade el apartado 5 por el art. 34 de la Ley 21/2017, de 28 de diciembre. Ref. BOE-A-2018-1871",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia para la protección y catalogación.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Protección genérica.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protección expresa por la Generalitat.",
+          "nota": "Se modifica por el art. 90 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Protección expresa por los ayuntamientos.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la protección expresa.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Catálogo de árboles monumentales y singulares de la Comunitat Valenciana.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Conservación.",
+          "nota": "Se modifica el apartado 5 por el art. 107 de la Ley 16/2010, de 27 de diciembre. Ref. BOE-A-2011-1437",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prohibiciones.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Excepciones.",
+          "nota": "Se modifica el apartado 3 y se añade el 4 por los arts. 108 y 109 de la Ley 16/2010, de 27 de diciembre. Ref. BOE-A-2011-1437",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actuaciones y aprovechamientos.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Otros aprovechamientos.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Aprovechamiento agrícola y fomento.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Uso educativo.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Conservación del germoplasma.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Denuncias.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clasificación de infracciones.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Prescripción de las infracciones.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones aplicables.",
+          "nota": "Téngase en cuenta que anualmente, mediante decreto del Consell de la Generalitat publicado únicamente en el DOGV, se actualizarán las cuantías de las sanciones previstas en este artículo en la medida de la variación que experimente el índice de precios al consumo, según establece la disposición adicional primera de esta ley.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Indemnizaciones.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Multas coercitivas.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Comisos.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2006-11581 (vigencia 2006-05-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2006-11582": {
+      "idBoe": "BOE-A-2006-11582",
+      "titulo": "Ley 5/2006, de 25 de mayo, de creación de la Agència Valenciana d'Avaluació i Prospectiva (AVAP).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060525",
+      "fechaPublicacion": "20060629",
+      "fechaActualizacionBoe": "20251218T213526Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2006/05/25/5",
+      "indiceScript": "leyes/BOE-A-2006-11582/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Se modifica el apartado 2 por el art. 244 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-11582 (vigencia 2006-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y funciones.",
+          "nota": "Se modifica el apartado 1 por el art. 245 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cooperación.",
+          "nota": "Ref. BOE-A-2006-11582 (vigencia 2006-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos.",
+          "nota": "Ref. BOE-A-2006-11582 (vigencia 2006-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Presidencia.",
+          "nota": "Se modifica el apartado 1 por el art. 246 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Comité de Dirección.",
+          "nota": "Se modifica el apartado 2.g) por el art. 247 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dirección General.",
+          "nota": "Se modifica el apartado 1 por el art. 248 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisiones de la Avap.",
+          "nota": "Se modifica por el art. 249 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-9-bis",
+          "titulo": "Artículo 9 bis. Órganos de asesoramiento.",
+          "nota": "Se añade por el art. 250 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Compensación por asistencias.",
+          "nota": "Ref. BOE-A-2006-11582 (vigencia 2006-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recursos económicos.",
+          "nota": "Se modifica la letra b) por el art. 251 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Patrimonio.",
+          "nota": "Ref. BOE-A-2006-11582 (vigencia 2006-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen presupuestario.",
+          "nota": "Se modifica por el art. 252 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-5482",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Personal de la Agència Valenciana d'Avaluació i Prospectiva.",
+          "nota": "Ref. BOE-A-2006-11582 (vigencia 2006-05-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2006",
+        "avap"
+      ]
+    },
+    "BOE-A-2006-10424": {
+      "idBoe": "BOE-A-2006-10424",
+      "titulo": "Ley 2/2006, de 16 de mayo, de creación de la Agencia Andaluza de Cooperación Internacional para el Desarrollo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060516",
+      "fechaPublicacion": "20060612",
+      "fechaActualizacionBoe": "20251218T213519Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060525",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2006/05/16/2",
+      "indiceScript": "leyes/BOE-A-2006-10424/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, adscripción y constitución.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Estatutos.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principio de igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos y funciones.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Facultades.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos de gobierno y dirección.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Presidencia y Vicepresidencia.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consejo Rector.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Dirección de la Agencia.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Patrimonio y recursos económicos.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen jurídico-administrativo.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de personal.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen presupuestario, económico-financiero y contable.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Control de eficacia y control financiero.",
+          "nota": "Ref. BOE-A-2006-10424 (vigencia 2006-05-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2006"
+      ]
+    },
+    "BOE-A-2006-10084": {
+      "idBoe": "BOE-A-2006-10084",
+      "titulo": "Ley 1/2006, de 19 de abril, del sector audiovisual.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060419",
+      "fechaPublicacion": "20060607",
+      "fechaActualizacionBoe": "20251218T213518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2006/04/19/1",
+      "indiceScript": "leyes/BOE-A-2006-10084/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 53,
+      "totalBloques": 6,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 53,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica la letra b) por la disposición final 2.1 de la Ley 10/2018, de 18 de mayo. Ref. BOE-A-2018-7640#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales y líneas fundamentales de la acción institucional.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la Generalitat.",
+          "nota": "Se modifica por la disposición final 2.2 de la Ley 10/2018, de 18 de mayo. Ref. BOE-A-2018-7640#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Consell Audiovisual de la Comunitat Valenciana.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Registro de Concesionarios de radio y televisión.",
+          "nota": "Se modifica por el art. 51 de la Ley 16/2008, de 22 de diciembre. Ref. BOE-A-2009-1603",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Archivo Audiovisual de la Comunitat Valenciana.",
+          "nota": "Se modifica por la disposición final 2.3 de la Ley 10/2018, de 18 de mayo. Ref. BOE-A-2018-7640#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ayudas públicas al audiovisual.",
+          "nota": "Se modifica el apartado 7 por el art. 54 de la Ley 16/2008, de 22 de diciembre. Ref. BOE-A-2009-1603",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estímulo de la investigación y la formación.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obras audiovisuales y cinematográficas valencianas.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obras audiovisuales y cinematográficas valencianas de productores independientes.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Exclusión del cómputo.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Programación accesible.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Control de rendimientos de las obras cinematográficas.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Principios generales de la programación.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho a la información sobre la programación de televisión.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Contenido de la información.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comunicaciones de interés público.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 10/2018, de 18 de mayo. Ref. BOE-A-2018-7640#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Obligaciones y prohibiciones.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deberes de los presentadores y directores de programas de televisión.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Protección de los menores.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Emisión de obras cinematográficas pornográficas o de alto contenido violento.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Identificación y colocación de la publicidad en televisión y los anuncios de televenta.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reglas especiales sobre la publicidad en televisión y la televenta.",
+          "nota": "Ref. BOE-A-2006-10084 (vigencia 2006-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
+      ]
+    },
+    "BOE-A-2006-10085": {
+      "idBoe": "BOE-A-2006-10085",
+      "titulo": "Ley 2/2006, de 3 de mayo, de la Hacienda y del Sector Público de la Comunidad de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060503",
+      "fechaPublicacion": "20060607",
+      "fechaActualizacionBoe": "20251218T213518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060529",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2006/05/03/2",
+      "indiceScript": "leyes/BOE-A-2006-10085/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 301,
+      "totalBloques": 8,
+      "articulosConHistorial": 55,
+      "modificadosUltimaPasada": 301,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Configuración del sector público autonómico.",
+          "nota": "Se modifica por el art. 3.1 de la Ley 1/2021, de 22 de febrero. Ref. BOE-A-2021-4321",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición de la Hacienda de la Comunidad.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico aplicable.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Aplicación de la Ley.",
+          "nota": "Se modifica la letra d) y se añade la e) al apartado 1 por el art. 3.1 de la Ley 4/2024, de 9 de mayo. Ref. BOE-A-2024-14546",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios de actuación.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Criterios generales de programación del gasto público.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Operaciones financieras.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Control interno.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de contabilidad.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Rendición de cuentas.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prerrogativas.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencias de la Junta de Castilla y León.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencias del titular de la Consejería de Hacienda.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente de la Junta y de los Consejeros.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias de los organismos autónomos.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias de los entes públicos de derecho pri vado.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias de las empresas públicas y las fundaciones públicas.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias de las universidades públicas.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias de las restantes entidades del sector público.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derechos de la Hacienda de la Comunidad.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Derechos de naturaleza pública.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derechos de naturaleza privada.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Administración de los derechos.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Dependencia de quienes administren derechos.",
+          "nota": "Ref. BOE-A-2006-10085 (vigencia 2006-05-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2006"
+      ]
+    },
+    "BOE-A-2006-9895": {
+      "idBoe": "BOE-A-2006-9895",
+      "titulo": "Ley 7/2005, de 18 de noviembre, de subvenciones de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051118",
+      "fechaPublicacion": "20060605",
+      "fechaActualizacionBoe": "20251218T213517Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2005/11/18/7",
+      "indiceScript": "leyes/BOE-A-2006-9895/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 45,
+      "totalBloques": 5,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 45,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico de las subvenciones.",
+          "nota": "Se añade el apartado 4 por el art. 7.1 de la Ley 12/2006, de 27 de diciembre. Ref. BOE-A-2007-9892.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos para el otorgamiento de las subvenciones.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planificación de la actividad subvencional.",
+          "nota": "Se modifica por la disposición adicional 38 de la Ley 1/2016, de 5 de febrero. Ref. BOE-A-2016-3540.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido de los planes estratégicos.",
+          "nota": "Se modifica por la disposición adicional 38 de la Ley 1/2016, de 5 de febrero. Ref. BOE-A-2016-3540.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Valoración de los planes estratégicos.",
+          "nota": "Se modifica por la disposición adicional 38 de la Ley 1/2016, de 5 de febrero. Ref. BOE-A-2016-3540.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Responsabilidad financiera derivada de la gestión de fondos procedentes de la Unión Europea.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sujetos participantes.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos competentes para la concesión de subvenciones.",
+          "nota": "Se modifica el apartado 2 por el art. 7.2 de la Ley 12/2006, de 27 de diciembre. Ref. BOE-A-2007-9892.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de los beneficiarios.",
+          "nota": "Se modifica la letra b) por el art. 7.3 de la Ley 12/2006, de 27 de diciembre. Ref. BOE-A-2007-9892.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De las entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Bases reguladoras de la concesión de las subvenciones.",
+          "nota": "Se modifica el párrafo segundo del apartado 1 por la disposición final 1 del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Publicidad de las subvenciones.",
+          "nota": "Se modifica por la disposición final 3 de la Ley 1/2017, de 9 de enero. Ref. BOE-A-2017-2229.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Coordinación con la Base de Datos Nacional de Subvenciones.",
+          "nota": "Se modifica por la disposición adicional 38 de la Ley 1/2016, de 5 de febrero. Ref. BOE-A-2016-3540.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen General de Garantías.",
+          "nota": "Se modifica por el art. 7.7 de la Ley 12/2006, de 27 de diciembre. Ref. BOE-A-2007-9892.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Iniciación.",
+          "nota": "Se modifica el apartado 2 por la disposición final 3 de la Ley 1/2017, de 9 de enero. Ref. BOE-A-2017-2229.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Instrucción.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Resolución.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Notificación de la resolución.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Reformulación de las solicitudes.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Supuestos especiales de concurrencia.",
+          "nota": "Se modifica el apartado 1 por el art. 7.4 de la Ley 12/2006, de 27 de diciembre. Ref. BOE-A-2007-9892.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Concesión directa.",
+          "nota": "Se modifica el apartado 2 por el art. 5 de la Ley 7/2008, de 26 de diciembre. Ref. BOE-A-2011-2282.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Subcontratación de las actividades subvencionadas por los beneficiarios.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Justificación de las subvenciones.",
+          "nota": "Ref. BOE-A-2006-9895 (vigencia 2006-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2005"
+      ]
+    },
+    "BOE-A-2006-9896": {
+      "idBoe": "BOE-A-2006-9896",
+      "titulo": "Ley 8/2005, de 14 de diciembre, para la calidad en la Edificación de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051214",
+      "fechaPublicacion": "20060605",
+      "fechaActualizacionBoe": "20251218T213517Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2005/12/14/8",
+      "indiceScript": "leyes/BOE-A-2006-9896/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de calidad.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos básicos de la edificación.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Perfil de calidad.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Agentes intervinientes.",
+          "nota": "Se modifica la letra e) por la disposición adicional 1.2 de la Ley 6/2015, de 24 de marzo. Ref. BOE-A-2015-4747#daprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Evaluación continua, validación y verificación.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Declaración Responsable de Laboratorios y Entidades de Control de Calidad en la Edificación.",
+          "nota": "Se modifica por la disposición adicional 1.1 de la Ley 6/2015, de 24 de marzo. Ref. BOE-A-2015-4747#daprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La promoción.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El proyecto.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Programa de control de calidad.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Construcción.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ensayos y pruebas.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Certificación y distintivos de calidad.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Libro del Edificio.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Carpeta de la Calidad.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Carpeta de Uso, Mantenimiento y Emergencia.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Venta y cesión de uso.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Verificación administrativa.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas de fomento e impulso de la calidad.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Programa de incentivos.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Registros.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ayudas técnicas para la promoción de la calidad.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Carta de Calidad en la Edificación.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Consejo Asesor para la Calidad en la Edificación.",
+          "nota": "Ref. BOE-A-2006-9896 (vigencia 2006-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2005"
+      ]
+    },
+    "BOE-A-2006-9009": {
+      "idBoe": "BOE-A-2006-9009",
+      "titulo": "Ley 6/2006, de 2 de mayo, del Defensor del Pueblo Riojano.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060502",
+      "fechaPublicacion": "20060524",
+      "fechaActualizacionBoe": "20251218T213513Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060505",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2006/05/02/6",
+      "indiceScript": "leyes/BOE-A-2006-9009/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 6,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y funciones.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relación con el Parlamento de La Rioja.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Prerrogativas.",
+          "nota": "Se modifica el apartado 3 por el art. 1 de la Ley 4/2012, de 20 de julio. Ref. BOE-A-2012-10557.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Inviolabilidad y fuero judicial.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deber de auxilio.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación con el Defensor del Pueblo del Estado y con otros Comisionados.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Condiciones de elegibilidad.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de elección.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Nombramiento y toma de posesión.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Duración del mandato.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incompatibilidades.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 2 de la Ley 4/2012, de 20 de julio. Ref. BOE-A-2012-10557.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Finalización de funciones.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Del inicio de la investigación",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Presentación de la queja.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Gratuidad.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro de las quejas.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Rechazo de las quejas.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Inicio de la investigación.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Quejas contra personas al servicio de la Administración de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Limitación de auxilio.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Libertad de acceso y deber de colaboración.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reserva.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acción por responsabilidad.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Advertencias sobre deberes legales.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Fórmulas de conciliación.",
+          "nota": "Ref. BOE-A-2006-9009 (vigencia 2006-05-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2006"
+      ]
+    },
+    "BOE-A-2006-8790": {
+      "idBoe": "BOE-A-2006-8790",
+      "titulo": "Ley 3/2005, de 25 de abril, de Universidades de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050425",
+      "fechaPublicacion": "20060519",
+      "fechaActualizacionBoe": "20251218T213511Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050531",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2005/04/25/3",
+      "indiceScript": "leyes/BOE-A-2006-8790/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 69,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 69,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. El sistema universitario de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios informadores.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La coordinación universitaria.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos y fines.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Naturaleza.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estructura y funcionamiento.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Comisión Social: composición y funciones.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Comisión Académica: composición y funciones.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro e información.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios comunes.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Criterios aplicables a las universidades públicas.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Criterios aplicables a las universidades privadas.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Creación y reconocimiento de universidades.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Otras estructuras de enseñanza superior.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Creación, modificación, supresión.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adscripción.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Convenios de adscripción.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aprobación.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Revocación de la adscripción.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Centros en el extranjero.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Centros que impartan enseñanzas con arreglo a sistemas educativos extranjeros.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objetivo y actuaciones para la integración en el Espacio Europeo de Enseñanza Superior.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Naturaleza y fines.",
+          "nota": "Ref. BOE-A-2006-8790 (vigencia 2005-05-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2005"
+      ]
+    },
+    "BOE-A-2006-8942": {
+      "idBoe": "BOE-A-2006-8942",
+      "titulo": "Ley 6/2006, de 12 de abril, balear de caza y pesca fluvial.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060412",
+      "fechaPublicacion": "20060523",
+      "fechaActualizacionBoe": "20251218T213511Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060615",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2006/04/12/6",
+      "indiceScript": "leyes/BOE-A-2006-8942/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 113,
+      "totalBloques": 3,
+      "articulosConHistorial": 36,
+      "modificadosUltimaPasada": 113,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad de la ley.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica por el art. 1.1 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Titularidad.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acción de cazar.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cazador.",
+          "nota": "Se modifica por el art. 1.2 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos y deberes del cazador.",
+          "nota": "Se modifica por el art. 1.3 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Piezas de caza.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Propiedad de las piezas de caza.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Clasificación de los terrenos.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Terrenos cinegéticos.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Disposiciones comunes en los cotos de caza.",
+          "nota": "Se modifica por el art. 1.4 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cotos de sociedades locales.",
+          "nota": "Se modifica por el art. 1.5 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cotos particulares.",
+          "nota": "Se modifica por el art. 1.6 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cotos sociales.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cotos públicos.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cotos intensivos.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Zonas de caza controlada.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Terrenos gestionados de aprovechamiento común.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Terrenos cinegéticos en espacios naturales protegidos.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Zonas de seguridad.",
+          "nota": "Se modifica por el art. 1.7 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Terrenos no cinegéticos.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Refugios de fauna.",
+          "nota": "Se modifica por el art. 1.8 de la Ley 3/2013, de 17 de julio. Ref. BOE-A-2013-9128.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Zonas inhábiles de caza.",
+          "nota": "Ref. BOE-A-2006-8942 (vigencia 2006-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Aprovechamientos cinegéticos dentro de cotos y planes técnicos de caza.",
+          "nota": "Se modifica por el art. 13.1 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a1-5",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2006"
+      ]
+    },
+    "BOE-A-2006-8646": {
+      "idBoe": "BOE-A-2006-8646",
+      "titulo": "Ley 2/2006, de 7 de febrero, de integración del Cabildo Insular de Lanzarote en el régimen previsto en la Ley 57/2003, de 16 de diciembre, de medidas para la modernización del gobierno local.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060207",
+      "fechaPublicacion": "20060517",
+      "fechaActualizacionBoe": "20251218T213510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2006/02/07/2",
+      "indiceScript": "leyes/BOE-A-2006-8646/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2006-8646 (vigencia 2006-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2006-8646 (vigencia 2006-02-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2006",
+        "57/2003"
+      ]
+    },
+    "BOE-A-2006-8718": {
+      "idBoe": "BOE-A-2006-8718",
+      "titulo": "Ley 4/2006, de 19 de abril, del Instituto de Estudios Riojanos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060419",
+      "fechaPublicacion": "20060518",
+      "fechaActualizacionBoe": "20251218T213510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060426",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2006/04/19/4",
+      "indiceScript": "leyes/BOE-A-2006-8718/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Órganos de máxima dirección del Instituto de Estudios Riojanos.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La Presidencia.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Consejo de Administración.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Gerente.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo Académico.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Dirección Académica.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejos Científicos y de Redacción.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consejo Asesor.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Personal.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen patrimonial.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contratación.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Recursos económicos.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Presupuesto.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Intervención y contabilidad.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actos y recursos administrativos.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Control de eficacia.",
+          "nota": "Ref. BOE-A-2006-8718 (vigencia 2006-04-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2006-8720": {
+      "idBoe": "BOE-A-2006-8720",
+      "titulo": "Ley 2/2005, de 11 de marzo, de Academias de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050311",
+      "fechaPublicacion": "20060518",
+      "fechaActualizacionBoe": "20251218T213510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050422",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2005/03/11/2",
+      "indiceScript": "leyes/BOE-A-2006-8720/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza, denominación y fines.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Creación.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen estatutario.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reglamento de Régimen Interior.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medios económicos y presupuesto de las academias.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Patrimonio.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medios humanos.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Atribuciones de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición de las academias.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Órganos de las academias.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El Pleno o Junta General.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Mesa, Comisión de Gobierno o Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Presidente o Director.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Secretario General.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. El Tesorero.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Otros órganos facultativos.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos para ser académico.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Clases de académicos.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Vacantes de académicos de número.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Elección y toma de posesión de los académicos de número.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Carácter gratuito del cargo.",
+          "nota": "Ref. BOE-A-2006-8720 (vigencia 2005-04-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2005"
+      ]
+    },
+    "BOE-A-2006-8353": {
+      "idBoe": "BOE-A-2006-8353",
+      "titulo": "Ley 3/2006, de 30 de marzo, de gestión de emergencias de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060330",
+      "fechaPublicacion": "20060512",
+      "fechaActualizacionBoe": "20251218T213509Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060506",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2006/03/30/3",
+      "indiceScript": "leyes/BOE-A-2006-8353/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 55,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 55,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación:",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actuación pública en materia de gestión de emergencias",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios del Sistema Público de Protección Civil y Gestión de Emergencias.",
+          "nota": "Se añade el apartado 4 por el art. único de la Ley 5/2014, de 18 de julio. Ref. BOE-A-2014-8818",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho a la información.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho de participación y colaboración.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Deber de cumplimiento de los requerimientos, las órdenes y las instrucciones",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas de emergencia.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Prestaciones personales.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisas.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medios de comunicación.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Enumeración.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Catálogo de riesgos.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Mapas de riesgo.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Red de información y alarma autonómica.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ordenación del territorio y urbanismo.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planes de protección civil.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Clases de planes.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Planes territoriales.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Planes especiales.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Asignación de recursos a los planes.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Elaboración de los planes.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Contenido de los planes especiales y territoriales.",
+          "nota": "Ref. BOE-A-2006-8353 (vigencia 2006-05-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2006"
+      ]
+    },
+    "BOE-A-2006-8354": {
+      "idBoe": "BOE-A-2006-8354",
+      "titulo": "Ley 4/2006, de 30 de marzo, de educación y formación permanentes de personas adultas de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060330",
+      "fechaPublicacion": "20060512",
+      "fechaActualizacionBoe": "20251218T213509Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060407",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2006/03/30/4",
+      "indiceScript": "leyes/BOE-A-2006-8354/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Del objeto.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Del concepto.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Del ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De los principios generales.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De la finalidad y los objetivos de la educación y la formación permanentes.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De la lengua, la cultura y la sociedad de las Illes Balears.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De la igualdad.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del desarrollo comunitario.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De las personas adultas.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De las enseñanzas formales.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De las enseñanzas no formales y del aprendizaje informal.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la formación para la ocupación.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De las actuaciones.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De las modalidades de los programas.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De los programas formativos.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. De la participación.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De los órganos competentes.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De la coordinación general.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Del asesoramiento, la participación y la cooperación.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De las clases de centros.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. De la creación y la autorización de centros y enseñanzas.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De las enseñanzas impartidas.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. De la convergencia de actuaciones.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Del personal docente y no docente.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. De la formación del profesorado.",
+          "nota": "Ref. BOE-A-2006-8354 (vigencia 2006-04-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2006"
+      ]
+    },
+    "BOE-A-2006-8355": {
+      "idBoe": "BOE-A-2006-8355",
+      "titulo": "Ley 5/2006, de 30 de marzo, de creación del Colegio Oficial de Terapeutas Ocupacionales de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060330",
+      "fechaPublicacion": "20060512",
+      "fechaActualizacionBoe": "20251218T213509Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060407",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2006/03/30/5",
+      "indiceScript": "leyes/BOE-A-2006-8355/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-8355 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Profesionales colegiados.",
+          "nota": "Ref. BOE-A-2006-8355 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación del Colegio Oficial.",
+          "nota": "Ref. BOE-A-2006-8355 (vigencia 2006-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para el ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2006-8355 (vigencia 2006-04-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2006"
+      ]
+    },
+    "BOE-A-2006-7459": {
+      "idBoe": "BOE-A-2006-7459",
+      "titulo": "Ley 3/2006, de 17 de marzo, de creación del Fondo de Acción Territorial de la Educación Superior.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060317",
+      "fechaPublicacion": "20060427",
+      "fechaActualizacionBoe": "20251218T213507Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2006/03/17/3",
+      "indiceScript": "leyes/BOE-A-2006-7459/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Fondo.",
+          "nota": "Ref. BOE-A-2006-7459 (vigencia 2006-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2006-7459 (vigencia 2006-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2006-7459 (vigencia 2006-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dotación.",
+          "nota": "Ref. BOE-A-2006-7459 (vigencia 2006-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bases de distribución.",
+          "nota": "Ref. BOE-A-2006-7459 (vigencia 2006-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento.",
+          "nota": "Ref. BOE-A-2006-7459 (vigencia 2006-03-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2006"
+      ]
+    },
+    "BOE-A-2006-7837": {
+      "idBoe": "BOE-A-2006-7837",
+      "titulo": "Ley 1/2006, de 6 de abril, de mediación familiar de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060406",
+      "fechaPublicacion": "20060503",
+      "fechaActualizacionBoe": "20251218T213506Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20061018",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2006/04/06/1",
+      "indiceScript": "leyes/BOE-A-2006-7837/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 7,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y finalidad.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Conflictos objeto de mediación familiar.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios informadores.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de la Administración autonómica.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos de las partes.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deberes de las partes en conflicto.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ejercicio de la mediación.",
+          "nota": "Se modifica por el art. 15.1 del Decreto-ley 3/2009, de 23 de diciembre. Ref. BOCL-h-2009-90251",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de la persona mediadora familiar.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes del mediador familiar.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Causas de abstención.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Equipos de personas mediadoras.",
+          "nota": "Se modifica por el art. 15.2 del Decreto-ley 3/2009, de 23 de diciembre. Ref. BOCL-h-2009-90251",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Supuestos de gratuidad.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento de mediación en los supuestos de gratuidad.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Iniciación.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Desarrollo del procedimiento.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Finalización del procedimiento.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Registro.",
+          "nota": "Se modifica por el art. 15.3 del Decreto-ley 3/2009, de 23 de diciembre. Ref. BOCL-h-2009-90251",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sección de personas mediadoras familiares.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sección de equipos de personas mediadoras familiares.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Responsabilidad de las personas mediadoras.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tipos de infracciones.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones muy graves.",
+          "nota": "Se modifica la letra g) por el art. 15.4 del Decreto-ley 3/2009, de 23 de diciembre. Ref. BOCL-h-2009-90251",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones graves.",
+          "nota": "Se añade la letra i) por el art. 15.5 del Decreto-ley 3/2009, de 23 de diciembre. Ref. BOCL-h-2009-90251",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Infracciones leves.",
+          "nota": "Ref. BOE-A-2006-7837 (vigencia 2006-10-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
+      ]
+    },
+    "BOE-A-2006-6089": {
+      "idBoe": "BOE-A-2006-6089",
+      "titulo": "Ley Foral 2/2006, de 9 de marzo, del Consejo Económico y Social de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060309",
+      "fechaPublicacion": "20060405",
+      "fechaActualizacionBoe": "20251218T213500Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060318",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2006/03/09/2",
+      "indiceScript": "leyes/BOE-A-2006-6089/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Se modifica el apartado 1 y se añade el apartado 5 bis por los arts. 1 a 3 de la Ley Foral 20/2013, de 20 de junio. Ref. BOE-A-2013-7869",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Nombramiento y mandato.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cese.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De los órganos del Consejo.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Del Pleno.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones del Pleno.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funcionamiento del Pleno.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisiones de Trabajo.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Del Presidente.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones del Presidente.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Del Vicepresidente.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Facultades y funciones de los miembros del Consejo.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Del Secretario General.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones del Secretario General.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen económico-financiero.",
+          "nota": "Ref. BOE-A-2006-6089 (vigencia 2006-03-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2006"
+      ]
+    },
+    "BOE-A-2006-6090": {
+      "idBoe": "BOE-A-2006-6090",
+      "titulo": "Ley 1/2006, de 3 de marzo, de voluntades anticipadas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060303",
+      "fechaPublicacion": "20060405",
+      "fechaActualizacionBoe": "20251218T213500Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060611",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2006/03/03/1",
+      "indiceScript": "leyes/BOE-A-2006-6090/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto de voluntades anticipadas.",
+          "nota": "Se modifica por la disposición final 2.1 de la Ley 4/2015, de 23 de marzo. Ref. BOE-A-2015-4332.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contenido.",
+          "nota": "Ref. BOE-A-2006-6090 (vigencia 2006-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos.",
+          "nota": "Se modifican los apartados 2 y 4 por la disposición final 2.2 y 3 de la Ley 4/2015, de 23 de marzo. Ref. BOE-A-2015-4332.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Destinatarios.",
+          "nota": "Se modifica por la disposición final 2.4 de la Ley 4/2015, de 23 de marzo. Ref. BOE-A-2015-4332.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Representantes.",
+          "nota": "Ref. BOE-A-2006-6090 (vigencia 2006-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cumplimiento de las instrucciones.",
+          "nota": "Ref. BOE-A-2006-6090 (vigencia 2006-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cambios.",
+          "nota": "Ref. BOE-A-2006-6090 (vigencia 2006-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro de voluntades anticipadas.",
+          "nota": "Ref. BOE-A-2006-6090 (vigencia 2006-06-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
+      ]
+    },
+    "BOE-A-2006-5810": {
+      "idBoe": "BOE-A-2006-5810",
+      "titulo": "Ley 1/2006, de 7 de marzo, de Defensa de los Consumidores y Usuarios.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060307",
+      "fechaPublicacion": "20060331",
+      "fechaActualizacionBoe": "20251218T213458Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2006/03/07/1",
+      "indiceScript": "leyes/BOE-A-2006-5810/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 65,
+      "totalBloques": 4,
+      "articulosConHistorial": 22,
+      "modificadosUltimaPasada": 65,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de consumidor y usuario.",
+          "nota": "Se modifica por el art. 20.1 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-bis",
+          "titulo": "Artículo 2 bis. Concepto de empresario.",
+          "nota": "Se añade por el art. 20.2 de la Ley 11/2020, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos de los consumidores y usuarios.",
+          "nota": "Se modifica por el art. 20.3 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Colectivos especialmente protegidos.",
+          "nota": "Se modifica por el art. 20.4 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Administraciones públicas de Cantabria.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido.",
+          "nota": "Se modifica por el art. 20.5 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ámbito de actuación de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ámbito especial de actuación.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ámbito de actuación de las Administraciones públicas.",
+          "nota": "Se modifica la letra ñ) por el art. 15.1 de la Ley 7/2014, de 26 de diciembre. Ref. BOE-A-2015-685",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-bis",
+          "titulo": "Artículo 10 bis. Régimen de comprobación y servicios de atención al cliente.",
+          "nota": "Se añade por el art. 20.6 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contenido.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ámbito de actuación de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Arbitraje de consumo.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Comunicaciones comerciales.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-bis",
+          "titulo": "Artículo 14 bis. Prácticas comerciales.",
+          "nota": "Se añade por el art. 20.7 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ámbito de actuación de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Espacios en medios de comunicación social y memoria anual.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Oficinas de información.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comunicaciones comerciales en el mercado inmobiliario de nueva edificación.",
+          "nota": "Se modifica el apartado 3.f) por la disposición adicional 7 de la Ley 2/2001, de 25 de junio Ref. BOE-A-2001-16695#daseptima, en la redacción dada por el art. 3 de la Ley 2/2011, de 25 de junio. Ref. BOE-A-2011-7635",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Información en materia de precios.",
+          "nota": "Se modifica por el art. 20.8 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-19-bis",
+          "titulo": "Artículo 19 bis. Información necesaria en la oferta comercial de bienes y servicios.",
+          "nota": "Se añade por el art. 20.9 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Etiquetado.",
+          "nota": "Ref. BOE-A-2006-5810 (vigencia 2006-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contenido.",
+          "nota": "Se modifica por el art. 20.10 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
+      ]
+    },
+    "BOE-A-2006-3160": {
+      "idBoe": "BOE-A-2006-3160",
+      "titulo": "Ley 16/2005, de 29 de diciembre, del Impuesto sobre determinadas actividades que inciden en el medio ambiente y del tipo autonómico del Impuesto sobre las Ventas Minoristas de determinados Hidrocarburos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051229",
+      "fechaPublicacion": "20060223",
+      "fechaActualizacionBoe": "20251218T213453Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2005/12/29/16",
+      "indiceScript": "leyes/BOE-A-2006-3160/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad del impuesto.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Hecho imponible.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de los apartados 1, letras b) y c); 2 y 3, con los efectos previstos en el fundamento jurídico 7, por Sentencia del TC 60/2013, de 13 de marzo. Ref. BOE-A-2013-3796",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Exenciones.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sujetos pasivos y responsables solidarios.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Base imponible.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de las letras b) y c), con los efectos previstos en el fundamento jurídico 7, por Sentencia del TC 60/2013, de 13 de marzo. Ref. BOE-A-2013-3796",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Determinación de la base imponible.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Especialidades para la determinación de la base imponible en actividades emisoras de compuestos oxigenados del azufre o del nitrógeno.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuota íntegra y tipos de gravamen.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de las letras b) y c), con los efectos previstos en el fundamento jurídico 7, por Sentencia del TC 60/2013, de 13 de marzo. Ref. BOE-A-2013-3796",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Deducciones de la cuota y cuota líquida.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Período impositivo y devengo.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de la expresión destacada del apartado 4, con los efectos previstos en el fundamento jurídico 7, por Sentencia del TC 60/2013, de 13 de marzo. Ref. BOE-A-2013-3796",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Liquidación y pago del impuesto.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de la expresión destacada del apartado 2, con los efectos previstos en el fundamento jurídico 7, por Sentencia del TC 60/2013, de 13 de marzo. Ref. BOE-A-2013-3796",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Devoluciones del impuesto.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Gestión, recaudación e inspección del impuesto.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Revisión de los actos de aplicación del impuesto.",
+          "nota": "Ref. BOE-A-2006-3160 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tipo de gravamen autonómico y afectación del rendimiento del Impuesto.",
+          "nota": "Se deroga por la disposición derogatoria segunda de la Ley 10/2012, de 20 de diciembre. Ref. BOE-A-2013-2559",
+          "derogado": true
+        },
+        {
+          "slug": "art-16-bis",
+          "titulo": "Artículo 16 bis. Tipo autonómico de devolución del gasóleo de uso profesional.",
+          "nota": "Se deroga por la disposición derogatoria segunda de la Ley 10/2012, de 20 de diciembre. Ref. BOE-A-2013-2559",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2005"
+      ]
+    },
+    "BOE-A-2006-5208": {
+      "idBoe": "BOE-A-2006-5208",
+      "titulo": "Ley 1/2006, de 28 de febrero, de protección de menores de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060228",
+      "fechaPublicacion": "20060323",
+      "fechaActualizacionBoe": "20251218T213452Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060909",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2006/02/28/1",
+      "indiceScript": "leyes/BOE-A-2006-5208/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 127,
+      "totalBloques": 8,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 127,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sujetos.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias en materia de protección de menores.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comisión de adopción, acogimiento y tutela.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios rectores de la actuación administrativa.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Garantía genérica.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información y divulgación.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Defensa de los derechos del menor.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho a la identidad.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho a la vida y a la integridad física y moral.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos al honor, a la intimidad y a la propia imagen.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Libertad ideológica, religiosa y de conciencia.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a la información y libertad de expresión.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derecho a ser oído.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derecho a la protección de la salud.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho a la educación.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho al juego, al ocio y a la cultura.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derecho a un medio ambiente adecuado.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho a la integración social.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derechos de participación y asociación.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Finalidad y alcance.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actividades prohibidas a los menores.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Tabaco, alcohol y otras sustancias nocivas.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Publicaciones y audiovisuales.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Programas de radio y televisión.",
+          "nota": "Ref. BOE-A-2006-5208 (vigencia 2006-09-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
+      ]
+    },
+    "BOE-A-2006-5209": {
+      "idBoe": "BOE-A-2006-5209",
+      "titulo": "Ley 2/2006, de 28 de febrero, de Pesca de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060228",
+      "fechaPublicacion": "20060323",
+      "fechaActualizacionBoe": "20251218T213452Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060609",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2006/02/28/2",
+      "indiceScript": "leyes/BOE-A-2006-5209/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 97,
+      "totalBloques": 12,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 97,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acción de pescar.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cursos y masas de agua.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Naturaleza jurídica de los recursos piscícolas.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Del derecho a pescar.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Del órgano competente en materia de pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Utilidad pública.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Especies objeto de pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Exclusión de especies amenazadas.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Especies pescables.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tenencia de ejemplares vivos de especies objeto de pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Definición.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos para el ejercicio de la pesca.",
+          "nota": "Se modifica el apartado 1.b) por el art. 39 de la Ley 6/2009, de 15 de diciembre. Ref. BOE-A-2010-657.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Licencia de pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De la habilitación del pescador.",
+          "nota": "Se modifica por el art. 33 de la Ley 13/2013, de 23 de diciembre. Ref. BOE-A-2014-404.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Autorizaciones para artes y medios especiales.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Matrículas de embarcaciones.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Permisos de pesca para cotos.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Clasificación de las aguas por sus especies predominantes.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Clasificación de las aguas por su régimen de aprovechamiento de pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Clasificación de las aguas por su régimen de pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Aguas libres para la pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cotos de pesca.",
+          "nota": "Ref. BOE-A-2006-5209 (vigencia 2006-06-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2006"
+      ]
+    },
+    "BOE-A-2006-4591": {
+      "idBoe": "BOE-A-2006-4591",
+      "titulo": "Ley 1/2006, de 16 de febrero, de la Iniciativa Legislativa Popular.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20060216",
+      "fechaPublicacion": "20060314",
+      "fechaActualizacionBoe": "20251218T213451Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060315",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2006/02/16/1",
+      "indiceScript": "leyes/BOE-A-2006-4591/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la iniciativa legislativa popular.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personas legitimadas.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medio para el ejercicio de la iniciativa legislativa popular.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La comisión promotora.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de admisión.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Admisión a trámite.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Recursos.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pliegos para la recogida de firmas.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plazo para la recogida de firmas.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autenticación de las firmas.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Articulo 11. Acreditación de la inscripción en el padrón municipal o en el censo electoral.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Entrega de las firmas.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control del procedimiento.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tramitación de la proposición de Ley.",
+          "nota": "Se modifica por el art. 1 de la Ley 7/2014, de 25 de junio. Ref. BOE-A-2014-7323.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Mantenimiento de la iniciativa en caso de disolución del Parlamento.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Indemnización por gastos.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Otorgamiento de anticipo.",
+          "nota": "Ref. BOE-A-2006-4591 (vigencia 2006-03-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2006"
       ]
     }
   }

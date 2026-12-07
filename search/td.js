@@ -55,6 +55,30 @@ window.BOE_SEARCH_SHARDS["td"] = {
       "title3",
       "art-21",
       "Artículo 21. Plataforma audiovisual valenciana."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-35",
+      "Artículo 35. Concesión de títulos habilitantes de Telev"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-36",
+      "Artículo 36. Extensión y efectos de las concesiones adm"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-37",
+      "Artículo 37. Obligaciones de los concesionarios de Tele"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "tdf": [

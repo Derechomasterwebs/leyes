@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-178",
+      "Artículo 178. Medios de pago de los ingresos a favor de"
     ]
   ],
   "cheques": [
@@ -1099,6 +1105,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos y masas de agua."
     ]
   ],
   "champinon": [
@@ -4429,6 +4441,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "chlor": [
@@ -5407,6 +5425,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "chopin": [

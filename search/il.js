@@ -1539,6 +1539,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito de actuación de las Administracione"
     ]
   ],
   "ilegal": [
@@ -4663,6 +4675,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-58",
       "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title8",
+      "art-296",
+      "Artículo 296. Responsabilidad de los interventores y or"
     ]
   ],
   "ilimitada": [
@@ -5443,6 +5461,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-119",
       "Artículo 119. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-93",
+      "Artículo 93. Decomisos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "ilicitos": [
@@ -6327,6 +6357,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-12",
+      "Artículo 12. Libertad ideológica, religiosa y de concie"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-87",
+      "Artículo 87. Criterios para la graduación de las sancio"
     ]
   ],
   "ilustrisima": [
@@ -10213,6 +10261,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos al honor, a la intimidad y a la p"
     ]
   ],
   "ilmo": [
@@ -11585,6 +11639,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-13",
       "Artículo 13. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
     ]
   ],
   "ilac": [
@@ -11601,6 +11661,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-33",
       "Artículo 33. Control de ediciones."
+    ]
+  ],
+  "ilevanza": [
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-226",
+      "Artículo 226. Organización contable."
     ]
   ]
 };

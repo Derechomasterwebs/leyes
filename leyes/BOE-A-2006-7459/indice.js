@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2006-7459 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2006-7459"] = {
+  "idBoe": "BOE-A-2006-7459",
+  "titulo": "Ley 3/2006, de 17 de marzo, de creación del Fondo de Acción Territorial de la Educación Superior.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20060317",
+  "fechaPublicacion": "20060427",
+  "fechaVigencia": "20060331",
+  "fechaActualizacionBoe": "20251218T213507Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ct/l/2006/03/17/3",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación del Fondo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-7459/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Finalidad.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-7459/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Beneficiarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-7459/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Dotación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-7459/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Bases de distribución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-7459/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Procedimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-7459/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

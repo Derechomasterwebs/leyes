@@ -9167,6 +9167,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-15",
+      "Artículo 15. Áreas Naturales de Especial Interés."
     ]
   ],
   "botella": [
@@ -10185,6 +10191,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-65",
       "Artículo 65. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-39",
+      "Artículo 39. Autorizaciones excepcionales para el contr"
     ]
   ],
   "botanica": [
@@ -11101,6 +11113,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-28",
+      "Artículo 28. Información pública."
     ]
   ],
   "borrara": [
@@ -13701,6 +13719,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. Limpieza viaria."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "bonificada": [
@@ -13805,6 +13829,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-37-bis",
       "Artículo 37 bis. Servicios públicos para la conciliació"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-92",
+      "Artículo 92. Reducción de la cuantía de la sanción por "
     ]
   ],
   "bombones": [
@@ -18881,6 +18911,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "bonet": [
@@ -21173,6 +21209,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bordillo": [
@@ -21557,6 +21599,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-44",
+      "Artículo 44. Decisión."
     ]
   ],
   "bombeadas": [
@@ -25657,6 +25705,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-20",
       "Artículo 20. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución."
     ]
   ],
   "boligrafos": [

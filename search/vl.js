@@ -258,5 +258,13 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "vlll": [
+    [
+      "BOE-A-2006-10085",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación de la Ley."
+    ]
   ]
 };

@@ -4907,6 +4907,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-19",
       "Artículo 19. Medidas adicionales de control."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "ciudadano": [
@@ -25189,6 +25207,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-20",
       "Artículo 20. Informe sobre el grado de cumplimiento del"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-24",
+      "Artículo 24. Objetivo y actuaciones para la integración"
     ]
   ],
   "citaciones": [
@@ -32537,6 +32561,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-137",
       "Artículo 137. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title6",
+      "art-36",
+      "Artículo 36. Declaración."
     ]
   ],
   "civica": [
@@ -36705,6 +36735,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "circulares": [
@@ -37873,6 +37909,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "citacion": [
@@ -40985,6 +41027,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "circuitos": [
@@ -42477,6 +42525,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-29",
+      "Artículo 29. Publicidad en televisión y televenta prohi"
     ]
   ],
   "cientificos": [
@@ -48277,6 +48331,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "circuito": [
@@ -49815,6 +49875,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-31",
       "Artículo 31. Personación de la Xunta de Galicia en los "
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Social: composición y funciones"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-9",
+      "Artículo 9. La Comisión Académica: composición y funcio"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
     ]
   ],
   "cia": [
@@ -50307,6 +50385,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "cifrada": [
@@ -50531,6 +50615,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-13",
       "Artículo 13. Instrumentos de ordenación: la plantilla o"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-89",
+      "Artículo 89. Contenido de los presupuestos generales."
     ]
   ],
   "circulo": [
@@ -50905,6 +50995,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-48",
       "Artículo 48. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de árboles monumentales y singular"
     ]
   ],
   "cinematografia": [
@@ -51681,6 +51777,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de las supresiones de las entidade"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales y líneas fundamentales"
     ]
   ],
   "circunscriban": [
@@ -56145,6 +56253,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de reconocimiento."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-10",
+      "Artículo 10. Extinción de la garantía."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-265",
+      "Artículo 265. Discrepancias."
     ]
   ],
   "cite": [
@@ -56657,6 +56777,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-25",
       "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-12",
+      "Artículo 12. Solicitud."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-261",
+      "Artículo 261. Reparos."
     ]
   ],
   "circula": [
@@ -58079,6 +58211,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "circunscriba": [
@@ -61017,6 +61155,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-51",
+      "Artículo 51. Importe de las sanciones."
     ]
   ],
   "ciemat": [
@@ -69413,6 +69557,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title14",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-66",
+      "Artículo 66. Mutaciones demaniales."
     ]
   ],
   "ciclicos": [
@@ -72989,6 +73139,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-30",
       "Artículo 30. Señalización."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "ciri": [
@@ -73467,6 +73635,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "cimbel": [
@@ -73525,6 +73699,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-51",
       "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-21",
+      "Artículo 21. Clasificación de las aguas por sus especie"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-45",
+      "Artículo 45. Pesca con red."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "civeta": [
@@ -74263,6 +74455,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-19",
+      "Artículo 19. Terrenos gestionados de aprovechamiento co"
     ]
   ],
   "cit": [
@@ -74421,6 +74619,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "ciconia": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "ciguena": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

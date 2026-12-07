@@ -2455,6 +2455,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de elección de facultativo y centr"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "ginecologie": [
@@ -3279,6 +3285,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Seguridad Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo de Seguridad Ciudadana."
     ]
   ],
   "girasol": [
@@ -4894,6 +4906,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
   "gimnospermas": [
     [
       "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
       "title1",
       "art-1",
       "Artículo 1. Objeto."

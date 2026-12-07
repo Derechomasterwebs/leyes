@@ -1336,5 +1336,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-99",
       "Artículo 99. Definición, clasificación y denominación d"
     ]
+  ],
+  "eivissenc": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
+    ]
   ]
 };

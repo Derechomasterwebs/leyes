@@ -14133,6 +14133,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-82",
       "Artículo 82. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-99",
+      "Artículo 99. Efectos de la declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title7",
+      "art-114",
+      "Artículo 114. Organización."
     ]
   ],
   "formulados": [
@@ -64509,6 +64521,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "folios": [
@@ -69309,6 +69327,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "fotografia": [
@@ -70007,6 +70037,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-40",
+      "Artículo 40. Caza con fines científicos."
     ]
   ],
   "formulase": [
@@ -70261,6 +70315,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley 11/2008, de 3 de di"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-17",
+      "Artículo 17. Rechazo de las quejas."
     ]
   ],
   "forzadas": [
@@ -72517,6 +72577,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Ficheros y datos personales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-16",
+      "Artículo 16. Riesgos."
     ]
   ],
   "formentera": [
@@ -77655,6 +77721,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-281",
+      "Artículo 281."
     ]
   ],
   "fotovoltaicas": [
@@ -78949,6 +79021,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones del Jefe del Servicio de Gestión"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-224",
+      "Artículo 224."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-195",
+      "Artículo 195. Determinación de las operaciones a formal"
     ]
   ],
   "forestalmente": [
@@ -79671,6 +79755,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-87",
+      "Artículo 87. Procedimiento de preparación de los escena"
     ]
   ],
   "formulare": [
@@ -79843,6 +79933,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-47",
       "Artículo 47. Información sobre las resoluciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-49",
+      "Artículo 49. Competencias."
     ]
   ],
   "formarlo": [
@@ -80167,6 +80263,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "foso": [
@@ -80859,6 +80973,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención de las Administraciones local"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido."
     ]
   ],
   "forrajes": [
@@ -82347,6 +82467,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos para el desarrollo de los progr"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title3",
+      "art-16",
+      "Artículo 16. De la participación."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-24",
+      "Artículo 24. Del personal docente y no docente."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-25",
+      "Artículo 25. De la formación del profesorado."
     ]
   ],
   "formadoras": [
@@ -83119,6 +83257,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-53",
       "Artículo 53. Inspección, vigilancia y control."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
     ]
   ],
   "foco": [
@@ -83655,6 +83805,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-13",
       "Artículo 13. Declaración oficial de la existencia de un"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
     ]
   ],
   "fortaleciendo": [
@@ -83801,6 +83963,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "formarles": [
@@ -85915,6 +86083,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-47",
+      "Artículo 47. Árboles singulares de Cantabria."
     ]
   ],
   "fol": [
@@ -86711,6 +86885,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "focit": [
@@ -88133,6 +88313,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "formuladores": [
@@ -88351,6 +88537,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "forrajeros": [
@@ -88837,6 +89029,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-22",
       "Artículo 22. Adquisición y arrendamiento de vivienda jo"
+    ],
+    [
+      "BOE-A-2006-12442",
+      "title1",
+      "art-7",
+      "Artículo 7. Registro de Cámaras de la Propiedad Urbana."
     ]
   ],
   "fosfatasa": [
@@ -89047,6 +89245,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-38",
       "Artículo 38. Aprobación y presentación de las cuentas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-102",
+      "Artículo 102. Procedimiento de elaboración del anteproy"
     ]
   ],
   "foliacion": [
@@ -91101,6 +91305,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title7",
+      "art-70",
+      "Artículo 70. Relaciones con otras entidades de la misma"
     ]
   ],
   "fogasa": [
@@ -93187,6 +93397,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Características fotométricas de los pavime"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Características fotométricas de los pavimen"
     ]
   ],
   "fontinalis": [

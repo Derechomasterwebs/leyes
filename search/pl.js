@@ -21205,6 +21205,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Consejo Asesor de la Mediación Familiar."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-291",
+      "Artículo 291. Resoluciones dictadas como consecuencia d"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title4",
+      "art-43",
+      "Artículo 43. Efectos de los informes de control financi"
     ]
   ],
   "planteados": [
@@ -21813,6 +21825,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21. Evaluación, seguimiento y control de las a"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "plantearse": [
@@ -24465,6 +24489,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-64",
       "Artículo 64. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-18",
+      "Artículo 18. Inicio de la investigación."
     ]
   ],
   "pluralidad": [
@@ -26519,6 +26549,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-168",
       "Artículo 168. Evaluación del sistema educativo."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-278-bis",
+      "Artículo 278 bis. Supervisión continua del sector públi"
     ]
   ],
   "plenipotenciario": [
@@ -27535,6 +27571,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Instituto de la Mujer."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-51",
+      "Artículo 51. Seguro obligatorio."
     ]
   ],
   "plenaria": [
@@ -28371,6 +28413,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-25",
       "Artículo 25. Consejeros elegidos por las corporaciones "
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
     ]
   ],
   "plenas": [
@@ -32779,6 +32827,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-67",
       "Artículo 67. Cooperativas de trabajo asociado."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información y libertad de exp"
     ]
   ],
   "planteado": [
@@ -35465,6 +35519,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-31",
       "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "plasticos": [
@@ -43647,6 +43713,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-2",
+      "Artículo 2. El sistema universitario de la Región de Mu"
     ]
   ],
   "pluripatologias": [
@@ -43879,6 +43951,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de dirección."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-162",
+      "Artículo 162."
     ]
   ],
   "placa": [
@@ -45365,6 +45443,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-26",
+      "Artículo 26. Recursos contra resoluciones judiciales."
     ]
   ],
   "plano": [
@@ -46785,6 +46869,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-22",
       "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title3",
+      "art-23",
+      "Artículo 23. Ayudas técnicas para la promoción de la ca"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-21",
+      "Artículo 21. De la creación y la autorización de centro"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title5",
+      "art-30",
+      "Artículo 30. Plan general de ordenación piscícola de La"
     ]
   ],
   "plenario": [
@@ -47591,6 +47693,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-47",
+      "Artículo 47. Contenido de los estatutos."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-49",
+      "Artículo 49. Órgano plenario."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-50",
+      "Artículo 50. Órgano de gobierno."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-62",
+      "Artículo 62. Autonomía estatutaria y contenido de los e"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-63",
+      "Artículo 63. Organización."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-64",
+      "Artículo 64. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-11",
+      "Artículo 11. Excepciones."
     ]
   ],
   "plural": [
@@ -48897,6 +49041,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-18",
+      "Artículo 18. Composición y funciones."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-22",
+      "Artículo 22. Clases de académicos."
     ]
   ],
   "plenarios": [
@@ -49249,6 +49405,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Principio de plurianualidad."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios generales de programación del gas"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-75",
+      "Artículo 75. Normas generales de programación presupues"
     ]
   ],
   "plagas": [
@@ -53665,6 +53833,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Programas de Turismos Específicos."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
     ]
   ],
   "plastica": [
@@ -54189,6 +54363,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-34",
       "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "ploidia": [
@@ -54687,6 +54867,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-54",
+      "Artículo 54. Planeamiento de los recursos naturales."
     ]
   ],
   "plurinacionales": [
@@ -56975,6 +57161,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-126",
       "Artículo 126. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-66",
+      "Artículo 66. Enajenación de inmuebles litigiosos."
     ]
   ],
   "plantadas": [
@@ -58069,6 +58261,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Funcionamiento del Tribunal Catalán de Def"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "platica": [
@@ -58915,6 +59113,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Planificación y reserva de frecuencias."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
     ]
   ],
   "plasencia": [
@@ -59193,6 +59397,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
     ]
   ],
   "planifique": [
@@ -60577,6 +60787,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "plantare": [
@@ -62779,6 +62995,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-74",
       "Artículo 74. Principios de la actividad planificadora."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-18",
+      "Artículo 18. Ordenación del territorio y urbanismo."
     ]
   ],
   "planimetria": [
@@ -62811,6 +63033,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Procedimiento para aprobar el Catálogo mun"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "pluriinsular": [
@@ -62921,6 +63149,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-22",
+      "Artículo 22. Planes especiales."
     ]
   ],
   "plurimunicipal": [
@@ -63135,6 +63369,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-23",
       "Artículo 23. Prestación del servicio público de radio y"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-40",
+      "Artículo 40. Programas reservados a los municipios."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-41",
+      "Artículo 41. Gestión de programas Municipales."
     ]
   ],
   "plantan": [
@@ -64073,6 +64319,44 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "platerbal": [
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-15",
+      "Artículo 15. Catálogo de riesgos."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-16",
+      "Artículo 16. Mapas de riesgo."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-20",
+      "Artículo 20. Clases de planes."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-21",
+      "Artículo 21. Planes territoriales."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-41",
+      "Artículo 41. Consejo de Gobierno de las Illes Balears."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-42",
+      "Artículo 42. Consejería competente en materia de emerge"
     ]
   ]
 };

@@ -3109,6 +3109,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de los servicios meteorológicos, cli"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuerpos de Policía de Navarra."
     ]
   ],
   "optimas": [
@@ -3585,6 +3591,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-54",
       "Artículo 54. Digitalización y microfilmación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-92",
+      "Artículo 92. Contratos mixtos."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Información necesaria en la oferta com"
     ]
   ],
   "optimizacion": [
@@ -12191,6 +12209,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-40",
+      "Artículo 40. Formalización."
     ]
   ],
   "operadores": [
@@ -14159,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-37",
       "Artículo 37. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "opciones": [
@@ -16241,6 +16271,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-65",
       "Artículo 65. Materias optativas."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios generales."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
     ]
   ],
   "oportuna": [
@@ -28409,6 +28451,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-29",
       "Artículo 29. Protección de la dignidad de las personas "
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuerpo de Letrados."
     ]
   ],
   "operaran": [
@@ -35819,6 +35867,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la administración."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-26",
+      "Artículo 26. Tiempo de emisión dedicado a la publicidad"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-25",
+      "Artículo 25. Programas de radio y televisión."
     ]
   ],
   "optico": [
@@ -36143,6 +36215,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-14",
       "Artículo 14. Providencia de apremio y suspensión del pr"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-42",
+      "Artículo 42. Oposición al apremio en concepto de tercer"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-68",
+      "Artículo 68. Régimen de visitas."
     ]
   ],
   "opongan": [
@@ -38111,6 +38195,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "opusiere": [
@@ -46463,6 +46553,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-37",
       "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "optare": [
@@ -48137,6 +48233,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-43",
       "Artículo 43. Destino de los bienes en el caso de reestr"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-101",
+      "Artículo 101. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2006-12442",
+      "title1",
+      "art-9",
+      "Artículo 9. Extinción de las Cámaras de la Propiedad Ur"
     ]
   ],
   "operantes": [
@@ -49535,6 +49643,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "optaron": [
@@ -49597,6 +49717,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-125",
       "Artículo 125. Adjudicación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-64",
+      "Artículo 64. Procedimiento de enajenación."
     ]
   ],
   "opusiesen": [

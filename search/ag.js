@@ -7049,6 +7049,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "agencias": [
@@ -11031,6 +11037,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-48",
       "Artículo 48. Voluntariado de protección civil y emergen"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-95",
+      "Artículo 95. Clasificación funcional de los créditos pa"
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-12",
+      "Artículo 12. Equipos de personas mediadoras."
     ]
   ],
   "agroalimentaria": [
@@ -12373,6 +12391,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-26",
       "Artículo 26. Información forestal."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "agregados": [
@@ -24031,6 +24055,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-32",
       "Artículo 32. Administración y órganos competentes."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-44",
+      "Artículo 44. Decisión."
     ]
   ],
   "agrupadas": [
@@ -27023,6 +27053,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas específicas en el ámbito de la for"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-25",
+      "Artículo 25. Procedimiento sancionador."
     ]
   ],
   "agrupados": [
@@ -29395,6 +29431,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-31",
       "Artículo 31. Acciones específicas de fomento e impulso."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title5",
+      "art-29",
+      "Artículo 29. Tratamiento informático y transmisión de d"
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "agrupa": [
@@ -29838,6 +29886,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2006-20770",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-19503",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-8355",
       "title1",
       "art-2",
       "Artículo 2. Profesionales colegiados."
@@ -32133,6 +32199,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Precisiones sobre el ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "agraria": [
@@ -34911,6 +34983,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-89",
       "Artículo 89. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-2",
+      "Artículo 2. Del concepto."
     ]
   ],
   "agraviado": [
@@ -39461,6 +39539,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-64",
       "Artículo 64. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-52",
+      "Artículo 52. Circunstancias agravantes y atenuantes."
     ]
   ],
   "agilizar": [
@@ -44087,6 +44177,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen jurídico-administrativo."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-59",
+      "Artículo 59. Procedimiento y resolución de las reclamac"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-35",
+      "Artículo 35. Régimen jurídico de los acuerdos."
     ]
   ],
   "agruparan": [
@@ -44377,6 +44479,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-84",
       "Artículo 84. De las asociaciones y uniones."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-100",
+      "Artículo 100. Clasificación económica de los ingresos."
     ]
   ],
   "agilizara": [
@@ -44937,6 +45045,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Potestad de reemplazo."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "agotar": [
@@ -45497,6 +45611,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-104",
+      "Artículo 104. Aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "agricultora": [
@@ -47215,6 +47353,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-82",
       "Artículo 82. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
     ]
   ],
   "agraviada": [
@@ -48255,6 +48399,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de las energías renovables en los "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "agronomico": [
@@ -51845,6 +52001,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-94",
+      "Artículo 94. Clasificación orgánica de los créditos par"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-95",
+      "Artículo 95. Clasificación funcional de los créditos pa"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-96",
+      "Artículo 96. Clasificación económica de los créditos pa"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-100",
+      "Artículo 100. Clasificación económica de los ingresos."
     ]
   ],
   "age": [
@@ -56683,6 +56863,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-17",
+      "Artículo 17. Cotos intensivos."
     ]
   ],
   "aga226": [
@@ -57155,6 +57341,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "aglutine": [
@@ -58187,6 +58379,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "aguilar": [
@@ -59069,6 +59267,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-54",
       "Artículo 54. Tarjeta de estacionamiento de vehículos pa"
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "agrado": [
@@ -59313,6 +59517,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-44",
       "Artículo 44. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del uso del agua."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-7",
+      "Artículo 7. Educación ambiental y capacitación técnica "
+    ],
+    [
+      "BOE-A-2006-12374",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "agroenergeticos": [
@@ -60909,6 +61131,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "agostadas": [
@@ -62963,6 +63191,46 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-38",
       "Artículo 38. Concepto."
+    ]
+  ],
+  "agra": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ]
+  ],
+  "agrogana": [
+    [
+      "BOE-A-2006-12374",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ]
 };

@@ -16699,6 +16699,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "micromodulos": [
@@ -35261,6 +35267,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prioridades sociales."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-9",
+      "Artículo 9. De las personas adultas."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la integración social."
     ]
   ],
   "microfilmes": [
@@ -36013,6 +36037,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-122",
+      "Artículo 122. Modificación de los créditos iniciales."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-128",
+      "Artículo 128. Minoraciones de crédito."
     ]
   ],
   "milesimas": [
@@ -40859,6 +40895,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-31",
       "Artículo 31. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
     ]
   ],
   "minoria": [
@@ -47597,6 +47639,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-84",
       "Artículo 84. Contenido mínimo de la normativa disciplin"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-133",
+      "Artículo 133. Anticipos de tesorería."
     ]
   ],
   "milla": [
@@ -48545,6 +48593,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-124",
+      "Artículo 124. Autorización de las transferencias de cré"
     ]
   ],
   "microbuses": [
@@ -50529,6 +50583,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-91",
+      "Artículo 91. Nasas para anguila."
     ]
   ],
   "mililitro": [
@@ -51819,6 +51879,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Aranceles."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-30",
+      "Artículo 30. Costas y gastos."
     ]
   ],
   "minutas": [
@@ -52129,6 +52195,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "minimice": [
@@ -53161,6 +53233,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-37",
       "Artículo 37. Protección de frezaderos y zonas de alevin"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-61",
+      "Artículo 61. Frezaderos."
     ]
   ],
   "minimizados": [
@@ -57139,6 +57223,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-215",
+      "Artículo 215. Principios contables públicos."
     ]
   ],
   "mitigarlos": [
@@ -57877,6 +57967,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-5",
       "Artículo 5. Minoración retributiva en el ejercicio 2012"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-123",
+      "Artículo 123. Transferencias de crédito."
     ]
   ],
   "midad": [
@@ -59301,6 +59397,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-43",
       "Artículo 43. Igualdad en las políticas sociales."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de la protección de los espacios "
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-40",
+      "Artículo 40. Preservación de la diversidad genética del"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "minos": [
@@ -60101,6 +60233,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "mieles": [
@@ -63147,6 +63285,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-46",
+      "Artículo 46. Enfermedades y epizootias."
     ]
   ],
   "mitira": [
@@ -64661,6 +64805,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "microtinos": [
@@ -67627,6 +67777,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "miniopterus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

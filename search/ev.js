@@ -20473,6 +20473,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-68",
       "Artículo 68. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-20",
+      "Artículo 20. Consulta preceptiva."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-23",
+      "Artículo 23. Resultado de las consultas previas."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-29",
+      "Artículo 29. Informes preceptivos y convenientes."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-42",
+      "Artículo 42. Tramitación."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-88",
+      "Artículo 88. Tramitación."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de emergencia."
     ]
   ],
   "evaluadas": [
@@ -21141,6 +21177,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Diseño, elaboración y difusión de campañas."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-18",
+      "Artículo 18. Instrucción."
     ]
   ],
   "evaluables": [
@@ -22159,6 +22201,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-85",
       "Artículo 85. Tramitación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-61",
+      "Artículo 61. Aprobación definitiva."
     ]
   ],
   "evacuara": [
@@ -22347,6 +22395,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-52",
       "Artículo 52. La evaluación de impacto en la salud."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-28",
+      "Artículo 28. Información pública."
     ]
   ],
   "evidente": [
@@ -23219,6 +23273,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-47",
       "Artículo 47. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de actuación de las Administracione"
     ]
   ],
   "evaporada": [
@@ -24245,6 +24311,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Potenciación de la investigación sobre la "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-251",
+      "Artículo 251."
     ]
   ],
   "evacuaran": [
@@ -25825,6 +25897,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-14",
       "Artículo 14. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-48",
+      "Artículo 48. Medidas preventivas."
     ]
   ],
   "evaluarle": [
@@ -26673,6 +26757,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-56",
       "Artículo 56. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-18",
+      "Artículo 18. Instrucción."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-21",
+      "Artículo 21. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimientos de revisión de oficio y de "
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-20",
+      "Artículo 20. Aprobación."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title5",
+      "art-43",
+      "Artículo 43. Complementos retributivos."
     ]
   ],
   "evitable": [
@@ -27929,6 +28043,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-60",
+      "Artículo 60. Recurso extraordinario de revisión."
     ]
   ],
   "evasivas": [
@@ -29383,6 +29503,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-51",
       "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciación."
     ]
   ],
   "evaluadores": [
@@ -31489,6 +31615,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-59",
       "Artículo 59. Garantías y transparencia."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-183",
+      "Artículo 183. Presupuesto monetario."
     ]
   ],
   "evaluadoras": [
@@ -32723,6 +32855,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuarse": [
@@ -33173,6 +33311,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-52",
       "Artículo 52. Daños por retraso en la ejecución de aprov"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito de actuación de las Administraciones"
     ]
   ],
   "evacuada": [
@@ -34551,6 +34695,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-50",
+      "Artículo 50. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "evacuo": [
@@ -34811,6 +34967,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evidenciales": [
@@ -35223,6 +35385,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a ser oído."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho al juego, al ocio y a la cultura."
     ]
   ],
   "evolucionen": [

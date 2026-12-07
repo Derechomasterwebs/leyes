@@ -21393,6 +21393,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title6",
+      "art-125",
+      "Artículo 125. Sanciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title5",
+      "art-139",
+      "Artículo 139. Sanciones."
     ]
   ],
   "graduaran": [
@@ -22271,6 +22283,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-40",
       "Artículo 40. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -27363,6 +27381,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-35",
       "Artículo 35. Alteración de fondos, márgenes y riberas."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad del impuesto."
     ]
   ],
   "gratuitas": [
@@ -28741,6 +28765,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-50",
       "Artículo 50. Objeto de la coordinación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-16",
+      "Artículo 16. Principios generales de la programación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
     ]
   ],
   "gratuitos": [
@@ -34103,6 +34139,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-71",
       "Artículo 71. Prohibiciones y limitaciones en general."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-11",
+      "Artículo 11. Liquidación y pago del impuesto."
     ]
   ],
   "gravado": [
@@ -34525,6 +34573,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de los servicios por las sociedades"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "graven": [
@@ -37613,6 +37667,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-37",
       "Artículo 37. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-49",
+      "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title4",
+      "art-29",
+      "Artículo 29. Sanciones."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-52",
+      "Artículo 52. Circunstancias agravantes y atenuantes."
     ]
   ],
   "grabado": [
@@ -38675,6 +38753,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos para gravar bienes o derechos p"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-27",
+      "Artículo 27. Límites a la disposición de los derechos."
     ]
   ],
   "gravimetrica": [
@@ -39429,6 +39513,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-18",
       "Artículo 18. Normas específicas."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-13",
+      "Artículo 13. Programación accesible."
     ]
   ],
   "granjas": [
@@ -40223,6 +40313,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-42",
+      "Artículo 42. Explotación industrial o comercial de la c"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-46",
+      "Artículo 46. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-47",
+      "Artículo 47. Transporte, comercialización y liberación "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-48",
+      "Artículo 48. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-76",
+      "Artículo 76. Cuantía de las sanciones de caza e inhabil"
     ]
   ],
   "gravan": [
@@ -41929,6 +42067,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "graneles": [
@@ -44477,6 +44621,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-47",
+      "Artículo 47. Transporte, comercialización y liberación "
     ]
   ],
   "graciosa": [
@@ -44557,6 +44713,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16",
       "Artículo 16. Determinación de necesidades básicas."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "graduando": [
@@ -45199,6 +45361,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "gramofonos": [
@@ -46175,6 +46343,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-64",
       "Artículo 64. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-30",
+      "Artículo 30. Activación de los planes de protección civ"
     ]
   ],
   "grifos": [
@@ -46579,6 +46759,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-54",
       "Artículo 54. Graduación y actualización de la cuantía d"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-48",
+      "Artículo 48. Régimen disciplinario colegial."
     ]
   ],
   "grabo": [
@@ -47012,6 +47198,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -48535,6 +48727,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-59",
+      "Artículo 59. Imposición de cargas y gravámenes."
     ]
   ],
   "graban": [
@@ -49011,6 +49209,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-22",
+      "Artículo 22. Graduación de las sanciones."
     ]
   ],
   "grgs": [
@@ -49355,6 +49559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-58",
+      "Artículo 58. Alteración de cauces y márgenes."
     ]
   ],
   "gross": [
@@ -55781,6 +55991,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "grafiar": [
@@ -58547,6 +58769,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "grabadoras": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ]
+  ],
+  "grau": [
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ]
 };

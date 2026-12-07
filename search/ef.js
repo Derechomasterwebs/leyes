@@ -12603,6 +12603,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los transportes."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-161",
+      "Artículo 161. Anticipos de caja fija."
     ]
   ],
   "efectuara": [
@@ -19455,6 +19461,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-14",
       "Artículo 14. Pago en metálico de los costes de la actua"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-26",
+      "Artículo 26. Sobrantes de deslindes de dominio público."
     ]
   ],
   "efectuadas": [
@@ -24033,6 +24045,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-92",
       "Artículo 92. Cesiones administrativas."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-18",
+      "Artículo 18. Instrucción."
     ]
   ],
   "eficazmente": [
@@ -26499,6 +26523,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-81",
       "Artículo 81. Cooperativas de segundo y ulterior grado. "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de las aguas por su régimen "
     ]
   ],
   "efectuarlas": [
@@ -26687,6 +26717,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "efectuaron": [
@@ -27507,6 +27543,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-18",
       "Artículo 18. Los terceros adquirentes de la vivienda ha"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-86",
+      "Artículo 86. Derecho de adquisición preferente."
     ]
   ],
   "efluente": [
@@ -28233,6 +28275,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title7",
+      "art-69",
+      "Artículo 69. Relaciones con la Administración de la Gen"
     ]
   ],
   "efectuaren": [
@@ -28707,6 +28755,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-31",
       "Artículo 31. El deslinde."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-185",
+      "Artículo 185. Fraccionamiento de pagos."
     ]
   ],
   "efectuaria": [

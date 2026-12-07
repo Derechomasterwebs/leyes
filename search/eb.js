@@ -1025,6 +1025,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación y sensibilización."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title3",
+      "art-39",
+      "Artículo 39. Funciones específicas de la consejería com"
     ]
   ],
   "ebn": [

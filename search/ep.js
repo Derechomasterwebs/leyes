@@ -5009,6 +5009,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas de conservación."
     ]
   ],
   "epidemiologicas": [
@@ -6461,6 +6479,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-38",
       "Artículo 38. Estado sanitario de las poblaciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-39",
+      "Artículo 39. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-46",
+      "Artículo 46. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-97",
+      "Artículo 97. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-50",
+      "Artículo 50. Autorizaciones especiales."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "episiotomia": [
@@ -6821,6 +6875,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-49",
       "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "epidemiologia": [
@@ -7705,6 +7765,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-38",
       "Artículo 38. Estado sanitario de las poblaciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "epizootico": [
@@ -8031,6 +8103,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-41",
       "Artículo 41. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "epitome": [
@@ -8341,6 +8419,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "epa": [

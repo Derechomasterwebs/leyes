@@ -250,5 +250,13 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-43",
       "Artículo 43. Protocolo común de actuación sanitaria ant"
     ]
+  ],
+  "pdstib": [
+    [
+      "BOE-A-2006-12862",
+      "title1",
+      "art-8",
+      "Artículo 8. Expropiación, autorizaciones y licencias."
+    ]
   ]
 };

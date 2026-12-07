@@ -559,6 +559,18 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title15",
       "art-130",
       "Artículo 130."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title2",
+      "art-7",
+      "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-9",
+      "Artículo 9. Estímulo de la investigación y la formación"
     ]
   ],
   "rtva": [

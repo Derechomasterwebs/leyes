@@ -13245,6 +13245,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-60",
       "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title5",
+      "art-121",
+      "Artículo 121. Tutela funcional de las sociedades mercan"
     ]
   ],
   "danoso": [
@@ -16317,6 +16323,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción de pescar."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
     ]
   ],
   "dacion": [
@@ -16871,6 +16889,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-67",
       "Artículo 67. Pagos con bienes culturales."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-65",
+      "Artículo 65. Procedimiento para la desafectación."
     ]
   ],
   "danosa": [
@@ -18019,6 +18043,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-27",
+      "Artículo 27. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-29",
+      "Artículo 29. Señalización de cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "danando": [
@@ -20045,6 +20105,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-55",
       "Artículo 55. Utilización de perros y de otros medios au"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-101",
+      "Artículo 101. Contaminación de aguas."
     ]
   ],
   "danada": [
@@ -20161,6 +20227,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-11",
       "Artículo 11. Daños en las viviendas de las personas fís"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-94",
+      "Artículo 94. Restauración del medio natural dañado e in"
     ]
   ],
   "danado": [
@@ -20493,6 +20565,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-81",
       "Artículo 81. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-94",
+      "Artículo 94. Restauración del medio natural dañado e in"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-22",
+      "Artículo 22. Indemnizaciones."
     ]
   ],
   "damasquinados": [
@@ -20859,6 +20943,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-140",
       "Artículo 140. Definición y modalidades."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-50",
+      "Artículo 50. Contenido."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-62",
+      "Artículo 62. Autonomía estatutaria y contenido de los e"
     ]
   ],
   "danadas": [
@@ -22057,6 +22153,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación de las Administracione"
     ]
   ],
   "danarlos": [
@@ -24215,6 +24317,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-58",
       "Artículo 58. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación de las Administracione"
     ]
   ],
   "damasquinado": [
@@ -24223,6 +24331,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "dardos": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ]
 };

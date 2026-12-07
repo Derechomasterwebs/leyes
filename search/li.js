@@ -19419,6 +19419,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-12",
       "Artículo 12. Fines."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-163",
+      "Artículo 163. Rendición de cuentas de los pagos a justi"
     ]
   ],
   "listado": [
@@ -24135,6 +24141,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-33",
       "Artículo 33. Financiación."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-38",
+      "Artículo 38. Prohibición de instrumentos de captura y m"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-55",
+      "Artículo 55. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "limitada": [
@@ -29011,6 +29047,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-119",
       "Artículo 119. Créditos provisionales."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-157",
+      "Artículo 157. Expedición de las órdenes de pago."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "limitrofes": [
@@ -31207,6 +31255,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-30",
+      "Artículo 30. Costas y gastos."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-11",
+      "Artículo 11. Causas de abstención."
     ]
   ],
   "licenciados": [
@@ -31857,6 +31917,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-18",
       "Artículo 18. Clasificación por el nivel del título exig"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-22",
+      "Artículo 22. Letrados habilitados."
     ]
   ],
   "limiten": [
@@ -36635,6 +36701,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-71",
+      "Artículo 71. Retirada, devolución de armas y prohibició"
     ]
   ],
   "liquidar": [
@@ -44317,6 +44389,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "licuados": [
@@ -54611,6 +54689,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-23",
       "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
     ]
   ],
   "litigiosas": [
@@ -57507,6 +57591,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-55",
       "Artículo 55. Expedición de las órdenes de pago."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las subvenciones."
     ]
   ],
   "livigno": [
@@ -58021,6 +58111,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Del inventario de bienes."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title4",
+      "art-37",
+      "Artículo 37. Separación."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title4",
+      "art-38",
+      "Artículo 38. Separación obligatoria."
     ]
   ],
   "liberales": [
@@ -64473,6 +64575,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-51",
       "Artículo 51. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-71",
+      "Artículo 71. Prescripción."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligados al reintegro."
     ]
   ],
   "literatura": [
@@ -65601,6 +65715,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Encomienda de actividades administrativas."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title3",
+      "art-20",
+      "Artículo 20. Liquidación."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title3",
+      "art-21",
+      "Artículo 21. Operaciones de liquidación."
     ]
   ],
   "limitrofe": [
@@ -67389,6 +67515,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-30",
       "Artículo 30. Excepciones."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de cumplimiento de los requerimientos"
     ]
   ],
   "liquidatorios": [
@@ -68129,6 +68261,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-126",
       "Artículo 126. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-66",
+      "Artículo 66. Enajenación de inmuebles litigiosos."
     ]
   ],
   "litispendencia": [
@@ -68451,6 +68589,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-55",
       "Artículo 55. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de sanciones."
     ]
   ],
   "libere": [
@@ -68573,6 +68717,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-49",
       "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
     ]
   ],
   "liberacion": [
@@ -69927,6 +70077,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "librara": [
@@ -72713,6 +72887,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-40",
       "Artículo 40. Retención de pagos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-162",
+      "Artículo 162. Pagos a justificar."
     ]
   ],
   "librados": [
@@ -75989,6 +76169,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "licenciatura": [
@@ -76663,6 +76849,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuerpo de Letrados."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-8",
+      "Artículo 8. Ejercicio de la mediación."
     ]
   ],
   "liquidan": [
@@ -77183,6 +77381,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación del capítulo V del título XIV"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-77",
+      "Artículo 77. Ejecución subsidiaria."
     ]
   ],
   "liquidable": [
@@ -78825,6 +79029,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-165",
+      "Artículo 165. Liquidación de los presupuestos."
     ]
   ],
   "litigiosos": [
@@ -79079,6 +79289,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-126",
       "Artículo 126. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-66",
+      "Artículo 66. Enajenación de inmuebles litigiosos."
     ]
   ],
   "librador": [
@@ -80525,6 +80741,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-65",
       "Artículo 65. Apoderamientos generales. Gerentes y Direc"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-77",
+      "Artículo 77. Régimen de presupuesto anual."
     ]
   ],
   "liberalizadoras": [
@@ -81257,6 +81479,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-154",
+      "Artículo 154. Ordenación del pago."
     ]
   ],
   "liquidatorias": [
@@ -81619,6 +81847,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión económica en los centros docentes "
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-260",
+      "Artículo 260. Supuestos de no sujeción a la fiscalizaci"
     ]
   ],
   "limitante": [
@@ -82157,6 +82391,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación de riesgo o ex"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-8",
+      "Artículo 8. Piezas de caza."
     ]
   ],
   "limito": [
@@ -89415,6 +89661,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Estatutos."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución y fines."
     ]
   ],
   "libranza": [
@@ -91133,6 +91385,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "life": [
@@ -91341,6 +91599,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-117",
       "Artículo 117. Libramientos provisionales."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-162",
+      "Artículo 162. Pagos a justificar."
     ]
   ],
   "libraran": [
@@ -92343,6 +92607,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-79",
+      "Artículo 79. Destino de los recursos."
     ]
   ],
   "liberaran": [
@@ -93413,6 +93689,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "liberal": [
@@ -93457,6 +93739,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Ejercicio del cargo."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
     ]
   ],
   "liquidando": [
@@ -93595,6 +93883,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "lisas": [
@@ -93921,6 +94215,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-52",
       "Artículo 52. Forma de coordinación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "liso": [
@@ -95095,6 +95395,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-224",
+      "Artículo 224."
     ]
   ],
   "lignocelulosicos": [
@@ -95345,6 +95651,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-80",
       "Artículo 80. Derechos de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-86",
+      "Artículo 86. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-132",
+      "Artículo 132. Derecho de adquisición preferente."
     ]
   ],
   "ligadura": [
@@ -95853,6 +96171,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Áreas de repoblación marina."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-17",
+      "Artículo 17. Cotos intensivos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "librilla": [
@@ -97521,6 +97851,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Legitimación."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas legitimadas."
     ]
   ],
   "lisa": [
@@ -99261,6 +99597,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "liderando": [
@@ -99685,6 +100027,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-17",
       "Artículo 17. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-20",
+      "Artículo 20. Contraposición de intereses."
     ]
   ],
   "limpiadoras": [
@@ -101029,6 +101377,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "liberador": [
@@ -101115,6 +101469,46 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ]
+  ],
+  "liquidarla": [
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-167",
+      "Artículo 167."
+    ]
+  ],
+  "linajes": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-243",
+      "Artículo 243."
+    ]
+  ],
+  "lienza": [
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "liberarla": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
+    ]
+  ],
+  "lienzas": [
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ]
 };

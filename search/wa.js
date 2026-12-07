@@ -166,5 +166,13 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "art-119",
       "Artículo 119. Hecho imponible."
     ]
+  ],
+  "washingtonia": [
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
   ]
 };

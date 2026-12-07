@@ -29747,6 +29747,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-67",
       "Artículo 67. Ordenación de pagos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-157",
+      "Artículo 157. Expedición de las órdenes de pago."
     ]
   ],
   "paritario": [
@@ -32627,6 +32633,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "parcelas": [
@@ -44191,6 +44203,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Mapa de lectura pública de las Illes Balea"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title6",
+      "art-82",
+      "Artículo 82. Evaluación y seguimiento de las actividade"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-103",
+      "Artículo 103. Elaboración del estado de gastos."
     ]
   ],
   "pasara": [
@@ -49605,6 +49629,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-102",
       "Artículo 102. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-26",
+      "Artículo 26. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-50",
+      "Artículo 50. Adquisición de edificios en construcción."
     ]
   ],
   "parientes": [
@@ -60009,6 +60051,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-122",
       "Artículo 122. Permuta por edificios futuros o a constru"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-226",
+      "Artículo 226."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-79",
+      "Artículo 79. Permuta por cosa futura."
     ]
   ],
   "pactaran": [
@@ -60097,6 +60163,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-28",
       "Artículo 28. Arrendamiento de viviendas de protección p"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "pacten": [
@@ -63857,6 +63929,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificaciones relativas a los plazos de pr"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-246",
+      "Artículo 246."
     ]
   ],
   "pagandose": [
@@ -64317,6 +64395,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los Jefes de Servicios Asisten"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-228",
+      "Artículo 228."
     ]
   ],
   "paliativos": [
@@ -66893,6 +66989,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a un trato digno"
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
     ]
   ],
   "paralizara": [
@@ -69303,6 +69405,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-104",
       "Artículo 104. Adquisición de derechos de propiedad inco"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-197",
+      "Artículo 197. Imputación al presupuesto."
     ]
   ],
   "papeletas": [
@@ -108463,6 +108571,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "padecidos": [
@@ -112329,6 +112443,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-75",
       "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "patatas": [
@@ -114667,6 +114787,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de la protección de los espacios "
     ]
   ],
   "pague": [
@@ -116813,6 +116939,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-36",
       "Artículo 36. Definición y disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de la Junta."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición de la Comisión Rectora."
     ]
   ],
   "parroquia": [
@@ -116929,6 +117067,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos y clases de traslados."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title4",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "pasos": [
@@ -118633,6 +118777,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la cooperación al desarrollo."
     ]
   ],
   "parada": [
@@ -121395,6 +121545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Consejería competente."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-238",
+      "Artículo 238. Obligados a proporcionar información."
     ]
   ],
   "paternofiliales": [
@@ -122447,6 +122603,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-16",
       "Artículo 16. Planes de seguridad vial."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "paternidad": [
@@ -125383,6 +125545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-138",
       "Artículo 138. Disposiciones especificas sobre el órgano"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "paralizados": [
@@ -129623,6 +129791,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prioridades sociales."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades geográficas."
     ]
   ],
   "padecido": [
@@ -130607,6 +130781,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-37",
       "Artículo 37. Aplicación de la legislación urbanística y"
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title3",
+      "art-31",
+      "Artículo 31. El presupuesto."
     ]
   ],
   "parque": [
@@ -133009,6 +133189,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title4",
+      "art-17",
+      "Artículo 17. Planes de seguridad."
     ]
   ],
   "paciente": [
@@ -136181,6 +136373,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-40",
       "Artículo 40. Retención de pagos."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-30",
+      "Artículo 30. Retención de pagos."
     ]
   ],
   "particional": [
@@ -136231,6 +136429,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-464-6",
       "Artículo 464-6. Partición por los coherederos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-306",
+      "Artículo 306."
     ]
   ],
   "paneuropeas": [
@@ -139743,6 +139953,96 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-142",
       "Artículo 142. Autoadjudicación de bienes por el cónyuge"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-289",
+      "Artículo 289."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-291",
+      "Artículo 291."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-293",
+      "Artículo 293."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-295",
+      "Artículo 295."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-302",
+      "Artículo 302."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-303",
+      "Artículo 303."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-304",
+      "Artículo 304."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-306",
+      "Artículo 306."
     ]
   ],
   "pantanosas": [
@@ -142729,6 +143029,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-69",
+      "Artículo 69. Interés de demora."
     ]
   ],
   "padecida": [
@@ -145441,6 +145747,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Ingresos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "pagare": [
@@ -146077,6 +146389,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Verdad."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "participaron": [
@@ -146867,6 +147185,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-62",
       "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-25",
+      "Artículo 25. Fórmulas de conciliación."
     ]
   ],
   "parecen": [
@@ -147327,6 +147651,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-49",
       "Artículo 49. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-175",
+      "Artículo 175. Régimen de las cuentas."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-17",
+      "Artículo 17. Rechazo de las quejas."
     ]
   ],
   "pactaren": [
@@ -147949,6 +148285,168 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-22",
       "Artículo 22. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-278",
+      "Artículo 278."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-282",
+      "Artículo 282."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-283",
+      "Artículo 283."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-289",
+      "Artículo 289."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-293",
+      "Artículo 293."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-294",
+      "Artículo 294."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-295",
+      "Artículo 295."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-300",
+      "Artículo 300."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-304",
+      "Artículo 304."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-305",
+      "Artículo 305."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-306",
+      "Artículo 306."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-307",
+      "Artículo 307."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "partible": [
@@ -147957,6 +148455,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title23",
       "art-786",
       "Artículo 786. Práctica de las operaciones divisorias."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-295",
+      "Artículo 295."
     ]
   ],
   "pavimentaciones": [
@@ -154379,6 +154883,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-44",
+      "Artículo 44. Ayuda a domicilio."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-45",
+      "Artículo 45. Intervención técnica."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-94",
+      "Artículo 94. Promoción, información y formación sobre l"
     ]
   ],
   "paut": [
@@ -155031,6 +155553,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-12",
+      "Artículo 12. Monumentos Naturales."
     ]
   ],
   "parpadeo": [
@@ -156215,6 +156749,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-14",
       "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "parajes": [
@@ -158333,6 +158873,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-43",
       "Artículo 43. Escisión."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title5",
+      "art-74",
+      "Artículo 74. Patronato de los Parques Nacionales y de l"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title5",
+      "art-77",
+      "Artículo 77. Régimen económico de la conservación de lo"
     ]
   ],
   "patologica": [
@@ -160173,6 +160725,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-94",
       "Artículo 94. Prevención de riesgos en materia de aguas "
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
     ]
   ],
   "pauta": [
@@ -163147,6 +163705,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-36",
       "Artículo 36. Contratación administrativa."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Características fotométricas de los pavimen"
     ]
   ],
   "parece": [
@@ -166349,6 +166913,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "patentados": [
@@ -166505,6 +167075,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-8",
       "Artículo 8. Medicamentos veterinarios para otros animal"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "patata": [
@@ -168461,6 +169037,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "pastar": [
@@ -169395,6 +169989,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-131",
       "Artículo 131. Reintroducción de especies extinguidas."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones delegadas."
     ]
   ],
   "pasillo": [
@@ -169685,6 +170285,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-107",
       "Artículo 107. Régimen de prestación de trabajo y sucesi"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "pascua": [
@@ -170499,6 +171111,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-37",
       "Artículo 37. Personas responsables."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "patrocinados": [
@@ -170543,6 +171161,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-27",
       "Artículo 27. Eventos públicos."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "pastizales": [
@@ -171043,6 +171667,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-47",
       "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
     ]
   ],
   "pasatiempo": [
@@ -173589,6 +174219,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-60",
       "Artículo 60. Coordinación mediante operación específica"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-21",
+      "Artículo 21. Asignación de fincas de reemplazo en proce"
     ]
   ],
   "paneuropeo": [
@@ -174365,6 +175001,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-153",
       "Artículo 153. Obras terminadas sin título habilitante."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-42",
+      "Artículo 42. Distancias en presas y escalas."
     ]
   ],
   "parentesis": [
@@ -174751,6 +175393,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "patrocinado": [
@@ -174783,6 +175431,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de la publicidad mediante patroc"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "pagarlo": [
@@ -176019,6 +176673,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "pagarle": [
@@ -176949,6 +177609,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-246",
+      "Artículo 246."
     ]
   ],
   "pantomima": [
@@ -179195,6 +179861,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-464-6",
       "Artículo 464-6. Partición por los coherederos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-285",
+      "Artículo 285."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-286",
+      "Artículo 286."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-289",
+      "Artículo 289."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-299",
+      "Artículo 299."
     ]
   ],
   "pagarlas": [
@@ -179375,6 +180089,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos y masas de agua."
     ]
   ],
   "pay": [
@@ -180971,6 +181697,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Evaluación del sistema de I+D+i de Castill"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "parrillas": [
@@ -181427,6 +182159,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de la publicidad mediante patroc"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "pajaro": [
@@ -181564,6 +182302,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2016-11095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-11581",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -183007,6 +183751,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-7",
+      "Artículo 7. Educación ambiental y capacitación técnica "
     ]
   ],
   "paleontologicas": [
@@ -184111,6 +184861,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "parafarmacia": [
@@ -184931,6 +185705,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-34",
       "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "paraolimpico": [
@@ -185749,6 +186541,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "palistas": [
@@ -186113,6 +186911,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "palmereros": [
@@ -186697,6 +187501,134 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "patrucial": [
+    [
+      "BOE-A-2006-14563",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-220",
+      "Artículo 220."
+    ]
+  ],
+  "patrucios": [
+    [
+      "BOE-A-2006-14563",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ]
+  ],
+  "patrucio": [
+    [
+      "BOE-A-2006-14563",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-164",
+      "Artículo 164."
+    ]
+  ],
+  "partija": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-276",
+      "Artículo 276."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-277",
+      "Artículo 277."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-278",
+      "Artículo 278."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-279",
+      "Artículo 279."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-300",
+      "Artículo 300."
+    ]
+  ],
+  "pallipes": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "patrocinables": [
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
+    ]
+  ],
+  "patrocinarse": [
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ]
 };

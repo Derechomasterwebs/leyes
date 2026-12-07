@@ -20567,6 +20567,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía del suministro."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "urola": [
@@ -21079,6 +21085,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "urbaniza": [
@@ -21613,6 +21625,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "urinaria": [
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ]
 };

@@ -3351,6 +3351,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y deberes de los miembros del Cons"
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-13",
+      "Artículo 13. Facultades y funciones de los miembros del"
     ]
   ],
   "rubrica": [
@@ -7747,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-25",
       "Artículo 25. Servicio de mediación familiar."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "ruinosas": [
@@ -12633,6 +12645,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de parcelas inedificables y f"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-42",
+      "Artículo 42. Enajenación a propietarios colindantes."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "ruinas": [
@@ -16357,6 +16405,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-19",
       "Artículo 19. Mediación familiar."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "ruidosas": [

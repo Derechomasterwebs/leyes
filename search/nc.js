@@ -623,6 +623,90 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title3",
       "art-19",
       "Artículo 19. Evaluación de la actividad docente e inves"
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-4",
+      "Artículo 4. Cooperación."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-6",
+      "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-7",
+      "Artículo 7. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-8",
+      "Artículo 8. Dirección General."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title3",
+      "art-9",
+      "Artículo 9. Comisiones de la Avap."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title3",
+      "art-10",
+      "Artículo 10. Compensación por asistencias."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-11",
+      "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-12",
+      "Artículo 12. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal de la Agència Valenciana d'Avalua"
     ]
   ],
   "nca": [

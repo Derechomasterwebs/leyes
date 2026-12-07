@@ -11850,5 +11850,13 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "art-41",
       "Artículo 41. Directrices para la recuperación y conserv"
     ]
+  ],
+  "euryale": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
   ]
 };

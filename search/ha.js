@@ -31329,6 +31329,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-66",
       "Artículo 66. Mora del socio."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-25",
+      "Artículo 25. Inscripción."
     ]
   ],
   "habilidades": [
@@ -32929,6 +32935,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-25",
       "Artículo 25. Validez de licencias de otras comunidades "
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title6",
+      "art-18",
+      "Artículo 18. El Registro."
     ]
   ],
   "habilita": [
@@ -34579,6 +34591,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-115",
       "Artículo 115. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "habil": [
@@ -40145,6 +40163,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-70",
+      "Artículo 70. Solicitud."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "habidas": [
@@ -40869,6 +40911,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones formales de los obligados trib"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "habitantes": [
@@ -55737,6 +55785,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32. Infraestructuras."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "harinas": [
@@ -56527,6 +56581,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Calificación de las infracciones."
     ]
   ],
   "habiendolos": [
@@ -60217,6 +60277,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-26",
       "Artículo 26. Refugio de pesca."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica de los recursos piscíco"
     ]
   ],
   "habilitando": [
@@ -64273,6 +64345,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de especial protección en el acc"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-77",
+      "Artículo 77. Pesca fluvial."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-27",
+      "Artículo 27. Refugios de pesca."
     ]
   ],
   "hacerla": [
@@ -65163,6 +65247,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "hablantes": [
@@ -66253,6 +66349,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-37",
       "Artículo 37. Extinción de las licencias y autorizacione"
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-11",
+      "Artículo 11. Causas de abstención."
     ]
   ],
   "habia": [
@@ -67573,6 +67675,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-48",
+      "Artículo 48. Menores emancipados y habilitados de edad."
     ]
   ],
   "hallado": [
@@ -69609,6 +69717,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-41",
+      "Artículo 41. Anillado de aves y marcado de animales sil"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "hablen": [
@@ -71061,6 +71181,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-19",
       "Artículo 19. Los estudios de opinión de evaluación de p"
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title5",
+      "art-17",
+      "Artículo 17. Finalización del procedimiento."
     ]
   ],
   "habilitarla": [
@@ -72097,6 +72223,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-86",
+      "Artículo 86. Derecho de adquisición preferente."
     ]
   ],
   "hangar": [
@@ -74197,6 +74329,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-45",
+      "Artículo 45. Protección de los cultivos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "haluros": [
@@ -74541,6 +74691,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de ejercicio."
     ]
   ],
   "haciendolas": [

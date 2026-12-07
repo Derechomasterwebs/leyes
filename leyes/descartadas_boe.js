@@ -3899,5 +3899,21 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2006-20772": {
     "fechaAct": "20251218T213613Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2006-16336": {
+    "fechaAct": "20251218T213554Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2006-13098": {
+    "fechaAct": "20251218T213535Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2006-11956": {
+    "fechaAct": "20251218T213531Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2006-2975": {
+    "fechaAct": "20251218T213452Z",
+    "motivo": "sin fecha informada"
   }
 };

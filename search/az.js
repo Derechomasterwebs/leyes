@@ -3021,6 +3021,54 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-7",
+      "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuota íntegra y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-9",
+      "Artículo 9. Deducciones de la cuota y cuota líquida."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-10",
+      "Artículo 10. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-11",
+      "Artículo 11. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-13",
+      "Artículo 13. Gestión, recaudación e inspección del impu"
     ]
   ],
   "azulejos": [

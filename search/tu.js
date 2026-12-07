@@ -8289,6 +8289,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-141",
       "Artículo 141. La tutoría."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-52",
+      "Artículo 52. De la tutela de los menores en situación d"
     ]
   ],
   "tutor": [
@@ -16979,6 +16991,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de los titulares."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-96",
+      "Artículo 96. Consulta a las administraciones públicas a"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-52",
+      "Artículo 52. De la tutela de los menores en situación d"
     ]
   ],
   "tudela": [
@@ -24887,6 +24911,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-129",
       "Artículo 129. Imposibilidad de la venta."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-68",
+      "Artículo 68. Procedimiento."
     ]
   ],
   "tutelante": [
@@ -25815,6 +25845,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-168",
       "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title5",
+      "art-121",
+      "Artículo 121. Tutela funcional de las sociedades mercan"
     ]
   ],
   "turbinas": [
@@ -25985,6 +26021,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Rejas y sistemas de protección de canales "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-55",
+      "Artículo 55. Dispositivos de protección de fauna piscíc"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "tutorial": [
@@ -26563,6 +26611,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-24",
+      "Artículo 24. Del personal docente y no docente."
     ]
   ],
   "tutoras": [
@@ -29495,6 +29549,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-22",
       "Artículo 22. Catálogo de Prestaciones y Servicios del S"
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-8",
+      "Artículo 8. Ejercicio de la mediación."
     ]
   ],
   "turnada": [
@@ -29679,6 +29739,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-35",
       "Artículo 35. Prohibición de procedimientos masivos o no"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "turista": [
@@ -30095,6 +30173,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-168",
       "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title5",
+      "art-121",
+      "Artículo 121. Tutela funcional de las sociedades mercan"
     ]
   ],
   "tuberculina": [
@@ -31603,6 +31687,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-56",
       "Artículo 56. Régimen tuitivo de los bienes arqueológico"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title7",
+      "art-114",
+      "Artículo 114. Organización."
     ]
   ],
   "turcos": [
@@ -31669,6 +31759,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-49",
+      "Artículo 49. Órgano plenario."
     ]
   ],
   "tumor": [

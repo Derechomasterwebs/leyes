@@ -21668,5 +21668,13 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "art-49",
       "Artículo 49. Información gráfica."
     ]
+  ],
+  "aegypius": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
   ]
 };

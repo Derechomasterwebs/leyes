@@ -14703,6 +14703,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-145",
       "Artículo 145. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title7",
+      "art-25",
+      "Artículo 25. Infracciones leves."
     ]
   ],
   "absorcion": [
@@ -20843,6 +20849,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-53",
       "Artículo 53. Extinción de los contratos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-18",
+      "Artículo 18. Zonas de caza controlada."
     ]
   ],
   "abandonar": [
@@ -23165,6 +23177,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-174",
       "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "abarca": [
@@ -32313,6 +32337,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-78",
       "Artículo 78. Infracciones por transacciones comerciales"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-28",
+      "Artículo 28. Consumo."
     ]
   ],
   "absolutos": [
@@ -39577,6 +39619,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-65",
       "Artículo 65. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-54",
+      "Artículo 54. Reducción de las sanciones."
     ]
   ],
   "abstractas": [
@@ -43127,6 +43175,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Integración social de mujeres en riesgo de"
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title4",
+      "art-37",
+      "Artículo 37. Separación."
     ]
   ],
   "abreviado": [
@@ -44601,6 +44655,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title3",
+      "art-17",
+      "Artículo 17. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "absolucion": [
@@ -46011,6 +46083,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
     ]
   ],
   "abstendra": [
@@ -47371,6 +47461,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-67",
       "Artículo 67. Principios del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-71",
+      "Artículo 71. Retirada, devolución de armas y prohibició"
     ]
   ],
   "abstenga": [
@@ -47655,6 +47751,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-19",
       "Artículo 19. Deberes de inhibición y abstención."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencia sancionadora de los municipios"
     ]
   ],
   "abstenido": [
@@ -49019,6 +49121,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-58",
       "Artículo 58. Concurrencia con otras infracciones."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "abstracta": [
@@ -49933,6 +50041,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-29",
+      "Artículo 29. Pago de las subvenciones."
     ]
   ],
   "abarque": [
@@ -52191,6 +52305,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-5",
+      "Artículo 5. Nulidad."
     ]
   ],
   "abastezca": [
@@ -52807,6 +52927,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "abonasen": [
@@ -55455,6 +55587,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad en televisión y televenta de be"
     ]
   ],
   "abertura": [
@@ -56221,6 +56359,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-28",
       "Artículo 28. Oferta de plazas y gratuidad."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-45",
+      "Artículo 45. Pesca con red."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "abrazaderas": [
@@ -59771,6 +59921,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligación de declaración e ingreso y oblig"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-69",
+      "Artículo 69. Interés de demora."
     ]
   ],
   "abordados": [
@@ -60505,6 +60661,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-96",
       "Artículo 96. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title4",
+      "art-14",
+      "Artículo 14. Tramitación de la proposición de Ley."
     ]
   ],
   "abogacias": [
@@ -62487,6 +62655,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-28",
       "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-37",
+      "Artículo 37. Número máximo de capturas por pescador."
     ]
   ],
   "abarloamiento": [
@@ -63091,6 +63265,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-222",
+      "Artículo 222."
     ]
   ],
   "abordarse": [
@@ -63231,6 +63411,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-30",
       "Artículo 30. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-81",
+      "Artículo 81. Escenarios presupuestarios plurianuales."
     ]
   ],
   "abortos": [
@@ -64499,6 +64685,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sobre el patrimonio natural."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-44",
+      "Artículo 44. Decisión."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de emergencia cinegética temporal."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "abordase": [
@@ -64887,6 +65097,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de la protección de los espacios "
     ]
   ],
   "abastecida": [
@@ -65189,6 +65405,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-85",
       "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "abnegacion": [
@@ -66729,6 +66951,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "abatir": [
@@ -66839,6 +67067,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "abrillantadas": [
@@ -67545,6 +67779,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Acuerdos y compromisos de solidaridad de es"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-36",
+      "Artículo 36. Otras modalidades tradicionales."
     ]
   ],
   "ablaciones": [
@@ -67625,6 +67865,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title14",
       "art-142",
       "Artículo 142. Conservación y mejora del hábitat."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-62",
+      "Artículo 62. Animales domésticos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "abrirles": [
@@ -67941,6 +68193,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-128",
       "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "abies": [
@@ -68321,6 +68579,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-41",
       "Artículo 41. Cierre."
+    ]
+  ],
+  "abriera": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-224",
+      "Artículo 224."
     ]
   ]
 };

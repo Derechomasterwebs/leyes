@@ -15255,6 +15255,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información y libertad de exp"
     ]
   ],
   "identificarse": [
@@ -24085,6 +24097,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "idiomas": [
@@ -27053,6 +27071,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-14",
       "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorizaciones para cazar."
     ]
   ],
   "identificables": [
@@ -27691,6 +27715,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
     ]
   ],
   "ida": [
@@ -30179,6 +30209,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-52",
       "Artículo 52. Archivo electrónico."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-96",
+      "Artículo 96. Vigilancia e inspección."
     ]
   ],
   "idiomaticos": [
@@ -31951,6 +31987,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de centro de documentación."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "identification": [
@@ -32521,6 +32569,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-32",
       "Artículo 32. Garantías de pluralismo."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-12",
+      "Artículo 12. Libertad ideológica, religiosa y de concie"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "ideologia": [
@@ -33381,6 +33441,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los destinatarios de los servic"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "identificarlas": [
@@ -34437,6 +34503,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantía del pluralismo y de la participac"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-16",
+      "Artículo 16. Principios generales de la programación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-42",
+      "Artículo 42. Obligaciones de los municipios en la gesti"
     ]
   ],
   "ideologicos": [
@@ -34523,6 +34601,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "ideduero": [
@@ -34803,6 +34887,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios del sistema educativo andaluz."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "identificaron": [

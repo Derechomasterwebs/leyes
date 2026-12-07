@@ -9361,6 +9361,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-28",
+      "Artículo 28. Procedimiento de designación."
     ]
   ],
   "naviero": [
@@ -20669,6 +20675,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Provisión de vacantes."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Social: composición y funciones"
     ]
   ],
   "nauticos": [
@@ -26169,6 +26181,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-139",
       "Artículo 139. Devengo."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-32",
+      "Artículo 32. Prevención."
     ]
   ],
   "nave": [
@@ -27865,6 +27883,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-44",
       "Artículo 44. Ayudas por nacimiento múltiple o adopción "
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la identidad."
     ]
   ],
   "naturalmente": [
@@ -28133,6 +28157,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "nacionalizacion": [
@@ -28569,6 +28599,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-43",
       "Artículo 43. Destino de los bienes en el caso de reestr"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-66",
+      "Artículo 66. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-100",
+      "Artículo 100. Mutaciones demaniales."
     ]
   ],
   "narraran": [
@@ -29201,6 +29243,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-32",
+      "Artículo 32. Nacimiento, adquisición y extinción de los"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-64",
+      "Artículo 64. Fuentes de las obligaciones."
     ]
   ],
   "naceran": [
@@ -29905,6 +29959,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-46",
+      "Artículo 46. Naturalización de ejemplares de fauna silv"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "navegantes": [
@@ -30131,6 +30203,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-91",
+      "Artículo 91. Nasas para anguila."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "naranja": [
@@ -30283,6 +30397,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-35",
       "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-91",
+      "Artículo 91. Nasas para anguila."
     ]
   ],
   "narrativa": [
@@ -31277,6 +31403,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "navegadores": [
@@ -31589,6 +31721,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-74",
       "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
     ]
   ],
   "naturalizadas": [
@@ -32467,6 +32611,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-25",
       "Artículo 25. El contenido de la carta de nupcias o capi"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-32",
+      "Artículo 32. Prevención."
     ]
   ],
   "naufragada": [
@@ -32715,6 +32865,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección especial de los datos perso­nal"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-62",
+      "Artículo 62. Autonomía estatutaria y contenido de los e"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title8",
+      "art-72",
+      "Artículo 72. Estructura del registro de colegios profes"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title8",
+      "art-73",
+      "Artículo 73. Objeto del registro de colegios profesio­n"
     ]
   ],
   "nabitantes": [
@@ -32823,6 +32991,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-83",
       "Artículo 83. Criterios de ordenación de pagos."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios relativos a los bienes y derecho"
     ]
   ],
   "nal": [
@@ -34169,6 +34343,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-85",
       "Artículo 85. Relación con las entidades financieras."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-27",
+      "Artículo 27. El estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "navaridas": [
@@ -34699,6 +34885,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ]
+  ],
+  "nario": [
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-83",
+      "Artículo 83. Extinción de las autorizaciones y concesio"
     ]
   ]
 };

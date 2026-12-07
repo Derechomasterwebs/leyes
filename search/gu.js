@@ -1611,6 +1611,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-76",
+      "Artículo 76. Cuantía de las sanciones de caza e inhabil"
     ]
   ],
   "guias": [
@@ -6613,6 +6619,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Responsables del perro de asistencia y del "
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
     ]
   ],
   "guardadora": [
@@ -7421,6 +7433,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-64",
       "Artículo 64. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-40",
+      "Artículo 40. Distancias mínimas."
     ]
   ],
   "guardar": [
@@ -12477,6 +12495,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-38",
       "Artículo 38. Ayudas públicas a la creación, desarrollo "
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-8",
+      "Artículo 8. Ayudas públicas al audiovisual."
     ]
   ],
   "guion": [
@@ -13013,6 +13037,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones de los artistas, in"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
     ]
   ],
   "guarderia": [
@@ -13471,6 +13501,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-120",
       "Artículo 120. De la vigilancia."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-18",
+      "Artículo 18. Clasificación de infracciones."
     ]
   ],
   "gubernamental": [
@@ -15733,6 +15775,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y deberes de los consejeros y con"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-6",
+      "Artículo 6. Organización."
     ]
   ],
   "guiara": [
@@ -15897,6 +15945,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-49",
       "Artículo 49. Infraestructuras."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-24",
+      "Artículo 24. Objetivo y actuaciones para la integración"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-75",
+      "Artículo 75. Criterios generales."
     ]
   ],
   "guiada": [
@@ -16001,6 +16061,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-56",
       "Artículo 56. Principios de intervención mínima y propor"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-36",
+      "Artículo 36. Principios de intervención mínima y propor"
     ]
   ],
   "guiar": [
@@ -16995,6 +17061,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-46",
       "Artículo 46. De la vigilancia."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-56",
+      "Artículo 56. Autoridades competentes y personal colabor"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-76",
+      "Artículo 76. Autoridades competentes."
     ]
   ],
   "guinovart": [
@@ -17053,6 +17131,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-22",
       "Artículo 22. Composición, funcionamiento y facultades."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
     ]
   ],
   "guarderias": [
@@ -17265,6 +17349,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-40",
       "Artículo 40. Autoprotección en los centros educativos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-42",
+      "Artículo 42. Medidas de protección en situaciones de ri"
     ]
   ],
   "guarismos": [
@@ -18415,6 +18505,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Adscripción de empresas públicas sanitaria"
+    ],
+    [
+      "BOE-A-2006-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "guardan": [
@@ -20791,6 +20887,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-101",
+      "Artículo 101. Criterios para la promoción de la adopció"
     ]
   ],
   "guitarra": [
@@ -20861,6 +20963,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "guardagujas": [
@@ -21665,6 +21773,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-15",
       "Artículo 15. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-14",
+      "Artículo 14. Acción humanitaria."
     ]
   ],
   "guaguas": [
@@ -21921,6 +22041,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "gudaris": [
@@ -22171,6 +22303,26 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-79-septies",
       "Artículo 79 septies. Contratación."
+    ]
+  ],
+  "guaridas": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-40",
+      "Artículo 40. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ]
 };

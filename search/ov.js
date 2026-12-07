@@ -1559,6 +1559,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-54",
       "Artículo 54. Composición y organización."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de la Junta."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-23",
+      "Artículo 23. Agentes de cooperación."
     ]
   ],
   "overa": [

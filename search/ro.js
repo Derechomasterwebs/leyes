@@ -2323,6 +2323,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-66",
       "Artículo 66. Régimen económico de las cooperativas agra"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-135",
+      "Artículo 135."
     ]
   ],
   "roles": [
@@ -3615,6 +3627,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-63",
+      "Artículo 63. Organización."
     ]
   ],
   "robos": [
@@ -4397,6 +4415,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "rodio": [
@@ -6881,6 +6911,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
     ]
   ],
   "rogado": [
@@ -7149,6 +7185,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. Distribución competencial."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "robotica": [
@@ -10347,6 +10389,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "romanos": [
@@ -11647,6 +11695,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
     ]
   ],
   "rotlo": [
@@ -12825,6 +12879,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-55",
       "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "romfea": [
@@ -14685,6 +14745,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-36",
       "Artículo 36. Áreas de reserva."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-47",
+      "Artículo 47. Árboles singulares de Cantabria."
     ]
   ],
   "rodeados": [
@@ -16277,6 +16343,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ]
+  ],
+  "robusta": [
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
+    ]
+  ],
+  "robadora": [
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "robadoras": [
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ]
 };

@@ -3133,6 +3133,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-83",
       "Artículo 83. Libertad de asociación."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-209",
+      "Artículo 209. Subrogación."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-4",
+      "Artículo 4. Creación."
     ]
   ],
   "gozar": [
@@ -14477,6 +14489,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "gobernarlos": [

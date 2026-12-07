@@ -10145,6 +10145,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-33",
       "Artículo 33. Trámite conjunto de información pública y "
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "cuenten": [
@@ -29875,6 +29881,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-77",
       "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Desarrollo Sostenible."
     ]
   ],
   "cubierto": [
@@ -53081,6 +53093,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-28",
       "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-28",
+      "Artículo 28. Formas de practicar la pesca. Pesca tradic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-37",
+      "Artículo 37. Número máximo de capturas por pescador."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-39",
+      "Artículo 39. Adopción de medidas urgentes."
     ]
   ],
   "culminara": [
@@ -56453,6 +56483,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas para la aplicación del régimen de la"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-9",
+      "Artículo 9. Inventario patrimonial."
     ]
   ],
   "cumplimentados": [
@@ -59125,6 +59161,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-37",
       "Artículo 37. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-82",
+      "Artículo 82. Acogimiento familiar profesionalizado."
     ]
   ],
   "cumpliran": [
@@ -60533,6 +60575,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-45",
       "Artículo 45. Procedimiento para la adscripción."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-22",
+      "Artículo 22. Consultas previas al estudio de impacto am"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-24",
+      "Artículo 24. La solicitud de inicio."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-103",
+      "Artículo 103. Procedimiento para la adscripción."
     ]
   ],
   "cuidado": [
@@ -67677,6 +67737,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-21",
       "Artículo 21. De los socios de trabajo."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad en televisión y televenta de be"
     ]
   ],
   "culpa": [
@@ -82739,6 +82805,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias."
     ]
   ],
   "cumplimentarse": [
@@ -83535,6 +83607,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-231",
+      "Artículo 231. Cuentadantes."
     ]
   ],
   "cuartas": [
@@ -84215,6 +84293,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Nombramiento."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-304",
+      "Artículo 304."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-54",
+      "Artículo 54. Reducción de las sanciones."
     ]
   ],
   "curador": [
@@ -85665,6 +85755,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Situaciones de violencia ejercida contra la"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-291",
+      "Artículo 291."
     ]
   ],
   "cuantificaran": [
@@ -85841,6 +85937,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-40",
       "Artículo 40. Retribuciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "cubran": [
@@ -89949,6 +90051,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-8-2",
       "Artículo 8. Funcionamiento del Consejo General."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-26",
+      "Artículo 26. Sobrantes de deslindes de dominio público."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-52",
+      "Artículo 52. Procedimiento sancionador."
     ]
   ],
   "cuantitativas": [
@@ -90401,6 +90515,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-15",
       "Artículo 15. Caracterización de los bienes inmuebles y "
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-57",
+      "Artículo 57. Vertidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title10",
+      "art-75",
+      "Artículo 75. Gestión de aprovechamientos de cotos de pe"
     ]
   ],
   "cualitativas": [
@@ -90811,6 +90943,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-57",
+      "Artículo 57. Vertidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title10",
+      "art-75",
+      "Artículo 75. Gestión de aprovechamientos de cotos de pe"
     ]
   ],
   "cumplimente": [
@@ -90927,6 +91077,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-145",
       "Artículo 145. Publicidad de la cesión."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-76",
+      "Artículo 76. Publicidad de la cesión."
     ]
   ],
   "cubrirse": [
@@ -92729,6 +92885,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-61",
       "Artículo 61. Agricultura ecológica, producción integrad"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-30",
+      "Artículo 30. Costas y gastos."
     ]
   ],
   "cumpliendose": [
@@ -93815,6 +93977,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-50",
       "Artículo 50. Derecho a obtener las prestaciones del Fon"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-86",
+      "Artículo 86. Derecho de adquisición preferente."
     ]
   ],
   "cuidar": [
@@ -95547,6 +95715,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-66",
       "Artículo 66. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-277",
+      "Artículo 277."
     ]
   ],
   "cuantificandolos": [
@@ -97363,6 +97537,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "cuantificar": [
@@ -102999,6 +103179,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-38",
       "Artículo 38. Información al Parlamento."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "cubriran": [
@@ -104649,6 +104835,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-106",
       "Artículo 106. Adquisición de títulos representativos de"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-157",
+      "Artículo 157. Constitución de sociedades públicas."
     ]
   ],
   "curacion": [
@@ -107191,6 +107383,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-306",
+      "Artículo 306."
     ]
   ],
   "curativas": [
@@ -108043,6 +108247,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-5",
+      "Artículo 5. De la finalidad y los objetivos de la educa"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la integración social."
     ]
   ],
   "cuidando": [
@@ -108393,6 +108621,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho de audiencia."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-30",
+      "Artículo 30. Costas y gastos."
     ]
   ],
   "cuantificado": [
@@ -110031,6 +110265,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuota íntegra y tipos de gravamen."
     ]
   ],
   "cup": [
@@ -110629,6 +110869,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-20",
       "Artículo 20. Solicitud de calificación como integral."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-54",
+      "Artículo 54. Obstáculos, pasos y escalas."
     ]
   ],
   "cumplirla": [
@@ -111241,6 +111493,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica de los recursos piscíco"
     ]
   ],
   "cunetas": [
@@ -112825,6 +113083,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-59",
+      "Artículo 59. Concepto y clases de infracciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-60",
+      "Artículo 60. Personas responsables."
     ]
   ],
   "cuantitativamente": [
@@ -116799,6 +117069,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "cuestionarios": [
@@ -117525,6 +117801,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-93",
       "Artículo 93. Adjudicaciones de bienes y derechos en otr"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-48",
+      "Artículo 48. Adjudicaciones de bienes y derechos en pro"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-101",
+      "Artículo 101. Procedimiento para la mutación demanial."
     ]
   ],
   "cualificar": [
@@ -120087,6 +120375,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Abstención."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-231",
+      "Artículo 231. Cuentadantes."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-232",
+      "Artículo 232. Presentación de las cuentas anuales."
     ]
   ],
   "cualifica": [
@@ -120439,6 +120739,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-111",
       "Artículo 111. Responsables."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-46",
+      "Artículo 46. Personas responsables."
     ]
   ],
   "cumulativa": [
@@ -124237,6 +124549,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cubicacion": [
@@ -125217,6 +125535,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-16",
       "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title6",
+      "art-82",
+      "Artículo 82. Evaluación y seguimiento de las actividade"
     ]
   ],
   "cuatrocientos": [
@@ -126969,6 +127293,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-95",
+      "Artículo 95. Número de solicitudes."
     ]
   ],
   "cuadruplicado": [
@@ -127519,6 +127849,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la intimidad, privacidad y confi"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-203",
+      "Artículo 203."
     ]
   ],
   "cutanea": [
@@ -128815,6 +129157,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-86",
       "Artículo 86. Resolución."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-99",
+      "Artículo 99. Establecimientos de acuicultura fluvial."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
     ]
   ],
   "cultivan": [
@@ -130355,6 +130715,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-26",
       "Artículo 26. Plazo de emisión de los dictámenes."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-13",
+      "Artículo 13. Bases reguladoras de la concesión de las s"
     ]
   ],
   "cuestionarlo": [
@@ -131045,6 +131411,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Usos permitidos en el área de interés arqu"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "cupula": [
@@ -132339,6 +132711,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-3-36",
       "Artículo 3.9-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-30",
+      "Artículo 30. Pruebas de aptitud."
     ]
   ],
   "culminan": [
@@ -132459,6 +132837,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Colecciones científicas."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-45",
+      "Artículo 45. Colecciones científicas."
     ]
   ],
   "cuantioso": [
@@ -132971,6 +133355,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-225-2",
       "Artículo 225-2. Obligación de comunicar la guarda."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-62",
+      "Artículo 62. Supuestos."
     ]
   ],
   "cuidan": [
@@ -133959,6 +134349,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "cumpleanos": [
@@ -134143,6 +134545,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-65",
       "Artículo 65. Cooperativas agrarias."
+    ]
+  ],
+  "cultivandola": [
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-115",
+      "Artículo 115."
+    ]
+  ],
+  "cuidaron": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-203",
+      "Artículo 203."
+    ]
+  ],
+  "curricula": [
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-9",
+      "Artículo 9. Estímulo de la investigación y la formación"
     ]
   ]
 };

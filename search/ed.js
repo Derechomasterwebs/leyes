@@ -3321,6 +3321,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-22",
+      "Artículo 22. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de actuación de las Administracione"
     ]
   ],
   "educacion": [
@@ -14625,6 +14643,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-25",
       "Artículo 25. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "editor": [
@@ -16433,6 +16457,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "edictal": [
@@ -19643,6 +19673,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades autorizables. Régimen d"
     ]
   ],
   "edificatorio": [
@@ -19951,6 +19987,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-29",
       "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-9",
+      "Artículo 9. La promoción."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-15",
+      "Artículo 15. Libro del Edificio."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-18",
+      "Artículo 18. Venta y cesión de uso."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title3",
+      "art-21",
+      "Artículo 21. Programa de incentivos."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title3",
+      "art-23",
+      "Artículo 23. Ayudas técnicas para la promoción de la ca"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejo Asesor para la Calidad en la Edifi"
     ]
   ],
   "editado": [
@@ -21215,6 +21305,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones relativas a la educación en el oc"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title3",
+      "art-16",
+      "Artículo 16. De la participación."
     ]
   ],
   "ede": [
@@ -23527,6 +23623,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-102",
       "Artículo 102. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-50",
+      "Artículo 50. Adquisición de edificios en construcción."
     ]
   ],
   "edifico": [
@@ -23945,6 +24047,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-28",
+      "Artículo 28. Ámbito de actuación de las organizaciones "
     ]
   ],
   "edu": [
@@ -25235,6 +25343,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-92",
       "Artículo 92. Concepto de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-52",
+      "Artículo 52. De la tutela de los menores en situación d"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-74",
+      "Artículo 74. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-79",
+      "Artículo 79. Finalidad."
     ]
   ],
   "edificando": [
@@ -26437,6 +26575,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-174",
       "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-13",
+      "Artículo 13. De las actuaciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-84",
+      "Artículo 84. Selección de acogedores."
     ]
   ],
   "edulcorado": [

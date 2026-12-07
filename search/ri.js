@@ -6585,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-14",
       "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-29",
+      "Artículo 29. Pago de las subvenciones."
     ]
   ],
   "rigen": [
@@ -11019,6 +11025,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-25",
       "Artículo 25. Régimen económico, patrimonial, de contrat"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-36",
+      "Artículo 36. Responsabilidad solidaria y subsidiaria de"
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title5",
+      "art-13",
+      "Artículo 13. Recursos económicos."
     ]
   ],
   "rite": [
@@ -11767,6 +11785,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-32",
       "Artículo 32. Ejercicio de la acción popular."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "rigiendo": [
@@ -13947,6 +13971,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-35",
       "Artículo 35. Alteración de fondos, márgenes y riberas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-58",
+      "Artículo 58. Alteración de cauces y márgenes."
     ]
   ],
   "rio": [
@@ -14983,6 +15025,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-20",
+      "Artículo 20. Permisos de pesca para cotos."
     ]
   ],
   "rigurosos": [
@@ -16141,6 +16189,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-26",
       "Artículo 26. Plan Estratégico de Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de mediación en los supuesto"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-76",
+      "Artículo 76. Autoridades competentes."
     ]
   ],
   "ritmos": [
@@ -19763,6 +19823,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ricas": [
@@ -20189,6 +20255,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los planes hidrológicos y red "
     ]
   ],
   "riparios": [
@@ -20707,6 +20779,108 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento de la información en los medio"
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title2",
+      "art-2",
+      "Artículo 2. Órganos de máxima dirección del Instituto d"
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title2",
+      "art-3",
+      "Artículo 3. La Presidencia."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title2",
+      "art-4",
+      "Artículo 4. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title2",
+      "art-5",
+      "Artículo 5. El Gerente."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-6",
+      "Artículo 6. Consejo Académico."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-7",
+      "Artículo 7. La Dirección Académica."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-8",
+      "Artículo 8. Consejos Científicos y de Redacción."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title3",
+      "art-9",
+      "Artículo 9. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title4",
+      "art-10",
+      "Artículo 10. Personal."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title4",
+      "art-12",
+      "Artículo 12. Contratación."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title5",
+      "art-13",
+      "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title5",
+      "art-14",
+      "Artículo 14. Presupuesto."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title5",
+      "art-15",
+      "Artículo 15. Intervención y contabilidad."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title5",
+      "art-16",
+      "Artículo 16. Actos y recursos administrativos."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title5",
+      "art-17",
+      "Artículo 17. Control de eficacia."
     ]
   ],
   "riojanas": [
@@ -21345,6 +21519,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-61",
       "Artículo 61. Formas de prestación de los servicios soci"
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "riojana": [
@@ -21977,6 +22157,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-26",
       "Artículo 26. Composición de la Comisión de Coordinación"
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-25",
+      "Artículo 25. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title10",
+      "art-73",
+      "Artículo 73. Sociedades de pescadores."
     ]
   ],
   "riojano": [
@@ -23879,6 +24077,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "riosequillo": [
@@ -24327,6 +24531,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-14",
       "Artículo 14. Calificación de utilidad pública de la luc"
+    ]
+  ],
+  "ribazo": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ]
 };

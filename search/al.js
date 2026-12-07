@@ -15247,6 +15247,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-12",
+      "Artículo 12. La Construcción."
     ]
   ],
   "alimenticios": [
@@ -18145,6 +18151,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-41",
       "Artículo 41. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "almacen": [
@@ -24801,6 +24813,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-18",
       "Artículo 18. Obsequios y donaciones a altos cargos."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-71",
+      "Artículo 71. Resolución y formalización."
     ]
   ],
   "alegado": [
@@ -30733,6 +30751,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-18",
       "Artículo 18. Organización y competencias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "alegacion": [
@@ -35695,6 +35719,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-44",
       "Artículo 44. Adscripción."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-68",
+      "Artículo 68. Adscripción a organismos públicos."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-100",
+      "Artículo 100. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-102",
+      "Artículo 102. Adscripción."
     ]
   ],
   "alegar": [
@@ -50723,6 +50765,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-59",
       "Artículo 59. Transformación."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "alterado": [
@@ -52623,6 +52671,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-9",
       "Artículo 9. Modalidades de planes de previsión social."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "alternativamente": [
@@ -56429,6 +56489,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-52",
       "Artículo 52. Movilidad."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
     ]
   ],
   "alzado": [
@@ -59135,6 +59207,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-129",
       "Artículo 129. Imposibilidad de la venta."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-68",
+      "Artículo 68. Procedimiento."
     ]
   ],
   "alimentario": [
@@ -61253,6 +61331,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Contenido del Inventario del Patrimonio."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-11",
+      "Artículo 11. Del Inventario General de Bienes y Derecho"
     ]
   ],
   "alojarse": [
@@ -61589,6 +61673,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienes y derechos de dominio público o dema"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-4",
+      "Artículo 4. Bienes y derechos de dominio público o dema"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-4",
+      "Artículo 4. Bienes y derechos de dominio público o dema"
     ]
   ],
   "alojados": [
@@ -61963,6 +62059,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-57",
       "Artículo 57. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-118",
+      "Artículo 118. Ocupación de espacios en edificios admini"
     ]
   ],
   "aland": [
@@ -66929,6 +67031,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad en televisión y televenta de be"
     ]
   ],
   "alcoholicas": [
@@ -69507,6 +69615,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-41",
       "Artículo 41. Principios generales."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-36",
+      "Artículo 36. Colaboración con la inspección de consumo."
     ]
   ],
   "aliviar": [
@@ -71489,6 +71603,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-234",
+      "Artículo 234."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alhajas": [
@@ -72325,6 +72451,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Memoria anual."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-27",
+      "Artículo 27. Comisión."
     ]
   ],
   "alcanzable": [
@@ -72459,6 +72591,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-23",
       "Artículo 23. Valoración de méritos en los procesos sele"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "alarma": [
@@ -75889,6 +76027,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "alcanzando": [
@@ -79839,6 +79983,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-44",
       "Artículo 44. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title4",
+      "art-20",
+      "Artículo 20. Infracciones y sanciones."
     ]
   ],
   "alcaldias": [
@@ -83649,6 +83799,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-7-2",
       "Artículo 7. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title3",
+      "art-14",
+      "Artículo 14. Informe preceptivo."
     ]
   ],
   "altamente": [
@@ -84155,6 +84311,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-37",
       "Artículo 37. Personal de la Administración pública de l"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios aplicables a las universidades p"
     ]
   ],
   "alquilen": [
@@ -87531,6 +87693,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-21",
       "Artículo 21. Coordinación con los planes estatales y eu"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-18",
+      "Artículo 18. Acuerdos para la conservación de los Espac"
     ]
   ],
   "alveo": [
@@ -88669,6 +88837,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-30",
       "Artículo 30. Expropiaciones."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de árboles monumentales y singular"
     ]
   ],
   "almagro": [
@@ -89661,6 +89835,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "alzadas": [
@@ -90029,6 +90209,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-34",
       "Artículo 34. Medidas cautelares durante la instrucción "
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-48",
+      "Artículo 48. Medidas preventivas."
     ]
   ],
   "alzo": [
@@ -91653,6 +91839,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-12",
+      "Artículo 12. De la formación para la ocupación."
     ]
   ],
   "almacenarse": [
@@ -92541,6 +92733,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas de producción."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad en televisión y televenta de be"
     ]
   ],
   "alquitranes": [
@@ -92879,6 +93077,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-73",
       "Artículo 73. El allanamiento."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-24",
+      "Artículo 24. Ejercicio de acciones."
     ]
   ],
   "allanadas": [
@@ -94197,6 +94401,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "allanase": [
@@ -94523,6 +94745,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Alquiler de habitación de vivienda protegi"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "alimentaciones": [
@@ -94783,6 +95011,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen horario del alumbrado."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de ayudas."
     ]
   ],
   "alquitran": [
@@ -96095,6 +96347,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-36",
       "Artículo 36. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "alimentarias": [
@@ -98535,6 +98793,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-68",
+      "Artículo 68. Régimen de visitas."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-71",
+      "Artículo 71. Resolución y formalización."
     ]
   ],
   "alzarse": [
@@ -105729,6 +105999,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-112",
       "Artículo 112. Régimen de los perjuicios causados."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title3",
+      "art-22",
+      "Artículo 22. Separación voluntaria."
     ]
   ],
   "alienacion": [
@@ -105869,6 +106145,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "allegado": [
@@ -108641,6 +108923,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-95",
       "Artículo 95. Enajenación de títulos representativos del"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "algoritmica": [
@@ -110279,6 +110573,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-40",
       "Artículo 40. Definición."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas de conservación de la Red Ecológic"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de emergencia."
     ]
   ],
   "alcoholemia": [
@@ -111133,6 +111445,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de las aguas por su régimen "
     ]
   ],
   "aloja": [
@@ -111457,6 +111775,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Elección y cese."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-66",
+      "Artículo 66. Devolución de ingresos indebidos."
     ]
   ],
   "alalunga": [
@@ -111803,6 +112127,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Contenido."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-6",
+      "Artículo 6. Cazador."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "alinado": [
@@ -112129,6 +112465,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibición de introducciones, repoblacion"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
     ]
   ],
   "alfanumericas": [
@@ -112335,6 +112695,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "alijo": [
@@ -112823,6 +113189,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-93",
       "Artículo 93. Definición y regulación."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "almidon": [
@@ -115013,6 +115385,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "alegranza": [
@@ -116649,6 +117027,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-35",
       "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-44",
+      "Artículo 44. Control de especies invasoras."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alevosia": [
@@ -116839,6 +117229,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-122",
       "Artículo 122. Iniciación del procedimiento de enajenaci"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-36",
+      "Artículo 36. Bienes y derechos enajenables."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-64",
+      "Artículo 64. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-78",
+      "Artículo 78. Admisibilidad."
     ]
   ],
   "alertar": [
@@ -116985,6 +117399,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-66",
       "Artículo 66. Declaración de emergencia."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "algebraica": [
@@ -117133,6 +117559,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-23",
       "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
     ]
   ],
   "almussafes": [
@@ -117977,6 +118409,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-68",
       "Artículo 68. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de emergencia."
     ]
   ],
   "albinos": [
@@ -118303,6 +118741,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "alevinaje": [
@@ -118383,6 +118827,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "alcanzarian": [
@@ -120213,6 +120663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-38",
       "Artículo 38. Demarcación de servicios sociales."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "alelicas": [
@@ -120347,6 +120803,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-33",
       "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-35",
+      "Artículo 35. Períodos hábiles."
     ]
   ],
   "alejara": [
@@ -120407,6 +120869,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-20",
       "Artículo 20. Régimen de actividades."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title6",
+      "art-57",
+      "Artículo 57. Ingresos de las universidades públicas."
     ]
   ],
   "almirante": [
@@ -121163,6 +121631,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "alimentistas": [
@@ -121171,6 +121663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "alimentarlo": [
@@ -121215,6 +121713,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-92",
       "Artículo 92. Concepto de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-52",
+      "Artículo 52. De la tutela de los menores en situación d"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-74",
+      "Artículo 74. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-79",
+      "Artículo 79. Finalidad."
     ]
   ],
   "alma": [
@@ -121281,6 +121809,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "alumbradas": [
@@ -122275,6 +122809,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación de riesgo o ex"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-49",
+      "Artículo 49. Supuestos."
     ]
   ],
   "alcubierre": [
@@ -122581,6 +123121,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-23",
       "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "alijos": [
@@ -124427,6 +124973,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
     ]
   ],
   "alcoholizados": [
@@ -124611,6 +125169,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-144",
       "Artículo 144. Tarifas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
     ]
   ],
   "alcanzandose": [
@@ -125779,6 +126343,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Auxiliares de Policía."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridades públicas en materia de segurida"
     ]
   ],
   "alt": [
@@ -127727,6 +128297,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
     ]
   ],
   "alos": [
@@ -127797,6 +128373,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-28",
       "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-36",
+      "Artículo 36. Dimensiones mínimas."
     ]
   ],
   "alineandose": [
@@ -127911,6 +128493,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "alicantinas": [
@@ -128227,6 +128815,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ]
+  ],
+  "altribunal": [
+    [
+      "BOE-A-2006-10085",
+      "title1",
+      "art-11",
+      "Artículo 11. Rendición de cuentas."
+    ]
+  ],
+  "algarrobales": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ]
+  ],
+  "almendrales": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ]
 };

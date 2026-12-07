@@ -3741,6 +3741,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-23",
       "Artículo 23. Clases de baja y responsabilidad."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title7",
+      "art-113",
+      "Artículo 113. Objeto."
     ]
   ],
   "pierdan": [
@@ -4271,6 +4283,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-31",
       "Artículo 31. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-22",
+      "Artículo 22. Clases de académicos."
     ]
   ],
   "piden": [
@@ -7121,6 +7139,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-29",
       "Artículo 29. Pérdida de la condición de socio."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-18",
+      "Artículo 18. Zonas de caza controlada."
     ]
   ],
   "pignoracion": [
@@ -8893,6 +8917,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-94",
+      "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-102",
+      "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title8",
+      "art-58",
+      "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "pinos": [
@@ -10897,6 +10957,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-3",
+      "Artículo 3. Titularidad."
     ]
   ],
   "piedra": [
@@ -11097,6 +11163,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
     ]
   ],
   "piezometros": [
@@ -18375,6 +18453,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de carreteras."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "pignorado": [
@@ -24571,6 +24661,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-96",
+      "Artículo 96. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-99",
+      "Artículo 99. Establecimientos de acuicultura fluvial."
     ]
   ],
   "pizarra": [
@@ -25853,6 +25961,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title16",
       "art-321",
       "Art. 321."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-45",
+      "Artículo 45. Protección de los cultivos."
     ]
   ],
   "piva2020m": [
@@ -28211,6 +28325,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-58",
       "Artículo 58. Órgano competente."
+    ]
+  ],
+  "pillota": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ]
+  ],
+  "pilla": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-66",
+      "Artículo 66."
     ]
   ]
 };

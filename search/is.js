@@ -4885,6 +4885,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas legitimadas."
     ]
   ],
   "isosceles": [

@@ -21407,6 +21407,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-40",
+      "Artículo 40. Preservación de la diversidad genética del"
     ]
   ],
   "puro": [
@@ -30793,6 +30799,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-142",
       "Artículo 142. Vinculación de la cesión al fin."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-56",
+      "Artículo 56. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-73",
+      "Artículo 73. Vinculación al fin."
     ]
   ],
   "puntual": [
@@ -36603,6 +36621,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-26",
       "Artículo 26. Comunicación de hechos punibles."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-97",
+      "Artículo 97. Comunicación de hechos punibles."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-15",
+      "Artículo 15. Comunicación de hechos punibles."
     ]
   ],
   "pueblos": [
@@ -44763,6 +44793,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el ejercicio de la profesió"
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
     ]
   ],
   "puros": [
@@ -47059,6 +47101,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-37",
       "Artículo 37. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-60",
+      "Artículo 60. Recurso extraordinario de revisión."
     ]
   ],
   "pudiesen": [
@@ -50049,6 +50097,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-44",
       "Artículo 44. Responsabilidades."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-49",
+      "Artículo 49. Prescripción de derechos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-71",
+      "Artículo 71. Prescripción."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-128",
+      "Artículo 128. Minoraciones de crédito."
     ]
   ],
   "puso": [
@@ -51071,6 +51137,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-132",
       "Artículo 132. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-159",
+      "Artículo 159. Procedimiento para la enajenación de títu"
     ]
   ],
   "puerperio": [
@@ -52727,6 +52799,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-23",
       "Artículo 23. Lugares, locales y establecimientos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "publicandolas": [
@@ -58379,6 +58457,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "putos": [
@@ -59665,6 +59755,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-42",
       "Artículo 42. Otras formas de comunicaciones comerciales"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
     ]
   ],
   "pubiicos": [

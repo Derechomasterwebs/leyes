@@ -4413,6 +4413,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-93",
       "Artículo 93. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-9",
+      "Artículo 9. Desconcentración, descentralización y avoca"
     ]
   ],
   "avocado": [
@@ -4723,6 +4729,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-93",
       "Artículo 93. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-4",
+      "Artículo 4. El Director General: nombramiento y funcion"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-9",
+      "Artículo 9. Desconcentración, descentralización y avoca"
     ]
   ],
   "avalada": [
@@ -5139,6 +5163,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-207",
+      "Artículo 207. Control de las operaciones avaladas."
     ]
   ],
   "avalados": [
@@ -5567,6 +5597,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-44",
       "Artículo 44. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-202",
+      "Artículo 202. Finalidad de los créditos avalados."
     ]
   ],
   "avanza": [
@@ -6117,6 +6153,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-129",
+      "Artículo 129. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-207",
+      "Artículo 207. Control de las operaciones avaladas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-210",
+      "Artículo 210. Avales de entidades públicas."
     ]
   ],
   "avalar": [
@@ -7197,6 +7251,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-6",
       "Artículo 6. Información al avalista."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-209",
+      "Artículo 209. Subrogación."
     ]
   ],
   "avances": [
@@ -11337,6 +11397,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-46",
       "Artículo 46. La formación y acreditación del personal d"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-30",
+      "Artículo 30. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title4",
+      "art-43",
+      "Artículo 43. Autoridades autonómicas de emergencias."
     ]
   ],
   "avanzar": [
@@ -15043,6 +15115,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-51",
       "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
     ]
   ],
   "avisar": [
@@ -15943,6 +16021,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligaciones y acreditación del personal i"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-36",
+      "Artículo 36. Colaboración con la inspección de consumo."
     ]
   ],
   "averiguar": [
@@ -20123,6 +20207,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-39",
       "Artículo 39. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-45",
+      "Artículo 45. Pesca con red."
     ]
   ],
   "avise": [
@@ -21819,6 +21909,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-41",
+      "Artículo 41. Anillado de aves y marcado de animales sil"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "avena": [
@@ -23637,6 +23739,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-25",
       "Artículo 25. Evaluación ex post de los resultados."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-7",
+      "Artículo 7. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title3",
+      "art-9",
+      "Artículo 9. Comisiones de la Avap."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Órganos de asesoramiento."
     ]
   ],
   "avsre": [
@@ -23761,6 +23893,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "avioneta": [
@@ -23911,6 +24049,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-19",
       "Artículo 19. Evaluación de la actividad docente e inves"
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-11",
+      "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-12",
+      "Artículo 12. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal de la Agència Valenciana d'Avalua"
     ]
   ],
   "avsf": [

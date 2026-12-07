@@ -25629,6 +25629,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2006-11582",
+      "title2",
+      "art-6",
+      "Artículo 6. La Presidencia."
     ]
   ],
   "gestionado": [
@@ -30047,6 +30065,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de consumidores especialmente pr"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title1",
+      "art-4",
+      "Artículo 4. Colectivos especialmente protegidos."
     ]
   ],
   "generalizada": [
@@ -31185,6 +31209,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-51",
       "Artículo 51. Las Administraciones públicas y las asocia"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito especial de actuación."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Calificación de las infracciones."
     ]
   ],
   "generada": [
@@ -38661,6 +38709,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-24",
       "Artículo 24. Contenido de los planes acústicos de acció"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "generadora": [
@@ -43921,6 +43975,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-30",
       "Artículo 30. Prohibición de ventas en pirámide."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-10",
+      "Artículo 10. El proyecto."
     ]
   ],
   "generalizar": [
@@ -47655,6 +47715,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gestacion": [
@@ -52393,6 +52459,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-12",
       "Artículo 12. Censos de los servicios de información jov"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-188",
+      "Artículo 188. Gestión de las entidades del sector públi"
     ]
   ],
   "gestoria": [
@@ -53825,6 +53897,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección genérica."
     ]
   ],
   "geoportal": [
@@ -55309,6 +55393,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-31",
+      "Artículo 31. Incompatibilidades."
     ]
   ],
   "geologicas": [
@@ -55689,6 +55779,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Área de encinares cantábricos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de la protección de los espacios "
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-12",
+      "Artículo 12. Monumentos Naturales."
     ]
   ],
   "geologicos": [
@@ -56561,6 +56663,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-15",
+      "Artículo 15. Áreas Naturales de Especial Interés."
     ]
   ],
   "geologico": [
@@ -57433,6 +57541,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-11",
+      "Artículo 11. Reservas Naturales."
     ]
   ],
   "generaran": [
@@ -58505,6 +58619,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-32",
+      "Artículo 32. Vigilancia, control e inspección."
     ]
   ],
   "generaron": [
@@ -59747,6 +59867,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
     ]
   ],
   "generase": [
@@ -60053,6 +60179,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades geográficas."
     ]
   ],
   "geometricos": [
@@ -60525,6 +60657,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-16",
+      "Artículo 16. Cotos públicos."
     ]
   ],
   "generalist": [
@@ -61889,6 +62027,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-77",
       "Artículo 77. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title6",
+      "art-26",
+      "Artículo 26. De la educación y la formación no presenci"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title3",
+      "art-32",
+      "Artículo 32. Vigilancia, control e inspección."
     ]
   ],
   "generalizaran": [
@@ -62713,6 +62863,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-29",
       "Artículo 29. Régimen jurídico de los bancos de ADN huma"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-42",
+      "Artículo 42. Explotación industrial o comercial de la c"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-70",
+      "Artículo 70. Repoblaciones y sueltas."
     ]
   ],
   "gerontologica": [
@@ -65271,6 +65439,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y competencias."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de la protección de los espacios "
     ]
   ],
   "gestcuotas": [
@@ -66529,6 +66703,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Potenciación de la integración de la inform"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de declaración."
     ]
   ],
   "geodiversidad": [
@@ -67043,6 +67223,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-12",
+      "Artículo 12. Monumentos Naturales."
     ]
   ],
   "geoparques": [
@@ -67259,6 +67451,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-10",
+      "Artículo 10. Parques Naturales."
     ]
   ],
   "gerencial": [
@@ -67479,6 +67677,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-18",
+      "Artículo 18. Ordenación del territorio y urbanismo."
     ]
   ],
   "geotecnicos": [
@@ -67625,6 +67829,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-9",
+      "Artículo 9. La promoción."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-10",
+      "Artículo 10. El proyecto."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title4",
+      "art-28",
+      "Artículo 28. Clases de Infracciones."
     ]
   ],
   "geomecanicas": [
@@ -68911,6 +69133,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y competencias."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "geriatricas": [
@@ -69265,6 +69493,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Métodos de producción."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-16",
+      "Artículo 16. Conservación del germoplasma."
     ]
   ],
   "generacional": [
@@ -72859,6 +73093,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "generarles": [

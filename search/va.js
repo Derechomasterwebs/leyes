@@ -12299,6 +12299,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-14",
       "Artículo 14. Solicitud. Alta en la plataforma e inicio "
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-12",
+      "Artículo 12. De la formación para la ocupación."
     ]
   ],
   "vayan": [
@@ -33585,6 +33591,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-89",
       "Artículo 89. Reestructuración del patrimonio empresaria"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-155",
+      "Artículo 155. Reestructuración del sector público empre"
     ]
   ],
   "valiendose": [
@@ -37077,6 +37089,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-215",
+      "Artículo 215. Principios contables públicos."
     ]
   ],
   "valorarse": [
@@ -41301,6 +41319,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Enseñanzas y organización."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "valenciana": [
@@ -43839,6 +43863,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. El Circuito Valenciano de Teatro y Danza."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
     ]
   ],
   "valencianidad": [
@@ -46611,6 +46641,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Coeducación."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vacacional": [
@@ -48985,6 +49021,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-38",
       "Artículo 38. Desafectación de los bienes y derechos de "
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "variado": [
@@ -51453,6 +51501,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Colaboración, comprobación e inspección."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-36",
+      "Artículo 36. Presupuesto y recursos."
     ]
   ],
   "valorarlos": [
@@ -56521,6 +56581,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Requerimientos previos a la creación de los"
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-25",
+      "Artículo 25. Documentación a anexar a la solicitud."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-89",
+      "Artículo 89. Régimen de los centros de acogimiento resi"
     ]
   ],
   "vajdmi": [
@@ -56579,6 +56651,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-93",
       "Artículo 93. Comisión de Política Agraria, Alimentaria "
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-10",
+      "Artículo 10. De las enseñanzas formales."
     ]
   ],
   "validarlo": [
@@ -57715,6 +57793,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-16",
       "Artículo 16. Sanidad, identificación y bienestar animal"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-34",
+      "Artículo 34. Perros."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "varsovia": [
@@ -60289,6 +60379,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "vandalismo": [
@@ -61225,6 +61321,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "valijas": [
@@ -61431,6 +61533,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-97",
       "Artículo 97. Gestión de servicios mínimos obligatorios "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "varaderos": [
@@ -62621,6 +62729,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-41",
       "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "vab": [
@@ -62771,6 +62885,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Seguridad Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo de Seguridad Ciudadana."
     ]
   ],
   "validara": [
@@ -65777,6 +65897,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-53",
+      "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "valiosa": [
@@ -66397,6 +66529,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-32",
       "Artículo 32. Agotamiento o variación notable de los cau"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "vaciarse": [
@@ -67069,6 +67207,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de la Hacienda Pública de la Comu­"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencias de los entes públicos de dere"
     ]
   ],
   "variarlas": [
@@ -67325,6 +67469,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de las aguas por su régimen "
     ]
   ],
   "vacunal": [
@@ -68675,6 +68825,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "vaqueros": [
@@ -69883,6 +70039,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-4",
       "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title2",
+      "art-7",
+      "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
     ]
   ],
   "valorizaran": [
@@ -70863,6 +71025,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones objeto de garantía en la atenc"
     ]
   ],
   "valedora": [
@@ -71485,6 +71653,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones y aprovechamientos."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones y aprovechamientos."
     ]
   ],
   "varroasis": [
@@ -71809,6 +71983,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ]
+  ],
+  "variarla": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-90",
+      "Artículo 90."
+    ]
+  ],
+  "valderaduey": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "vareos": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-29",
+      "Artículo 29. Licencias."
     ]
   ]
 };

@@ -2423,6 +2423,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-76",
+      "Artículo 76. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-121",
+      "Artículo 121. Autorizaciones."
     ]
   ],
   "uniformes": [
@@ -3181,6 +3199,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-28",
       "Artículo 28. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "unicamente": [
@@ -16083,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-200",
+      "Artículo 200."
     ]
   ],
   "unitariamente": [
@@ -16157,6 +16187,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-16",
       "Artículo 16. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-45",
+      "Artículo 45. Compensación de deudas."
     ]
   ],
   "unanime": [
@@ -16591,6 +16627,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Comunidades de bienes y derechos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title4",
+      "art-38",
+      "Artículo 38. Separación obligatoria."
     ]
   ],
   "uniendose": [
@@ -28169,6 +28223,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-56",
       "Artículo 56. Ejes estratégicos de dinamización (B)."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-165",
+      "Artículo 165. Liquidación de los presupuestos."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de aprobación del gasto."
     ]
   ],
   "unipersonales": [
@@ -35083,6 +35149,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-97",
       "Artículo 97. Instrucción."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-229",
+      "Artículo 229. Documentación que integra la Cuenta Gener"
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-8",
+      "Artículo 8. Funcionamiento del Pleno."
     ]
   ],
   "uniforme": [
@@ -36125,6 +36203,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-31",
       "Artículo 31. Los cooperantes."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-25",
+      "Artículo 25. Personal de la Cooperación al Desarrollo."
     ]
   ],
   "unicas": [
@@ -40623,6 +40707,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19",
       "Artículo 19. Uniones de asociaciones."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-26",
+      "Artículo 26. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de aprobación del gasto."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-8",
+      "Artículo 8. Pliegos para la recogida de firmas."
     ]
   ],
   "unificadora": [
@@ -40911,6 +41013,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-52",
       "Artículo 52. Unificación de los contratos."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title5",
+      "art-23",
+      "Artículo 23. Informaciones policiales."
     ]
   ],
   "unitarias": [
@@ -43695,6 +43803,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación de la Universitat Internaciona"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-25",
+      "Artículo 25. De la formación del profesorado."
     ]
   ],
   "univocas": [
@@ -44119,6 +44233,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-33",
       "Artículo 33. Objeto de la donación «propter nuptias». L"
+    ]
+  ],
+  "uncolegio": [
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-46",
+      "Artículo 46. Aprobación y modificación de los estatutos"
     ]
   ]
 };

@@ -37855,6 +37855,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho a la información académica."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-22",
+      "Artículo 22. Ámbito de actuación de las Administracione"
     ]
   ],
   "asignaturas": [
@@ -65807,6 +65813,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-138",
       "Artículo 138. Equipos de ciclo y de orientación."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Coordinación Jurídica."
     ]
   ],
   "asesoria": [
@@ -75323,6 +75335,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "asimilada": [
@@ -76977,6 +76995,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-7",
+      "Artículo 7. Autoridades públicas en materia de segurida"
     ]
   ],
   "asamblearios": [
@@ -88991,6 +89015,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-28",
       "Artículo 28. Comunidades castellanas y leonesas asentad"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title4",
+      "art-57",
+      "Artículo 57. Contenido mínimo."
     ]
   ],
   "asta": [
@@ -91749,6 +91779,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas a las deducciones "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-261",
+      "Artículo 261."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "asegurarles": [
@@ -94387,6 +94435,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-12",
       "Artículo 12. Recursos económicos del Instituto."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title7",
+      "art-247",
+      "Artículo 247. Posibilidad de recabar informes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-39",
+      "Artículo 39. Adopción de medidas urgentes."
     ]
   ],
   "ascienda": [
@@ -94997,6 +95057,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-171",
       "Artículo 171. Edificios destinados a centros docentes p"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-194",
+      "Artículo 194. Autorización de la cuantía máxima."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-199",
+      "Artículo 199. Endeudamiento de las restantes entidades "
     ]
   ],
   "asciendan": [
@@ -97851,6 +97923,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12. Estructura funcional."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-82",
+      "Artículo 82. La integración ambiental de los planes y p"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-12",
+      "Artículo 12. Disposiciones comunes en los cotos de caza"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-101",
+      "Artículo 101. Criterios para la promoción de la adopció"
     ]
   ],
   "asequible": [
@@ -101301,6 +101391,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-12374",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "asegurandose": [
@@ -101639,6 +101735,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-36",
       "Artículo 36. Deberes generales de los operadores agroal"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujetos."
     ]
   ],
   "aseis": [
@@ -103059,6 +103161,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-39",
+      "Artículo 39. Duración de las medidas cautelares."
     ]
   ],
   "asistidas": [
@@ -104031,6 +104139,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-101",
+      "Artículo 101. Criterios para la promoción de la adopció"
     ]
   ],
   "aseos": [
@@ -105087,6 +105201,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-35",
       "Artículo 35. Retirada de alimentos y deberes de comunic"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-31",
+      "Artículo 31. Defensa de autoridades y funcionarios."
     ]
   ],
   "asumieran": [
@@ -105119,6 +105239,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-41",
       "Artículo 41. Órganos sancionadores competentes."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "asimilan": [
@@ -105879,6 +106005,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad en televisión y televenta de be"
     ]
   ],
   "asociase": [
@@ -110231,6 +110363,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-14",
+      "Artículo 14. Cotos particulares."
     ]
   ],
   "asimetria": [
@@ -112593,6 +112731,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-14195",
+      "title6",
+      "art-33",
+      "Artículo 33. Fomento del asociacionismo."
     ]
   ],
   "aspiracion": [
@@ -112985,6 +113129,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asilvestramiento": [
@@ -113869,6 +114019,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "aserradero": [
@@ -114029,6 +114185,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-142",
       "Artículo 142. Fines y funciones."
+    ],
+    [
+      "BOE-A-2006-13099",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo de Seguridad Ciudadana."
     ]
   ],
   "asilada": [
@@ -114627,6 +114789,78 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-54",
       "Artículo 54. Composición y organización."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-14",
+      "Artículo 14. Acción humanitaria."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-15",
+      "Artículo 15. Educación y sensibilización social."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-18",
+      "Artículo 18. La Consejería competente en materia de coo"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-19",
+      "Artículo 19. La Agencia Asturiana de Cooperación al Des"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-20",
+      "Artículo 20. El Consejo Asturiano de Cooperación al Des"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-24",
+      "Artículo 24. Las ONGD."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-26",
+      "Artículo 26. Educación, sensibilización e información."
     ]
   ],
   "asturianos": [
@@ -114995,6 +115229,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-34",
       "Artículo 34. Promoción interna, movilidad y turno libre"
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de la política de cooperación"
     ]
   ],
   "asturianas": [
@@ -115507,6 +115753,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-20",
+      "Artículo 20. El Consejo Asturiano de Cooperación al Des"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-23",
+      "Artículo 23. Agentes de cooperación."
     ]
   ],
   "asturiania": [
@@ -116411,6 +116675,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones de las unidades estadísticas."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-8",
+      "Artículo 8. El Plan Director de Cooperación: elaboració"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-13",
+      "Artículo 13. Subvenciones."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-17",
+      "Artículo 17. El Consejo de Gobierno del Principado de A"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title3",
+      "art-20",
+      "Artículo 20. El Consejo Asturiano de Cooperación al Des"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-26",
+      "Artículo 26. Educación, sensibilización e información."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title5",
+      "art-27",
+      "Artículo 27. El Fondo Asturiano de Cooperación al Desar"
     ]
   ],
   "asumiere": [
@@ -116735,6 +117041,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Especies de interés cinegético."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asesorados": [
@@ -119255,6 +119567,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-8",
+      "Artículo 8. Piezas de caza."
     ]
   ],
   "associacio": [
@@ -119679,6 +120003,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-40",
       "Artículo 40. Incorporación y fijación del valor individ"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "aseverara": [
@@ -120169,6 +120499,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-15",
       "Artículo 15. La Comisión Técnica."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "asambleayalajunta": [
@@ -120555,6 +120891,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-7",
+      "Artículo 7. Zonificación."
     ]
   ],
   "assistance": [
@@ -120679,6 +121021,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-40",
       "Artículo 40. Incorporación y fijación del valor individ"
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "asnos": [
@@ -121375,6 +121723,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-12",
       "Artículo 12. El secretario general."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title4",
+      "art-14",
+      "Artículo 14. Tramitación de la proposición de Ley."
     ]
   ],
   "asepsia": [
@@ -122655,6 +123009,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "asombro": [
@@ -122875,6 +123241,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Control e inspección."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-8",
+      "Artículo 8. Piezas de caza."
     ]
   ],
   "astacicultura": [
@@ -122929,6 +123301,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-12",
       "Artículo 12. El trabajo para la casa y conceptos asimi­"
+    ]
+  ],
+  "asediarlos": [
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "asediar": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
+    ]
+  ],
+  "asegurarsela": [
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la educación."
     ]
   ]
 };

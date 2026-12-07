@@ -41309,6 +41309,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-37",
       "Artículo 37. Datos inscribibles en el Registro Oficial "
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes de los presentadores y directores "
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
     ]
   ],
   "telematico": [
@@ -42807,6 +42819,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-19",
       "Artículo 19. La Administración pública y el empleo soci"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title4",
+      "art-115",
+      "Artículo 115. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de emergencia."
     ]
   ],
   "teoricas": [
@@ -47587,6 +47611,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2006-8718",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "tenido": [
@@ -75975,6 +76005,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-53",
       "Artículo 53. Control público del funcionamiento y activ"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones para el acceso a subvenciones "
     ]
   ],
   "telefono": [
@@ -79117,6 +79153,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-21",
       "Artículo 21. Planes Especiales Autonómicos."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "terminadas": [
@@ -88167,6 +88209,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "teleasistencia": [
@@ -92013,6 +92061,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-37",
       "Artículo 37. Escala de letrados de la Xunta de Galicia."
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuerpo de Letrados."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-30",
+      "Artículo 30. Pruebas de aptitud."
     ]
   ],
   "temarios": [
@@ -92357,6 +92417,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Empleo en el sector público andaluz."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-17",
+      "Artículo 17. De la habilitación del pescador."
     ]
   ],
   "termalismo": [
@@ -93105,6 +93171,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-78",
       "Artículo 78. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "templo": [
@@ -96189,6 +96267,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-205",
+      "Artículo 205."
     ]
   ],
   "terminara": [
@@ -104355,6 +104445,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Sujetos de la mediación familiar."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ],
   "tenedora": [
@@ -105711,6 +105807,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorizaciones de instalaciones no permane"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-86",
+      "Artículo 86. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-132",
+      "Artículo 132. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-155",
+      "Artículo 155. Reestructuración del sector público empre"
     ]
   ],
   "tenderse": [
@@ -106343,6 +106463,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-87",
       "Artículo 87. Prelación de estos derechos sobre otros de"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-42",
+      "Artículo 42. Oposición al apremio en concepto de tercer"
     ]
   ],
   "tercerias": [
@@ -106489,6 +106615,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Providencia de apremio y suspensión del pr"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-42",
+      "Artículo 42. Oposición al apremio en concepto de tercer"
     ]
   ],
   "temporis": [
@@ -108255,6 +108387,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-57",
       "Artículo 57. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title3",
+      "art-40",
+      "Artículo 40. SEIB-112."
     ]
   ],
   "temeraria": [
@@ -113967,6 +114105,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-48",
       "Artículo 48. Conceptos generales."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-40",
+      "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-48",
+      "Artículo 48. Menores emancipados y habilitados de edad."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-67",
+      "Artículo 67. Determinación de la modalidad de acogimien"
     ]
   ],
   "testimoniarlos": [
@@ -115053,6 +115215,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-89",
       "Artículo 89. Libertad de testar en el valle de Ayala."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-191",
+      "Artículo 191"
     ]
   ],
   "telegramas": [
@@ -117955,6 +118123,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-42",
       "Artículo 42. Actividades con música, entretenimiento u "
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuerpo de Letrados."
     ]
   ],
   "teleformacion": [
@@ -121691,6 +121865,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-274",
+      "Artículo 274."
     ]
   ],
   "testamentariamente": [
@@ -121723,6 +121909,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas especiales para las adquisiciones h"
     ]
   ],
   "testamentarios": [
@@ -122223,6 +122415,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-20",
       "Artículo 20. Régimen jurídico de las empresas filiales "
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-49",
+      "Artículo 49. Sanciones."
     ]
   ],
   "terapias": [
@@ -123239,6 +123449,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-39",
       "Artículo 39. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-51",
+      "Artículo 51. Composición y cargos del órgano de gobiern"
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title6",
+      "art-63",
+      "Artículo 63. Organización."
     ]
   ],
   "tentativas": [
@@ -123631,6 +123853,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-74",
+      "Artículo 74. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-79",
+      "Artículo 79. Finalidad."
     ]
   ],
   "teniendola": [
@@ -124443,6 +124689,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "telegraficas": [
@@ -125845,6 +126097,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tejiendo": [
@@ -125999,6 +126257,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Características fotométricas de los pavimen"
     ]
   ],
   "tenazas": [
@@ -127411,6 +127675,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-18",
       "Artículo 18. Terapia familiar."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "terremoto": [
@@ -128425,6 +128707,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Convocatoria."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-39",
+      "Artículo 39. Canales de Televisión Digital Local."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-41",
+      "Artículo 41. Gestión de programas Municipales."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "tenadas": [
@@ -128663,6 +128981,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-35",
+      "Artículo 35. Concesión de títulos habilitantes de Telev"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-36",
+      "Artículo 36. Extensión y efectos de las concesiones adm"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-37",
+      "Artículo 37. Obligaciones de los concesionarios de Tele"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "telemandos": [
@@ -129221,6 +129563,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-12",
+      "Artículo 12. Exclusión del cómputo."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-22",
+      "Artículo 22. Protección de los menores."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-26",
+      "Artículo 26. Tiempo de emisión dedicado a la publicidad"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-27",
+      "Artículo 27. Canales de televenta y autopromoción."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-29",
+      "Artículo 29. Publicidad en televisión y televenta prohi"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-25",
+      "Artículo 25. Programas de radio y televisión."
     ]
   ],
   "telepromocion": [
@@ -129491,6 +129899,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicios de carácter general."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-36",
+      "Artículo 36. Extensión y efectos de las concesiones adm"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-46",
+      "Artículo 46. Transición progresiva hacia la tecnología "
     ]
   ],
   "tecleando": [
@@ -129927,6 +130359,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Estatuto personal de los miembros del Conse"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-34",
+      "Artículo 34. Emisiones y espacio radioeléctrico."
     ]
   ],
   "tender": [
@@ -130535,6 +130973,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-43",
       "Artículo 43. Actividades con música, entretenimiento u "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "testamentos": [
@@ -131029,6 +131473,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-293",
+      "Artículo 293."
     ]
   ],
   "terrenas": [
@@ -132125,6 +132581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Gestión de subvenciones a favor de las Com"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-26",
+      "Artículo 26. Publicidad dirigida a menores."
     ]
   ],
   "teologia": [
@@ -132531,6 +132993,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación del Colegio Oficial."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "tensores": [
@@ -132819,6 +133329,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-546-2",
       "Artículo 546-2. Vallas no medianeras entre fincas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tensoactivas": [
@@ -133335,6 +133851,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de la Junta."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición de la Comisión Rectora."
     ]
   ],
   "testificando": [
@@ -134329,6 +134857,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-66",
       "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-36",
+      "Artículo 36. Otras modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "teschen": [
@@ -135497,6 +136037,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-42",
       "Artículo 42. Otras formas de comunicaciones comerciales"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-24",
+      "Artículo 24. Identificación y colocación de la publicid"
     ]
   ],
   "telespectadores": [
@@ -135511,6 +136057,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-15",
       "Artículo 15. Emisión de comunicación comercial que inte"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-17",
+      "Artículo 17. Derecho a la información sobre la programa"
     ]
   ],
   "telespectador": [
@@ -135543,6 +136095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-25",
       "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-25",
+      "Artículo 25. Reglas especiales sobre la publicidad en t"
     ]
   ],
   "telediario": [
@@ -137121,6 +137679,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-38",
       "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
     ]
   ],
   "termonuclear": [
@@ -137129,6 +137693,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de los artículos 19 y 20 del "
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "teobaldo": [
@@ -137805,6 +138381,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-20",
       "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2006-19502",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-8355",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "temporeras": [
@@ -138105,6 +138693,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "techumbre": [
@@ -138485,6 +139079,96 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas para locales de pública concurrenci"
+    ]
+  ],
+  "testatoria": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-202",
+      "Artículo 202."
+    ]
+  ],
+  "testamentero": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-249",
+      "Artículo 249."
+    ]
+  ],
+  "testen": [
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-276",
+      "Artículo 276."
+    ]
+  ],
+  "termomediterraneo": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "terri": [
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-47",
+      "Artículo 47. Contenido de los estatutos."
+    ]
+  ],
+  "tecnosociologicas": [
+    [
+      "BOE-A-2006-8353",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

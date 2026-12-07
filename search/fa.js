@@ -2875,6 +2875,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "facilitando": [
@@ -37437,6 +37443,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "falsa": [
@@ -41615,6 +41627,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-77",
       "Artículo 77. Cooperativas de bienestar social."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-40",
+      "Artículo 40. Otras funciones."
     ]
   ],
   "facilmente": [
@@ -49083,6 +49101,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Régimen de comprobación y servicios de"
     ]
   ],
   "favoritismo": [
@@ -49969,6 +49993,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -53567,6 +53603,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facilitadas": [
@@ -55625,6 +55667,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-24",
       "Artículo 24. Registro Oficial de Establecimientos y Ser"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-31",
+      "Artículo 31. Patrocinio televisivo."
     ]
   ],
   "fabricado": [
@@ -60679,6 +60727,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-133",
       "Artículo 133. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-114",
+      "Artículo 114. Notificación de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title4",
+      "art-136",
+      "Artículo 136. Notificación de determinados actos y cont"
     ]
   ],
   "facture": [
@@ -67887,6 +67947,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title7",
+      "art-24",
+      "Artículo 24. Infracciones graves."
     ]
   ],
   "faltaran": [
@@ -67961,6 +68027,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-48",
       "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "fallos": [
@@ -70009,6 +70081,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title7",
+      "art-24",
+      "Artículo 24. Infracciones graves."
     ]
   ],
   "facultativos": [
@@ -72689,6 +72767,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Ordenación del sistema general de equipamie"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-232",
+      "Artículo 232."
     ]
   ],
   "facilitan": [
@@ -76161,6 +76245,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-20",
+      "Artículo 20. Etiquetado."
     ]
   ],
   "fajas": [
@@ -80289,6 +80379,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-65",
       "Artículo 65. Uso privativo. Régimen de la concesión dem"
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title3",
+      "art-37",
+      "Artículo 37. Derivación de la responsabilidad subsidiar"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-29",
+      "Artículo 29. Pago de las subvenciones."
     ]
   ],
   "fallidos": [
@@ -80537,6 +80639,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-119",
       "Artículo 119. Enajenación mediante adjudicación directa"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
     ]
   ],
   "falso": [
@@ -81861,6 +81975,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-59",
       "Artículo 59. Valor de las donaciones computables y cola"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-208",
+      "Artículo 208."
     ]
   ],
   "facturaciones": [
@@ -88135,6 +88255,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de actuación de las Administracione"
     ]
   ],
   "faltasen": [
@@ -88307,6 +88433,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-23",
       "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en el mercado i"
     ]
   ],
   "facilitandose": [
@@ -92525,6 +92657,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "faenas": [
@@ -93443,6 +93581,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Calidad en el empleo."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales y líneas fundamentales"
     ]
   ],
   "factibilidad": [
@@ -94175,6 +94319,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "falsificada": [
@@ -94967,6 +95117,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-132",
       "Artículo 132. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title7",
+      "art-159",
+      "Artículo 159. Procedimiento para la enajenación de títu"
     ]
   ],
   "falleciese": [
@@ -96697,6 +96859,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-63",
       "Artículo 63. Priorización en las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-220",
+      "Artículo 220."
     ]
   ],
   "favoreciendose": [
@@ -97095,6 +97269,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-223",
+      "Artículo 223."
     ]
   ],
   "fabrico": [
@@ -97855,6 +98035,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-16",
+      "Artículo 16. Principios generales de la programación."
     ]
   ],
   "facilitare": [
@@ -98961,6 +99147,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-39",
       "Artículo 39. Directrices sobre la protección del oso pa"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-15",
+      "Artículo 15. Áreas Naturales de Especial Interés."
     ]
   ],
   "facturable": [
@@ -99351,6 +99543,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "facilitandoseles": [
@@ -99379,6 +99577,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "fabeo": [
@@ -99423,6 +99627,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-126",
       "Artículo 126. Sistema registral forestal de Galicia."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "favorecio": [
@@ -99681,6 +99891,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "facultarles": [
@@ -99733,6 +99949,22 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Área de Influencia Socioeconómica."
+    ]
+  ],
+  "fasciatus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "farallones": [
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
     ]
   ]
 };

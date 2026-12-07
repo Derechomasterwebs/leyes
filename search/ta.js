@@ -7211,6 +7211,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-12",
       "Artículo 12. Planes de Ordenación de Recursos Humanos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title7",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "tareas": [
@@ -14883,6 +14907,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas sensibles."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consorcio."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-22-bis",
+      "Artículo 22 bis. La Ponencia de Titulares de Taxis."
     ]
   ],
   "tabaquica": [
@@ -16179,6 +16215,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "tardar": [
@@ -18239,6 +18281,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-30",
       "Artículo 30. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-101",
+      "Artículo 101. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-20",
+      "Artículo 20. Premio por denuncia."
     ]
   ],
   "tasadora": [
@@ -18657,6 +18711,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-89",
       "Artículo 89. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-41",
+      "Artículo 41. Tasaciones periciales e informes técnicos."
     ]
   ],
   "tarifa": [
@@ -28773,6 +28839,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "tacticos": [
@@ -33611,6 +33683,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Régimen de comprobación y servicios de"
     ]
   ],
   "tarifarios": [
@@ -34359,6 +34437,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-17",
       "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen general de protección."
     ]
   ],
   "tarifados": [
@@ -35303,6 +35387,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-42",
       "Artículo 42. Participación en la planificación."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "taibilla": [
@@ -37559,6 +37667,60 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-8",
+      "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-12",
+      "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-22",
+      "Artículo 22. Clasificación de las aguas por su régimen "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-28",
+      "Artículo 28. Formas de practicar la pesca. Pesca tradic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-37",
+      "Artículo 37. Número máximo de capturas por pescador."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "tallas": [
@@ -37711,6 +37873,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-28",
       "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title2",
+      "art-12",
+      "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title4",
+      "art-28",
+      "Artículo 28. Formas de practicar la pesca. Pesca tradic"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title5",
+      "art-32",
+      "Artículo 32. Planes de aprovechamiento de las aguas lib"
     ]
   ],
   "tacos": [
@@ -39631,6 +39811,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-48",
+      "Artículo 48. Categorías jurídicas de protección."
     ]
   ],
   "tariamente": [
@@ -40999,6 +41185,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-26",
       "Artículo 26. Dirección operativa."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title2",
+      "art-30",
+      "Artículo 30. Activación de los planes de protección civ"
     ]
   ],
   "tarifadas": [
@@ -41457,6 +41649,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-233",
+      "Artículo 233."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones y aprovechamientos."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
     ]
   ],
   "tablero": [
@@ -41905,6 +42115,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-46",
+      "Artículo 46. Naturalización de ejemplares de fauna silv"
     ]
   ],
   "taquigrafia": [
@@ -42743,6 +42959,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-168",
       "Artículo 168. Concepto."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso al ejercicio."
     ]
   ],
   "tablecen": [
@@ -43879,6 +44101,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2006-12374",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "tapin": [
@@ -45219,6 +45447,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "tanteado": [
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-117",
+      "Artículo 117."
+    ]
+  ],
+  "tapioles": [
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "talante": [
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la política de c"
     ]
   ]
 };

@@ -1269,6 +1269,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title3",
+      "art-19",
+      "Artículo 19. Matrículas de embarcaciones."
     ]
   ],
   "fletes": [
@@ -6507,6 +6519,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title1",
+      "art-4",
+      "Artículo 4. Inviolabilidad y fuero judicial."
     ]
   ],
   "fluvial": [
@@ -9153,6 +9171,48 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los planes hidrológicos y red "
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección integral de los ecosistemas fluv"
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del uso del agua."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-101",
+      "Artículo 101. Contaminación de aguas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-56",
+      "Artículo 56. Centrales hidroeléctricas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "fletamento": [
@@ -12033,6 +12093,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-113",
       "Artículo 113. Principios de equidad."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-4",
+      "Artículo 4. De los principios generales."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-5",
+      "Artículo 5. De la finalidad y los objetivos de la educa"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-12",
+      "Artículo 12. De la formación para la ocupación."
     ]
   ],
   "fluye": [
@@ -12421,6 +12499,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "fluido": [
@@ -13779,6 +13869,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-137",
       "Artículo 137. Contraprestación económica."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title5",
+      "art-196",
+      "Artículo 196. Gestión e instrumentos de cobertura de ri"
     ]
   ],
   "fluctuacion": [
@@ -15721,6 +15817,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "flag": [
@@ -17593,6 +17701,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de autorización previa."
+    ]
+  ],
+  "floristica": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

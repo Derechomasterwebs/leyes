@@ -15351,6 +15351,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-18",
       "Artículo 18. Actuación de la Administración de la Comun"
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación de las firmas."
     ]
   ],
   "ferial": [
@@ -19055,6 +19061,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Aceptación."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-51",
+      "Artículo 51. Composición y cargos del órgano de gobiern"
     ]
   ],
   "federal": [
@@ -20537,6 +20549,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades prohibidas a los menores."
     ]
   ],
   "feder": [
@@ -24479,6 +24497,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-30",
       "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-56",
+      "Artículo 56. Autoridades competentes y personal colabor"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-57",
+      "Artículo 57. Celadores privados de caza y celadores fed"
     ]
   ],
   "federada": [
@@ -26203,6 +26233,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. La secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-51",
+      "Artículo 51. Composición y cargos del órgano de gobiern"
     ]
   ],
   "festival": [
@@ -27475,6 +27511,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-124",
       "Artículo 124. Suspensión del procedimiento."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-64",
+      "Artículo 64. Procedimiento de enajenación."
     ]
   ],
   "festivo": [
@@ -28301,6 +28349,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-13",
       "Artículo 13. Vías públicas."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "ferrea": [
@@ -36551,6 +36605,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen horario del alumbrado."
     ]
   ],
   "festejo": [
@@ -38257,6 +38317,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-54",
       "Artículo 54. Publicidad y transparencia."
+    ],
+    [
+      "BOE-A-2006-12862",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución."
     ]
   ],
   "fedatarias": [
@@ -38595,6 +38661,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "ferrumequinum": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

@@ -34177,6 +34177,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-24",
       "Artículo 24. Otras acciones de promoción y fomento."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2006-14945",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección integral de los ecosistemas fluv"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-188",
+      "Artículo 188."
     ]
   ],
   "gallegas": [
@@ -36185,6 +36209,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Reglamentaciones específicas."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
     ]
   ],
   "gama": [
@@ -37197,6 +37227,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "gastronomia": [
@@ -37963,6 +38017,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-65",
       "Artículo 65. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "garantizarlo": [
@@ -40961,6 +41021,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-53",
       "Artículo 53. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title5",
+      "art-45",
+      "Artículo 45. Autonomía estatutaria y democracia interna"
     ]
   ],
   "gasificacion": [
@@ -41639,6 +41705,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title28",
       "art-1444",
       "Artículo 1444."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-206",
+      "Artículo 206."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-207",
+      "Artículo 207."
     ]
   ],
   "gato": [
@@ -41845,6 +41935,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-92",
+      "Artículo 92. Uso de la caña."
     ]
   ],
   "gamba": [
@@ -46203,6 +46299,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-59",
       "Artículo 59. Acciones cinegéticas que requieren comunic"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
     ]
   ],
   "gaj": [
@@ -47013,6 +47115,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "galones": [
@@ -47915,6 +48029,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "garfios": [
@@ -47935,6 +48061,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "ganadas": [
@@ -48987,6 +49125,34 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "gavia": [
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ]
+  ],
+  "gavillas": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-45",
+      "Artículo 45. Protección de los cultivos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ]
 };

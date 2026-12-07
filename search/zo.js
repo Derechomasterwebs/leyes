@@ -3027,6 +3027,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-48",
       "Artículo 48. Adjudicación de los servicios."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-44",
+      "Artículo 44. Zonas de emergencia cinegética temporal."
     ]
   ],
   "zonificacion": [
@@ -4931,6 +4937,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-46",
+      "Artículo 46. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "zootecnica": [
@@ -5397,6 +5427,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-41",
       "Artículo 41. Instalaciones de Piscicultura."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "zootecnicos": [
@@ -8097,6 +8145,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-7",
+      "Artículo 7. Zonificación."
     ]
   ]
 };

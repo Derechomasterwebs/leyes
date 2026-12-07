@@ -21487,6 +21487,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-104",
       "Artículo 104. Adquisición de derechos de propiedad inco"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-76",
+      "Artículo 76. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-77",
+      "Artículo 77. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-88",
+      "Artículo 88. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-121",
+      "Artículo 121. Autorizaciones."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-122",
+      "Artículo 122. Concesiones demaniales."
     ]
   ],
   "claras": [
@@ -25341,6 +25371,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-7",
+      "Artículo 7. Zonificación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-227",
+      "Artículo 227. Rendición de cuentas."
     ]
   ],
   "claros": [
@@ -34855,6 +34903,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-19",
       "Artículo 19. Clasificación por el tipo de nombramiento."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de los terrenos."
     ]
   ],
   "clasifiquen": [
@@ -36367,6 +36421,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-27",
+      "Artículo 27. El estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-87",
+      "Artículo 87. Contenido del informe de sostenibilidad am"
     ]
   ],
   "cloro": [
@@ -38425,6 +38497,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-19",
       "Artículo 19. Incorporación de voluntarios y compromiso "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "clausurar": [
@@ -40149,6 +40227,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-16",
       "Artículo 16. Cribado genético."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "cloracion": [

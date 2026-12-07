@@ -6585,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-77",
       "Artículo 77. Servicio de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "duradero": [
@@ -12919,6 +12925,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de seguridad."
     ]
   ],
   "duplicada": [
@@ -13589,6 +13601,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-229",
+      "Artículo 229. Documentación que integra la Cuenta Gener"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "dudar": [
@@ -13983,6 +14013,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-17",
       "Artículo 17. Políticas públicas de ahorro y eficiencia "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-99",
+      "Artículo 99. Establecimientos de acuicultura fluvial."
     ]
   ],
   "duchas": [
@@ -14869,6 +14905,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-31",
       "Artículo 31. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "duplicaran": [
@@ -15689,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-28",
       "Artículo 28. Imposición de sanciones accesorias y reinc"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "dura": [
@@ -16293,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-26",
       "Artículo 26. Obsolescencia programada."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-6",
+      "Artículo 6. Agentes intervinientes."
     ]
   ],
   "duraderos": [
@@ -17361,6 +17415,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duelas": [
@@ -17617,6 +17677,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones de las Administraciones Pública"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "duque": [
@@ -18517,6 +18583,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-22",
+      "Artículo 22. De las enseñanzas impartidas."
     ]
   ],
   "durina": [
@@ -19133,6 +19205,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "durables": [

@@ -2761,6 +2761,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-54",
       "Artículo 54. Inspección de los vehículos a motor."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title4",
+      "art-15",
+      "Artículo 15. Mantenimiento de la iniciativa en caso de "
     ]
   ],
   "vulnera": [
@@ -2919,6 +2925,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantías."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title2",
+      "art-11",
+      "Artículo 11. Intrusismo y actuaciones profesionales irr"
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title5",
+      "art-36",
+      "Artículo 36. Recomendaciones al Gobierno de La Rioja."
     ]
   ],
   "vulneracion": [
@@ -8991,6 +9009,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-57",
       "Artículo 57. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-24",
+      "Artículo 24. Prescripción."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-68",
+      "Artículo 68. Prescripción de las sanciones."
     ]
   ],
   "vulnerada": [
@@ -9833,6 +9863,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-56",
       "Artículo 56. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2006-14704",
+      "title1",
+      "art-7",
+      "Artículo 7. Acción de cesación o rectificación."
+    ],
+    [
+      "BOE-A-2006-12151",
+      "title3",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title6",
+      "art-215",
+      "Artículo 215. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-63",
+      "Artículo 63. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-80",
+      "Artículo 80. Definición."
     ]
   ],
   "vuelvan": [
@@ -10099,6 +10159,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Residencia y empadronamiento."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title4",
+      "art-15",
+      "Artículo 15. Mantenimiento de la iniciativa en caso de "
     ]
   ],
   "vuelen": [
@@ -12087,6 +12153,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-58",
       "Artículo 58. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "vuelto": [
@@ -12179,6 +12257,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-191",
+      "Artículo 191"
     ]
   ],
   "vuelquen": [
@@ -12261,6 +12345,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-69",
       "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-49",
+      "Artículo 49. Catálogo Regional de Especies Amenazadas."
     ]
   ],
   "vueltas": [
@@ -12893,6 +12983,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-20",
       "Artículo 20. Corrección de deficiencias y medidas provi"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-21",
+      "Artículo 21. Medidas cautelares."
     ]
   ]
 };

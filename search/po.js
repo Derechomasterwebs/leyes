@@ -33993,6 +33993,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-29",
       "Artículo 29. Clasificación de las zonas de explotación "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "porcion": [
@@ -43579,6 +43585,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios comunes."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias."
     ]
   ],
   "porcentajes": [
@@ -48771,6 +48789,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title8",
+      "art-297",
+      "Artículo 297. Diligencias previas."
     ]
   ],
   "portavoces": [
@@ -49559,6 +49583,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-21",
       "Artículo 21. Relaciones con el Parlamento."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-9",
+      "Artículo 9. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title4",
+      "art-32",
+      "Artículo 32. Defensa del ordenamiento jurídico y del Es"
+    ],
+    [
+      "BOE-A-2006-6089",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title4",
+      "art-14",
+      "Artículo 14. Tramitación de la proposición de Ley."
+    ],
+    [
+      "BOE-A-2006-4591",
+      "title4",
+      "art-15",
+      "Artículo 15. Mantenimiento de la iniciativa en caso de "
     ]
   ],
   "ponderandose": [
@@ -50331,6 +50391,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios Ferroviarios Convencionales de An"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title1",
+      "art-5",
+      "Artículo 5. De la finalidad y los objetivos de la educa"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Información necesaria en la oferta com"
     ]
   ],
   "polizas": [
@@ -64689,6 +64761,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-30",
       "Artículo 30. Acciones de información, formación y aseso"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title1",
+      "art-10",
+      "Artículo 10. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-33",
+      "Artículo 33. Obligatoriedad de la inscripción."
     ]
   ],
   "ponderara": [
@@ -79711,6 +79795,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Análisis del estado actual."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-35",
+      "Artículo 35. Valoración de las situaciones de desprotec"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title3",
+      "art-50",
+      "Artículo 50. Inicio del expediente."
     ]
   ],
   "ponderados": [
@@ -80671,6 +80767,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title13",
       "art-87",
       "Artículo 87. Plan de prevención de riesgos laborales, e"
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-22",
+      "Artículo 22. De las enseñanzas impartidas."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title5",
+      "art-93",
+      "Artículo 93. Tratamiento de la información."
     ]
   ],
   "porcentuales": [
@@ -82103,6 +82217,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-71",
+      "Artículo 71. Resolución y formalización."
     ]
   ],
   "postor": [
@@ -82399,6 +82519,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-77",
       "Artículo 77. Enajenación por adjudicación directa."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
     ]
   ],
   "portales": [
@@ -84579,6 +84705,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-95",
       "Artículo 95. Desarrollo de la función inspectora."
+    ],
+    [
+      "BOE-A-2006-12691",
+      "title2",
+      "art-7",
+      "Artículo 7. Causas de suspensión."
     ]
   ],
   "pospongan": [
@@ -92375,6 +92507,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-90",
+      "Artículo 90. Organización de los centros de acogimiento"
     ]
   ],
   "pontevedra": [
@@ -93513,6 +93651,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-31",
       "Artículo 31. Acciones específicas de fomento e impulso."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-18",
+      "Artículo 18. Acuerdos para la conservación de los Espac"
     ]
   ],
   "potencialmente": [
@@ -94773,6 +94917,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-18",
       "Artículo 18. Asistencia en el ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-15",
+      "Artículo 15. De los programas formativos."
     ]
   ],
   "pospuesta": [
@@ -95323,6 +95473,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-70",
       "Artículo 70. La Federación de Cofradías de Pescadores d"
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-12",
+      "Artículo 12. La Construcción."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title5",
+      "art-24",
+      "Artículo 24. Del personal docente y no docente."
     ]
   ],
   "posesorio": [
@@ -95655,6 +95817,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-70",
       "Artículo 70. Extinción."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-22",
+      "Artículo 22. Potestad de deslinde."
     ]
   ],
   "poblado": [
@@ -97849,6 +98017,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-25",
       "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución."
     ]
   ],
   "poseedor": [
@@ -103817,6 +103991,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-41",
       "Artículo 41. El consentimiento judicial supletorio."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title6",
+      "art-144",
+      "Artículo 144. Principios de las relaciones entre las Ad"
     ]
   ],
   "potenciados": [
@@ -105405,6 +105585,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title2",
+      "art-10",
+      "Artículo 10. Parques Naturales."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-48",
+      "Artículo 48. Categorías jurídicas de protección."
     ]
   ],
   "portamerica": [
@@ -106831,6 +107023,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-49-quater",
       "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2006-3160",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "porosas": [
@@ -107133,6 +107331,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "poseedoras": [
@@ -110451,6 +110655,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-93",
       "Artículo 93. Adjudicaciones de bienes y derechos en otr"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-106",
+      "Artículo 106. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-111",
+      "Artículo 111. Procedimiento para el ejercicio de la pot"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-27",
+      "Artículo 27. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-28",
+      "Artículo 28. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title1",
+      "art-31",
+      "Artículo 31. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-48",
+      "Artículo 48. Adjudicaciones de bienes y derechos en pro"
     ]
   ],
   "poseyera": [
@@ -111887,6 +112133,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-40",
+      "Artículo 40. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title2",
+      "art-63",
+      "Artículo 63. Formas de enajenación."
     ]
   ],
   "pontificias": [
@@ -115751,6 +116009,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-27",
       "Artículo 27. Ocio, tiempo libre y turismo."
+    ],
+    [
+      "BOE-A-2006-8354",
+      "title2",
+      "art-11",
+      "Artículo 11. De las enseñanzas no formales y del aprend"
     ]
   ],
   "posteriori": [
@@ -116591,6 +116855,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas de fomento para la generación de c"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad en televisión y televenta ilíci"
     ]
   ],
   "portatil": [
@@ -117889,6 +118159,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "poniendolas": [
@@ -120777,6 +121053,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las subvenciones."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title7",
+      "art-53",
+      "Artículo 53. Agotamiento o disminución."
     ]
   ],
   "pollen": [
@@ -123225,6 +123513,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-75",
       "Artículo 75. Las federaciones canarias de deportes y ju"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-64",
+      "Artículo 64. Centros de acuicultura."
     ]
   ],
   "pocos": [
@@ -125463,6 +125775,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras audiovisuales y cinematográficas val"
     ]
   ],
   "porta": [
@@ -125679,6 +125997,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-85",
       "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "postgraduada": [
@@ -126207,6 +126531,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-32",
       "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "podian": [
@@ -126591,6 +126921,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-35",
       "Artículo 35. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title2",
+      "art-16",
+      "Artículo 16. Modos de adquirir bienes y derechos."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-61",
+      "Artículo 61. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-95",
+      "Artículo 95. Forma de la afectación."
     ]
   ],
   "portadora": [
@@ -127458,6 +127806,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
     ],
     [
       "BOE-A-2016-11095",
+      "title1",
+      "art-14",
+      "Artículo 14. Aprovechamiento agrícola y fomento."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones y aprovechamientos."
+    ],
+    [
+      "BOE-A-2006-11581",
+      "title1",
+      "art-13",
+      "Artículo 13. Otros aprovechamientos."
+    ],
+    [
+      "BOE-A-2006-11581",
       "title1",
       "art-14",
       "Artículo 14. Aprovechamiento agrícola y fomento."
@@ -129523,6 +129889,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-24",
+      "Artículo 24. Publicaciones y audiovisuales."
     ]
   ],
   "postproduccion": [
@@ -129797,6 +130169,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title43",
       "art-1967",
       "Artículo 1967."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-38",
+      "Artículo 38. Prohibiciones de carácter general."
     ]
   ],
   "pospuesto": [
@@ -130165,6 +130543,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-51",
+      "Artículo 51. Efectos jurídicos de la catalogación."
     ]
   ],
   "polinizadores": [
@@ -130483,6 +130867,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-38",
       "Artículo 38. Turismo joven."
+    ],
+    [
+      "BOE-A-2006-14407",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan Rector de Uso y Gestión."
     ]
   ],
   "pompas": [
@@ -130889,6 +131279,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades prohibidas a los menores."
     ]
   ],
   "podcast": [
@@ -131073,6 +131469,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Uso de armas y uniforme."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title11",
+      "art-77",
+      "Artículo 77. Vigilantes de pesca."
     ]
   ],
   "poseyesen": [
@@ -131225,6 +131627,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title4",
+      "art-23",
+      "Artículo 23. Emisión de obras cinematográficas pornográ"
     ]
   ],
   "portado": [
@@ -131637,6 +132045,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-30",
       "Artículo 30. Perspectiva de género en los ámbitos labor"
+    ],
+    [
+      "BOE-A-2006-15139",
+      "title4",
+      "art-20",
+      "Artículo 20. Contraposición de intereses."
     ]
   ],
   "portones": [
@@ -131739,6 +132153,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Características de los planes y programas."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title3",
+      "art-9",
+      "Artículo 9. Estímulo de la investigación y la formación"
     ]
   ],
   "ponderan": [
@@ -131779,6 +132199,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipificación de infracciones."
     ]
   ],
   "pollos": [
@@ -134671,6 +135097,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-111",
       "Artículo 111. Reconocimiento y supresión de centros y t"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title2",
+      "art-9",
+      "Artículo 9. La Comisión Académica: composición y funcio"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación, modificación, supresión."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones y competencias."
     ]
   ],
   "ponderandolas": [
@@ -135453,6 +135897,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "pornogafico": [
@@ -135959,6 +136409,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-62",
       "Artículo 62. Pozas aisladas."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-49",
+      "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "posicionarlos": [
@@ -136219,6 +136681,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-69",
       "Artículo 69. Competencias en materia de gestión de gast"
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-101",
+      "Artículo 101. Premio por denuncia."
     ]
   ],
   "potenciarlas": [
@@ -137349,6 +137817,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-21",
       "Artículo 21. De premios, becas y otros reconocimientos."
+    ]
+  ],
+  "pondan": [
+    [
+      "BOE-A-2006-17875",
+      "title3",
+      "art-90",
+      "Artículo 90. Consultas transfronterizas."
+    ]
+  ],
+  "polleras": [
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ]
+  ],
+  "poteras": [
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ]
 };

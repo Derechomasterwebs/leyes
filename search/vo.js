@@ -17035,6 +17035,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-29",
       "Artículo 29. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "volcanicas": [
@@ -18011,6 +18017,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la mediación familiar."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "volado": [
@@ -18923,6 +18941,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-42",
       "Artículo 42. Prescripción."
+    ],
+    [
+      "BOE-A-2006-9009",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de elección."
     ]
   ],
   "voluntarios": [
@@ -25873,6 +25897,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-4",
+      "Artículo 4. Destinatarios."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-7",
+      "Artículo 7. Cambios."
+    ],
+    [
+      "BOE-A-2006-6090",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de voluntades anticipadas."
     ]
   ],
   "volviesen": [
@@ -28225,6 +28285,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibición de utilización de imágenes y v"
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "voltreg": [

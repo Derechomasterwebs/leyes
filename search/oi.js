@@ -4495,6 +4495,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-79",
       "Artículo 79. Forma de las medidas especiales y cautelar"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-78",
+      "Artículo 78. Cese y modificación del acogimiento."
     ]
   ],
   "oiran": [

@@ -16873,6 +16873,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-18",
       "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
     ]
   ],
   "utilizo": [
@@ -17633,6 +17639,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-11",
       "Artículo 11. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos de uso de los bienes de dominio públ"
+    ],
+    [
+      "BOE-A-2006-14082",
+      "title3",
+      "art-113",
+      "Artículo 113. Necesidad de título habilitante."
     ]
   ],
   "utiliza": [
@@ -19267,6 +19285,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-29",
       "Artículo 29. Medidas para la accesibilidad de personas "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title5",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2006-8720",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios económicos y presupuesto de las acad"
     ]
   ],
   "utilizable": [

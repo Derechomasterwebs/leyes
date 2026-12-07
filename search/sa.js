@@ -20785,6 +20785,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-34",
       "Artículo 34. Movimiento de los animales."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-70",
+      "Artículo 70. Decomisos."
     ]
   ],
   "sacrificio": [
@@ -25281,6 +25287,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividades recreativas y espectáculos púb"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-8",
+      "Artículo 8. Piezas de caza."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-75",
+      "Artículo 75. Infracciones leves."
     ]
   ],
   "sanitaria": [
@@ -27495,6 +27519,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-37",
       "Artículo 37. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "salariales": [
@@ -32799,6 +32829,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-40",
       "Artículo 40. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-17875",
+      "title2",
+      "art-58",
+      "Artículo 58. Principios."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-60",
+      "Artículo 60. Suspensión del procedimiento administrativ"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-93",
+      "Artículo 93. De la presunción de existencia de delito o"
     ]
   ],
   "satisfaga": [
@@ -40065,6 +40113,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title3",
+      "art-39",
+      "Artículo 39. Excepciones al régimen general. Autorizaci"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-39",
+      "Artículo 39. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-97",
+      "Artículo 97. Autorizaciones excepcionales para el contr"
     ]
   ],
   "sancionaran": [
@@ -43551,6 +43617,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-81",
       "Artículo 81. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title2",
+      "art-14",
+      "Artículo 14. Certificación y distintivos de calidad."
     ]
   ],
   "satisfactorio": [
@@ -44231,6 +44303,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "salvaguardando": [
@@ -48115,6 +48193,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-41",
       "Artículo 41. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2006-9896",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Régimen de comprobación y servicios de"
+    ],
+    [
+      "BOE-A-2006-5810",
+      "title4",
+      "art-52",
+      "Artículo 52. Circunstancias agravantes y atenuantes."
     ]
   ],
   "satisface": [
@@ -48693,6 +48789,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencia profesional."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-71",
+      "Artículo 71. Retirada, devolución de armas y prohibició"
     ]
   ],
   "satisfagan": [
@@ -53719,6 +53821,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-43",
       "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-247",
+      "Artículo 247."
     ]
   ],
   "sano": [
@@ -54641,6 +54749,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-2",
+      "Artículo 2. El sistema universitario de la Región de Mu"
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2006-8790",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios aplicables a las universidades p"
     ]
   ],
   "salvoconductos": [
@@ -57581,6 +57707,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-90",
       "Artículo 90. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "salientes": [
@@ -60267,6 +60405,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-31",
       "Artículo 31. Alcance del régimen sancionador en materia"
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-83",
+      "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "salvado": [
@@ -60695,6 +60845,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2006-10085",
+      "title8",
+      "art-296",
+      "Artículo 296. Responsabilidad de los interventores y or"
     ]
   ],
   "saneen": [
@@ -62455,6 +62611,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title5",
+      "art-44",
+      "Artículo 44. Obligaciones de los titulares de concesion"
     ]
   ],
   "saludables": [
@@ -64763,6 +64925,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "santander": [
@@ -65711,6 +65879,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y composición del Consejo Pedag"
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "sacas": [
@@ -66441,6 +66615,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación del artículo 77 del texto ref"
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title6",
+      "art-49",
+      "Artículo 49. Sanciones."
     ]
   ],
   "sabe": [
@@ -68265,6 +68445,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-8353",
+      "title5",
+      "art-50",
+      "Artículo 50. Sanciones."
     ]
   ],
   "sanos": [
@@ -68597,6 +68783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title9",
+      "art-70",
+      "Artículo 70. Repoblaciones y sueltas."
     ]
   ],
   "sanas": [
@@ -68939,6 +69131,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-35",
       "Artículo 35. Finalidades de la mediación familiar."
+    ],
+    [
+      "BOE-A-2006-7837",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "salvando": [
@@ -72455,6 +72653,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "salamanca": [
@@ -73297,6 +73501,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saliera": [
@@ -74133,6 +74343,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-43",
       "Artículo 43. Colaboración y coordinación entre Administ"
+    ],
+    [
+      "BOE-A-2006-12316",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades sectoriales."
     ]
   ],
   "sarrollo": [
@@ -74959,6 +75175,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Mantenimiento del uso turístico."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "sancionatorio": [
@@ -75141,6 +75363,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Alteración del volumen o el caudal de masa"
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-54",
+      "Artículo 54. Comisión de caza mayor y homologación de t"
     ]
   ],
   "salmo": [
@@ -76129,6 +76357,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2006-14408",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "salmonidos": [
@@ -76977,6 +77211,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Políticas públicas de ahorro y eficiencia "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salmueras": [
@@ -79429,6 +79669,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-35",
       "Artículo 35. Control por la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2006-10084",
+      "title2",
+      "art-7",
+      "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
     ]
   ],
   "saliendo": [
@@ -80005,6 +80251,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-25",
       "Artículo 25. Gestión del alta y finalización de la pres"
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title4",
+      "art-75",
+      "Artículo 75. Criterios generales."
     ]
   ],
   "sacados": [
@@ -82957,6 +83209,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-44",
+      "Artículo 44. Uso de la caña y del retel."
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "salvacamas": [
@@ -83243,6 +83507,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-150",
       "Artículo 150. Normalización de fincas."
+    ],
+    [
+      "BOE-A-2006-14968",
+      "title4",
+      "art-100",
+      "Artículo 100. Procedimiento de investigación."
     ]
   ],
   "sarrollar": [
@@ -83385,6 +83655,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-92",
+      "Artículo 92. Uso de la caña."
     ]
   ],
   "salabre": [
@@ -84382,6 +84664,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
   "sargentes": [
     [
       "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "salor": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "salorino": [
+    [
+      "BOE-A-2006-14318",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

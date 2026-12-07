@@ -9349,6 +9349,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-45",
       "Artículo 45. Destino de los bienes en caso de extinción"
+    ],
+    [
+      "BOE-A-2006-9895",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen General de Garantías."
+    ],
+    [
+      "BOE-A-2006-5208",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones en el ámbito de la presente "
     ]
   ],
   "luminica": [
@@ -9717,6 +9729,60 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-7",
+      "Artículo 7. Zonificación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de intervención."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title4",
+      "art-14",
+      "Artículo 14. Fondo económico."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
     ]
   ],
   "lucrativamente": [
@@ -10351,6 +10417,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14083",
+      "title7",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title12",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "lucernarios": [
@@ -10583,6 +10667,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-10",
       "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "luminiscencia": [
@@ -10679,6 +10775,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Características fotométricas de los pavimen"
     ]
   ],
   "ludica": [
@@ -11531,6 +11633,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-6",
+      "Artículo 6. Nivel lumínico de referencia."
     ]
   ],
   "ludicos": [
@@ -11889,6 +12003,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-6",
+      "Artículo 6. Nivel lumínico de referencia."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-7",
+      "Artículo 7. Zonificación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title5",
+      "art-19",
+      "Artículo 19. Ordenanzas municipales."
     ]
   ],
   "luminosas": [
@@ -12143,6 +12281,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-33",
+      "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title3",
+      "art-90",
+      "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-5209",
+      "title6",
+      "art-47",
+      "Artículo 47. Medios y procedimientos prohibidos."
     ]
   ],
   "luna": [
@@ -12303,6 +12465,42 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen de intervención."
     ]
   ],
   "luchas": [
@@ -12891,6 +13089,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title2",
+      "art-9",
+      "Artículo 9. Características fotométricas de los pavimen"
     ]
   ],
   "luto": [
@@ -13245,6 +13449,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-45",
       "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2006-8942",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimientos prohibidos para la captura "
     ]
   ],
   "luminosamente": [
@@ -13973,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "luacion": [
@@ -14339,6 +14555,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-17",
       "Artículo 17. Iluminación artística y comercial."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2006-14085",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "luchan": [
@@ -14375,6 +14603,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-421-9",
       "Artículo 421-9. Intervención de facultativos."
+    ],
+    [
+      "BOE-A-2006-14563",
+      "title9",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "luminosidades": [
@@ -14817,6 +15051,38 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-18",
       "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "lusitanica": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "lutra": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "lusitanicus": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
+  ],
+  "lusitano": [
+    [
+      "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };
