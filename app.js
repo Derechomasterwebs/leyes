@@ -1361,10 +1361,12 @@
             descargados += lote.length;
           }
 
-          btnPdf.textContent = "⏳ Maquetando PDF...";
+          btnPdf.textContent = "⏳ Maquetando libro PDF...";
           const bloquesData = [];
+          const sumarioItems = [];
           let totalArtsPdf = 0;
           let bloquesSinDatos = 0;
+          let lastJerarquiaPdf = "";
 
           for (let i = 0; i < totalBloques; i++) {
             const b = bloques[i];
@@ -1389,7 +1391,26 @@
               );
               if (STATE.caseDate && ver.noExistiaEnFecha) continue;
               const esDer = ver.noExistiaEnFecha || yaDerogadaEnFecha || ver.esDerogado || (!STATE.caseDate && (artItem.derogado || normaDerogadaHoy));
-              artsHtml.push(`<article class="pdf-art ${esDer ? "pdf-derogado" : ""}">${renderMarkdown(ver.vigenteMd || `# ${artItem.titulo}`)}</article>`);
+
+              const jerarquiaActual = [artItem.libro, artItem.tituloNorma, artItem.capitulo, artItem.seccion]
+                .filter(Boolean)
+                .join(" › ");
+              let jerarquiaHtml = "";
+              if (jerarquiaActual && jerarquiaActual !== lastJerarquiaPdf) {
+                lastJerarquiaPdf = jerarquiaActual;
+                jerarquiaHtml = `<div class="pdf-jerarquia">${escapeHtml(jerarquiaActual)}</div>`;
+              }
+
+              const badgePdf = esDer
+                ? `<span class="pdf-badge pdf-badge-der">Derogado</span>`
+                : (STATE.caseDate ? `<span class="pdf-badge">Vigente a ${escapeHtml(formatearFechaHumana(STATE.caseDate))}</span>` : "");
+
+              artsHtml.push(
+                `${jerarquiaHtml}<article class="pdf-art ${esDer ? "pdf-derogado" : ""}">` +
+                `<div class="pdf-art-head"><h3 class="pdf-art-title">${escapeHtml(artItem.titulo)}</h3>${badgePdf}</div>` +
+                `<div class="pdf-art-body">${renderMarkdown(ver.vigenteMd || "")}</div>` +
+                `</article>`
+              );
               totalArtsPdf++;
             }
 
@@ -1397,7 +1418,12 @@
               bloquesSinDatos++;
             }
             if (artsHtml.length) {
-              bloquesData.push(`<h2 class="pdf-bloque-title">${escapeHtml(b.nombre)}</h2>${artsHtml.join("")}`);
+              sumarioItems.push(
+                `<li><strong>${escapeHtml(b.nombre)}</strong>${b.rangoTexto ? ` <span>(${escapeHtml(b.rangoTexto)})</span>` : ""}</li>`
+              );
+              bloquesData.push(
+                `<section class="pdf-bloque-section">${artsHtml.join("")}</section>`
+              );
             }
           }
 
@@ -1414,16 +1440,29 @@
           sheet = document.createElement("section");
           sheet.id = "pdf-print-sheet";
           const fechaEtiqueta = STATE.caseDate
-            ? `Máquina del tiempo (redacción vigente a ${formatearFechaHumana(STATE.caseDate)})`
-            : `Redacción vigente actual (${formatearFechaHumana(hoyIsoLocal())})`;
+            ? `Edición Máquina del Tiempo (redacción vigente a ${formatearFechaHumana(STATE.caseDate)})`
+            : `Edición consolidada vigente (${formatearFechaHumana(hoyIsoLocal())})`;
           sheet.innerHTML = `
-            <div class="pdf-header">
+            <div class="pdf-cover">
+              <div class="pdf-kicker">CÓDIGO JURÍDICO · LEGISLACIÓN ESPAÑOLA CONSOLIDADA</div>
               <h1>${escapeHtml(metaCombinada.titulo || idBoe)}</h1>
-              <div class="pdf-meta">
-                <strong>${escapeHtml(idBoe)}</strong> · ${escapeHtml(fechaEtiqueta)} · ${totalArtsPdf} artículos · Fuente: https://bcloud.es.eu.org/l/${escapeHtml(idBoe)}/title1
+              <div class="pdf-meta-grid">
+                <div><strong>Identificador BOE:</strong> ${escapeHtml(idBoe)}</div>
+                <div><strong>Rango / Ámbito:</strong> ${escapeHtml([metaCombinada.rango, metaCombinada.ambito].filter(Boolean).join(" · ") || "Estatal")}</div>
+                <div><strong>Vigencia:</strong> ${escapeHtml(fechaEtiqueta)}</div>
+                <div><strong>Contenido:</strong> ${totalArtsPdf} preceptos · ${sumarioItems.length} bloques</div>
               </div>
+              <div class="pdf-source">Fuente canónica: https://bcloud.es.eu.org/l/${escapeHtml(idBoe)}/title1</div>
+              ${sumarioItems.length > 1 ? `
+                <div class="pdf-toc">
+                  <h2>Sumario de estructura</h2>
+                  <ol>${sumarioItems.join("")}</ol>
+                </div>
+              ` : ""}
             </div>
-            ${bloquesData.join("")}
+            <div class="pdf-book-body">
+              ${bloquesData.join("")}
+            </div>
           `;
           document.body.appendChild(sheet);
 
