@@ -35161,6 +35161,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18-septies",
       "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-septies",
+      "Artículo 103 septies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-septies",
+      "Artículo 142 septies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-septies",
+      "Artículo 388 septies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ],
   "sexual": [
@@ -60599,6 +60629,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos y efectos de la pertenencia al "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ],
   "semestral": [
@@ -87229,6 +87265,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de los planes técnicos de pesca y"
     ]
   ],
   "separase": [
@@ -88733,6 +88775,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "senalizadas": [
@@ -89317,6 +89365,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. De las limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-13",
+      "Artículo 13. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-3",
+      "Artículo 3. Las carreteras y sus clases."
     ]
   ],
   "senalizada": [
@@ -102011,6 +102071,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-38",
       "Artículo 38. Supuestos de inadmisión de quejas y solici"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-264",
+      "Artículo 264. Diferencias aplicativas con otras tasas."
     ]
   ],
   "segregacion": [
@@ -107573,6 +107645,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para constituir un nuevo munici"
     ]
   ],
   "secretas": [
@@ -108259,6 +108337,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Secreto."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-125",
+      "Artículo 125. Clases de votaciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-33",
+      "Artículo 33. Deber de sigilo."
     ]
   ],
   "senalamiento": [
@@ -118889,6 +118979,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-13",
+      "Artículo 103 septvicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-13",
+      "Artículo 388 septvicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-12",
+      "Artículo 440 septvicies. Cuantía."
     ]
   ],
   "semilabrado": [
@@ -119489,6 +119597,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de estética."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "sensoriales": [
@@ -120771,6 +120885,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-12",
+      "Artículo 103 sexvicies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-12",
+      "Artículo 388 sexvicies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-11",
+      "Artículo 440 sexvicies. Sujeto pasivo."
     ]
   ],
   "sencillo": [
@@ -122707,6 +122839,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-38",
       "Artículo 38. Duración de los proyectos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-undecies",
+      "Artículo 392 undecies. Tasa por la tramitación de las s"
     ]
   ],
   "servi": [
@@ -123985,6 +124123,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-53",
       "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "sellada": [
@@ -124461,6 +124605,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-20",
       "Artículo 20. Solicitud de autorización de establecimien"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-153",
+      "Artículo 153. Relaciones con los ciudadanos."
     ]
   ],
   "seminaristas": [
@@ -125331,6 +125481,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "servidos": [
@@ -128265,6 +128421,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-38",
       "Artículo 38. Venta de saldos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-27",
+      "Artículo 27. Señalización."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-324",
+      "Artículo 324. Hecho imponible."
     ]
   ],
   "sendos": [
@@ -128615,6 +128789,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-29",
       "Artículo 29. Declaración."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-110",
+      "Artículo 110. Registros de intereses."
     ]
   ],
   "seleccionaran": [
@@ -130101,6 +130281,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para constituir un nuevo munici"
     ]
   ],
   "segregarse": [
@@ -130259,6 +130445,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-13",
+      "Artículo 13. Iniciativa para la alteración de términos "
     ]
   ],
   "segregaciones": [
@@ -130693,6 +130885,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title6",
+      "art-20",
+      "Artículo 20. Contenido."
     ]
   ],
   "segregue": [
@@ -130737,6 +130935,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-15",
+      "Artículo 15. Repercusión de las alteraciones de término"
     ]
   ],
   "segregado": [
@@ -130979,6 +131183,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-90",
       "Artículo 90. Escisión."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-15",
+      "Artículo 15. Repercusión de las alteraciones de término"
     ]
   ],
   "senorios": [
@@ -131801,6 +132011,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-26",
       "Artículo 26. Personal y dirección."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "sectorialmente": [
@@ -139113,6 +139329,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "seglares": [
@@ -139485,6 +139713,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-95",
       "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "seca": [
@@ -139871,6 +140111,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "seco": [
@@ -140527,6 +140773,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-94",
+      "Artículo 94. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-282",
+      "Artículo 282. Embarcaciones ligeras."
     ]
   ],
   "secundariamente": [
@@ -141445,6 +141733,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-99",
+      "Artículo 99. Sanciones."
     ]
   ],
   "separen": [
@@ -145757,6 +146051,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-32",
       "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "sedimentos": [
@@ -150393,6 +150693,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-3",
+      "Artículo 3. Las carreteras y sus clases."
     ]
   ],
   "sepi": [
@@ -151251,6 +151557,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-76",
       "Artículo 76. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "sexting": [
@@ -151951,6 +152263,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Cláusulas generales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-58",
+      "Artículo 58. Régimen simplificado."
     ]
   ],
   "secuestros": [
@@ -154025,6 +154343,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-52",
+      "Artículo 52. Imposición de limitaciones y de condicione"
     ]
   ],
   "semirremolque": [
@@ -154159,6 +154483,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-79",
       "Artículo 79. Puntos de recarga de vehículos eléctricos "
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "senalaren": [
@@ -155367,6 +155703,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos generales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-13",
+      "Artículo 13. Iniciativa para la alteración de términos "
     ]
   ],
   "septuagesima": [
@@ -156995,6 +157337,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-52",
       "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "seda": [
@@ -157807,6 +158155,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18",
       "Artículo 18. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido básico."
     ]
   ],
   "sedimentacion": [
@@ -157857,6 +158211,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "sefarad": [
@@ -158675,6 +159035,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-30",
+      "Artículo 30. Comercialización."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorización para el traslado de productos"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "senalizarse": [
@@ -158823,6 +159207,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "serologicos": [
@@ -159603,6 +159993,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18",
       "Artículo 18. Salud y seguridad deportiva en la práctica"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-14",
+      "Artículo 388 octovicies. Sujetos pasivos."
     ]
   ],
   "semiautomaticos": [
@@ -159617,6 +160013,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-3",
+      "Artículo 388 tervicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-13",
+      "Artículo 388 septvicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-15",
+      "Artículo 388 novovicies. Cuantía y bonificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-17",
+      "Artículo 388 untricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-4",
+      "Artículo 388 tertricies. Cuantía."
     ]
   ],
   "sensibilizante": [
@@ -160483,6 +160909,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-124",
+      "Artículo 124. Cuota."
     ]
   ],
   "senalizan": [
@@ -165377,6 +165809,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-88",
       "Artículo 88. Sesión de constitución de la Junta Vecinal"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
     ]
   ],
   "sesgados": [
@@ -168009,6 +168447,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-27",
       "Artículo 27. Mapa de bibliotecas públicas de Galicia."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-88",
+      "Artículo 88. 1 por 100 cultural."
     ]
   ],
   "sexualidades": [
@@ -168737,6 +169181,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "sexenal": [
@@ -169237,6 +169693,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-41",
       "Artículo 41. Funciones del Instituto Tecnológico Agrari"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-4",
+      "Artículo 103 sexdecies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-4",
+      "Artículo 343 sexdecies. Tasa por la solicitud de autori"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-4",
+      "Artículo 388 sexdecies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-3",
+      "Artículo 440 sexdecies. Cuantía."
     ]
   ],
   "septdecies": [
@@ -169257,6 +169737,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-5",
+      "Artículo 103 septdecies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-5",
+      "Artículo 388 septdecies. Cuantía y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-4",
+      "Artículo 440 septdecies. Devengo."
     ]
   ],
   "serotipos": [
@@ -176003,6 +176507,106 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-32",
       "Artículo 32. Sensibilización con las personas mayores."
+    ]
+  ],
+  "secretariales": [
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-58",
+      "Artículo 58. Régimen simplificado."
+    ]
+  ],
+  "semivolatiles": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
+    ]
+  ],
+  "sextricies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-20",
+      "Artículo 388 sextricies. Sujeto pasivo."
+    ]
+  ],
+  "septricies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
+    ]
+  ],
+  "sexquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-29",
+      "Artículo 388 sexquadragies. Sujetos pasivos."
+    ]
+  ],
+  "septquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-30",
+      "Artículo 388 septquadragies. Cuantía."
+    ]
+  ],
+  "sexquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-37",
+      "Artículo 388 sexquinquagies. Cuantía."
+    ]
+  ],
+  "septquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-38",
+      "Artículo 388 septquinquagies. Devengo y pago."
+    ]
+  ],
+  "sexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-41",
+      "Artículo 388 sexagies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-42",
+      "Artículo 388 unsexagies. Bonificaciones."
+    ]
+  ],
+  "sexsexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-45",
+      "Artículo 388 sexsexagies. Devengo y pago."
+    ]
+  ],
+  "septsexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-46",
+      "Artículo 388 septsexagies. Exenciones."
     ]
   ]
 };

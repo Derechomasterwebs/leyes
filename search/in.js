@@ -45079,6 +45079,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-15",
       "Artículo 15. Desafectación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-45",
+      "Artículo 45. Dispensa de la prestación de los servicios"
     ]
   ],
   "intereses": [
@@ -84361,6 +84367,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-212",
+      "Artículo 212. Base imponible."
     ]
   ],
   "indice": [
@@ -91273,6 +91291,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-67",
       "Artículo 67. Extinción."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-162",
+      "Artículo 162. Procedimientos de gestión coordinada."
     ]
   ],
   "inservible": [
@@ -94481,6 +94505,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-56",
       "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-55",
+      "Artículo 55. Autorización previa."
     ]
   ],
   "iniciar": [
@@ -146017,6 +146047,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-118",
       "Artículo 118. Normas generales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-59-bis",
+      "Artículo 59 bis. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-60",
+      "Artículo 60. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-duodecies",
+      "Artículo 388 duodecies. Exenciones y bonificaciones."
     ]
   ],
   "incluiran": [
@@ -155317,6 +155365,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-9",
       "Artículo 9. Apoyo familiar."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-13",
+      "Artículo 13. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-22",
+      "Artículo 22. Tramos de pesca intensiva."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-38",
+      "Artículo 38. Contenido del plan técnico."
     ]
   ],
   "intervienen": [
@@ -190451,6 +190517,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-22",
       "Artículo 22. Actuaciones de compensación."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-29",
+      "Artículo 29. Centros o instalaciones de acuicultura."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-133-bis",
+      "Artículo 133 bis. Tasa por matrícula anual de cotos pri"
     ]
   ],
   "interactuar": [
@@ -198209,6 +198287,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-95",
       "Artículo 95. Desclasificación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-179",
+      "Artículo 179. Desafectación de bienes comunales."
     ]
   ],
   "inspirarse": [
@@ -203973,6 +204057,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-59",
       "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "inactivo": [
@@ -204475,6 +204565,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-23",
       "Artículo 23. Impositores."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
     ]
   ],
   "incurso": [
@@ -205649,6 +205745,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title4",
+      "art-73",
+      "Artículo 73. Cuantía."
     ]
   ],
   "incorporarse": [
@@ -245843,6 +245945,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades."
     ]
   ],
   "inembargable": [
@@ -250043,6 +250151,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-12",
       "Artículo 12. De la reunión inicial."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "indemnizatoria": [
@@ -252619,6 +252733,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-8",
       "Artículo 8. Período transitorio."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-16",
+      "Artículo 103 tricies. Exenciones."
     ]
   ],
   "inexcusable": [
@@ -253479,6 +253599,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición, fomento y control."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-9",
+      "Artículo 9. Presencia y actuación profesional del Farma"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-11",
+      "Artículo 11. Ausencias justificadas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-102",
+      "Artículo 102. La inspección de patrimonio histórico."
     ]
   ],
   "indispensable": [
@@ -256381,6 +256519,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-16",
       "Artículo 16. Organización y eficacia."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-108",
+      "Artículo 108. Incompatibilidades."
     ]
   ],
   "informado": [
@@ -273373,6 +273517,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-79",
+      "Artículo 79. Museos concertados."
     ]
   ],
   "intermedios": [
@@ -278055,6 +278205,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-12",
       "Artículo 12. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-60",
+      "Artículo 60. Procedimiento."
     ]
   ],
   "interventores": [
@@ -282101,6 +282257,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-72",
       "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-83",
+      "Artículo 83. Planes."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-ter",
+      "Artículo 67 ter. Derechos de representación de los cuot"
     ]
   ],
   "indirectas": [
@@ -289985,6 +290153,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-18",
       "Artículo 18. Inhibición de los Consejeros."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-143",
+      "Artículo 143. Conflictos de atribuciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-144",
+      "Artículo 144. Conflictos de competencia."
     ]
   ],
   "incompetente": [
@@ -290251,6 +290431,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-26",
       "Artículo 26. Conflictos de competencias."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-143",
+      "Artículo 143. Conflictos de atribuciones."
     ]
   ],
   "interactividad": [
@@ -291023,6 +291209,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-11",
+      "Artículo 11. Control de la legalidad e impugnación de l"
     ]
   ],
   "interministeriales": [
@@ -299527,6 +299719,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
     ]
   ],
   "instruira": [
@@ -301231,6 +301429,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-58",
       "Artículo 58. Competencia para incoar procedimientos y s"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-69",
+      "Artículo 69. Informaciones de los agentes de la autorid"
     ]
   ],
   "intercambiar": [
@@ -335743,6 +335947,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title10",
       "art-45",
       "Artículo 45. Ingresos en centros residenciales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-62",
+      "Artículo 62. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title16",
+      "art-469",
+      "Artículo 469. Devengo y pago."
     ]
   ],
   "intactas": [
@@ -346499,6 +346715,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-104",
       "Artículo 104. Incompatibilidad e inelegibilidad."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-41",
+      "Artículo 41. Requisitos para acceder al cargo."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-55",
+      "Artículo 55. Requisitos, causas de inelegibilidad y de "
     ]
   ],
   "indicios": [
@@ -353565,6 +353799,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-109",
       "Artículo 109. Informe anual."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-303",
+      "Artículo 303. Responsabilidades de los usuarios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-304",
+      "Artículo 304. Exención de responsabilidad."
     ]
   ],
   "interpretada": [
@@ -364793,6 +365039,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-21",
       "Artículo 21. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito territorial y finalidad."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-68",
+      "Artículo 68. Intervenciones ilegales."
     ]
   ],
   "indultos": [
@@ -365315,6 +365573,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-85",
+      "Artículo 85. Obligatoriedad de las aportaciones."
     ]
   ],
   "incondicionadas": [
@@ -365395,6 +365659,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-33",
       "Artículo 33. Aportaciones de la Comunidad Autónoma a la"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title9",
+      "art-254",
+      "Artículo 254. Suficiencia de las haciendas locales."
     ]
   ],
   "incentivador": [
@@ -366505,6 +366775,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-189",
       "Artículo 189. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-8",
+      "Artículo 8. Titularidad."
     ]
   ],
   "interoperable": [
@@ -367651,6 +367927,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios rectores y circunstancias espec"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-123",
+      "Artículo 123. Sujeto pasivo."
     ]
   ],
   "instrumentar": [
@@ -375441,6 +375723,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-41",
       "Artículo 41. Zona Básica de Salud."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "incluyendose": [
@@ -376295,6 +376583,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-25",
       "Artículo 25. Inicio de la actividad turística."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-76",
+      "Artículo 76. Creación por Ley."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-276",
+      "Artículo 276. Incompatibilidad con otras tasas."
     ]
   ],
   "inviertan": [
@@ -393899,6 +394199,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title9",
       "art-114",
       "Artículo 114. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-56",
+      "Artículo 56. Requisitos para operaciones financieras co"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "incendio": [
@@ -399525,6 +399837,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos del Fondo de Educación y Promoc"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos del Plan General de Carreteras."
     ]
   ],
   "intermediarios": [
@@ -402143,6 +402461,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-197",
+      "Artículo 197. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "instituidas": [
@@ -417795,6 +418125,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-42",
       "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios de actuación."
     ]
   ],
   "insolventes": [
@@ -429027,6 +429363,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-16",
       "Artículo 16. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title9",
+      "art-261",
+      "Artículo 261. Programa de Política Territorial."
     ]
   ],
   "inalterable": [
@@ -429125,6 +429467,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-53",
       "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-213",
+      "Artículo 213. Concierto."
     ]
   ],
   "invitara": [
@@ -431715,6 +432063,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-133-bis",
+      "Artículo 133 bis. Tasa por matrícula anual de cotos pri"
     ]
   ],
   "interrelacionadas": [
@@ -439645,6 +439999,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-61",
       "Artículo 61. Capital social."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-183",
+      "Artículo 183. Aprovechamiento de los bienes comunales."
     ]
   ],
   "interpretar": [
@@ -445431,6 +445791,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-81",
       "Artículo 81. Modificación de Estatutos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación de nuevos municipios."
     ]
   ],
   "instruidos": [
@@ -445979,6 +446345,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-75",
       "Artículo 75. Recursos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-72",
+      "Artículo 72. Caducidad."
     ]
   ],
   "incoarse": [
@@ -446659,6 +447031,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-63",
       "Artículo 63. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-38",
+      "Artículo 38. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-46",
+      "Artículo 46. Protección provisional."
     ]
   ],
   "incautada": [
@@ -458035,6 +458425,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-13",
       "Artículo 13. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-176",
+      "Artículo 176. Inscripción."
     ]
   ],
   "indivisas": [
@@ -461187,6 +461583,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-32",
       "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-72",
+      "Artículo 72. Caducidad."
     ]
   ],
   "inicia": [
@@ -469187,6 +469589,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligación de información a la Administrac"
     ]
   ],
   "incluyo": [
@@ -471659,6 +472067,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-25",
       "Artículo 25. Designación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-456",
+      "Artículo 456. Sujetos pasivos y exenciones."
     ]
   ],
   "inexactos": [
@@ -479311,6 +479725,42 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación e información mutua."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-261-bis",
+      "Artículo 261 bis. Bonificaciones al tráfico marítimo in"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-331",
+      "Artículo 331. Clases de navegación."
     ]
   ],
   "interinsulares": [
@@ -480885,6 +481335,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-53",
       "Artículo 53. Propuesta y aprobación del plan director d"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas cautelares."
     ]
   ],
   "indistinta": [
@@ -481327,6 +481783,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-14",
       "Artículo 14. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-11",
+      "Artículo 11. Ausencias justificadas."
     ]
   ],
   "indeterminado": [
@@ -484131,6 +484593,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-34",
       "Artículo 34. Causas de destitución."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-56",
+      "Artículo 56. Tramitación."
     ]
   ],
   "instadas": [
@@ -484241,6 +484709,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-21",
       "Artículo 21. Obras públicas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-223",
+      "Artículo 223. Hecho imponible."
     ]
   ],
   "inmediaciones": [
@@ -484951,6 +485425,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "interceptadas": [
@@ -492079,6 +492565,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-14",
       "Artículo 14. Prestaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-25",
+      "Artículo 25. Licencia."
     ]
   ],
   "indocumentacion": [
@@ -500821,6 +501319,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-57",
       "Artículo 57. Cualificación de los profesionales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-48",
+      "Artículo 48. Comercio."
     ]
   ],
   "instruiran": [
@@ -501815,6 +502319,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-26",
       "Artículo 26. Oficinas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen general."
     ]
   ],
   "influidos": [
@@ -502919,6 +503435,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-44",
       "Artículo 44. Interrupción del transporte."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-124",
+      "Artículo 124. Forma de expresión del voto."
     ]
   ],
   "inverso": [
@@ -505157,6 +505679,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-129-quater",
       "Artículo 129 quater. Aportaciones al capital y otras ap"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-85",
+      "Artículo 85. Control de los fondos museísticos."
     ]
   ],
   "insuperable": [
@@ -505875,6 +506403,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-14",
       "Artículo 14. Personal al servicio del Consejo."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para constituir un nuevo munici"
     ]
   ],
   "incurrirse": [
@@ -509783,6 +510317,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-70",
       "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-11",
+      "Artículo 11. El Secretario del Consejo Rector."
     ]
   ],
   "inocencia": [
@@ -513655,6 +514195,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de atención a la infancia."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-148",
+      "Artículo 148. Impugnación de actos y acuerdos locales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "indebidos": [
@@ -521947,6 +522499,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-26",
       "Artículo 26. De la educación y la formación no presenci"
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de distribución del Fondo."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-5",
+      "Artículo 5. Insularidad periférica."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-261-bis",
+      "Artículo 261 bis. Bonificaciones al tráfico marítimo in"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-331",
+      "Artículo 331. Clases de navegación."
     ]
   ],
   "ineludible": [
@@ -522287,6 +522863,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-31",
       "Artículo 31. Entidades obligadas a tener archivo."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-111",
+      "Artículo 111. Creación y composición."
     ]
   ],
   "indelegable": [
@@ -523529,6 +524111,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-113",
       "Artículo 113. Deber de información de las Entidades Loc"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-146",
+      "Artículo 146. Reacción ante infracciones del ordenamien"
     ]
   ],
   "inembargables": [
@@ -524137,6 +524725,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-19",
       "Artículo 19. Características."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-172",
+      "Artículo 172. Régimen jurídico."
     ]
   ],
   "inalienables": [
@@ -524571,6 +525165,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios del dominio público."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-172",
+      "Artículo 172. Régimen jurídico."
     ]
   ],
   "inflamables": [
@@ -534189,6 +534789,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
     ]
   ],
   "intentada": [
@@ -535351,6 +535957,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos del Plan General de Carreteras."
     ]
   ],
   "inalambrico": [
@@ -538427,6 +539045,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones y programas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-33",
+      "Artículo 33. Actividades de fomento."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-34",
+      "Artículo 34. Enseñanza y divulgación."
     ]
   ],
   "inteligentes": [
@@ -539827,6 +540457,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quater-2",
+      "Artículo 343 quaterdecies. Tasa por la expedición de du"
     ]
   ],
   "inversoras": [
@@ -542825,6 +543461,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "inclusivo": [
@@ -547891,6 +548533,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-44",
       "Artículo 44. Creación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title16",
+      "art-467",
+      "Artículo 467. Sujeto pasivo."
     ]
   ],
   "intencional": [
@@ -550643,6 +551291,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
     ]
   ],
   "internalizadores": [
@@ -551329,6 +551995,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas sin carácter sancionador."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-148",
+      "Artículo 148. Impugnación de actos y acuerdos locales."
     ]
   ],
   "incumplidor": [
@@ -552275,6 +552947,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-10",
       "Artículo 10. Período transitorio."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-45",
+      "Artículo 45. Irrevocabilidad del nombramiento."
     ]
   ],
   "incluirlas": [
@@ -559563,6 +560241,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-13",
       "Artículo 13. Modalidades de Cooperación al Desarrollo."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-24",
+      "Artículo 24. Bienes muebles vinculados."
     ]
   ],
   "incapacitadas": [
@@ -570587,6 +571271,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-41",
+      "Artículo 41. Requisitos para acceder al cargo."
     ]
   ],
   "inutilidad": [
@@ -572631,6 +573321,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title10",
       "art-45",
       "Artículo 45. Ingresos en centros residenciales."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-8",
+      "Artículo 8. Titularidad."
     ]
   ],
   "incierta": [
@@ -573807,6 +574503,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-12",
       "Artículo 12. Fijación de precios."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-5",
+      "Artículo 5. Extinción y liquidación."
     ]
   ],
   "intervenirse": [
@@ -575833,6 +576535,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a pescar."
     ]
   ],
   "incrementandose": [
@@ -576409,6 +577117,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-15",
       "Artículo 15. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "involuntario": [
@@ -579911,6 +580625,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "inadecuaciones": [
@@ -581355,6 +582075,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-444",
+      "Artículo 444. Exención y no sujeción."
     ]
   ],
   "informatizadas": [
@@ -581899,6 +582625,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-25",
       "Artículo 25. Responsabilidad en la tramitación de los p"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento."
     ]
   ],
   "ingresarse": [
@@ -582435,6 +583167,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-48",
       "Artículo 48. Ingreso de los productos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-281",
+      "Artículo 281. Servicios e instalaciones de concesionari"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-undecies",
+      "Artículo 388 undecies. Devengo."
     ]
   ],
   "incoen": [
@@ -585585,6 +586329,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-48",
       "Artículo 48. Los agentes de emergencia de empresa."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-108",
+      "Artículo 108. Graduación de sanciones."
     ]
   ],
   "interviniere": [
@@ -590471,6 +591221,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-19",
       "Artículo 19. Contratos de obligación de servicio públic"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinaciones."
     ]
   ],
   "interrogados": [
@@ -592097,6 +592853,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-152",
       "Artículo 152. Cómputo de la superficie de los terrenos "
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-20",
+      "Artículo 20. Transmisión «inter vivos»."
     ]
   ],
   "indicare": [
@@ -593497,6 +594259,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-15",
       "Artículo 15. Personal interino."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-244",
+      "Artículo 244. Hecho imponible."
     ]
   ],
   "instarlo": [
@@ -597253,6 +598021,48 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-17",
       "Artículo 17. Información relativa a adquisición de vivi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-bis",
+      "Artículo 343 bis. Tasa por la prestación de servicios r"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-409",
+      "Artículo 409. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411",
+      "Artículo 411. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-413",
+      "Artículo 413. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-415",
+      "Artículo 415. Cuantía."
     ]
   ],
   "instalara": [
@@ -599307,6 +600117,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "informaron": [
@@ -599791,6 +600607,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Del derecho a cazar y pescar."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a pescar."
     ]
   ],
   "inducidos": [
@@ -605021,6 +605843,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "intersectoriales": [
@@ -606475,6 +607303,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-36",
       "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "interiormente": [
@@ -606759,6 +607593,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-56",
       "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
     ]
   ],
   "inmision": [
@@ -609295,6 +610141,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-22",
       "Artículo 22. Titularidad, dirección y gestión de los ce"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinaciones del Plan General de Carret"
     ]
   ],
   "involucradas": [
@@ -611039,6 +611891,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-16",
       "Artículo 16. Acreditación del derecho de sufragio."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title5",
+      "art-44",
+      "Artículo 44. Información, promoción y publicidad."
     ]
   ],
   "incautaciones": [
@@ -611223,6 +612081,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-35",
       "Artículo 35. Advertencia acerca de procedimientos exper"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-13",
+      "Artículo 13. Valorización y eliminación."
     ]
   ],
   "intemperie": [
@@ -612135,6 +612999,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "inodoro": [
@@ -613191,6 +614061,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-37",
       "Artículo 37. Información."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibición y prevención de depósito incon"
     ]
   ],
   "intencionadas": [
@@ -613453,6 +614329,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title9",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipificación de infracciones."
     ]
   ],
   "informal": [
@@ -613779,6 +614661,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-208",
+      "Artículo 208. Cuantía."
     ]
   ],
   "interpersonal": [
@@ -616159,6 +617047,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title9",
       "art-46",
       "Artículo 46. Ubicación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-8",
+      "Artículo 8. Plan Integral de Residuos de Canarias."
     ]
   ],
   "inia": [
@@ -619899,6 +620793,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-41",
       "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
     ]
   ],
   "inteligente": [
@@ -620513,6 +621413,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-76",
+      "Artículo 76. Museos."
     ]
   ],
   "interferir": [
@@ -627939,6 +628845,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios generales en relación con las re"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-147",
+      "Artículo 147. Requerimiento de anulación."
     ]
   ],
   "intente": [
@@ -631005,6 +631917,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-43",
       "Artículo 43. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-9",
+      "Artículo 9. Coordinación."
     ]
   ],
   "indias": [
@@ -634729,6 +635647,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-11",
+      "Artículo 11. Documentación."
     ]
   ],
   "indisociables": [
@@ -642109,6 +643033,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-33",
       "Artículo 33. Informaciones a los representantes legales"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-24",
+      "Artículo 24. Bienes muebles vinculados."
     ]
   ],
   "inversas": [
@@ -644373,6 +645303,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipificación de infracciones."
     ]
   ],
   "intoxicacion": [
@@ -645437,6 +646373,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento del consentimiento por sustitu"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-60",
+      "Artículo 60. Concurrencia de responsabilidades."
     ]
   ],
   "intuitiva": [
@@ -647939,6 +648881,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title9",
       "art-116",
       "Artículo 116. Responsabilidad de los miembros de la Com"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidad, infracciones y sanciones."
     ]
   ],
   "indeseables": [
@@ -655755,6 +656709,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-38",
       "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido y vigencia de la autorización."
     ]
   ],
   "incardinen": [
@@ -660365,6 +661325,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-12-2",
       "Artículo 12. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
     ]
   ],
   "inspeccionen": [
@@ -660747,6 +661713,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-36",
+      "Artículo 36. Normas especiales de gestión."
     ]
   ],
   "incubar": [
@@ -661727,6 +662699,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-159",
       "Artículo 159. Proyectos de Urbanización."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección integral."
     ]
   ],
   "invalidacion": [
@@ -664891,6 +665869,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-74",
       "Artículo 74. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-51",
+      "Artículo 51. Obras ruinosas que entrañen riesgo de daño"
     ]
   ],
   "inalteradas": [
@@ -665535,6 +666519,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-45",
       "Artículo 45. Derechos especiales de los menores protegi"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-71",
+      "Artículo 71. Posesión de objetos arqueológicos."
     ]
   ],
   "iniciadora": [
@@ -665949,6 +666939,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-19",
       "Artículo 19. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "instasen": [
@@ -670297,6 +671293,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-66",
       "Artículo 66. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title5",
+      "art-44",
+      "Artículo 44. Información, promoción y publicidad."
     ]
   ],
   "inexperiencia": [
@@ -671339,6 +672341,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-11",
       "Artículo 11. Normas sobre los aprovechamientos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "infecciosa": [
@@ -671603,6 +672611,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "infecciosas": [
@@ -674123,6 +675137,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-153",
       "Artículo 153. Bandos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-142",
+      "Artículo 142. Bandos."
     ]
   ],
   "insertos": [
@@ -678115,6 +679135,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-14",
       "Artículo 14. Permisos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-342",
+      "Artículo 342. Régimen de las autorizaciones."
     ]
   ],
   "incluia": [
@@ -678937,6 +679963,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-26",
+      "Artículo 26. Examen del pescador."
     ]
   ],
   "inventores": [
@@ -680903,6 +681935,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-50",
       "Artículo 50. De las repoblaciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-32",
+      "Artículo 32. Repoblaciones."
     ]
   ],
   "intermareal": [
@@ -682815,6 +683853,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipificación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la ordenación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibición y prevención de depósito incon"
     ]
   ],
   "incluirlos": [
@@ -684067,6 +685117,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "inhumacion": [
@@ -685981,6 +687037,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-26",
       "Artículo 26. Calidad en el empleo."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-222",
+      "Artículo 222. Promoción de cooperativas."
     ]
   ],
   "iniciaria": [
@@ -687445,6 +688507,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-52",
       "Artículo 52. Líneas de actuación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "interesante": [
@@ -689429,6 +690497,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-27",
       "Artículo 27. Coordinación."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-8",
+      "Artículo 8. Fines."
     ]
   ],
   "introdujera": [
@@ -691311,6 +692385,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "infectado": [
@@ -691757,6 +692837,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "infectadas": [
@@ -694331,6 +695417,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-10",
+      "Artículo 343 duovicies. Tasa por la expedición de autor"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ],
   "interempresarial": [
@@ -694697,6 +695795,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-174",
       "Artículo 174. Sistema de expropiación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-207",
+      "Artículo 207. Gestión por la propia entidad."
     ]
   ],
   "instarlas": [
@@ -695377,6 +696481,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "inoficiosa": [
@@ -696497,6 +697607,36 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-52",
       "Artículo 52. Autorización de intervenciones en bienes i"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-38",
+      "Artículo 38. Restauración de los bienes inventariados."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-56",
+      "Artículo 56. Tramitación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-56",
+      "Artículo 56. Autorización previa."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-58",
+      "Artículo 58. Tanteo y retracto."
     ]
   ],
   "invirtio": [
@@ -698723,6 +699863,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "inventado": [
@@ -701783,6 +702929,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-18",
       "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "inap": [
@@ -704355,6 +705507,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-24",
       "Artículo 24. Puntos de atención al emprendedor."
+    ],
+    [
+      "BOE-A-1999-10153",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
     ]
   ],
   "interfiriese": [
@@ -706947,6 +708105,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-32",
       "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-85",
+      "Artículo 85. Control de los fondos museísticos."
     ]
   ],
   "incitandoles": [
@@ -708393,6 +709557,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-141",
       "Artículo 141. Descalificación de la sociedad cooperativ"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-101",
+      "Artículo 101. Procedimiento y competencias."
     ]
   ],
   "instrumentalizarse": [
@@ -708515,6 +709685,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-45",
       "Artículo 45. Plazo de duración de los contratos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-202",
+      "Artículo 202. Continuidad de la prestación."
     ]
   ],
   "inscribieron": [
@@ -709199,6 +710375,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-47",
       "Artículo 47. Recuperación de zonas ambientalmente degra"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-74",
+      "Artículo 74. Régimen de protección del patrimonio etnog"
     ]
   ],
   "indubitativamente": [
@@ -709691,6 +710873,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "inlcusive": [
@@ -709773,6 +710961,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de actuación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de suelo contaminado."
     ]
   ],
   "inhabituales": [
@@ -716475,6 +717669,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-12",
       "Artículo 12. De las limitaciones a la venta, dispensaci"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-97",
+      "Artículo 97. Responsables."
     ]
   ],
   "ingieran": [
@@ -717051,6 +718251,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-32",
       "Artículo 32. Espacios del área de protección ambiental."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
     ]
   ],
   "instarles": [
@@ -722559,6 +723765,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-138",
       "Artículo 138. Ruegos y preguntas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-127",
+      "Artículo 127. Ruegos y preguntas."
     ]
   ],
   "infraaprovechados": [
@@ -724027,6 +725239,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-94",
+      "Artículo 94. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-ter",
+      "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "inscribirle": [
@@ -725941,6 +727171,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-85",
       "Artículo 85. Órgano ambiental y órgano sustantivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-124",
+      "Artículo 124. Cuota."
     ]
   ],
   "interempresariales": [
@@ -727325,6 +728561,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-6",
       "Artículo 6. De las prioridades de actuación."
+    ]
+  ],
+  "invernajes": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ]
+  ],
+  "inlabag": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ]
+  ],
+  "interlaboratorio": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ]
 };

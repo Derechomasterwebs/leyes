@@ -613,6 +613,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones comunes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-336",
+      "Artículo 336. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
     ]
   ],
   "rol": [
@@ -1661,6 +1679,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-38",
       "Artículo 38. Características mínimas de los locales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-265",
+      "Artículo 265. Cuantía."
     ]
   ],
   "rotacion": [
@@ -3737,6 +3761,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-297",
+      "Artículo 297. Exención de responsabilidad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-326",
+      "Artículo 326. Exención de responsabilidad."
     ]
   ],
   "rotulaciones": [
@@ -4487,6 +4523,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-28",
       "Artículo 28. Actos registrables y obligaciones de la pe"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quater-2",
+      "Artículo 343 quaterdecies. Tasa por la expedición de du"
     ]
   ],
   "rodio": [
@@ -4953,6 +4995,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-34",
       "Artículo 34. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "ropas": [
@@ -6801,6 +6849,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de materiales de construcción."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "rodaje": [
@@ -8221,6 +8275,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-35",
+      "Artículo 35. Rótulos de obra."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-71",
+      "Artículo 71. Posesión de objetos arqueológicos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-20",
+      "Artículo 20. Reserva de denominación."
     ]
   ],
   "rodadura": [
@@ -10173,6 +10263,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-26-bis",
       "Artículo 26 bis. Locales de apuestas deportivas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-35",
+      "Artículo 35. Rótulos de obra."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-55",
+      "Artículo 55. Autorización previa."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "rotaciones": [
@@ -11811,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-52",
       "Artículo 52. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
     ]
   ],
   "ropax": [
@@ -12445,6 +12559,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-27",
       "Artículo 27. Régimen sancionador en materia de costas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-304",
+      "Artículo 304. Exención de responsabilidad."
     ]
   ],
   "robotizacion": [
@@ -16835,6 +16955,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "robla": [

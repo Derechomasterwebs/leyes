@@ -122,5 +122,19 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "udit": [
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
+    ]
   ]
 };

@@ -116,5 +116,13 @@ window.BOE_SEARCH_SHARDS["rf"] = {
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
     ]
+  ],
+  "rfid": [
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-415",
+      "Artículo 415. Cuantía."
+    ]
   ]
 };

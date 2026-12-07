@@ -11765,6 +11765,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-32",
       "Artículo 32. El Registro de Zonas Protegidas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "nieve": [
@@ -14101,6 +14107,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "nivel3": [
@@ -15597,6 +15609,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-10",
       "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
     ]
   ],
   "nitida": [
@@ -16519,6 +16537,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "nitrito": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ]
 };

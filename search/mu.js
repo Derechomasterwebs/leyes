@@ -625,6 +625,108 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-27",
+      "Artículo 27. Tarifas especiales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-228",
+      "Artículo 228. Sujeto pasivo y responsables."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-262",
+      "Artículo 262. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-271",
+      "Artículo 271. Exclusión de la tasa por mercancías y pas"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-291",
+      "Artículo 291. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-337",
+      "Artículo 337. Prestación de servicio fuera del horario "
     ]
   ],
   "municipal": [
@@ -9869,6 +9971,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Destrucción de cadáveres."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "muerto": [
@@ -10387,6 +10495,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "muestreo": [
@@ -11927,6 +12053,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-62",
       "Artículo 62. Reducción de la multa."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
     ]
   ],
   "multidisciplinar": [
@@ -38863,6 +38995,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido de la información."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "municipalizacion": [
@@ -41649,6 +41787,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-87",
       "Artículo 87. Atribuciones del Consejero competente en m"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-38",
+      "Artículo 38. Restauración de los bienes inventariados."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-52",
+      "Artículo 52. Protección de los bienes muebles catalogad"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos."
     ]
   ],
   "mutualista": [
@@ -44239,6 +44413,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-59",
       "Artículo 59. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "mueran": [
@@ -45695,6 +45875,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "mutagenicas": [
@@ -46523,6 +46709,72 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-234",
+      "Artículo 234. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-249",
+      "Artículo 249. Sujeto pasivo y responsables subsidiarios"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "multiplicacion": [
@@ -47311,6 +47563,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-140",
+      "Artículo 140. Cuantía."
     ]
   ],
   "multiplicados": [
@@ -49533,6 +49791,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-21",
       "Artículo 21. Deberes generales de los museos y coleccio"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
     ]
   ],
   "museisticos": [
@@ -50905,6 +51175,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Apoyo de la Comunidad de Madrid a los museo"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-32",
+      "Artículo 32. Patrimonio documental, museístico y biblio"
     ]
   ],
   "museograficos": [
@@ -59165,6 +59441,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-37",
       "Artículo 37. Definición y organización."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "mucosas": [
@@ -60173,6 +60461,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-88",
       "Artículo 88. Atribuciones de la Dirección General compe"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-177",
+      "Artículo 177. Cambio de calificación jurídica mediante "
     ]
   ],
   "musicas": [
@@ -60697,6 +60991,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-71",
       "Artículo 71. Tenencia, cría en cautividad y comercio de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-337",
+      "Artículo 337. Prestación de servicio fuera del horario "
     ]
   ],
   "multinivel": [
@@ -65871,6 +66171,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Mandato marco."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "multicanales": [
@@ -66563,6 +66869,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "mucopolisacaridosis": [
@@ -66883,6 +67195,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Programas de iniciativa privada que pueden"
+    ]
+  ],
+  "multiplicarla": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ]
 };

@@ -33711,6 +33711,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-40",
       "Artículo 40. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-68",
+      "Artículo 68. Zonas de prevención."
     ]
   ],
   "publicaciones": [
@@ -43409,6 +43415,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-36",
       "Artículo 36. Prevención ambiental."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-170",
+      "Artículo 170. Bienes de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "publicitarios": [
@@ -50083,6 +50101,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-443",
+      "Artículo 443. Cuantía."
     ]
   ],
   "pudo": [
@@ -51873,6 +51897,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-144",
       "Artículo 144. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-283",
+      "Artículo 283. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-285",
+      "Artículo 285. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-287",
+      "Artículo 287. Requisitos para la petición de los servic"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-290",
+      "Artículo 290. Tiempo de utilización de los puntales."
     ]
   ],
   "publicando": [
@@ -52921,6 +52969,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-282",
+      "Artículo 282. Embarcaciones ligeras."
     ]
   ],
   "publiciten": [
@@ -56163,6 +56247,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229-bis",
+      "Artículo 229 bis. Valor estimado del arqueo."
     ]
   ],
   "pugna": [
@@ -58527,6 +58617,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "puntuara": [
@@ -60703,6 +60799,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "puzolanico": [
@@ -61115,6 +61217,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "pulverulencia": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ]
 };

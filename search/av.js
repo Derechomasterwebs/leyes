@@ -91,6 +91,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-271",
+      "Artículo 271. Exclusión de la tasa por mercancías y pas"
     ]
   ],
   "avituallamiento": [
@@ -387,6 +399,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-88",
       "Artículo 88. Lugares de inspección y acceso a los mismo"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-16",
+      "Artículo 16. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "avales": [
@@ -4147,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-91-bis",
       "Artículo 91 bis. Actuaciones previas."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinaciones y documentación."
     ]
   ],
   "avocacion": [
@@ -4479,6 +4515,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7",
       "Artículo 7. Suscripción de los convenios."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
     ]
   ],
   "avocado": [
@@ -6291,6 +6333,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros de venopunción."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-84",
+      "Artículo 84. Operaciones de crédito."
     ]
   ],
   "avalar": [
@@ -13731,6 +13779,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de los planes técnicos de pesca y"
     ]
   ],
   "avance": [
@@ -16859,6 +16913,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-53",
       "Artículo 53. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-84",
+      "Artículo 84. Operaciones de crédito."
     ]
   ],
   "averiguados": [
@@ -20675,6 +20735,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-197",
       "Artículo 197. Cuota íntegra por acceso y estancia en Zo"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "avenirlos": [
@@ -22851,6 +22917,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos y obligaciones de los profesionale"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-19",
+      "Artículo 19. Incoación."
     ]
   ],
   "avancen": [
@@ -23881,6 +23953,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "averigua": [

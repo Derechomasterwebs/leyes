@@ -61245,6 +61245,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-59",
       "Artículo 59. Garantías en la alienación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-259",
+      "Artículo 259. Liquidación de la tasa."
     ]
   ],
   "firmas": [
@@ -73065,6 +73071,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-26",
       "Artículo 26. Empresas de juego."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos."
     ]
   ],
   "figuras": [
@@ -85971,6 +85983,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-46",
       "Artículo 46. Cese."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-71",
+      "Artículo 71. Posesión de objetos arqueológicos."
     ]
   ],
   "financien": [
@@ -94659,6 +94677,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funciones de sus órganos."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "fijandose": [
@@ -99023,6 +99053,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-127",
       "Artículo 127. Corporaciones cooperativas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-88",
+      "Artículo 88. 1 por 100 cultural."
     ]
   ],
   "fiador": [
@@ -100007,6 +100043,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-98",
       "Artículo 98. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title2",
+      "art-6",
+      "Artículo 6. Denominación."
     ]
   ],
   "fijase": [
@@ -104537,6 +104579,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienestar en las filmaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-140",
+      "Artículo 140. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-sexies",
+      "Artículo 142 sexies. Cuantías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-ter",
+      "Artículo 343 ter. Tasa por fotografías, filmaciones y p"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-sexies",
+      "Artículo 343 sexies. Tasa por filmaciones y reportajes "
     ]
   ],
   "fiadores": [
@@ -111019,6 +111091,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-71",
       "Artículo 71. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-397",
+      "Artículo 397. Hecho imponible."
     ]
   ],
   "fiae": [
@@ -113041,6 +113119,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "finito": [
@@ -116137,6 +116221,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "firmarlas": [
@@ -117425,6 +117515,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
     ]
   ],
   "filantropicas": [
@@ -119019,6 +119133,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "figatells": [
@@ -119777,6 +119897,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "fisioterapico": [
@@ -120165,6 +120297,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección integral."
     ]
   ],
   "filio": [
@@ -120917,6 +121055,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "fingers": [
@@ -120945,6 +121089,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-undecies",
+      "Artículo 343 undecies. Tasa por la utilización de la pa"
     ]
   ],
   "fideicomitida": [

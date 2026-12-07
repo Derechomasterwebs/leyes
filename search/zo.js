@@ -5015,6 +5015,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-41",
       "Artículo 41. Actividades de salud pública."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "zootecnica": [
@@ -6701,6 +6707,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimientos de dispensación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "zoosanitario": [
@@ -7983,6 +7995,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-29",
+      "Artículo 29. Centros o instalaciones de acuicultura."
     ]
   ],
   "zone": [

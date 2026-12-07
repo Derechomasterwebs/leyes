@@ -6791,6 +6791,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "episiotomia": [
@@ -10039,6 +10045,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-33",
       "Artículo 33. Concepto."
+    ]
+  ],
+  "eptano": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ]
 };

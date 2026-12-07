@@ -1207,6 +1207,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title6",
       "art-40",
       "Artículo 40. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "oxidante": [
@@ -1295,6 +1301,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-37",
       "Artículo 37. Residuos no admisibles en depósito control"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "oxigenoterapia": [
@@ -1573,6 +1585,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "oxigenar": [
@@ -1605,6 +1623,14 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ]
+  ],
+  "oxidabilidad": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ]
 };

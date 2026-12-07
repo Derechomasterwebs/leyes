@@ -7413,6 +7413,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Prestación económica."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-124",
+      "Artículo 124. Forma de expresión del voto."
     ]
   ],
   "eqar": [
@@ -9207,6 +9213,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-97",
+      "Artículo 97. Equiparación."
     ]
   ],
   "equivalentes": [
@@ -17307,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de ganadería extensiva."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title8",
+      "art-245",
+      "Artículo 245. Movilidad funcional."
     ]
   ],
   "equiparable": [
@@ -18987,6 +19005,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos del Plan General de Carreteras."
     ]
   ],
   "equitativos": [
@@ -20765,6 +20789,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-41",
       "Artículo 41. Incumplimiento de las condiciones esencial"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-8",
+      "Artículo 343 vicies. Tasa por la prestación del servici"
     ]
   ],
   "equipan": [
@@ -23131,6 +23173,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-54",
       "Artículo 54. Del aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-12",
+      "Artículo 12. El Director Gerente."
     ]
   ],
   "equivalen": [
@@ -23467,6 +23515,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-27",
       "Artículo 27. Participación de la comunidad en las plusv"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "equiparando": [
@@ -23831,6 +23885,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-42-bis",
       "Artículo 42 bis. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "equiparse": [
@@ -24581,6 +24641,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "equidistribucion": [
@@ -26581,6 +26647,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "equidae": [

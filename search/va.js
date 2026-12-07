@@ -15537,6 +15537,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quater",
+      "Artículo 343 quater. Tasa por tramitación de la solicit"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quinquies",
+      "Artículo 343 quinquies. Tasa por la utilización de la e"
     ]
   ],
   "vallas": [
@@ -16085,6 +16097,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "valores": [
@@ -40079,6 +40097,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-26",
       "Artículo 26. Destrucción de cadáveres."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "vacio": [
@@ -40585,6 +40609,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-39",
       "Artículo 39. Ordenación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "valencia": [
@@ -49393,6 +49423,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-38",
       "Artículo 38. Obligación de suelo especifico comercial p"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-257",
+      "Artículo 257. Situaciones especiales."
     ]
   ],
   "variado": [
@@ -51741,6 +51789,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-46",
       "Artículo 46. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-4",
+      "Artículo 4. Otras definiciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-30",
+      "Artículo 30. Carreteras y planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-31",
+      "Artículo 31. Información pública."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "vaselina": [
@@ -54937,6 +55009,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-51",
       "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos sometidos a autorización."
     ]
   ],
   "variedad": [
@@ -56991,6 +57069,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-106",
+      "Artículo 106. Cuantías."
     ]
   ],
   "vacancias": [
@@ -57393,6 +57477,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-43",
       "Artículo 43. Modificación del artículo 19 de la Ley 20/"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
     ]
   ],
   "vales": [
@@ -60307,6 +60397,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323",
+      "Artículo 323. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-330",
+      "Artículo 330. Aguas del puerto."
     ]
   ],
   "validen": [
@@ -62459,6 +62585,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-225",
+      "Artículo 225. Cuota tributaria o tarifa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "valverde": [
@@ -63725,6 +63869,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-215",
+      "Artículo 215. Gestión indirecta mediante sociedad merca"
     ]
   ],
   "validara": [
@@ -64241,6 +64391,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "vaga": [
@@ -71157,6 +71313,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-35",
       "Artículo 35. Residuos de la incineración."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-13",
+      "Artículo 13. Valorización y eliminación."
     ]
   ],
   "valsain": [
@@ -71649,6 +71811,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-25",
+      "Artículo 25. Traslado de residuos."
     ]
   ],
   "valedor": [
@@ -73559,6 +73727,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "vararse": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-322",
+      "Artículo 322. Depósito."
     ]
   ]
 };

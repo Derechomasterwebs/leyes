@@ -10549,6 +10549,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Otras obligaciones de las empresas turísti"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-289",
+      "Artículo 289. Días de prestación de los servicios."
     ]
   ],
   "facultativo": [
@@ -23737,6 +23743,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Intervención en elementos comunes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-184",
+      "Artículo 184. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-185",
+      "Artículo 185. Sujeto pasivo."
     ]
   ],
   "fase": [
@@ -35783,6 +35801,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-124",
       "Artículo 124. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-202",
+      "Artículo 202. Continuidad de la prestación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido mínimo del Plan."
     ]
   ],
   "fabricacion": [
@@ -37557,6 +37587,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-24",
+      "Artículo 24. Cambio de capitalidad."
     ]
   ],
   "falsa": [
@@ -45755,6 +45791,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias y composición."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones."
     ]
   ],
   "facilitarles": [
@@ -53825,6 +53867,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de consumidor y usuario."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "facilitadas": [
@@ -56557,6 +56605,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-13",
       "Artículo 13. Prohibición de la venta con pérdida."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "facturacion": [
@@ -60105,6 +60159,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-19",
+      "Artículo 19. Obras y modificaciones del local."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "facial": [
@@ -73241,6 +73313,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Delimitación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-100",
+      "Artículo 100. Reparación de daños."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-94",
+      "Artículo 94. Incumplimiento."
     ]
   ],
   "facilitan": [
@@ -74453,6 +74537,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-28",
+      "Artículo 28. Tarifas incrementadas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-259",
+      "Artículo 259. Liquidación de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-268",
+      "Artículo 268. Ocultación y falseamiento."
     ]
   ],
   "facilitador": [
@@ -75805,6 +75907,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-59",
       "Artículo 59. La Comisión Cántabra Anti-dopaje."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "falseen": [
@@ -76213,6 +76321,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-97",
       "Artículo 97. Tipos, requisitos y características genera"
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-12",
+      "Artículo 12. El Director Gerente."
     ]
   ],
   "facilitarlo": [
@@ -77425,6 +77539,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-28",
       "Artículo 28. Requisitos previos."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-14",
+      "Artículo 14. Distribución de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Distancias."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-35",
+      "Artículo 35. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-39",
+      "Artículo 39. Funciones del Departamento de Sanidad, Bie"
     ]
   ],
   "fallecimientos": [
@@ -82589,6 +82733,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-222",
+      "Artículo 222. Promoción de cooperativas."
     ]
   ],
   "facultarse": [
@@ -84141,6 +84291,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title8",
+      "art-48",
+      "Artículo 48. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "faltan": [
@@ -85633,6 +85795,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Sanciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-27",
+      "Artículo 27. Proyectos de construcción."
     ]
   ],
   "fabrique": [
@@ -89485,6 +89653,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-10",
       "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "farmacos": [
@@ -90243,6 +90417,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "favorecedores": [
@@ -91901,6 +92087,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-47",
       "Artículo 47. Recepción de desechos y residuos procedent"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-269",
+      "Artículo 269. Supuesto especial de liquidación."
     ]
   ],
   "facturen": [
@@ -92995,6 +93187,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Otras prestaciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
     ]
   ],
   "facto": [
@@ -93723,6 +93921,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "faja": [
@@ -95429,6 +95633,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-39",
+      "Artículo 39. Funciones del Departamento de Sanidad, Bie"
     ]
   ],
   "fasciculo": [
@@ -97557,6 +97767,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Ordenación e inspección farmacéutica."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-375",
+      "Artículo 375. Cuantía."
     ]
   ],
   "farmacologos": [
@@ -97847,6 +98063,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-51",
       "Artículo 51. Tipificación y calificación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "farmacocinetica": [
@@ -97939,6 +98161,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-36",
       "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "farmacoeconomica": [
@@ -99283,6 +99511,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-54-bis",
       "Artículo 54 bis. Derecho de información de los cuotapar"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-sexies",
+      "Artículo 67 sexies. Derecho de información."
     ]
   ],
   "favoreciese": [
@@ -101749,6 +101983,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "facilitarselos": [
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
+    ]
+  ],
+  "facturandose": [
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ]
+  ],
+  "farmacoterapicos": [
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ]
 };

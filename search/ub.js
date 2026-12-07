@@ -4443,6 +4443,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Estudio geotécnico."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-444",
+      "Artículo 444. Exención y no sujeción."
     ]
   ],
   "ubicaciones": [
@@ -10035,6 +10041,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-21",
       "Artículo 21. Población adscrita a una zona farmacéutica"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-444",
+      "Artículo 444. Exención y no sujeción."
     ]
   ],
   "ubicara": [
@@ -10599,6 +10611,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-41",
       "Artículo 41. Cambios de ubicación excepcionales provisi"
+    ]
+  ],
+  "ubicarlos": [
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ]
 };

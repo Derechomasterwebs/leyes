@@ -21699,6 +21699,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-259",
+      "Artículo 259. Liquidación de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-321",
+      "Artículo 321. Preferencias."
     ]
   ],
   "documental": [
@@ -24815,6 +24827,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-337",
+      "Artículo 337. Prestación de servicio fuera del horario "
     ]
   ],
   "domingo": [
@@ -25941,6 +25959,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-25",
       "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios municipales obligatorios."
     ]
   ],
   "dotados": [
@@ -35007,6 +35031,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
     ]
   ],
   "domiciliados": [
@@ -35717,6 +35747,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-41",
       "Artículo 41. Requisitos generales."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación."
     ]
   ],
   "dolencia": [
@@ -36615,6 +36651,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-27",
       "Artículo 27. De las prestaciones sociosanitarias."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "domiciliada": [
@@ -38341,6 +38389,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-32",
       "Artículo 32. Formalización de actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-74",
+      "Artículo 74. Régimen de protección del patrimonio etnog"
     ]
   ],
   "doloso": [
@@ -40701,6 +40761,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-59",
       "Artículo 59. Contrato de subasta."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "dotar": [
@@ -44729,6 +44795,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
     ]
   ],
   "donativos": [
@@ -46035,6 +46113,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-64",
+      "Artículo 64. Cartas arqueológicas."
     ]
   ],
   "dominante": [
@@ -52859,6 +52943,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funciones de sus órganos."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "doctoras": [
@@ -53313,6 +53409,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-42",
       "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios de actuación."
     ]
   ],
   "domesticos": [
@@ -56305,6 +56407,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se atribuyen a los consejo"
     ]
   ],
   "dolencias": [
@@ -57739,6 +57853,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-76",
+      "Artículo 76. Museos."
     ]
   ],
   "domiciliarias": [
@@ -59205,6 +59325,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-23",
       "Artículo 23. Sustitución en la dispensación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "domesticas": [
@@ -60065,6 +60191,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "donantes": [
@@ -66663,6 +66795,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-21",
       "Artículo 21. Contrato-programa."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de los museos públicos."
     ]
   ],
   "dominios": [
@@ -66965,6 +67103,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "dorso": [
@@ -68213,6 +68357,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-32",
       "Artículo 32. Diligencias previas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "domicilie": [
@@ -69593,6 +69749,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Programas de compensación educativa y socia"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de las Administraciones canarias."
     ]
   ],
   "dorada": [
@@ -70577,6 +70739,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-93",
       "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-83",
+      "Artículo 83. Fomento de las mancomunidades."
     ]
   ],
   "dosificaciones": [
@@ -71261,6 +71429,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "documentando": [

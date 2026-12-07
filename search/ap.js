@@ -1773,6 +1773,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-7",
+      "Artículo 7. Superficie declarada espacio natural proteg"
     ]
   ],
   "apoyado": [
@@ -21571,6 +21577,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-53",
       "Artículo 53. Del procedimiento de elaboración de los re"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-110",
+      "Artículo 110. Responsabilidad."
     ]
   ],
   "aprobara": [
@@ -39065,6 +39077,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-41",
       "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "aportados": [
@@ -63547,6 +63565,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-28",
       "Artículo 28. Estatutos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-205",
+      "Artículo 205. Requisitos para la prestación de servicio"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-233",
+      "Artículo 233. Normas generales."
     ]
   ],
   "aparta": [
@@ -87477,6 +87507,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-15",
       "Artículo 15. Tipos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "apartamento": [
@@ -87623,6 +87659,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-32",
       "Artículo 32. Establecimientos hoteleros: Grupos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "apreciadas": [
@@ -88489,6 +88531,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-107",
       "Artículo 107. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "aprovisionamiento": [
@@ -95103,6 +95151,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores de la mediación fam"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-6",
+      "Artículo 6. Grado de aplicación."
     ]
   ],
   "aparatado": [
@@ -99593,6 +99647,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-241",
       "Artículo 241. Actuaciones terminadas sin licencia u ord"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "apareciere": [
@@ -108191,6 +108251,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-42",
       "Artículo 42. Documentación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
     ]
   ],
   "aplicabilidad": [
@@ -109461,6 +109527,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-31",
       "Artículo 31. Promoción de la educación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-212",
+      "Artículo 212. Base imponible."
     ]
   ],
   "aprovechables": [
@@ -109705,6 +109777,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-25",
       "Artículo 25. Acreditación de propiedad o posesión."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "aprovechadas": [
@@ -112365,6 +112443,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-116",
       "Artículo 116. Enajenaciones a colindantes."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-55",
+      "Artículo 55. Autorización previa."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
     ]
   ],
   "aportarla": [
@@ -117001,6 +117097,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "apareceran": [
@@ -118555,6 +118663,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-202",
       "Artículo 202. Obtención de los terrenos mediante exprop"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de las Administraciones canarias."
     ]
   ],
   "apego": [
@@ -120219,6 +120333,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-212",
+      "Artículo 212. Base imponible."
     ]
   ],
   "aprovisionamientos": [
@@ -122861,6 +122981,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-111",
       "Artículo 111. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
     ]
   ],
   "aproximar": [
@@ -128383,6 +128521,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-25",
       "Artículo 25. Libro Oficial de Movimientos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-4",
+      "Artículo 388 sexdecies. Sujeto pasivo."
     ]
   ],
   "aplicador": [
@@ -128469,6 +128613,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-57",
       "Artículo 57. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-3",
+      "Artículo 388 quindecies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-5",
+      "Artículo 388 septdecies. Cuantía y bonificaciones."
     ]
   ],
   "apq": [
@@ -129403,6 +129559,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-31",
       "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-22",
+      "Artículo 22. Apertura de oficinas."
     ]
   ],
   "apm": [
@@ -132223,6 +132391,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-25",
       "Artículo 25. Procedimiento de cambio de denominación o "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento."
     ]
   ],
   "aprovechable": [
@@ -132459,6 +132633,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-326",
+      "Artículo 326. Exención de responsabilidad."
     ]
   ],
   "aplicase": [
@@ -135355,6 +135535,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-164",
       "Artículo 164. Relaciones con los ciudadanos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-153",
+      "Artículo 153. Relaciones con los ciudadanos."
     ]
   ],
   "apoliticas": [
@@ -135547,6 +135733,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-120",
+      "Artículo 120. Cuantía."
     ]
   ],
   "apical": [
@@ -135663,6 +135855,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "aplicativas": [
@@ -135671,6 +135869,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-156",
       "Artículo 156. Interés social, utilidad pública e inicia"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-264",
+      "Artículo 264. Diferencias aplicativas con otras tasas."
     ]
   ],
   "aptdo": [

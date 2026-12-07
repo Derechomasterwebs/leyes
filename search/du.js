@@ -6657,6 +6657,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-104",
       "Artículo 104. Valoración y selección de los solicitante"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
     ]
   ],
   "duradero": [
@@ -9647,6 +9653,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-27",
       "Artículo 27. Delitos y faltas."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-17",
+      "Artículo 17. Traslados."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "dueno": [
@@ -10623,6 +10641,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title15",
       "art-529-10",
       "Artículo 529 duovicies. Aprobación de las operaciones v"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-10",
+      "Artículo 103 duovicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-10",
+      "Artículo 343 duovicies. Tasa por la expedición de autor"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-10",
+      "Artículo 388 duovicies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-9",
+      "Artículo 440 duovicies. Cuantía."
     ]
   ],
   "duodecies": [
@@ -10739,6 +10781,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-duodecies",
+      "Artículo 103 duodecies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-duodecies",
+      "Artículo 388 duodecies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-duodecies",
+      "Artículo 392 duodecies. Tasa por los servicios inherent"
     ]
   ],
   "duotricies": [
@@ -10747,6 +10807,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-163-14",
       "Artículo 163 duotricies. Contenido del régimen especial"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-18",
+      "Artículo 103 duotricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-18",
+      "Artículo 388 duotricies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-17",
+      "Artículo 440 duotricies. Cuantía."
     ]
   ],
   "dua": [
@@ -15163,6 +15241,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-41",
       "Artículo 41. Fincas de desconocidos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
     ]
   ],
   "duplicaran": [
@@ -15607,6 +15697,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. Propuestas e informes."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-11",
+      "Artículo 11. Indicadores de saneamiento económico-finan"
     ]
   ],
   "dudoso": [
@@ -16019,6 +16115,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-106",
       "Artículo 106. Régimen de prestación de trabajo."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "dura": [
@@ -17479,6 +17581,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-16",
       "Artículo 16. Actuaciones en las carreteras."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-28",
+      "Artículo 28. Evaluación de impacto ambiental."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-31",
+      "Artículo 31. Información pública."
     ]
   ],
   "duros": [
@@ -19543,6 +19657,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "durane": [
@@ -19837,6 +19957,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "duoquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-26",
+      "Artículo 388 duoquadragies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-27",
+      "Artículo 388 triquadragies. Bonificaciones."
+    ]
+  ],
+  "duoquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-35",
+      "Artículo 388 duoquinquagies. Cuantía."
+    ]
+  ],
+  "duosexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-43",
+      "Artículo 388 duosexagies. Devengo y pago."
     ]
   ]
 };

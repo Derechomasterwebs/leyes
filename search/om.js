@@ -3201,6 +3201,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-27",
       "Artículo 27. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "omitido": [

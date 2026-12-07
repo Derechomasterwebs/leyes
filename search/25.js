@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["25"] = {
       "art-138",
       "Artículo 138. Planes Especiales de complejos e instalac"
     ]
+  ],
+  "25o": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

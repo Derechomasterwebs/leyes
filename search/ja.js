@@ -1639,6 +1639,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "jardineria": [
@@ -2187,6 +2199,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-19",
       "Artículo 19. Autorización e implantación de establecimi"
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "jaen": [

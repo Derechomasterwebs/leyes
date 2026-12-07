@@ -17655,6 +17655,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Naturaleza jurídica de los bienes."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-82",
+      "Artículo 82. Museos arqueológicos y de sitio."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "alimenticias": [
@@ -18011,6 +18023,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-375-bis",
+      "Artículo 375 bis. Bonificaciones."
     ]
   ],
   "alejado": [
@@ -25403,6 +25421,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-43",
       "Artículo 43. Evaluación y acreditación de competencias "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "alternativa": [
@@ -59525,6 +59549,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-3",
+      "Artículo 3. Alcance de las competencias que se transfie"
     ]
   ],
   "alimentario": [
@@ -62021,6 +62051,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Dominio público."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-170",
+      "Artículo 170. Bienes de dominio público."
     ]
   ],
   "alojados": [
@@ -77251,6 +77287,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas para favorecer la movilidad geográ"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-261-bis",
+      "Artículo 261 bis. Bonificaciones al tráfico marítimo in"
     ]
   ],
   "alava": [
@@ -80637,6 +80679,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos de alteración de términos municip"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "alcaldias": [
@@ -88479,6 +88533,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-75",
       "Artículo 75. Delegación de funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-51",
+      "Artículo 51. Naturaleza y funciones."
     ]
   ],
   "alveo": [
@@ -88827,6 +88887,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-39",
       "Artículo 39. Estimación de la base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-151",
+      "Artículo 151. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-152",
+      "Artículo 152. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-153",
+      "Artículo 153. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-154",
+      "Artículo 154. Devengo."
     ]
   ],
   "alegare": [
@@ -91115,6 +91199,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-59",
       "Artículo 59. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-221",
+      "Artículo 221. Bases, tipo de gravamen y cuantías mínima"
     ]
   ],
   "alzo": [
@@ -92455,6 +92545,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-16",
       "Artículo 16. Establecimientos de turismo rural y alberg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "aljibes": [
@@ -92529,6 +92625,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-33",
       "Artículo 33. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "alcantarillas": [
@@ -94145,6 +94247,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12. Defensa judicial, transacciones y arbitraj"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-120",
+      "Artículo 120. Informes previos de adecuación a la legal"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-173",
+      "Artículo 173. Prerrogativas."
     ]
   ],
   "allanadas": [
@@ -94997,6 +95111,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "allanare": [
@@ -95529,6 +95649,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-83",
       "Artículo 83. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-39",
+      "Artículo 388 octoquinquagies. Hecho imponible."
     ]
   ],
   "allanase": [
@@ -95879,6 +96005,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-48",
+      "Artículo 48. Cuantía."
     ]
   ],
   "alimentaciones": [
@@ -96825,6 +96957,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-32",
+      "Artículo 32. Repoblaciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-30",
+      "Artículo 388 septquadragies. Cuantía."
     ]
   ],
   "albergar": [
@@ -97655,6 +97805,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Intervención administrativa de los establec"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-3",
+      "Artículo 3. Aguas para la pesca en Aragón."
     ]
   ],
   "alimentarias": [
@@ -98853,6 +99009,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-54",
       "Artículo 54. Condiciones específicas para la autorizaci"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "aledanos": [
@@ -105145,6 +105307,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-160",
       "Artículo 160. Impugnación de actos con extralimitación "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "almeria": [
@@ -109191,6 +109359,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "albaran": [
@@ -109723,6 +109897,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-75",
       "Artículo 75. Delegación de funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-51",
+      "Artículo 51. Naturaleza y funciones."
     ]
   ],
   "alzadamente": [
@@ -110869,6 +111049,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Edificios e instalaciones de titularidad mu"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "alaro": [
@@ -113155,6 +113341,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de los museos públicos."
     ]
   ],
   "aloja": [
@@ -114241,6 +114433,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-30",
       "Artículo 30. Introducción de especies alóctonas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-10",
+      "Artículo 10. Períodos hábiles para la pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-32",
+      "Artículo 32. Repoblaciones."
     ]
   ],
   "alfanumericas": [
@@ -116783,6 +116987,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "alguicultura": [
@@ -117051,6 +117261,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación para la salud."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-15",
+      "Artículo 15. Bienes inmuebles de interés cultural."
     ]
   ],
   "aloctono": [
@@ -118219,6 +118435,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "almazara": [
@@ -120655,6 +120883,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "alevinaje": [
@@ -120759,6 +120993,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-41",
       "Artículo 41. Clasificación geográfica."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "alcanzarian": [
@@ -121277,6 +121517,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-95",
+      "Artículo 95. Normas peculiares y su modificación."
     ]
   ],
   "alfarp": [
@@ -123615,6 +123861,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Módulo de población."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de distribución del Fondo."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazas alojativas turísticas."
     ]
   ],
   "alineando": [
@@ -123939,6 +124197,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "alumbradas": [
@@ -127289,6 +127553,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-102",
       "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-134",
+      "Artículo 134. Hecho imponible."
     ]
   ],
   "alcoholizados": [
@@ -128943,6 +129213,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "almendrada": [
@@ -129519,6 +129795,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-119",
       "Artículo 119. Museos arqueológicos y de sitio."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-82",
+      "Artículo 82. Museos arqueológicos y de sitio."
     ]
   ],
   "alga": [
@@ -129545,6 +129827,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Usos permitidos en el área del litoral."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "alergicas": [
@@ -130899,6 +131187,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-36",
       "Artículo 36. Dimensiones mínimas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas."
     ]
   ],
   "alineandose": [
@@ -131733,6 +132027,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ]
+  ],
+  "altoaragonesas": [
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-164",
+      "Artículo 164. Convenios entre entidades locales."
+    ]
+  ],
+  "alfares": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ]
+  ],
+  "altoaragoneses": [
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-80",
+      "Artículo 80. Instituciones consultivas."
     ]
   ]
 };

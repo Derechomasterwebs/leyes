@@ -18109,6 +18109,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13-quater",
       "Artículo 13 quáter. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-375",
+      "Artículo 375. Cuantía."
     ]
   ],
   "eliminar": [
@@ -28927,6 +28933,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-23",
       "Artículo 23. Baja obligatoria."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-93",
+      "Artículo 93. 1 por 100 cultural."
     ]
   ],
   "elegiran": [
@@ -39301,6 +39313,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. De las limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "elabora": [
@@ -45363,6 +45381,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-140",
       "Artículo 140. Infracciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de los vecinos."
     ]
   ],
   "elevaran": [
@@ -49453,6 +49477,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Clubes deportivos elementales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-90",
+      "Artículo 90. Competencias."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-98",
+      "Artículo 98. Cuantía."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinaciones."
     ]
   ],
   "electrica": [
@@ -54467,6 +54509,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-56",
       "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones."
     ]
   ],
   "electas": [
@@ -55323,6 +55371,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-44",
       "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "eliminatorias": [
@@ -57895,6 +57949,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y principios."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-13",
+      "Artículo 13. Valorización y eliminación."
     ]
   ],
   "elevaciones": [
@@ -58289,6 +58349,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-32",
       "Artículo 32. Fomento de la participación femenina."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos sometidos a autorización."
     ]
   ],
   "eliminando": [
@@ -60739,6 +60805,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-94",
+      "Artículo 94. Directrices de Ordenación del Patrimonio H"
     ]
   ],
   "eliminarse": [
@@ -60939,6 +61011,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-29",
       "Artículo 29. Gabinete de Crisis de Salud Pública."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-25",
+      "Artículo 25. Traslado de residuos."
     ]
   ],
   "elevandose": [
@@ -61449,6 +61527,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Explotaciones especiales."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title8",
+      "art-47",
+      "Artículo 47. Régimen de Incompatibilidades."
     ]
   ],
   "electroliticos": [
@@ -62275,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-9-2",
       "Artículo 9. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
     ]
   ],
   "elevarla": [
@@ -63729,6 +63819,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Clubes deportivos elementales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-bis",
+      "Artículo 88 bis. Tasa por la prestación de servicios do"
     ]
   ],
   "electromecanicos": [
@@ -65579,6 +65675,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-14-2",
       "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-375",
+      "Artículo 375. Cuantía."
     ]
   ],
   "elprimer": [
@@ -67155,6 +67257,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Desarrollo de las colecciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "elaboradoras": [
@@ -68367,6 +68475,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
     ]
   ],
   "electoras": [
@@ -69041,6 +69155,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-59",
       "Artículo 59. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-111",
+      "Artículo 111. Creación y composición."
     ]
   ],
   "elimina": [
@@ -70291,6 +70411,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-39",
       "Artículo 39. Estimación de la base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323",
+      "Artículo 323. Cuantía."
     ]
   ],
   "eligiendose": [
@@ -72299,6 +72425,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "elec": [
@@ -72899,6 +73031,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "elevandolas": [
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Rector."
+    ]
+  ],
+  "elm": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
+    ]
+  ],
+  "elfa": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ]
 };

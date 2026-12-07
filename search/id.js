@@ -26565,6 +26565,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-20",
       "Artículo 20. Libro de Honor de La Rioja."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyecto de fusión."
     ]
   ],
   "identificador": [
@@ -32233,6 +32239,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
     ]
   ],
   "identification": [
@@ -32521,6 +32533,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-415",
+      "Artículo 415. Cuantía."
     ]
   ],
   "idi": [
@@ -34575,6 +34593,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-97",
       "Artículo 97. Principio de non bis in idem."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "ido": [
@@ -35541,6 +35565,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "idiomatica": [

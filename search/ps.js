@@ -2707,6 +2707,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-51",
       "Artículo 51. Tipificación y calificación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones."
     ]
   ],
   "psiquica": [
@@ -15223,6 +15229,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimientos de dispensación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "psitacidas": [
@@ -17167,6 +17185,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-18",
       "Artículo 18. Otras sustancias."
+    ]
+  ],
+  "pseudomonas": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ]
 };

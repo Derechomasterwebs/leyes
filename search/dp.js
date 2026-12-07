@@ -228,5 +228,13 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
     ]
+  ],
+  "dpm": [
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-14",
+      "Artículo 14. Esfuerzo fiscal."
+    ]
   ]
 };

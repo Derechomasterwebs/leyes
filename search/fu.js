@@ -26915,6 +26915,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-44",
       "Artículo 44. Uso de la caña y del retel."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "funcionalmente": [
@@ -31713,6 +31719,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14-bis",
       "Artículo 14 bis. Autorización de la fusión de Cajas de "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-12",
+      "Artículo 12. Clases de fusión."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-15",
+      "Artículo 15. Requisitos para autorizar la fusión."
     ]
   ],
   "futuros": [
@@ -34365,6 +34389,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-83",
       "Artículo 83. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la escritura fundaciona"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-36",
+      "Artículo 36. Número de miembros, grupos y porcentajes d"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-37",
+      "Artículo 37. Consejeros elegidos por las Corporaciones "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-39",
+      "Artículo 39. Consejeros elegidos por las personas o ent"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-44",
+      "Artículo 44. Vacantes."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-53",
+      "Artículo 53. Elección."
     ]
   ],
   "funcionalidades": [
@@ -39935,6 +39995,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-50",
       "Artículo 50. Principios generales y objetivo de financi"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-17",
+      "Artículo 17. Traslados."
     ]
   ],
   "funciona": [
@@ -44775,6 +44841,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-126",
       "Artículo 126. Procedimiento, prescripción y ejecución."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-68",
+      "Artículo 68. Zonas de prevención."
     ]
   ],
   "fundamente": [
@@ -45521,6 +45593,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-265",
       "Artículo 265. Discrepancias."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de alteración de términos mu"
     ]
   ],
   "fundacionales": [
@@ -49705,6 +49783,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-62",
       "Artículo 62. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "fundicion": [
@@ -51149,6 +51233,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Estructuración y funcionamiento de los sist"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-91",
+      "Artículo 91. Organización."
     ]
   ],
   "fundamentaran": [
@@ -51343,6 +51433,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-21",
       "Artículo 21. Matrícula anual para cotos privados de caz"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
     ]
   ],
   "fundamenten": [
@@ -54921,6 +55017,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-28",
       "Artículo 28. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-24",
+      "Artículo 24. Cambio de capitalidad."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-107",
+      "Artículo 107. Acceso a la información."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
     ]
   ],
   "funcionado": [
@@ -55333,6 +55447,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-444",
+      "Artículo 444. Exención y no sujeción."
     ]
   ],
   "fusionado": [
@@ -56215,6 +56335,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-27",
+      "Artículo 27. Gobierno del municipio."
     ]
   ],
   "funerarias": [
@@ -56331,6 +56457,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "funcionariales": [
@@ -58135,6 +58267,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-16",
+      "Artículo 16. Fomento de la reestructuración municipal."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title6",
+      "art-20",
+      "Artículo 20. Contenido."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-16",
+      "Artículo 16. Período transitorio."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "funcionariado": [
@@ -60719,6 +60875,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
     ]
   ],
   "fuertes": [
@@ -63301,6 +63463,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Fundación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la escritura fundaciona"
     ]
   ],
   "fusione": [
@@ -64581,6 +64749,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-62",
       "Artículo 62. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-16",
+      "Artículo 16. Período transitorio."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Transformación de cajas de ahorros en "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-19",
+      "Artículo 19. Registro de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-39",
+      "Artículo 39. Consejeros elegidos por las personas o ent"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-53",
+      "Artículo 53. Elección."
     ]
   ],
   "futbolisticas": [
@@ -64891,6 +65089,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-86",
       "Artículo 86. Escritura de fusión."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-12",
+      "Artículo 12. Clases de fusión."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-14",
+      "Artículo 14. Acuerdo de fusión."
     ]
   ],
   "funcione": [
@@ -66489,6 +66699,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-38",
       "Artículo 38. Control periódico."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-39",
+      "Artículo 39. Funciones del Departamento de Sanidad, Bie"
     ]
   ],
   "fumigantes": [
@@ -66939,6 +67155,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "funeraria": [
@@ -68657,6 +68879,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-32",
       "Artículo 32. Ámbito del proceso de funcionarización del"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-59-bis",
+      "Artículo 59 bis. Exenciones y bonificaciones."
     ]
   ],
   "fustes": [

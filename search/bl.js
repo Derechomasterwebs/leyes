@@ -3117,6 +3117,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
     ]
   ],
   "bloqueo": [
@@ -6075,6 +6081,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-13",
       "Artículo 13. Causas de denegación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "blancura": [
@@ -6805,6 +6817,22 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "blava": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
+    ]
+  ],
+  "blanc": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

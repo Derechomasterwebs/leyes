@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title1",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "ptd": [
@@ -135,6 +147,12 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "ptk": [

@@ -462,5 +462,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-6",
       "Artículo 6. Determinación de los medios de difusión."
     ]
+  ],
+  "cpa": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

@@ -1505,6 +1505,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-5",
       "Artículo 5. Expedición de anillas y chapas, y su regist"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "champinones": [
@@ -3795,6 +3801,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "chequeos": [

@@ -18379,6 +18379,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-85",
       "Artículo 85. Apoderado y Director."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "poseerse": [
@@ -32885,6 +32891,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "post": [
@@ -34125,6 +34137,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para constituir un nuevo munici"
     ]
   ],
   "porcion": [
@@ -36911,6 +36929,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-30",
       "Artículo 30. Acceso a pastos de aprovechamiento común."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "porcinas": [
@@ -49041,6 +49071,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-67",
       "Artículo 67. Órganos competentes."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas cautelares."
     ]
   ],
   "portavoces": [
@@ -49901,6 +49937,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Consultas facultativas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-113",
+      "Artículo 113. Junta de portavoces."
     ]
   ],
   "ponderandose": [
@@ -52297,6 +52339,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios rectores y circunstancias espec"
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-14",
+      "Artículo 14. Esfuerzo fiscal."
     ]
   ],
   "portados": [
@@ -53953,6 +54001,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-261-ter",
+      "Artículo 261 ter. Bonificaciones al tráfico de cabotaje"
     ]
   ],
   "potenciara": [
@@ -80497,6 +80557,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos y obligaciones de la integración e"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinaciones y documentación."
     ]
   ],
   "ponderados": [
@@ -83009,6 +83075,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis. Empresas de ecoturismo."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "postor": [
@@ -88943,6 +89015,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-64",
       "Artículo 64. Procedimiento de licencia de actividad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411",
+      "Artículo 411. Cuantía."
     ]
   ],
   "porrata": [
@@ -90479,6 +90557,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-54",
       "Artículo 54. Actuación inspectora."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title8",
+      "art-48",
+      "Artículo 48. Bases y tipos de gravamen."
     ]
   ],
   "portugues": [
@@ -91197,6 +91281,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-40",
       "Artículo 40. Definición."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "policial": [
@@ -105279,6 +105369,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title2",
+      "art-6",
+      "Artículo 6. Denominación."
     ]
   ],
   "posposicion": [
@@ -105429,6 +105525,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen urbanístico de los cementerios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "pocas": [
@@ -107057,6 +107159,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. De las limitaciones a la publicidad en los "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "postes": [
@@ -107559,6 +107667,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-30",
       "Artículo 30. El Alcalde."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "pondere": [
@@ -108267,6 +108381,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "posibilitasen": [
@@ -112047,6 +112167,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-35",
       "Artículo 35. Toma de posesión."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligación de información a la Administrac"
     ]
   ],
   "poseyera": [
@@ -113235,6 +113361,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-93",
       "Artículo 93. Concepto."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-183",
+      "Artículo 183. Aprovechamiento de los bienes comunales."
     ]
   ],
   "posturas": [
@@ -114717,6 +114849,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-52",
       "Artículo 52. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "polideportiva": [
@@ -115227,6 +115401,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-24",
       "Artículo 24. De los criterios de actuación en el ámbito"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "poliuretano": [
@@ -116589,6 +116769,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-18",
       "Artículo 18. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-111",
+      "Artículo 111. Creación y composición."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-112",
+      "Artículo 112. Funcionamiento y medios."
     ]
   ],
   "potencialidad": [
@@ -116969,6 +117161,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-47",
       "Artículo 47. Juego patológico y otros productos adictiv"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-4",
+      "Artículo 4. Deber general de respeto y conservación."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-14",
+      "Artículo 14. Esfuerzo fiscal."
     ]
   ],
   "postcombustion": [
@@ -118069,6 +118273,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-64",
       "Artículo 64. Uso de fuego y quema de rastrojos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "poderdantes": [
@@ -118761,6 +118971,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-bis",
+      "Artículo 388 bis. Tasa por la evaluación de ensayos clí"
     ]
   ],
   "ponentes": [
@@ -119155,6 +119371,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-62",
       "Artículo 62. Bienestar animal."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "poderla": [
@@ -121935,6 +122157,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-261-bis",
+      "Artículo 261 bis. Bonificaciones al tráfico marítimo in"
     ]
   ],
   "porteria": [
@@ -122765,6 +122993,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "portabilidad": [
@@ -125777,6 +126011,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
     ]
   ],
   "popa": [
@@ -125905,6 +126145,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-335",
+      "Artículo 335. Eslora y manga máxima o total."
     ]
   ],
   "pon": [
@@ -128177,6 +128429,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-60",
       "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-257",
+      "Artículo 257. Situaciones especiales."
     ]
   ],
   "pospone": [
@@ -130397,6 +130655,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-1999-10812",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "posologia": [
@@ -130713,6 +130983,54 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-1999-10812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1999-10812",
+      "title1",
+      "art-2",
+      "Artículo 2. Personalidad y ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-10812",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-10812",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
     ]
   ],
   "positrones": [
@@ -130953,6 +131271,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-1999-10812",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "porteadas": [
@@ -132419,6 +132755,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
     ]
   ],
   "porticos": [
@@ -133155,6 +133497,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-63",
       "Artículo 63. Posadas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "polluelos": [
@@ -135361,6 +135709,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-38",
+      "Artículo 38. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-283",
+      "Artículo 283. Hecho imponible."
     ]
   ],
   "potente": [
@@ -136449,6 +136809,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
     ]
   ],
   "polipos": [
@@ -140437,6 +140803,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "postgraduado": [
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
+    ]
+  ],
+  "policloriterfenilos": [
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
+    ]
+  ],
+  "porroig": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

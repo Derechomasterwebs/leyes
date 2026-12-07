@@ -21155,6 +21155,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-46",
       "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "obtendra": [
@@ -46897,6 +46903,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-68",
       "Artículo 68. Quórum y acuerdos."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-48",
+      "Artículo 48. Constitución."
     ]
   ],
   "observado": [
@@ -47589,6 +47601,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-50",
       "Artículo 50. Inspección."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-28",
+      "Artículo 28. Propiedad y responsabilidad."
     ]
   ],
   "obren": [
@@ -49237,6 +49255,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-123",
+      "Artículo 123. Debate y votación."
     ]
   ],
   "obligarse": [
@@ -52113,6 +52143,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-45",
       "Artículo 45. Criterios para la determinación de la comp"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-94",
+      "Artículo 94. Vacante de Alcalde pedáneo y Comisiones ge"
     ]
   ],
   "obtenerla": [
@@ -62001,6 +62037,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-45",
       "Artículo 45. Doble precio."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-36",
+      "Artículo 36. Normas especiales de gestión."
     ]
   ],
   "obstaculizada": [
@@ -63671,6 +63713,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-40",
+      "Artículo 40. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-53",
+      "Artículo 53. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-58",
+      "Artículo 58. Tanteo y retracto."
     ]
   ],
   "obsolescencia": [
@@ -65149,6 +65215,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-49",
       "Artículo 49. Objeto."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-113",
+      "Artículo 113. Junta de portavoces."
     ]
   ],
   "obstaculicen": [
@@ -65993,6 +66065,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Período transitorio."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-9",
+      "Artículo 9. Revocación."
     ]
   ],
   "obteniendo": [
@@ -68801,6 +68879,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-33",
       "Artículo 33. Contenido."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "obligacionistas": [
@@ -76155,6 +76239,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-32",
       "Artículo 32. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "obstativo": [
@@ -77249,6 +77339,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-15",
       "Artículo 15. Residencias de personas mayores."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "obtenerlo": [
@@ -77539,6 +77635,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-66",
       "Artículo 66. Anulación de la licencia de caza."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "obligacionista": [
@@ -81575,6 +81677,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-56",
       "Artículo 56. Autorización."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
     ]
   ],
   "objectos": [

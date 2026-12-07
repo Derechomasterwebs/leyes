@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title8",
+      "art-48",
+      "Artículo 48. Bases y tipos de gravamen."
     ]
   ],
   "kwe": [

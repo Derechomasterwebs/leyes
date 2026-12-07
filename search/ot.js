@@ -16969,6 +16969,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-68",
       "Artículo 68. Quórum y acuerdos."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-48",
+      "Artículo 48. Constitución."
     ]
   ],
   "otc": [
@@ -17379,6 +17385,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-28",
       "Artículo 28. Procedimiento de aprobación del gasto."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "otorgare": [

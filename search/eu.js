@@ -2893,6 +2893,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Servicio Andaluz de Empleo."
+    ],
+    [
+      "BOE-A-1999-10153",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "europeos": [
@@ -11961,6 +11967,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
     ]
   ],
   "eutanasicamente": [

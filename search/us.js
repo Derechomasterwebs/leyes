@@ -11055,6 +11055,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-16",
       "Artículo 16. Perros y gatos errantes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328",
+      "Artículo 328. Sujetos pasivos y responsables subsidiari"
     ]
   ],
   "usufructuario": [
@@ -12833,6 +12839,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "usual": [
@@ -15843,6 +15855,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-81",
       "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-173",
+      "Artículo 173. Prerrogativas."
     ]
   ],
   "usurpados": [
@@ -16243,6 +16261,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-34",
       "Artículo 34. Formas y efectos de la afectación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-178",
+      "Artículo 178. Alteración tácita."
     ]
   ],
   "usuj": [

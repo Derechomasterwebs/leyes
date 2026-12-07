@@ -45205,6 +45205,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios informadores."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-65",
+      "Artículo 65. Protección cautelar de los yacimientos."
     ]
   ],
   "impulsado": [
@@ -47955,6 +47961,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18",
       "Artículo 18. La condición del mediador familiar."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "implementen": [
@@ -63177,6 +63189,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-83",
       "Artículo 83. Funciones."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title8",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "imponerse": [
@@ -66823,6 +66841,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios de actuación."
     ]
   ],
   "impartiendo": [
@@ -71007,6 +71031,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "impuestos": [
@@ -74607,6 +74637,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-4",
+      "Artículo 388 sexdecies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-8",
+      "Artículo 388 vicies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-398",
+      "Artículo 398. Sujeto pasivo."
     ]
   ],
   "implicito": [
@@ -80231,6 +80279,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-94",
       "Artículo 94. Adjudicación del Haber social."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-39",
+      "Artículo 39. Imputación de responsabilidad."
     ]
   ],
   "imposible": [
@@ -88721,6 +88775,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-56",
       "Artículo 56. Planes de aprovechamiento integral."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title11",
+      "art-423",
+      "Artículo 423. Cuantía."
     ]
   ],
   "impedido": [
@@ -91729,6 +91789,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-44",
       "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-57",
+      "Artículo 57. Prescripción de las infracciones y sancion"
     ]
   ],
   "imposibilitada": [
@@ -92791,6 +92857,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Superficies excluidas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-183",
+      "Artículo 183. Aprovechamiento de los bienes comunales."
     ]
   ],
   "imperiosa": [
@@ -93147,6 +93219,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-29",
       "Artículo 29. Actividades sometidas a licencia o autoriz"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "impago": [
@@ -94399,6 +94477,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía y custodia de los artículos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-270",
+      "Artículo 270. Coordinación con otras tasas."
     ]
   ],
   "implicase": [
@@ -108857,6 +108941,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-23",
       "Artículo 23. Contenido de los planes acústicos municipa"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-82",
+      "Artículo 82. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "implicitas": [
@@ -109529,6 +109619,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-45",
+      "Artículo 45. Dispensa de la prestación de los servicios"
     ]
   ],
   "imperio": [
@@ -112409,6 +112505,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-41",
       "Artículo 41. Formación."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "implicado": [
@@ -115103,6 +115205,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-19",
       "Artículo 19. Características."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-172",
+      "Artículo 172. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-61",
+      "Artículo 61. Transmisión de bienes muebles incluidos en"
     ]
   ],
   "imputan": [
@@ -119861,6 +119975,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-113",
       "Artículo 113. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "imperantes": [
@@ -120047,6 +120167,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-159",
       "Artículo 159. Impugnación de actos y acuerdos locales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-148",
+      "Artículo 148. Impugnación de actos y acuerdos locales."
     ]
   ],
   "impartiran": [
@@ -121261,6 +121387,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-77",
       "Artículo 77. Responsabilidad."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-71",
+      "Artículo 71. Responsables."
     ]
   ],
   "imputara": [
@@ -124393,6 +124525,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-5",
       "Artículo 5. Limitaciones a las transferencias de crédit"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-221",
+      "Artículo 221. Bases, tipo de gravamen y cuantías mínima"
     ]
   ],
   "impropio": [
@@ -126425,6 +126563,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. De transparencia."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "imperativos": [
@@ -126553,6 +126697,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Competencias de la Junta de Extremadura"
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "impidieren": [
@@ -126763,6 +126913,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "impagos": [
@@ -131467,6 +131623,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
     ]
   ],
   "imponiendoles": [
@@ -132081,6 +132243,54 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-116",
       "Artículo 116. Responsabilidad de los miembros de la Com"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-8",
+      "Artículo 8. Período transitorio."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-36",
+      "Artículo 36. Número de miembros, grupos y porcentajes d"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-38",
+      "Artículo 38. Consejeros elegidos por los impositores y "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-41",
+      "Artículo 41. Requisitos para acceder al cargo."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-44",
+      "Artículo 44. Vacantes."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-53",
+      "Artículo 53. Elección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-55",
+      "Artículo 55. Requisitos, causas de inelegibilidad y de "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidad, infracciones y sanciones."
     ]
   ],
   "impositor": [
@@ -132119,6 +132329,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-43",
       "Artículo 43. Requisitos."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-41",
+      "Artículo 41. Requisitos para acceder al cargo."
     ]
   ],
   "impacten": [
@@ -132279,6 +132495,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-22",
       "Artículo 22. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-173",
+      "Artículo 173. Prerrogativas."
     ]
   ],
   "impugnantes": [
@@ -133855,6 +134077,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-288",
       "Artículo 288."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "imposibilitante": [
@@ -137447,6 +137675,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-71",
       "Artículo 71. Clasificación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "impermeabilizados": [
@@ -142497,6 +142731,20 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación."
+    ]
+  ],
+  "imprimidas": [
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-391-bis",
+      "Artículo 391 bis. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-2",
+      "Artículo 392 nonies. Expedición de la autorización para"
     ]
   ]
 };

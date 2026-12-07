@@ -3301,6 +3301,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-48",
       "Artículo 48. Subvenciones para fomentar la movilidad de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-361",
+      "Artículo 361. Hecho imponible."
     ]
   ],
   "aislada": [
@@ -6297,6 +6303,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones generales de las empresas dist"
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "airef": [

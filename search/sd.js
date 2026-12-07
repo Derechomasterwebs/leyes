@@ -65,6 +65,12 @@ window.BOE_SEARCH_SHARDS["sd"] = {
       "title4",
       "art-27",
       "Artículo 27. Eventos públicos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-bis",
+      "Artículo 343 bis. Tasa por la prestación de servicios r"
     ]
   ],
   "sdh": [

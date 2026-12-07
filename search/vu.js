@@ -2839,6 +2839,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-10",
       "Artículo 10. Condiciones de los establecimientos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
     ]
   ],
   "vulnera": [
@@ -4363,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title8",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "vulnerables": [
@@ -7293,6 +7305,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-83",
       "Artículo 83. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidad, infracciones y sanciones."
     ]
   ],
   "vuelta": [
@@ -9607,6 +9631,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-49",
       "Artículo 49. Informe del Consejo Autonómico para la Pro"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "vulcanologica": [
@@ -10573,6 +10603,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-15",
       "Artículo 15. Mantenimiento de la iniciativa en caso de "
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-27",
+      "Artículo 27. Tarifas especiales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
     ]
   ],
   "vuelen": [
@@ -12123,6 +12171,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos de las personas beneficiarias."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
     ]
   ],
   "vulneraren": [

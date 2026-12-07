@@ -1299,6 +1299,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
     ]
   ],
   "fletes": [
@@ -2071,6 +2077,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "flote": [
@@ -13155,6 +13173,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de vigilancia especial."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
     ]
   ],
   "flexibilizarse": [
@@ -17683,6 +17707,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "fljacion": [
@@ -17839,6 +17869,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "fleximetro": [
@@ -17953,6 +17989,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ]
+  ],
+  "fluentes": [
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ]
 };

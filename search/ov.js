@@ -963,6 +963,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "ovalos": [
@@ -1637,6 +1649,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición y organización."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title3",
+      "art-20",
+      "Artículo 20. Composición."
     ]
   ],
   "overa": [

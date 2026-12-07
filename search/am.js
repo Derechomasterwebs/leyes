@@ -975,6 +975,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-61",
       "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "amarre": [
@@ -1595,6 +1601,132 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-7",
+      "Artículo 7. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-21",
+      "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-31",
+      "Artículo 31. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-90",
+      "Artículo 90. Sujeto pasivo y responsables subsidiarios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-93",
+      "Artículo 93. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-94",
+      "Artículo 94. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-213",
+      "Artículo 213. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-280",
+      "Artículo 280. Solicitud de los servicios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-281",
+      "Artículo 281. Servicios e instalaciones de concesionari"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-ter",
+      "Artículo 328 ter. Autorización vinculada."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-336",
+      "Artículo 336. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "ambiente": [
@@ -22055,6 +22187,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Ámbito del proceso de funcionarización del"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-210",
+      "Artículo 210. Normas generales de la gestión indirecta."
     ]
   ],
   "ambulancia": [
@@ -27599,6 +27737,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "amparado": [
@@ -31369,6 +31513,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Amojonar los límites."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-19",
+      "Artículo 19. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-172",
+      "Artículo 172. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-173",
+      "Artículo 173. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-175",
+      "Artículo 175. Devengo."
     ]
   ],
   "amarres": [
@@ -31533,6 +31707,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-239",
+      "Artículo 239. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-242",
+      "Artículo 242. Exención."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "ambulante": [
@@ -32887,6 +33091,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-42",
       "Artículo 42. De la orden general de vedas y vedas singu"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-40",
+      "Artículo 40. Traslados y obras en inmuebles."
     ]
   ],
   "amplian": [
@@ -33491,6 +33701,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Limitaciones a las transferencias de crédit"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "amateur": [
@@ -38939,6 +39155,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los Ayuntamientos."
     ]
   ],
   "amigo": [
@@ -39629,6 +39851,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-37",
       "Artículo 37. Definición de las actuaciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-49",
+      "Artículo 49. Legitimación de expropiaciones."
     ]
   ],
   "amoniaco": [
@@ -40525,6 +40753,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
     ]
   ],
   "amenazadas": [
@@ -42271,6 +42505,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-37",
       "Artículo 37. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-8587",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo de Administración."
     ]
   ],
   "amistosas": [
@@ -43849,6 +44089,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-38",
       "Artículo 38. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los Ayuntamientos."
     ]
   ],
   "amonestaciones": [
@@ -44157,6 +44403,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-101",
       "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-232",
+      "Artículo 232. Prolongación del tiempo de atraque o fond"
     ]
   ],
   "amarrado": [
@@ -44249,6 +44501,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "amarra": [
@@ -44299,6 +44557,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-31",
       "Artículo 31. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "amenidad": [
@@ -45477,6 +45747,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Documentos para la integración ambiental."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la ordenación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-6",
+      "Artículo 6. Planificación de residuos."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "amplificacion": [
@@ -46775,6 +47063,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-53",
       "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
     ]
   ],
   "amnistiables": [
@@ -47047,6 +47341,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "aminometilfosfonico": [
@@ -47387,6 +47693,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "ampararon": [
@@ -51167,6 +51479,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "ambiciosas": [

@@ -1563,6 +1563,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-37",
       "Artículo 37. Ayudas a la construcción de embarcaciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
     ]
   ],
   "transporte": [
@@ -4257,6 +4275,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
     ]
   ],
   "trabajo": [
@@ -18529,6 +18559,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-48",
       "Artículo 48. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-257",
+      "Artículo 257. Situaciones especiales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-259",
+      "Artículo 259. Liquidación de la tasa."
     ]
   ],
   "transmita": [
@@ -28977,6 +29019,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-257",
+      "Artículo 257. Situaciones especiales."
     ]
   ],
   "transito": [
@@ -38769,6 +38829,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos y clases de traslados."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-18",
+      "Artículo 18. Limitaciones."
     ]
   ],
   "transferidas": [
@@ -45249,6 +45315,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-10153",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-1999-10153",
+      "title2",
+      "art-10",
+      "Artículo 10. Las Comisiones Ejecutivas Provinciales."
     ]
   ],
   "trabajadoras": [
@@ -47811,6 +47889,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-50",
       "Artículo 50. Condiciones de la autorización."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "tratamiento": [
@@ -58177,6 +58261,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Fundación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación."
     ]
   ],
   "transmisibles": [
@@ -74679,6 +74769,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-24",
       "Artículo 24. Vehículos de transporte."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Distancias."
     ]
   ],
   "tradicion": [
@@ -86955,6 +87051,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Órganos competentes."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-161",
+      "Artículo 161. De la coordinación de la actividad de las"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-75",
+      "Artículo 75. Bienes etnográficos inmateriales."
     ]
   ],
   "transcripcion": [
@@ -93019,6 +93127,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-12",
       "Artículo 12. Informe para la integración, transformació"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Transformación de cajas de ahorros en "
     ]
   ],
   "transformaciones": [
@@ -102527,6 +102641,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title4",
+      "art-99",
+      "Artículo 99. Régimen jurídico de la transferencia de co"
+    ],
+    [
+      "BOE-A-1999-10153",
+      "title4",
+      "art-14",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "transitorias": [
@@ -121135,6 +121261,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Clases de fusión."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-12",
+      "Artículo 12. Clases de fusión."
     ]
   ],
   "transformarlo": [
@@ -126557,6 +126689,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-70-quater",
+      "Artículo 70 quater. Cuantía."
     ]
   ],
   "trazado": [
@@ -127989,6 +128127,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-50",
       "Artículo 50. Transacciones y arbitraje."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-120",
+      "Artículo 120. Informes previos de adecuación a la legal"
     ]
   ],
   "traspasa": [
@@ -134071,6 +134215,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. De los sujetos protegidos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-34",
+      "Artículo 34. Tarifas especiales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
     ]
   ],
   "traductores": [
@@ -134369,6 +134531,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-52",
       "Artículo 52. Servicios prestados en los puertos de comp"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-15",
+      "Artículo 15. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-24",
+      "Artículo 24. Cuantía."
     ]
   ],
   "transportables": [
@@ -135326,6 +135500,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-1999-11708",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-6",
+      "Artículo 6. Potestad reglamentaria normativa."
+    ],
+    [
+      "BOE-A-1999-2946",
       "title1",
       "art-9",
       "Artículo 9. Medios personales."
@@ -137335,6 +137521,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
     ]
   ],
   "trayectos": [
@@ -139723,6 +139915,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-163-12",
       "Artículo 163 tricies. Condiciones para la aplicación de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-16",
+      "Artículo 103 tricies. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-16",
+      "Artículo 388 tricies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-15",
+      "Artículo 440 tricies. Exenciones."
     ]
   ],
   "transfronterizos": [
@@ -141181,6 +141391,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-29",
+      "Artículo 29. Devengo."
     ]
   ],
   "transportista": [
@@ -143508,6 +143724,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-1999-11708",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales."
+    ],
+    [
+      "BOE-A-1999-2946",
       "title1",
       "art-9",
       "Artículo 9. Medios personales."
@@ -146255,6 +146477,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-109",
       "Artículo 109. Informe anual."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407-bis",
+      "Artículo 407 bis. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quinquies",
+      "Artículo 408 quinquies. Exenciones y bonificaciones."
     ]
   ],
   "transitos": [
@@ -148523,6 +148757,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Registro de las quejas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-59",
+      "Artículo 59. Hecho imponible."
     ]
   ],
   "trabaja": [
@@ -150481,6 +150721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Condición de regresado o regresada."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-sexies",
+      "Artículo 142 sexies. Cuantías."
     ]
   ],
   "transmitidas": [
@@ -156043,6 +156289,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Centro de atención de llamadas de urgencia."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-117",
+      "Artículo 117. Orden del día."
     ]
   ],
   "traigan": [
@@ -157199,6 +157451,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios municipales obligatorios."
     ]
   ],
   "trajera": [
@@ -159735,6 +159999,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Subrogación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-24",
+      "Artículo 24. Bienes muebles vinculados."
     ]
   ],
   "trastornos": [
@@ -160783,6 +161053,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Áreas Territoriales de Prestación Conjunta"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-20",
+      "Artículo 20. Naturaleza y objetivos."
     ]
   ],
   "transcendencia": [
@@ -161265,6 +161541,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-40",
+      "Artículo 40. Medidas provisionales."
     ]
   ],
   "transforman": [
@@ -161417,6 +161699,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-375",
+      "Artículo 375. Cuantía."
     ]
   ],
   "transmitirlos": [
@@ -169757,6 +170045,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-40",
       "Artículo 40. Asociaciones pesqueras de carácter comerci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-375",
+      "Artículo 375. Cuantía."
     ]
   ],
   "trashumante": [
@@ -171003,6 +171297,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-19",
       "Artículo 19. Pérdida de la condición de carretera."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title7",
+      "art-55",
+      "Artículo 55. Definiciones."
     ]
   ],
   "tranquilo": [
@@ -173673,6 +173973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Sujetos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos de tanteo y retracto."
     ]
   ],
   "trabajase": [
@@ -174659,6 +174965,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-259",
+      "Artículo 259. Liquidación de la tasa."
     ]
   ],
   "transferira": [
@@ -175799,6 +176111,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Estatutos de una organización interprofesio"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "transformadora": [
@@ -177227,6 +177545,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-16",
       "Artículo 16. Actuaciones en las carreteras."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-65",
+      "Artículo 65. Protección cautelar de los yacimientos."
     ]
   ],
   "trenes": [
@@ -178119,6 +178443,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-3",
+      "Artículo 3. Las carreteras y sus clases."
     ]
   ],
   "transportan": [
@@ -178415,6 +178745,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title25",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
     ]
   ],
   "transbordando": [
@@ -180039,6 +180375,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Superficies incluidas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-87",
+      "Artículo 87. Creación y disolución."
     ]
   ],
   "transmitirlas": [
@@ -184329,6 +184671,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen de los derechos económicos de la H"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligación de información a la Administrac"
     ]
   ],
   "transcedencia": [
@@ -185223,6 +185571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a ser oído."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-21",
+      "Artículo 21. Transmisión «mortis causa»."
     ]
   ],
   "traducciones": [
@@ -187427,6 +187781,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "traslacional": [
@@ -188257,6 +188617,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Comisión Aragonesa de Hemoterapia."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-359",
+      "Artículo 359. Cuantía."
     ]
   ],
   "transfusional": [
@@ -189035,6 +189401,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. De los traductores y traductoras."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
     ]
   ],
   "traducidos": [
@@ -189381,6 +189753,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-32",
       "Artículo 32. Ventas de promoción."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-13",
+      "Artículo 13. Iniciativa para la alteración de términos "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "tra": [
@@ -190033,6 +190417,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Declaración de desembarque o transbordo."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-14",
+      "Artículo 14. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-260",
+      "Artículo 260. Concesiones administrativas."
     ]
   ],
   "transbordado": [
@@ -191565,6 +191973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Ampliación del plazo de reinversión en los"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
     ]
   ],
   "transmisoras": [
@@ -192643,6 +193057,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-3",
+      "Artículo 3. Alcance de las competencias que se transfie"
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
     ]
   ],
   "transformara": [
@@ -194421,6 +194847,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title8",
+      "art-253",
+      "Artículo 253. Agrupaciones de personal con sede adminis"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-122-bis",
+      "Artículo 122 bis. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-223",
+      "Artículo 223. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
     ]
   ],
   "traducen": [
@@ -195709,6 +196159,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "trasmitidas": [
@@ -196731,6 +197187,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-65",
       "Artículo 65. Utilización de las carreteras en tramos ur"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-336",
+      "Artículo 336. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguridad viaria."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-22",
+      "Artículo 22. Acuerdos de cooperación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-33",
+      "Artículo 33. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
     ]
   ],
   "tractor": [
@@ -197271,6 +197757,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-13",
+      "Artículo 13. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-24",
+      "Artículo 24. Aguas de alta montaña y aguas habitadas po"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-134",
+      "Artículo 134. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-136",
+      "Artículo 136. Cuantía."
     ]
   ],
   "traviesas": [
@@ -199041,6 +199551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-99",
       "Artículo 99. Responsabilidad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
     ]
   ],
   "trashumantes": [
@@ -202215,6 +202731,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
     ]
   ],
   "trasponer": [
@@ -203245,6 +203767,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-30",
       "Artículo 30. Servicios de traducción."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-77",
+      "Artículo 77. Cuantía."
     ]
   ],
   "trabe": [
@@ -203791,6 +204319,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-56",
       "Artículo 56. Toma de muestras."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-133",
+      "Artículo 133. Libro de Actas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-134",
+      "Artículo 134. Libro de Decretos y Resoluciones."
     ]
   ],
   "tranjeros": [
@@ -204503,6 +205043,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title18",
       "art-2-14",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-68",
+      "Artículo 68. Intervenciones ilegales."
     ]
   ],
   "tracion": [
@@ -207605,6 +208151,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "trasfronterizos": [
@@ -208837,6 +209389,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-35",
+      "Artículo 35. Tarifas incrementadas."
     ]
   ],
   "transmitirles": [
@@ -210361,6 +210919,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-193",
       "Artículo 193. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-213",
+      "Artículo 213. Cuantía."
     ]
   ],
   "transitaria": [
@@ -210419,6 +210983,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-27",
+      "Artículo 27. Tarifas especiales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
     ]
   ],
   "transregionales": [
@@ -212397,6 +212973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "transcriben": [
@@ -213195,6 +213777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "traeking": [
@@ -214693,6 +215281,46 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-24",
       "Artículo 24. Apuestas."
+    ]
+  ],
+  "tratamietos": [
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ]
+  ],
+  "tresedades": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
+  ],
+  "trigesimoprimero": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
+    ]
+  ],
+  "triquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-27",
+      "Artículo 388 triquadragies. Bonificaciones."
+    ]
+  ],
+  "transposiciones": [
+    [
+      "BOE-A-1999-2944",
+      "title15",
+      "art-460",
+      "Artículo 460. Exención."
     ]
   ]
 };

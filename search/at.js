@@ -1949,6 +1949,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-270",
+      "Artículo 270. Coordinación con otras tasas."
     ]
   ],
   "atraque": [
@@ -10099,6 +10123,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-95",
       "Artículo 95. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación."
     ]
   ],
   "atender": [
@@ -18755,6 +18785,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-21",
       "Artículo 21. Elección del Consejo Comarcal."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación de las Administraci"
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title7",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "atribuira": [
@@ -28981,6 +29023,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "atribuibles": [
@@ -38953,6 +39001,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Catálogo Regional de Patrimonio Arquitectón"
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "atenuando": [
@@ -42871,6 +42925,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-1999-10812",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "atraviesen": [
@@ -44385,6 +44445,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-282",
+      "Artículo 282. Embarcaciones ligeras."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343",
+      "Artículo 343. Retirada de embarcaciones o de vehículos "
     ]
   ],
   "atribuirla": [
@@ -44851,6 +44923,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-44",
       "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-147",
+      "Artículo 147. Requerimiento de anulación."
     ]
   ],
   "atendiera": [
@@ -49939,6 +50017,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-291",
+      "Artículo 291. Hecho imponible."
     ]
   ],
   "atraquen": [
@@ -50013,6 +50121,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
     ]
   ],
   "atracaderos": [
@@ -50155,6 +50275,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-234",
+      "Artículo 234. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
     ]
   ],
   "atracada": [
@@ -51157,6 +51301,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-24",
       "Artículo 24. Urbanismo."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinaciones y documentación."
     ]
   ],
   "atrapar": [
@@ -57111,6 +57261,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "atmb": [
@@ -58577,6 +58733,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "atracan": [
@@ -58881,6 +59043,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-181",
       "Artículo 181. Adscripción y aportación de bienes a orga"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-181",
+      "Artículo 181. Adscripción y aportación de bienes a orga"
     ]
   ],
   "atraigan": [
@@ -59105,6 +59273,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "atontar": [
@@ -59471,6 +59645,22 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "atracasen": [
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifas incrementadas y normas de aplicaci"
+    ]
+  ],
+  "atarrayas": [
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ]
 };

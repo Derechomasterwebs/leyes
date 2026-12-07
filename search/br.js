@@ -9493,6 +9493,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "brucella": [
@@ -11483,6 +11489,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición."
+    ]
+  ],
+  "bruixa": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ]
 };

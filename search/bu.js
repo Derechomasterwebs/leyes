@@ -6689,6 +6689,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-56",
       "Artículo 56. Equipaje de mano."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
     ]
   ],
   "buceo": [
@@ -10819,6 +10831,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-42",
       "Artículo 42. Explotación de los recursos específicos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-quater",
+      "Artículo 392 quater. Tasa por la expedición del certifi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-quinquies",
+      "Artículo 392 quinquies. Tasa por la expedición de la li"
     ]
   ],
   "buscada": [
@@ -15121,6 +15145,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "burla": [
@@ -16181,6 +16211,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title22",
       "art-24-5",
       "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-sexies",
+      "Artículo 392 sexies. Tasa por la expedición, renovación"
     ]
   ],
   "buhardillas": [
@@ -17533,6 +17569,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición."
+    ]
+  ],
+  "buso": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ]
+  ],
+  "bulleti": [
+    [
+      "BOE-A-1999-2776",
+      "title7",
+      "art-21",
+      "Artículo 21."
     ]
   ]
 };

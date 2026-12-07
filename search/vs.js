@@ -198,5 +198,13 @@ window.BOE_SEARCH_SHARDS["vs"] = {
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
     ]
+  ],
+  "vss": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

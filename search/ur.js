@@ -12737,6 +12737,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación de nuevos municipios."
     ]
   ],
   "url": [
@@ -20923,6 +20929,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-210",
       "Artículo 210. Clases de convenios."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-59",
+      "Artículo 59. Coordinación con la normativa urbanística."
     ]
   ],
   "urinarios": [

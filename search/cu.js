@@ -31945,6 +31945,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "cumplan": [
@@ -76519,6 +76525,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-106",
+      "Artículo 106. Cuantías."
     ]
   ],
   "cubiertos": [
@@ -83105,6 +83117,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-62",
       "Artículo 62. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento para la distribución del Fon"
     ]
   ],
   "cumplimentarse": [
@@ -83925,6 +83943,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Fomento y participación de la Comunidad de "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-86",
+      "Artículo 86. Inventario del museo."
     ]
   ],
   "cuartas": [
@@ -84641,6 +84665,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-43-bis",
       "Artículo 43 bis. Asamblea General de Delegados."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "curador": [
@@ -90459,6 +90495,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-34",
       "Artículo 34. Falta de colaboración."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-136",
+      "Artículo 136. Revisión de actos y acuerdos."
     ]
   ],
   "cuantitativas": [
@@ -90965,6 +91007,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "cualitativas": [
@@ -94583,6 +94631,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-86",
       "Artículo 86. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-98",
+      "Artículo 98. Cuantía."
     ]
   ],
   "cuidar": [
@@ -96705,6 +96759,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Reglas relativas a la acumulación de cuotas"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-79",
+      "Artículo 79. Museos concertados."
     ]
   ],
   "curve": [
@@ -104825,6 +104885,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-26",
       "Artículo 26. Configuración de la red sociosanitaria."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-44",
+      "Artículo 44. Vacantes."
     ]
   ],
   "cubre": [
@@ -106465,6 +106531,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-61",
       "Artículo 61. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "cuartel": [
@@ -109393,6 +109465,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-30",
       "Artículo 30. De la promoción de la cultura para los niñ"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "cuidando": [
@@ -111465,6 +111543,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title8",
+      "art-48",
+      "Artículo 48. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "cup": [
@@ -113209,6 +113299,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-82",
       "Artículo 82. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la escritura fundaciona"
     ]
   ],
   "cuatrienal": [
@@ -113973,6 +114069,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación de la cooperación para el des"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-89",
+      "Artículo 89. Subvenciones a particulares."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-94",
+      "Artículo 94. Directrices de Ordenación del Patrimonio H"
     ]
   ],
   "cuadriciclos": [
@@ -114813,6 +114921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Registro de museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-85",
+      "Artículo 85. Control de los fondos museísticos."
     ]
   ],
   "cuestionada": [
@@ -117811,6 +117925,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-24",
       "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "cualitativamente": [
@@ -121265,6 +121385,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "cuantificara": [
@@ -121495,6 +121627,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-252",
       "Artículo 252. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-11",
+      "Artículo 11. Indicadores de saneamiento económico-finan"
     ]
   ],
   "cuidarla": [
@@ -122413,6 +122551,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-71",
       "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-110",
+      "Artículo 110. Responsabilidad."
     ]
   ],
   "cumulativa": [
@@ -123023,6 +123167,72 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-88",
       "Artículo 88. Normas generales."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Destino de los excedentes y obra benéfico-"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-34",
+      "Artículo 34. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-36",
+      "Artículo 36. Número de miembros, grupos y porcentajes d"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-48",
+      "Artículo 48. Constitución."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-52",
+      "Artículo 52. Composición."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-53",
+      "Artículo 53. Elección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-62",
+      "Artículo 62. Composición."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-ter",
+      "Artículo 67 ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-quater",
+      "Artículo 67 quáter. Derechos de representación de los c"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-quinquies",
+      "Artículo 67 quinquies. Derecho a impugnar los acuerdos "
     ]
   ],
   "cuidadores": [
@@ -124601,6 +124811,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-71",
       "Artículo 71. Contabilidad."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la escritura fundaciona"
     ]
   ],
   "cumpliesen": [
@@ -126807,6 +127023,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "custodiadas": [
@@ -127297,6 +127519,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-73-bis",
       "Artículo 73 bis. Cálculo del importe máximo distribuibl"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "cualitativo": [
@@ -129921,6 +130155,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-12",
       "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "cud": [
@@ -130935,6 +131175,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-105",
       "Artículo 105. Modificación del capítulo XIX del título "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-140",
+      "Artículo 140. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-204",
+      "Artículo 204. Cuantía."
     ]
   ],
   "cumpiimiento": [
@@ -131303,6 +131555,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "cultivar": [
@@ -131867,6 +132125,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de carácter económico, financi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater",
+      "Artículo 103 quater. Cuantía."
     ]
   ],
   "cuero": [
@@ -132771,6 +133035,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-60",
       "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-99",
+      "Artículo 99. Sanciones."
     ]
   ],
   "cumplliesen": [
@@ -133261,6 +133531,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411",
+      "Artículo 411. Cuantía."
     ]
   ],
   "curricaneros": [
@@ -135663,6 +135939,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-67",
       "Artículo 67. Funcionamiento y derecho de asistencia."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-54",
+      "Artículo 54. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-55",
+      "Artículo 55. Requisitos, causas de inelegibilidad y de "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Derechos de representación de los cuot"
     ]
   ],
   "cumulonimbo": [
@@ -136503,6 +136797,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
     ]
   ],
   "cultual": [

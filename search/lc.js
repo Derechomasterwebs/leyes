@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["lc"] = {
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
+  ],
+  "lcs": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

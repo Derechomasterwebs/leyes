@@ -38613,6 +38613,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-21",
       "Artículo 21. Acceso a una vivienda temporal."
+    ],
+    [
+      "BOE-A-1999-8586",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "test": [
@@ -47303,6 +47309,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-21",
       "Artículo 21. Contrato-programa."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de los museos públicos."
     ]
   ],
   "tematica": [
@@ -55043,6 +55055,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-63",
       "Artículo 63. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title8",
+      "art-250",
+      "Artículo 250. Personal eventual."
     ]
   ],
   "temas": [
@@ -62733,6 +62751,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-25-bis",
       "Artículo 25 bis. Concursos desarrollados en medios de c"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "terminando": [
@@ -71993,6 +72023,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-458-ter",
+      "Artículo 458 ter. Sujeto pasivo."
     ]
   ],
   "telematicamente": [
@@ -75383,6 +75419,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-109",
       "Artículo 109. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "terreno": [
@@ -80613,6 +80655,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title19",
       "art-72",
       "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "tenedores": [
@@ -84897,6 +84945,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de vigilancia especial."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "tema": [
@@ -85661,6 +85715,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. De la investigación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-154",
+      "Artículo 154. Asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-101",
+      "Artículo 101. Procedimiento y competencias."
     ]
   ],
   "termica": [
@@ -88495,6 +88561,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-ter-2",
+      "Artículo 103 terdecies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-2",
+      "Artículo 388 terdecies. Cuantía."
     ]
   ],
   "telefonos": [
@@ -90021,6 +90099,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-529-ter-3",
       "Artículo 529 tervicies. Reglas de cálculo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-ter-3",
+      "Artículo 103 tervicies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-3",
+      "Artículo 388 tervicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-ter",
+      "Artículo 440 tervicies. Devengo."
     ]
   ],
   "temperaturas": [
@@ -91689,6 +91785,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-43",
       "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "terminal": [
@@ -92623,6 +92725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-257",
+      "Artículo 257. Situaciones especiales."
     ]
   ],
   "temario": [
@@ -102005,6 +102113,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Órganos de corporación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-28",
+      "Artículo 28. Órganos municipales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-30",
+      "Artículo 30. El Alcalde y sus atribuciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-32",
+      "Artículo 32. Los Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-33",
+      "Artículo 33. Delegaciones del Alcalde."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "teruel": [
@@ -102409,6 +102547,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-48",
       "Artículo 48. Órganos competentes para la imposición de "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-43",
+      "Artículo 43. Especialidades competenciales de ciertos m"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-72",
+      "Artículo 72. Principios generales."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión del Plan General de Carreteras de"
     ]
   ],
   "tendente": [
@@ -105331,6 +105487,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-20",
       "Artículo 20. Centros recreativos turísticos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
     ]
   ],
   "tensiones": [
@@ -111671,6 +111833,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-36",
       "Artículo 36. Prevención ambiental."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "tendidos": [
@@ -118905,6 +119073,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-12",
       "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "telemandado": [
@@ -121635,6 +121809,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "tenerife": [
@@ -125545,6 +125725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-38",
       "Artículo 38. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-35",
+      "Artículo 35. Depósitos de medicamentos."
     ]
   ],
   "teniendola": [
@@ -125723,6 +125909,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación de la Ley 9/2001, de 17 de ju"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
     ]
   ],
   "teletransmision": [
@@ -126807,6 +126999,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-104",
       "Artículo 104. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
     ]
   ],
   "tendiera": [
@@ -130331,6 +130529,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-31",
       "Artículo 31. Del tercer nivel."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
     ]
   ],
   "televisivos": [
@@ -137591,6 +137795,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-109",
+      "Artículo 109. Retribuciones y compensaciones económicas"
     ]
   ],
   "temple": [
@@ -138259,6 +138469,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-7",
       "Artículo 7. Características de las materias primas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "tele": [
@@ -139101,6 +139317,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 10/1998, de 5 de dic"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-20",
+      "Artículo 20. Naturaleza y objetivos."
     ]
   ],
   "tecnicojuridicas": [
@@ -141763,6 +141985,58 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ]
+  ],
+  "tenpc": [
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-7",
+      "Artículo 7. Superficie declarada espacio natural proteg"
+    ]
+  ],
+  "tertricies": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-ter-4",
+      "Artículo 103 tertricies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-4",
+      "Artículo 388 tertricies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-ter-2",
+      "Artículo 440 tertricies. Devengo."
+    ]
+  ],
+  "terquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-5",
+      "Artículo 388 terquinquagies. Devengo y pago."
+    ]
+  ],
+  "tersexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-6",
+      "Artículo 388 tersexagies. Hecho imponible."
+    ]
+  ],
+  "tecleado": [
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-443",
+      "Artículo 443. Cuantía."
     ]
   ]
 };

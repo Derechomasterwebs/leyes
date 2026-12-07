@@ -30489,6 +30489,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-56",
       "Artículo 56. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "evitan": [
@@ -31105,6 +31111,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Técnicas de fiscalización."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-23",
+      "Artículo 23. Determinaciones y documentación."
     ]
   ],
   "evacue": [
@@ -32961,6 +32973,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-75",
       "Artículo 75. De la adopción internacional."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
     ]
   ],
   "eventualidad": [
@@ -34901,6 +34925,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "evocacion": [
@@ -35847,6 +35877,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho de participación, asociación y reu"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección integral."
     ]
   ],
   "evolucionen": [
@@ -36407,6 +36443,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-61",
+      "Artículo 61. Transmisión de bienes muebles incluidos en"
     ]
   ],
   "evaporaciones": [

@@ -483,6 +483,12 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title3",
       "art-28",
       "Artículo 28. Refinanciación de activos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "ppis": [

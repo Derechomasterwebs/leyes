@@ -48029,6 +48029,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-76",
+      "Artículo 76. Museos."
     ]
   ],
   "organizaran": [
@@ -53057,6 +53063,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-17",
+      "Artículo 17. Programas de reorganización del territorio"
     ]
   ],
   "oro": [
@@ -55723,6 +55735,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-127",
+      "Artículo 127. Ruegos y preguntas."
     ]
   ],
   "oral": [
@@ -64689,6 +64707,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-79",
       "Artículo 79. Régimen de Seguridad Social."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ordenaran": [
@@ -65495,6 +65519,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-59",
       "Artículo 59. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-55",
+      "Artículo 55. Autorización previa."
     ]
   ],
   "ornamentacion": [
@@ -67683,6 +67713,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Obras de reforma y renovación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido básico."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipos de intervención."
     ]
   ],
   "ornamental": [
@@ -74125,6 +74167,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
     ]
   ],
   "ordenaciones": [
@@ -74391,6 +74439,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-60",
       "Artículo 60. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-52",
+      "Artículo 52. Imposición de limitaciones y de condicione"
     ]
   ],
   "organizadoras": [
@@ -76093,6 +76153,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-16",
       "Artículo 16. Obligaciones de los espectadores y asisten"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-2",
+      "Artículo 343 nonies. Tasa por la autorización o la reso"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-9",
+      "Artículo 343 unvicies. Tasa por la autorización o la re"
     ]
   ],
   "organizada": [
@@ -78557,6 +78629,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-53",
+      "Artículo 53. Órdenes de ejecución."
     ]
   ],
   "ordeno": [
@@ -78949,6 +79033,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-14",
       "Artículo 14. Excepciones a la compensación del trabajo "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-442",
+      "Artículo 442. Sujetos pasivos."
     ]
   ],
   "originaran": [
@@ -81419,6 +81509,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinaciones."
     ]
   ],
   "originando": [
@@ -81621,6 +81717,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-22",
       "Artículo 22. Protección de los menores."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-47",
+      "Artículo 47. Señalización orientativa e informativa."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-6",
+      "Artículo 6. Grado de aplicación."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-11",
+      "Artículo 11. Documentación."
     ]
   ],
   "orquesta": [
@@ -82619,6 +82733,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-16-bis",
       "Artículo 16 bis. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-55",
+      "Artículo 55. Autorización previa."
     ]
   ],
   "orientativo": [
@@ -83389,6 +83509,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de adjudicación. Pliego de c"
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "ornamentales": [
@@ -84577,6 +84703,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-12",
       "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "orga": [
@@ -87207,6 +87339,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los colegios."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "origenes": [
@@ -87995,6 +88133,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-108",
       "Artículo 108. Servicios de mediación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-60",
+      "Artículo 60. Bienes integrantes."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-65",
+      "Artículo 65. Patrimonio paleontológico y arqueológico."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligación de información a la Administrac"
     ]
   ],
   "orlada": [
@@ -89513,6 +89669,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-24",
+      "Artículo 24. Aguas de alta montaña y aguas habitadas po"
     ]
   ],
   "ortodoxa": [
@@ -90489,6 +90651,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-11",
+      "Artículo 11. Distancias."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-16",
+      "Artículo 16. Cotos de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-43",
+      "Artículo 43. Autorización."
     ]
   ],
   "orece": [
@@ -91583,6 +91763,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-376",
       "Artículo 376. Designación en atención al número de voto"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "organizo": [
@@ -92545,6 +92731,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones."
     ]
   ],
   "ordenarlo": [
@@ -94297,6 +94489,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "ortoprotesis": [
@@ -96279,6 +96477,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-27",
       "Artículo 27. Criterios de planificación."
+    ]
+  ],
+  "ortoproteticos": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-359",
+      "Artículo 359. Cuantía."
     ]
   ]
 };

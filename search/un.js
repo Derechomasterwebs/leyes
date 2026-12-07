@@ -32741,6 +32741,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-undecies",
+      "Artículo 103 undecies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-undecies",
+      "Artículo 142 undecies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-undecies",
+      "Artículo 343 undecies. Tasa por la utilización de la pa"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-undecies",
+      "Artículo 388 undecies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-undecies",
+      "Artículo 392 undecies. Tasa por la tramitación de las s"
     ]
   ],
   "unvicies": [
@@ -32779,6 +32809,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title15",
       "art-529-9",
       "Artículo 529 unvicies. Publicación de información sobre"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-9",
+      "Artículo 103 unvicies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-9",
+      "Artículo 343 unvicies. Tasa por la autorización o la re"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-9",
+      "Artículo 388 unvicies. Cuantía y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-8",
+      "Artículo 440 unvicies. Base imponible."
     ]
   ],
   "untricies": [
@@ -32787,6 +32841,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-163-13",
       "Artículo 163 untricies. Requisitos objetivos de aplicac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-17",
+      "Artículo 103 untricies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-17",
+      "Artículo 388 untricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-16",
+      "Artículo 440 untricies. Sujeto pasivo."
     ]
   ],
   "unificado": [
@@ -36491,6 +36563,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-9",
+      "Artículo 9. Supuestos de incorporación o fusión de muni"
     ]
   ],
   "unicas": [
@@ -38007,6 +38085,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-92",
       "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación e información mutua."
     ]
   ],
   "unira": [
@@ -42281,6 +42365,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-22",
       "Artículo 22. Los cooperantes."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-7",
+      "Artículo 7. Redes de carreteras."
     ]
   ],
   "unicliente": [
@@ -42755,6 +42845,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-217",
       "Artículo 217. Destino."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
     ]
   ],
   "uniformados": [
@@ -43117,6 +43213,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "unoosa": [
@@ -43702,6 +43804,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
     ],
     [
       "BOE-A-2002-1996",
+      "title4",
+      "art-18",
+      "Artículo 18. Tesorería."
+    ],
+    [
+      "BOE-A-1999-10153",
       "title4",
       "art-18",
       "Artículo 18. Tesorería."
@@ -44309,6 +44417,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-143",
       "Artículo 143. Contenido documental del proyecto de repa"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-8",
+      "Artículo 8. Titularidad."
     ]
   ],
   "unificables": [
@@ -44749,6 +44863,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "unquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-25",
+      "Artículo 388 unquadragies. Sujetos pasivos."
+    ]
+  ],
+  "unquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-34",
+      "Artículo 388 unquinquagies. Sujetos pasivos."
+    ]
+  ],
+  "unsexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-42",
+      "Artículo 388 unsexagies. Bonificaciones."
     ]
   ]
 };

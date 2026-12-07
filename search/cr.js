@@ -29235,6 +29235,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-33",
       "Artículo 33. Facultades."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-329",
+      "Artículo 329. Gestión."
     ]
   ],
   "crmf": [
@@ -29529,6 +29535,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-3",
+      "Artículo 3. Las carreteras y sus clases."
     ]
   ],
   "criminales": [
@@ -31483,6 +31495,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-21",
       "Artículo 21. Elección del Consejo Comarcal."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-81",
+      "Artículo 81. Constitución de las mancomunidades y de su"
     ]
   ],
   "creaciones": [
@@ -31899,6 +31917,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-75",
+      "Artículo 75. Bienes etnográficos inmateriales."
     ]
   ],
   "creibles": [
@@ -32547,6 +32577,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-22",
       "Artículo 22. Libros de registro e inventario de fondos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-85",
+      "Artículo 85. Control de los fondos museísticos."
     ]
   ],
   "creciente": [
@@ -40575,6 +40611,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-3",
+      "Artículo 3. Las carreteras y sus clases."
     ]
   ],
   "cronologica": [
@@ -42471,6 +42513,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-16",
+      "Artículo 16. Exenciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-332",
+      "Artículo 332. Cruceros turísticos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-8",
+      "Artículo 343 vicies. Tasa por la prestación del servici"
     ]
   ],
   "creo": [
@@ -43513,6 +43585,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-276",
+      "Artículo 276. Incompatibilidad con otras tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-332",
+      "Artículo 332. Cruceros turísticos."
     ]
   ],
   "creativos": [
@@ -45451,6 +45553,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho a la libertad ideológica, religios"
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "criador": [
@@ -47495,6 +47603,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-42",
       "Artículo 42. Actividades de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "cristianas": [
@@ -49137,6 +49251,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-98",
       "Artículo 98. Resolución sobre idoneidad."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
     ]
   ],
   "crt": [
@@ -49423,6 +49543,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-163",
       "Artículo 163. Cuota."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-351",
+      "Artículo 351. Cuantía."
     ]
   ],
   "crearen": [
@@ -49957,6 +50083,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-50",
       "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido básico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "credios": [
@@ -50459,6 +50597,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "cronicidades": [
@@ -51199,6 +51343,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Ámbito."
+    ]
+  ],
+  "crecera": [
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-33",
+      "Artículo 33. Organización."
+    ]
+  ],
+  "credos": [
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-78",
+      "Artículo 78. Consejo Aragonés del Patrimonio Cultural."
     ]
   ]
 };

@@ -1895,6 +1895,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
     ]
   ],
   "bonificaciones": [
@@ -9173,6 +9191,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-15",
       "Artículo 15. Áreas Naturales de Especial Interés."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "botella": [
@@ -13741,6 +13771,66 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimientos de dispensación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title1",
+      "art-2",
+      "Artículo 2. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-39",
+      "Artículo 39. Funciones del Departamento de Sanidad, Bie"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title3",
+      "art-40",
+      "Artículo 40. Distribución."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title8",
+      "art-47",
+      "Artículo 47. Régimen de Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "bocas": [
@@ -14459,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "bomberos": [
@@ -16095,6 +16191,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "bombas": [
@@ -17967,6 +18075,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "bonn": [
@@ -18573,6 +18693,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "bolsos": [
@@ -19133,6 +19259,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-228",
+      "Artículo 228. Sujeto pasivo y responsables."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ],
   "boya": [
@@ -19189,6 +19345,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ],
   "botanico": [
@@ -20831,6 +21011,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "boleto": [
@@ -21903,6 +22089,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "bonificarse": [
@@ -23279,6 +23471,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-41",
       "Artículo 41. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "borrado": [
@@ -23603,6 +23813,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "borrones": [
@@ -24713,6 +24929,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas de acción positiva en favor de la "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407-bis",
+      "Artículo 407 bis. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quinquies",
+      "Artículo 408 quinquies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411-bis",
+      "Artículo 411 bis. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-415-bis",
+      "Artículo 415 bis. Exenciones y bonificaciones."
     ]
   ],
   "bombon": [
@@ -25365,6 +25605,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-16",
       "Artículo 16. Casinos de juego."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "borgona": [
@@ -26453,6 +26699,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-33",
       "Artículo 33. Beneficios fiscales aplicables a tasas por"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
     ]
   ],
   "borm": [
@@ -26791,6 +27043,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-104",
       "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-94",
+      "Artículo 94. Devengo."
     ]
   ],
   "bodyboard": [
@@ -27149,6 +27407,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Segregación de fincas."
+    ]
+  ],
+  "boston": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
+  ],
+  "bolitgera": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ]
 };

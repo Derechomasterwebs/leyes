@@ -143,6 +143,12 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-334",
+      "Artículo 334. Arqueo bruto."
     ]
   ],
   "short": [

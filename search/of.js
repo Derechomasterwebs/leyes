@@ -25255,6 +25255,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title4",
+      "art-43",
+      "Artículo 43. Dispensación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title5",
+      "art-44",
+      "Artículo 44. Información, promoción y publicidad."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "oferte": [
@@ -25999,6 +26041,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-12",
       "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title8",
+      "art-246",
+      "Artículo 246. Selección."
     ]
   ],
   "ofendido": [

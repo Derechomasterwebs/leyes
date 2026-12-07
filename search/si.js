@@ -17609,6 +17609,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de los artículos 48 y 49 de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-257",
+      "Artículo 257. Situaciones especiales."
     ]
   ],
   "simulacion": [
@@ -38193,6 +38199,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title5",
+      "art-16",
+      "Artículo 16. Colegiación."
     ]
   ],
   "sigilo": [
@@ -42813,6 +42825,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Patrimonio y fondo mutual."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguridad viaria."
     ]
   ],
   "significativas": [
@@ -46471,6 +46489,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-60",
+      "Artículo 60. Procedimiento."
     ]
   ],
   "similares": [
@@ -49611,6 +49635,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-241",
       "Artículo 241. Actuaciones terminadas sin licencia u ord"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "singularidad": [
@@ -65763,6 +65793,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-38",
       "Artículo 38. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "significativamente": [
@@ -72277,6 +72313,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-38",
       "Artículo 38. De la financiación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
     ]
   ],
   "sistemicos": [
@@ -75789,6 +75831,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Período electoral."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
     ]
   ],
   "signo": [
@@ -77439,6 +77487,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-35",
+      "Artículo 35. Rótulos de obra."
     ]
   ],
   "sirvieren": [
@@ -79911,6 +79971,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "simplificada": [
@@ -82399,6 +82465,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-126",
       "Artículo 126. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidad, infracciones y sanciones."
     ]
   ],
   "significa": [
@@ -86771,6 +86843,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15. Órganos de gobierno de las Cajas de Ahorro"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-95",
+      "Artículo 95. Normas peculiares y su modificación."
     ]
   ],
   "siguiere": [
@@ -88289,6 +88367,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los Ayuntamientos."
     ]
   ],
   "situarles": [
@@ -89881,6 +89965,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-66",
       "Artículo 66. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-33",
+      "Artículo 33. Organización."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "sincrona": [
@@ -90475,6 +90571,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras vías."
     ]
   ],
   "simulaciones": [
@@ -92889,6 +93009,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
     ]
   ],
   "siguieran": [
@@ -95483,6 +95609,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-77",
       "Artículo 77. Prevención de riesgos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "sistematizar": [
@@ -97745,6 +97877,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "sienten": [
@@ -99645,6 +99783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-29",
       "Artículo 29. Atención Hospitalaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411",
+      "Artículo 411. Cuantía."
     ]
   ],
   "sindromes": [
@@ -100687,6 +100831,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-138",
       "Artículo 138. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "sinergistas": [
@@ -102455,6 +102605,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Proyectos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-68",
+      "Artículo 68. De la asistencia jurídico-administrativa."
     ]
   ],
   "sintetizadas": [
@@ -102971,6 +103127,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-87",
       "Artículo 87. Contenido del informe de sostenibilidad am"
+    ],
+    [
+      "BOE-A-1999-8587",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines del Instituto."
     ]
   ],
   "simule": [
@@ -105921,6 +106083,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-51",
       "Artículo 51. Movimiento de residuos en las Illes Balear"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-bis",
+      "Artículo 343 bis. Tasa por la prestación de servicios r"
     ]
   ],
   "siquicas": [
@@ -107249,6 +107417,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "sinonimas": [
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
     ]
   ]
 };

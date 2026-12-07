@@ -439,6 +439,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-9951",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-6667",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "odio": [
@@ -1837,6 +1855,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title8",
+      "art-47",
+      "Artículo 47. Régimen de Incompatibilidades."
     ]
   ],
   "ods": [

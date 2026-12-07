@@ -16421,6 +16421,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-28",
       "Artículo 28. Paralización de obras."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-50",
+      "Artículo 50. Obras o instalaciones ilegales."
     ]
   ],
   "ajustando": [
@@ -17343,6 +17349,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-46",
       "Artículo 46. Edificios e instalaciones colindantes con "
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "ajos": [

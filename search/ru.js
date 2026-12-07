@@ -3369,6 +3369,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-56",
       "Artículo 56. Funciones de los miembros."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-117",
+      "Artículo 117. Orden del día."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-127",
+      "Artículo 127. Ruegos y preguntas."
     ]
   ],
   "rubrica": [
@@ -7911,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-204",
       "Artículo 204. Deber de edificar los solares."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-51",
+      "Artículo 51. Obras ruinosas que entrañen riesgo de daño"
     ]
   ],
   "rustica": [
@@ -14211,6 +14229,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-56",
       "Artículo 56. Autorización de actuaciones arqueológicas "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "ruralidad": [
@@ -14649,6 +14679,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-46",
       "Artículo 46. Edificios e instalaciones colindantes con "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-58",
+      "Artículo 58. Expedientes de ruina."
     ]
   ],
   "rubricados": [
@@ -15287,6 +15323,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "ruleta": [
@@ -16345,6 +16387,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-25",
       "Artículo 25. Pesca de coral."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-265",
+      "Artículo 265. Cuantía."
     ]
   ],
   "rubite": [
@@ -16487,6 +16535,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-68",
+      "Artículo 68. Intervenciones ilegales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "ruderal": [
@@ -16573,6 +16639,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-16",
+      "Artículo 16. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
     ]
   ],
   "ruidosas": [

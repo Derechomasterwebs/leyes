@@ -1914,5 +1914,21 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "art-13",
       "Artículo 13. Equipos de Orientación Educativa y Psicope"
     ]
+  ],
+  "eoies": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater",
+      "Artículo 103 quater. Cuantía."
+    ]
+  ],
+  "eoicepa": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater",
+      "Artículo 103 quater. Cuantía."
+    ]
   ]
 };

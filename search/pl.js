@@ -21951,6 +21951,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-39",
       "Artículo 39. De las subvenciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-144",
+      "Artículo 144. Conflictos de competencia."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "plantearse": [
@@ -24645,6 +24657,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Documentación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno y sus atribuciones."
     ]
   ],
   "pluralidad": [
@@ -27775,6 +27799,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-106",
       "Artículo 106. Régimen de prestación de trabajo."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-51",
+      "Artículo 51. Naturaleza y funciones."
     ]
   ],
   "plenaria": [
@@ -28623,6 +28653,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-37-bis",
       "Artículo 37 bis. La Comisión Interdepartamental de Esta"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno y sus atribuciones."
     ]
   ],
   "plenas": [
@@ -33789,6 +33825,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-28",
       "Artículo 28. Anteproyecto."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-144",
+      "Artículo 144. Conflictos de competencia."
     ]
   ],
   "planos": [
@@ -36277,6 +36319,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-52",
       "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "plasma": [
@@ -47235,6 +47283,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-41",
       "Artículo 41. Formación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-83",
+      "Artículo 83. Planes."
     ]
   ],
   "plenario": [
@@ -49473,6 +49527,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-116",
+      "Artículo 116. Convocatoria."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-132",
+      "Artículo 132. Actas."
     ]
   ],
   "plenarios": [
@@ -49733,6 +49799,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-154",
+      "Artículo 154. Asistencia a las sesiones."
     ]
   ],
   "plurianualidad": [
@@ -54857,6 +54929,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-62",
       "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-45",
+      "Artículo 45. Autorizaciones y fianzas."
     ]
   ],
   "placenta": [
@@ -56109,6 +56199,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. El Director Gerente."
+    ],
+    [
+      "BOE-A-1999-10153",
+      "title2",
+      "art-11",
+      "Artículo 11. El Director Gerente."
     ]
   ],
   "plenipotenciarios": [
@@ -58051,6 +58147,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "plantados": [
@@ -60357,6 +60459,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "planifique": [
@@ -63073,6 +63181,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinaciones del Plan."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinaciones del Plan General de Carret"
     ]
   ],
   "plantearen": [
@@ -63227,6 +63341,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "platanera": [
@@ -63989,6 +64109,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "plegamans": [
@@ -64191,6 +64317,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-110",
       "Artículo 110. Resolución de clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento."
     ]
   ],
   "pluriinsular": [

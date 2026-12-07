@@ -17669,6 +17669,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-197",
+      "Artículo 197. Infracciones y sanciones."
     ]
   ],
   "tir": [
@@ -29121,6 +29127,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-324",
+      "Artículo 324. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-325",
+      "Artículo 325. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-329",
+      "Artículo 329. Gestión."
     ]
   ],
   "tipologicamente": [
@@ -29973,6 +29997,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipos de intervención."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "tipifican": [
@@ -30815,6 +30851,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-40",
       "Artículo 40. Del régimen sancionador."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "titularidades": [
@@ -31579,6 +31633,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-28",
       "Artículo 28. Definición y objeto."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "tireostatico": [
@@ -32093,6 +32153,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
     ]
   ],
   "timbradas": [
@@ -32249,6 +32315,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-291",
+      "Artículo 291. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "tiro": [

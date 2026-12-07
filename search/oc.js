@@ -12769,6 +12769,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-18-octies",
       "Artículo 18 octies. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-octies",
+      "Artículo 103 octies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-octies",
+      "Artículo 142 octies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-octies",
+      "Artículo 343 octies. Tasa por la realización de activid"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-octies",
+      "Artículo 388 octies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-octies",
+      "Artículo 392 octies. Tasa por la expedición de autoriza"
     ]
   ],
   "ocupados": [
@@ -25015,6 +25045,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-96",
       "Artículo 96. Liquidación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-295",
+      "Artículo 295. Cómputo del almacenaje."
     ]
   ],
   "oculten": [
@@ -30963,6 +30999,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-14",
+      "Artículo 103 octovicies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-14",
+      "Artículo 388 octovicies. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-13",
+      "Artículo 440 octovicies. Devengo."
     ]
   ],
   "ocasiones": [
@@ -32043,6 +32097,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición del patronato."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-111",
+      "Artículo 111. Creación y composición."
     ]
   ],
   "ocupasen": [
@@ -36489,6 +36549,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-68",
       "Artículo 68. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-304",
+      "Artículo 304. Exención de responsabilidad."
     ]
   ],
   "ocupaba": [
@@ -36731,6 +36797,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos del local."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-324",
+      "Artículo 324. Hecho imponible."
     ]
   ],
   "ocurrido": [
@@ -38273,6 +38345,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-58",
+      "Artículo 58. Circunstancias a efectos de graduación de "
     ]
   ],
   "ocasionara": [
@@ -38719,6 +38803,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "ochoa": [
@@ -39303,6 +39393,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14-6",
       "Artículo 14 octodecies. Deducción por inversión en la a"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-6",
+      "Artículo 103 octodecies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-6",
+      "Artículo 343 octodecies. Tasa por la prestación del ser"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-6",
+      "Artículo 388 octodecies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-5",
+      "Artículo 440 octodecies. Pago."
     ]
   ],
   "oceanograficas": [
@@ -39641,6 +39755,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "ocaso": [
@@ -39823,6 +39943,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-10",
+      "Artículo 10. Períodos hábiles para la pesca."
     ]
   ],
   "oceanografica": [
@@ -40769,6 +40895,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Desarrollo de actividades privadas tras"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "octavilla": [
@@ -43469,6 +43607,22 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-81",
       "Artículo 81. Uso privativo."
+    ]
+  ],
+  "octotricies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-22",
+      "Artículo 388 octotricies. Bonificaciones."
+    ]
+  ],
+  "octoquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-39",
+      "Artículo 388 octoquinquagies. Hecho imponible."
     ]
   ]
 };

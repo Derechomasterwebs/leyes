@@ -5929,6 +5929,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-103",
       "Artículo 103. Aprobación del monopolio por la Comunidad"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-126",
+      "Artículo 126. Quórum de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-204",
+      "Artículo 204. La iniciativa económica de las entidades "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-205",
+      "Artículo 205. Requisitos para la prestación de servicio"
     ]
   ],
   "movimientos": [
@@ -12231,6 +12249,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-undecies",
+      "Artículo 103 undecies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-245-quater",
+      "Artículo 245 quater. Devengo y pago."
     ]
   ],
   "motivo": [
@@ -33821,6 +33851,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición, fomento y control."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
     ]
   ],
   "motivaran": [
@@ -37745,6 +37781,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Presidente."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-10",
+      "Artículo 10. Presidente y Vicepresidentes."
     ]
   ],
   "motivar": [
@@ -45991,6 +46033,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-117",
+      "Artículo 117. Orden del día."
     ]
   ],
   "monumental": [
@@ -46395,6 +46443,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Patrimonio histórico-artístico de Santiago"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-59",
+      "Artículo 59. Régimen especial."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-86",
+      "Artículo 86. Municipios monumentales."
     ]
   ],
   "montana": [
@@ -48915,6 +48975,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-79",
       "Artículo 79. Intervención y sustitución."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del protectorado público."
     ]
   ],
   "moral": [
@@ -66723,6 +66789,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-327",
+      "Artículo 327. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
     ]
   ],
   "modificase": [
@@ -71157,6 +71247,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "morado": [
@@ -71803,6 +71899,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujeto pasivo."
     ]
   ],
   "motivaba": [
@@ -74503,6 +74611,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "moratorias": [
@@ -77917,6 +78031,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-161",
       "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-75",
+      "Artículo 75. Parques Etnográficos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-15",
+      "Artículo 15. Bienes inmuebles de interés cultural."
     ]
   ],
   "modularse": [
@@ -79087,6 +79225,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-21",
       "Artículo 21. Alquiler de embarcaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-ter",
+      "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "moto": [
@@ -79233,6 +79401,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "moroso": [
@@ -79729,6 +79903,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisiones de trabajo."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "modificaran": [
@@ -80133,6 +80313,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-72",
       "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-ter",
+      "Artículo 67 ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-6",
+      "Artículo 6. Grado de aplicación."
     ]
   ],
   "mostrasen": [
@@ -90241,6 +90433,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Alojamientos singulares."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "modificarlas": [
@@ -92837,6 +93035,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Actividades de salud pública."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios municipales obligatorios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-349",
+      "Artículo 349. Hecho imponible."
     ]
   ],
   "moderado": [
@@ -93795,6 +94005,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-19",
+      "Artículo 388 quintricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "moderada": [
@@ -94445,6 +94667,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-23",
+      "Artículo 23. Financiación de las carreteras a explotar "
     ]
   ],
   "momentaneas": [
@@ -96119,6 +96347,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Patrimonio histórico-artístico de Santiago"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-59",
+      "Artículo 59. Régimen especial."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title9",
+      "art-261",
+      "Artículo 261. Programa de Política Territorial."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-86",
+      "Artículo 86. Municipios monumentales."
     ]
   ],
   "molestar": [
@@ -96615,6 +96861,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-45",
       "Artículo 45. Actualización de las tasas con tipo de cua"
+    ],
+    [
+      "BOE-A-1999-2521",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 10/1989, de 10 de ju"
     ]
   ],
   "mou": [
@@ -97369,6 +97621,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "molinos": [
@@ -97527,6 +97785,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "modelaciones": [
@@ -101167,6 +101437,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "montanas": [
@@ -104745,6 +105021,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "momias": [
@@ -104753,6 +105035,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "moquillo": [
@@ -105409,6 +105697,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
     ]
   ],
   "moderadores": [
@@ -106147,6 +106441,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "moviendose": [
@@ -106977,6 +107277,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "modismos": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ]
 };

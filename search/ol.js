@@ -1203,6 +1203,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de sus elementos representativo"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
     ]
   ],
   "olor": [
@@ -1355,6 +1361,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Patologías incluidas en el programa poblaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "olimpica": [
@@ -1815,6 +1827,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-13",
+      "Artículo 13. Valorización y eliminación."
     ]
   ],
   "olvido": [
@@ -3543,6 +3561,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las instalaciones portuari"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "oles": [
@@ -4259,6 +4283,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "oli": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

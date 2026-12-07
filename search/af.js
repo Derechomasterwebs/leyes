@@ -16121,6 +16121,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-29",
       "Artículo 29. Expulsión."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-338",
+      "Artículo 338. Garantías para el cobro de las tasas port"
     ]
   ],
   "afiliado": [
@@ -17563,6 +17575,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-20",
       "Artículo 20. Documento simplificado y alternativo a la "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-124",
+      "Artículo 124. Forma de expresión del voto."
     ]
   ],
   "afectarse": [
@@ -22809,6 +22827,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "afectividad": [
@@ -25779,6 +25803,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-10",
       "Artículo 10. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-126",
+      "Artículo 126. Quórum de adopción de acuerdos."
     ]
   ],
   "aforo": [
@@ -28045,6 +28075,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-13",
       "Artículo 13. Competencias del Departamento de Presidenc"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-53",
+      "Artículo 53. Control de aforos."
     ]
   ],
   "afecciones": [
@@ -29125,6 +29161,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-173",
+      "Artículo 173. Prerrogativas."
     ]
   ],
   "afirmadas": [
@@ -29911,6 +29953,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Museos y colecciones de titularidad de la C"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipos de intervención."
     ]
   ],
   "afirma": [
@@ -30815,6 +30863,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-41",
       "Artículo 41. Renovación."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "afianzar": [
@@ -36335,6 +36389,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-65",
+      "Artículo 65. Protección cautelar de los yacimientos."
     ]
   ],
   "afilado": [

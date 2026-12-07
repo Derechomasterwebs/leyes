@@ -6259,6 +6259,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas cautelares."
     ]
   ],
   "ritmo": [
@@ -14499,6 +14505,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-15",
+      "Artículo 15. Vedados de pesca."
     ]
   ],
   "rio": [
@@ -15541,6 +15553,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-20",
       "Artículo 20. Permisos de pesca para cotos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-18",
+      "Artículo 18. Cotos deportivos de pesca."
     ]
   ],
   "rigurosos": [
@@ -15741,6 +15759,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones generales para los titulares "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-39",
+      "Artículo 39. Asistencia técnica."
     ]
   ],
   "rieles": [
@@ -16765,6 +16789,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-107",
       "Artículo 107. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios municipales obligatorios."
     ]
   ],
   "ritmos": [
@@ -24183,6 +24213,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-54",
       "Artículo 54. Procedimiento de aprobación de los estatut"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "riores": [

@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["dq"] = {
       "title6",
       "art-40",
       "Artículo 40. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "dqb1": [

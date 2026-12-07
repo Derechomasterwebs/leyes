@@ -7017,6 +7017,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Identificación y registro de animales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-232",
+      "Artículo 232. Prolongación del tiempo de atraque o fond"
     ]
   ],
   "abandonado": [
@@ -13461,6 +13467,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-63",
       "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-124",
+      "Artículo 124. Forma de expresión del voto."
     ]
   ],
   "abiertos": [
@@ -20927,6 +20939,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-50",
       "Artículo 50. Características básicas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones administrativas en materia de"
     ]
   ],
   "abandonar": [
@@ -26901,6 +26925,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-104",
       "Artículo 104. Concurrencia con otros órdenes."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-108",
+      "Artículo 108. Incompatibilidades."
     ]
   ],
   "abonada": [
@@ -33883,6 +33913,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización administrativa."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-16",
+      "Artículo 16. Cotos de pesca."
     ]
   ],
   "abonado": [
@@ -36981,6 +37017,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-12",
+      "Artículo 12. Clases de fusión."
     ]
   ],
   "abonos": [
@@ -50399,6 +50441,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-46",
       "Artículo 46. Traslado de derechos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-ter",
+      "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "abonandose": [
@@ -52321,6 +52375,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-15",
       "Artículo 15. Órganos de gobierno de las Cajas de Ahorro"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-16",
+      "Artículo 16. Período transitorio."
     ]
   ],
   "abreviaturas": [
@@ -53283,6 +53343,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-25",
+      "Artículo 25. Traslado de residuos."
     ]
   ],
   "abastezca": [
@@ -55035,6 +55101,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-7",
+      "Artículo 388 novodecies. Hecho imponible."
     ]
   ],
   "absolviendo": [
@@ -56517,6 +56595,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "abastecidas": [
@@ -60043,6 +60127,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-94",
       "Artículo 94. Naturaleza y protección de los bienes arqu"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "abordarlas": [
@@ -62225,6 +62315,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "abriendo": [
@@ -62507,6 +62603,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-61",
       "Artículo 61. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-22",
+      "Artículo 22. Declaración genérica."
     ]
   ],
   "abastecidos": [
@@ -62791,6 +62893,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "abarloado": [
@@ -69555,6 +69669,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-61",
+      "Artículo 61. Dominio público."
     ]
   ],
   "abonad": [
@@ -70021,6 +70141,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
     ]
   ],
   "abreviadamente": [

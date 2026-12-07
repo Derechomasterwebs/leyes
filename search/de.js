@@ -5245,6 +5245,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifas incrementadas y normas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "desarrollo": [
@@ -10027,6 +10039,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
     ]
   ],
   "destinados": [
@@ -34341,6 +34359,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-220",
       "Artículo 220. Delimitación de áreas sujetas a los derec"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "deba": [
@@ -42345,6 +42369,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-2",
+      "Artículo 103 nonies. Cuantía."
     ]
   ],
   "desarrollada": [
@@ -50939,6 +50969,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Características."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-180",
+      "Artículo 180. Desafectación de comunales para su poster"
     ]
   ],
   "designados": [
@@ -63749,6 +63785,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-79",
+      "Artículo 79. Museos concertados."
     ]
   ],
   "delimitar": [
@@ -84931,6 +84973,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title19",
       "art-72",
       "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "defender": [
@@ -104327,6 +104375,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-26",
       "Artículo 26. Determinación de los excedentes."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-11",
+      "Artículo 11. Indicadores de saneamiento económico-finan"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-218",
+      "Artículo 218. Devengo."
     ]
   ],
   "devengadas": [
@@ -117623,6 +117683,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-21",
       "Artículo 21. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-58",
+      "Artículo 58. Expedientes de ruina."
     ]
   ],
   "deliberacion": [
@@ -154849,6 +154915,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Título de Riojano Ilustre."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "destete": [
@@ -171375,6 +171447,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-83",
       "Artículo 83. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-91",
+      "Artículo 91. Pago con bienes culturales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-338",
+      "Artículo 338. Garantías para el cobro de las tasas port"
     ]
   ],
   "delimitadas": [
@@ -174807,6 +174891,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-21",
       "Artículo 21. Población adscrita a una zona farmacéutica"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las zonas de salud."
     ]
   ],
   "descrita": [
@@ -211849,6 +211939,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title4",
+      "art-103",
+      "Artículo 103. Régimen jurídico de la encomienda de gest"
     ]
   ],
   "descansos": [
@@ -229581,6 +229683,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title7",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "descubiertos": [
@@ -230051,6 +230159,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones a operaciones financieras con"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-61",
+      "Artículo 61. Dominio público."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural aragonés."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69",
+      "Artículo 69. Hallazgos."
     ]
   ],
   "dejados": [
@@ -242813,6 +242939,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-21",
       "Artículo 21. Adquisición de la condición de socio."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-107",
+      "Artículo 107. Acceso a la información."
     ]
   ],
   "denegaciones": [
@@ -244999,6 +245131,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
     ]
   ],
   "desaparicion": [
@@ -252399,6 +252537,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-44",
       "Artículo 44. Competencias administrativas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-83",
+      "Artículo 83. Fomento de las mancomunidades."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title4",
+      "art-100",
+      "Artículo 100. Competencias susceptibles de delegación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión local."
     ]
   ],
   "decline": [
@@ -263203,6 +263359,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-25",
       "Artículo 25. Gestión de los museos y colecciones de tit"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-38",
+      "Artículo 38. Juntas de Distrito o Barrio."
     ]
   ],
   "desintegracion": [
@@ -268365,6 +268527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-49",
       "Artículo 49. Vacantes."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Consejo Rector."
     ]
   ],
   "destinos": [
@@ -283657,6 +283825,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "decomisados": [
@@ -284367,6 +284541,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-14",
       "Artículo 14. Decomiso de los animales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
     ]
   ],
   "demostrada": [
@@ -294159,6 +294339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-38",
       "Artículo 38. Acta de la Asamblea."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-132",
+      "Artículo 132. Actas."
     ]
   ],
   "defensor": [
@@ -295891,6 +296077,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-13",
+      "Artículo 13. Bienes catalogados."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-14",
+      "Artículo 14. Bienes inventariados."
     ]
   ],
   "derogados": [
@@ -311715,6 +311913,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-24",
       "Artículo 24. Elección del Presidente."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-12",
+      "Artículo 12. El Director Gerente."
     ]
   ],
   "descentralizadas": [
@@ -313593,6 +313797,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-50",
       "Artículo 50. Atención de urgencias y emergencias."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-24",
+      "Artículo 24. Cambio de capitalidad."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-12",
+      "Artículo 12. Planificación."
     ]
   ],
   "des": [
@@ -321903,6 +322119,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Corporaciones municipales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-7",
+      "Artículo 7. Superficie declarada espacio natural proteg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "demostrable": [
@@ -331815,6 +332049,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Definición, objetivos y naturaleza jurídica"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-290",
+      "Artículo 290. Tiempo de utilización de los puntales."
     ]
   ],
   "depositarios": [
@@ -333789,6 +334035,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-17",
       "Artículo 17. Inicio del procedimiento de evaluación amb"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-22",
+      "Artículo 22. Declaración."
     ]
   ],
   "decidida": [
@@ -345999,6 +346251,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10-ter",
       "Artículo 10 ter. Memoria anual."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "destinatario": [
@@ -348787,6 +349045,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-25",
       "Artículo 25. Plan General de Turismo de La Rioja."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración."
     ]
   ],
   "descripciones": [
@@ -354339,6 +354603,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de ayudas concedidas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
     ]
   ],
   "detallan": [
@@ -367715,6 +367985,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-54",
       "Artículo 54. Adquisición de edificios en construcción a"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "desproporcionados": [
@@ -370171,6 +370447,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
     ]
   ],
   "depositarse": [
@@ -370743,6 +371025,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-26",
       "Artículo 26. Cuentas anuales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-233",
+      "Artículo 233. Normas generales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-8",
+      "Artículo 8. Devengo."
     ]
   ],
   "decretarse": [
@@ -371359,6 +371653,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-163",
+      "Artículo 163. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-164",
+      "Artículo 164. Sujeto pasivo y exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-166",
+      "Artículo 166. Devengo."
     ]
   ],
   "delimitado": [
@@ -376749,6 +377061,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-228",
+      "Artículo 228. Ayudas por razones de solidaridad."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinaciones."
     ]
   ],
   "decreciente": [
@@ -382461,6 +382785,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos de participación de la comarca."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-123",
+      "Artículo 123. Debate y votación."
     ]
   ],
   "deduccion": [
@@ -384189,6 +384519,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-25",
+      "Artículo 25. Deber de información y secreto profesional"
     ]
   ],
   "desperdicio": [
@@ -385499,6 +385841,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-39",
       "Artículo 39. Suelo afectado."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "demolicion": [
@@ -387055,6 +387409,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-119",
       "Artículo 119. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "destrozos": [
@@ -387739,6 +388099,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-297",
+      "Artículo 297. Exención de responsabilidad."
     ]
   ],
   "dejadas": [
@@ -400781,6 +401147,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-112",
       "Artículo 112. Calificación de la cooperativa de trabajo"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-91",
+      "Artículo 91. Pago con bienes culturales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
     ]
   ],
   "descontados": [
@@ -401519,6 +401903,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-223",
+      "Artículo 223. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-235",
+      "Artículo 235. Hecho imponible."
     ]
   ],
   "destinarlos": [
@@ -402199,6 +402595,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-140",
       "Artículo 140. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-96",
+      "Artículo 96. Adquisición."
     ]
   ],
   "desafecten": [
@@ -403159,6 +403561,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-101",
       "Artículo 101. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas."
     ]
   ],
   "despegue": [
@@ -406071,6 +406479,66 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3-2",
       "Artículo 3. Relaciones con la Administración. [Sic]"
+    ],
+    [
+      "BOE-A-1999-9951",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-9951",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-9951",
+      "title1",
+      "art-4",
+      "Articulo 4."
+    ],
+    [
+      "BOE-A-1999-6667",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1999-6667",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-359",
+      "Artículo 359. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
     ]
   ],
   "dedicada": [
@@ -411983,6 +412451,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "decimo": [
@@ -417047,6 +417527,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-282",
+      "Artículo 282. Embarcaciones ligeras."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-325",
+      "Artículo 325. Devengo."
     ]
   ],
   "deducirlas": [
@@ -418619,6 +419111,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-74-decies",
       "Artículo 74 decies. Subvenciones y ayudas de la Comunid"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-decies",
+      "Artículo 142 decies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-decies",
+      "Artículo 388 decies. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-decies",
+      "Artículo 392 decies. Tasa por la tramitación de las sol"
     ]
   ],
   "desglosado": [
@@ -424719,6 +425235,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-83",
       "Artículo 83. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones."
     ]
   ],
   "desempenaba": [
@@ -427235,6 +427757,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Formación de las Mesas electorales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-174",
+      "Artículo 174. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-190",
+      "Artículo 190. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-194",
+      "Artículo 194. Cuantía."
     ]
   ],
   "delimitaran": [
@@ -427885,6 +428431,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-42",
       "Artículo 42. Delegaciones Territoriales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-215",
+      "Artículo 215. Gestión indirecta mediante sociedad merca"
     ]
   ],
   "defendera": [
@@ -429479,6 +430031,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. La Comisión de Coordinación de las Policías"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-113",
+      "Artículo 113. Junta de portavoces."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-167",
+      "Artículo 167. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title3",
+      "art-29",
+      "Artículo 29. Consejo de Medio Ambiente, Urbanismo y Ord"
     ]
   ],
   "deprimidas": [
@@ -430045,6 +430615,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
     ]
   ],
   "desplazarse": [
@@ -431299,6 +431881,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-241",
+      "Artículo 241. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-ter",
+      "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "denegada": [
@@ -432563,6 +433163,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-58",
+      "Artículo 58. Expedientes de ruina."
     ]
   ],
   "denegado": [
@@ -439023,6 +439641,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-49",
       "Artículo 49. Planes y programas de inspección y control"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-40",
+      "Artículo 40. Tramitación de los planes técnicos de pesc"
     ]
   ],
   "describiran": [
@@ -451077,6 +451701,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen general."
     ]
   ],
   "declinar": [
@@ -454185,6 +454815,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-55",
       "Artículo 55. Cesiones gratuitas de propiedad de bienes "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-111",
+      "Artículo 111. Creación y composición."
     ]
   ],
   "declinara": [
@@ -457071,6 +457707,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-31",
       "Artículo 31. De la promoción de la adecuada utilización"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinaciones."
     ]
   ],
   "decaidos": [
@@ -460913,6 +461555,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Áreas de actuación preferente."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para constituir un nuevo munici"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-87",
+      "Artículo 87. Creación y disolución."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-208",
+      "Artículo 208. Los organismos autónomos locales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title8",
+      "art-242",
+      "Artículo 242. Competencias de la Diputación General de "
     ]
   ],
   "deberian": [
@@ -465329,6 +465995,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-21",
       "Artículo 21. Contrato-programa."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido básico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-44",
+      "Artículo 44. Catálogo en los instrumentos de planeamien"
     ]
   ],
   "desestimatorio": [
@@ -468209,6 +468887,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Del otorgamiento de escrituras públicas y "
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-223",
+      "Artículo 223. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-225",
+      "Artículo 225. Cuota tributaria o tarifa."
     ]
   ],
   "defunciones": [
@@ -468689,6 +469385,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "delegarle": [
@@ -468811,6 +469513,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribución competencial."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-31",
+      "Artículo 31. La Comisión de Gobierno."
     ]
   ],
   "defenderan": [
@@ -469753,6 +470461,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno y sus atribuciones."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "detecte": [
@@ -472021,6 +472741,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-20",
       "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-115",
+      "Artículo 115. Sesiones ordinarias y extraordinarias."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-116",
+      "Artículo 116. Convocatoria."
     ]
   ],
   "demaniales": [
@@ -474953,6 +475685,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-82",
       "Artículo 82. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-125",
+      "Artículo 125. Clases de votaciones."
     ]
   ],
   "descentralizarse": [
@@ -475215,6 +475953,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-50",
       "Artículo 50. Enajenación de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-188",
+      "Artículo 188. Enajenación de bienes patrimoniales a tít"
     ]
   ],
   "desempenarlos": [
@@ -475307,6 +476051,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-14",
       "Artículo 14. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title4",
+      "art-101",
+      "Artículo 101. Aprobación de la delegación."
     ]
   ],
   "destacadas": [
@@ -494565,6 +495315,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-40",
       "Artículo 40. Venta a pérdidas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de inclusión."
     ]
   ],
   "decae": [
@@ -501249,6 +502011,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Protectorado y principios inspiradores."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del protectorado público."
     ]
   ],
   "democratizar": [
@@ -506167,6 +506935,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-47",
       "Artículo 47. Establecimientos de cultivos marinos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "desarrollarlos": [
@@ -508137,6 +508911,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-67",
       "Artículo 67. Sanción accesoria."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipos de intervención."
     ]
   ],
   "demostrase": [
@@ -509513,6 +510293,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "demanio": [
@@ -513281,6 +514079,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-76-ter",
       "Artículo 76 ter. Comisión de Inversiones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-59-ter",
+      "Artículo 59 ter. Comisión de Inversiones de las Cajas d"
     ]
   ],
   "devengaron": [
@@ -514937,6 +515741,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "articulo-decimosexto",
       "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
     ]
   ],
   "desempleado": [
@@ -517003,6 +517813,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-29",
+      "Artículo 29. Devengo."
     ]
   ],
   "desinsectacion": [
@@ -518909,6 +519725,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-16",
+      "Artículo 103 tricies. Exenciones."
     ]
   ],
   "desocupado": [
@@ -518989,6 +519811,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-16",
+      "Artículo 103 tricies. Exenciones."
     ]
   ],
   "devenga": [
@@ -520597,6 +521425,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Áreas de actuación preferente."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Retorno."
     ]
   ],
   "definiendose": [
@@ -520903,6 +521737,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-16",
       "Artículo 16. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-234",
+      "Artículo 234. Competencia."
     ]
   ],
   "desnaturalizacion": [
@@ -523097,6 +523937,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-52",
       "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "destilado": [
@@ -523889,6 +524735,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-51",
       "Artículo 51. Evaluación de la situación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
     ]
   ],
   "descubriere": [
@@ -524377,6 +525229,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
     ]
   ],
   "decimal": [
@@ -527537,6 +528395,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
     ]
   ],
   "descubrir": [
@@ -527923,6 +528787,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-35",
       "Artículo 35. De la función inspectora."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "desagregaran": [
@@ -532321,6 +533197,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-141",
+      "Artículo 141. Entrada en vigor."
     ]
   ],
   "debatan": [
@@ -533183,6 +534065,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "desconocer": [
@@ -535349,6 +536237,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-20",
       "Artículo 20. Plazo para la emisión de los dictámenes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-264",
+      "Artículo 264. Diferencias aplicativas con otras tasas."
     ]
   ],
   "despacharse": [
@@ -535919,6 +536813,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-34",
       "Artículo 34. Control parlamentario."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-332",
+      "Artículo 332. Cruceros turísticos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-333",
+      "Artículo 333. Excursión turística."
     ]
   ],
   "deshacer": [
@@ -535993,6 +536899,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Multas coercitivas."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "deshaga": [
@@ -536313,6 +537225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-49",
       "Artículo 49. Delegación de facultades."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación e información mutua."
     ]
   ],
   "despachando": [
@@ -536755,6 +537673,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-45",
       "Artículo 45. Organización."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "destinando": [
@@ -538557,6 +539481,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-59",
       "Artículo 59. Garantías en la alienación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-303",
+      "Artículo 303. Responsabilidades de los usuarios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-340",
+      "Artículo 340. Prestación de servicios portuarios y resp"
     ]
   ],
   "desalojarlo": [
@@ -541369,6 +542305,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-9",
+      "Artículo 103 unvicies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-12",
+      "Artículo 103 sexvicies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-17",
+      "Artículo 103 untricies. Devengo."
     ]
   ],
   "demuestran": [
@@ -543137,6 +544091,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación y constitución."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "departamental": [
@@ -544797,6 +545763,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-12",
       "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "desmontables": [
@@ -545845,6 +546817,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-36",
       "Artículo 36. Prevención ambiental."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "destituciones": [
@@ -546939,6 +547917,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "desacato": [
@@ -549235,6 +550219,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-46",
       "Artículo 46. Participación de los nuevos desarrollos ur"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "deseche": [
@@ -549745,6 +550735,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-17",
       "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "desagregar": [
@@ -552079,6 +553075,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "desplazan": [
@@ -553131,6 +554133,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-8",
+      "Artículo 8. Fines."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title5",
+      "art-17",
+      "Artículo 17. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title8",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title8",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "desabastecimiento": [
@@ -554811,6 +555843,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-341",
+      "Artículo 341. Embarcaciones en base, en tránsito y en t"
     ]
   ],
   "desleales": [
@@ -555489,6 +556527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-43",
       "Artículo 43. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Consejo Rector."
     ]
   ],
   "devolverlos": [
@@ -556599,6 +557643,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-54",
       "Artículo 54. Especialidad de las zonas singulares."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinaciones."
     ]
   ],
   "desactualizacion": [
@@ -561291,6 +562341,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas cautelares."
     ]
   ],
   "describirlo": [
@@ -561593,6 +562649,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69",
+      "Artículo 69. Hallazgos."
     ]
   ],
   "descubridor": [
@@ -561709,6 +562771,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69",
+      "Artículo 69. Hallazgos."
     ]
   ],
   "designase": [
@@ -568701,6 +569775,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la política de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-9",
+      "Artículo 9. Supuestos de incorporación o fusión de muni"
     ]
   ],
   "demograficos": [
@@ -569201,6 +570281,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-83",
+      "Artículo 83. Planes."
     ]
   ],
   "decisora": [
@@ -569421,6 +570507,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-246",
       "Artículo 246. Principios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación de nuevos municipios."
     ]
   ],
   "decimosegunda": [
@@ -570103,6 +571195,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-38",
       "Artículo 38. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "desvelar": [
@@ -571167,6 +572265,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "dema": [
@@ -574551,6 +575655,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-179",
+      "Artículo 179. Desafectación de bienes comunales."
     ]
   ],
   "desconocerse": [
@@ -574601,6 +575711,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-209",
+      "Artículo 209. Devengo."
     ]
   ],
   "decisoras": [
@@ -577383,6 +578499,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "delegatarios": [
@@ -580579,6 +581701,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-244",
       "Artículo 244. Restauración de la realidad física altera"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-50",
+      "Artículo 50. Obras o instalaciones ilegales."
     ]
   ],
   "desahuciados": [
@@ -580831,6 +581959,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-59",
       "Artículo 59. Declaración de recogida."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-27",
+      "Artículo 27. Tarifas especiales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
     ]
   ],
   "desembarcados": [
@@ -580935,6 +582075,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-65",
       "Artículo 65. Actividades comerciales de primera venta."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-260",
+      "Artículo 260. Concesiones administrativas."
     ]
   ],
   "desembarquen": [
@@ -581057,6 +582203,54 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-14",
+      "Artículo 14. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-17",
+      "Artículo 17. Base imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-20",
+      "Artículo 20. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "destrincaje": [
@@ -581165,6 +582359,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "desincentivando": [
@@ -581571,6 +582771,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-20",
       "Artículo 20. Vertidos accidentales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-16",
+      "Artículo 16. Exenciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de suelo contaminado."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
     ]
   ],
   "deficientes": [
@@ -581815,6 +583033,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Información."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
     ]
   ],
   "desembarcado": [
@@ -581969,6 +583199,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-14",
+      "Artículo 14. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-260",
+      "Artículo 260. Concesiones administrativas."
     ]
   ],
   "detraccion": [
@@ -586705,6 +587965,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-32",
       "Artículo 32. Tarjetas de accesibilidad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
     ]
   ],
   "derrota": [
@@ -588419,6 +589685,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-129-ter",
       "Artículo 129 ter. Cooperativas de vivienda en cesión de"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-214",
+      "Artículo 214. Arrendamiento."
     ]
   ],
   "decreto1494": [
@@ -589833,6 +591105,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
     ]
   ],
   "desestacionalizacion": [
@@ -590401,6 +591679,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-89",
       "Artículo 89. Exigencia de reparación de daños y perjuic"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-58",
+      "Artículo 58. Expedientes de ruina."
     ]
   ],
   "demolidas": [
@@ -591353,6 +592637,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-16",
+      "Artículo 16. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-269",
+      "Artículo 269. Supuesto especial de liquidación."
     ]
   ],
   "despacharan": [
@@ -591791,6 +593087,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "detengan": [
@@ -591849,6 +593151,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
     ]
   ],
   "desembarcarlo": [
@@ -592027,6 +593335,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
     ]
   ],
   "destaros": [
@@ -594545,6 +595865,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimientos de dispensación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "deusto": [
@@ -595653,6 +596979,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-153",
+      "Artículo 153. Relaciones con los ciudadanos."
     ]
   ],
   "derivandose": [
@@ -597579,6 +598911,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de distribución del Fondo."
     ]
   ],
   "desvalidas": [
@@ -598681,6 +600019,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-bis",
+      "Artículo 343 bis. Tasa por la prestación de servicios r"
     ]
   ],
   "desprendimiento": [
@@ -601737,6 +603081,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
     ]
   ],
   "denote": [
@@ -604595,6 +605945,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-50",
       "Artículo 50. De los vehículos de recogida, transporte y"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "descargadora": [
@@ -604919,6 +606275,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-154",
       "Artículo 154. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
     ]
   ],
   "desactivaran": [
@@ -606811,6 +608173,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-8",
+      "Artículo 343 vicies. Tasa por la prestación del servici"
     ]
   ],
   "destinarias": [
@@ -607139,6 +608513,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title4",
+      "art-101",
+      "Artículo 101. Aprobación de la delegación."
     ]
   ],
   "demarcado": [
@@ -607311,6 +608691,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Características de los vehículos."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
     ]
   ],
   "deberse": [
@@ -608267,6 +609653,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificaciones sobre régimen de suelo."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-38",
+      "Artículo 38. Restauración de los bienes inventariados."
     ]
   ],
   "derramado": [
@@ -611039,6 +612431,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-147",
       "Artículo 147. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
     ]
   ],
   "desconozca": [
@@ -611257,6 +612661,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-40",
       "Artículo 40. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-25",
+      "Artículo 25. Traslado de residuos."
     ]
   ],
   "designandoseles": [
@@ -612913,6 +614323,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-39",
       "Artículo 39. Venta automática."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "detenidamente": [
@@ -615895,6 +617311,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-9951",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-9951",
+      "title1",
+      "art-4",
+      "Articulo 4."
+    ],
+    [
+      "BOE-A-1999-6667",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "desfilaran": [
@@ -616651,6 +618097,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "delegandose": [
@@ -617595,6 +619047,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
     ]
   ],
   "descansadero": [
@@ -624051,6 +625509,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-36",
+      "Artículo 36. Número de miembros, grupos y porcentajes d"
     ]
   ],
   "desestimaran": [
@@ -624961,6 +626425,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title13",
       "art-178",
       "Artículo 178. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-180",
+      "Artículo 180. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-181",
+      "Artículo 181. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-183",
+      "Artículo 183. Devengo."
     ]
   ],
   "deterministas": [
@@ -625811,6 +627293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho de la ciudadanía."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de los planes técnicos de pesca y"
     ]
   ],
   "desestimarla": [
@@ -629427,6 +630915,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de suelo contaminado."
     ]
   ],
   "dedicatoria": [
@@ -632981,6 +634475,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifas incrementadas y normas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-280",
+      "Artículo 280. Solicitud de los servicios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "desfilara": [
@@ -633563,6 +635081,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de recuperación de envíos y modific"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-41",
+      "Artículo 41. Comercio."
     ]
   ],
   "desventajosa": [
@@ -635177,6 +636701,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-62",
       "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "deslinda": [
@@ -636157,6 +637693,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "derruido": [
@@ -637299,6 +638841,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-546-3",
       "Artículo 546-3. Pared de acercamiento y tabique pluvial"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "derrumbamientos": [
@@ -637795,6 +639343,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-36",
       "Artículo 36. Protección de los conjuntos históricos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección integral."
     ]
   ],
   "descubridora": [
@@ -637861,6 +639415,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-118",
       "Artículo 118. Política de museos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
     ]
   ],
   "desvalorizar": [
@@ -637869,6 +639429,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-118",
       "Artículo 118. Política de museos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
     ]
   ],
   "deposiciones": [
@@ -639027,6 +640593,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-132",
       "Artículo 132. Planes de Actuación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-3",
+      "Artículo 388 tervicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-13",
+      "Artículo 388 septvicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-14",
+      "Artículo 388 octovicies. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-15",
+      "Artículo 388 novovicies. Cuantía y bonificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-17",
+      "Artículo 388 untricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-4",
+      "Artículo 388 tertricies. Cuantía."
     ]
   ],
   "departa": [
@@ -639173,6 +640775,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-14",
+      "Artículo 388 octovicies. Sujetos pasivos."
     ]
   ],
   "delirio": [
@@ -641287,6 +642895,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Inmuebles desocupados con carácter permanen"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación de nuevos municipios."
     ]
   ],
   "deslindamientos": [
@@ -641561,6 +643175,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-3",
+      "Artículo 388 tervicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-13",
+      "Artículo 388 septvicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-15",
+      "Artículo 388 novovicies. Cuantía y bonificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-17",
+      "Artículo 388 untricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-4",
+      "Artículo 388 tertricies. Cuantía."
     ]
   ],
   "desengrasante": [
@@ -641801,6 +643445,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "detuviesen": [
@@ -641911,6 +643561,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "deval": [
@@ -642021,6 +643677,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-245",
       "Artículo 245. Derrumbamientos en núcleos históricos o á"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-17",
+      "Artículo 17. Traslados."
     ]
   ],
   "desbordar": [
@@ -644323,6 +645985,64 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "detectandose": [
+    [
+      "BOE-A-1999-4416",
+      "title3",
+      "art-19",
+      "Artículo 19. Consecuencia del incumplimiento."
+    ]
+  ],
+  "destajos": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-196",
+      "Artículo 196. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-197",
+      "Artículo 197. Sujeto pasivo."
+    ]
+  ],
+  "deslastres": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ]
+  ],
+  "desemb": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ]
+  ],
+  "despedazamiento": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-19",
+      "Artículo 388 quintricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-20",
+      "Artículo 388 sextricies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ]
 };

@@ -2737,6 +2737,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-98",
+      "Artículo 98. Cuantía."
     ]
   ],
   "drenajes": [
@@ -5537,6 +5543,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-331",
+      "Artículo 331. Clases de navegación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "dra": [
@@ -6439,6 +6457,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-32",
       "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ]
+  ],
+  "dron": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-ter",
+      "Artículo 343 ter. Tasa por fotografías, filmaciones y p"
     ]
   ]
 };

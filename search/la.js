@@ -951,6 +951,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "labor": [
@@ -6147,6 +6153,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "laboratorios": [
@@ -10275,6 +10293,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-26",
       "Artículo 26. Horario en días laborables."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-11",
+      "Artículo 11. Ausencias justificadas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-289",
+      "Artículo 289. Días de prestación de los servicios."
     ]
   ],
   "laborable": [
@@ -15147,6 +15183,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "lanzamientos": [
@@ -16321,6 +16363,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-64",
       "Artículo 64. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "lateral": [
@@ -18581,6 +18629,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "lapso": [
@@ -19433,6 +19517,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-21",
       "Artículo 21. Normas generales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-61",
+      "Artículo 61. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -20635,6 +20725,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-74",
       "Artículo 74. Especializaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-20",
+      "Artículo 388 sextricies. Sujeto pasivo."
     ]
   ],
   "largos": [
@@ -20977,6 +21073,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "lacteo": [
@@ -21443,6 +21545,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-117",
       "Artículo 117. Autorización de cesión de datos sobre la "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-19",
+      "Artículo 388 quintricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "lastre": [
@@ -21657,6 +21771,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-232",
+      "Artículo 232. Prolongación del tiempo de atraque o fond"
     ]
   ],
   "lavaderos": [
@@ -22625,6 +22751,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "lazaretos": [
@@ -23011,6 +23143,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "lacradas": [
@@ -23587,6 +23725,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "laboratorial": [
@@ -24561,6 +24705,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-14",
+      "Artículo 14. Otras instituciones consultivas."
     ]
   ],
   "lanos": [
@@ -25707,6 +25857,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-24",
       "Artículo 24. Personas responsables de las infracciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "lavadero": [
@@ -25967,6 +26123,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title33",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "labiolectura": [
@@ -27259,6 +27421,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "lachar": [
@@ -27913,6 +28081,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "laboreos": [
@@ -29031,6 +29205,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-22",
       "Artículo 22. Limitaciones a la promoción de bebidas alc"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "lapices": [
@@ -29203,6 +29383,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "lapurdi": [
@@ -29763,6 +29949,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "laud": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ]
 };

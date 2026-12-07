@@ -3881,6 +3881,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-169",
       "Artículo 169. Definición."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-199",
+      "Artículo 199. Base y cuantía para replanteo y liquidaci"
     ]
   ],
   "kit": [

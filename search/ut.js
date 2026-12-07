@@ -16355,6 +16355,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-5",
       "Artículo 5. Clases de transporte."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-171",
+      "Artículo 171. Bienes patrimoniales o de propios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-188",
+      "Artículo 188. Enajenación de bienes patrimoniales a tít"
     ]
   ],
   "utensilios": [
@@ -17029,6 +17041,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-35",
       "Artículo 35. De la función inspectora."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-394",
+      "Artículo 394. Sujeto pasivo."
     ]
   ],
   "utilizo": [
@@ -17831,6 +17861,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-78",
       "Artículo 78. Bienes adscritos."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen patrimonial."
     ]
   ],
   "utiliza": [
@@ -20779,6 +20815,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de artesanía."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-38",
+      "Artículo 38. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-33",
+      "Artículo 33. Organización."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title6",
+      "art-45",
+      "Artículo 45. Condiciones de los establecimientos y serv"
     ]
   ],
   "uterinos": [
@@ -20943,6 +20997,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-122",
       "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-8",
+      "Artículo 8. Artes y medios para la pesca."
     ]
   ],
   "utillajes": [
@@ -21321,6 +21381,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-51",
       "Artículo 51. Reversión de obras e instalaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de conservación."
     ]
   ],
   "utif": [

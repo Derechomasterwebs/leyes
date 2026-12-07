@@ -25813,6 +25813,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Perspectivas de género en el Sistema Públi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quinquies",
+      "Artículo 103 quinquies. Exenciones y bonificaciones."
     ]
   ],
   "paises": [
@@ -33809,6 +33815,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-48",
+      "Artículo 48. Variaciones de caudales."
     ]
   ],
   "pastizal": [
@@ -43385,6 +43397,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-undecies",
+      "Artículo 343 undecies. Tasa por la utilización de la pa"
     ]
   ],
   "partiendo": [
@@ -45371,6 +45389,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-32",
       "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-undecies",
+      "Artículo 343 undecies. Tasa por la utilización de la pa"
     ]
   ],
   "participan": [
@@ -60261,6 +60285,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-14",
       "Artículo 14. Personal."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "pactaran": [
@@ -73075,6 +73105,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-51",
       "Artículo 51. Creación y gestión del Registro de poblaci"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
     ]
   ],
   "participando": [
@@ -82603,6 +82639,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
     ]
   ],
   "paredes": [
@@ -98929,6 +98983,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-82",
       "Artículo 82. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-52",
+      "Artículo 52. Composición."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-53",
+      "Artículo 53. Elección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-54",
+      "Artículo 54. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-62",
+      "Artículo 62. Composición."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-65",
+      "Artículo 65. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-sexies",
+      "Artículo 67 sexies. Derecho de información."
     ]
   ],
   "pasan": [
@@ -111343,6 +111445,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "paralimpico": [
@@ -111665,6 +111773,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-243",
       "Artículo 243. Actuación municipal en caso de inactivida"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-50",
+      "Artículo 50. Obras o instalaciones ilegales."
     ]
   ],
   "patios": [
@@ -115651,6 +115765,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución del patrimonio histórico de Ca"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de las Administraciones canarias."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-64",
+      "Artículo 64. Cartas arqueológicas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural aragonés."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-65",
+      "Artículo 65. Patrimonio paleontológico y arqueológico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-66",
+      "Artículo 66. Régimen."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "pague": [
@@ -116419,6 +116593,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-73",
+      "Artículo 73. Redistribución de competencias."
     ]
   ],
   "pasaron": [
@@ -119725,6 +119905,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "parada": [
@@ -128465,6 +128651,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-170",
+      "Artículo 170. Bienes de dominio público."
     ]
   ],
   "padron": [
@@ -133341,6 +133533,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-129",
       "Artículo 129. Usos industriales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios municipales obligatorios."
     ]
   ],
   "pasando": [
@@ -141023,6 +141227,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas de apoyo a las personas emprendedo"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater",
+      "Artículo 103 quater. Cuantía."
     ]
   ],
   "parasocial": [
@@ -144397,6 +144607,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-28",
       "Artículo 28. Tarifa del canon."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-21",
+      "Artículo 21. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-233",
+      "Artículo 233. Atraque o fondeo sin autorización."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-7",
+      "Artículo 343 novodecies. Tasa por servicios derivados d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-bis",
+      "Artículo 388 bis. Tasa por la evaluación de ensayos clí"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407-bis",
+      "Artículo 407 bis. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quinquies",
+      "Artículo 408 quinquies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411-bis",
+      "Artículo 411 bis. Bonificaciones."
     ]
   ],
   "padecida": [
@@ -144809,6 +145079,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-16",
       "Artículo 16. Actuaciones en las carreteras."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "palomillas": [
@@ -147163,6 +147439,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-170",
       "Artículo 170."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
     ]
   ],
   "pagare": [
@@ -149103,6 +149385,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Explotaciones deficientes."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "pactaren": [
@@ -152147,6 +152435,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Elementos funcionales de las carreteras."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "paralelepipedo": [
@@ -153461,6 +153761,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-56",
       "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
     ]
   ],
   "paneles": [
@@ -154213,6 +154525,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-33",
       "Artículo 33. Derecho a la información sobre la calidad "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-68",
+      "Artículo 68. Intervenciones ilegales."
     ]
   ],
   "patines": [
@@ -157173,6 +157491,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Constitución de depósitos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-59",
+      "Artículo 59. Coordinación con la normativa urbanística."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-60",
+      "Artículo 60. Bienes integrantes."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-65",
+      "Artículo 65. Patrimonio paleontológico y arqueológico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-68",
+      "Artículo 68. Zonas de prevención."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "parpadeo": [
@@ -158387,6 +158765,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "parajes": [
@@ -159699,6 +160089,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title11",
       "art-249",
       "Artículo 249. Responsables."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-46",
+      "Artículo 46. Protección provisional."
     ]
   ],
   "patronatos": [
@@ -160589,6 +160991,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-26",
       "Artículo 26. Personal y dirección."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "patologica": [
@@ -164985,6 +165393,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "pasten": [
@@ -165595,6 +166009,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-47",
       "Artículo 47. Conservación del dominio público viario."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido básico."
     ]
   ],
   "parece": [
@@ -165891,6 +166311,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-67",
       "Artículo 67. Caducidad."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-290",
+      "Artículo 290. Tiempo de utilización de los puntales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-304",
+      "Artículo 304. Exención de responsabilidad."
     ]
   ],
   "palangreros": [
@@ -166661,6 +167099,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "pax": [
@@ -166845,6 +167295,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-228",
+      "Artículo 228. Sujeto pasivo y responsables."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
     ]
   ],
   "paros": [
@@ -167703,6 +168177,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-14",
+      "Artículo 14. Otras instituciones consultivas."
     ]
   ],
   "palinurus": [
@@ -169013,6 +169493,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "patentados": [
@@ -169187,6 +169679,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-68",
       "Artículo 68. Medicamentos veterinarios no sujetos a pre"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "patata": [
@@ -169627,6 +170125,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-295",
+      "Artículo 295. Cómputo del almacenaje."
     ]
   ],
   "parcelario": [
@@ -173975,6 +174479,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "pastores": [
@@ -174657,6 +175167,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Cierre de la situación de riesgo sanitario"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-7",
+      "Artículo 388 novodecies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-9",
+      "Artículo 388 unvicies. Cuantía y bonificaciones."
     ]
   ],
   "panes": [
@@ -176453,6 +176975,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "padecerla": [
@@ -177321,6 +177849,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Sacrificio y eutanasia."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "pas": [
@@ -178635,6 +179169,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación de los vehículos que prestan"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-329",
+      "Artículo 329. Gestión."
     ]
   ],
   "pavimentar": [
@@ -180441,6 +180981,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificación de la tasa por la prestación "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-87",
+      "Artículo 87. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-bis",
+      "Artículo 88 bis. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quinquies",
+      "Artículo 103 quinquies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-3",
+      "Artículo 103 quindecies. Exenciones y bonificaciones."
     ]
   ],
   "pantomima": [
@@ -183023,6 +183593,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-16",
+      "Artículo 16. Cotos de pesca."
     ]
   ],
   "pay": [
@@ -183317,6 +183893,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "paseillo": [
@@ -183755,6 +184337,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "parfait": [
@@ -184159,6 +184747,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "passeport": [
@@ -186553,6 +187147,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-57",
       "Artículo 57. Órdenes de ejecución de actuaciones paleon"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-65",
+      "Artículo 65. Patrimonio paleontológico y arqueológico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-67",
+      "Artículo 67. Zonas de protección."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-68",
+      "Artículo 68. Zonas de prevención."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "padeciera": [
@@ -187371,6 +188001,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-15",
+      "Artículo 15. Disposición general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-68",
+      "Artículo 68. Zonas de prevención."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "parcbit": [
@@ -187407,6 +188061,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-97",
       "Artículo 97. Dirección y equipo de la actividad arqueol"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-68",
+      "Artículo 68. Zonas de prevención."
     ]
   ],
   "pactando": [
@@ -188029,6 +188689,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "parafarmacia": [
@@ -189529,6 +190195,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-69",
       "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "pam": [
@@ -189553,6 +190225,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-85",
       "Artículo 85. Silvipasticultura."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
     ]
   ],
   "paneras": [
@@ -189911,6 +190589,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "patrullaje": [
@@ -191229,6 +191913,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ]
+  ],
+  "paleoambiente": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
+    ]
+  ],
+  "paleoambientales": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
+    ]
+  ],
+  "pajeros": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ]
+  ],
+  "patrinronio": [
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-88",
+      "Artículo 88. 1 por 100 cultural."
+    ]
+  ],
+  "pastera": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ]
+  ],
+  "pasandole": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ]
 };

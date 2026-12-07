@@ -4531,6 +4531,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-52",
       "Artículo 52. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
     ]
   ],
   "oiran": [

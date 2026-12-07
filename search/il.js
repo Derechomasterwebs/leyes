@@ -9647,6 +9647,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-16",
       "Artículo 16. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-50",
+      "Artículo 50. Tipificación y calificación."
     ]
   ],
   "ilustrada": [
@@ -10203,6 +10209,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-33",
       "Artículo 33. Alcance de las autorizaciones de construcc"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-ter",
+      "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "iluminadores": [
@@ -12071,6 +12089,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ]
+  ],
+  "illa": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

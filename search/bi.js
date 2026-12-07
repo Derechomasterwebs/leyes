@@ -8869,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-21",
       "Artículo 21. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-276",
+      "Artículo 276. Incompatibilidad con otras tasas."
     ]
   ],
   "billetes": [
@@ -10589,6 +10595,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-22",
       "Artículo 22. Funciones del Consejo Catalán de la Movili"
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
     ]
   ],
   "biblioteca": [
@@ -22755,6 +22767,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas de promoción y aprovechamiento de "
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
     ]
   ],
   "biodegradable": [
@@ -23085,6 +23103,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "biocombustible": [
@@ -25317,6 +25341,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-69",
       "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-3",
+      "Artículo 388 quindecies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-5",
+      "Artículo 388 septdecies. Cuantía y bonificaciones."
     ]
   ],
   "biomedica": [
@@ -26467,6 +26503,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-20",
       "Artículo 20. Solicitud de autorización de establecimien"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-47",
+      "Artículo 47. Señalización orientativa e informativa."
     ]
   ],
   "bilingues": [
@@ -30119,6 +30161,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-20",
       "Artículo 20. Las autoridades territoriales de la movili"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "biosfera": [
@@ -33503,6 +33557,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-50",
       "Artículo 50. Instalaciones deportivas de uso público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-15",
+      "Artículo 15. Determinaciones del Plan General de Carret"
     ]
   ],
   "biosimilar": [
@@ -34171,6 +34231,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-43",
       "Artículo 43. Red de Instalaciones Juveniles de Castilla"
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazas alojativas turísticas."
     ]
   ],
   "bisabuelo": [
@@ -34823,6 +34895,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-68",
       "Artículo 68. Lucha y control."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-38",
+      "Artículo 38. Contenido del plan técnico."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen de caudales ecológicos a efectos d"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "bigamia": [
@@ -36387,6 +36477,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-359",
+      "Artículo 359. Cuantía."
     ]
   ],
   "bipartitas": [
@@ -37701,6 +37797,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-39",
       "Artículo 39. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen de caudales ecológicos a efectos d"
     ]
   ],
   "bicheros": [
@@ -38439,6 +38541,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "bizkargi": [
@@ -38669,6 +38777,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "bibliofilia": [
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-48",
+      "Artículo 48. Comercio."
     ]
   ]
 };

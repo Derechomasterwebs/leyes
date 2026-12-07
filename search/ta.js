@@ -12631,6 +12631,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "tasacion": [
@@ -19113,6 +19125,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-41",
       "Artículo 41. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-202",
+      "Artículo 202. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-204",
+      "Artículo 204. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-219",
+      "Artículo 219. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-220",
+      "Artículo 220. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-221",
+      "Artículo 221. Bases, tipo de gravamen y cuantías mínima"
     ]
   ],
   "tarifa": [
@@ -21673,6 +21715,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "tarjetas": [
@@ -24217,6 +24265,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-12",
       "Artículo 12. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-124",
+      "Artículo 124. Cuota."
     ]
   ],
   "tampones": [
@@ -27189,6 +27243,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de conservación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-261-ter",
+      "Artículo 261 ter. Bonificaciones al tráfico de cabotaje"
     ]
   ],
   "taric": [
@@ -33599,6 +33665,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Calificación como actuación protegida."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-34",
+      "Artículo 34. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-36",
+      "Artículo 36. Cuantía."
     ]
   ],
   "tasan": [
@@ -34975,6 +35053,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-12",
       "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "talar": [
@@ -35091,6 +35181,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-45",
+      "Artículo 45. Autorizaciones y fianzas."
     ]
   ],
   "tarifados": [
@@ -43925,6 +44027,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "taponara": [
@@ -44701,6 +44809,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "tabla1": [
@@ -45657,6 +45771,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "tartarico": [
@@ -45755,6 +45875,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-351",
+      "Artículo 351. Cuantía."
     ]
   ],
   "tanatologica": [
@@ -45785,6 +45911,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-46",
       "Artículo 46. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "tase": [
@@ -46641,6 +46773,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-48",
       "Artículo 48. Categorías."
+    ]
+  ],
+  "tamarells": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

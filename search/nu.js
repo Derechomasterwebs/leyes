@@ -7519,6 +7519,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-57",
       "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-37",
+      "Artículo 37. Consejeros elegidos por las Corporaciones "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-39",
+      "Artículo 39. Consejeros elegidos por las personas o ent"
     ]
   ],
   "nulo": [
@@ -21145,6 +21157,66 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-125",
       "Artículo 125. Actividades de apoyo para el control y ve"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-44",
+      "Artículo 44. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-48",
+      "Artículo 48. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-52",
+      "Artículo 52. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-170",
+      "Artículo 170. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-281",
+      "Artículo 281. Servicios e instalaciones de concesionari"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-373",
+      "Artículo 373. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-33",
+      "Artículo 388 quinquagies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-6",
+      "Artículo 388 quaterquinquagies. Hecho imponible."
     ]
   ],
   "nutren": [
@@ -29201,6 +29273,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "numismatica": [
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-48",
+      "Artículo 48. Comercio."
     ]
   ]
 };

@@ -15311,6 +15311,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-46",
       "Artículo 46. Ejercicio del derecho de recuperación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-quinquies",
+      "Artículo 392 quinquies. Tasa por la expedición de la li"
     ]
   ],
   "licencia": [
@@ -19515,6 +19521,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-17",
       "Artículo 17. Creación y objeto."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento para la distribución del Fon"
     ]
   ],
   "listado": [
@@ -22083,6 +22095,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "liderazgo": [
@@ -29221,6 +29239,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-60",
       "Artículo 60. De los aspectos sanitarios de la caza."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento para la distribución del Fon"
     ]
   ],
   "limitrofes": [
@@ -32205,6 +32229,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-89",
       "Artículo 89. Composición."
+    ],
+    [
+      "BOE-A-1999-8586",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funciones de sus órganos."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "limiten": [
@@ -33957,6 +33999,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-33",
       "Artículo 33. Base de las reducciones."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-14",
+      "Artículo 14. Esfuerzo fiscal."
     ]
   ],
   "liquidado": [
@@ -37067,6 +37115,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-67",
       "Artículo 67. Funcionamiento y derecho de asistencia."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Derechos de representación de los cuot"
     ]
   ],
   "liquidar": [
@@ -53677,6 +53731,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-63",
       "Artículo 63. Formas de gestión de puertos y dársenas de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-219",
+      "Artículo 219. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-442",
+      "Artículo 442. Sujetos pasivos."
     ]
   ],
   "licitadores": [
@@ -57159,6 +57225,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. De las sustancias volátiles."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-5",
+      "Artículo 5. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía y exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-348-bis",
+      "Artículo 348 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-348-quinquies",
+      "Artículo 348 quinquies. Cuantía."
     ]
   ],
   "licitante": [
@@ -58173,6 +58263,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico de las subvenciones."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title3",
+      "art-16",
+      "Artículo 16. Justificación de incorporación al presupue"
     ]
   ],
   "livigno": [
@@ -59715,6 +59811,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas para locales de pública concurrenci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title8",
+      "art-48",
+      "Artículo 48. Bases y tipos de gravamen."
     ]
   ],
   "litros": [
@@ -66695,6 +66797,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-82",
       "Artículo 82. Requisitos de creación y relación con alte"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos de alteración de términos municip"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-12",
+      "Artículo 12. Segregación parcial."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-15",
+      "Artículo 15. Repercusión de las alteraciones de término"
     ]
   ],
   "limitados": [
@@ -68719,6 +68839,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
     ]
   ],
   "litigar": [
@@ -70875,6 +71001,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-23",
       "Artículo 23. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen de caudales ecológicos a efectos d"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "librara": [
@@ -71375,6 +71513,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Distribución entre los cabildos insulares y"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-264",
+      "Artículo 264. Diferencias aplicativas con otras tasas."
     ]
   ],
   "liquidas": [
@@ -73957,6 +74101,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-37",
       "Artículo 37. Pagos anticipados en las subvenciones con "
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title3",
+      "art-17",
+      "Artículo 17. Comprobación."
     ]
   ],
   "limita": [
@@ -76051,6 +76201,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-15",
       "Artículo 15. Transporte de animales."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "ligas": [
@@ -78281,6 +78443,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-30",
       "Artículo 30. Liquidación y extinción."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-337",
+      "Artículo 337. Prestación de servicio fuera del horario "
     ]
   ],
   "liquidable": [
@@ -80219,6 +80387,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-49",
       "Artículo 49. Enajenación de bienes y derechos a título "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-51",
+      "Artículo 51. Naturaleza y funciones."
     ]
   ],
   "librador": [
@@ -80751,6 +80925,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros de venopunción."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "lisboa": [
@@ -81880,6 +82060,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2000-7355",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-10812",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -87013,6 +87199,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-32",
       "Artículo 32. Principios de interpretación del Derecho a"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-77",
+      "Artículo 77. Cuantía."
     ]
   ],
   "litigado": [
@@ -87401,6 +87593,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-71",
       "Artículo 71. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "line": [
@@ -87651,6 +87849,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
     ]
   ],
   "licitarse": [
@@ -88837,6 +89047,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-24",
+      "Artículo 24. Cuantía."
     ]
   ],
   "limitarlo": [
@@ -89827,6 +90043,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-52",
+      "Artículo 52. Deber de conservación."
     ]
   ],
   "licenciatario": [
@@ -91301,6 +91523,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimiento de autorización y condicione"
     ]
   ],
   "licitadas": [
@@ -92067,6 +92295,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Mejora de la calidad y la comprensibilidad "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "li2i": [
@@ -94105,6 +94339,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación de los vehículos que prestan"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-193",
+      "Artículo 193. Sujeto pasivo."
     ]
   ],
   "liquidativa": [
@@ -96967,6 +97207,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "limitadamente": [
@@ -99145,6 +99391,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-198",
       "Artículo 198. Escritura de aumento de capital social."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-19",
+      "Artículo 19. Entrega, gestión, conservación y registro."
     ]
   ],
   "ligara": [
@@ -99289,6 +99541,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-282",
+      "Artículo 282. Embarcaciones ligeras."
     ]
   ],
   "liechtenstein": [
@@ -102079,6 +102337,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-118",
       "Artículo 118. Política de museos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
     ]
   ],
   "lideren": [
@@ -102235,6 +102499,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-41",
       "Artículo 41. Participación en otros actos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-54",
+      "Artículo 54. Utilización de los bienes del patrimonio h"
     ]
   ],
   "lios": [
@@ -102959,6 +103229,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "lidera": [
@@ -103597,6 +103873,22 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal."
+    ]
+  ],
+  "liticos": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
+    ]
+  ],
+  "liberadora": [
+    [
+      "BOE-A-1999-4975",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

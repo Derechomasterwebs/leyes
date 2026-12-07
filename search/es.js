@@ -10855,6 +10855,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "especializadas": [
@@ -69811,6 +69823,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "establece": [
@@ -83403,6 +83421,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-34",
       "Artículo 34. Ventas en rebajas."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
     ]
   ],
   "escalamiento": [
@@ -89709,6 +89733,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
     ]
   ],
   "especificar": [
@@ -108039,6 +108069,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen estacional y horario de usos del al"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-16",
+      "Artículo 16. Cómputo de habitantes."
     ]
   ],
   "especificadas": [
@@ -132903,6 +132939,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28",
       "Artículo 28. Selecciones de Navarra."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno y sus atribuciones."
     ]
   ],
   "estrellas": [
@@ -134127,6 +134175,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-60",
       "Artículo 60. Del Departamento responsable de Salud."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinaciones."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinaciones y documentación."
     ]
   ],
   "escolares": [
@@ -144233,6 +144293,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "estipulado": [
@@ -149527,6 +149593,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-41",
       "Artículo 41. Sociedades y consorcios de interés comarca"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-70",
+      "Artículo 70. Faltas y delitos."
     ]
   ],
   "estipulada": [
@@ -158895,6 +158967,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-234",
       "Artículo 234. Ruina."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-231",
+      "Artículo 231. Supervisión de proyectos."
     ]
   ],
   "estableciera": [
@@ -161973,6 +162051,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-ter",
+      "Artículo 328 ter. Autorización vinculada."
     ]
   ],
   "estipulacion": [
@@ -165071,6 +165155,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación."
     ]
   ],
   "estimable": [
@@ -169469,6 +169559,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "esculturas": [
@@ -180569,6 +180665,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones de compensación educativa."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
     ]
   ],
   "esperas": [
@@ -180901,6 +181003,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-126",
+      "Artículo 126. Quórum de adopción de acuerdos."
     ]
   ],
   "escasez": [
@@ -181641,6 +181749,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-65",
       "Artículo 65. Forma de concertación."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-15",
+      "Artículo 15. Vedados de pesca."
     ]
   ],
   "estimulen": [
@@ -186075,6 +186189,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "estudien": [
@@ -188421,6 +188541,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-53",
       "Artículo 53. Composición."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "estatuariamente": [
@@ -190261,6 +190387,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "espontaneamente": [
@@ -196553,6 +196685,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "escoger": [
@@ -197005,6 +197143,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Asuntos objeto de la consulta popular local"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "escojan": [
@@ -197531,6 +197681,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-40",
       "Artículo 40. Vinos de Calidad Producidos en una Región "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipos de intervención."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "estilos": [
@@ -201359,6 +201521,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-46",
       "Artículo 46. La prestación de servicios de protección d"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-212",
+      "Artículo 212. Gestión interesada."
     ]
   ],
   "esth": [
@@ -201581,6 +201749,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-57",
       "Artículo 57. Planificación turística."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "esterilizadoras": [
@@ -203919,6 +204093,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-50",
       "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "esteticos": [
@@ -204389,6 +204575,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "estudiados": [
@@ -204613,6 +204811,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-17",
       "Artículo 17. Las normas territoriales cautelares."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-60",
+      "Artículo 60. Bienes integrantes."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-65",
+      "Artículo 65. Patrimonio paleontológico y arqueológico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-67",
+      "Artículo 67. Zonas de protección."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-73",
+      "Artículo 73. Patrimonio de carácter industrial."
     ]
   ],
   "espirituales": [
@@ -206251,6 +206479,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-91",
+      "Artículo 91. Criterios."
     ]
   ],
   "estaticos": [
@@ -208107,6 +208341,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-154",
+      "Artículo 154. Asistencia a las sesiones."
     ]
   ],
   "esencia": [
@@ -211141,6 +211381,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "estacionadas": [
@@ -213017,6 +213263,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "esperan": [
@@ -214261,6 +214513,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "estigmatizacion": [
@@ -214571,6 +214829,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-15",
       "Artículo 15. Universidades."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "escudos": [
@@ -222141,6 +222405,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modalidades de publicidad dinámica."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
     ]
   ],
   "escenicos": [
@@ -224813,6 +225083,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "escombrera": [
@@ -225829,6 +226111,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-3",
+      "Artículo 343 quindecies. Tasa por la realización de var"
     ]
   ],
   "estirpe": [
@@ -226245,6 +226533,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen de caudales de mantenimiento."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de los planes técnicos de pesca y"
     ]
   ],
   "estabulada": [
@@ -226683,6 +226977,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
     ]
   ],
   "estatico": [
@@ -228379,6 +228679,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-ter",
+      "Artículo 328 ter. Autorización vinculada."
     ]
   ],
   "estorbe": [
@@ -228583,6 +228895,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
     ]
   ],
   "espesa": [
@@ -228833,6 +229151,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "espolvoreador": [
@@ -231021,6 +231345,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "estereos": [
@@ -231083,6 +231413,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "escalable": [
@@ -233991,6 +234327,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-8",
+      "Artículo 343 vicies. Tasa por la prestación del servici"
     ]
   ],
   "estamparse": [
@@ -234107,6 +234449,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "esterlinas": [
@@ -234203,6 +234557,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-32",
       "Artículo 32. Paradas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-324",
+      "Artículo 324. Hecho imponible."
     ]
   ],
   "esima": [
@@ -234719,6 +235079,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-94",
+      "Artículo 94. Devengo."
     ]
   ],
   "estabilizara": [
@@ -235437,6 +235803,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-5",
       "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "escal": [
@@ -239333,6 +239711,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "espantadas": [
@@ -239491,6 +239875,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "espeleologicas": [
@@ -241891,6 +242281,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
     ]
   ],
   "escribieron": [
@@ -242757,6 +243153,22 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "espalmador": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
+    ]
+  ],
+  "estafilococos": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ]
 };

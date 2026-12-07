@@ -11365,6 +11365,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
     ]
   ],
   "hermanos": [
@@ -25583,6 +25589,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "helacidad": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ]
 };

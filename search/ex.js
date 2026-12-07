@@ -52315,6 +52315,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-212",
+      "Artículo 212. Base imponible."
     ]
   ],
   "extraccion": [
@@ -61735,6 +61741,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
     ]
   ],
   "externo": [
@@ -119769,6 +119781,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipificación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "existiendo": [
@@ -122613,6 +122631,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Del Ente Público de Servicios Tributarios "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-34",
+      "Artículo 34. Comisión Especial de Cuentas."
     ]
   ],
   "expresando": [
@@ -149615,6 +149639,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-21",
       "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-325",
+      "Artículo 325. Devengo."
     ]
   ],
   "expoliacion": [
@@ -149755,6 +149785,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-46",
       "Artículo 46. Expoliación patrimonial."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-76",
+      "Artículo 76. Competencias."
     ]
   ],
   "extienda": [
@@ -156501,6 +156543,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-409",
+      "Artículo 409. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411",
+      "Artículo 411. Cuantía."
     ]
   ],
   "expropiaciones": [
@@ -162157,6 +162211,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-19",
       "Artículo 19. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
     ]
   ],
   "extrajudicialmente": [
@@ -163415,6 +163475,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-35",
       "Artículo 35. Procedimientos administrativos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-110",
+      "Artículo 110. Registros de intereses."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-28",
+      "Artículo 28. Autorizaciones especiales."
     ]
   ],
   "extingan": [
@@ -164209,6 +164281,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-173",
+      "Artículo 173. Prerrogativas."
     ]
   ],
   "expedidas": [
@@ -166131,6 +166209,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Disolución de los colegios."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title2",
+      "art-7",
+      "Artículo 7. Disolución."
     ]
   ],
   "extinguida": [
@@ -174063,6 +174147,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-121",
       "Artículo 121. Clasificación y régimen jurídico aplicabl"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-6",
+      "Artículo 6. Grado de aplicación."
     ]
   ],
   "explicando": [
@@ -182283,6 +182391,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-35",
       "Artículo 35. Obligaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-233",
+      "Artículo 233. Atraque o fondeo sin autorización."
     ]
   ],
   "expida": [
@@ -187097,6 +187211,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de consumidor y usuario."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "eximir": [
@@ -188829,6 +188949,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-186",
+      "Artículo 186. Tutela sobre los actos de disposición de "
     ]
   ],
   "excusion": [
@@ -190565,6 +190691,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Coordinación de la planificación de carret"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-30",
+      "Artículo 30. Carreteras y planeamiento urbanístico."
     ]
   ],
   "exigio": [
@@ -193213,6 +193345,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-14",
       "Artículo 14. Publicidad."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-233",
+      "Artículo 233. Normas generales."
     ]
   ],
   "explotados": [
@@ -193677,6 +193815,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-25",
       "Artículo 25. Plan General de Turismo de La Rioja."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
     ]
   ],
   "extraordinariamente": [
@@ -194661,6 +194805,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-46",
       "Artículo 46. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-33",
+      "Artículo 33. Expropiación forzosa."
     ]
   ],
   "expirar": [
@@ -195095,6 +195245,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-27",
       "Artículo 27. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramiento y mandato."
     ]
   ],
   "exento": [
@@ -199241,6 +199397,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-43",
       "Artículo 43. Documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-60",
+      "Artículo 60. Bienes integrantes."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-65",
+      "Artículo 65. Patrimonio paleontológico y arqueológico."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-27",
+      "Artículo 27. Proyectos de construcción."
     ]
   ],
   "excluiran": [
@@ -200835,6 +201021,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-70",
       "Artículo 70. Requisitos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-276",
+      "Artículo 276. Incompatibilidad con otras tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-331",
+      "Artículo 331. Clases de navegación."
     ]
   ],
   "exploraciones": [
@@ -203443,6 +203659,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-54",
       "Artículo 54. La inspección."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-77",
+      "Artículo 77. Cuantía."
     ]
   ],
   "exportado": [
@@ -208069,6 +208291,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-55",
       "Artículo 55. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-4",
+      "Artículo 4. Otras definiciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "exhibidas": [
@@ -208559,6 +208811,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-398",
+      "Artículo 398. Sujeto pasivo."
     ]
   ],
   "explotada": [
@@ -212275,6 +212533,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación y constitución."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "extravio": [
@@ -214677,6 +214941,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-23",
       "Artículo 23. Registro de Derechos de Replantación de Vi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-367",
+      "Artículo 367. Cuantía."
     ]
   ],
   "extradicion": [
@@ -220133,6 +220409,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-19",
       "Artículo 19. Corralizas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-49",
+      "Artículo 49. Legitimación de expropiaciones."
     ]
   ],
   "extracontractuales": [
@@ -222471,6 +222753,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-16",
       "Artículo 16. Escritura de constitución."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-173",
+      "Artículo 173. Prerrogativas."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-51",
+      "Artículo 51. Obras ruinosas que entrañen riesgo de daño"
     ]
   ],
   "exigieren": [
@@ -224177,6 +224471,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-34",
       "Artículo 34. Facultades de la inspección."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-41",
+      "Artículo 41. Plan municipal."
     ]
   ],
   "extravagantes": [
@@ -227875,6 +228175,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Intervención administrativa de los establec"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-13",
+      "Artículo 13. Seguimiento, revisión y modificación."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-19",
+      "Artículo 19. Seguimiento, revisión y modificación."
     ]
   ],
   "exigiendo": [
@@ -228871,6 +229183,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas en materia de consumo."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de los vecinos."
     ]
   ],
   "expediciones": [
@@ -230155,6 +230473,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-41",
       "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "excederan": [
@@ -230603,6 +230927,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-59",
       "Artículo 59. Control preventivo de las actividades."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-193",
+      "Artículo 193. De la función de policía."
     ]
   ],
   "explicitarse": [
@@ -236041,6 +236371,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-17",
       "Artículo 17. Requisitos y límites."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-13",
+      "Artículo 13. Gestión recaudatoria."
     ]
   ],
   "explosion": [
@@ -236803,6 +237139,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de otros vertidos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-316",
+      "Artículo 316. Medidas de prevención."
     ]
   ],
   "excluyendose": [
@@ -239389,6 +239731,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-48-ter",
       "Artículo 48 ter. Encargos a los medios propios personif"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de las Administraciones canarias."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-75",
+      "Artículo 75. Bienes etnográficos inmateriales."
     ]
   ],
   "exceden": [
@@ -242873,6 +243227,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Distancias."
     ]
   ],
   "eximido": [
@@ -245915,6 +246275,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-151",
       "Artículo 151. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "exactor": [
@@ -246463,6 +246829,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. Promoción y difusión."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-21",
+      "Artículo 21. Escenarios para eventos deportivos de pesc"
     ]
   ],
   "externamente": [
@@ -248961,6 +249333,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-11",
       "Artículo 11. Convocatoria."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-157",
+      "Artículo 157. Consultas populares."
     ]
   ],
   "extemporaneas": [
@@ -251443,6 +251821,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-58",
       "Artículo 58. Responsabilidad de naturaleza administrati"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-123",
+      "Artículo 123. Sujeto pasivo."
     ]
   ],
   "excesivo": [
@@ -252751,6 +253135,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
     ]
   ],
   "exhibidos": [
@@ -253037,6 +253427,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-21",
       "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
     ]
   ],
   "expresandolos": [
@@ -253543,6 +253939,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-123",
+      "Artículo 123. Debate y votación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Departamento responsable "
     ]
   ],
   "expresivo": [
@@ -254027,6 +254435,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-63",
       "Artículo 63. Obligaciones y derechos de los inspecciona"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title3",
+      "art-27",
+      "Artículo 27. Coordinación administrativa."
     ]
   ],
   "extraprocesalmente": [
@@ -254285,6 +254699,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-153",
       "Artículo 153. Bandos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-142",
+      "Artículo 142. Bandos."
     ]
   ],
   "expedita": [
@@ -258387,6 +258807,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-61",
+      "Artículo 61. Dominio público."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69",
+      "Artículo 69. Hallazgos."
     ]
   ],
   "expropiatorio": [
@@ -259477,6 +259921,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-47",
       "Artículo 47. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-58",
+      "Artículo 58. Expedientes de ruina."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-49",
+      "Artículo 49. Accesos."
     ]
   ],
   "explote": [
@@ -263889,6 +264345,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-57",
       "Artículo 57. Accesos a las carreteras."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
     ]
   ],
   "externalizaran": [
@@ -266669,6 +267149,54 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades y funciones del sistema de form"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-87",
+      "Artículo 87. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-99",
+      "Artículo 99. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quinquies",
+      "Artículo 103 quinquies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-3",
+      "Artículo 103 quindecies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-8",
+      "Artículo 103 vicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-11",
+      "Artículo 103 quinvicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-16",
+      "Artículo 103 tricies. Exenciones."
     ]
   ],
   "exhiben": [
@@ -266851,6 +267379,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-76",
+      "Artículo 76. Museos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-82",
+      "Artículo 82. Museos arqueológicos y de sitio."
     ]
   ],
   "exhibido": [
@@ -268517,6 +269057,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-65",
+      "Artículo 65. Protección cautelar de los yacimientos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "excusar": [
@@ -268827,6 +269391,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-88",
+      "Artículo 88. 1 por 100 cultural."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-23",
+      "Artículo 23. Financiación de las carreteras a explotar "
     ]
   ],
   "extendiendo": [
@@ -270775,6 +271351,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la información previa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "extraera": [
@@ -271475,6 +272057,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "extrapolar": [
@@ -272417,6 +273005,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-37",
       "Artículo 37. Concepto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-333",
+      "Artículo 333. Excursión turística."
     ]
   ],
   "existia": [
@@ -274431,6 +275031,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-45",
+      "Artículo 45. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-291",
+      "Artículo 291. Hecho imponible."
     ]
   ],
   "extractiva": [
@@ -276043,6 +276661,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-202",
       "Artículo 202. Obtención de los terrenos mediante exprop"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-33",
+      "Artículo 33. Expropiación forzosa."
     ]
   ],
   "expropie": [
@@ -278645,6 +279269,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-101",
       "Artículo 101. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-322",
+      "Artículo 322. Depósito."
     ]
   ],
   "exigiesen": [
@@ -278943,6 +279573,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-54",
       "Artículo 54. Superficie máxima a transformar."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "examinarlas": [
@@ -280985,6 +281621,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-16",
       "Artículo 16. Perros y gatos errantes."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-32",
+      "Artículo 32. Base imponible."
     ]
   ],
   "extensible": [
@@ -281221,6 +281863,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-22",
       "Artículo 22. Medidas a adoptar sobre la circulación de "
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de suelo contaminado."
     ]
   ],
   "experimentara": [
@@ -282105,6 +282753,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
     ]
   ],
   "extensa": [
@@ -282683,6 +283337,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "extrapresupuestaria": [
@@ -291285,6 +291945,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "extracontables": [
@@ -292731,6 +293403,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-49",
       "Artículo 49. Atención especializada."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "expresarlas": [
@@ -293173,6 +293851,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-34",
       "Artículo 34. Ventas en rebajas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-82",
+      "Artículo 82. Museos arqueológicos y de sitio."
     ]
   ],
   "exigian": [
@@ -295915,6 +296599,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-140",
       "Artículo 140. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "exitosas": [
@@ -298237,6 +298927,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-21",
       "Artículo 21. Reconocimiento de las cualificaciones prof"
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades que se reserva el Gobierno de la"
     ]
   ],
   "excluyera": [
@@ -300739,6 +301435,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-18",
       "Artículo 18. Bienes inmuebles, muebles e inmateriales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-15",
+      "Artículo 15. Bienes inmuebles de interés cultural."
     ]
   ],
   "extraerlo": [
@@ -302379,6 +303081,14 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ]
+  ],
+  "expendiciones": [
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
     ]
   ]
 };

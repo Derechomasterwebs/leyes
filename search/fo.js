@@ -769,6 +769,108 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-7",
+      "Artículo 7. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-21",
+      "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-227",
+      "Artículo 227. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-231",
+      "Artículo 231. Anulación de reservas del atraque o del l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-232",
+      "Artículo 232. Prolongación del tiempo de atraque o fond"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-233",
+      "Artículo 233. Atraque o fondeo sin autorización."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-275",
+      "Artículo 275. Base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-280",
+      "Artículo 280. Solicitud de los servicios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-330",
+      "Artículo 330. Aguas del puerto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "fondeados": [
@@ -897,6 +999,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-270",
+      "Artículo 270. Coordinación con otras tasas."
     ]
   ],
   "forma": [
@@ -14193,6 +14313,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-77",
+      "Artículo 77. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-112",
+      "Artículo 112. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-186",
+      "Artículo 186. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-208",
+      "Artículo 208. Cuantía."
     ]
   ],
   "formulados": [
@@ -51071,6 +51215,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-222",
+      "Artículo 222. Devengo."
     ]
   ],
   "fomente": [
@@ -64801,6 +64951,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones de los organizadore"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-304",
+      "Artículo 304. Exención de responsabilidad."
     ]
   ],
   "forjados": [
@@ -64935,6 +65091,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "folios": [
@@ -66463,6 +66625,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienestar en las filmaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-138",
+      "Artículo 138. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-140",
+      "Artículo 140. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-sexies",
+      "Artículo 142 sexies. Cuantías."
     ]
   ],
   "formaba": [
@@ -68627,6 +68807,102 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación de la tasa por la prestación de se"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-5",
+      "Artículo 5. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía y exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-77",
+      "Artículo 77. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-108-bis",
+      "Artículo 108 bis. Tasa por la prestación de servicios d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-113-ter",
+      "Artículo 113 ter. Tasa por la realización de fotocopias"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-113-quater",
+      "Artículo 113 quater. Tasa por la prestación de servicio"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-206",
+      "Artículo 206. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-208",
+      "Artículo 208. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-209",
+      "Artículo 209. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-348-bis",
+      "Artículo 348 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-348-quinquies",
+      "Artículo 348 quinquies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-14",
+      "Artículo 440 novovicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-17",
+      "Artículo 440 duotricies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-451",
+      "Artículo 451. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-453",
+      "Artículo 453. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title15",
+      "art-462",
+      "Artículo 462. Cuantía."
     ]
   ],
   "formaciones": [
@@ -72995,6 +73271,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Distancias."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-17",
+      "Artículo 17. Traslados."
     ]
   ],
   "formalizando": [
@@ -75717,6 +76005,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-27",
       "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-113-ter",
+      "Artículo 113 ter. Tasa por la realización de fotocopias"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-17",
+      "Artículo 440 duotricies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-453",
+      "Artículo 453. Cuantía."
     ]
   ],
   "fortalecimiento": [
@@ -77827,6 +78133,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Las Comisiones Territoriales de Seguridad "
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title5",
+      "art-36",
+      "Artículo 36. Explotación directa e indirecta."
     ]
   ],
   "forzosas": [
@@ -79687,6 +79999,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-18",
       "Artículo 18. Documento de expresión anticipada de volun"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-9",
+      "Artículo 103 unvicies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-12",
+      "Artículo 103 sexvicies. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-17",
+      "Artículo 103 untricies. Devengo."
     ]
   ],
   "forestalmente": [
@@ -81655,6 +81985,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-35",
       "Artículo 35. Requisitos para el bienestar de los animal"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "fomentandose": [
@@ -82115,6 +82451,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
     ]
   ],
   "fosiles": [
@@ -83423,6 +83765,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Contratación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-365",
+      "Artículo 365. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter-3",
+      "Artículo 388 tervicies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-3",
+      "Artículo 388 quatervicies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-11",
+      "Artículo 388 quinvicies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-458-bis",
+      "Artículo 458 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-458-ter",
+      "Artículo 458 ter. Sujeto pasivo."
     ]
   ],
   "focos": [
@@ -84097,6 +84475,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-32",
       "Artículo 32. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "foco": [
@@ -86841,6 +87225,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-105",
       "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
     ]
   ],
   "formulaciones": [
@@ -86947,6 +87337,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-247",
       "Artículo 247."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
     ]
   ],
   "fondeada": [
@@ -87385,6 +87781,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-26",
       "Artículo 26. Usos no domésticos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "fonograficas": [
@@ -88027,6 +88429,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-144",
       "Artículo 144. Libro de Actas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-133",
+      "Artículo 133. Libro de Actas."
     ]
   ],
   "fondeara": [
@@ -88427,6 +88835,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-sexies",
+      "Artículo 343 sexies. Tasa por filmaciones y reportajes "
     ]
   ],
   "forros": [
@@ -88757,6 +89171,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "fotografiarse": [
@@ -89087,6 +89507,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-22",
+      "Artículo 22. Declaración."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title3",
+      "art-30",
+      "Artículo 30. Centro de Información y territorial."
     ]
   ],
   "fonas": [
@@ -90507,6 +90945,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "fondeadas": [
@@ -90897,6 +91341,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-158",
       "Artículo 158. Requerimiento de anulación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-147",
+      "Artículo 147. Requerimiento de anulación."
     ]
   ],
   "forsosa": [
@@ -92571,6 +93021,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-232",
+      "Artículo 232. Prolongación del tiempo de atraque o fond"
     ]
   ],
   "fosforados": [
@@ -93053,6 +93509,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-58",
       "Artículo 58. Obligación de comunicación y entrega de ha"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "fobia": [
@@ -94651,6 +95119,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "fortanete": [
@@ -94691,6 +95165,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "formentor": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
+    ]
+  ],
+  "fornells": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

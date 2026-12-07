@@ -4859,6 +4859,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-36",
       "Artículo 36. Adquisición preferente."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-444",
+      "Artículo 444. Exención y no sujeción."
     ]
   ],
   "erupciones": [
@@ -9369,6 +9375,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "ervilia": [

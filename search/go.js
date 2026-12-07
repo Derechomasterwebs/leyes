@@ -3193,6 +3193,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Título de Riojano Ilustre."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-24",
+      "Artículo 24. Bienes muebles vinculados."
     ]
   ],
   "gozar": [
@@ -12379,6 +12385,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-29",
       "Artículo 29. Competencia para sancionar."
+    ],
+    [
+      "BOE-A-1999-2938",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
+    ],
+    [
+      "BOE-A-1999-2940",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
     ]
   ],
   "gobernadores": [
@@ -13121,6 +13145,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "gobierna": [
@@ -14733,6 +14763,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "gonadas": [
@@ -15419,6 +15455,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "golondrinas": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ]
+  ],
+  "gold": [
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ]
 };

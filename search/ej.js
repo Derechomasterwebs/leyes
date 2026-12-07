@@ -38365,6 +38365,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones del Letrado-Secretario general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
     ]
   ],
   "ejecutase": [
@@ -47217,6 +47223,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos de tanteo y retracto."
     ]
   ],
   "ejercitase": [
@@ -49027,6 +49039,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-88",
       "Artículo 88. Normas generales."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Destino de los excedentes y obra benéfico-"
     ]
   ],
   "ejercitados": [
@@ -52767,6 +52785,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-233",
+      "Artículo 233. Normas generales."
     ]
   ],
   "ejercito": [
@@ -54591,6 +54615,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-45",
       "Artículo 45. Objetivos y áreas de conocimiento."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "ejemplarmente": [

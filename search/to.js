@@ -727,6 +727,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-56",
       "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funciones de sus órganos."
     ]
   ],
   "totalidad": [
@@ -9567,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento del consentimiento por sustitu"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen jurídico."
     ]
   ],
   "tomo": [
@@ -20747,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-28",
       "Artículo 28. Anteproyecto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-225",
+      "Artículo 225. Cuota tributaria o tarifa."
     ]
   ],
   "toneladas": [
@@ -22487,6 +22505,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "torres": [
@@ -23803,6 +23827,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuotas tributarias."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "toponimia": [
@@ -24033,6 +24081,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Toponimia."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-23",
+      "Artículo 23. Denominación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "topografico": [
@@ -24293,6 +24359,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-29",
       "Artículo 29. Proyecto de construcción."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "topograficas": [
@@ -25019,6 +25091,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-30",
       "Artículo 30. Tramitación de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "toxicos": [
@@ -25759,6 +25843,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipificación de infracciones."
     ]
   ],
   "totalizacion": [
@@ -26775,6 +26883,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-44",
       "Artículo 44. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
     ]
   ],
   "toxica": [
@@ -31207,6 +31321,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-359",
+      "Artículo 359. Cuantía."
     ]
   ],
   "toledo": [
@@ -32227,6 +32347,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones y excepciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "totalizadas": [
@@ -33743,6 +33869,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-25",
       "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title4",
+      "art-73",
+      "Artículo 73. Cuantía."
     ]
   ],
   "torremolinos": [
@@ -35879,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "tontinas": [
@@ -36611,6 +36749,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ],
   "toreo": [

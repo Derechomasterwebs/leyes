@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "dbo": [

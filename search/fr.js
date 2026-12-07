@@ -487,6 +487,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-22",
+      "Artículo 22. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-27",
+      "Artículo 27. Tarifas especiales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-28",
+      "Artículo 28. Tarifas incrementadas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-262",
+      "Artículo 262. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
     ]
   ],
   "frecuencias": [
@@ -3471,6 +3501,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "frondosas": [
@@ -5037,6 +5073,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-73",
       "Artículo 73. Mejora de las condiciones de venta de la p"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-27",
+      "Artículo 27. Tarifas especiales."
     ]
   ],
   "frontera": [
@@ -9047,6 +9089,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-43",
       "Artículo 43. De las infracciones graves."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones muy graves."
     ]
   ],
   "francas": [
@@ -10429,6 +10477,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-397",
+      "Artículo 397. Hecho imponible."
     ]
   ],
   "frecuencia": [
@@ -12411,6 +12465,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-46",
       "Artículo 46. Financiación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-93",
+      "Artículo 93. 1 por 100 cultural."
     ]
   ],
   "frecuentes": [
@@ -13395,6 +13455,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-7",
+      "Artículo 7. Redes de carreteras."
     ]
   ],
   "franceses": [
@@ -25357,6 +25423,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
     ]
   ],
   "fraccionamientos": [
@@ -25737,6 +25809,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-21",
       "Artículo 21. Dispensa de constitución de garantía en la"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-88",
+      "Artículo 88. 1 por 100 cultural."
     ]
   ],
   "fraudulento": [
@@ -26323,6 +26401,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-27",
       "Artículo 27. Promoción y garantía del derecho a la educ"
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "framework": [
@@ -26593,6 +26677,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Autorización de almacenes mayoristas de dis"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "frigorificas": [
@@ -26919,6 +27009,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-101",
       "Artículo 101. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "frenado": [
@@ -28629,6 +28725,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno y sus atribuciones."
     ]
   ],
   "fracturacion": [
@@ -30635,6 +30737,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "franquicias": [
@@ -31747,6 +31855,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Pieza de caza."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-3",
+      "Artículo 343 quindecies. Tasa por la realización de var"
     ]
   ],
   "fruta": [
@@ -36455,6 +36569,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-164",
+      "Artículo 164. Convenios entre entidades locales."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-9",
+      "Artículo 9. Coordinación."
     ]
   ],
   "frontalmente": [
@@ -37039,6 +37165,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-29",
       "Artículo 29. Repoblaciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-15",
+      "Artículo 15. Vedados de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de los planes técnicos de pesca y"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "freza": [
@@ -37125,6 +37269,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Caudales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-48",
+      "Artículo 48. Variaciones de caudales."
     ]
   ],
   "frondosidades": [
@@ -37273,6 +37423,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "friabilidad": [
@@ -37297,6 +37453,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "fraile": [
@@ -37587,6 +37749,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fringilidos": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-3",
+      "Artículo 343 quindecies. Tasa por la realización de var"
+    ]
+  ],
+  "frescor": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ]
 };

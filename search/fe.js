@@ -9973,6 +9973,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-102",
       "Artículo 102. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-133-bis",
+      "Artículo 133 bis. Tasa por matrícula anual de cotos pri"
     ]
   ],
   "federacion": [
@@ -28971,6 +28977,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-69",
       "Artículo 69. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
     ]
   ],
   "ferreas": [
@@ -29577,6 +29589,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-3",
       "Artículo 3. Solicitud de autorización de vertido."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "fertilizante": [
@@ -30749,6 +30773,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-80",
+      "Artículo 80. Instituciones consultivas."
     ]
   ],
   "feminista": [
@@ -35389,6 +35419,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-41",
+      "Artículo 41. Organización de los núcleos separados de l"
     ]
   ],
   "festividad": [
@@ -39593,6 +39629,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
+    ],
+    [
+      "BOE-A-1999-8587",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo de Administración."
     ]
   ],
   "feminas": [
@@ -40013,6 +40055,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "felanitxera": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ]
 };

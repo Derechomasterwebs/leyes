@@ -855,6 +855,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-70",
       "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-51",
+      "Artículo 51. Naturaleza y funciones."
     ]
   ],
   "girar": [
@@ -2005,6 +2011,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
     ]
   ],
   "gigajulios": [

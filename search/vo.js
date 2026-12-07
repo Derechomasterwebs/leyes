@@ -21711,6 +21711,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-16",
       "Artículo 16. Aprobación definitiva de los estatutos y c"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-180",
+      "Artículo 180. Desafectación de comunales para su poster"
     ]
   ],
   "votantes": [
@@ -25453,6 +25459,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-14",
       "Artículo 14. De las sustancias volátiles."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "voltio": [
@@ -27175,6 +27193,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-87",
       "Artículo 87. Cargos de administración o de dirección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-81",
+      "Artículo 81. Responsables."
     ]
   ],
   "voladuras": [
@@ -27243,6 +27267,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-6",
       "Artículo 6. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-409",
+      "Artículo 409. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411",
+      "Artículo 411. Cuantía."
     ]
   ],
   "volcarlos": [
@@ -28867,6 +28903,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-40",
       "Artículo 40. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "volumetrias": [

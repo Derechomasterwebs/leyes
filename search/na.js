@@ -7579,6 +7579,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-29",
       "Artículo 29. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-337",
+      "Artículo 337. Prestación de servicio fuera del horario "
     ]
   ],
   "navales": [
@@ -8157,6 +8175,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-88",
       "Artículo 88. Lugares de inspección y acceso a los mismo"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-271",
+      "Artículo 271. Exclusión de la tasa por mercancías y pas"
     ]
   ],
   "naturaleza": [
@@ -9927,6 +9969,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "nacionalidad": [
@@ -11035,6 +11089,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-282",
+      "Artículo 282. Embarcaciones ligeras."
     ]
   ],
   "nautica": [
@@ -11703,6 +11763,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
     ]
   ],
   "naval": [
@@ -12889,6 +12955,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos y supuestos de creación de cámar"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-15",
+      "Artículo 15. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-228",
+      "Artículo 228. Sujeto pasivo y responsables."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-undecies",
+      "Artículo 343 undecies. Tasa por la utilización de la pa"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-8",
+      "Artículo 343 vicies. Tasa por la prestación del servici"
     ]
   ],
   "nacida": [
@@ -13691,6 +13787,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificaciones de determinados aspectos de "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-28",
+      "Artículo 28. Cuantía."
     ]
   ],
   "navegar": [
@@ -14137,6 +14239,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-13",
       "Artículo 13. Obras y aprovechamientos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "navegabilidad": [
@@ -17663,6 +17771,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-45",
+      "Artículo 45. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-49",
+      "Artículo 49. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-53",
+      "Artículo 53. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-ter",
+      "Artículo 392 ter. Tasa por reconocimiento de la capacit"
     ]
   ],
   "navidad": [
@@ -21427,6 +21559,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los puertos de Canarias."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-39",
+      "Artículo 39. Cotos sociales y deportivos."
     ]
   ],
   "naciones": [
@@ -26033,6 +26171,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-222",
+      "Artículo 222. Devengo."
     ]
   ],
   "navegado": [
@@ -30715,6 +30859,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
     ]
   ],
   "narrajera": [
@@ -34533,6 +34683,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "nacederas": [

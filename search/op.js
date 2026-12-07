@@ -19617,6 +19617,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-48",
+      "Artículo 48. Medidas cautelares."
     ]
   ],
   "optar": [
@@ -28541,6 +28547,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuerpo de Letrados."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
     ]
   ],
   "operaran": [
@@ -32827,6 +32839,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-63",
       "Artículo 63. Servicios Farmacéuticos de los Centros de "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-36",
+      "Artículo 36. Proporcionalidad política de las Comisione"
     ]
   ],
   "opera": [
@@ -33781,6 +33799,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-20",
       "Artículo 20. Microcréditos."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-19",
+      "Artículo 19. Registro de Cajas de Ahorros."
     ]
   ],
   "opcionalmente": [
@@ -46327,6 +46351,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-57",
       "Artículo 57. Escritura de fusión."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
     ]
   ],
   "opuestas": [
@@ -47525,6 +47555,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "opcionales": [
@@ -48339,6 +48375,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-14",
+      "Artículo 14. Naturaleza y objetivos."
     ]
   ],
   "operada": [
@@ -49663,6 +49705,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-24",
       "Artículo 24. Características."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title6",
+      "art-45",
+      "Artículo 45. Condiciones de los establecimientos y serv"
     ]
   ],
   "opiaceos": [

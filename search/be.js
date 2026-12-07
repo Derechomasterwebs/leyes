@@ -5783,6 +5783,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-30",
       "Artículo 30. Actuaciones en materia de vivienda y urban"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-83",
+      "Artículo 83. Fomento de las mancomunidades."
     ]
   ],
   "beneficioso": [
@@ -6759,6 +6765,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-11",
+      "Artículo 11. Consejo del Patrimonio Histórico de Canari"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-80",
+      "Artículo 80. Instituciones consultivas."
     ]
   ],
   "beneficas": [
@@ -8221,6 +8251,78 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias que se transfieren."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Transformación de cajas de ahorros en "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-17",
+      "Artículo 17. Acuerdos de disolución y liquidación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Destino de los excedentes y obra benéfico-"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-28",
+      "Artículo 28. Directrices administrativas en materia de "
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-29",
+      "Artículo 29. Autorización de los acuerdos de la Asamble"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-30",
+      "Artículo 30. Órganos de las cajas."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-51",
+      "Artículo 51. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-65-bis",
+      "Artículo 65 bis. La Comisión de Obra Social."
     ]
   ],
   "becas": [
@@ -14091,6 +14193,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-53",
       "Artículo 53. Principios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-330",
+      "Artículo 330. Aguas del puerto."
     ]
   ],
   "becada": [
@@ -15639,6 +15747,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-346",
+      "Artículo 346. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-21",
+      "Artículo 21. Medios de financiación."
     ]
   ],
   "beneficiadas": [
@@ -17075,6 +17195,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-87",
+      "Artículo 87. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-bis",
+      "Artículo 88 bis. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quinquies",
+      "Artículo 103 quinquies. Exenciones y bonificaciones."
     ]
   ],
   "becarios": [
@@ -17353,6 +17497,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-44",
       "Artículo 44. Derecho a becas y créditos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de los museos públicos."
     ]
   ],
   "benefica": [
@@ -17535,6 +17685,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-16",
       "Artículo 16. Creación de una tasa específica para la ut"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
     ]
   ],
   "belicismo": [
@@ -18453,6 +18609,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la información."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-168",
+      "Artículo 168. Exenciones."
     ]
   ],
   "beneficiosas": [
@@ -19329,6 +19491,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-87",
+      "Artículo 87. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-bis",
+      "Artículo 88 bis. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quinquies",
+      "Artículo 103 quinquies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-3",
+      "Artículo 103 quindecies. Exenciones y bonificaciones."
     ]
   ],
   "bev": [
@@ -20905,6 +21097,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-29",
       "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "berd": [
@@ -21491,6 +21689,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "becerros": [
@@ -23059,6 +23263,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-42",
       "Artículo 42. Medidas de fomento de la comarcalización."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-83",
+      "Artículo 83. Fomento de las mancomunidades."
     ]
   ],
   "beneficiocoste": [
@@ -23359,6 +23569,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "benkelman": [
@@ -23367,6 +23583,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "bernard": [

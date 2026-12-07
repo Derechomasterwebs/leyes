@@ -11033,6 +11033,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-44",
+      "Artículo 44. Catálogo en los instrumentos de planeamien"
     ]
   ],
   "edificar": [
@@ -16595,6 +16601,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-44",
+      "Artículo 388 quinsexagies. Cuantía."
     ]
   ],
   "edictal": [
@@ -21719,6 +21731,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. De la formación."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-6",
+      "Artículo 6. Finalidad y funciones."
     ]
   ],
   "ede": [

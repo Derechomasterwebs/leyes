@@ -10325,6 +10325,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-3",
+      "Artículo 3. Las carreteras y sus clases."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-24",
+      "Artículo 24. Contratación mediante la modalidad de abon"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-25",
+      "Artículo 25. Operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "ratificara": [
@@ -20599,6 +20641,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-80",
       "Artículo 80. Funciones ejecutivas."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-66",
+      "Artículo 66. Director general."
     ]
   ],
   "ratificar": [
@@ -26963,6 +27011,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-49",
       "Artículo 49. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-116",
+      "Artículo 116. Convocatoria."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-117",
+      "Artículo 117. Orden del día."
     ]
   ],
   "ratifican": [
@@ -33341,6 +33401,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-78",
       "Artículo 78. Arbitraje."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-140",
+      "Artículo 140. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-204",
+      "Artículo 204. Cuantía."
     ]
   ],
   "racionalizar": [
@@ -34093,6 +34165,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
     ]
   ],
   "ramos": [
@@ -45875,6 +45953,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-52",
       "Artículo 52. El plan director de instalaciones deportiv"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-189",
+      "Artículo 189. Permutas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de conservación."
     ]
   ],
   "ratificando": [
@@ -50921,6 +51011,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "railes": [
@@ -51563,6 +51659,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-ter",
+      "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "radios": [
@@ -51963,6 +52077,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "radiofarmaceuticas": [
@@ -52583,6 +52703,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-405",
+      "Artículo 405. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "ramsar": [
@@ -55227,6 +55359,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-114",
       "Artículo 114. Suelo urbano consolidado y no consolidado"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "ratificandolo": [
@@ -60111,6 +60249,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-405",
+      "Artículo 405. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "rastreos": [
@@ -63799,6 +63949,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-20",
       "Artículo 20. Vigilancia y control de animales potencial"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-septies",
+      "Artículo 388 septies. Cuantía."
     ]
   ],
   "radiooperador": [
@@ -66765,6 +66921,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "rasve": [
@@ -68181,6 +68343,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "raseles": [
@@ -69341,6 +69509,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-63",
       "Artículo 63. Asamblea General."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramiento y mandato."
     ]
   ],
   "rastreando": [
@@ -69803,6 +69977,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "ramoneos": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ]
 };

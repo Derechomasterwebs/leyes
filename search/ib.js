@@ -1649,6 +1649,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación e información mutua."
     ]
   ],
   "ibc": [

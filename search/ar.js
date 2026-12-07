@@ -1871,6 +1871,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343",
+      "Artículo 343. Retirada de embarcaciones o de vehículos "
     ]
   ],
   "arsenales": [
@@ -8987,6 +8993,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229-bis",
+      "Artículo 229 bis. Valor estimado del arqueo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-334",
+      "Artículo 334. Arqueo bruto."
     ]
   ],
   "armador": [
@@ -10725,6 +10761,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-99",
       "Artículo 99. Responsabilidad."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-249",
+      "Artículo 249. Sujeto pasivo y responsables subsidiarios"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-269",
+      "Artículo 269. Supuesto especial de liquidación."
     ]
   ],
   "armas": [
@@ -22363,6 +22423,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-18",
+      "Artículo 18. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-206",
+      "Artículo 206. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-208",
+      "Artículo 208. Cuantía."
     ]
   ],
   "artistas": [
@@ -50671,6 +50749,78 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-15",
+      "Artículo 15. Disposición general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección integral."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-43",
+      "Artículo 43. Objeto y contenido."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-44",
+      "Artículo 44. Carácter y tramitación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-45",
+      "Artículo 45. Grados de protección."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-58",
+      "Artículo 58. Expedientes de ruina."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-90",
+      "Artículo 90. Transmisiones de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-92",
+      "Artículo 92. Restauración de edificios protegidos."
     ]
   ],
   "arruina": [
@@ -51233,6 +51383,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-27",
       "Artículo 27. Criterios de planificación."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-14",
+      "Artículo 14. Esfuerzo fiscal."
     ]
   ],
   "arriendo": [
@@ -62033,6 +62189,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-8",
+      "Artículo 343 vicies. Tasa por la prestación del servici"
     ]
   ],
   "arbitren": [
@@ -63941,6 +64103,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-15",
       "Artículo 15. Inscripción."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-20",
+      "Artículo 20. Cuantía."
     ]
   ],
   "arbitrariedad": [
@@ -65467,6 +65635,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de protección y promoción."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-98",
+      "Artículo 98. Tasas municipales."
     ]
   ],
   "archipielagos": [
@@ -69799,6 +69973,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones del Consejo de las Comunidades A"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a los servicios públicos esenciales"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-77",
+      "Artículo 77. Derecho de libre asociación entre municipi"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-73",
+      "Artículo 73. Patrimonio de carácter industrial."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "aragonesas": [
@@ -72447,6 +72657,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "articulen": [
@@ -72905,6 +73127,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-75",
       "Artículo 75. Delegación de funciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-51",
+      "Artículo 51. Naturaleza y funciones."
     ]
   ],
   "armonico": [
@@ -75117,6 +75345,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Obras y aprovechamientos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "arborea": [
@@ -78835,6 +79075,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "arrastre": [
@@ -79281,6 +79527,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Limitaciones a la pesca con artes de arras"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "arboladas": [
@@ -80433,6 +80691,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "arqueos": [
@@ -81125,6 +81389,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación parcial de la Ley 26/1997, de"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-214",
+      "Artículo 214. Arrendamiento."
     ]
   ],
   "artificiosos": [
@@ -85357,6 +85627,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-56",
       "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
     ]
   ],
   "arista": [
@@ -85773,6 +86055,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-12",
       "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-4",
+      "Artículo 4. Otras definiciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "armonizados": [
@@ -86653,6 +86959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de vigilancia especial."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "armonica": [
@@ -86847,6 +87159,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la política de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "archivandose": [
@@ -88543,6 +88861,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-23",
       "Artículo 23. Depósitos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-86",
+      "Artículo 86. Municipios monumentales."
     ]
   ],
   "armonicos": [
@@ -88853,6 +89189,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Coordinación de la actividad de promoción "
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-8",
+      "Artículo 8. Fines."
     ]
   ],
   "articuladas": [
@@ -89999,6 +90341,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y directrices de las po"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "arabigos": [
@@ -92595,6 +92943,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "arables": [
@@ -93121,6 +93475,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-38",
       "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-185",
+      "Artículo 185. Regulación de aprovechamientos específico"
     ]
   ],
   "armino": [
@@ -93999,6 +94359,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones comunes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-336",
+      "Artículo 336. Exenciones y bonificaciones."
     ]
   ],
   "argelia": [
@@ -97665,6 +98037,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Iniciación."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "arrancado": [
@@ -101095,6 +101473,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "articulo102": [
@@ -101211,6 +101595,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-59",
       "Artículo 59. Determinaciones de carácter general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito territorial y finalidad."
     ]
   ],
   "arqueta": [
@@ -102117,6 +102507,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Prohibiciones de la actividad."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "arbitrarias": [
@@ -104521,6 +104929,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "arriar": [
@@ -105519,6 +105933,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "arenoso": [
@@ -107909,6 +108329,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-4",
+      "Artículo 4. Otras definiciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "arcenes": [
@@ -108121,6 +108553,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-56",
       "Artículo 56. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "arrimado": [
@@ -110075,6 +110513,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10-quater",
       "Artículo 10 quáter. Servicio de atención a los consumid"
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title6",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "armads": [
@@ -112233,6 +112677,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Distintivo de carácter artesanal."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title11",
+      "art-430",
+      "Artículo 430. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title11",
+      "art-432",
+      "Artículo 432. Cuantía."
     ]
   ],
   "aromatizado": [
@@ -114389,6 +114845,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-68",
+      "Artículo 68. Zonas de prevención."
     ]
   ],
   "artelan": [
@@ -114913,6 +115375,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-68",
       "Artículo 68. Principios ordenadores."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-9",
+      "Artículo 9. Presencia y actuación profesional del Farma"
     ]
   ],
   "arcangel": [
@@ -115723,6 +116191,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "artificialidad": [
@@ -115849,6 +116323,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. El Arxiu de la Generalitat."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-75",
+      "Artículo 75. Hecho imponible."
     ]
   ],
   "archivera": [

@@ -29223,6 +29223,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-16",
       "Artículo 16. Rehabilitación de símbolos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
     ]
   ],
   "hicieren": [
@@ -33031,6 +33037,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyecto de fusión."
     ]
   ],
   "higienicas": [
@@ -40605,6 +40617,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
     ]
   ],
   "hibridaciones": [
@@ -44269,6 +44287,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-271",
+      "Artículo 271. Exclusión de la tasa por mercancías y pas"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "hibridado": [
@@ -50843,6 +50879,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-19",
       "Artículo 19. Normativa anual de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-16",
+      "Artículo 16. Cotos de pesca."
     ]
   ],
   "hidrobiologico": [
@@ -51219,6 +51261,38 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ]
+  ],
+  "higiosanitarios": [
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-29",
+      "Artículo 29. Centros o instalaciones de acuicultura."
+    ]
+  ],
+  "higiosanitarias": [
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-29",
+      "Artículo 29. Centros o instalaciones de acuicultura."
+    ]
+  ],
+  "hidrofilica": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
+  ],
+  "historic": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-75",
+      "Artículo 75. Hecho imponible."
     ]
   ]
 };

@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["a1"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
     ]
   ],
   "a12": [
@@ -47,6 +53,12 @@ window.BOE_SEARCH_SHARDS["a1"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
     ]
   ],
   "a11": [
@@ -55,6 +67,36 @@ window.BOE_SEARCH_SHARDS["a1"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
+    ]
+  ],
+  "a15": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
+    ]
+  ],
+  "a13": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
+    ]
+  ],
+  "a14": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
     ]
   ]
 };

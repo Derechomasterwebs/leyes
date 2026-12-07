@@ -1181,6 +1181,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title3",
       "art-39",
       "Artículo 39. Funciones específicas de la consejería com"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-70-quater",
+      "Artículo 70 quater. Cuantía."
     ]
   ],
   "ebn": [

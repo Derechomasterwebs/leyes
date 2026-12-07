@@ -60933,6 +60933,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-36",
       "Artículo 36. Deberes generales de los museos y de las c"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-95",
+      "Artículo 95. Normas peculiares y su modificación."
     ]
   ],
   "advirtiera": [
@@ -62877,6 +62883,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1999-8586",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-28",
+      "Artículo 28. Propiedad y responsabilidad."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "adoptado": [
@@ -69789,6 +69813,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión local."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-94",
+      "Artículo 94. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-261",
+      "Artículo 261. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-293",
+      "Artículo 293. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-301",
+      "Artículo 301. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-313",
+      "Artículo 313. Devengo."
     ]
   ],
   "adeuden": [
@@ -86567,6 +86633,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-45",
+      "Artículo 45. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
     ]
   ],
   "adicionados": [
@@ -90123,6 +90201,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-188",
+      "Artículo 188. Enajenación de bienes patrimoniales a tít"
     ]
   ],
   "aduanero": [
@@ -102655,6 +102739,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Fines de los colegios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento."
     ]
   ],
   "administran": [
@@ -104493,6 +104583,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-38",
       "Artículo 38. Adopción de medidas por parte de la Admini"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-196",
+      "Artículo 196. Revocación y anulación de licencias."
     ]
   ],
   "adscribir": [
@@ -114411,6 +114507,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-45",
       "Artículo 45. Adjudicación y dación en pago de bienes o "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-183",
+      "Artículo 183. Aprovechamiento de los bienes comunales."
     ]
   ],
   "adjudicar": [
@@ -118015,6 +118117,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-47",
       "Artículo 47. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
     ]
   ],
   "administre": [
@@ -125993,6 +126101,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Proyecto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "admitieran": [
@@ -131285,6 +131399,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-48",
+      "Artículo 48. Variaciones de caudales."
     ]
   ],
   "administracionespublicas": [
@@ -142955,6 +143075,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-17",
       "Artículo 17. Otros trastornos adictivos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
     ]
   ],
   "adolezcan": [
@@ -143989,6 +144121,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Farmacéuticos adjuntos."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-8",
+      "Artículo 8. Titularidad."
     ]
   ],
   "aducidos": [
@@ -145390,6 +145528,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     ],
     [
       "BOE-A-2002-1996",
+      "title4",
+      "art-15",
+      "Artículo 15. Patrimonio."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-207",
+      "Artículo 207. Gestión por la propia entidad."
+    ],
+    [
+      "BOE-A-1999-10153",
       "title4",
       "art-15",
       "Artículo 15. Patrimonio."
@@ -157883,6 +158033,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-21",
       "Artículo 21. Documentación a adjuntar a la solicitud de"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-63",
+      "Artículo 63. Parques Arqueológicos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-62",
+      "Artículo 62. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-87",
+      "Artículo 87. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quinquies",
+      "Artículo 103 quinquies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-8",
+      "Artículo 103 vicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-11",
+      "Artículo 103 quinvicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-117",
+      "Artículo 117. Devengo y pago."
     ]
   ],
   "aditivo": [
@@ -164611,6 +164803,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-22",
       "Artículo 22. Apartamentos turísticos y viviendas turíst"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "adeudarseles": [
@@ -166229,6 +166427,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-68",
       "Artículo 68. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103",
+      "Artículo 103. Devengo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-251",
+      "Artículo 251. Concertación del pago de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-280",
+      "Artículo 280. Solicitud de los servicios."
     ]
   ],
   "adiciona": [
@@ -168513,6 +168747,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
     ]
   ],
   "advirtiendoseles": [
@@ -170223,6 +170463,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-28",
       "Artículo 28. Reglamento orgánico municipal y otras norm"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-28",
+      "Artículo 28. Órganos municipales."
     ]
   ],
   "adjunten": [
@@ -170893,6 +171139,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-63",
       "Artículo 63. Uso de la zona de dominio público adyacent"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-octies",
+      "Artículo 343 octies. Tasa por la realización de activid"
     ]
   ],
   "adeudables": [
@@ -175709,6 +175961,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "adscricpion": [
@@ -179459,6 +179723,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-329",
+      "Artículo 329. Gestión."
     ]
   ],
   "adherirla": [

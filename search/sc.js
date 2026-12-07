@@ -1082,5 +1082,13 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-2",
       "Artículo 2. Objetivos."
     ]
+  ],
+  "scrap": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-bis",
+      "Artículo 343 bis. Tasa por la prestación de servicios r"
+    ]
   ]
 };

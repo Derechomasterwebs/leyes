@@ -6525,6 +6525,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "garantizan": [
@@ -29303,6 +29309,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-17",
       "Artículo 17. Publicidad de las ofertas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "galvanicos": [
@@ -37739,6 +37751,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-113",
       "Artículo 113. Actividades."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "ganados": [
@@ -38365,6 +38383,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12. Riesgos asegurables."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "garantizarlo": [
@@ -47033,6 +47057,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "gasteropodos": [
@@ -49639,6 +49669,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "galende": [

@@ -110,5 +110,13 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "art-5",
       "Artículo 5."
     ]
+  ],
+  "cbr": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

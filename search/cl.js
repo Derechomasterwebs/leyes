@@ -883,6 +883,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "clasificacion": [
@@ -3235,6 +3241,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-76",
       "Artículo 76. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
     ]
   ],
   "clausulas": [
@@ -25563,6 +25581,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las zonas de salud."
     ]
   ],
   "claros": [
@@ -35137,6 +35161,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Clasificación del patrimonio."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
     ]
   ],
   "clasifiquen": [
@@ -36993,6 +37023,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "clones": [
@@ -38845,6 +38881,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-65",
       "Artículo 65. Funciones de la inspección turística."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "clausurar": [
@@ -38919,6 +38961,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-59",
       "Artículo 59. Actuación de los órganos de defensa del co"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-49",
+      "Artículo 49. Clausura de establecimientos y revocación."
     ]
   ],
   "clasicos": [
@@ -39669,6 +39717,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-32",
       "Artículo 32. Cierre temporal."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-23",
+      "Artículo 23. Cierre temporal."
     ]
   ],
   "climatologico": [
@@ -39759,6 +39813,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "cl50": [
@@ -40161,6 +40227,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "clausure": [
@@ -42119,6 +42191,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "cloracetato": [
@@ -42231,6 +42309,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "cloradas": [

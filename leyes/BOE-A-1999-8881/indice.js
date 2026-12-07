@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-1999-8881 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-1999-8881"] = {
+  "idBoe": "BOE-A-1999-8881",
+  "titulo": "Ley Foral 7/1999, de 16 de marzo, de actuaciones y obras en regadíos integradas en el Plan de Regadíos de la Comunidad Foral de Navarra.",
+  "rango": "Ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "19990316",
+  "fechaPublicacion": "19990421",
+  "fechaVigencia": "19990327",
+  "fechaActualizacionBoe": "20251218T180354Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/lf/1999/03/16/7",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-8881/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-8881/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-8881/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-8881/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-8881/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1999-8881/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

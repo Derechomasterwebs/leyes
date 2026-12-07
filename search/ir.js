@@ -751,6 +751,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-83",
       "Artículo 83. Obligaciones de restitución, reparación e "
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-44",
+      "Artículo 44. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligación de restitución."
     ]
   ],
   "iran": [
@@ -5919,6 +5937,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-69",
       "Artículo 69. Elección y estatuto de los miembros."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-45",
+      "Artículo 45. Irrevocabilidad del nombramiento."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-57",
+      "Artículo 57. Irrevocabilidad del nombramiento."
     ]
   ],
   "irregularidad": [
@@ -7525,6 +7555,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-48",
       "Artículo 48. Revocación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-45",
+      "Artículo 45. Irrevocabilidad del nombramiento."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-57",
+      "Artículo 57. Irrevocabilidad del nombramiento."
     ]
   ],
   "irse": [
@@ -7587,6 +7629,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-36",
       "Artículo 36. Plazo, forma de presentación y subsanación"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-321",
+      "Artículo 321. Preferencias."
     ]
   ],
   "irrigacion": [
@@ -8059,6 +8107,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-35",
       "Artículo 35. Recursos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-9",
+      "Artículo 9. Cese de efectos."
     ]
   ],
   "irrelevante": [
@@ -9735,6 +9789,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-57",
       "Artículo 57. Régimen económico, patrimonial y documenta"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "irrogarian": [
@@ -9923,6 +9983,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-15",
       "Artículo 15. Eutanasia."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
     ]
   ],
   "irrogar": [
@@ -9961,6 +10027,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14. Aprobación del proyecto y declaración de u"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
     ]
   ],
   "irrecurribilidad": [
@@ -10719,6 +10791,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-18",
       "Artículo 18. Los terceros adquirentes de la vivienda ha"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-94",
+      "Artículo 94. Incumplimiento."
     ]
   ],
   "irresponsables": [
@@ -11605,6 +11683,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "irrecuperable": [
@@ -13331,6 +13415,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title25",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-1999-2521",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización al Gobierno para adscribir el"
     ]
   ],
   "irradiation": [

@@ -14841,6 +14841,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-68",
       "Artículo 68. Quórum y acuerdos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "lenguaje": [
@@ -21353,6 +21365,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades."
     ]
   ],
   "legitimacion": [
@@ -34215,6 +34233,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-41",
       "Artículo 41. Comunicación a otros órganos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-6",
+      "Artículo 6. Especies objeto de pesca."
     ]
   ],
   "leve": [
@@ -36745,6 +36769,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-66",
       "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "levantarse": [
@@ -37837,6 +37873,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "legitimado": [
@@ -40689,6 +40731,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-37",
+      "Artículo 37. Obras y actividades ilegales."
     ]
   ],
   "levantaran": [
@@ -42429,6 +42477,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimientos de dispensación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
     ]
   ],
   "lesa": [
@@ -46445,6 +46499,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-55",
       "Artículo 55. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-151",
+      "Artículo 151. Impugnación por las entidades locales de "
     ]
   ],
   "legitime": [
@@ -50425,6 +50485,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-56",
       "Artículo 56. Libro de Inspección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-25",
+      "Artículo 25. Deber de información y secreto profesional"
     ]
   ],
   "legatarios": [
@@ -52047,6 +52113,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Obras y aprovechamientos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de los planes técnicos de pesca y"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones a explotaciones industriales."
     ]
   ],
   "levantarla": [
@@ -55271,6 +55361,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-38",
       "Artículo 38. Concentración por explotaciones agrarias."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-53",
+      "Artículo 53. Control de aforos."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de pesaje."
     ]
   ],
   "legitiman": [
@@ -59715,6 +59817,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-32",
       "Artículo 32. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-48",
+      "Artículo 48. Comercio."
     ]
   ],
   "lex": [
@@ -60117,6 +60225,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Otorgamiento o concesión de autorizaciones"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Transformación de cajas de ahorros en "
     ]
   ],
   "lejano": [
@@ -64031,6 +64145,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "legionelosis": [
@@ -64123,6 +64243,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-ter",
+      "Artículo 388 ter. Tasa por los servicios relativos a la"
     ]
   ],
   "leanse": [
@@ -66157,6 +66283,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas en el ámbito de los medios de comun"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title4",
+      "art-103",
+      "Artículo 103. Régimen jurídico de la encomienda de gest"
     ]
   ],
   "legitimador": [
@@ -66733,6 +66865,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "levadizos": [
@@ -70291,6 +70429,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-51",
       "Artículo 51. Control de instalaciones de vertido e inci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-225",
+      "Artículo 225. Cuota tributaria o tarifa."
     ]
   ],
   "legiti": [
@@ -71333,6 +71477,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-205",
+      "Artículo 205. Requisitos para la prestación de servicio"
     ]
   ],
   "leco": [
@@ -72619,6 +72769,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-87",
       "Artículo 87. Nivel básico."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "leq": [

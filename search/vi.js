@@ -15993,6 +15993,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-53",
       "Artículo 53. Principios."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "violencia": [
@@ -47517,6 +47523,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-40",
       "Artículo 40. Establecimientos y espectáculos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-15",
+      "Artículo 15. Bienes inmuebles de interés cultural."
     ]
   ],
   "viene": [
@@ -49581,6 +49593,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Órganos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades locales aragonesas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades."
     ]
   ],
   "vicepresidentes": [
@@ -55469,6 +55493,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Iniciación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-139",
+      "Artículo 139. Reglamentos y ordenanzas."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-94",
+      "Artículo 94. Directrices de Ordenación del Patrimonio H"
     ]
   ],
   "viniendo": [
@@ -55687,6 +55729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Actuaciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-47",
+      "Artículo 47. Agotamiento de caudales o masas de agua."
     ]
   ],
   "vitalicias": [
@@ -62467,6 +62515,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-21",
+      "Artículo 21. Medios de financiación."
     ]
   ],
   "visitas": [
@@ -66029,6 +66083,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno y sus atribuciones."
     ]
   ],
   "viaductos": [
@@ -66241,6 +66301,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-36",
       "Artículo 36. Prevención ambiental."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "viajes": [
@@ -73161,6 +73227,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "videomagneticos": [
@@ -73777,6 +73855,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-sexies",
+      "Artículo 343 sexies. Tasa por filmaciones y reportajes "
     ]
   ],
   "videocasetes": [
@@ -74065,6 +74149,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title15",
       "art-529-8",
       "Artículo 529 vicies. Definición de operaciones vinculad"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-8",
+      "Artículo 103 vicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-8",
+      "Artículo 343 vicies. Tasa por la prestación del servici"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-8",
+      "Artículo 388 vicies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-7",
+      "Artículo 440 vicies. Sujeto pasivo."
     ]
   ],
   "visualizaran": [
@@ -76283,6 +76391,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-276",
+      "Artículo 276. Incompatibilidad con otras tasas."
     ]
   ],
   "viajado": [
@@ -84663,6 +84795,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-24",
       "Artículo 24. De los criterios de actuación en el ámbito"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-septies",
+      "Artículo 388 septies. Cuantía."
     ]
   ],
   "visibilidad": [
@@ -91345,6 +91483,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-47",
       "Artículo 47. Informe de cuentas anuales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-40",
+      "Artículo 40. Traslados y obras en inmuebles."
     ]
   ],
   "vieran": [
@@ -94691,6 +94835,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-22",
+      "Artículo 388 octotricies. Bonificaciones."
     ]
   ],
   "viere": [
@@ -101725,6 +101875,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones a explotaciones industriales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-397",
+      "Artículo 397. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-399",
+      "Artículo 399. Cuantía."
     ]
   ],
   "visitan": [
@@ -114941,6 +115121,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Visado."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "visitado": [
@@ -116735,6 +116921,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "victoria": [
@@ -118225,6 +118417,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-31",
       "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios municipales obligatorios."
     ]
   ],
   "visitable": [
@@ -128951,6 +129149,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "vialit": [
@@ -128967,6 +129171,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "virologico": [
@@ -130071,6 +130281,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ]
+  ],
+  "viscosimetro": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ]
 };

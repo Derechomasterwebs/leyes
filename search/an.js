@@ -3885,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-19",
       "Artículo 19. Información en materia de precios."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "anchura": [
@@ -18229,6 +18235,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-186",
       "Artículo 186. Informe anual sobre el gasto público en e"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-138",
+      "Artículo 138. Órganos especiales para reclamaciones y r"
     ]
   ],
   "animo": [
@@ -37283,6 +37295,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-44",
       "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-174",
+      "Artículo 174. Adquisición de bienes."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-232",
+      "Artículo 232. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-330",
+      "Artículo 330. Aguas del puerto."
     ]
   ],
   "analogica": [
@@ -55421,6 +55451,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-331",
+      "Artículo 331. Clases de navegación."
     ]
   ],
   "anotaciones": [
@@ -58419,6 +58461,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-55",
       "Artículo 55. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-196",
+      "Artículo 196. Revocación y anulación de licencias."
     ]
   ],
   "anormalmente": [
@@ -59473,6 +59521,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Determinación y reclamaciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-31",
+      "Artículo 31. Información pública."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-12",
+      "Artículo 12. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-18",
+      "Artículo 18. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-1999-1240",
+      "title2",
+      "art-24",
+      "Artículo 24. Elaboración y aprobación."
     ]
   ],
   "anadido": [
@@ -65709,6 +65781,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-48",
+      "Artículo 48. Comercio."
     ]
   ],
   "anuarios": [
@@ -68559,6 +68637,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. De las limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "anticonceptivos": [
@@ -69367,6 +69451,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-22",
+      "Artículo 22. Declaración."
     ]
   ],
   "anatomia": [
@@ -75297,6 +75387,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de conservación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
     ]
   ],
   "anunciada": [
@@ -75887,6 +75989,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de las empresas, cargos direc"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Nuevas aperturas de farmacias."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-212",
+      "Artículo 212. Base imponible."
     ]
   ],
   "anuncie": [
@@ -77019,6 +77133,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-56",
       "Artículo 56. Acta de Reorganización de la Propiedad."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "animacion": [
@@ -78343,6 +78463,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de miembro del ple"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-146",
+      "Artículo 146. Reacción ante infracciones del ordenamien"
     ]
   ],
   "anular": [
@@ -82533,6 +82659,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-19",
       "Artículo 19. Eficacia."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
     ]
   ],
   "antecesor": [
@@ -86127,6 +86259,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Requisitos."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "andamios": [
@@ -86745,6 +86883,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-198",
+      "Artículo 198. Base y cuantía para proyectos de direcció"
     ]
   ],
   "antieconomicos": [
@@ -90089,6 +90233,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-46",
       "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-233",
+      "Artículo 233. Normas generales."
     ]
   ],
   "anunciadores": [
@@ -91739,6 +91889,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-132",
       "Artículo 132. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-34",
+      "Artículo 34. Comisión Especial de Cuentas."
     ]
   ],
   "anticompetitivas": [
@@ -92019,6 +92175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-3",
+      "Artículo 343 quindecies. Tasa por la realización de var"
     ]
   ],
   "anadidas": [
@@ -93031,6 +93193,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-29",
       "Artículo 29. Del segundo nivel."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "anestesia": [
@@ -93923,6 +94097,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-43",
       "Artículo 43. Homologación de los procedimientos de toma"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "antropologico": [
@@ -94123,6 +94303,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural aragonés."
     ]
   ],
   "antenas": [
@@ -94593,6 +94785,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios que deben ser observados en la re"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "anilla": [
@@ -94763,6 +94979,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-3",
+      "Artículo 343 quindecies. Tasa por la realización de var"
     ]
   ],
   "anunciaran": [
@@ -98845,6 +99067,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
     ]
   ],
   "anonimizada": [
@@ -99747,6 +99975,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de las empresas, cargos direc"
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "anada": [
@@ -101351,6 +101585,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "anchoa": [
@@ -101791,6 +102031,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "antropologia": [
@@ -106135,6 +106399,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-11",
       "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "antonio": [
@@ -106261,6 +106531,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural aragonés."
     ]
   ],
   "antella": [
@@ -106725,6 +107001,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "antibioticas": [
@@ -111635,6 +111917,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "anegamiento": [
@@ -111901,6 +112195,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Definición general."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-233",
+      "Artículo 233. Normas generales."
     ]
   ],
   "antidiscriminatorios": [
@@ -112531,6 +112831,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "anticontaminante": [
@@ -115677,6 +115983,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-27",
       "Artículo 27. Criterios de planificación."
+    ]
+  ],
+  "ancorajes": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ]
+  ],
+  "anisakidae": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ]
 };

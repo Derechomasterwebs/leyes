@@ -17907,6 +17907,54 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-95",
       "Artículo 95. Contenido de la habilitación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-87",
+      "Artículo 87. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-99",
+      "Artículo 99. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quinquies",
+      "Artículo 103 quinquies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-3",
+      "Artículo 103 quindecies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-8",
+      "Artículo 103 vicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-11",
+      "Artículo 103 quinvicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-16",
+      "Artículo 103 tricies. Exenciones."
     ]
   ],
   "turistico": [
@@ -19551,6 +19599,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-36",
       "Artículo 36. Prevención ambiental."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "turisticas": [
@@ -24525,6 +24579,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-18-septies",
       "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-327",
+      "Artículo 327. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "turba": [
@@ -28667,6 +28739,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "tuberosum": [
@@ -30429,6 +30507,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title31",
       "art-37-7",
       "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "turrones": [
@@ -32437,6 +32527,22 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "turolenses": [
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-80",
+      "Artículo 80. Instituciones consultivas."
+    ]
+  ],
+  "tumecimientos": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ]
 };

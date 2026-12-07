@@ -3043,6 +3043,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-8",
+      "Artículo 8. Titularidad."
     ]
   ],
   "ayudar": [
@@ -5551,6 +5557,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-37",
       "Artículo 37. Extinción de la escala de guardas forestal"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-33",
+      "Artículo 33. Organización."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-22",
+      "Artículo 388 octotricies. Bonificaciones."
     ]
   ],
   "ayudarse": [

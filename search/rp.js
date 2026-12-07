@@ -887,6 +887,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-ter",
+      "Artículo 343 ter. Tasa por fotografías, filmaciones y p"
     ]
   ],
   "rph": [

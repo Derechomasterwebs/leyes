@@ -30967,6 +30967,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Otras medidas de compensación socioeducati"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
     ]
   ],
   "mitigacion": [
@@ -36211,6 +36217,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-128",
       "Artículo 128. Minoraciones de crédito."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-226",
+      "Artículo 226. Prohibiciones."
     ]
   ],
   "milesimas": [
@@ -48541,6 +48553,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Limitación de modificaciones presupuestaria"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-8",
+      "Artículo 440 unvicies. Base imponible."
     ]
   ],
   "miradores": [
@@ -50931,6 +50949,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-91",
       "Artículo 91. Nasas para anguila."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "mililitro": [
@@ -53891,6 +53915,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-206",
+      "Artículo 206. Gestión directa e indirecta."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-215",
+      "Artículo 215. Gestión indirecta mediante sociedad merca"
     ]
   ],
   "mida": [
@@ -54045,6 +54081,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Tratamiento de la información atmosférica."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas."
     ]
   ],
   "microfragmentos": [
@@ -54093,6 +54135,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "microbiologicos": [
@@ -54311,6 +54359,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "mitiguen": [
@@ -55783,6 +55837,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-41",
       "Artículo 41. Renovación."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-4",
+      "Artículo 4. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "milimetro": [
@@ -60165,6 +60231,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-34",
       "Artículo 34. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "microorganismos": [
@@ -60545,6 +60617,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "migas": [
@@ -60649,6 +60727,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-13",
       "Artículo 13. Plan de Apoyo a la Actividad Emprendedora."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
     ]
   ],
   "minuciosa": [
@@ -60975,6 +61059,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas en viviendas de nueva construcción."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-327",
+      "Artículo 327. Cuantía."
     ]
   ],
   "minuciosidad": [
@@ -62795,6 +62885,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "miera": [
@@ -67433,6 +67529,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-38",
       "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-185",
+      "Artículo 185. Regulación de aprovechamientos específico"
     ]
   ],
   "microfinanciacion": [
@@ -67749,6 +67851,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "minimizarla": [
@@ -68885,6 +68993,20 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-40",
       "Artículo 40. Cuota tributaria."
+    ]
+  ],
+  "mineralurgia": [
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

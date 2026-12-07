@@ -3145,6 +3145,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-22",
       "Artículo 22. Titularidad, dirección y gestión de los ce"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-15",
+      "Artículo 15. Sujetos pasivos."
     ]
   ],
   "localizada": [
@@ -5421,6 +5427,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-334",
+      "Artículo 334. Arqueo bruto."
     ]
   ],
   "lomo": [
@@ -8623,6 +8635,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-12",
       "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-27",
+      "Artículo 27. Señalización."
     ]
   ],
   "localizara": [
@@ -9413,6 +9431,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-7",
       "Artículo 7. Acceso a los establecimientos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-86",
+      "Artículo 86. Municipios monumentales."
     ]
   ],
   "logicamente": [
@@ -13305,6 +13329,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-22",
+      "Artículo 22. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-170",
+      "Artículo 170. Bienes de dominio público."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-213",
+      "Artículo 213. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-265",
+      "Artículo 265. Cuantía."
     ]
   ],
   "localizados": [
@@ -13913,6 +13967,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-64",
+      "Artículo 64. Cartas arqueológicas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-72",
+      "Artículo 72. Régimen del patrimonio paleontológico."
     ]
   ],
   "localizadas": [
@@ -14789,6 +14855,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Planes de saneamiento y mejora de la calid"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "logisticas": [
@@ -18111,6 +18183,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-58",
       "Artículo 58. Publicidad y carteles."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-63",
+      "Artículo 63. Parques Arqueológicos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-64",
+      "Artículo 64. Cartas arqueológicas."
     ]
   ],
   "lograre": [
@@ -19621,6 +19705,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "localizado": [
@@ -22129,6 +22219,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "logran": [
@@ -23541,6 +23637,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación animal."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
     ]
   ],
   "logo": [
@@ -24579,6 +24681,54 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-74",
       "Artículo 74. Revalorización de la producción."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-25",
+      "Artículo 25. Base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-266",
+      "Artículo 266. Incremento de la cuantía de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-267",
+      "Artículo 267. Liquidación de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-269",
+      "Artículo 269. Supuesto especial de liquidación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-270",
+      "Artículo 270. Coordinación con otras tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "logrono": [
@@ -27005,6 +27155,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-31",
       "Artículo 31. Valorización de resultados y fondo de prue"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "localizables": [
@@ -28453,6 +28609,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-28",
       "Artículo 28. Clases de Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-98",
+      "Artículo 98. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater-2",
+      "Artículo 103 quaterdecies. Cuantía."
     ]
   ],
   "login": [
@@ -28599,6 +28767,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-2",
+      "Artículo 103 nonies. Cuantía."
     ]
   ],
   "loco": [
@@ -28709,6 +28883,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-157",
       "Artículo 157. Modalidades de la evaluación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-13",
+      "Artículo 103 septvicies. Hecho imponible."
     ]
   ],
   "lopdgdd": [

@@ -937,6 +937,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
     ]
   ],
   "pcpp": [
@@ -1083,6 +1089,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-14",
       "Artículo 14. Planes autonómicos de descontaminación y e"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
     ]
   ],
   "pcbs": [

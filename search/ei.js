@@ -1271,6 +1271,84 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se atribuyen a los consejo"
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-3",
+      "Artículo 3. Alcance de las competencias que se transfie"
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades que se reserva el Gobierno de la"
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-6",
+      "Artículo 6. Potestad reglamentaria normativa."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación e información mutua."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-10",
+      "Artículo 10. Medios materiales."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-11",
+      "Artículo 11. Control de la legalidad e impugnación de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-331",
+      "Artículo 331. Clases de navegación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "einecs": [
@@ -1585,6 +1663,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ]
 };

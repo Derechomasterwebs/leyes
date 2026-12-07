@@ -16963,6 +16963,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-50",
       "Artículo 50. Retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "gratificaciones": [
@@ -19919,6 +19925,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-116",
       "Artículo 116. Régimen y graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-197",
+      "Artículo 197. Infracciones y sanciones."
     ]
   ],
   "gravedad": [
@@ -27543,6 +27555,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13. Obras y aprovechamientos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "gratuitas": [
@@ -28975,6 +28993,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13-ter",
       "Artículo 13 ter. Contenido."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de las Administraciones canarias."
     ]
   ],
   "gratuitos": [
@@ -31749,6 +31773,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-68",
+      "Artículo 68. Intervenciones ilegales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "gravados": [
@@ -33295,6 +33337,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "grano": [
@@ -38009,6 +38057,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "grabado": [
@@ -41083,6 +41137,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-17",
       "Artículo 17. Vivienda."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-24",
+      "Artículo 24. Cuantía."
     ]
   ],
   "grad": [
@@ -44433,6 +44493,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-38",
+      "Artículo 38. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-283",
+      "Artículo 283. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-285",
+      "Artículo 285. Cuantía."
     ]
   ],
   "grua": [
@@ -44609,6 +44687,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Creación de la tasa por los servicios admin"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323",
+      "Artículo 323. Cuantía."
     ]
   ],
   "grada": [
@@ -45257,6 +45347,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "graciosa": [
@@ -45795,6 +45891,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "gravosos": [
@@ -46107,6 +46209,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "gramanet": [
@@ -47045,6 +47153,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "grifos": [
@@ -47229,6 +47343,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Residuos que podrán admitirse en las distin"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "gradientes": [
@@ -48171,6 +48291,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "granular": [
@@ -50165,6 +50291,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "gravimetrico": [
@@ -50345,6 +50477,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "gross": [
@@ -57081,6 +57219,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "grid": [
@@ -59649,6 +59793,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "gremiales": [
@@ -59741,6 +59891,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-54",
       "Artículo 54. Derecho preferente al pastoreo."
+    ]
+  ],
+  "granulometricos": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ]
 };

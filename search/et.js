@@ -6761,6 +6761,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la política de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de las Administraciones canarias."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural aragonés."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "eticos": [
@@ -10943,6 +10967,54 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis. Empresas de ecoturismo."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución del patrimonio histórico de Ca"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-74",
+      "Artículo 74. Régimen de protección del patrimonio etnog"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-75",
+      "Artículo 75. Parques Etnográficos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-72",
+      "Artículo 72. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-73",
+      "Artículo 73. Patrimonio de carácter industrial."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-74",
+      "Artículo 74. Régimen aplicable."
     ]
   ],
   "etias": [
@@ -15747,6 +15819,48 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-21",
       "Artículo 21. Juventud y Medio Rural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-43",
+      "Artículo 43. Objeto y contenido."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-59",
+      "Artículo 59. Coordinación con la normativa urbanística."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-74",
+      "Artículo 74. Régimen de protección del patrimonio etnog"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-75",
+      "Artículo 75. Parques Etnográficos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-75",
+      "Artículo 75. Bienes etnográficos inmateriales."
     ]
   ],
   "etcs": [
@@ -17327,6 +17441,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-13",
       "Artículo 13. Clasificación de las instituciones museíst"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-15",
+      "Artículo 15. Disposición general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen general."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-74",
+      "Artículo 74. Régimen de protección del patrimonio etnog"
     ]
   ],
   "etnografia": [
@@ -17359,6 +17497,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-20",
       "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
     ]
   ],
   "etnologica": [
@@ -17695,6 +17839,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-22",
       "Artículo 22. Maestro de Capella."
+    ]
+  ],
+  "etm": [
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-7",
+      "Artículo 7. Superficie declarada espacio natural proteg"
     ]
   ]
 };

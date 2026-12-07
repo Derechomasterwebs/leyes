@@ -3301,6 +3301,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-10153",
+      "title5",
+      "art-19",
+      "Artículo 19. Actos y recursos administrativos."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-3",
+      "Artículo 3. Alcance de las competencias que se transfie"
     ]
   ],
   "agrupar": [
@@ -4023,6 +4035,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agente": [
@@ -20589,6 +20607,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-11",
+      "Artículo 11. Recursos."
     ]
   ],
   "agrupaciones": [
@@ -35983,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-25",
       "Artículo 25. Intervención administrativa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-septies",
+      "Artículo 388 septies. Cuantía."
     ]
   ],
   "agresiones": [
@@ -38447,6 +38477,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title8",
+      "art-253",
+      "Artículo 253. Agrupaciones de personal con sede adminis"
     ]
   ],
   "agotados": [
@@ -38751,6 +38787,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Efectos de las alteraciones de términos en"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-15",
+      "Artículo 15. Repercusión de las alteraciones de término"
     ]
   ],
   "agregarlo": [
@@ -41307,6 +41349,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-46",
       "Artículo 46. Autorización de obras en los conjuntos his"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-46",
+      "Artículo 46. Protección provisional."
     ]
   ],
   "agil": [
@@ -46445,6 +46499,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-39",
       "Artículo 39. Causas de cese."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "agricultora": [
@@ -49559,6 +49619,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-398",
+      "Artículo 398. Sujeto pasivo."
     ]
   ],
   "agronomicas": [
@@ -50013,6 +50079,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-38",
       "Artículo 38. Concentración por explotaciones agrarias."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "agrupadoras": [
@@ -52979,6 +53063,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-1999-2939",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "age": [
@@ -56169,6 +56259,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "aguardientes": [
@@ -56559,6 +56655,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-29",
       "Artículo 29. Causa de la permuta."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-397",
+      "Artículo 397. Hecho imponible."
     ]
   ],
   "aguantarse": [
@@ -58637,6 +58739,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-81",
       "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
     ]
   ],
   "aglutine": [
@@ -59521,6 +59629,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-35",
       "Artículo 35. Seguimiento e información sobre las actuac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-sexies",
+      "Artículo 388 sexies. Sujeto pasivo."
     ]
   ],
   "agroclimaticas": [
@@ -60711,6 +60825,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "aguardara": [
@@ -61281,6 +61401,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "agronomos": [
@@ -61475,6 +61607,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-46",
       "Artículo 46. Operadores agroambientales."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "agricultural": [
@@ -63843,6 +63987,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "aglomerantes": [

@@ -4211,6 +4211,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-331",
+      "Artículo 331. Clases de navegación."
     ]
   ],
   "isletas": [
@@ -5921,6 +5927,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "istac": [
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-6",
+      "Artículo 6. Extensión superficial."
     ]
   ]
 };

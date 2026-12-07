@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "spas": [

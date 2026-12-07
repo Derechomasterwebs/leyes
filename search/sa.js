@@ -13355,6 +13355,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "salido": [
@@ -20899,6 +20905,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-19",
+      "Artículo 388 quintricies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "sacrificio": [
@@ -22483,6 +22501,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-271",
+      "Artículo 271. Exclusión de la tasa por mercancías y pas"
     ]
   ],
   "sala": [
@@ -42593,6 +42623,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-30",
       "Artículo 30. Ámbito penitenciario y judicial."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-15",
+      "Artículo 15. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-249",
+      "Artículo 249. Sujeto pasivo y responsables subsidiarios"
     ]
   ],
   "sanitario": [
@@ -45265,6 +45307,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-8",
+      "Artículo 8. Fines."
     ]
   ],
   "satisfacerla": [
@@ -52011,6 +52059,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-14",
+      "Artículo 14. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
     ]
   ],
   "sake": [
@@ -54511,6 +54571,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
     ]
   ],
   "sano": [
@@ -57799,6 +57865,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-337",
+      "Artículo 337. Prestación de servicio fuera del horario "
     ]
   ],
   "sancione": [
@@ -61275,6 +61347,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-82",
+      "Artículo 82. Competencia sancionadora."
     ]
   ],
   "salvado": [
@@ -65171,6 +65249,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-180",
+      "Artículo 180. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-181",
+      "Artículo 181. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-183",
+      "Artículo 183. Devengo."
     ]
   ],
   "salinas": [
@@ -65395,6 +65491,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "saturacion": [
@@ -67019,6 +67121,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-40",
       "Artículo 40. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2521",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 5/1994, de 4 de mayo"
     ]
   ],
   "sacas": [
@@ -67385,6 +67493,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-60",
       "Artículo 60. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-335",
+      "Artículo 335. Eslora y manga máxima o total."
     ]
   ],
   "sabor": [
@@ -75995,6 +76115,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "sahagun": [
@@ -76919,6 +77045,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "sancionando": [
@@ -77867,6 +77999,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuota tributaria y tipo de gravamen."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "salarlo": [
@@ -79621,6 +79759,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title36",
       "art-1781",
       "Artículo 1781."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "salubre": [
@@ -80489,6 +80633,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Limitaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-75",
+      "Artículo 75. Bienes etnográficos inmateriales."
     ]
   ],
   "sacado": [
@@ -84275,6 +84425,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-16",
       "Artículo 16. Acciones de fomento."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "santorcaz": [
@@ -84713,6 +84869,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-118",
       "Artículo 118. Política de museos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
     ]
   ],
   "sardas": [
@@ -84887,6 +85055,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-46",
+      "Artículo 46. Protección provisional."
     ]
   ],
   "satisfacerles": [
@@ -85393,6 +85573,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-24-bis",
       "Artículo 24 bis. Depósitos de subproductos forestales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-74",
+      "Artículo 74. Régimen de protección del patrimonio etnog"
     ]
   ],
   "sace": [
@@ -85985,6 +86171,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-87",
       "Artículo 87. Cargos de administración o de dirección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-81",
+      "Artículo 81. Responsables."
     ]
   ],
   "salvacunetas": [
@@ -86001,6 +86193,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "sancionesprevistas": [

@@ -8819,6 +8819,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-55",
+      "Artículo 55. Requisitos, causas de inelegibilidad y de "
     ]
   ],
   "oscilar": [

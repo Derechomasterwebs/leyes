@@ -3087,6 +3087,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-23",
       "Artículo 23. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "azulejos": [

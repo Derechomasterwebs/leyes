@@ -26855,6 +26855,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-36",
       "Artículo 36. Del Consejo Regional sobre las Drogodepend"
+    ],
+    [
+      "BOE-A-1999-8587",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejo de Administración."
     ]
   ],
   "matricula": [
@@ -52885,6 +52891,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-14-14",
       "Artículo 14.2-7 Especialidades."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-2",
+      "Artículo 103 nonies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
     ]
   ],
   "mapa": [
@@ -59471,6 +59489,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-49",
       "Artículo 49. Horario mínimo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-octies",
+      "Artículo 343 octies. Tasa por la realización de activid"
     ]
   ],
   "matrimonio": [
@@ -62519,6 +62543,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-77",
       "Artículo 77. Responsabilidad de las personas jurídicas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-60",
+      "Artículo 60. Concurrencia de responsabilidades."
     ]
   ],
   "mayorias": [
@@ -93027,6 +93057,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Forma."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quinquies",
+      "Artículo 343 quinquies. Tasa por la utilización de la e"
     ]
   ],
   "maestranzas": [
@@ -94785,6 +94821,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Coordinación de la política de cooperación "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-79",
+      "Artículo 79. Estatutos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-81",
+      "Artículo 81. Constitución de las mancomunidades y de su"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-85",
+      "Artículo 85. Obligatoriedad de las aportaciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-86",
+      "Artículo 86. Mancomunidades de interés comarcal."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión local."
     ]
   ],
   "manifestados": [
@@ -97051,6 +97117,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "manuales": [
@@ -106549,6 +106621,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-39",
+      "Artículo 39. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-40",
+      "Artículo 40. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-284",
+      "Artículo 284. Sujeto pasivo y responsable subsidiario."
     ]
   ],
   "marital": [
@@ -107329,6 +107425,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-111",
       "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-124",
+      "Artículo 124. Cuota."
     ]
   ],
   "materializar": [
@@ -112929,6 +113031,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title12",
       "art-137",
       "Artículo 137. Competencias."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-77",
+      "Artículo 77. Derecho de libre asociación entre municipi"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-80",
+      "Artículo 80. Procedimiento de aprobación de los estatut"
     ]
   ],
   "manuscrita": [
@@ -115915,6 +116029,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "magnetico": [
@@ -116211,6 +116331,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title11",
+      "art-427",
+      "Artículo 427. Cuantía."
     ]
   ],
   "mareografos": [
@@ -118275,6 +118401,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-44",
       "Artículo 44. Infracciones administrativas de los obliga"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación."
     ]
   ],
   "manuel": [
@@ -121429,6 +121561,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. La Cooperativa en período de constitución."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-45",
+      "Artículo 45. Dispensa de la prestación de los servicios"
     ]
   ],
   "materializaciones": [
@@ -122499,6 +122637,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación del artículo 92."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater-2",
+      "Artículo 103 quaterdecies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-133-bis",
+      "Artículo 133 bis. Tasa por matrícula anual de cotos pri"
     ]
   ],
   "marquesinas": [
@@ -125083,6 +125233,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-32",
+      "Artículo 32. Base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-bis",
+      "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323-ter",
+      "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
     ]
   ],
   "matricule": [
@@ -125315,6 +125495,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros que impartan enseñanzas con arregl"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
     ]
   ],
   "manejada": [
@@ -127373,6 +127559,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-44",
       "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "mayorista": [
@@ -129687,6 +129879,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-12",
       "Artículo 12. Monitor artesano o maestro artesano."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title11",
+      "art-430",
+      "Artículo 430. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title11",
+      "art-432",
+      "Artículo 432. Cuantía."
     ]
   ],
   "maestros": [
@@ -132779,6 +132983,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-267",
+      "Artículo 267. Liquidación de la tasa."
     ]
   ],
   "marquista": [
@@ -133187,6 +133403,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
     ]
   ],
   "materializara": [
@@ -133675,6 +133897,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-65",
       "Artículo 65. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "marginales": [
@@ -135387,6 +135615,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-45",
       "Artículo 45. Colecciones científicas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-45",
+      "Artículo 45. Rejillas."
     ]
   ],
   "matematico": [
@@ -135661,6 +135895,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-66",
       "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "matriculada": [
@@ -139771,6 +140017,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Revocación de la declaración."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title5",
+      "art-75",
+      "Artículo 75. Bienes etnográficos inmateriales."
     ]
   ],
   "matroneria": [
@@ -143793,6 +144045,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-28",
       "Artículo 28. Juego de apuestas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "maneje": [
@@ -144057,6 +144315,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-32",
+      "Artículo 32. Base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229-bis",
+      "Artículo 229 bis. Valor estimado del arqueo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-275",
+      "Artículo 275. Base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-281",
+      "Artículo 281. Servicios e instalaciones de concesionari"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-335",
+      "Artículo 335. Eslora y manga máxima o total."
     ]
   ],
   "marruecos": [
@@ -147729,6 +148023,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas de conservación y recuperación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "marcacion": [
@@ -148513,6 +148813,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-62",
       "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-85",
+      "Artículo 85. Control de los fondos museísticos."
     ]
   ],
   "marchamar": [
@@ -148609,6 +148915,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "manos": [
@@ -149891,6 +150203,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de las Administraciones canarias."
     ]
   ],
   "materializaron": [
@@ -150367,6 +150685,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-132",
+      "Artículo 132. Cuantía y bonificaciones."
     ]
   ],
   "masticar": [
@@ -150903,6 +151227,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-413",
+      "Artículo 413. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-415",
+      "Artículo 415. Cuantía."
     ]
   ],
   "machista": [
@@ -152927,6 +153275,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "mangueras": [
@@ -157701,6 +158055,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-25",
       "Artículo 25. Otras medidas para el uso racional de medi"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "manejan": [
@@ -157983,6 +158343,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "magnesica": [
@@ -158657,6 +159023,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-49",
       "Artículo 49. Condiciones de sacrificio en explotaciones"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-33",
+      "Artículo 388 quinquagies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-6",
+      "Artículo 388 quaterquinquagies. Hecho imponible."
     ]
   ],
   "mantillos": [
@@ -161065,6 +161443,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-75",
+      "Artículo 75. Hecho imponible."
     ]
   ],
   "maya": [
@@ -165005,6 +165389,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "marisma": [
@@ -169449,6 +169839,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funciones de sus órganos."
     ]
   ],
   "madrilena": [
@@ -169781,6 +170177,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de protección y promoción."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funciones de sus órganos."
     ]
   ],
   "machacar": [
@@ -170797,6 +171199,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "marshall": [
@@ -170805,6 +171213,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "magnesico": [
@@ -172197,6 +172611,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "malacologicos": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
+    ]
+  ],
+  "mariscadora": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ]
+  ],
+  "malgrats": [
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ]
 };

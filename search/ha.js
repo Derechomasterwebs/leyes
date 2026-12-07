@@ -13343,6 +13343,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-23",
       "Artículo 23. Depósitos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69",
+      "Artículo 69. Hallazgos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
     ]
   ],
   "halle": [
@@ -24019,6 +24043,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-36",
+      "Artículo 36. Normas especiales de gestión."
     ]
   ],
   "haciendose": [
@@ -27971,6 +28001,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-30",
       "Artículo 30. Actuaciones en materia de vivienda y urban"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-13",
+      "Artículo 13. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-19",
+      "Artículo 19. Cotos privados de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-24",
+      "Artículo 24. Aguas de alta montaña y aguas habitadas po"
     ]
   ],
   "habilitantes": [
@@ -33073,6 +33121,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-91-bis",
       "Artículo 91 bis. Actuaciones previas."
+    ],
+    [
+      "BOE-A-1999-8586",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "habilita": [
@@ -37287,6 +37341,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Segregación de fincas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a pescar."
     ]
   ],
   "habituales": [
@@ -43843,6 +43903,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
     ]
   ],
   "habilitada": [
@@ -61081,6 +61147,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "habilitando": [
@@ -65185,6 +65257,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-68",
       "Artículo 68. De la acuicultura."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-29",
+      "Artículo 29. Centros o instalaciones de acuicultura."
     ]
   ],
   "hacerla": [
@@ -68799,6 +68877,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-56",
       "Artículo 56. Autorizaciones de las actividades arqueoló"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
     ]
   ],
   "hallarsele": [
@@ -69997,6 +70081,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidad, infracciones y sanciones."
     ]
   ],
   "hallazgo": [
@@ -70701,6 +70791,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen de los hallazgos casuales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69",
+      "Artículo 69. Hallazgos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "hablen": [
@@ -72267,6 +72393,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-21",
       "Artículo 21. Deberes generales de los museos y coleccio"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "habilitarla": [
@@ -74629,6 +74767,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución del patrimonio histórico de Ca"
     ]
   ],
   "habilitaria": [
@@ -75261,6 +75405,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-85",
       "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-82",
+      "Artículo 82. Museos arqueológicos y de sitio."
     ]
   ],
   "hable": [
@@ -77525,6 +77675,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "hastia": [
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ]
 };

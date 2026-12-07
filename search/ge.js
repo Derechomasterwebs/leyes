@@ -11551,6 +11551,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-118",
       "Artículo 118. Otras sanciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "geograficos": [
@@ -19303,6 +19309,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-90",
       "Artículo 90. Gestión del fondo."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-206",
+      "Artículo 206. Gestión directa e indirecta."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-209",
+      "Artículo 209. Gestión directa mediante sociedad mercant"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-210",
+      "Artículo 210. Normas generales de la gestión indirecta."
     ]
   ],
   "gestionan": [
@@ -25935,6 +25959,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
     ]
   ],
   "gestionado": [
@@ -31605,6 +31635,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-52",
       "Artículo 52. Competencias de las administraciones local"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-23",
+      "Artículo 23. Denominación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-153",
+      "Artículo 153. Relaciones con los ciudadanos."
     ]
   ],
   "generada": [
@@ -54333,6 +54375,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos del Plan General de Carreteras."
     ]
   ],
   "genericamente": [
@@ -57437,6 +57485,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-60",
+      "Artículo 60. Bienes integrantes."
     ]
   ],
   "geologico": [
@@ -59489,6 +59543,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Casinos de juego."
+    ],
+    [
+      "BOE-A-1999-8587",
+      "title3",
+      "art-10",
+      "Artículo 10. Recursos del Instituto."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-25",
+      "Artículo 25. Traslado de residuos."
     ]
   ],
   "generaron": [
@@ -61575,6 +61641,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-43",
       "Artículo 43. El Delegado territorial."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-19",
+      "Artículo 19. Entrega, gestión, conservación y registro."
     ]
   ],
   "generalist": [
@@ -63919,6 +63991,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. De la integridad de la persona."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-29",
+      "Artículo 29. Centros o instalaciones de acuicultura."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-32",
+      "Artículo 32. Repoblaciones."
     ]
   ],
   "gerontologica": [

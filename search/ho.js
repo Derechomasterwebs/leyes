@@ -23205,6 +23205,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "hostales": [
@@ -23351,6 +23357,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "hosteleria": [
@@ -38173,6 +38185,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-119",
       "Artículo 119. Técnicas de coordinación."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-5",
+      "Artículo 5. Pleno y comisiones."
     ]
   ],
   "homologuen": [
@@ -39231,6 +39249,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-58",
       "Artículo 58. Hospederías de Extremadura."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "hornos": [
@@ -39449,6 +39473,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "horticultura": [
@@ -41213,6 +41243,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-18",
       "Artículo 18. Límite de edificación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "hormigon": [
@@ -41605,6 +41641,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "homopolar": [
@@ -45241,6 +45283,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22",
       "Artículo 22. Actuaciones de compensación."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-33",
+      "Artículo 33. Organización."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-39",
+      "Artículo 39. Funciones del Departamento de Sanidad, Bie"
     ]
   ],
   "homonimas": [
@@ -47057,6 +47117,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-21",
       "Artículo 21. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "homeopatico": [
@@ -47755,6 +47821,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "homeopatica": [
@@ -51239,6 +51311,28 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ]
+  ],
+  "hortofruticultura": [
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "hort": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

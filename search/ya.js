@@ -1993,6 +1993,42 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-50",
       "Artículo 50. Subvenciones en materia de servicios socia"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-59",
+      "Artículo 59. Coordinación con la normativa urbanística."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-65",
+      "Artículo 65. Protección cautelar de los yacimientos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-67",
+      "Artículo 67. Resultados de la intervención."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-71",
+      "Artículo 71. Urgencias arqueológicas."
     ]
   ],
   "yacijas": [
@@ -2209,6 +2245,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-40",
+      "Artículo 40. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-44",
+      "Artículo 44. Cuantía."
     ]
   ],
   "yan": [

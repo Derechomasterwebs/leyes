@@ -14425,6 +14425,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-15",
       "Artículo 15. Convenios de rehabilitación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title4",
+      "art-103",
+      "Artículo 103. Régimen jurídico de la encomienda de gest"
     ]
   ],
   "llegasen": [
@@ -15979,6 +15985,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "llegado": [
@@ -18425,6 +18437,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Distribución entre los cabildos insulares y"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-25",
+      "Artículo 25. Base imponible."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-38",
+      "Artículo 38. Declaración de ruina."
     ]
   ],
   "llengua": [
@@ -23635,6 +23659,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-31",
       "Artículo 31. Control de especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-174",
+      "Artículo 174. Adquisición de bienes."
     ]
   ],
   "llegaran": [
@@ -29347,6 +29377,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "llevandolas": [
@@ -30421,6 +30457,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-48",
       "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "llegaron": [
@@ -30999,6 +31041,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-334",
+      "Artículo 334. Arqueo bruto."
     ]
   ],
   "llada": [

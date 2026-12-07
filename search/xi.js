@@ -2561,6 +2561,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "xixona": [

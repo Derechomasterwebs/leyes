@@ -21889,6 +21889,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-45",
+      "Artículo 45. Dispensa de la prestación de los servicios"
     ]
   ],
   "perdure": [
@@ -36215,6 +36221,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-49",
+      "Artículo 49. Legitimación de expropiaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "perjuicios": [
@@ -40109,6 +40133,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-73",
       "Artículo 73. Criterios de activación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
     ]
   ],
   "persistido": [
@@ -48549,6 +48579,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Potestades genéricas y específicas que corr"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-26",
+      "Artículo 26. Delimitación y entorno de protección."
     ]
   ],
   "peculiaridades": [
@@ -55287,6 +55323,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-24",
+      "Artículo 24. Cuantía."
     ]
   ],
   "pesos": [
@@ -56221,6 +56263,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-61",
       "Artículo 61. Control de la demanda de tráfico."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de pesaje."
     ]
   ],
   "perfectamente": [
@@ -85727,6 +85781,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-20",
       "Artículo 20. Vigilancia y control de animales potencial"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-35",
+      "Artículo 35. Autorización cultural."
     ]
   ],
   "permaneceran": [
@@ -93597,6 +93657,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidad, infracciones y sanciones."
     ]
   ],
   "perteneciere": [
@@ -116547,6 +116613,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias transferidas o delegadas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades locales aragonesas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-45",
+      "Artículo 45. Dispensa de la prestación de los servicios"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-65",
+      "Artículo 65. Competencias de las Diputaciones Provincia"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-95",
+      "Artículo 95. Normas peculiares y su modificación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección integral."
     ]
   ],
   "percibiran": [
@@ -119423,6 +119519,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-20",
       "Artículo 20. Condiciones para actuar en el ámbito de la"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-442",
+      "Artículo 442. Sujetos pasivos."
     ]
   ],
   "pedida": [
@@ -126307,6 +126409,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Estatuto personal del Diputado del Común."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "perjudiquen": [
@@ -136065,6 +136173,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-66",
       "Artículo 66. Acogimiento residencial en centro de prote"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-77",
+      "Artículo 77. Derecho de libre asociación entre municipi"
     ]
   ],
   "perfeccion": [
@@ -138443,6 +138557,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-278",
       "Artículo 278."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "perfeccionados": [
@@ -142285,6 +142405,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-34",
       "Artículo 34. Concesiones y autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-39",
+      "Artículo 39. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-202",
+      "Artículo 202. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-220",
+      "Artículo 220. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-322",
+      "Artículo 322. Depósito."
     ]
   ],
   "pesada": [
@@ -142639,6 +142783,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "penalizables": [
@@ -163243,6 +163393,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-19",
       "Artículo 19. Derechos de asistencia."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-82",
+      "Artículo 82. Cuantía."
     ]
   ],
   "peores": [
@@ -163577,6 +163733,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-157",
       "Artículo 157. Aprovechamiento correspondiente a los bie"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-7",
+      "Artículo 7. El término municipal y sus alteraciones."
     ]
   ],
   "pedanias": [
@@ -163663,6 +163825,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-30",
       "Artículo 30. El Alcalde."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "permutar": [
@@ -166029,6 +166197,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-58",
       "Artículo 58. Promoción de técnicas y tecnologías para e"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "periurbana": [
@@ -170843,6 +171017,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de suelo contaminado."
     ]
   ],
   "peligrosa": [
@@ -171445,6 +171625,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-44",
       "Artículo 44. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "perjudican": [
@@ -171759,6 +171945,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-48",
       "Artículo 48. Relaciones perjudiciales para los menores "
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos de la incoación."
     ]
   ],
   "perturbadoras": [
@@ -172255,6 +172447,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-35",
       "Artículo 35. Pérdida de la condición demanial."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-45",
+      "Artículo 45. Irrevocabilidad del nombramiento."
     ]
   ],
   "periodistas": [
@@ -172539,6 +172737,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-8586",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-8586",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "percibiera": [
@@ -173095,6 +173305,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-85",
+      "Artículo 85. Control de los fondos museísticos."
     ]
   ],
   "petrolero": [
@@ -175813,6 +176029,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibiciones."
     ]
   ],
   "periferico": [
@@ -176489,6 +176711,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Infraestructuras."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "perimetros": [
@@ -177331,6 +177559,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-52",
       "Artículo 52. Concepto y autorización."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "perimetro": [
@@ -180329,6 +180563,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8-ter",
       "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "permanece": [
@@ -181755,6 +181995,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de protección y promoción."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "perceptible": [
@@ -182631,6 +182877,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "peajes": [
@@ -185541,6 +185793,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "personar": [
@@ -188989,6 +189247,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-56",
       "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "permitirse": [
@@ -189851,6 +190115,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-33",
       "Artículo 33. Provisiones técnicas, margen de solvencia,"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title3",
+      "art-36",
+      "Artículo 36. Actividades de inspección."
     ]
   ],
   "peluquerias": [
@@ -190485,6 +190755,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "pedagogicos": [
@@ -191225,6 +191501,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-12",
       "Artículo 12. Monitor artesano o maestro artesano."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "pedagogia": [
@@ -193059,6 +193341,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-62",
       "Artículo 62. Reversión."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-22",
+      "Artículo 22. Declaración."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración."
     ]
   ],
   "perfecto": [
@@ -193673,6 +193973,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-22",
       "Artículo 22. Deber de conservación."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-214",
+      "Artículo 214. Arrendamiento."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-15",
+      "Artículo 15. Bienes inmuebles de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-45",
+      "Artículo 45. Rejillas."
     ]
   ],
   "peritacion": [
@@ -196057,6 +196381,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-8586",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "perpetrarlas": [
@@ -197435,6 +197765,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-265",
+      "Artículo 265. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "peritajes": [
@@ -197569,6 +197911,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Profesiones propias del deporte, ámbito fun"
+    ],
+    [
+      "BOE-A-1999-8587",
+      "title1",
+      "art-3",
+      "Artículo 3. Autonomía funcional."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "pertenecian": [
@@ -198957,6 +199311,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-82",
       "Artículo 82. Prescripción."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-76",
+      "Artículo 76. Prescripción."
     ]
   ],
   "perfecciono": [
@@ -199833,6 +200193,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-31",
+      "Artículo 31. Contenido básico."
     ]
   ],
   "peatones": [
@@ -200681,6 +201047,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "permeables": [
@@ -201663,6 +202035,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-126",
+      "Artículo 126. Quórum de adopción de acuerdos."
     ]
   ],
   "percebes": [
@@ -203487,6 +203865,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-19",
       "Artículo 19. Congreso de las Comunidades Aragonesas del"
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title3",
+      "art-20",
+      "Artículo 20. Composición."
+    ],
+    [
+      "BOE-A-1999-15800",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición y funciones de sus órganos."
     ]
   ],
   "pelagicas": [
@@ -205935,6 +206325,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-69",
       "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-319",
+      "Artículo 319. Vigilancia de embarcaciones."
     ]
   ],
   "perfumeria": [
@@ -206625,6 +207027,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "penon": [
@@ -209329,6 +209737,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-11",
+      "Artículo 11. Distancias."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-26",
+      "Artículo 26. Examen del pescador."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "personero": [
@@ -212055,6 +212481,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicidad, promoción y patrocinio."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "periodistico": [
@@ -213857,6 +214289,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-85",
       "Artículo 85. Organización y Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-92",
+      "Artículo 92. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-94",
+      "Artículo 94. Vacante de Alcalde pedáneo y Comisiones ge"
     ]
   ],
   "perjudicadas": [
@@ -214477,6 +214921,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-132",
+      "Artículo 132. Cuantía y bonificaciones."
     ]
   ],
   "perpetre": [
@@ -217511,6 +217961,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "penoles": [
@@ -218235,6 +218691,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "art-130",
       "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-64",
+      "Artículo 64. Cartas arqueológicas."
     ]
   ],
   "pemanente": [
@@ -218827,6 +219295,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "perseguirla": [
@@ -221405,6 +221879,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes específicos de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-4",
+      "Artículo 4. Acción de pescar."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a pescar."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-6",
+      "Artículo 6. Especies objeto de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-8",
+      "Artículo 8. Artes y medios para la pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
     ]
   ],
   "pescan": [
@@ -226135,6 +226639,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-86",
       "Artículo 86. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-80",
+      "Artículo 80. Museos privados."
     ]
   ],
   "perdones": [
@@ -226315,6 +226825,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "percutaneas": [
@@ -227415,6 +227931,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Acción de pescar."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "perjudicarla": [
@@ -228393,6 +228915,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "permanganato": [
@@ -228559,6 +229087,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "pederastia": [
@@ -229493,6 +230027,22 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "permeametro": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
+  ],
+  "perfilometro": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ]
 };

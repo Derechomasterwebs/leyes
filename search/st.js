@@ -1594,5 +1594,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
     ]
+  ],
+  "stormer": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

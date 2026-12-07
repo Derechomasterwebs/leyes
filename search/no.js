@@ -14229,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidad, infracciones y sanciones."
     ]
   ],
   "normalidad": [
@@ -28821,6 +28827,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen estacional y horario de usos del al"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-ter",
+      "Artículo 343 ter. Tasa por fotografías, filmaciones y p"
     ]
   ],
   "noventa": [
@@ -40713,6 +40725,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión del Plan General de Carreteras de"
     ]
   ],
   "normativos": [
@@ -47619,6 +47637,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-40",
       "Artículo 40. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-40",
+      "Artículo 40. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-53",
+      "Artículo 53. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-58",
+      "Artículo 58. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-47",
+      "Artículo 47. Agotamiento de caudales o masas de agua."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligación de información a la Administrac"
     ]
   ],
   "normalizados": [
@@ -49087,6 +49141,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-61",
       "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-18",
+      "Artículo 103 duotricies. Hecho imponible."
     ]
   ],
   "nominados": [
@@ -50375,6 +50435,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-26",
       "Artículo 26. Cese."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-59",
+      "Artículo 59. Régimen especial."
     ]
   ],
   "notifican": [
@@ -51083,6 +51149,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Medios materiales y personales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-125",
+      "Artículo 125. Clases de votaciones."
     ]
   ],
   "notificados": [
@@ -55823,6 +55895,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-74-3",
       "Artículo 74 nonies. Aportaciones económicas de los muni"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-2",
+      "Artículo 103 nonies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-2",
+      "Artículo 142 nonies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-2",
+      "Artículo 343 nonies. Tasa por la autorización o la reso"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-2",
+      "Artículo 388 nonies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-2",
+      "Artículo 392 nonies. Expedición de la autorización para"
     ]
   ],
   "novovicies": [
@@ -55837,6 +55939,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-163-13",
       "Artículo 163 untricies. Requisitos objetivos de aplicac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-15",
+      "Artículo 103 novovicies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-15",
+      "Artículo 388 novovicies. Cuantía y bonificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-14",
+      "Artículo 440 novovicies. Hecho imponible."
     ]
   ],
   "novedades": [
@@ -57899,6 +58019,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Duración del mandato de los miembros."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "nombradas": [
@@ -59747,6 +59873,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-86-bis",
       "Artículo 86 bis. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-37",
+      "Artículo 37. Alcaldes de barrio."
     ]
   ],
   "nombrada": [
@@ -61237,6 +61369,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-80",
       "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-24",
+      "Artículo 24. Cambio de capitalidad."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen general."
     ]
   ],
   "normalizadoras": [
@@ -63669,6 +63813,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-39",
+      "Artículo 39. Expropiación."
     ]
   ],
   "notificarla": [
@@ -64001,6 +64163,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-67",
       "Artículo 67. Resolución."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-69-bis",
+      "Artículo 69 bis. Autorización del uso de detectores y o"
     ]
   ],
   "nocivos": [
@@ -69413,6 +69581,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-10",
+      "Artículo 10. Períodos hábiles para la pesca."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "novedosos": [
@@ -72007,6 +72187,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "novatorios": [
@@ -73743,6 +73929,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-36",
       "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "notificadora": [
@@ -74595,6 +74793,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "nova": [
@@ -75007,6 +75211,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "novarse": [
@@ -75189,6 +75399,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-32",
       "Artículo 32. Protección Ecológica."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-80",
+      "Artículo 80. Instituciones consultivas."
     ]
   ],
   "normalizadamente": [
@@ -76189,6 +76405,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-47",
       "Artículo 47. Comportamiento de los ciudadanos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-58",
+      "Artículo 58. Circunstancias a efectos de graduación de "
     ]
   ],
   "novillos": [
@@ -76397,6 +76619,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-33",
       "Artículo 33. Espectáculos taurinos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "novillostoros": [
@@ -76631,6 +76859,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14-7",
       "Artículo 14 novodecies. Deducción por gastos derivados "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-7",
+      "Artículo 103 novodecies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343",
+      "Artículo 343. Retirada de embarcaciones o de vehículos "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-7",
+      "Artículo 343 novodecies. Tasa por servicios derivados d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-7",
+      "Artículo 388 novodecies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-6",
+      "Artículo 440 novodecies. Hecho imponible."
     ]
   ],
   "noras": [
@@ -77741,6 +77999,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "nombrandose": [
@@ -77867,6 +78131,38 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "noray": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ]
+  ],
+  "novotricies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-23",
+      "Artículo 388 novotricies. Devengo y pago."
+    ]
+  ],
+  "novoquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-32",
+      "Artículo 388 novoquadragies. Devengo y pago."
+    ]
+  ],
+  "novoquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-40",
+      "Artículo 388 novoquinquagies. Sujetos pasivos."
     ]
   ]
 };

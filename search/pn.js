@@ -472,5 +472,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
     ]
+  ],
+  "pne": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

@@ -19951,6 +19951,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-42",
       "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios de actuación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "quedase": [
@@ -24421,6 +24433,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14-quater-2",
       "Artículo 14 quaterdecies. Deducción por la obtención de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater-2",
+      "Artículo 103 quaterdecies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quater-2",
+      "Artículo 343 quaterdecies. Tasa por la expedición de du"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-2",
+      "Artículo 388 quaterdecies. Consignación de las cuantías"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-quater",
+      "Artículo 440 quaterdecies. Hecho imponible."
     ]
   ],
   "quinquiesdecies": [
@@ -24473,6 +24509,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater-3",
+      "Artículo 103 quatervicies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-3",
+      "Artículo 388 quatervicies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-quater-2",
+      "Artículo 440 quatervicies. Hecho imponible."
     ]
   ],
   "quinvicies": [
@@ -24499,6 +24553,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-11",
+      "Artículo 103 quinvicies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-11",
+      "Artículo 388 quinvicies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-10",
+      "Artículo 440 quinvicies. Exenciones."
     ]
   ],
   "quiera": [
@@ -27657,6 +27729,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Exención de devolución de ayudas para la ad"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-126",
+      "Artículo 126. Quórum de adopción de acuerdos."
     ]
   ],
   "quimica": [
@@ -30025,6 +30103,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14-3",
       "Artículo 14 quindecies. Deducción por gastos derivados "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-3",
+      "Artículo 103 quindecies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-3",
+      "Artículo 343 quindecies. Tasa por la realización de var"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-3",
+      "Artículo 388 quindecies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-440-2",
+      "Artículo 440 quindecies. Sujeto pasivo."
     ]
   ],
   "quintuplo": [
@@ -30705,6 +30807,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifas incrementadas y normas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title9",
+      "art-54",
+      "Artículo 54. Graduación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-295",
+      "Artículo 295. Cómputo del almacenaje."
     ]
   ],
   "quincena": [
@@ -30989,6 +31109,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
     ]
   ],
   "quirurgicos": [
@@ -35117,6 +35243,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-96",
       "Artículo 96. Cuotas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-40",
+      "Artículo 40. Tramitación de los planes técnicos de pesc"
     ]
   ],
   "quinquenio": [
@@ -36347,6 +36479,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-septies",
+      "Artículo 392 septies. Tasa por la expedición de autoriz"
     ]
   ],
   "quincenal": [
@@ -38023,6 +38161,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-17",
       "Artículo 17. Definición y finalidades del Sistema de Ar"
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title3",
+      "art-8",
+      "Artículo 8. Fines."
     ]
   ],
   "quisiesen": [
@@ -38345,6 +38489,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-232",
       "Artículo 232. Licencia urbanística y suministro de elec"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-280",
+      "Artículo 280. Solicitud de los servicios."
     ]
   ],
   "quebraren": [
@@ -39899,6 +40055,98 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-14-2",
       "Artículo 14. Recursos económicos."
+    ]
+  ],
+  "quatertricies": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-quater-4",
+      "Artículo 103 quatertricies. Cuantía, exenciones y bonif"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-4",
+      "Artículo 388 quatertricies. Devengo y pago."
+    ]
+  ],
+  "quintricies": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-19",
+      "Artículo 103 quintricies. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-19",
+      "Artículo 388 quintricies. Hecho imponible."
+    ]
+  ],
+  "quadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-24",
+      "Artículo 388 quadragies. Hecho imponible."
+    ]
+  ],
+  "quaterquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-5",
+      "Artículo 388 quaterquadragies. Devengo y pago."
+    ]
+  ],
+  "quinquadragies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-28",
+      "Artículo 388 quinquadragies. Hecho imponible."
+    ]
+  ],
+  "quinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-33",
+      "Artículo 388 quinquagies. Hecho imponible."
+    ]
+  ],
+  "quaterquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-6",
+      "Artículo 388 quaterquinquagies. Hecho imponible."
+    ]
+  ],
+  "quinquinquagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-36",
+      "Artículo 388 quinquinquagies. Sujetos pasivos."
+    ]
+  ],
+  "quatersexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-quater-7",
+      "Artículo 388 quatersexagies. Sujeto pasivo."
+    ]
+  ],
+  "quinsexagies": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-44",
+      "Artículo 388 quinsexagies. Cuantía."
     ]
   ]
 };

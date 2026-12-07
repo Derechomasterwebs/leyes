@@ -721,6 +721,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-9",
       "Artículo 9. Ordenación de las enseñanzas para el alumna"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-88",
+      "Artículo 88. 1 por 100 cultural."
     ]
   ],
   "globales": [

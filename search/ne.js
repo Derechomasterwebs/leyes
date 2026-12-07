@@ -11563,6 +11563,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-87",
       "Artículo 87. Cargos de administración o de dirección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-81",
+      "Artículo 81. Responsables."
     ]
   ],
   "negarse": [
@@ -13033,6 +13039,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-18-septies",
       "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía y exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-75",
+      "Artículo 75. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-77",
+      "Artículo 77. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-108-bis",
+      "Artículo 108 bis. Tasa por la prestación de servicios d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-113-quater",
+      "Artículo 113 quater. Tasa por la prestación de servicio"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-348-quinquies",
+      "Artículo 348 quinquies. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-448",
+      "Artículo 448. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-453",
+      "Artículo 453. Cuantía."
     ]
   ],
   "negociaciones": [
@@ -25601,6 +25655,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-1999-8723",
+      "title5",
+      "art-16",
+      "Artículo 16. Colegiación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-33",
+      "Artículo 33. Autorización de obras."
     ]
   ],
   "negociadores": [
@@ -26515,6 +26581,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-17",
       "Artículo 17. Las organizaciones no gubernamentales de d"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-53",
+      "Artículo 53. Control de aforos."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de pesaje."
     ]
   ],
   "negociara": [
@@ -35365,6 +35443,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-43",
       "Artículo 43. De las infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-316",
+      "Artículo 316. Medidas de prevención."
     ]
   ],
   "negociable": [
@@ -37101,6 +37185,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguridad viaria."
     ]
   ],
   "negando": [
@@ -37755,6 +37845,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-78",
       "Artículo 78. Alcance de la responsabilidad en materia d"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-bis",
+      "Artículo 343 bis. Tasa por la prestación de servicios r"
     ]
   ],
   "negociantes": [
@@ -41565,6 +41661,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-29",
       "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "network": [
@@ -42701,6 +42803,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "neutralicen": [

@@ -37921,6 +37921,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-87",
+      "Artículo 87. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-ter",
+      "Artículo 392 ter. Tasa por reconocimiento de la capacit"
     ]
   ],
   "asignaturas": [
@@ -77229,6 +77253,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title9",
+      "art-254",
+      "Artículo 254. Suficiencia de las haciendas locales."
     ]
   ],
   "asamblearios": [
@@ -96987,6 +97017,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-80",
       "Artículo 80. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Rector."
     ]
   ],
   "asignarle": [
@@ -97967,6 +98003,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
     ]
   ],
   "asumiendolas": [
@@ -104721,6 +104763,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-176",
       "Artículo 176. Proyecto de Compensación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-123",
+      "Artículo 123. Debate y votación."
     ]
   ],
   "aseos": [
@@ -111695,6 +111743,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-87",
       "Artículo 87. Cargos de administración o de dirección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title4",
+      "art-81",
+      "Artículo 81. Responsables."
     ]
   ],
   "aseo": [
@@ -115893,6 +115947,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title3",
+      "art-20",
+      "Artículo 20. Composición."
     ]
   ],
   "asturianos": [
@@ -118459,6 +118519,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-47",
       "Artículo 47. Mandato y reelección."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-43",
+      "Artículo 43. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-54",
+      "Artículo 54. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-65",
+      "Artículo 65. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "asintomatica": [
@@ -119581,6 +119665,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-23",
       "Artículo 23. Servicio Jurídico."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-233",
+      "Artículo 233. Normas generales."
     ]
   ],
   "asegurarle": [
@@ -121299,6 +121389,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-24",
+      "Artículo 24. Cambio de capitalidad."
     ]
   ],
   "aseverara": [
@@ -121579,6 +121675,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "asfalticos": [
@@ -121599,6 +121701,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "ascendidas": [
@@ -123995,6 +124103,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-56",
       "Artículo 56. Competencia de gestión y poder de represen"
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title7",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "asexual": [
@@ -124075,6 +124189,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-68",
       "Artículo 68. Centro de observación y acogida."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-105",
+      "Artículo 105. Deber de asistencia."
     ]
   ],
   "astilla": [

@@ -43453,6 +43453,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
     ]
   ],
   "metodologicas": [
@@ -59641,6 +59647,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-86",
       "Artículo 86. Otras formas de colaboración no cooperativ"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-298",
+      "Artículo 298. Competencias de la Dirección General de C"
     ]
   ],
   "metales": [
@@ -66699,6 +66711,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-14",
       "Artículo 14. Base de datos meteorológicos de Cataluña."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "meteorologia": [
@@ -67891,6 +67909,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-38",
       "Artículo 38. Base imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-275",
+      "Artículo 275. Base imponible."
     ]
   ],
   "metodologias": [
@@ -72535,6 +72559,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Asuntos objeto de la consulta popular local"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-152",
+      "Artículo 152. Principios generales."
     ]
   ],
   "meramente": [
@@ -75635,6 +75665,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujeto pasivo."
     ]
   ],
   "mediciones": [
@@ -83991,6 +84033,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-129-quinquies",
       "Artículo 129 quinquies. Cooperativas de energía."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-38",
+      "Artículo 38. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-41",
+      "Artículo 41. Devengo."
     ]
   ],
   "mentalmente": [
@@ -87309,6 +87363,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-10",
       "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
     ]
   ],
   "medicinales": [
@@ -96425,6 +96485,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Prioridad y fines."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-148",
+      "Artículo 148. Impugnación de actos y acuerdos locales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "medioambiente": [
@@ -102763,6 +102835,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-29",
       "Artículo 29. Extinción."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "mecanizacion": [
@@ -102957,6 +103035,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-41",
       "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-70",
+      "Artículo 70. De la asistencia técnica."
     ]
   ],
   "mentoria": [
@@ -105899,6 +105983,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "mediata": [
@@ -107865,6 +107955,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-17",
       "Artículo 17. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "metal": [
@@ -108545,6 +108641,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. Clases de intermediación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-70",
+      "Artículo 70. De la asistencia técnica."
     ]
   ],
   "metadatados": [
@@ -109337,6 +109439,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-49",
+      "Artículo 49. Comunicación de enajenaciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-45",
+      "Artículo 45. Autorizaciones y fianzas."
     ]
   ],
   "menoscabara": [
@@ -110431,6 +110545,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-11",
+      "Artículo 11. Indicadores de saneamiento económico-finan"
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-12",
+      "Artículo 12. Condicionantes de cuantía de libre disposi"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "metodologico": [
@@ -112503,6 +112653,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-415",
+      "Artículo 415. Cuantía."
     ]
   ],
   "metacrilatos": [
@@ -117703,6 +117859,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title7",
+      "art-91",
+      "Artículo 91. Criterios."
     ]
   ],
   "merluza": [
@@ -119491,6 +119653,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "membrete": [
@@ -122169,6 +122337,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title12",
+      "art-434",
+      "Artículo 434. Tasa por inscripción de personas mediador"
     ]
   ],
   "mecanicamente": [
@@ -122951,6 +123125,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-123",
       "Artículo 123. Gratuidad de los servicios complementario"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-37",
+      "Artículo 37. Devengo y pago."
     ]
   ],
   "meriendas": [
@@ -123379,6 +123559,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "metabolica": [
@@ -126567,6 +126753,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-4974",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "mensurabilidad": [
@@ -127057,6 +127255,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title43",
       "art-1967",
       "Artículo 1967."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "mercaderes": [
@@ -127199,6 +127403,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-219",
+      "Artículo 219. Hecho imponible."
     ]
   ],
   "mezquitas": [
@@ -131963,6 +132173,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-64",
       "Artículo 64. Infraestructuras de carga de vehículos elé"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
     ]
   ],
   "mermando": [
@@ -132771,6 +132987,38 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-7",
       "Artículo 7. Servicios y centros cuya titularidad se tra"
+    ]
+  ],
+  "mecanografiada": [
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-77",
+      "Artículo 77. Cuantía."
+    ]
+  ],
+  "mecanografiadas": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-208",
+      "Artículo 208. Cuantía."
+    ]
+  ],
+  "mejillones": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ]
+  ],
+  "meritar": [
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-378",
+      "Artículo 378. Sujeto pasivo."
     ]
   ]
 };

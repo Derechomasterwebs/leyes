@@ -5715,6 +5715,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-20",
       "Artículo 20. Archivos que integran el Sistema de Archiv"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title2",
+      "art-7",
+      "Artículo 7. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-56",
+      "Artículo 56. Tramitación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-89",
+      "Artículo 89. Subvenciones a particulares."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-78",
+      "Artículo 78. Consejo Aragonés del Patrimonio Cultural."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-82",
+      "Artículo 82. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "ignorancia": [
@@ -5903,6 +5939,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-18",
       "Artículo 18. Organización y competencias."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title8",
+      "art-111",
+      "Artículo 111. Circunstancias agravantes y atenuantes."
     ]
   ],
   "igualitaria": [
@@ -6703,6 +6745,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. Prioridades."
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de distribución del Fondo."
     ]
   ],
   "igc": [
@@ -10309,6 +10357,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "igualitariamente": [
+    [
+      "BOE-A-1999-4975",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

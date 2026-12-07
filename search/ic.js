@@ -207,6 +207,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "ico": [
@@ -3031,6 +3043,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-11",
       "Artículo 11. Definición y alcance del derecho a la inti"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-27",
+      "Artículo 27. Señalización."
     ]
   ],
   "iconografico": [
@@ -3125,6 +3143,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-17",
+      "Artículo 17. Cotos sociales de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-31",
+      "Artículo 31. Autorización para el traslado de productos"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-39",
+      "Artículo 39. Cotos sociales y deportivos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-48",
+      "Artículo 48. Variaciones de caudales."
     ]
   ],
   "icticola": [
@@ -3145,6 +3187,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-78",
       "Artículo 78. Reparación del daño causado e indemnizació"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-47",
+      "Artículo 47. Agotamiento de caudales o masas de agua."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "icap": [

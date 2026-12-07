@@ -4415,6 +4415,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-177",
+      "Artículo 177. Cambio de calificación jurídica mediante "
     ]
   ],
   "piden": [
@@ -7693,6 +7699,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios rectores."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
     ]
   ],
   "pinacotecas": [
@@ -7967,6 +7979,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "pinturas": [
@@ -8233,6 +8251,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-55",
       "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-68",
+      "Artículo 68. Intervenciones ilegales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "pintados": [
@@ -9211,6 +9247,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "pinos": [
@@ -9967,6 +10015,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-11",
       "Artículo 11. Definición y alcance del derecho a la inti"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-123",
+      "Artículo 123. Debate y votación."
     ]
   ],
   "pidieren": [
@@ -12687,6 +12741,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-50",
       "Artículo 50. Instalaciones deportivas de uso público."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-365",
+      "Artículo 365. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-367",
+      "Artículo 367. Cuantía."
     ]
   ],
   "pivat": [
@@ -15341,6 +15407,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-47",
       "Artículo 47. Pasos superiores."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-32",
+      "Artículo 32. Residuos tóxicos y peligrosos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "pidan": [
@@ -15721,6 +15805,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines y funciones del Consell de la Jovent"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-8",
+      "Artículo 103 vicies. Exenciones y bonificaciones."
     ]
   ],
   "pide": [
@@ -18885,6 +18981,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-50",
       "Artículo 50. Instalaciones deportivas de uso público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras vías."
     ]
   ],
   "pignorado": [
@@ -19083,6 +19185,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-49",
       "Artículo 49. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "pisshiki": [
@@ -20581,6 +20689,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "picadas": [
@@ -20877,6 +20991,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "pianeamiento": [
@@ -22301,6 +22421,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-365",
+      "Artículo 365. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-367",
+      "Artículo 367. Cuantía."
     ]
   ],
   "pigmentos": [
@@ -23291,6 +23423,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
     ]
   ],
   "piezometrica": [
@@ -23835,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "pistolas": [
@@ -24943,6 +25087,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-22",
       "Artículo 22. Reserva de denominación."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-20",
+      "Artículo 20. Reserva de denominación."
     ]
   ],
   "pignorada": [
@@ -25255,6 +25405,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones a explotaciones industriales."
     ]
   ],
   "pizarra": [
@@ -27959,6 +28115,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "pictograficamente": [
@@ -29245,6 +29407,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-55",
       "Artículo 55. Venta en cadena o pirámide."
+    ]
+  ],
+  "pique": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-321",
+      "Artículo 321. Preferencias."
     ]
   ]
 };

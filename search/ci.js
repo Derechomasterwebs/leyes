@@ -33079,6 +33079,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido mínimo del Plan."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-11",
+      "Artículo 11. Planes Directores Insulares de Residuos."
     ]
   ],
   "cinegeticos": [
@@ -36855,6 +36867,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-60",
       "Artículo 60. Depósitos de medicamentos en hospitales y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "circulares": [
@@ -46509,6 +46527,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
     ]
   ],
   "cinegeticas": [
@@ -51379,6 +51409,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-58",
       "Artículo 58. Responsabilidad de naturaleza administrati"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-73",
+      "Artículo 73. Redistribución de competencias."
     ]
   ],
   "cinematografia": [
@@ -54363,6 +54399,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-50",
       "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural aragonés."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-sexies",
+      "Artículo 343 sexies. Tasa por filmaciones y reportajes "
     ]
   ],
   "cisternas": [
@@ -55145,6 +55193,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas para locales de pública concurrenci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-9",
+      "Artículo 388 unvicies. Cuantía y bonificaciones."
     ]
   ],
   "cisterna": [
@@ -58353,6 +58419,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "circule": [
@@ -59895,6 +59967,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
     ]
   ],
   "cin": [
@@ -61833,6 +61911,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-26",
       "Artículo 26. Oficinas."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-23",
+      "Artículo 23. Cierre temporal."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento para traslados, transmisione"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-22",
+      "Artículo 22. Apertura de oficinas."
     ]
   ],
   "ciemat": [
@@ -62181,6 +62277,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-296",
+      "Artículo 296. Medición de los espacios ocupados."
     ]
   ],
   "cil": [
@@ -68747,6 +68855,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "circunvalaciones": [
@@ -68997,6 +69111,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-74",
       "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "cimientos": [
@@ -75555,6 +75675,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "cinegeticia": [

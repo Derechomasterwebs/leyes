@@ -5069,6 +5069,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Construcción y explotación de infraestructu"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-227",
+      "Artículo 227. Hecho imponible."
     ]
   ],
   "bancarios": [
@@ -8661,6 +8673,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-8",
       "Artículo 8. Plan Director de Saneamiento y Depuración."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-39",
+      "Artículo 39. Cotos sociales y deportivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "balizadas": [
@@ -20135,6 +20159,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-14",
       "Artículo 14. Presentación de la queja."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas de la Administración."
     ]
   ],
   "bajas": [
@@ -27531,6 +27561,102 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-83",
       "Artículo 83. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones comunes."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifas incrementadas y normas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-42",
+      "Artículo 42. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-227",
+      "Artículo 227. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-228",
+      "Artículo 228. Sujeto pasivo y responsables."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229-bis",
+      "Artículo 229 bis. Valor estimado del arqueo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-249",
+      "Artículo 249. Sujeto pasivo y responsables subsidiarios"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-270",
+      "Artículo 270. Coordinación con otras tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-291",
+      "Artículo 291. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-307",
+      "Artículo 307. Cuantía."
     ]
   ],
   "basa": [
@@ -41211,6 +41337,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-31",
       "Artículo 31. De la promoción de la adecuada utilización"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-37",
+      "Artículo 37. Alcaldes de barrio."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
     ]
   ],
   "barrio": [
@@ -41591,6 +41729,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-36",
       "Artículo 36. El derecho a disfrutar de entornos saludab"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-37",
+      "Artículo 37. Alcaldes de barrio."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-38",
+      "Artículo 38. Juntas de Distrito o Barrio."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
     ]
   ],
   "balear": [
@@ -42783,6 +42939,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-30",
+      "Artículo 30. El Alcalde y sus atribuciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-142",
+      "Artículo 142. Bandos."
     ]
   ],
   "bastar": [
@@ -43249,6 +43417,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "barcas": [
@@ -43329,6 +43503,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "banos": [
@@ -44933,6 +45113,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. De la publicidad exterior."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuantía."
     ]
   ],
   "bateas": [
@@ -45131,6 +45317,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title6",
+      "art-38",
+      "Artículo 38. Hecho imponible."
     ]
   ],
   "balcones": [
@@ -47071,6 +47263,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-40",
       "Artículo 40. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-323",
+      "Artículo 323. Cuantía."
     ]
   ],
   "bajados": [
@@ -47841,6 +48039,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-30",
+      "Artículo 30. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
     ]
   ],
   "basilea": [
@@ -49137,6 +49353,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Planes y programas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-87",
+      "Artículo 87. Creación y disolución."
     ]
   ],
   "bar": [
@@ -49679,6 +49901,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Artículo 16. Casinos de juego."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "ballenera": [
@@ -50407,6 +50635,120 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-32",
       "Artículo 32. Principios básicos para el otorgamiento de"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifas incrementadas y normas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-13",
+      "Artículo 13. Devengo."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-231",
+      "Artículo 231. Anulación de reservas del atraque o del l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-232",
+      "Artículo 232. Prolongación del tiempo de atraque o fond"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-233",
+      "Artículo 233. Atraque o fondeo sin autorización."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-234",
+      "Artículo 234. Devengo y pago."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-255",
+      "Artículo 255. Reglas especiales de cuantificación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-278",
+      "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-332",
+      "Artículo 332. Cruceros turísticos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-333",
+      "Artículo 333. Excursión turística."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-334",
+      "Artículo 334. Arqueo bruto."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-335",
+      "Artículo 335. Eslora y manga máxima o total."
     ]
   ],
   "baremada": [
@@ -50967,6 +51309,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-229",
+      "Artículo 229. Cuantía."
     ]
   ],
   "bajura": [
@@ -51355,6 +51703,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-45",
       "Artículo 45. Servicio público nocturno de limpieza y re"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-90",
+      "Artículo 90. Competencias."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
     ]
   ],
   "bastare": [
@@ -53647,6 +54013,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-206",
+      "Artículo 206. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-222",
+      "Artículo 222. Devengo."
     ]
   ],
   "batiduras": [
@@ -56819,6 +57197,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "batido": [
@@ -57473,6 +57857,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-73",
+      "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "ballet": [
@@ -59629,6 +60025,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ],
   "baranain": [
@@ -61083,6 +61485,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-41",
       "Artículo 41. Comité de Ética de los Servicios Sociales "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
     ]
   ],
   "barenboim": [
@@ -61649,6 +62057,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-33",
+      "Artículo 33. Tarifa general."
     ]
   ],
   "baluarte": [
@@ -62207,6 +62621,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ]
+  ],
+  "badies": [
+    [
+      "BOE-A-1999-2944",
+      "title7",
+      "art-343-5",
+      "Artículo 343 septdecies."
     ]
   ]
 };

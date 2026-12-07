@@ -778,5 +778,13 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
+  ],
+  "korit": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ]
   ]
 };

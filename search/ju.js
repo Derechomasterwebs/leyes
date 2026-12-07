@@ -32879,6 +32879,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-16",
       "Artículo 16. Subvenciones de cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural aragonés."
     ]
   ],
   "juntas": [
@@ -60091,6 +60097,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-29",
       "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-391-bis",
+      "Artículo 391 bis. Bonificaciones y exenciones."
     ]
   ],
   "jurista": [
@@ -60847,6 +60859,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-74",
       "Artículo 74. Inelegibilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-71",
+      "Artículo 71. Posesión de objetos arqueológicos."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-55",
+      "Artículo 55. Requisitos, causas de inelegibilidad y de "
     ]
   ],
   "juzgar": [
@@ -65463,6 +65487,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-149",
+      "Artículo 149. Impugnación de actos con extralimitación "
     ]
   ],
   "justificaren": [
@@ -68677,6 +68707,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los colegios."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "juantegui": [

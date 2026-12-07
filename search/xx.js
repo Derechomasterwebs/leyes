@@ -855,6 +855,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-336",
+      "Artículo 336. Exenciones y bonificaciones."
     ]
   ],
   "xxv": [
@@ -1019,6 +1025,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-336",
+      "Artículo 336. Exenciones y bonificaciones."
     ]
   ],
   "xxvii": [

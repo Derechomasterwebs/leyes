@@ -20473,6 +20473,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-14",
+      "Artículo 14. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title7",
+      "art-44",
+      "Artículo 44. Base y tipos. Normas de aplicación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-247",
+      "Artículo 247. Exigibilidad de la tasa."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-254",
+      "Artículo 254. Definición de conceptos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-260",
+      "Artículo 260. Concesiones administrativas."
     ]
   ],
   "embarque": [
@@ -32149,6 +32179,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-50",
       "Artículo 50. Deducciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quinquies",
+      "Artículo 343 quinquies. Tasa por la utilización de la e"
     ]
   ],
   "emitidas": [
@@ -47161,6 +47197,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-16",
+      "Artículo 16. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-260",
+      "Artículo 260. Concesiones administrativas."
     ]
   ],
   "emita": [
@@ -62237,6 +62291,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-265",
       "Artículo 265. Discrepancias."
+    ],
+    [
+      "BOE-A-1999-2776",
+      "title8",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "empleadora": [
@@ -64679,6 +64739,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-78",
       "Artículo 78. De la coordinación de las actuaciones de i"
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "eminentemente": [
@@ -65435,6 +65501,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
     ]
   ],
   "embarquen": [
@@ -65569,6 +65647,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-14",
+      "Artículo 14. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-17",
+      "Artículo 17. Base imponible."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-20",
+      "Artículo 20. Devengo."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-271",
+      "Artículo 271. Exclusión de la tasa por mercancías y pas"
     ]
   ],
   "embarcarla": [
@@ -71529,6 +71661,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-69",
       "Artículo 69. Protección de los clientes."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-23",
+      "Artículo 23. Protección de los intereses de los cliente"
     ]
   ],
   "emanada": [
@@ -71729,6 +71867,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "emitiera": [
@@ -75743,6 +75887,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title3",
+      "art-48",
+      "Artículo 48. Variaciones de caudales."
     ]
   ],
   "embalsada": [
@@ -78277,6 +78427,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-32",
       "Artículo 32. Cantidades anticipadas."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Distancias."
     ]
   ],
   "emplazada": [
@@ -82317,6 +82473,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de conservación."
     ]
   ],
   "empezaran": [
@@ -85435,6 +85597,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-194",
+      "Artículo 194. Autorizaciones y licencias."
     ]
   ],
   "emitirlos": [
@@ -87243,6 +87411,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
     ]
   ],
   "empiricas": [
@@ -91305,6 +91479,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8587",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "emir": [
@@ -91931,6 +92111,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "embalarse": [
@@ -92697,6 +92883,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "empunaduras": [
@@ -92771,6 +92963,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "emancipen": [
@@ -93065,6 +93263,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "empobrecimiento": [
@@ -93871,6 +94075,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-24",
       "Artículo 24. Presas y escalas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "emulsibilidad": [
@@ -93887,6 +94097,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-103",
       "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
     ]
   ],
   "embases": [
@@ -94399,6 +94615,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-33",
       "Artículo 33. De la Consejería de Bienestar Social."
+    ]
+  ],
+  "emulsionabilidad": [
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ]
 };

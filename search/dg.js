@@ -75,6 +75,12 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-328-bis",
+      "Artículo 328 bis. Exenciones."
     ]
   ],
   "dgmp": [

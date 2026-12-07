@@ -23425,6 +23425,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-96",
       "Artículo 96. Liquidación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-34",
+      "Artículo 34. Tarifas especiales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-89",
+      "Artículo 89. Procedimiento de creación y disolución."
     ]
   ],
   "efectuarla": [
@@ -24105,6 +24117,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-12",
       "Artículo 12. Solicitud del dictamen."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "eficazmente": [
@@ -26959,6 +26977,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-bis",
+      "Artículo 88 bis. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
     ]
   ],
   "efectuo": [
@@ -28435,6 +28465,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "efectuarle": [
@@ -29083,6 +29119,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-4416",
+      "title2",
+      "art-14",
+      "Artículo 14. Esfuerzo fiscal."
     ]
   ],
   "efp": [
@@ -29527,6 +29569,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-65",
       "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "efectuaba": [

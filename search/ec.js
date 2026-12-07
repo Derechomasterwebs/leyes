@@ -11237,6 +11237,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido del Patrimonio Documental de Extr"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-42",
+      "Artículo 42. Prohibición de enajenación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-54",
+      "Artículo 54. Utilización de los bienes del patrimonio h"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-81",
+      "Artículo 81. Política de museos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-89",
+      "Artículo 89. Subvenciones a particulares."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-57",
+      "Artículo 57. Permutas públicas."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-62",
+      "Artículo 62. Transmisión de bienes muebles incluidos en"
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-82",
+      "Artículo 82. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "eclesiastica": [
@@ -11305,6 +11347,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Materias susceptibles de mediación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-21",
+      "Artículo 21. Tramitación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-82",
+      "Artículo 82. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "ecologico": [
@@ -18921,6 +18975,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-114",
       "Artículo 114. Clasificación."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-77",
+      "Artículo 77. Determinación de su régimen."
     ]
   ],
   "economicoadministratiu": [

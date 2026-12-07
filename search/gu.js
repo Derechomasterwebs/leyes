@@ -13687,6 +13687,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-35",
       "Artículo 35. Promoción interna de la escala de guardas "
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-67",
+      "Artículo 67. Guardas honorarios de pesca."
     ]
   ],
   "gubernamental": [
@@ -17385,6 +17391,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 1/1986, de 10 de abr"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-67",
+      "Artículo 67. Guardas honorarios de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-69",
+      "Artículo 69. Informaciones de los agentes de la autorid"
     ]
   ],
   "guinovart": [
@@ -22511,6 +22529,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-14",
       "Artículo 14. Acción humanitaria."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-228",
+      "Artículo 228. Ayudas por razones de solidaridad."
     ]
   ],
   "guaguas": [

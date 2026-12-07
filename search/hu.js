@@ -9675,6 +9675,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "humeral": [
@@ -10365,6 +10371,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-387",
+      "Artículo 387. Cuantía."
     ]
   ],
   "huida": [
@@ -11693,6 +11711,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "humo": [
@@ -14181,6 +14205,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-228",
+      "Artículo 228. Ayudas por razones de solidaridad."
     ]
   ],
   "huevos": [
@@ -15995,6 +16025,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-45",
       "Artículo 45. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-336",
+      "Artículo 336. Exenciones y bonificaciones."
     ]
   ],
   "humanidad": [
@@ -17093,6 +17129,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-48",
       "Artículo 48. Órganos competentes para la imposición de "
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-43",
+      "Artículo 43. Especialidades competenciales de ciertos m"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title3",
+      "art-72",
+      "Artículo 72. Principios generales."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión del Plan General de Carreteras de"
     ]
   ],
   "humedales": [
@@ -20921,6 +20975,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "hungria": [
@@ -23705,6 +23771,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-36",
       "Artículo 36. Otras modalidades tradicionales."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-132",
+      "Artículo 132. Cuantía y bonificaciones."
     ]
   ],
   "humedo": [
@@ -26167,6 +26239,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Líneas fundamentales de las acciones instit"
+    ]
+  ],
+  "huronear": [
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-132",
+      "Artículo 132. Cuantía y bonificaciones."
     ]
   ]
 };

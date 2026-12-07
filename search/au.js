@@ -29501,6 +29501,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-70-bis",
+      "Artículo 70 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-70-quater",
+      "Artículo 70 quater. Cuantía."
     ]
   ],
   "autos": [
@@ -36701,6 +36713,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-112",
+      "Artículo 112. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-451",
+      "Artículo 451. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-453",
+      "Artículo 453. Cuantía."
     ]
   ],
   "aulas": [
@@ -39823,6 +39853,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. De las limitaciones a la venta, dispensaci"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-188",
+      "Artículo 188. Enajenación de bienes patrimoniales a tít"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-392-ter",
+      "Artículo 392 ter. Tasa por reconocimiento de la capacit"
     ]
   ],
   "auxiliar": [
@@ -41393,6 +41435,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Ausencias del Presidente."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-11",
+      "Artículo 11. Ausencias justificadas."
     ]
   ],
   "ausentarse": [
@@ -45781,6 +45829,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. La Administración pública prestadora de se"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
     ]
   ],
   "auditadas": [
@@ -51473,6 +51533,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-7",
+      "Artículo 7. El término municipal y sus alteraciones."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-9",
+      "Artículo 9. Supuestos de incorporación o fusión de muni"
     ]
   ],
   "auditors": [
@@ -62495,6 +62567,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-252",
+      "Artículo 252. Cuantía básica de la tasa de mercancías."
     ]
   ],
   "audio": [
@@ -64005,6 +64083,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se atribuyen a los consejo"
     ]
   ],
   "auditorios": [
@@ -65511,6 +65595,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-54",
       "Artículo 54. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title5",
+      "art-32",
+      "Artículo 32. Base imponible."
     ]
   ],
   "autorizaran": [
@@ -66907,6 +66997,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-96",
       "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-69",
+      "Artículo 69. Desplazamiento de estructuras arqueológica"
     ]
   ],
   "ausentado": [
@@ -67007,6 +67103,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho a un espacio personalizado en las "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-113-bis",
+      "Artículo 113 bis. Tasa por la realización de compulsas "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-451",
+      "Artículo 451. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-453",
+      "Artículo 453. Cuantía."
     ]
   ],
   "autobus": [
@@ -67555,6 +67669,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Servicios discrecionales en autobús."
+    ],
+    [
+      "BOE-A-1999-2946",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se atribuyen a los consejo"
     ]
   ],
   "autotutela": [
@@ -68179,6 +68299,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-327",
+      "Artículo 327. Cuantía."
     ]
   ],
   "auxiliado": [
@@ -75161,6 +75287,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-28",
       "Artículo 28. Financiación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la ordenación."
     ]
   ],
   "auditivas": [
@@ -77241,6 +77373,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-51",
       "Artículo 51. De la atención primaria."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-14",
+      "Artículo 14. Distribución de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-213",
+      "Artículo 213. Cuantía."
     ]
   ],
   "auna": [
@@ -78085,6 +78229,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quater",
+      "Artículo 343 quater. Tasa por tramitación de la solicit"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-quinquies",
+      "Artículo 343 quinquies. Tasa por la utilización de la e"
     ]
   ],
   "aumentarse": [
@@ -81627,6 +81783,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-74",
       "Artículo 74. Inelegibilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-48",
+      "Artículo 48. Constitución."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-55",
+      "Artículo 55. Requisitos, causas de inelegibilidad y de "
     ]
   ],
   "autoproductores": [
@@ -81853,6 +82021,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-29",
       "Artículo 29. Clases de traslados."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-17",
+      "Artículo 17. Traslados."
     ]
   ],
   "auditable": [
@@ -90081,6 +90255,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de pasajeros y sus vehículos y reg"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-250",
+      "Artículo 250. Cuantía básica de la tasa de pasajeros y "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-327",
+      "Artículo 327. Cuantía."
     ]
   ],
   "auditables": [
@@ -90693,6 +90885,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-453",
+      "Artículo 453. Cuantía."
     ]
   ],
   "automatismo": [
@@ -92023,6 +92221,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-3",
+      "Artículo 3. Las carreteras y sus clases."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos del Plan General de Carreteras."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-24",
+      "Artículo 24. Contratación mediante la modalidad de abon"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-25",
+      "Artículo 25. Operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-39",
+      "Artículo 39. Definición de la zona de dominio público."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-42",
+      "Artículo 42. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-43",
+      "Artículo 43. Zona de afección."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-44",
+      "Artículo 44. Línea límite de edificación."
     ]
   ],
   "autopromocion": [
@@ -95767,6 +96013,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-55",
       "Artículo 55. Transmisión de datos, interoperabilidad, c"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-109",
+      "Artículo 109. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-110",
+      "Artículo 110. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-206",
+      "Artículo 206. Hecho imponible."
     ]
   ],
   "auditivos": [
@@ -96675,6 +96939,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Base de datos del sistema de redes."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-403",
+      "Artículo 403. Cuantía."
     ]
   ],
   "autorreposicion": [
@@ -99173,6 +99443,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-144",
       "Artículo 144. Libro de Actas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-133",
+      "Artículo 133. Libro de Actas."
     ]
   ],
   "audios": [
@@ -104679,6 +104955,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. De las limitaciones a la publicidad en los "
+    ]
+  ],
+  "autenticaciones": [
+    [
+      "BOE-A-1999-2944",
+      "title14",
+      "art-453",
+      "Artículo 453. Cuantía."
     ]
   ]
 };

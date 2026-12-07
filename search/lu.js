@@ -4795,6 +4795,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-230",
+      "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-22",
+      "Artículo 388 octotricies. Bonificaciones."
     ]
   ],
   "lucrativos": [
@@ -7347,6 +7359,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-32",
       "Artículo 32. Otras asociaciones."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-391",
+      "Artículo 391. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-391-bis",
+      "Artículo 391 bis. Bonificaciones y exenciones."
     ]
   ],
   "lubricantes": [
@@ -11643,6 +11673,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos y obligaciones de la integración e"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-sexies",
+      "Artículo 142 sexies. Cuantías."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title8",
+      "art-347",
+      "Artículo 347. Cuantía."
     ]
   ],
   "lujo": [
@@ -13041,6 +13083,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de las Administraciones públic"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
     ]
   ],
   "luchas": [
@@ -14703,6 +14751,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-80",
+      "Artículo 80. Instituciones consultivas."
     ]
   ],
   "lunas": [

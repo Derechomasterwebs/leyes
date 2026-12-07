@@ -283,6 +283,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-71",
       "Artículo 71. Iniciación y tramitación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title3",
+      "art-14",
+      "Artículo 14. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-89",
+      "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-246",
+      "Artículo 246. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-262",
+      "Artículo 262. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-273",
+      "Artículo 273. Hecho imponible."
     ]
   ],
   "dara": [
@@ -7363,6 +7393,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-52",
       "Artículo 52. Restauración del medio e indemnización."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-101",
+      "Artículo 101. Procedimiento y competencias."
     ]
   ],
   "dato": [
@@ -13365,6 +13401,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-108",
       "Artículo 108. Desestimiento y rectificación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-107",
+      "Artículo 107. Acceso a la información."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de los planes técnicos de pesca y"
     ]
   ],
   "danoso": [
@@ -17087,6 +17135,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-45",
       "Artículo 45. Adjudicación y dación en pago de bienes o "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title6",
+      "art-91",
+      "Artículo 91. Pago con bienes culturales."
     ]
   ],
   "danosa": [
@@ -17167,6 +17221,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-117",
       "Artículo 117. Solicitud de disolución de los órganos de"
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "danosas": [
@@ -18355,6 +18415,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-20",
       "Artículo 20. Restauración de fondos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "danando": [
@@ -21059,6 +21125,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-45",
       "Artículo 45. Avales de los organismos autónomos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
     ]
   ],
   "dasocraticos": [
@@ -24419,6 +24491,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-10",
+      "Artículo 10. Períodos hábiles para la pesca."
     ]
   ],
   "dasometricas": [

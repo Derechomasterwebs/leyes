@@ -3289,6 +3289,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-42",
+      "Artículo 42. Hecho imponible."
     ]
   ],
   "velar": [
@@ -18873,6 +18879,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Las Administraciones públicas, la responsa"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-407",
+      "Artículo 407. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-408-quater",
+      "Artículo 408 quater. Cuantía."
     ]
   ],
   "verificaciones": [
@@ -23951,6 +23969,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title1",
+      "art-7",
+      "Artículo 7. Redes de carreteras."
     ]
   ],
   "vehiculen": [
@@ -25431,6 +25455,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-211",
+      "Artículo 211. La concesión."
     ]
   ],
   "veinticinco": [
@@ -27723,6 +27753,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para constituir un nuevo munici"
     ]
   ],
   "versar": [
@@ -28397,6 +28433,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-33",
       "Artículo 33. Información pública y de las Administracio"
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de carreteras de las corporaciones "
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title4",
+      "art-31",
+      "Artículo 31. Información pública."
     ]
   ],
   "vendra": [
@@ -31987,6 +32035,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-305",
+      "Artículo 305. Pago de la tasa sin prestación de servici"
     ]
   ],
   "veintidos": [
@@ -51811,6 +51865,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title9",
+      "art-261",
+      "Artículo 261. Programa de Política Territorial."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-bis",
+      "Artículo 88 bis. Tasa por la prestación de servicios do"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-88-ter",
+      "Artículo 88 ter. Tasa por la prestación de servicios do"
     ]
   ],
   "venido": [
@@ -60517,6 +60589,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-263",
       "Artículo 263. Reparos en el régimen de fiscalización de"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-septies",
+      "Artículo 343 septies."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-5",
+      "Artículo 388 septdecies. Cuantía y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-9",
+      "Artículo 388 unvicies. Cuantía y bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-27",
+      "Artículo 388 triquadragies. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-395-bis",
+      "Artículo 395 bis. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title10",
+      "art-411-bis",
+      "Artículo 411 bis. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title11",
+      "art-432-bis",
+      "Artículo 432 bis. Bonificaciones."
     ]
   ],
   "venia": [
@@ -62961,6 +63075,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-40",
       "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-50",
+      "Artículo 50. Derechos de tanteo y retracto."
     ]
   ],
   "verbal": [
@@ -65643,6 +65763,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-44",
       "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title9",
+      "art-257",
+      "Artículo 257. Compensación de deudas."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-30",
+      "Artículo 30. Gestión local."
     ]
   ],
   "venzan": [
@@ -79789,6 +79927,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Verificación de los requisitos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-20",
+      "Artículo 20. Población municipal."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de los vecinos."
     ]
   ],
   "ventanilla": [
@@ -85773,6 +85923,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-15",
       "Artículo 15. Solicitud de autorización de vertidos no d"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-octies",
+      "Artículo 142 octies. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-2",
+      "Artículo 142 nonies. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones y sus clases."
     ]
   ],
   "vestirse": [
@@ -86491,6 +86665,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-69",
       "Artículo 69. Vejez."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
     ]
   ],
   "veda": [
@@ -87297,6 +87477,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -92191,6 +92377,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-70",
       "Artículo 70. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-26",
+      "Artículo 26. Los puntos limpios, plantas de transferenc"
     ]
   ],
   "veterinaria": [
@@ -98003,6 +98201,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de conservación."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title4",
+      "art-24",
+      "Artículo 24. Exenciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-270",
+      "Artículo 270. Coordinación con otras tasas."
     ]
   ],
   "vestigios": [
@@ -98281,6 +98491,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-58",
       "Artículo 58. Obligación de comunicación y entrega de ha"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienes de interés cultural."
     ]
   ],
   "versa": [
@@ -98659,6 +98881,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-35",
       "Artículo 35. Pérdida de la condición demanial."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-279",
+      "Artículo 279. Pago de la tasa."
     ]
   ],
   "venden": [
@@ -103087,6 +103315,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-44",
       "Artículo 44. Dispensación."
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida selectiva de residuos."
     ]
   ],
   "vertebrado": [
@@ -103881,6 +104115,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-69",
       "Artículo 69. Protección de los clientes."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title2",
+      "art-24",
+      "Artículo 24. Publicidad."
     ]
   ],
   "velan": [
@@ -104415,6 +104655,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Coordinación sanitaria."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos del Plan General de Carreteras."
     ]
   ],
   "vecina": [
@@ -105337,6 +105583,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title3",
+      "art-69",
+      "Artículo 69. Cuantía."
     ]
   ],
   "verterlas": [
@@ -107009,6 +107261,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de protección y recuperación."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-13",
+      "Artículo 13. Aguas sometidas a régimen especial."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-15",
+      "Artículo 15. Vedados de pesca."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "venganza": [
@@ -107453,6 +107723,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "vencible": [
@@ -109885,6 +110161,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonas de especial protección."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-15",
+      "Artículo 15. Vedados de pesca."
     ]
   ],
   "veci": [
@@ -110409,6 +110691,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
     ]
   ],
   "vendrian": [
@@ -110417,6 +110705,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-48",
       "Artículo 48. Régimen especial."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-59",
+      "Artículo 59. Régimen especial."
     ]
   ],
   "vertebradora": [

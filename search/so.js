@@ -34541,6 +34541,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-33",
       "Artículo 33. Ventas con obsequio. Requisitos y autoriza"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-62",
+      "Artículo 62. Inhabilitación y retirada de licencias."
     ]
   ],
   "solicitada": [
@@ -39311,6 +39317,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-decies",
+      "Artículo 103 decies. Exenciones y bonificaciones."
     ]
   ],
   "solidez": [
@@ -39889,6 +39901,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones técnicas y de seguridad."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-bis",
+      "Artículo 388 bis. Tasa por la evaluación de ensayos clí"
     ]
   ],
   "solucion": [
@@ -49869,6 +49887,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificaciones de trazado por la realizaci"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-68",
+      "Artículo 68. Competencia."
     ]
   ],
   "sometan": [
@@ -79667,6 +79691,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los colegios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title13",
+      "art-442",
+      "Artículo 442. Sujetos pasivos."
     ]
   ],
   "sondeos": [
@@ -80317,6 +80347,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-65",
+      "Artículo 65. Protección cautelar de los yacimientos."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
     ]
   ],
   "solicitase": [
@@ -88929,6 +88971,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-12",
       "Artículo 12. Entrega."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-133",
+      "Artículo 133. Libro de Actas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-134",
+      "Artículo 134. Libro de Decretos y Resoluciones."
     ]
   ],
   "solemnes": [
@@ -90449,6 +90503,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-47",
       "Artículo 47. Principios de actuación."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title8",
+      "art-251",
+      "Artículo 251. Clases."
     ]
   ],
   "sordas": [
@@ -98137,6 +98197,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-43",
       "Artículo 43. Sobre la erradicación de la violencia."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title6",
+      "art-82",
+      "Artículo 82. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "sonorama": [
@@ -98455,6 +98521,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title7",
+      "art-196",
+      "Artículo 196. Revocación y anulación de licencias."
     ]
   ],
   "sobreviviente": [
@@ -98753,6 +98825,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación del artículo 39 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "sotanos": [
@@ -99585,6 +99663,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-10",
+      "Artículo 10. Períodos hábiles para la pesca."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-ter",
+      "Artículo 343 ter. Tasa por fotografías, filmaciones y p"
     ]
   ],
   "solemnidades": [
@@ -101797,6 +101887,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-56",
       "Artículo 56. Autorización."
+    ],
+    [
+      "BOE-A-1999-10811",
+      "title2",
+      "art-11",
+      "Artículo 11. Tarifas generales y normas de aplicación."
     ]
   ],
   "sobrevenga": [
@@ -102507,6 +102603,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-32",
       "Artículo 32. Instalaciones de control."
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de pesaje."
     ]
   ],
   "sobrepasen": [
@@ -103109,6 +103211,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-14",
       "Artículo 14. Vertidos prohibidos y tolerados."
+    ],
+    [
+      "BOE-A-1999-11705",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "solapa": [
@@ -103385,6 +103493,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-34",
+      "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-43",
+      "Artículo 43. Contenido."
     ]
   ],
   "soldaduras": [
@@ -109995,6 +110115,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-14",
       "Artículo 14. Medios de actuación."
+    ],
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "sociosanitaria": [
@@ -112417,6 +112543,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Atribuciones de las Administraciones Públic"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "solicitandole": [
@@ -115651,6 +115783,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Distrito único."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-quater",
+      "Artículo 142 quater. Exenciones y no sujeción."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-142-quinquies",
+      "Artículo 142 quinquies. Bonificaciones."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-343-2",
+      "Artículo 343 nonies. Tasa por la autorización o la reso"
     ]
   ],
   "sobrevino": [
@@ -116231,6 +116381,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-66",
+      "Artículo 66. Definición y régimen de autorizaciones."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title4",
+      "art-70",
+      "Artículo 70. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-143",
+      "Artículo 143. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-144",
+      "Artículo 144. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-145",
+      "Artículo 145. Cuantía."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-146",
+      "Artículo 146. Devengo."
     ]
   ],
   "someterlos": [
@@ -119693,6 +119879,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-44",
       "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-42",
+      "Artículo 42. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "sobrevivir": [
@@ -119917,6 +120109,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-64",
       "Artículo 64. Ocupación de piezas."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-64",
+      "Artículo 64. Comiso."
     ]
   ],
   "solipedos": [
@@ -120015,6 +120213,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-21",
+      "Artículo 388 septricies. Cuantía."
     ]
   ],
   "sobrepoblacion": [
@@ -120379,6 +120583,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-41",
       "Artículo 41. Información en instalaciones deportivas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-365",
+      "Artículo 365. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-367",
+      "Artículo 367. Cuantía."
     ]
   ],
   "sopas": [
@@ -121115,6 +121331,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-20",
       "Artículo 20. De los derechos de los drogodependientes s"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-379",
+      "Artículo 379. Cuantía."
     ]
   ],
   "sobrepeso": [
@@ -124607,6 +124829,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "sostenga": [
@@ -129187,6 +129415,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "sobrellenados": [
@@ -130235,6 +130469,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-18",
+      "Artículo 18. Clasificación."
     ]
   ],
   "sobresaliendo": [
@@ -132545,6 +132785,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Órganos competentes por la tramitación, la "
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title5",
+      "art-103-16",
+      "Artículo 103 tricies. Exenciones."
     ]
   ],
   "socioemocional": [
@@ -132759,6 +133005,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
     ]
   ],
   "sorbas": [
@@ -133557,6 +133809,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-116",
+      "Artículo 116. Cuantía."
     ]
   ],
   "socioasistencial": [
@@ -134025,6 +134283,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "socieconomicas": [
+    [
+      "BOE-A-1999-4975",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ]
 };

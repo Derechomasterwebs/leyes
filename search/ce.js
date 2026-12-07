@@ -16765,6 +16765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "censo": [
@@ -20047,6 +20053,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-23",
+      "Artículo 23. Cierre temporal."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-294",
+      "Artículo 294. Cuantía."
     ]
   ],
   "certificara": [
@@ -28449,6 +28467,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-55",
       "Artículo 55. Cesiones gratuitas de propiedad de bienes "
+    ],
+    [
+      "BOE-A-1999-1920",
+      "title6",
+      "art-40",
+      "Artículo 40. Utilización de la zona de dominio público."
     ]
   ],
   "celeridad": [
@@ -32985,6 +33009,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-36",
       "Artículo 36. Concepto de ventas domiciliarias."
+    ],
+    [
+      "BOE-A-1999-8881",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "cesar": [
@@ -34723,6 +34753,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-52",
       "Artículo 52. Formalidades de los sorteos y de las elecc"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-69",
+      "Artículo 69. Nombramientos y publicidad."
     ]
   ],
   "cerradas": [
@@ -52619,6 +52655,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-87",
+      "Artículo 87. Centralización de la información."
     ]
   ],
   "celebro": [
@@ -56645,6 +56687,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los Programas de Rehabilitaci"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title3",
+      "art-55",
+      "Artículo 55. Autorización previa."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title7",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "cerveza": [
@@ -58157,6 +58211,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias de las Corporaciones Locales e"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-351",
+      "Artículo 351. Cuantía."
     ]
   ],
   "centralicen": [
@@ -59261,6 +59327,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title5",
+      "art-145",
+      "Artículo 145. Obligación de remisión de información."
     ]
   ],
   "cesionarios": [
@@ -60109,6 +60181,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-56",
       "Artículo 56. Cesiones gratuitas de uso de bienes inmueb"
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "cedan": [
@@ -66631,6 +66709,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-154",
       "Artículo 154. Marca de garantía «Tierra de Sabor»."
+    ],
+    [
+      "BOE-A-1999-10495",
+      "title2",
+      "art-11",
+      "Artículo 11. El Secretario del Consejo Rector."
     ]
   ],
   "cesare": [
@@ -69051,6 +69135,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen urbanístico de los cementerios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-44",
+      "Artículo 44. Servicios municipales obligatorios."
     ]
   ],
   "cesan": [
@@ -71675,6 +71765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Uso compartido de las infraestructuras."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-27",
+      "Artículo 27. Funcionamiento."
     ]
   ],
   "cederse": [
@@ -72505,6 +72601,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-87",
       "Artículo 87. Director general o asimilado."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-187",
+      "Artículo 187. Cesiones gratuitas."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title6",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-1999-8270",
+      "title3",
+      "art-62",
+      "Artículo 62. Transmisión de bienes muebles incluidos en"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-58",
+      "Artículo 58. Presidente y Secretario."
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-67",
+      "Artículo 67. Funciones."
     ]
   ],
   "cercanas": [
@@ -74581,6 +74707,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. De las limitaciones a la venta, dispensaci"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "cervezas": [
@@ -79335,6 +79467,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title5",
+      "art-82",
+      "Artículo 82. Museos arqueológicos y de sitio."
     ]
   ],
   "certificable": [
@@ -79691,6 +79829,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Verdad."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title9",
+      "art-261",
+      "Artículo 261. Programa de Política Territorial."
     ]
   ],
   "celebrandose": [
@@ -81083,6 +81227,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Creación."
     ]
   ],
   "cederlas": [
@@ -82685,6 +82835,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-9",
+      "Artículo 9. Cebos."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-11",
+      "Artículo 11. Distancias."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-22",
+      "Artículo 22. Tramos de pesca intensiva."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-28",
+      "Artículo 28. Autorizaciones especiales."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-36",
+      "Artículo 36. Plan General de Pesca en Aragón."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title2",
+      "art-38",
+      "Artículo 38. Contenido del plan técnico."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "centralizadamente": [
@@ -83693,6 +83891,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. La asamblea de compromisarios."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-15",
+      "Artículo 15. Repercusión de las alteraciones de término"
+    ],
+    [
+      "BOE-A-1999-4972",
+      "title3",
+      "art-43",
+      "Artículo 43. Período de mandato y renovación."
     ]
   ],
   "censados": [
@@ -83941,6 +84151,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-10151",
+      "title2",
+      "art-13",
+      "Artículo 13. Iniciativa para la alteración de términos "
     ]
   ],
   "cerqueros": [
@@ -86749,6 +86965,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-bis",
+      "Artículo 388 bis. Tasa por la evaluación de ensayos clí"
     ]
   ],
   "cept": [
@@ -87953,6 +88175,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Delimitación de zonas de vuelo."
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-132",
+      "Artículo 132. Cuantía y bonificaciones."
     ]
   ],
   "cer": [
@@ -88003,6 +88231,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Adquisición de edificios en construcción a"
+    ],
+    [
+      "BOE-A-1999-4414",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "celebraciones": [
@@ -90749,6 +90983,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title2",
+      "art-16",
+      "Artículo 16. Cuantía."
     ]
   ],
   "cebra": [
@@ -91587,6 +91827,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-53",
       "Artículo 53. Informe anual de seguridad y otros informe"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title9",
+      "art-388-bis",
+      "Artículo 388 bis. Tasa por la evaluación de ensayos clí"
     ]
   ],
   "certificativos": [
@@ -93571,6 +93817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1999-7981",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienes arqueológicos de interés cultural."
     ]
   ],
   "cenitales": [
@@ -93855,6 +94107,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title1",
+      "art-8",
+      "Artículo 8. Artes y medios para la pesca."
     ]
   ],
   "certera": [
@@ -96233,6 +96491,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Anexo de estamentos y esp"
+    ],
+    [
+      "BOE-A-1999-2944",
+      "title6",
+      "art-337",
+      "Artículo 337. Prestación de servicio fuera del horario "
     ]
   ],
   "cervecero": [
@@ -96731,6 +96995,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-7740",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "centilitro": [
@@ -97611,6 +97881,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-1999-8872",
+      "title2",
+      "art-33",
+      "Artículo 33. Organización."
     ]
   ],
   "ceranae": [
