@@ -595,6 +595,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-13",
       "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorizaciones."
     ]
   ],
   "municipal": [
@@ -10333,6 +10345,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-15",
+      "Artículo 15. Pieza de caza."
     ]
   ],
   "muestreo": [
@@ -25829,6 +25847,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesos peatonales."
     ]
   ],
   "multilaterales": [
@@ -31787,6 +31817,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-22",
       "Artículo 22. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "mutual": [
@@ -38547,6 +38583,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title3",
+      "art-8",
+      "Artículo 8. Dictámenes preceptivos."
     ]
   ],
   "muestra": [
@@ -42519,6 +42561,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-75",
       "Artículo 75. Mutilaciones genitales femeninas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "muface": [
@@ -52645,6 +52693,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-49",
+      "Artículo 49. Comercio de piezas de caza, vivas o muerta"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "multidivisa": [
@@ -53021,6 +53087,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "mudanzas": [
@@ -56185,6 +56257,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "municion": [
@@ -56517,6 +56595,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "multipunto": [
@@ -58745,6 +58835,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "muda": [
@@ -62165,6 +62261,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-88",
+      "Artículo 88. Fundaciones y asociaciones de carácter for"
     ]
   ],
   "multirriesgo": [
@@ -63171,6 +63273,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-15",
+      "Artículo 15. Plazos de emisión de los dictámenes."
     ]
   ],
   "murete": [
@@ -65329,6 +65437,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "multiaventura": [

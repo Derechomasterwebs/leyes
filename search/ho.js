@@ -22255,6 +22255,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. De la homogeneización y comparabilidad."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de homogeneidad."
     ]
   ],
   "hoteles": [
@@ -31245,6 +31251,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto."
     ]
   ],
   "homologada": [
@@ -32557,6 +32569,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
     ]
   ],
   "hologramas": [
@@ -37243,6 +37261,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Ejes de prioridades."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title2",
+      "art-7",
+      "Artículo 7. Colaboración con otros organismos o institu"
     ]
   ],
   "honorario": [
@@ -40055,6 +40079,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-19",
       "Artículo 19. Los estudios de opinión de evaluación de p"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "homologar": [
@@ -42187,6 +42217,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de homogeneidad."
     ]
   ],
   "homofobico": [
@@ -45295,6 +45331,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-95",
       "Artículo 95. Personal."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-19",
+      "Artículo 19. Personal."
     ]
   ],
   "hoy": [
@@ -46054,6 +46096,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2009-814",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-834",
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
@@ -47119,6 +47185,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-37",
       "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
     ]
   ],
   "hoguera": [

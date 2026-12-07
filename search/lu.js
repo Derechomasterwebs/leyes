@@ -7659,6 +7659,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-41",
       "Artículo 41. Los archivos históricos provinciales."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "luz": [
@@ -9801,6 +9813,96 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-17",
       "Artículo 17. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de intervención de la Administraci"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios para la contratación administrat"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-13",
+      "Artículo 13. Construcciones financiadas con fondos públ"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title5",
+      "art-15",
+      "Artículo 15. Fondo económico."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipificación."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-26",
+      "Artículo 26. Potestad de inspección y control."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-28",
+      "Artículo 28. Objetivo."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad ambiental, atmosférica, acústica y"
     ]
   ],
   "lucrativamente": [
@@ -10459,6 +10561,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-27",
       "Artículo 27. Taxímetro, módulo y piloto."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipificación."
     ]
   ],
   "lucernarios": [
@@ -10703,6 +10823,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "luminiscencia": [
@@ -10805,6 +10937,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-8",
+      "Artículo 8. Características fotométricas de los pavimen"
     ]
   ],
   "ludica": [
@@ -12347,6 +12485,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "luna": [
@@ -12543,6 +12687,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen de intervención."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "luchas": [
@@ -13029,6 +13179,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-27",
       "Artículo 27. Ocio, tiempo libre y turismo."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los cotos de caza."
     ]
   ],
   "lumbreras": [
@@ -13137,6 +13293,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-8",
+      "Artículo 8. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad ambiental, atmosférica, acústica y"
     ]
   ],
   "luto": [
@@ -13497,6 +13665,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "luminosamente": [
@@ -15125,6 +15299,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "luminotecnia": [
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

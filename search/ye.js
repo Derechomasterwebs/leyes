@@ -441,6 +441,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "yemeda": [

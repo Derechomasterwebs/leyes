@@ -29733,6 +29733,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-69",
       "Artículo 69. Garantías derivadas del puesto de trabajo."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title3",
+      "art-10",
+      "Artículo 10. Patrimonio."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen patrimonial y de contratación."
     ]
   ],
   "adscritos": [
@@ -49943,6 +49955,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Recursos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-59",
+      "Artículo 59. Clasificación de actividades feriales."
     ]
   ],
   "admitido": [
@@ -54183,6 +54201,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-55",
       "Artículo 55. Traslado por causa de salud o acoso labora"
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-14",
+      "Artículo 14. Personal."
     ]
   ],
   "adquiridos": [
@@ -56403,6 +56427,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-85",
       "Artículo 85. Acontecimientos de interés general."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-52",
+      "Artículo 52. Urbanizaciones marítimas."
     ]
   ],
   "adquiere": [
@@ -60815,6 +60845,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-47",
       "Artículo 47. Intervención temporal."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para la actualización del ámb"
     ]
   ],
   "adquirira": [
@@ -62415,6 +62451,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-12",
       "Artículo 12. Transmisión de licencias."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-19",
+      "Artículo 19. Pago del justiprecio y adjudicación de par"
     ]
   ],
   "adoptado": [
@@ -63745,6 +63787,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-49",
+      "Artículo 49. Caducidad."
     ]
   ],
   "adaptado": [
@@ -66747,6 +66795,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-61",
       "Artículo 61. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "adquirido": [
@@ -69267,6 +69321,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-63",
       "Artículo 63. Aplazamiento o fraccionamiento del pago de"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas para garantizar el cobro de los in"
     ]
   ],
   "adeuden": [
@@ -95341,6 +95401,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión de los aprovechamientos."
     ]
   ],
   "adjudicatario": [
@@ -97507,6 +97573,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-98",
       "Artículo 98. Desafectación de los bienes y derechos de "
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title3",
+      "art-10",
+      "Artículo 10. Patrimonio."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-56",
+      "Artículo 56. Adquisiciones de montes."
     ]
   ],
   "advirtiendole": [
@@ -101003,6 +101087,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Arbitraje de consumo."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "adecue": [
@@ -103335,6 +103431,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-23",
       "Artículo 23. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-63",
+      "Artículo 63. Multas coercitivas."
     ]
   ],
   "adscribir": [
@@ -105915,6 +106017,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-73",
       "Artículo 73. Publicidad."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "admisibles": [
@@ -125993,6 +126101,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Zonificación."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-49",
+      "Artículo 49. Condiciones."
     ]
   ],
   "adjudicandose": [
@@ -126617,6 +126743,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-62",
       "Artículo 62. Deber general de control e inspección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorización."
     ]
   ],
   "adjudicadoras": [
@@ -128865,6 +128997,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-16",
       "Artículo 16. Indemnización por gastos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos generales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
     ]
   ],
   "adorno": [
@@ -132761,6 +132911,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito material de la mediación familiar."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "adecuen": [
@@ -136333,6 +136489,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-53",
       "Artículo 53. Alcance de la coordinación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-108",
+      "Artículo 108. Procedimiento de clasificación."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-46",
+      "Artículo 46. Elaboración y aprobación de los presupuest"
     ]
   ],
   "adjuntado": [
@@ -145005,6 +145173,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-115",
       "Artículo 115. Funciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-63",
+      "Artículo 63. Obligación de aviso."
     ]
   ],
   "aducidas": [
@@ -148275,6 +148449,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-2",
       "Artículo 2. Cierre y limitaciones de determinados estab"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-46",
+      "Artículo 46. Determinación de los aprovechamientos comu"
     ]
   ],
   "admitan": [
@@ -155927,6 +156107,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligación de adjuntar la cédula o el cert"
     ]
   ],
   "aditivo": [
@@ -159213,6 +159399,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-36",
       "Artículo 36. Causas de caducidad de la autorización."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "adjudicadora": [
@@ -164731,6 +164923,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-17",
       "Artículo 17. Modificación parcial de la Ley 9/2003, de "
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación parcial de la Ley 1/2001, de "
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 12/2001, de"
     ]
   ],
   "adenda": [
@@ -165687,6 +165897,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "administrada": [
@@ -166325,6 +166541,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-46",
+      "Artículo 46. Memoria y plan anual de gestión."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 26/1997, de"
     ]
   ],
   "admitiese": [
@@ -169561,6 +169789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-70",
       "Artículo 70. Concesiones de uso de aguas."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-65",
+      "Artículo 65. Fase de liquidación."
     ]
   ],
   "adic": [
@@ -172045,6 +172279,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-47",
       "Artículo 47. Régimen de disponibilidad de los bienes y "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-12",
+      "Artículo 12. Montes patrimoniales."
     ]
   ],
   "adscribieron": [
@@ -174017,6 +174257,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-93",
       "Artículo 93. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "adventistas": [
@@ -174395,6 +174641,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "adelantamientos": [

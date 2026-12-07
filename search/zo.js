@@ -7471,6 +7471,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "zoonoticos": [
@@ -7943,6 +7955,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-31",
       "Artículo 31. Tipología de usos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "zonificar": [

@@ -20539,6 +20539,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Diseño de subestaciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "maniobra": [
@@ -26765,6 +26771,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de extinción."
     ]
   ],
   "matricula": [
@@ -62007,6 +62019,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-33",
       "Artículo 33. Principios de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-25",
+      "Artículo 25. Cotos compartidos con otras comunidades au"
+    ],
+    [
+      "BOE-A-2005-948",
+      "title4",
+      "art-19",
+      "Artículo 19. Adopción de acuerdos."
     ]
   ],
   "mandatarios": [
@@ -91335,6 +91365,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-41",
       "Artículo 41. Reclamaciones por vía electrónica."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-50",
+      "Artículo 50. Rescate."
     ]
   ],
   "marcan": [
@@ -94161,6 +94197,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-288",
       "Artículo 288."
+    ],
+    [
+      "BOE-A-2005-8281",
+      "title2",
+      "art-14",
+      "Artículo 14. De los Consejos Comarcales y Mancomunados "
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title6",
+      "art-50",
+      "Artículo 50. Funciones del consejo."
     ]
   ],
   "manifestados": [
@@ -106013,6 +106061,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-15",
+      "Artículo 15. Residencias de personas mayores."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "masiva": [
@@ -111957,6 +112017,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Definición."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-112",
+      "Artículo 112. La Junta Rectora."
     ]
   ],
   "manuscrita": [
@@ -113665,6 +113731,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-60",
+      "Artículo 60. Delegación de funciones."
     ]
   ],
   "marcaran": [
@@ -117219,6 +117291,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones de los obligados a prestar co"
     ]
   ],
   "manuel": [
@@ -119591,6 +119669,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección Costera."
     ]
   ],
   "mancomunada": [
@@ -126149,6 +126233,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-30",
       "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
     ]
   ],
   "mayorista": [
@@ -127033,6 +127123,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-63",
       "Artículo 63. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial mayorista."
     ]
   ],
   "manejen": [
@@ -132747,6 +132843,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Limpieza viaria."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "manipuladora": [
@@ -134221,6 +134323,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-66",
+      "Artículo 66. Limitaciones de actividades."
     ]
   ],
   "matriculada": [
@@ -134639,6 +134747,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-10",
+      "Artículo 10. Modalidades deportivas y tradicionales de "
     ]
   ],
   "macro": [
@@ -134871,6 +134985,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
     ]
   ],
   "maltrato": [
@@ -143901,6 +144021,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Plan de Ordenación del Litora"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-14",
+      "Artículo 14. Espacios libres y dotaciones."
     ]
   ],
   "malletas": [
@@ -145887,6 +146019,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-15",
+      "Artículo 15. Pieza de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-36",
+      "Artículo 36. Deber de gestión."
     ]
   ],
   "marcacion": [
@@ -147087,6 +147243,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-49-bis",
       "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "manufacturadas": [
@@ -148441,6 +148603,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "masticar": [
@@ -153701,6 +153869,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
     ]
   ],
   "manifold": [
@@ -154259,6 +154433,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "magro": [
@@ -158211,6 +158391,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-233",
       "Artículo 233."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-36",
+      "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-44",
+      "Artículo 44. Otros aprovechamientos no maderables."
     ]
   ],
   "materializando": [
@@ -158867,6 +159071,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "matachispas": [
@@ -159365,6 +159587,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-139",
       "Artículo 139. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección Costera."
     ]
   ],
   "martillos": [
@@ -160889,6 +161117,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-66",
       "Artículo 66. Responsabilidad por las infracciones"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-50",
+      "Artículo 50. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
     ]
   ],
   "maestres": [
@@ -161601,6 +161841,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
     ]
   ],
   "manchado": [
@@ -162129,6 +162375,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-56",
       "Artículo 56. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
     ]
   ],
   "marinus": [
@@ -162553,6 +162805,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. Usos permitidos en el área de interés arqu"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-8",
+      "Artículo 8. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-84",
+      "Artículo 84. Fines preferentes."
     ]
   ],
   "malintencionado": [
@@ -164955,6 +165219,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Colaboración y cooperación entre empresas d"
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director-Gerente."
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión Técnica de Asesoramiento."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 26/1997, de"
     ]
   ],
   "masculinizadas": [
@@ -167001,6 +167283,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección Ecológica."
     ]
   ],
   "maderero": [
@@ -168753,6 +169041,22 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-21",
       "Artículo 21. Eficacia del documento de expresión antici"
+    ]
+  ],
+  "matutino": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "maderuelo": [
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

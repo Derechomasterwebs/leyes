@@ -2663,6 +2663,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-97",
       "Artículo 97. Difusión de publicidad y televenta en bloq"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-18",
+      "Artículo 18. Inventario Forestal del Principado de Astu"
     ]
   ],
   "bloqueada": [

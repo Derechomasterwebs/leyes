@@ -33459,6 +33459,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-28-bis",
       "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "sexies": [
@@ -62163,6 +62169,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-13",
       "Artículo 13. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
     ]
   ],
   "sesgos": [
@@ -87161,6 +87179,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-21",
       "Artículo 21. De su naturaleza y composición."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-4",
+      "Artículo 4. La presidencia."
     ]
   ],
   "servido": [
@@ -96807,6 +96831,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-34",
       "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "severa": [
@@ -100261,6 +100291,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-44",
       "Artículo 44. Decisión."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "senalaran": [
@@ -101067,6 +101103,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-37",
       "Artículo 37. Empresarios y profesionales de la sociedad"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "serian": [
@@ -103619,6 +103661,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "segregada": [
@@ -107533,6 +107593,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. De las comisiones delegadas del Consejo de"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas de funcionamiento de los Órganos."
     ]
   ],
   "senalamiento": [
@@ -110781,6 +110847,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-39",
       "Artículo 39. Selección."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-42",
+      "Artículo 42. Concesiones de dominio público portuario p"
     ]
   ],
   "seguidos": [
@@ -114739,6 +114811,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-3",
+      "Artículo 3. Destino y otras condiciones de las vivienda"
     ]
   ],
   "secuestro": [
@@ -124473,6 +124551,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "servidos": [
@@ -128679,6 +128763,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-90",
       "Artículo 90. Servicios especiales."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "severidad": [
@@ -129033,6 +129129,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-62",
       "Artículo 62. Trámites previos a la enajenación."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-28",
+      "Artículo 28. Titularidad de los cotos de caza."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de demarcaciones territoriale"
     ]
   ],
   "segregarse": [
@@ -135213,6 +135321,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección Litoral."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title7",
+      "art-61",
+      "Artículo 61. Reserva de suelo litoral."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "securities": [
@@ -135951,6 +136083,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "sesf": [
@@ -139195,6 +139333,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-54",
       "Artículo 54. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "secundariamente": [
@@ -140065,6 +140209,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-48",
       "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-59",
+      "Artículo 59. Multas."
     ]
   ],
   "separen": [
@@ -140587,6 +140737,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
     ]
   ],
   "serias": [
@@ -144017,6 +144173,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación especial de áreas con destino a "
     ]
   ],
   "separaran": [
@@ -144643,6 +144805,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-49",
       "Artículo 49. UGP Alta Montaña (O)."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-74",
+      "Artículo 74. La restauración hidrológico-forestal."
     ]
   ],
   "separarlos": [
@@ -146063,6 +146231,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Terrenos Cinegéticos bajo Gestión Pública."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Cantabria."
     ]
   ],
   "segregando": [
@@ -146783,6 +146957,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-38",
       "Artículo 38. Planes anuales de gestión."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los cotos de caza."
     ]
   ],
   "sexualidad": [
@@ -148467,6 +148653,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Plan de Ordenación del Litora"
     ]
   ],
   "semipresenciales": [
@@ -148827,6 +149019,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Clases de carreteras según sus característi"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title7",
+      "art-60",
+      "Artículo 60. Adquisición de suelo litoral."
     ]
   ],
   "sepi": [
@@ -154517,6 +154715,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19121",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "semaforico": [
@@ -155033,6 +155255,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-68",
       "Artículo 68. Vertidos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
     ]
   ],
   "seda": [
@@ -156489,6 +156717,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Cotos de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "semen": [
@@ -157465,6 +157699,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-21",
       "Artículo 21. Estacionamientos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-21",
+      "Artículo 21. Señalización de los espacios cinegéticos."
     ]
   ],
   "semiautomatico": [
@@ -159885,6 +160125,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación de la riqueza cinegética."
     ]
   ],
   "semiconfinado": [
@@ -159931,6 +160177,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
     ]
   ],
   "sedimentario": [
@@ -162475,6 +162727,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25. Vedados de caza."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesos peatonales."
     ]
   ],
   "senadora": [
@@ -162585,6 +162843,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
     ]
   ],
   "segmentaran": [
@@ -163781,6 +164045,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-78",
       "Artículo 78. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación de la riqueza cinegética."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-34",
+      "Artículo 34. Criterios de gestión."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-87",
+      "Artículo 87. Incentivos por las externalidades ambienta"
     ]
   ],
   "selecta": [
@@ -166181,6 +166469,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbito de actuación de las Administraciones"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades de venta ambulante o no sedent"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-55",
+      "Artículo 55. Diferenciación de mercancías en ventas de "
     ]
   ],
   "setiembre": [
@@ -166997,6 +167303,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "seccionadas": [
@@ -167757,6 +168069,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "semidesnatados": [
@@ -168299,6 +168617,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-66",
       "Artículo 66. Buenas prácticas empresariales en Espacios"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "sente": [
@@ -170561,6 +170885,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "servitud": [
@@ -173223,6 +173553,52 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Registro de Instrucciones Previas."
+    ]
+  ],
+  "serrezuela": [
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "semirrurales": [
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones y servicios."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesos peatonales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-42",
+      "Artículo 42. Accesos rodados."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-44",
+      "Artículo 44. Circulación de vehículos a motor en playas"
     ]
   ]
 };

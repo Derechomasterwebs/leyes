@@ -19545,6 +19545,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-14",
+      "Artículo 14. Agilización de plazos en el sistema de act"
     ]
   ],
   "optar": [
@@ -38547,6 +38559,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-34",
       "Artículo 34. Asociados."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "optativo": [
@@ -45157,6 +45175,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-28",
       "Artículo 28. Incorporación de informes."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "oponibles": [
@@ -45563,6 +45587,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-52",
+      "Artículo 52. Servidumbres y ocupaciones temporales de i"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-39",
+      "Artículo 39. Concesiones."
     ]
   ],
   "opuesto": [

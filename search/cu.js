@@ -59203,6 +59203,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-82",
       "Artículo 82. Acogimiento familiar profesionalizado."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-115",
+      "Artículo 115. Acuerdos con mayorías cualificadas."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-59",
+      "Artículo 59. Funcionamiento."
     ]
   ],
   "cumpliran": [
@@ -76315,6 +76327,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-76",
       "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-50",
+      "Artículo 50. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
     ]
   ],
   "cubiertos": [
@@ -90611,6 +90635,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-75",
       "Artículo 75. Gestión de aprovechamientos de cotos de pe"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "cualitativas": [
@@ -92361,6 +92391,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-39",
       "Artículo 39. Selección."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "cuidara": [
@@ -95841,6 +95877,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-149",
       "Artículo 149. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
     ]
   ],
   "cuantificandolos": [
@@ -98815,6 +98857,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro Vitícola de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-118",
+      "Artículo 118. Aprovechamientos mediante lotes y suertes"
     ]
   ],
   "cuarter": [
@@ -104099,6 +104147,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-49",
       "Artículo 49. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-38",
+      "Artículo 38. Vacantes."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "cubre": [
@@ -104991,6 +105051,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de conservación y custodia de la"
     ]
   ],
   "curacion": [
@@ -105509,6 +105575,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director-Gerente."
     ]
   ],
   "cultiven": [
@@ -108795,6 +108873,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos del sistema universi"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones y servicios."
     ]
   ],
   "cuantificado": [
@@ -112821,6 +112905,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. Planificación de la cooperación al desarro"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación del Plan."
     ]
   ],
   "cuadriciclos": [
@@ -117569,6 +117659,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones administrativas de los que re"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title4",
+      "art-40",
+      "Artículo 40. Infracciones administrativas de los que re"
     ]
   ],
   "cunicultura": [
@@ -118327,6 +118423,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-50",
       "Artículo 50. Registro de Empresas y Actividades Turísti"
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de Incompatibilidades, Intereses, A"
     ]
   ],
   "cursarla": [
@@ -121247,6 +121349,78 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-64",
       "Artículo 64. Reuniones y funcionamiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-42",
+      "Artículo 42. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-44",
+      "Artículo 44. Participación de los grupos de representac"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-52",
+      "Artículo 52. Presidencia y asistencia."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-55",
+      "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-56",
+      "Artículo 56. Nombramiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-62",
+      "Artículo 62. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-64-2",
+      "Artículo 64.bis. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-64-3",
+      "Artículo 64.ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-82",
+      "Artículo 82. Excedentes."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-83",
+      "Artículo 83. Obra social."
     ]
   ],
   "cuidadores": [
@@ -121711,6 +121885,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-45",
       "Artículo 45. Cuidadoras y cuidadores de personas depend"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "cundo": [
@@ -122729,6 +122909,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-15",
       "Artículo 15. Farmacéutico responsable de establecimient"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "cumpliesen": [
@@ -124221,6 +124407,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Indemnizaciones en la lucha obligatoria."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-73",
+      "Artículo 73. Declaración de zona libre de plagas."
     ]
   ],
   "cultivando": [
@@ -126389,6 +126587,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
     ]
   ],
   "curativo": [
@@ -127875,6 +128079,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "cud": [
@@ -129743,6 +129953,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-95",
       "Artículo 95. Precios públicos."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad de adjudicación de contratos."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicidad de concesión de ayudas, subvenci"
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-9",
+      "Artículo 9. Remisión de datos al Parlamento de Andalucí"
     ]
   ],
   "cuero": [
@@ -130819,6 +131047,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-28",
       "Artículo 28. Contenido de los derechos mineros."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "cumulativos": [
@@ -132917,6 +133157,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "cuatricromia": [

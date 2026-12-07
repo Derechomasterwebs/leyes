@@ -4259,6 +4259,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-116",
       "Artículo 116. Enajenaciones a colindantes."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-51",
+      "Artículo 51. Reversión de obras e instalaciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-55",
+      "Artículo 55. Composición."
     ]
   ],
   "igualitario": [
@@ -9455,6 +9467,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-31",
       "Artículo 31. Modificación de la disposición adicional d"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-26",
+      "Artículo 26. Consolidación de grado a ex parlamentarios"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-27",
+      "Artículo 27. Consolidación de complemento de personal l"
     ]
   ],
   "igualara": [

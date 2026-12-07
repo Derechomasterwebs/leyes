@@ -10203,6 +10203,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Horario global."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "laborable": [
@@ -14305,6 +14311,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "lana": [
@@ -15863,6 +15875,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "lamina": [
@@ -16135,6 +16153,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los puertos de Cantabri"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones del título concesional."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-52",
+      "Artículo 52. Urbanizaciones marítimas."
     ]
   ],
   "lateral": [
@@ -19187,6 +19229,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-147",
       "Artículo 147. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-63",
+      "Artículo 63. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-101",
+      "Artículo 101. Multas coercitivas y ejecución subsidiari"
     ]
   ],
   "laboratoriales": [
@@ -22103,6 +22157,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-52",
       "Artículo 52. Medidas de fomento de la actividad cinegét"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "lastres": [
@@ -23827,6 +23887,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "lavarse": [
@@ -25317,6 +25383,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
     ]
   ],
   "lavadero": [
@@ -25527,6 +25599,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-74",
+      "Artículo 74. La restauración hidrológico-forestal."
     ]
   ],
   "lagar": [
@@ -29095,6 +29173,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-48",
       "Artículo 48. Estructuras de investigación."
+    ]
+  ],
+  "labrantio": [
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ]
 };

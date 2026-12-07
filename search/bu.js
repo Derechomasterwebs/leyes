@@ -12179,6 +12179,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-44",
       "Artículo 44. Ayuda a domicilio."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 26/1997, de"
     ]
   ],
   "buscaran": [
@@ -12391,6 +12397,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Demanialidad prevalente."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-10",
+      "Artículo 10. Catálogo de Montes de Utilidad Pública."
     ]
   ],
   "burunduky": [
@@ -13216,6 +13228,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
     ],
     [
       "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19121",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19124",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -14699,6 +14735,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "bucodentales": [

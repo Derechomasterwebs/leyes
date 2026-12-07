@@ -5953,6 +5953,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-50",
       "Artículo 50. Protección de la Basílica de Santa María."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "libremente": [
@@ -19437,6 +19443,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-163",
       "Artículo 163. Rendición de cuentas de los pagos a justi"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "listado": [
@@ -21969,6 +21981,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-36",
       "Artículo 36. Plantaciones lineales."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "liderazgo": [
@@ -29083,6 +29101,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-7",
+      "Artículo 7. Secretaría General."
     ]
   ],
   "limitrofes": [
@@ -31291,6 +31315,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. Causas de abstención."
+    ],
+    [
+      "BOE-A-2005-9401",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "licenciados": [
@@ -31953,6 +31983,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. La Dirección de los Servicios Jurídicos."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones con la Administración Autonómica"
     ]
   ],
   "limiten": [
@@ -36743,6 +36785,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-96",
       "Artículo 96. Retirada de artes utilizadas en la comisió"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-65",
+      "Artículo 65. Retirada y devolución de las armas y medio"
     ]
   ],
   "liquidar": [
@@ -53293,6 +53341,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Encomiendas de gestión a las empresas públi"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-9",
+      "Artículo 9. Acreditación de no incompatibilidad en lici"
     ]
   ],
   "licitadores": [
@@ -55581,6 +55635,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de adjudicación. Pliego de c"
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de contratación."
     ]
   ],
   "licite": [
@@ -56711,6 +56771,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-21",
       "Artículo 21. Criterios de adjudicación de contratos púb"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-9",
+      "Artículo 9. Acreditación de no incompatibilidad en lici"
     ]
   ],
   "licitadora": [
@@ -57589,6 +57655,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "libradas": [
@@ -68697,6 +68769,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "libere": [
@@ -76993,6 +77071,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-48",
       "Artículo 48. Reserva de titularidad."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-24",
+      "Artículo 24. La secretaría general."
     ]
   ],
   "liquidan": [
@@ -79433,6 +79517,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-103",
       "Artículo 103. Enajenación de bienes litigiosos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-54",
+      "Artículo 54. Naturaleza y funciones."
     ]
   ],
   "librador": [
@@ -79941,6 +80031,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-60",
       "Artículo 60. Del uso social y educativo en los montes."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-47",
+      "Artículo 47. Otras actividades."
     ]
   ],
   "lisboa": [
@@ -80649,6 +80745,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-43",
       "Artículo 43. Acceso a datos protegidos sin consentimien"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-21",
+      "Artículo 21. Señalización de los espacios cinegéticos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-20",
+      "Artículo 20. Investigación de la titularidad."
     ]
   ],
   "limitativos": [
@@ -80891,6 +80999,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-81",
       "Artículo 81. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title3",
+      "art-8",
+      "Artículo 8. Régimen de convivencia."
     ]
   ],
   "liberalizadoras": [
@@ -81851,6 +81965,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-54",
       "Artículo 54. Pago de las viviendas de promoción pública"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-12",
+      "Artículo 12. Revocación de la autorización."
     ]
   ],
   "libren": [
@@ -82553,6 +82673,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Relaciones de puestos de trabajo"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los cotos de caza."
     ]
   ],
   "limito": [
@@ -86195,6 +86321,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-38",
       "Artículo 38. Derecho a la realización de pactos de conv"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title3",
+      "art-8",
+      "Artículo 8. Régimen de convivencia."
     ]
   ],
   "liberando": [
@@ -86429,6 +86561,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-71",
+      "Artículo 71. Uso de plaguicidas."
     ]
   ],
   "line": [
@@ -89291,6 +89429,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Los directores deportivos."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-7",
+      "Artículo 7. La secretaria general."
     ]
   ],
   "licenciaturas": [
@@ -89823,6 +89967,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Estatutos de la fundación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-41",
+      "Artículo 41. Definición general."
     ]
   ],
   "libranza": [
@@ -91547,6 +91697,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-7",
+      "Artículo 7. Áreas del Plan de Ordenación del Litoral."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-13",
+      "Artículo 13. Informe de impacto territorial."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-69",
+      "Artículo 69. Planificación de riesgos."
     ]
   ],
   "life": [
@@ -91761,6 +91935,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-162",
       "Artículo 162. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-21",
+      "Artículo 21. Atribuciones."
     ]
   ],
   "libraran": [
@@ -92111,6 +92291,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-81",
       "Artículo 81. Daños y gastos producidos."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "libretas": [
@@ -93137,6 +93323,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos de creación de cámaras."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y supuestos de creación de cámar"
     ]
   ],
   "lince": [
@@ -94045,6 +94237,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "lisas": [
@@ -94377,6 +94575,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-108",
+      "Artículo 108. Procedimiento de clasificación."
     ]
   ],
   "liso": [
@@ -96641,6 +96863,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "lisimetricas": [
@@ -99341,6 +99575,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley de Cantabria 5/2004"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ],
   "linterna": [
@@ -101771,6 +102011,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-112",
       "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ]
+  ],
+  "livia": [
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
     ]
   ]
 };

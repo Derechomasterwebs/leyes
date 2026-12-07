@@ -775,6 +775,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Cantabria."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimiento."
     ]
   ],
   "rias": [
@@ -1089,6 +1119,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Cantabria."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "ria": [
@@ -6055,6 +6103,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-20",
       "Artículo 20. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios de rigor y corrección técnica."
     ]
   ],
   "ritmo": [
@@ -11097,6 +11157,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-13",
       "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title1",
+      "art-2",
+      "Artículo 2. Organización y régimen jurídico."
     ]
   ],
   "rite": [
@@ -11887,6 +11953,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-20",
       "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rigiendo": [
@@ -12021,6 +12093,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Aplicación del régimen de Concejo abierto."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-113",
+      "Artículo 113. Estatutos de la comunidad."
     ]
   ],
   "rigurosa": [
@@ -13305,6 +13383,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-33",
       "Artículo 33. Gestión de los montes catalogados, montes "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-8",
+      "Artículo 8. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-34",
+      "Artículo 34. Criterios de gestión."
     ]
   ],
   "rivales": [
@@ -14085,6 +14175,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-58",
       "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-70",
+      "Artículo 70. Recursos geológicos."
     ]
   ],
   "rio": [
@@ -16709,6 +16817,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. De los derechos del cargo."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "rinv": [
@@ -19931,6 +20045,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ricas": [
@@ -20227,6 +20347,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "riegue": [
@@ -21759,6 +21903,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Las asociaciones riojanas que tengan como "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-66",
+      "Artículo 66. Promoción de actividades feriales."
     ]
   ],
   "riojana": [
@@ -24167,6 +24317,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-111",
       "Artículo 111. Información a suministrar por organismos "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-65",
+      "Artículo 65. Registro Oficial de Actividades Fe­riales."
     ]
   ],
   "rieras": [
@@ -24443,6 +24599,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "riedel": [
@@ -24879,6 +25041,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "riubregos": [

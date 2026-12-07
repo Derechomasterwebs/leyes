@@ -9491,6 +9491,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-48",
+      "Artículo 48. Usos prohibidos."
     ]
   ],
   "agricolas": [
@@ -13179,6 +13185,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-25",
       "Artículo 25. Tipos de resultados."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad y difusión de las estadísticas "
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-74",
+      "Artículo 74. Deber de secreto."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de demarcaciones territoriale"
     ]
   ],
   "agroalimentario": [
@@ -27107,6 +27131,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-25",
       "Artículo 25. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-68",
+      "Artículo 68. Procedimiento sancionador."
     ]
   ],
   "agrupados": [
@@ -29497,6 +29527,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-14",
+      "Artículo 14. Agilización de plazos en el sistema de act"
     ]
   ],
   "agrupa": [
@@ -29979,6 +30015,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2005-950",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title7",
+      "art-98",
+      "Artículo 98. Naturaleza."
     ]
   ],
   "agenda": [
@@ -33953,6 +34001,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Programas de servicios sociales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "agricultores": [
@@ -44267,6 +44321,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-35",
       "Artículo 35. Régimen jurídico de los acuerdos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-109",
+      "Artículo 109. Impugnación de las resoluciones del Jurad"
     ]
   ],
   "agruparan": [
@@ -48755,6 +48815,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-72",
+      "Artículo 72. Estudios agrológicos."
     ]
   ],
   "agronomicas": [
@@ -54235,6 +54301,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-52",
       "Artículo 52. Medidas de fomento de la actividad cinegét"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
     ]
   ],
   "agotando": [
@@ -54491,6 +54563,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-33",
       "Artículo 33. Requisitos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-43",
+      "Artículo 43. Publicidad."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-57",
+      "Artículo 57. Ventas con descuento."
     ]
   ],
   "agotase": [
@@ -61371,6 +61455,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-72",
+      "Artículo 72. Estudios agrológicos."
     ]
   ],
   "agudizadas": [
@@ -61599,6 +61689,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
     ]
   ],
   "agravaciones": [
@@ -61667,6 +61763,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Protección especial del suelo de alto valo"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
     ]
   ],
   "agrologica": [
@@ -61951,6 +62053,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Condiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "aguardos": [
@@ -63369,6 +63477,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ]
+  ],
+  "aguaderos": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ]
 };

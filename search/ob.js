@@ -21083,6 +21083,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-15",
+      "Artículo 15. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-74",
+      "Artículo 74. Calificación y graduación de las infraccio"
     ]
   ],
   "obtendra": [
@@ -29521,6 +29533,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-25",
+      "Artículo 25. Forma de suministrar la información."
     ]
   ],
   "obstaculos": [
@@ -46687,6 +46705,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-147",
       "Artículo 147."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y acuerdos."
     ]
   ],
   "observado": [
@@ -47355,6 +47379,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-655",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "obren": [
@@ -48985,6 +49015,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-20",
       "Artículo 20. Obligaciones de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-47",
+      "Artículo 47. Liquidación y fiscalización de los presupu"
     ]
   ],
   "obligarse": [
@@ -51783,6 +51819,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-91",
       "Artículo 91. Procedimiento de elección del Alcalde Pedá"
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
     ]
   ],
   "obtenerla": [
@@ -59933,6 +59975,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-13",
       "Artículo 13. Criterios de valoración del trabajo para l"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-8",
+      "Artículo 8. Consecuencias de las situaciones de incompa"
     ]
   ],
   "obstaculice": [
@@ -60427,6 +60475,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-13",
       "Artículo 13. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "obrase": [
@@ -61515,6 +61569,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Vías Pecuarias de Especial Interés."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-21",
+      "Artículo 21. Señalización de los espacios cinegéticos."
     ]
   ],
   "obstaculizada": [
@@ -62485,6 +62545,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-61",
+      "Artículo 61. Graduación de las sanciones."
     ]
   ],
   "observaren": [
@@ -62883,6 +62949,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-42",
       "Artículo 42. Delimitación de las actividades promociona"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-41",
+      "Artículo 41. Definición general."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-45",
+      "Artículo 45. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-74",
+      "Artículo 74. Calificación y graduación de las infraccio"
     ]
   ],
   "obligandose": [
@@ -63667,6 +63757,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-278",
       "Artículo 278. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-54",
+      "Artículo 54. Ventas de saldo."
     ]
   ],
   "obliterados": [
@@ -65749,6 +65845,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas en viviendas existentes."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "obedecieren": [
@@ -67135,6 +67237,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-16",
       "Artículo 16. Inscripción registral. Sociedad irregular."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones ante la Inspección de Consumo."
     ]
   ],
   "obstaculizado": [
@@ -70855,6 +70963,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-58",
       "Artículo 58. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Desarrollo de actividades privadas tras"
     ]
   ],
   "objetivadas": [
@@ -73081,6 +73195,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-77",
       "Artículo 77. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "obstruir": [
@@ -73791,6 +73911,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipificación."
     ]
   ],
   "observadora": [
@@ -75669,6 +75795,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipos de caza."
     ]
   ],
   "observandose": [
@@ -76067,6 +76199,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-50",
       "Artículo 50. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-15",
+      "Artículo 15. Residencias de personas mayores."
     ]
   ],
   "obtenerlo": [
@@ -76351,6 +76489,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-66",
+      "Artículo 66. Anulación de la licencia de caza."
     ]
   ],
   "obligacionista": [

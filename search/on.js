@@ -4313,6 +4313,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
     ]
   ],
   "onr": [

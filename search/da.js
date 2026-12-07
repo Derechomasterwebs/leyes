@@ -229,6 +229,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-81",
       "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-20",
+      "Artículo 20. Ejecución de obras de dragados."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-24",
+      "Artículo 24. Administración portuaria."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
     ]
   ],
   "dara": [
@@ -7279,6 +7303,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-49",
       "Artículo 49. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-58",
+      "Artículo 58. Medidas adicionales."
     ]
   ],
   "dato": [
@@ -14861,6 +14891,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-68",
       "Artículo 68. Lucha y control."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
     ]
   ],
   "dados": [
@@ -16341,6 +16377,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-5",
       "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
     ]
   ],
   "dacion": [
@@ -18103,6 +18145,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-43",
+      "Artículo 43. Aprovechamiento de pastos."
     ]
   ],
   "danando": [
@@ -20257,6 +20311,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-94",
       "Artículo 94. Restauración del medio natural dañado e in"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-65",
+      "Artículo 65. Deberes de restauración."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-96",
+      "Artículo 96. Indemnización de daños y perjuicios."
     ]
   ],
   "danado": [
@@ -20601,6 +20667,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-22",
       "Artículo 22. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por daños provocados por l"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-96",
+      "Artículo 96. Indemnización de daños y perjuicios."
     ]
   ],
   "damasquinados": [
@@ -20893,6 +20971,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-32",
+      "Artículo 32. Comarcas forestales."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "dades": [
@@ -22005,6 +22101,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "daimiel": [
@@ -23255,6 +23357,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "dactiloscopicos": [
@@ -23503,6 +23611,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-33",
       "Artículo 33. Gestión de los montes catalogados, montes "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
     ]
   ],
   "daciones": [

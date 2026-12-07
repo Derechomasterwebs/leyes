@@ -33745,6 +33745,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-121",
       "Artículo 121. Explotación por particulares de bienes in"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-48",
+      "Artículo 48. Órdenes de vedas."
     ]
   ],
   "implementados": [
@@ -45007,6 +45013,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-87",
       "Artículo 87. Graduación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-107",
+      "Artículo 107. Jurado de Clasificación de Montes Vecinal"
     ]
   ],
   "impulsado": [
@@ -62787,6 +62799,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-63",
+      "Artículo 63. Funciones."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-17",
+      "Artículo 17. Atribuciones."
     ]
   ],
   "imponerse": [
@@ -69997,6 +70021,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-80",
       "Artículo 80. Otras infracciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "imprudencia": [
@@ -73261,6 +73291,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-48",
       "Artículo 48. Recursos jurisdiccionales."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-59",
+      "Artículo 59. Reclamaciones y recursos."
     ]
   ],
   "imperativo": [
@@ -74037,6 +74073,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Prerrogativas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "implicito": [
@@ -75217,6 +75259,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-75",
       "Artículo 75. Principios retributivos."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad y difusión de las estadísticas "
     ]
   ],
   "implicacion": [
@@ -84075,6 +84123,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-46",
       "Artículo 46. Personas responsables."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones de los obligados a prestar co"
     ]
   ],
   "imputadas": [
@@ -86959,6 +87013,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-111",
       "Artículo 111. Autorizaciones y compromisos de gastos co"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "imputados": [
@@ -90521,6 +90587,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-95",
       "Artículo 95. Contabilidad."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-16",
+      "Artículo 16. Servicios sanitarios."
     ]
   ],
   "impuso": [
@@ -93619,6 +93691,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "implicase": [
@@ -96021,6 +96099,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-48",
       "Artículo 48. Expedición de certificados por los Ayuntam"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Procedimiento de concesión de la licen"
     ]
   ],
   "importaciones": [
@@ -114041,6 +114125,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-47",
       "Artículo 47. Régimen de disponibilidad de los bienes y "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-7",
+      "Artículo 7. Montes de dominio público y montes patrimon"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-103",
+      "Artículo 103. Características."
     ]
   ],
   "imputan": [
@@ -118259,6 +118355,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Archivero o archivera."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Dirección."
     ]
   ],
   "imdg": [
@@ -121329,6 +121431,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-94",
       "Artículo 94. Restauración del medio natural dañado e in"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-96",
+      "Artículo 96. Indemnización de daños y perjuicios."
     ]
   ],
   "implantarse": [
@@ -121859,6 +121967,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-24",
       "Artículo 24. Sistemas especiales de protección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de riesgos."
     ]
   ],
   "impositora": [
@@ -128995,6 +129109,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. La implantación de las actuaciones de gene"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "implementando": [
@@ -129613,6 +129733,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-52",
       "Artículo 52. Derecho de repetición."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas para garantizar el cobro de los in"
     ]
   ],
   "impagado": [
@@ -130215,6 +130341,84 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-30",
+      "Artículo 30. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de elegibilidad y ejercicio del"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-37",
+      "Artículo 37. Renovación parcial."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-38",
+      "Artículo 38. Vacantes."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-43",
+      "Artículo 43. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-44",
+      "Artículo 44. Participación de los grupos de representac"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-45",
+      "Artículo 45. Consejeros Generales representantes de imp"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-55",
+      "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-56",
+      "Artículo 56. Nombramiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-62",
+      "Artículo 62. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-63",
+      "Artículo 63. Funciones."
     ]
   ],
   "impositor": [
@@ -130229,6 +130433,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los consejeros generales."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-45",
+      "Artículo 45. Consejeros Generales representantes de imp"
     ]
   ],
   "impacten": [
@@ -139443,6 +139653,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 26/1997, de 26 de d"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 26/1997, de"
     ]
   ],
   "impregnadas": [
@@ -140073,6 +140289,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-19",
       "Artículo 19. Racionalización de entes públicos y otros "
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 26/1997, de"
     ]
   ],
   "impediente": [

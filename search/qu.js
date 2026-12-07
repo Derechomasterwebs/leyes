@@ -9169,6 +9169,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-18",
       "Artículo 18. Documento de expresión anticipada de volun"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-28",
+      "Artículo 28. Titularidad de los cotos de caza."
     ]
   ],
   "quality": [
@@ -10375,6 +10381,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-88",
       "Artículo 88. Tipificación de sanciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "quorum": [
@@ -15043,6 +15061,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones en materia de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto de establecimiento comercial."
     ]
   ],
   "quintas": [
@@ -18409,6 +18433,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Finalización de funciones."
+    ],
+    [
+      "BOE-A-2005-655",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-6",
+      "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-11",
+      "Artículo 11. Duración del mandato y pérdida de la condi"
     ]
   ],
   "quieran": [
@@ -19567,6 +19609,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-43",
       "Artículo 43. Incapacidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de elegibilidad y ejercicio del"
     ]
   ],
   "quedase": [
@@ -20019,6 +20067,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-122",
+      "Artículo 122. Expropiación."
     ]
   ],
   "quedado": [
@@ -26911,6 +26965,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-22",
       "Artículo 22. Quórums y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Dirección."
     ]
   ],
   "quitas": [
@@ -30123,6 +30183,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
     ]
   ],
   "quincena": [
@@ -31443,6 +31509,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "queriendo": [
@@ -32203,6 +32275,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-20",
       "Artículo 20. Vicepresidencia."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-18",
+      "Artículo 18. Enajenación, cesión y permuta de bienes de"
     ]
   ],
   "quita": [
@@ -32845,6 +32923,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividades recreativas y espectáculos púb"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-69",
+      "Artículo 69. Deberes de colaboración."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "quieren": [
@@ -36969,6 +37077,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-64",
       "Artículo 64. Aprovechamientos de productos forestales a"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "quemas": [
@@ -37055,6 +37181,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "quinquenios": [
@@ -38577,6 +38715,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-63",
       "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-50",
+      "Artículo 50. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-66",
+      "Artículo 66. Limitaciones de actividades."
     ]
   ],
   "quiosco": [
@@ -38659,6 +38809,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-21",
+      "Artículo 21. Recuperación de la posesión."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-25",
+      "Artículo 25. Acreditación de propiedad o posesión."
     ]
   ],
   "quiensolicite": [
@@ -38869,6 +39031,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-46",
       "Artículo 46. Procedimiento."
+    ]
+  ],
+  "quemase": [
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-46",
+      "Artículo 46. Determinación de los aprovechamientos comu"
     ]
   ]
 };

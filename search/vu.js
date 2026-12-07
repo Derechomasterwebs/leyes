@@ -7955,6 +7955,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-91",
       "Artículo 91. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "vulnerabilidad": [
@@ -9941,6 +9953,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-25",
       "Artículo 25. Publicidad."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-89",
+      "Artículo 89. Potestad sancionadora."
     ]
   ],
   "vuelvan": [

@@ -769,6 +769,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-95",
       "Artículo 95. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ],
   "historico": [
@@ -29447,6 +29453,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-73",
       "Artículo 73. Cese de la guarda."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-104",
+      "Artículo 104. Comunidad privada."
     ]
   ],
   "hicieran": [
@@ -32215,6 +32227,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title4",
+      "art-19",
+      "Artículo 19. Emisión de dictámenes."
     ]
   ],
   "hipocarbonicos": [
@@ -35631,6 +35649,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-74",
+      "Artículo 74. La restauración hidrológico-forestal."
     ]
   ],
   "hidrogeologica": [
@@ -36757,6 +36781,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-45",
       "Artículo 45. Protección de los suelos y aguas subterrán"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
     ]
   ],
   "hidrologicas": [
@@ -43605,6 +43635,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-46",
+      "Artículo 46. Determinación de los aprovechamientos comu"
     ]
   ],
   "hipoteticamente": [
@@ -43891,6 +43927,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "hibridado": [
@@ -45323,6 +45371,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-65",
       "Artículo 65. Tasa fiscal sobre rifas, tómbolas, apuesta"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "hidromasaje": [
@@ -49681,6 +49735,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [

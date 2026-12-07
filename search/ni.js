@@ -12037,6 +12037,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-34",
+      "Artículo 34. Criterios de gestión."
     ]
   ],
   "nicotina": [
@@ -14241,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "nitrico": [
@@ -14545,6 +14557,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-71",
       "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "nitritos": [
@@ -15269,6 +15287,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "nigra": [

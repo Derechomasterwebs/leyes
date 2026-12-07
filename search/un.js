@@ -24985,6 +24985,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-64",
       "Artículo 64. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-71",
+      "Artículo 71. Estudio del paisaje litoral."
     ]
   ],
   "univocamente": [
@@ -32349,6 +32355,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. La red de carreteras de titularidad de la C"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "undecies": [
@@ -34889,6 +34901,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "uniran": [
@@ -37743,6 +37761,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-101",
       "Artículo 101. Planificación de la actividad inspectora."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title7",
+      "art-99",
+      "Artículo 99. Funciones."
     ]
   ],
   "unira": [
@@ -39437,6 +39461,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-70",
       "Artículo 70. Asunción de funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-67",
+      "Artículo 67. Asunción de funciones."
     ]
   ],
   "unicameral": [
@@ -42401,6 +42431,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-81",
       "Artículo 81. Prohibición de usos y actividades en suelo"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-17",
+      "Artículo 17. Destino de patrimonios públicos de suelo a"
     ]
   ],
   "uniformados": [
@@ -42961,6 +42997,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-10",
       "Artículo 10. Cupón precinto."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
     ]
   ],
   "unifique": [
@@ -43297,6 +43339,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión financiera."
     ]
   ],
   "unguiculata": [

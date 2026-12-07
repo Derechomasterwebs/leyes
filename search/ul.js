@@ -6087,6 +6087,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 31/1991."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-114",
+      "Artículo 114. Defensa de los intereses comunales."
     ]
   ],
   "ultimacion": [

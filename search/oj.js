@@ -371,6 +371,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-48",
       "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "ojeo": [
@@ -551,6 +557,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "ojrm": [

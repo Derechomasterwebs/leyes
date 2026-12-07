@@ -847,6 +847,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios generales de desarrollo urbaníst"
     ]
   ],
   "clasificacion": [
@@ -3157,6 +3163,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-64",
       "Artículo 64. Clases de cooperativas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-76",
+      "Artículo 76. Fomento de la reforestación."
     ]
   ],
   "clausulas": [
@@ -21523,6 +21535,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-122",
       "Artículo 122. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
     ]
   ],
   "claras": [
@@ -37775,6 +37793,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title18",
       "art-46-5",
       "Artículo 46. Condiciones para la realización de captaci"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
     ]
   ],
   "clero": [
@@ -41989,6 +42013,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ]
+  ],
+  "clausulados": [
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ]
 };

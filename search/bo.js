@@ -10197,6 +10197,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-39",
       "Artículo 39. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-13",
+      "Artículo 13. Técnicas de caza por razones de control, g"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-36",
+      "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-50",
+      "Artículo 50. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-84",
+      "Artículo 84. Fines preferentes."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "botanica": [
@@ -10283,6 +10319,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "botellas": [
@@ -15849,6 +15891,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-52",
+      "Artículo 52. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "bombas": [
@@ -16503,6 +16563,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-79",
       "Artículo 79. Créditos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-85",
+      "Artículo 85. Ayudas."
     ]
   ],
   "boca": [
@@ -18273,6 +18339,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-64",
       "Artículo 64. Infracciones de los operadores acogidos a "
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "bolsos": [
@@ -21021,6 +21093,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "bocadillos": [
@@ -21365,6 +21443,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "bordillo": [
@@ -21755,6 +21839,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-44",
       "Artículo 44. Decisión."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-50",
+      "Artículo 50. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-53",
+      "Artículo 53. Servidumbres y ocupaciones temporales de i"
     ]
   ],
   "bombeadas": [
@@ -25395,6 +25491,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-73",
       "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "bocanas": [
@@ -25665,6 +25767,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "bosch": [

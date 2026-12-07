@@ -691,6 +691,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-12",
       "Artículo 12. La Secretaría Ejecutiva."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas."
     ]
   ],
   "totalidad": [
@@ -3229,6 +3235,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-49",
       "Artículo 49. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title4",
+      "art-41",
+      "Artículo 41. Sanciones."
     ]
   ],
   "toxicas": [
@@ -9471,6 +9483,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-49",
       "Artículo 49. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title4",
+      "art-41",
+      "Artículo 41. Sanciones."
     ]
   ],
   "tomo": [
@@ -20591,6 +20609,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-16",
+      "Artículo 16. Contenido del Catálogo de Montes de Utilid"
     ]
   ],
   "toneladas": [
@@ -22561,6 +22585,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "toxico": [
@@ -22749,6 +22779,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance de la extensión de la cobertura fin"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "tormentas": [
@@ -24295,6 +24331,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-23",
       "Artículo 23. Aplicaciones generales y fomento de la coo"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos de deslinde."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesos peatonales."
     ]
   ],
   "torneo": [
@@ -25417,6 +25465,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-33-ter",
       "Artículo 33 ter. Subvenciones para la mejora de la segu"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "totalizacion": [
@@ -25637,6 +25691,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-13",
       "Artículo 13. Juegos por canales electrónicos y telemáti"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-46",
+      "Artículo 46. Determinación de los aprovechamientos comu"
     ]
   ],
   "topes": [
@@ -31023,6 +31083,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-32",
       "Artículo 32. El Consejo Asesor de la Red de Bibliotecas"
+    ],
+    [
+      "BOE-A-2005-2537",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2005-2537",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "tortugas": [
@@ -33173,6 +33245,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-21",
       "Artículo 21. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "torremolinos": [
@@ -37709,6 +37787,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "tortolas": [
@@ -37747,6 +37831,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "tocadiscos": [

@@ -2067,6 +2067,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
     ]
   ],
   "ahorradoras": [

@@ -601,6 +601,84 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-31",
       "Artículo 31. Inspección en materia de artesanía."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-59",
+      "Artículo 59. Clasificación de actividades feriales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-60",
+      "Artículo 60. Ferias y exposiciones oficiales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-62",
+      "Artículo 62. Entidades organizadoras."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-63",
+      "Artículo 63. Instituciones feriales de la Comunidad de "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen de comunicación previa de las acti"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-65",
+      "Artículo 65. Registro Oficial de Actividades Fe­riales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-66",
+      "Artículo 66. Promoción de actividades feriales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-72",
+      "Artículo 72. Infracciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-73",
+      "Artículo 73. Tipificación de las infracciones."
     ]
   ],
   "ferroviarias": [
@@ -9643,6 +9721,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-31",
       "Artículo 31. Relaciones con las comunidades andaluzas, "
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title7",
+      "art-99",
+      "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title7",
+      "art-103",
+      "Artículo 103. Funcionamiento."
     ]
   ],
   "federacion": [
@@ -15641,6 +15731,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-30",
       "Artículo 30. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-63",
+      "Artículo 63. Instituciones feriales de la Comunidad de "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen de comunicación previa de las acti"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-74",
+      "Artículo 74. Calificación y graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-76",
+      "Artículo 76. Competencia para imponer sanciones."
     ]
   ],
   "feria": [
@@ -16039,6 +16153,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-60",
+      "Artículo 60. Ferias y exposiciones oficiales."
     ]
   ],
   "ferroviarios": [
@@ -19115,6 +19241,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-51",
       "Artículo 51. Composición y cargos del órgano de gobiern"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y acuerdos."
     ]
   ],
   "federal": [
@@ -24913,6 +25045,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-45",
       "Artículo 45. Federación de Cofradías."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos de una organización interprofesio"
     ]
   ],
   "federativo": [
@@ -28433,6 +28571,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-29",
       "Artículo 29. Cruce de las vías pecuarias por una vía pú"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "ferrea": [
@@ -33095,6 +33239,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-49",
       "Artículo 49. La producción integrada."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-74",
+      "Artículo 74. La restauración hidrológico-forestal."
     ]
   ],
   "fechara": [
@@ -33509,6 +33659,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "fecharla": [
@@ -35499,6 +35661,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios y requisitos de la prestación d"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "feroces": [
@@ -38739,6 +38907,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
     ]
   ],
   "ferrumequinum": [

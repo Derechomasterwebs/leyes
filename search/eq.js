@@ -9117,6 +9117,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Las redes de carreteras municipales."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-18",
+      "Artículo 18. Equiparación fiscal y tributaria."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-21",
+      "Artículo 21. Impulso a la equiparación de los derechos "
     ]
   ],
   "equivalentes": [
@@ -15785,6 +15797,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-13",
       "Artículo 13. Régimen de prestaciones sociales."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-17",
+      "Artículo 17. Empleo público."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-20",
+      "Artículo 20. Vivienda pública de la Administración de l"
     ]
   ],
   "equipararse": [
@@ -18789,6 +18813,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Riojano de Comercio."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen jurídico del Área de Ordenación Ec"
     ]
   ],
   "equitativos": [
@@ -19183,6 +19219,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-7",
       "Artículo 7. Cuantías."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-18",
+      "Artículo 18. Equiparación fiscal y tributaria."
     ]
   ],
   "equiparados": [
@@ -19757,6 +19799,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-54",
       "Artículo 54. Derecho al tornallom."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-19",
+      "Artículo 19. Prestaciones y servicios."
     ]
   ],
   "equiparen": [

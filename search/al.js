@@ -20491,6 +20491,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Apuestas."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-45",
+      "Artículo 45. Consejeros Generales representantes de imp"
     ]
   ],
   "algoritmos": [
@@ -31431,6 +31437,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-25",
       "Artículo 25. Iniciativa normativa y procedimiento de el"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "alertas": [
@@ -43617,6 +43629,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Requerimientos previos a la creación de los"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "alijen": [
@@ -50789,6 +50807,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-33",
       "Artículo 33. Concertación del servicio en vía pública."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos geológicos."
     ]
   ],
   "alterado": [
@@ -58369,6 +58393,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-37",
       "Artículo 37. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title7",
+      "art-61",
+      "Artículo 61. Reserva de suelo litoral."
     ]
   ],
   "alzara": [
@@ -65501,6 +65531,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-22",
       "Artículo 22. Combinaciones aleatorias."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "alcohol": [
@@ -71711,6 +71747,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "alhajas": [
@@ -71847,6 +71889,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-35",
       "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "aleman": [
@@ -78185,6 +78233,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-124",
       "Artículo 124. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-33",
+      "Artículo 33. Juntas electorales."
     ]
   ],
   "alcanzarla": [
@@ -78349,6 +78403,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-43",
       "Artículo 43. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "alarde": [
@@ -84461,6 +84521,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-12",
       "Artículo 12. Criterios aplicables a las universidades p"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "alquilen": [
@@ -87843,6 +87909,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Acuerdos para la conservación de los Espac"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-60",
+      "Artículo 60. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title7",
+      "art-98",
+      "Artículo 98. Naturaleza."
     ]
   ],
   "alveo": [
@@ -88993,6 +89071,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "almagro": [
@@ -89997,6 +90081,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-39",
       "Artículo 39. Clasificación y adscripción de los organis"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "alzadas": [
@@ -90561,6 +90651,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-12",
       "Artículo 12. Atribución del uso de la vivienda y del aj"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas para garantizar el cobro de los in"
     ]
   ],
   "algas": [
@@ -90947,6 +91043,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-43",
       "Artículo 43. Recogida de algas y argazos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección Costera."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-44",
+      "Artículo 44. Circulación de vehículos a motor en playas"
     ]
   ],
   "albergues": [
@@ -94097,6 +94205,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
     ]
   ],
   "allanare": [
@@ -94937,6 +95051,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones."
     ]
   ],
   "alimentaciones": [
@@ -95221,6 +95341,54 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-15",
       "Artículo 15. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de intervención de la Administraci"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-26",
+      "Artículo 26. Potestad de inspección y control."
     ]
   ],
   "alquitran": [
@@ -95745,6 +95913,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Las cargas del matrimonio. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ],
   "albergar": [
@@ -99003,6 +99177,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-25",
       "Artículo 25. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-16",
+      "Artículo 16. Servicios sanitarios."
     ]
   ],
   "alzarse": [
@@ -107713,6 +107893,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-58",
       "Artículo 58. Administraciones públicas."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-8",
+      "Artículo 8. Consecuencias de las situaciones de incompa"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-28",
+      "Artículo 28. Usos autorizables con carácter general."
     ]
   ],
   "aladas": [
@@ -108355,6 +108547,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-60",
+      "Artículo 60. Delegación de funciones."
     ]
   ],
   "alzadamente": [
@@ -109151,6 +109349,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-47",
+      "Artículo 47. Liquidación y fiscalización de los presupu"
     ]
   ],
   "algoritmica": [
@@ -110807,6 +111011,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "alcoholemia": [
@@ -111201,6 +111411,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-32",
       "Artículo 32. El Consejo Asesor de la Red de Bibliotecas"
+    ],
+    [
+      "BOE-A-2005-2532",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2005-2532",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "algeciras": [
@@ -112711,6 +112933,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Sostenibilidad del recurso."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-36",
+      "Artículo 36. Deber de gestión."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "alfanumericas": [
@@ -120675,6 +120909,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto de destinatario de la acción volu"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "altruistas": [
@@ -122111,6 +122351,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-187",
       "Artículo 187."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alumbro": [
@@ -124633,6 +124879,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Niveles de perturbación. Normas generales."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-15",
+      "Artículo 15. Plazos de emisión de los dictámenes."
     ]
   ],
   "aluviales": [
@@ -124763,6 +125015,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Procedimiento de concesión de la licen"
     ]
   ],
   "alargado": [
@@ -125109,6 +125367,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-8",
+      "Artículo 8. Declaración de utilidad pública."
     ]
   ],
   "albergados": [
@@ -127467,6 +127731,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Plan de actuación."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "alveograma": [
@@ -129153,6 +129423,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ]
+  ],
+  "aljucen": [
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

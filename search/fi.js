@@ -46345,6 +46345,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Observatorio Regional de la Juventud."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de contratación."
     ]
   ],
   "fiel": [
@@ -67237,6 +67243,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-41",
       "Artículo 41. Funciones del Instituto Tecnológico Agrari"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-69",
+      "Artículo 69. Reforma de las estructuras comer­ciales."
     ]
   ],
   "firmante": [
@@ -86719,6 +86731,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-41",
       "Artículo 41. Forma de convocatoria de la Asamblea Gener"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-110",
+      "Artículo 110. Resolución de clasificación."
     ]
   ],
   "filial": [
@@ -94179,6 +94197,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Artículo 15. Participación, conocimiento, implicación y"
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones con la Administración Autonómica"
     ]
   ],
   "fijandose": [
@@ -94595,6 +94625,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-8",
       "Artículo 8. Ayudas públicas al audiovisual."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-51",
+      "Artículo 51. Declaración de incompatibilidad."
     ]
   ],
   "finalizada": [
@@ -97831,6 +97867,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-81",
       "Artículo 81. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "ficticios": [
@@ -101821,6 +101869,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. La financiación de la prestación del servi"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen económico."
     ]
   ],
   "finalizando": [
@@ -110203,6 +110257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-71",
+      "Artículo 71. Uso de plaguicidas."
     ]
   ],
   "fiae": [
@@ -111317,6 +111377,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-69",
+      "Artículo 69. Deberes de colaboración."
     ]
   ],
   "ficticia": [
@@ -117477,6 +117549,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-39",
       "Artículo 39. Concepto y competencias."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ],
   "financiare": [
@@ -119159,6 +119237,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-60",
       "Artículo 60. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-71",
+      "Artículo 71. Uso de plaguicidas."
     ]
   ],
   "finances": [

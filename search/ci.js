@@ -32573,6 +32573,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-26",
       "Artículo 26. Programas de actuación conjunta."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "civica": [
@@ -32983,6 +32989,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-26",
       "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
     ]
   ],
   "cinegeticos": [
@@ -50457,6 +50469,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad ambiental, atmosférica, acústica y"
     ]
   ],
   "cifrada": [
@@ -55423,6 +55453,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Limpieza viaria."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorizaciones."
     ]
   ],
   "circularan": [
@@ -58531,6 +58567,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Colaboración con el Comisionado de Transpa"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-48-2",
+      "Artículo 48.bis. Consejeros Generales representantes de"
     ]
   ],
   "circulados": [
@@ -65625,6 +65667,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-125",
       "Artículo 125. Verificación de las condiciones de explot"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-77",
+      "Artículo 77. Publicidad y ejecución de las san­ciones."
     ]
   ],
   "circunstancialmente": [
@@ -71003,6 +71051,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-14",
       "Artículo 14. Medidas limitativas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los puertos de Cantabri"
     ]
   ],
   "cicera": [
@@ -71405,6 +71459,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-118",
       "Artículo 118. Competencias de la Intervención General d"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-69",
+      "Artículo 69. Reforma de las estructuras comer­ciales."
     ]
   ],
   "cional": [
@@ -72571,6 +72631,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-51",
       "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "cibernetica": [
@@ -73425,6 +73491,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-98",
       "Artículo 98. Procedimiento de concertación de operacio­"
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
     ]
   ],
   "ciprinidos": [
@@ -73675,6 +73747,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "citarlas": [
@@ -74643,6 +74721,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-54",
+      "Artículo 54. Ejemplares de especies cinegéticas en caut"
     ]
   ],
   "ciernes": [

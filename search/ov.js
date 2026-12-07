@@ -2215,6 +2215,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "ovinas": [

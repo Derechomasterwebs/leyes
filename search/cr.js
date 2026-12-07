@@ -26049,6 +26049,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-47",
       "Artículo 47. Autorización de determinadas operaciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "criticas": [
@@ -31069,6 +31075,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-67",
       "Artículo 67. Realización de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-8",
+      "Artículo 8. Forma de realización de las actuaciones ins"
     ]
   ],
   "creaciones": [
@@ -36635,6 +36647,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Coordinación de la planificación de carret"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de riesgos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-18",
+      "Artículo 18. Red viaria."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-19",
+      "Artículo 19. Red ferroviaria."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios generales de desarrollo urbaníst"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de los crecimientos urbanísticos e"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen de los crecimientos urbanísticos e"
     ]
   ],
   "crecimientoyalamejora": [
@@ -39433,6 +39487,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-46",
       "Artículo 46. Finalidad y funciones del órgano de gestió"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "criminalizacion": [
@@ -43085,6 +43145,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Explotaciones de acuicultura."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
     ]
   ],
   "crowdfunding": [
@@ -43595,6 +43661,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Cotos intensivos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "criaran": [
@@ -44107,6 +44179,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "criadora": [
@@ -49091,6 +49181,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-61",
       "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
     ]
   ],
   "cruceristas": [
@@ -49977,6 +50073,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-42",
       "Artículo 42. Resolución."
+    ]
+  ],
+  "crepusculo": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ]
 };

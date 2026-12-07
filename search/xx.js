@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-43",
       "Artículo 43. Modificación del título XXI del texto refu"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-73",
+      "Artículo 73. Inventario de humedales."
     ]
   ],
   "xxii": [

@@ -23873,6 +23873,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Tasa 05 por servicios en"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-10",
+      "Artículo 10. Naturaleza y funciones."
     ]
   ],
   "ordenadas": [
@@ -33557,6 +33563,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición de las academias."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 1/1983, de "
     ]
   ],
   "organizan": [
@@ -47837,6 +47849,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-28",
       "Artículo 28. Ordenación del personal funcionario."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-53",
+      "Artículo 53. Servidumbres y ocupaciones temporales de i"
     ]
   ],
   "organizaran": [
@@ -52853,6 +52871,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-106",
       "Artículo 106. Aportación a Juntas de Compensación."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "oro": [
@@ -55453,6 +55477,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones del presidente o presidenta del "
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title4",
+      "art-18",
+      "Artículo 18. Documentación y audiencia."
     ]
   ],
   "oral": [
@@ -58827,6 +58857,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-296",
       "Artículo 296. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-68",
+      "Artículo 68. Principios ordenadores."
     ]
   ],
   "originar": [
@@ -67433,6 +67469,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-35",
       "Artículo 35. Extracción de flora y fauna sin finalidade"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipificación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-72",
+      "Artículo 72. Controles fitosanitarios."
     ]
   ],
   "ortesis": [
@@ -72475,6 +72529,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-57",
       "Artículo 57. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
     ]
   ],
   "ordinales": [
@@ -75565,6 +75625,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen de comunicación previa de las acti"
     ]
   ],
   "organizada": [
@@ -79517,6 +79583,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
     ]
   ],
   "ordenare": [
@@ -85871,6 +85943,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-73",
+      "Artículo 73. Deber de información."
     ]
   ],
   "orquestas": [
@@ -89559,6 +89637,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "orece": [
@@ -90899,6 +90983,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-16",
       "Artículo 16. Soporte documental o físico y requisitos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "ortesico": [
@@ -91561,6 +91651,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Dirección General."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ordenarlo": [

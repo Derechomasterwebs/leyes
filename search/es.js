@@ -31657,6 +31657,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "especifica": [
@@ -83331,6 +83337,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-52",
       "Artículo 52. Autorización de instalación, de funcionami"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-48",
+      "Artículo 48. Ventas en rebajas."
     ]
   ],
   "escalamiento": [
@@ -92867,6 +92879,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "estimatoria": [
@@ -107865,6 +107883,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-96",
       "Artículo 96. Medidas restrictivas."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades de venta ambulante o no sedent"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
     ]
   ],
   "especificadas": [
@@ -111073,6 +111115,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
     ]
   ],
   "estabilizacion": [
@@ -133731,6 +133779,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Estructuración y funcionamiento de los sist"
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-11",
+      "Artículo 11. Estructuración orgánica."
     ]
   ],
   "escolares": [
@@ -143741,6 +143795,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión presupuestaria."
     ]
   ],
   "estipulado": [
@@ -148193,6 +148253,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-98",
       "Artículo 98. Estructura del estado de ingresos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-18",
+      "Artículo 18. Inventario Forestal del Principado de Astu"
     ]
   ],
   "estimarse": [
@@ -148927,6 +148993,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-93",
       "Artículo 93. De la presunción de existencia de delito o"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
     ]
   ],
   "estipulada": [
@@ -151711,6 +151783,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-60",
       "Artículo 60. Organización de la extinción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-60",
+      "Artículo 60. Organización de la extinción de los incend"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación del Plan."
     ]
   ],
   "estimar": [
@@ -158193,6 +158277,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de ruina."
     ]
   ],
   "estableciera": [
@@ -159193,6 +159283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "estandolo": [
@@ -161459,6 +161555,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
     ]
   ],
   "esperados": [
@@ -166757,6 +166859,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "espumosos": [
@@ -168169,6 +168277,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-13",
       "Artículo 13. Contenidos de consulta."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-19",
+      "Artículo 19. Red ferroviaria."
     ]
   ],
   "esquejes": [
@@ -184443,6 +184563,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades de venta ambulante o no sedent"
     ]
   ],
   "espectadoras": [
@@ -189025,6 +189151,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-48",
+      "Artículo 48. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "espontaneamente": [
@@ -189291,6 +189435,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "estadio": [
@@ -191111,6 +191261,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-26",
       "Artículo 26. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-20",
+      "Artículo 20. De la información sobre los horarios comer"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto de establecimiento comercial."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ],
   "estacionado": [
@@ -192759,6 +192933,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "espontaneo": [
@@ -193389,6 +193569,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunicación institucional en períodos elec"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-69",
+      "Artículo 69. Deberes de colaboración."
     ]
   ],
   "escalonada": [
@@ -195535,6 +195721,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "escojan": [
@@ -197347,6 +197539,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinaciones del Plan."
     ]
   ],
   "estimulantes": [
@@ -201685,6 +201883,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía."
+    ],
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "escolarizarse": [
@@ -202703,6 +202907,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-13",
       "Artículo 13. Paisajes Protegidos."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "estudiados": [
@@ -204791,6 +205001,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-114-bis",
       "Artículo 114 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "estrategicamente": [
@@ -209683,6 +209899,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-92",
       "Artículo 92. Sanciones complementarias en supuestos de "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-18",
+      "Artículo 18. Enajenación, cesión y permuta de bienes de"
     ]
   ],
   "estatuido": [
@@ -213061,6 +213283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-48",
+      "Artículo 48. Usos prohibidos."
     ]
   ],
   "escenica": [
@@ -214893,6 +215121,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-71",
       "Artículo 71. Comisión o comité de recursos."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "escrupulosamente": [
@@ -215903,6 +216137,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "estefano": [
@@ -223693,6 +223933,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "establos": [
@@ -224623,6 +224869,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-74",
+      "Artículo 74. La restauración hidrológico-forestal."
     ]
   ],
   "es010msbt011": [
@@ -225031,6 +225283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-69",
       "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación de la riqueza cinegética."
     ]
   ],
   "escoltas": [
@@ -225807,6 +226065,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "estriadas": [
@@ -226165,6 +226429,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-40",
+      "Artículo 40. Condiciones del título concesional."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ],
   "espesa": [
@@ -226825,6 +227101,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-64",
       "Artículo 64. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-61",
+      "Artículo 61. Suspensión y disolución de los órganos de "
     ]
   ],
   "esparteria": [
@@ -228581,6 +228863,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-39",
       "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "escalable": [
@@ -229523,6 +229823,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-44",
+      "Artículo 44. Sujeción al régimen de contabilidad y pres"
     ]
   ],
   "escapar": [
@@ -230145,6 +230451,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "estresores": [
@@ -232379,6 +232691,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "estanteria": [
@@ -235565,6 +235883,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-11",
       "Artículo 11. Período electoral."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-6",
+      "Artículo 6. Limitaciones y garantías en período elector"
     ]
   ],
   "escondido": [
@@ -238259,6 +238583,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "estacada": [
@@ -238383,6 +238713,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-9",
       "Artículo 9. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-8",
+      "Artículo 8. Características fotométricas de los pavimen"
     ]
   ],
   "espeleismo": [
@@ -239795,6 +240131,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-52",
       "Artículo 52. Salvaguarda y promoción de la lengua."
+    ]
+  ],
+  "espantarla": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ]
 };

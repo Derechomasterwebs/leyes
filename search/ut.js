@@ -18663,6 +18663,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-20",
       "Artículo 20. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-94",
+      "Artículo 94. Sanciones."
     ]
   ],
   "utilizarlas": [
@@ -21063,6 +21069,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-159",
       "Artículo 159. Actuaciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-51",
+      "Artículo 51. Reversión de obras e instalaciones."
     ]
   ],
   "utif": [

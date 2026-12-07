@@ -763,6 +763,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro de Comerciantes y Actividades Com"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Riojano de Comercio."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-68",
+      "Artículo 68. Principios ordenadores."
     ]
   ],
   "lecho": [
@@ -1209,6 +1227,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-23",
+      "Artículo 23. Ejecución de obras en la zona de servicio "
     ]
   ],
   "les": [
@@ -14709,6 +14733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-57",
       "Artículo 57. Depósito de las muestras."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y acuerdos."
     ]
   ],
   "lenguaje": [
@@ -32211,6 +32241,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Del nombramiento."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-26",
+      "Artículo 26. Consolidación de grado a ex parlamentarios"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-27",
+      "Artículo 27. Consolidación de complemento de personal l"
+    ],
+    [
+      "BOE-A-2005-655",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración del mandato de los miembros."
     ]
   ],
   "legitimos": [
@@ -36439,6 +36487,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-66",
+      "Artículo 66. Limitaciones de actividades."
     ]
   ],
   "levantarse": [
@@ -37453,6 +37513,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "legitimado": [
@@ -49777,6 +49855,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-108",
       "Artículo 108. Recepción de los bienes."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-26",
+      "Artículo 26. Potestad de inspección y control."
     ]
   ],
   "legatarios": [
@@ -53761,6 +53845,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "legislado": [
@@ -54365,6 +54467,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-15",
+      "Artículo 15. Recursos económicos."
     ]
   ],
   "legitiman": [
@@ -57113,6 +57221,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-39",
       "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-36",
+      "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
     ]
   ],
   "lenosas": [
@@ -60335,6 +60461,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-36",
+      "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
     ]
   ],
   "ley38": [
@@ -62327,6 +62459,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-37",
       "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorización."
     ]
   ],
   "lema": [
@@ -66527,6 +66665,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-56",
       "Artículo 56. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
     ]
   ],
   "leguminosa": [

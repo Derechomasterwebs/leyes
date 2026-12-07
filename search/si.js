@@ -23903,6 +23903,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-51",
       "Artículo 51. Composición y cargos del órgano de gobiern"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
     ]
   ],
   "silvestre": [
@@ -35347,6 +35353,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-57",
       "Artículo 57. Consejo Aragonés de Consumo."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "similar": [
@@ -36845,6 +36857,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-29",
       "Artículo 29. Cruce de las vías pecuarias por una vía pú"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-13",
+      "Artículo 13. Dictámenes."
     ]
   ],
   "sindicato": [
@@ -39127,6 +39145,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-30",
       "Artículo 30. Reclamaciones económico-administrativas."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-44",
+      "Artículo 44. Artículos promocionados."
     ]
   ],
   "singularmente": [
@@ -48817,6 +48841,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-7",
+      "Artículo 7. Áreas del Plan de Ordenación del Litoral."
     ]
   ],
   "situa": [
@@ -56793,6 +56823,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-39",
       "Artículo 39. Subvenciones a la transformación y comerci"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-55",
+      "Artículo 55. Mejoras y fondo de mejoras."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "sindic": [
@@ -58483,6 +58543,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Altos cargos de especial relieve institucio"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
     ]
   ],
   "sindicatura": [
@@ -60861,6 +60927,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Personal interino."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-74",
+      "Artículo 74. Deber de secreto."
     ]
   ],
   "simplificados": [
@@ -71617,6 +71689,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-15",
+      "Artículo 15. Ventas a pérdida."
     ]
   ],
   "sistemicos": [
@@ -73229,6 +73307,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-65",
       "Artículo 65. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "sillas": [
@@ -75075,6 +75159,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-6",
+      "Artículo 6. Limitaciones y garantías en período elector"
     ]
   ],
   "signo": [
@@ -76993,6 +77083,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "singularizados": [
@@ -77705,6 +77801,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento para la actualización del ámb"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title7",
+      "art-61",
+      "Artículo 61. Reserva de suelo litoral."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title7",
+      "art-62",
+      "Artículo 62. Derechos de tanteo y retracto."
     ]
   ],
   "sistematicamente": [
@@ -80149,6 +80269,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "sientan": [
@@ -84413,6 +84539,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "sitges": [
@@ -87491,6 +87623,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-36",
       "Artículo 36. Mapa de Servicios Sociales de la Comunidad"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-18",
+      "Artículo 18. Inventario Forestal del Principado de Astu"
     ]
   ],
   "silvicola": [
@@ -87613,6 +87751,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-14",
       "Artículo 14. Pastos permanentes."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-84",
+      "Artículo 84. Fines preferentes."
     ]
   ],
   "significara": [
@@ -89839,6 +89989,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. De la Secretaría General de la Presidencia"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-26",
+      "Artículo 26. El Plan de Estadística de La Rioja. Defini"
     ]
   ],
   "sistematicas": [
@@ -93129,6 +93285,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-28",
+      "Artículo 28. Usos autorizables con carácter general."
     ]
   ],
   "siguiera": [
@@ -94187,6 +94355,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-186",
       "Artículo 186. Situación de los fondos de los entes públ"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "sistematizar": [
@@ -94449,6 +94623,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-38",
       "Artículo 38. Registro de prestadores de servicios de co"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-42",
+      "Artículo 42. Concesiones de dominio público portuario p"
     ]
   ],
   "sidra": [
@@ -95361,6 +95541,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-80",
+      "Artículo 80. Registro de Cooperativas, Empresas e Indus"
     ]
   ],
   "silicatos": [
@@ -100597,6 +100783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "sintonia": [
@@ -100677,6 +100869,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-18",
       "Artículo 18. Normas específicas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-31",
+      "Artículo 31. Reservas valencianas de caza."
     ]
   ],
   "sirviendoles": [

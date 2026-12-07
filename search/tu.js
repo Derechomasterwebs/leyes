@@ -17847,6 +17847,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-31",
       "Artículo 31. Subvenciones destinadas a favorecer la aut"
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "turistico": [
@@ -22119,6 +22125,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
     ]
   ],
   "tutelando": [
@@ -22175,6 +22187,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
     ]
   ],
   "turistica": [
@@ -24425,6 +24443,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-14",
       "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "turnados": [

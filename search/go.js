@@ -3145,6 +3145,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-4",
       "Artículo 4. Creación."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "gozar": [

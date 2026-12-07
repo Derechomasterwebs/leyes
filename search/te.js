@@ -44777,6 +44777,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-17",
       "Artículo 17. De los grupos de trabajo del Consejo Galle"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento."
     ]
   ],
   "tercio": [
@@ -62155,6 +62161,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
     [
       "BOE-A-2008-13685",
       "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
       "art-61",
       "Artículo 61. Trabajos de extinción."
     ]
@@ -84911,6 +84923,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-25",
       "Artículo 25. Acceso social."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title4",
+      "art-25",
+      "Artículo 25. Asistencia de expertos."
     ]
   ],
   "termica": [
@@ -93249,6 +93267,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-66",
+      "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-19",
+      "Artículo 19. Pago del justiprecio y adjudicación de par"
     ]
   ],
   "templo": [
@@ -97595,6 +97625,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-33",
       "Artículo 33. Medios financieros."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "terna": [
@@ -104143,6 +104179,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Tipos de resultados."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de gran establecimiento comercial"
     ]
   ],
   "tensiones": [
@@ -110659,6 +110701,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-43",
       "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-17",
+      "Artículo 17. Suministro y transporte de energía."
     ]
   ],
   "tendria": [
@@ -123125,6 +123173,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-45",
       "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "tecnologos": [
@@ -125385,6 +125439,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-247",
       "Artículo 247."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-18",
+      "Artículo 18. Enajenación, cesión y permuta de bienes de"
     ]
   ],
   "testimoniados": [
@@ -125973,6 +126033,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones y modalidades."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto de establecimiento comercial."
     ]
   ],
   "telescopicas": [
@@ -126479,6 +126545,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-8",
+      "Artículo 8. Características fotométricas de los pavimen"
     ]
   ],
   "tenazas": [
@@ -127915,6 +127987,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
     ]
   ],
   "terremoto": [
@@ -133389,6 +133467,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el ejercicio de la profesió"
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "tensores": [
@@ -135223,6 +135325,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title3",
+      "art-25",
+      "Artículo 25. Estructura y contenido."
     ]
   ],
   "teschen": [
@@ -136029,6 +136137,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-34",
       "Artículo 34. Composición de la Comisión de Garantías de"
+    ],
+    [
+      "BOE-A-2004-19124",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2004-19124",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones con la Administración Autonómica"
     ]
   ],
   "temperature": [
@@ -138417,6 +138537,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-28",
       "Artículo 28. Zonas rurales naturalizadas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "tejon": [
@@ -138801,6 +138927,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el ejercicio de la profesió"
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
     ]
   ],
   "temporeras": [
@@ -139487,6 +139619,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas para locales de pública concurrenci"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
     ]
   ],
   "testatoria": [
@@ -139617,6 +139755,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-82",
       "Artículo 82. Competencia para otorgar autorizaciones y "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-65",
+      "Artículo 65. Registro Oficial de Actividades Fe­riales."
     ]
   ],
   "telares": [
@@ -139625,6 +139769,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-148",
       "Artículo 148. Medidas cautelares."
+    ]
+  ],
+  "terapeu": [
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ]
+  ],
+  "tecnicosanitarios": [
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ]
+  ],
+  "terrazgos": [
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ]
 };

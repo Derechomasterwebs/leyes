@@ -3563,6 +3563,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-45",
       "Artículo 45. De la producción forestal."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-36",
+      "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-46",
+      "Artículo 46. Determinación de los aprovechamientos comu"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "fraccion": [
@@ -8909,6 +8927,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "francas": [
@@ -11507,6 +11537,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-41",
       "Artículo 41. Transferencias a los Archivos Centrales."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "fraccionadas": [
@@ -13663,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-40",
       "Artículo 40. Tarifas."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "frio": [
@@ -16295,6 +16337,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-31",
       "Artículo 31. Planificación territorial."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-35",
+      "Artículo 35. Deber de fomento."
     ]
   ],
   "frutas": [
@@ -23347,6 +23395,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-24",
       "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-35",
+      "Artículo 35. Deber de fomento."
     ]
   ],
   "frustrar": [
@@ -23481,6 +23535,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-72",
       "Artículo 72. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-12",
+      "Artículo 12. Documentación de la actuación inspectora."
     ]
   ],
   "fraccionamiento": [
@@ -24817,6 +24877,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-80",
       "Artículo 80. Aplicación de derechos y obligaciones al p"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "fraccionamientos": [
@@ -29951,6 +30017,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Reservas Naturales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "franquicias": [
@@ -31021,6 +31093,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-15",
+      "Artículo 15. Pieza de caza."
     ]
   ],
   "fruta": [
@@ -34363,6 +34441,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Hipódromos, canódromos y frontones."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "francobordo": [
@@ -35979,6 +36063,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35",
       "Artículo 35. Los inspectores de consumo."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-8",
+      "Artículo 8. Forma de realización de las actuaciones ins"
     ]
   ],
   "fracasadas": [
@@ -35995,6 +36085,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "frr": [
@@ -36543,6 +36639,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title4",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
     ]
   ],
   "franquiciadores": [
@@ -36601,6 +36703,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ]
+  ],
+  "franquiciadoras": [
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-74",
+      "Artículo 74. Calificación y graduación de las infraccio"
     ]
   ]
 };

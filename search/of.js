@@ -13815,6 +13815,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-31",
       "Artículo 31. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-48",
+      "Artículo 48. Ventas en rebajas."
     ]
   ],
   "ofrecerse": [
@@ -15753,6 +15759,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-38",
       "Artículo 38. Información relativa al sistema sanitario "
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title5",
+      "art-17",
+      "Artículo 17. Modificación parcial de la Ley 11/1998, de"
     ]
   ],
   "ofertar": [
@@ -16625,6 +16637,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-30",
       "Artículo 30. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-15",
+      "Artículo 15. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-56",
+      "Artículo 56. Requisitos de los comerciantes dedicados a"
     ]
   ],
   "ofrecido": [
@@ -28083,6 +28107,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-40",
+      "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "ofreciese": [
@@ -28965,6 +29001,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad y difusión de las estadísticas "
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title7",
+      "art-99",
+      "Artículo 99. Funciones."
     ]
   ],
   "ofrecerla": [
@@ -30841,6 +30889,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title23",
       "art-564",
       "Artículo 564."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-11",
+      "Artículo 11. Duración del mandato y pérdida de la condi"
     ]
   ],
   "ofrecimientos": [

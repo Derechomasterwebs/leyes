@@ -7459,6 +7459,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-103",
       "Artículo 103. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-55",
+      "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-62",
+      "Artículo 62. Composición y nombramiento."
     ]
   ],
   "nulo": [
@@ -21019,6 +21031,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos de gobierno y dirección."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "nutren": [
@@ -25965,6 +25989,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-211",
       "Artículo 211."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "numerara": [
@@ -28533,6 +28563,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-44",
       "Artículo 44. Fondo para la gestión de la pesca en aguas"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title5",
+      "art-15",
+      "Artículo 15. Fondo económico."
     ]
   ],
   "nucleido": [

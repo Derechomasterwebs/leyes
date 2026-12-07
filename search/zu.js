@@ -548,5 +548,21 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
     ]
+  ],
+  "zurita": [
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ]
+  ],
+  "zurito": [
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-51",
+      "Artículo 51. Palomares industriales."
+    ]
   ]
 };

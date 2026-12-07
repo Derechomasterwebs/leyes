@@ -10829,6 +10829,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-28",
+      "Artículo 28. Usos autorizables con carácter general."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección Ecológica."
     ]
   ],
   "etias": [
@@ -16711,6 +16723,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-48",
       "Artículo 48. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto."
     ]
   ],
   "eta": [

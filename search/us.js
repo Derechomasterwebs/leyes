@@ -12749,6 +12749,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-43",
       "Artículo 43. Deberes y derechos del titular de la licen"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "usual": [
@@ -13847,6 +13859,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Consulta y carácter del dictamen."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title1",
+      "art-3",
+      "Artículo 3. Función consultiva."
     ]
   ],
   "usurarios": [
@@ -16027,6 +16045,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-59",
       "Artículo 59. Adquisición por usucapión, accesión u ocup"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-12",
+      "Artículo 12. Montes patrimoniales."
     ]
   ],
   "usuj": [

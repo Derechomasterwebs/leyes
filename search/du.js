@@ -5387,6 +5387,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-94",
+      "Artículo 94. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
     ]
   ],
   "dudas": [
@@ -6591,6 +6603,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "duradero": [
@@ -12803,6 +12821,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-22",
       "Artículo 22. Promoción profesional."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 12/2001, de"
     ]
   ],
   "duplicadas": [
@@ -14923,6 +14947,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-39",
       "Artículo 39. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "duplicaran": [
@@ -16911,6 +16941,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitudes de derechos mineros en zonas d"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "duplique": [
@@ -17125,6 +17161,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-32",
       "Artículo 32. La actividad estadística no incluida en el"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-28",
+      "Artículo 28. Aprobación de operaciones estadísticas no "
     ]
   ],
   "duros": [
@@ -18977,6 +19019,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-18",
       "Artículo 18. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones y servicios."
     ]
   ],
   "dup": [
@@ -19383,6 +19431,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "dulas": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ]
 };

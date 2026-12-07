@@ -17597,6 +17597,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-52",
       "Artículo 52. De la potestad reglamentaria."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title5",
+      "art-17",
+      "Artículo 17. Imposibilidad de ocupar altos cargos."
     ]
   ],
   "tir": [
@@ -19019,6 +19025,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades de venta ambulante o no sedent"
     ]
   ],
   "tiendan": [
@@ -19879,6 +19897,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-127",
       "Artículo 127. Gestión patrimonial de los edificios admi"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-84",
+      "Artículo 84. Fines preferentes."
     ]
   ],
   "ticu": [
@@ -22219,6 +22243,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-99",
       "Artículo 99. Prescripción."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "tipicos": [
@@ -22383,6 +22413,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido del documento específico de Cons"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-31",
+      "Artículo 31. Información sobre mercadillos."
     ]
   ],
   "tic": [
@@ -30347,6 +30383,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-43",
       "Artículo 43. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "titularidades": [
@@ -31721,6 +31775,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "tiro": [
@@ -32209,6 +32269,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-47",
       "Artículo 47. Caza de especies migratorias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "titeres": [
@@ -35029,6 +35101,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección Ecológica."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-33",
+      "Artículo 33. Áreas de Interés Paisajístico."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios generales de desarrollo urbaníst"
     ]
   ],
   "tica": [

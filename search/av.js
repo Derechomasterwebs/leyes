@@ -357,6 +357,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-12",
       "Artículo 12. La delimitación de los espacios y usos por"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Cantabria."
     ]
   ],
   "avales": [
@@ -4093,6 +4099,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Catálogo Canario de Especi"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "avocacion": [
@@ -5181,6 +5193,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-207",
       "Artículo 207. Control de las operaciones avaladas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-65",
+      "Artículo 65. Retirada y devolución de las armas y medio"
     ]
   ],
   "avalados": [
@@ -6183,6 +6201,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-210",
       "Artículo 210. Avales de entidades públicas."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-34",
+      "Artículo 34. Presentación y proclamación de candidatura"
     ]
   ],
   "avalar": [
@@ -15429,6 +15453,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-59",
       "Artículo 59. Detección y obligación de aviso."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-63",
+      "Artículo 63. Obligación de aviso."
     ]
   ],
   "avenencia": [
@@ -20716,6 +20746,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
     ],
     [
       "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19121",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19124",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."

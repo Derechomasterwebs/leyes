@@ -1393,6 +1393,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
     ]
   ],
   "uvvis": [

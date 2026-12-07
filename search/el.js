@@ -7391,6 +7391,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Régimen de protección."
+    ],
+    [
+      "BOE-A-2005-655",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
     ]
   ],
   "elaboracion": [
@@ -28789,6 +28795,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-43",
+      "Artículo 43. Publicidad."
     ]
   ],
   "elegiran": [
@@ -29643,6 +29655,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. El Pleno."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "electorales": [
@@ -47055,6 +47079,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de elegibilidad y ejercicio del"
     ]
   ],
   "elija": [
@@ -48451,6 +48481,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-90",
       "Artículo 90. Servicios especiales."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-ter",
+      "Artículo 10 ter. Retribuciones del personal alto cargo "
     ]
   ],
   "elaborarlo": [
@@ -53951,6 +53993,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Órgano de administración y representación."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-63",
+      "Artículo 63. Funciones."
     ]
   ],
   "electas": [
@@ -54157,6 +54205,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Portaestandarte y personalidades electas."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "electo": [
@@ -54765,6 +54819,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
     ]
   ],
   "eliminatorias": [
@@ -59217,6 +59277,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de elegibilidad y ejercicio del"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-34",
+      "Artículo 34. Cese."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de miembro del ple"
     ]
   ],
   "elusion": [
@@ -61567,6 +61645,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. La Gerencia."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-13",
+      "Artículo 13. El Pleno."
     ]
   ],
   "elevarla": [
@@ -64901,6 +64985,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad y difusión de las estadísticas "
     ]
   ],
   "electromovilidad": [
@@ -66867,6 +66957,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Atribuciones como representante supremo de "
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "elche": [
@@ -67829,6 +67925,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de elegibilidad y ejercicio del"
     ]
   ],
   "elisa": [
@@ -68045,6 +68147,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-56",
       "Artículo 56. Demarcaciones territoriales de las cámaras"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de demarcaciones territoriale"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas comunes para los procedimientos de "
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-33",
+      "Artículo 33. Juntas electorales."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-34",
+      "Artículo 34. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-59",
+      "Artículo 59. Reclamaciones y recursos."
     ]
   ],
   "elimina": [
@@ -69303,6 +69435,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-93",
       "Artículo 93. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
     ]
   ],
   "elaeis": [
@@ -69845,6 +69983,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-46",
+      "Artículo 46. Elaboración y aprobación de los presupuest"
     ]
   ],
   "elaborasen": [
@@ -70617,6 +70761,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "elastico": [
@@ -70889,6 +71039,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Sección de Estudios e Informes."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "elb": [
@@ -71183,6 +71339,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "elec": [

@@ -30229,6 +30229,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-17",
       "Articulo 17. Reservas de la Biosfera."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-1",
+      "Artículo 1. Red Natural de Aragón."
     ]
   ],
   "bilbao": [

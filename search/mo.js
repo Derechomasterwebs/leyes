@@ -5893,6 +5893,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title3",
+      "art-8",
+      "Artículo 8. Dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-31",
+      "Artículo 31. Contratos para la prestación de servicios "
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ],
   "movimientos": [
@@ -37541,6 +37559,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. Presidente y Vicepresidente."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de la Presidencia."
     ]
   ],
   "motivar": [
@@ -40217,6 +40247,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-4",
       "Artículo 4. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ],
   "montante": [
@@ -48633,6 +48669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title1",
+      "art-5",
+      "Artículo 5. Protectorado público."
     ]
   ],
   "moral": [
@@ -51821,6 +51863,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "modifiquen": [
@@ -53187,6 +53235,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos de las máquinas expendedoras."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto."
     ]
   ],
   "mobiliarios": [
@@ -55647,6 +55701,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Cumplimiento de las instrucciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-47",
+      "Artículo 47. Revisiones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-57",
+      "Artículo 57. Denuncias."
     ]
   ],
   "movilizarlo": [
@@ -57843,6 +57909,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-65",
       "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "morosidad": [
@@ -70575,6 +70647,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "morado": [
@@ -73891,6 +73975,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Prórroga de concesiones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "moratorias": [
@@ -84711,6 +84801,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "modulaciones": [
@@ -87539,6 +87635,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-42",
+      "Artículo 42. Accesos rodados."
     ]
   ],
   "modificandolas": [
@@ -88815,6 +88917,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-4",
       "Artículo 4. De los usuarios."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "montadores": [
@@ -89299,6 +89407,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios generales de desarrollo urbaníst"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen de los crecimientos urbanísticos e"
     ]
   ],
   "modificarlas": [
@@ -89627,6 +89753,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-48",
+      "Artículo 48. Usos prohibidos."
     ]
   ],
   "modificare": [
@@ -92227,6 +92359,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la calidad del vino."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "motociclismo": [
@@ -93155,6 +93293,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. La Red de Carreteras del Principado de Astu"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "monitorizada": [
@@ -95059,6 +95203,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-34",
       "Artículo 34. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "molestarlos": [
@@ -96163,6 +96313,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de los planes hidrológicos y red "
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Plan de Ordenación del Litora"
     ]
   ],
   "molinos": [
@@ -100521,6 +100677,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
     ]
   ],
   "momentaneo": [
@@ -102095,6 +102257,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "mon": [
@@ -103501,6 +103669,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "monteria": [
@@ -105041,6 +105221,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-124",
       "Artículo 124. Efectos y extinción."
+    ]
+  ],
+  "mod": [
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ]
 };

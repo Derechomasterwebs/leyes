@@ -17009,6 +17009,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades de venta ambulante o no sedent"
     ]
   ],
   "ochenta": [
@@ -25059,6 +25065,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-15",
       "Artículo 15. Carácter vinculante de la publicidad."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-33",
+      "Artículo 33. Áreas de Interés Paisajístico."
     ]
   ],
   "ocultarlos": [
@@ -28113,6 +28125,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "occitano": [
@@ -30671,6 +30707,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-44",
       "Artículo 44. Incorporación y baja."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
     ]
   ],
   "octiesdecies": [
@@ -32425,6 +32467,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Los letrados."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-17",
+      "Artículo 17. Vicepresidencia y secretaría."
     ]
   ],
   "ocuparen": [
@@ -40367,6 +40415,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Desarrollo de actividades privadas tras"
     ]
   ],
   "octavilla": [
@@ -41679,6 +41733,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-39",
       "Artículo 39. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-24",
+      "Artículo 24. Asignación económica a ex altos cargos."
     ]
   ],
   "ochos": [
@@ -41941,6 +42001,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-5",
+      "Artículo 5. Inscripción."
     ]
   ],
   "ocasionase": [
@@ -42815,6 +42881,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
     ]
   ],
   "ocasionaria": [

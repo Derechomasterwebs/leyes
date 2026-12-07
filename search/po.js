@@ -34005,6 +34005,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "porcion": [
@@ -48813,6 +48819,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-11",
       "Artículo 11. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-63",
+      "Artículo 63. Funciones."
     ]
   ],
   "portavoces": [
@@ -49649,6 +49661,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-43",
       "Artículo 43. De la relación ordinaria entre la Asamblea"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Retribuciones del personal alto cargo "
     ]
   ],
   "ponderandose": [
@@ -51955,6 +51973,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-41",
       "Artículo 41. Comité Ético de Investigación Clínica Auto"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
     ]
   ],
   "portados": [
@@ -53581,6 +53605,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-65",
+      "Artículo 65. Retirada y devolución de las armas y medio"
     ]
   ],
   "potenciara": [
@@ -64839,6 +64869,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-98",
       "Artículo 98. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-5",
+      "Artículo 5. Inscripción."
     ]
   ],
   "ponderara": [
@@ -65501,6 +65537,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-28",
       "Artículo 28. De la difusión de los resultados específic"
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de contratación."
     ]
   ],
   "ponerse": [
@@ -82325,6 +82367,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-71",
       "Artículo 71. Resolución y formalización."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-27",
+      "Artículo 27. Del régimen de autorización de grandes est"
     ]
   ],
   "postor": [
@@ -85717,6 +85765,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-33",
       "Artículo 33. Uso propio."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
     ]
   ],
   "potencia": [
@@ -92911,6 +92965,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-30",
       "Artículo 30. Cooperación en materia urbanística."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "potenciaran": [
@@ -96131,6 +96197,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-37",
       "Artículo 37. Concepto de venta directa."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-46",
+      "Artículo 46. Determinación de los aprovechamientos comu"
     ]
   ],
   "poblacional": [
@@ -103335,6 +103407,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-46",
       "Artículo 46. Atribución por mitad de los bienes poseído"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-21",
+      "Artículo 21. Recuperación de la posesión."
     ]
   ],
   "poseidas": [
@@ -105735,6 +105813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "portamerica": [
@@ -105987,6 +106071,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulares."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-21",
+      "Artículo 21. Recuperación de la posesión."
     ]
   ],
   "portadas": [
@@ -106485,6 +106575,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-27",
       "Artículo 27. Constitución."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
     ]
   ],
   "pondere": [
@@ -110865,6 +110967,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-60",
       "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-10",
+      "Artículo 10. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-21",
+      "Artículo 21. Recuperación de la posesión."
     ]
   ],
   "poseyera": [
@@ -113997,6 +114111,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. Limitaciones a la circulación de vegetales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "poliuretano": [
@@ -116779,6 +116899,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-21",
       "Artículo 21. Protocolos de los medios de comunicación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
     ]
   ],
   "poderdantes": [
@@ -117743,6 +117869,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-62",
       "Artículo 62. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-13",
+      "Artículo 13. Dictámenes."
     ]
   ],
   "posidonia": [
@@ -119415,6 +119553,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "poquer": [
@@ -120831,6 +120975,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-28",
       "Artículo 28. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los puertos de Cantabri"
     ]
   ],
   "poseeran": [
@@ -127155,6 +127305,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-95",
       "Artículo 95. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-26",
+      "Artículo 26. Efectos de la aprobación del deslinde."
     ]
   ],
   "portadora": [
@@ -129873,6 +130029,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-42",
       "Artículo 42. Movimientos de tierras y explanaciones, de"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "poseerlas": [
@@ -131379,6 +131541,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-22",
+      "Artículo 22. Cerramientos."
     ]
   ],
   "pornograficos": [
@@ -131727,6 +131895,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title11",
       "art-77",
       "Artículo 77. Vigilantes de pesca."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-56",
+      "Artículo 56. Guarda jurado de caza."
     ]
   ],
   "poseyesen": [
@@ -134139,6 +134313,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "postadoptivas": [
@@ -135295,6 +135475,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
     ]
   ],
   "postcontroles": [
@@ -136179,6 +136365,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "pornogafico": [

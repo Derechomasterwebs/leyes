@@ -7229,6 +7229,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-3",
+      "Artículo 3. Dedicación exclusiva."
     ]
   ],
   "ecologia": [
@@ -8965,6 +8971,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-31",
       "Artículo 31. Combustibles menos contaminantes. Eco-taxi"
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title4",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
     ]
   ],
   "ecologicas": [
@@ -10831,6 +10843,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. De las cooperativas de consumidores y usuar"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperativas de consumidores y usuarios."
     ]
   ],
   "ecologicamente": [
@@ -10923,6 +10941,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "eclesiasticas": [
@@ -13003,6 +13027,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-62",
       "Artículo 62. Repoblaciones piscícolas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "economistas": [

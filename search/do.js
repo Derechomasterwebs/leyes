@@ -24689,6 +24689,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-74",
+      "Artículo 74. Calificación y graduación de las infraccio"
     ]
   ],
   "domingo": [
@@ -37951,6 +37963,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-42",
       "Artículo 42. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-12",
+      "Artículo 12. Documentación de la actuación inspectora."
     ]
   ],
   "doloso": [
@@ -45025,6 +45043,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Destino de ingresos."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen económico."
     ]
   ],
   "documenten": [
@@ -45555,6 +45585,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones relativas al tipo impositivo"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
     ]
   ],
   "dominante": [
@@ -51695,6 +51731,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-104",
+      "Artículo 104. Comunidad privada."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-122",
+      "Artículo 122. Expropiación."
     ]
   ],
   "dominada": [
@@ -52295,6 +52343,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación del Colegio Profesional"
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones con la Administración Autonómica"
     ]
   ],
   "doctoras": [
@@ -52707,6 +52767,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-50",
       "Artículo 50. Requisitos generales para el ingreso."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de elegibilidad y ejercicio del"
     ]
   ],
   "domesticos": [
@@ -53749,6 +53821,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ],
   "donatario": [
@@ -57171,6 +57249,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-35",
       "Artículo 35. Facultades de los inspectores fitosanitari"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-34",
+      "Artículo 34. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
     ]
   ],
   "domina": [
@@ -60079,6 +60169,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Registro de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "dote": [
@@ -62961,6 +63063,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-52",
       "Artículo 52. Régimen jurídico de los actos del Registro"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "dorado": [
@@ -64547,6 +64661,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "domain": [
@@ -65909,6 +66029,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "dorso": [
@@ -66189,6 +66315,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-18",
       "Artículo 18. El Secretario General."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "domicliaria": [
@@ -71975,6 +72107,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-61",
       "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
     ]
   ],
   "doblar": [
@@ -72363,6 +72501,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "dobermann": [

@@ -93,6 +93,18 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación y modificación de instalaciones y "
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
     ]
   ],
   "aquatic": [

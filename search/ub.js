@@ -4407,6 +4407,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-36",
       "Artículo 36. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Procedimiento de concesión de la licen"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-33",
+      "Artículo 33. Áreas de Interés Paisajístico."
     ]
   ],
   "ubicaciones": [
@@ -4949,6 +4967,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-70",
       "Artículo 70. Clases de autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ],
   "ubiquen": [
@@ -8073,6 +8097,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-46",
       "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "ubicado": [
@@ -9891,6 +9921,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorización."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-28",
+      "Artículo 28. Usos autorizables con carácter general."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones y servicios."
     ]
   ],
   "ubicara": [
@@ -10235,6 +10283,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-20",
       "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y adscripción."
     ]
   ],
   "ubl": [

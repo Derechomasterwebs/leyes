@@ -48489,6 +48489,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-46",
       "Artículo 46. Modos de adquirir y contratos privados."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-31",
+      "Artículo 31. Contratos para la prestación de servicios "
     ]
   ],
   "examen": [
@@ -61639,6 +61645,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. El proyecto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-75",
+      "Artículo 75. De las sanciones."
     ]
   ],
   "externo": [
@@ -103859,6 +103871,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Cotos particulares."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title4",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-35",
+      "Artículo 35. Deber de fomento."
     ]
   ],
   "excluida": [
@@ -119493,6 +119523,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-91",
       "Artículo 91. Finalidades de la regulación de la publici"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-34",
+      "Artículo 34. Deber de caza ordenada."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
     ]
   ],
   "existiendo": [
@@ -121175,6 +121217,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-36",
       "Artículo 36. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-52",
+      "Artículo 52. Ventas en liquidación."
     ]
   ],
   "extinguirse": [
@@ -124691,6 +124739,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-42",
       "Artículo 42. Causas y formas de extinción."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-42",
+      "Artículo 42. Concesiones de dominio público portuario p"
     ]
   ],
   "expondra": [
@@ -139483,6 +139537,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-59",
       "Artículo 59. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-51",
+      "Artículo 51. Reversión de obras e instalaciones."
     ]
   ],
   "excluido": [
@@ -143201,6 +143261,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-111",
       "Artículo 111. Presunción de veracidad."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title3",
+      "art-12",
+      "Artículo 12. Aportación económica en caso de extensión "
     ]
   ],
   "examinarse": [
@@ -155937,6 +156003,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-51",
       "Artículo 51. Minas y canteras."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-126",
+      "Artículo 126. Declaración de estado de grave abandono o"
     ]
   ],
   "expropiaciones": [
@@ -161521,6 +161593,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Encomiendas de gestión a las empresas públi"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title6",
+      "art-54",
+      "Artículo 54. La presidencia."
     ]
   ],
   "extrajudicialmente": [
@@ -163501,6 +163579,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-37",
       "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-15",
+      "Artículo 15. Proyecto de fusión."
     ]
   ],
   "expedidas": [
@@ -175641,6 +175725,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-97",
       "Artículo 97. Destino de las obras a la extinción del tí"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
     ]
   ],
   "externalizar": [
@@ -185113,6 +185203,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-64",
       "Artículo 64. Intervención de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-3",
+      "Artículo 3. Destino y otras condiciones de las vivienda"
     ]
   ],
   "eximirse": [
@@ -188799,6 +188895,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-78",
       "Artículo 78. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-87",
+      "Artículo 87. Incentivos por las externalidades ambienta"
     ]
   ],
   "excluirla": [
@@ -191917,6 +192019,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-49",
       "Artículo 49. Horario mínimo."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
     ]
   ],
   "explotados": [
@@ -193281,6 +193389,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-19",
+      "Artículo 19. Pago del justiprecio y adjudicación de par"
     ]
   ],
   "expirar": [
@@ -195815,6 +195929,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-14",
       "Artículo 14. Formación en comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title3",
+      "art-15",
+      "Artículo 15. Memoria anual."
     ]
   ],
   "excluyente": [
@@ -202255,6 +202375,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-14",
       "Artículo 14. Control económico y memoria."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-60",
+      "Artículo 60. Ferias y exposiciones oficiales."
     ]
   ],
   "exportados": [
@@ -213361,6 +213493,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-17",
+      "Artículo 17. Destino de patrimonios públicos de suelo a"
     ]
   ],
   "exconyuge": [
@@ -214281,6 +214419,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbito de actuación de las Administraciones"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
     ]
   ],
   "expuesta": [
@@ -215093,6 +215237,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-30",
       "Artículo 30. De los socios colaboradores."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-111",
+      "Artículo 111. La Asamblea General de Comuneros."
     ]
   ],
   "expulsada": [
@@ -224647,6 +224797,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-53",
       "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-18",
+      "Artículo 18. Inscripción."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidad fundadora."
     ]
   ],
   "expira": [
@@ -228125,6 +228287,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-46",
       "Artículo 46. De las prescripciones técnico-facultativas"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-16",
+      "Artículo 16. Contenido del Catálogo de Montes de Utilid"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-61",
+      "Artículo 61. Órganos competentes."
     ]
   ],
   "extralimitacion": [
@@ -235113,6 +235287,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-96",
       "Artículo 96. Criterios de exclusión de solicitudes."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "examinando": [
@@ -237259,6 +237439,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de riesgos."
     ]
   ],
   "exceden": [
@@ -237579,6 +237765,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-42",
+      "Artículo 42. Subvenciones y donaciones."
     ]
   ],
   "excesivos": [
@@ -238127,6 +238325,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-20",
       "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "exigirsele": [
@@ -238371,6 +238575,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Educación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "expidiesen": [
@@ -241783,6 +241993,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-50",
       "Artículo 50. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-54",
+      "Artículo 54. Ventas de saldo."
     ]
   ],
   "extrapresupuestario": [
@@ -245053,6 +245269,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-68",
       "Artículo 68. Visitas de inspección."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-9",
+      "Artículo 9. Visitas de inspección."
     ]
   ],
   "explicitados": [
@@ -250347,6 +250569,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-49",
       "Artículo 49. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
     ]
   ],
   "exhiba": [
@@ -251435,6 +251663,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación de solicitudes e inicio de la"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-39",
+      "Artículo 39. Concesiones."
     ]
   ],
   "extraprocesalmente": [
@@ -253271,6 +253505,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Acción humanitaria."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-21",
+      "Artículo 21. Atribuciones."
     ]
   ],
   "extremadamente": [
@@ -254557,6 +254797,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-52",
       "Artículo 52. La jubilación."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "excederse": [
@@ -255651,6 +255897,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-57",
       "Artículo 57. Vertidos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-20",
+      "Artículo 20. Residuos."
     ]
   ],
   "expropiatorio": [
@@ -260689,6 +260947,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-101",
       "Artículo 101. Reserva demanial."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los puertos de Cantabri"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas de control."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title7",
+      "art-61",
+      "Artículo 61. Reserva de suelo litoral."
     ]
   ],
   "exteriormente": [
@@ -263407,6 +263683,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "excepcionalidades": [
@@ -265475,6 +265757,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos geológicos."
     ]
   ],
   "excusar": [
@@ -267131,6 +267419,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-47",
+      "Artículo 47. Otras actividades."
     ]
   ],
   "extraviados": [
@@ -269237,6 +269537,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-54",
       "Artículo 54. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
     ]
   ],
   "existia": [
@@ -271805,6 +272111,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-98",
       "Artículo 98. Objetivos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "extracomunitarios": [
@@ -272947,6 +273259,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-52",
       "Artículo 52. Competencia."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-18",
+      "Artículo 18. Enajenación, cesión y permuta de bienes de"
     ]
   ],
   "expresasen": [
@@ -285809,6 +286127,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "excavar": [
@@ -289985,6 +290309,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-112",
       "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-71",
+      "Artículo 71. Del personal de la inspección."
     ]
   ],
   "expectante": [
@@ -290317,6 +290647,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-93",
       "Artículo 93. Condiciones de la concesión."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección Litoral."
     ]
   ],
   "expirase": [
@@ -290577,6 +290919,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-27",
       "Artículo 27. Modos de explotación."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-42",
+      "Artículo 42. Concesiones de dominio público portuario p"
     ]
   ],
   "explotarlo": [
@@ -292425,6 +292773,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-110",
+      "Artículo 110. Resolución de clasificación."
     ]
   ],
   "explosi": [
@@ -297149,6 +297503,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-43",
       "Artículo 43. Destino de las obras construidas por los c"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-105",
+      "Artículo 105. Capacidad jurídica."
     ]
   ],
   "extralimiten": [

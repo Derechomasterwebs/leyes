@@ -12379,6 +12379,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Funcionamiento de la Asamblea."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-111",
+      "Artículo 111. La Asamblea General de Comuneros."
     ]
   ],
   "tasacion": [
@@ -16269,6 +16275,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-31",
+      "Artículo 31. Contratos para la prestación de servicios "
     ]
   ],
   "tardar": [
@@ -23803,6 +23815,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "tampones": [
@@ -26683,6 +26713,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-17",
       "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-80",
+      "Artículo 80. Registro de Cooperativas, Empresas e Indus"
     ]
   ],
   "tara": [
@@ -28911,6 +28947,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-17",
+      "Artículo 17. Excepciones al secreto estadístico."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "tacticos": [
@@ -33095,6 +33143,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorización."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-24",
+      "Artículo 24. La secretaría general."
     ]
   ],
   "tasan": [
@@ -35083,6 +35143,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-217",
       "Artículo 217. Definición."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
     ]
   ],
   "tallo": [
@@ -36849,6 +36915,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-22",
       "Artículo 22. Consultas y solicitudes específicas de inf"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad y difusión de las estadísticas "
     ]
   ],
   "tarifado": [
@@ -36857,6 +36929,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-197",
       "Artículo 197. Cuota íntegra por acceso y estancia en Zo"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ],
   "tacharen": [
@@ -39601,6 +39679,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2005-2535",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2005-2535",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "tablestacados": [
@@ -41793,6 +41883,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Otros aprovechamientos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "tablero": [
@@ -42247,6 +42355,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-46",
       "Artículo 46. Naturalización de ejemplares de fauna silv"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-53",
+      "Artículo 53. Taxidermia."
     ]
   ],
   "taquigrafia": [
@@ -44651,6 +44765,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-67",
       "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-53",
+      "Artículo 53. Taxidermia."
     ]
   ],
   "taculos": [

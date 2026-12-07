@@ -21843,6 +21843,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Ejercicio de la función consultiva."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title3",
+      "art-13",
+      "Artículo 13. Dictámenes preceptivos."
     ]
   ],
   "plantearse": [
@@ -24501,6 +24507,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Inicio de la investigación."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title4",
+      "art-18",
+      "Artículo 18. Documentación y audiencia."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-59",
+      "Artículo 59. Reclamaciones y recursos."
     ]
   ],
   "pluralidad": [
@@ -27589,6 +27607,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-60",
       "Artículo 60. Permisos por maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-79",
+      "Artículo 79. Protección al cliente."
     ]
   ],
   "plenaria": [
@@ -35555,6 +35579,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "plasticos": [
@@ -36031,6 +36061,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-22",
       "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
     ]
   ],
   "plasma": [
@@ -36285,6 +36321,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "plasmaticas": [
@@ -38609,6 +38651,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-69",
       "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-71",
+      "Artículo 71. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "plantacion": [
@@ -50657,6 +50723,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-28-bis",
       "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-45",
+      "Artículo 45. Planes técnicos de ordenación cinegética."
     ]
   ],
   "planificadas": [
@@ -53875,6 +53947,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-37",
+      "Artículo 37. Planes Especiales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones y servicios."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesos peatonales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-42",
+      "Artículo 42. Accesos rodados."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
     ]
   ],
   "plastica": [
@@ -55827,6 +55935,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro vitícola."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-123",
+      "Artículo 123. Derecho de superficie."
     ]
   ],
   "plus": [
@@ -56269,6 +56383,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-16",
       "Artículo 16. Conservación del germoplasma."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-76",
+      "Artículo 76. Fomento de la reforestación."
     ]
   ],
   "platipus": [
@@ -56869,6 +56989,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-32",
       "Artículo 32. Definición, alcance y forma de gestión del"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
     ]
   ],
   "pleamar": [
@@ -58049,6 +58175,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-52",
       "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-69",
+      "Artículo 69. Deberes de colaboración."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-70",
+      "Artículo 70. Obligación de tratamientos fitosanitarios."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-72",
+      "Artículo 72. Controles fitosanitarios."
     ]
   ],
   "plasmen": [
@@ -58393,6 +58543,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "platica": [
@@ -59251,6 +59407,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-53",
       "Artículo 53. Agotamiento o disminución."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen de los crecimientos urbanísticos e"
     ]
   ],
   "plasencia": [
@@ -59535,6 +59697,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
     ]
   ],
   "planifique": [
@@ -59927,6 +60095,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "pluridisciplinares": [
@@ -60725,6 +60899,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "plasmas": [
@@ -60943,6 +61123,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-123",
+      "Artículo 123. Derecho de superficie."
     ]
   ],
   "plantare": [
@@ -62119,6 +62305,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-38",
       "Artículo 38. Estaciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinaciones del Plan."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-17",
+      "Artículo 17. Suministro y transporte de energía."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de los crecimientos urbanísticos e"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen jurídico del Área de Ordenación Ec"
     ]
   ],
   "plantearen": [
@@ -63219,6 +63435,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-108",
+      "Artículo 108. Procedimiento de clasificación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-110",
+      "Artículo 110. Resolución de clasificación."
     ]
   ],
   "pluriinsular": [
@@ -64567,6 +64795,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-71",
       "Artículo 71. Afectación tácita."
+    ]
+  ],
+  "playero": [
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
     ]
   ]
 };

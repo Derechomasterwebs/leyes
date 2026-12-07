@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title4",
       "art-41",
       "Artículo 41. Los archivos históricos provinciales."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "outes": [

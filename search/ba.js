@@ -5039,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-25",
       "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "bancarios": [
@@ -5905,6 +5911,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-19",
       "Artículo 19. El Tesorero."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas para garantizar el cobro de los in"
     ]
   ],
   "baja": [
@@ -27321,6 +27333,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-29",
       "Artículo 29. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas para garantizar el cobro de los in"
     ]
   ],
   "basa": [
@@ -30023,6 +30041,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-278",
       "Artículo 278. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-15",
+      "Artículo 15. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidad fundadora."
     ]
   ],
   "bancarias": [
@@ -40893,6 +40923,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-18",
       "Artículo 18. Información y difusión."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen de los crecimientos urbanísticos e"
     ]
   ],
   "barrio": [
@@ -47721,6 +47757,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-22",
       "Artículo 22. La estrategia de economía azul de Galicia."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-7",
+      "Artículo 7. Inhibición y abstención."
     ]
   ],
   "baremacion": [
@@ -47963,6 +48005,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-7",
+      "Artículo 7. Libros obligatorios."
     ]
   ],
   "barrera": [
@@ -49699,6 +49747,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-31",
       "Artículo 31. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas para garantizar el cobro de los in"
     ]
   ],
   "baremada": [
@@ -50143,6 +50203,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "bajamar": [
@@ -50581,6 +50647,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "bastare": [
@@ -51313,6 +51391,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido del Patrimonio Documental de Extr"
+    ],
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "ballesteros": [
@@ -57519,6 +57603,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
     ]
   ],
   "balizada": [
@@ -57845,6 +57935,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "balmis": [
@@ -57969,6 +58065,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "balling": [
@@ -59403,6 +59505,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "bario": [
@@ -59595,6 +59709,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "bagaje": [
@@ -59781,6 +59901,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "batle": [

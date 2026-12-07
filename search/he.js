@@ -3975,6 +3975,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "herramientas": [
@@ -11175,6 +11181,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
     ]
   ],
   "herbicidas": [
@@ -14897,6 +14909,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "hereditario": [
@@ -18299,6 +18317,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos rectores."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Aragonesa de Hemoterapia."
     ]
   ],
   "heridas": [
@@ -18703,6 +18745,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "heladas": [
@@ -19427,6 +19493,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "hertzianas": [
@@ -19799,6 +19871,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 11/1986, de 11 de di"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "he1": [
@@ -20177,6 +20255,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "herido": [
@@ -21277,6 +21361,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "helsinki": [
@@ -22299,6 +22395,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "henificado": [
@@ -23247,6 +23349,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-17",
       "Artículo 17. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipificación."
     ]
   ],
   "henos": [
@@ -23361,6 +23481,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "hexano": [
@@ -23665,6 +23791,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos rectores."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Aragonesa de Hemoterapia."
     ]
   ],
   "hemocomponentes": [
@@ -23711,6 +23849,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "hermigua": [

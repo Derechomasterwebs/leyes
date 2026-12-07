@@ -4313,6 +4313,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de intervención de la Administraci"
     ]
   ],
   "ajena": [
@@ -16717,6 +16723,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-16",
       "Artículo 16. Contratación."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-55",
+      "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-62",
+      "Artículo 62. Composición y nombramiento."
     ]
   ],
   "ajustarla": [

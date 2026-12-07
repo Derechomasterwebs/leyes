@@ -24511,6 +24511,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-72",
       "Artículo 72. Información, promoción y publicidad de los"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los cotos de caza."
     ]
   ],
   "fundamento": [
@@ -31587,6 +31593,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-41",
       "Artículo 41. Fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-14",
+      "Artículo 14. Clases y efectos de fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-15",
+      "Artículo 15. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización."
     ]
   ],
   "futuros": [
@@ -34041,6 +34065,66 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-57",
       "Artículo 57. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidad fundadora."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title3",
+      "art-25",
+      "Artículo 25. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-30",
+      "Artículo 30. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-38",
+      "Artículo 38. Vacantes."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-43",
+      "Artículo 43. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-44",
+      "Artículo 44. Participación de los grupos de representac"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-47",
+      "Artículo 47. Consejeros Generales representantes de las"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-55",
+      "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-62",
+      "Artículo 62. Composición y nombramiento."
     ]
   ],
   "funcionalidades": [
@@ -46149,6 +46233,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-41",
       "Artículo 41. Fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-35",
+      "Artículo 35. Mandato y reelección."
     ]
   ],
   "fundados": [
@@ -49057,6 +49147,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Estatutos de la fundación."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title3",
+      "art-25",
+      "Artículo 25. Estructura y contenido."
     ]
   ],
   "fundicion": [
@@ -50659,6 +50761,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la mediación familiar."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-27",
+      "Artículo 27. Del régimen de autorización de grandes est"
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title1",
+      "art-3",
+      "Artículo 3. Función consultiva."
     ]
   ],
   "fundamenten": [
@@ -57271,6 +57385,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ],
   "funcionariado": [
@@ -57561,6 +57681,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-29",
       "Artículo 29. Inspección."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-7",
+      "Artículo 7. Carácter y colaboración del funcionariado d"
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-8",
+      "Artículo 8. Forma de realización de las actuaciones ins"
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-9",
+      "Artículo 9. Visitas de inspección."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-10",
+      "Artículo 10. Citaciones."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-11",
+      "Artículo 11. Requerimientos."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-12",
+      "Artículo 12. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-33",
+      "Artículo 33. Juntas electorales."
     ]
   ],
   "fundo": [
@@ -62221,6 +62383,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "fusione": [
@@ -62777,6 +62945,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Canon del agua."
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "fuerte": [
@@ -63387,6 +63561,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-41",
       "Artículo 41. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidad fundadora."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-30",
+      "Artículo 30. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de elegibilidad y ejercicio del"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-37",
+      "Artículo 37. Renovación parcial."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-47",
+      "Artículo 47. Consejeros Generales representantes de las"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-56",
+      "Artículo 56. Nombramiento."
     ]
   ],
   "futbolisticas": [
@@ -63667,6 +63877,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-91",
       "Artículo 91. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-14",
+      "Artículo 14. Clases y efectos de fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdo de fusión."
     ]
   ],
   "funcione": [
@@ -67129,6 +67351,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-70",
       "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-61",
+      "Artículo 61. Graduación de las sanciones."
     ]
   ],
   "fundamentaria": [

@@ -5823,6 +5823,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-34",
       "Artículo 34. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
     ]
   ],
   "epizootias": [
@@ -6557,6 +6563,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-13",
+      "Artículo 13. Técnicas de caza por razones de control, g"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-48",
+      "Artículo 48. Órdenes de vedas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "episiotomia": [
@@ -7299,6 +7329,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
     ]
   ],
   "epresa": [

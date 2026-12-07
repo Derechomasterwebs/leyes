@@ -3025,6 +3025,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-34",
       "Artículo 34. Clases."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
     ]
   ],
   "ayudar": [
@@ -5491,6 +5497,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-32",
       "Artículo 32. Cuerpos y Escalas de Administración Especi"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "ayudarse": [

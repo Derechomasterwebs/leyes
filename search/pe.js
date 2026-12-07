@@ -13037,6 +13037,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-36",
       "Artículo 36. Resolución de discrepancias."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los puertos de Cantabri"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-19",
+      "Artículo 19. Elección."
     ]
   ],
   "personalidad": [
@@ -64317,6 +64329,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos del sistema universi"
+    ],
+    [
+      "BOE-A-2005-948",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "persiguen": [
@@ -65165,6 +65183,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
     ]
   ],
   "permitiendose": [
@@ -66501,6 +66525,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la calidad del vino."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title7",
+      "art-62",
+      "Artículo 62. Derechos de tanteo y retracto."
     ]
   ],
   "permanentes": [
@@ -88095,6 +88125,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencias urbanísticas y construcción d"
     ]
   ],
   "percibiendo": [
@@ -92865,6 +92901,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-32",
       "Artículo 32. Exclusión de socios."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
     ]
   ],
   "perteneciere": [
@@ -129769,6 +129811,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-57",
+      "Artículo 57. Ventas con descuento."
     ]
   ],
   "permitidos": [
@@ -141139,6 +141187,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-89",
       "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-39",
+      "Artículo 39. Concesiones."
     ]
   ],
   "pesada": [
@@ -142837,6 +142891,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Ámbito especial de actuación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-15",
+      "Artículo 15. Ventas a pérdida."
     ]
   ],
   "personandose": [
@@ -142941,6 +143001,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "periciales": [
@@ -144595,6 +144661,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-22",
       "Artículo 22. Venta a distancia."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones y restricciones al ejercicio "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-59",
+      "Artículo 59. Clasificación de actividades feriales."
     ]
   ],
   "petroleos": [
@@ -150893,6 +150971,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-30",
       "Artículo 30. Personación de la Comunidad de Madrid en l"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title3",
+      "art-9",
+      "Artículo 9. Reclamación de compensación económica."
     ]
   ],
   "permanencias": [
@@ -158549,6 +158633,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-102",
       "Artículo 102. Prescripción."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-93",
+      "Artículo 93. Prescripción."
     ]
   ],
   "pericia": [
@@ -161755,6 +161845,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-90",
       "Artículo 90. Servicios especiales."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title6",
+      "art-19",
+      "Artículo 19. Derechos de asistencia."
     ]
   ],
   "peores": [
@@ -162077,6 +162173,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-9",
       "Artículo 9. Los Consejeros y Consejeras."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title5",
+      "art-21",
+      "Artículo 21. Personal administrativo."
     ]
   ],
   "pedanias": [
@@ -164501,6 +164603,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-27",
       "Artículo 27. Medio ambiente y cambio climático."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "perpignan": [
@@ -171191,6 +171299,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-3",
+      "Artículo 3. Dedicación exclusiva."
     ]
   ],
   "perfecta": [
@@ -174049,6 +174163,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-98",
       "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "periferico": [
@@ -174707,6 +174827,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. De los principios generales."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-14",
+      "Artículo 14. Espacios libres y dotaciones."
     ]
   ],
   "perimetros": [
@@ -175507,6 +175633,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-50",
       "Artículo 50. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-27",
+      "Artículo 27. Del régimen de autorización de grandes est"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos de deslinde."
     ]
   ],
   "perimetro": [
@@ -179101,6 +179245,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-38",
       "Artículo 38. Alta voluntaria y alta forzosa del pacient"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "percebeiros": [
@@ -179575,6 +179725,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "perdidos": [
@@ -181741,6 +181897,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-170",
       "Artículo 170. El procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-5",
+      "Artículo 5. Inscripción."
     ]
   ],
   "perfeccionara": [
@@ -183293,6 +183455,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-68",
+      "Artículo 68. Procedimiento sancionador."
     ]
   ],
   "personalisima": [
@@ -186381,6 +186549,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección Litoral."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "perimetral": [
@@ -187293,6 +187479,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-34",
       "Artículo 34. De la comunicación con fines científicos."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación con fines científicos."
     ]
   ],
   "penalice": [
@@ -190803,6 +190995,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-50",
       "Artículo 50. Protección de la Basílica de Santa María."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-5",
+      "Artículo 5. Pertenencias portuarias."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-52",
+      "Artículo 52. Urbanizaciones marítimas."
     ]
   ],
   "perfecto": [
@@ -191345,6 +191549,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-57",
       "Artículo 57. Depósito de las muestras."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-51",
+      "Artículo 51. Reversión de obras e instalaciones."
     ]
   ],
   "peritacion": [
@@ -193097,6 +193307,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14",
       "Artículo 14. Transportes de viajeros por carretera."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-39",
+      "Artículo 39. Ordenación del entorno en playas periurban"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-47",
+      "Artículo 47. Régimen de los crecimientos urbanísticos e"
     ]
   ],
   "penalizados": [
@@ -193565,6 +193793,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisionado especial para la Economía Socia"
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
     ]
   ],
   "periodismo": [
@@ -194349,6 +194583,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-70",
       "Artículo 70. Citaciones."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-10",
+      "Artículo 10. Citaciones."
     ]
   ],
   "pedimentos": [
@@ -194975,6 +195215,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-116",
       "Artículo 116. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "peritajes": [
@@ -196135,6 +196381,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-42",
       "Artículo 42. Sujetos legitimados para efectuar el acces"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title5",
+      "art-15",
+      "Artículo 15. Residencias de personas mayores."
     ]
   ],
   "pecuniarios": [
@@ -197307,6 +197559,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-41",
+      "Artículo 41. Accesos peatonales."
     ]
   ],
   "peatones": [
@@ -198113,6 +198371,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "permeables": [
@@ -198241,6 +198511,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Categorías de protección del patrimonio cu"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-22",
+      "Artículo 22. Cerramientos."
     ]
   ],
   "periurbanos": [
@@ -198977,6 +199253,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "pendieran": [
@@ -199053,6 +199335,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-31",
       "Artículo 31. Quórum de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-14",
+      "Artículo 14. El pleno."
     ]
   ],
   "percebes": [
@@ -200817,6 +201105,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-22",
       "Artículo 22. Congreso de la Comunidad Riojana en el Ext"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-20",
+      "Artículo 20. Composición y funcionamiento."
     ]
   ],
   "pelagicas": [
@@ -203889,6 +204183,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "penon": [
@@ -207243,6 +207549,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-89",
       "Artículo 89. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "perros": [
@@ -210565,6 +210883,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-116",
+      "Artículo 116. Administración provisional."
     ]
   ],
   "persiguiese": [
@@ -210593,6 +210917,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-78",
       "Artículo 78. Derechos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
     ]
   ],
   "pertenecieron": [
@@ -211429,6 +211759,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "perpetre": [
@@ -211709,6 +212045,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-110",
       "Artículo 110. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-18",
+      "Artículo 18. Patrimonio."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-18",
+      "Artículo 18. Enajenación, cesión y permuta de bienes de"
     ]
   ],
   "pesan": [
@@ -212383,6 +212731,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-33",
       "Artículo 33. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-22",
+      "Artículo 22. Cerramientos."
     ]
   ],
   "penarroya": [
@@ -212531,6 +212885,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-22",
       "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "perpetuo": [
@@ -212957,6 +213317,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "peag": [
@@ -213241,6 +213613,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "pelvica": [
@@ -213501,6 +213879,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-119",
       "Artículo 119. Requisitos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-59",
+      "Artículo 59. Clasificación de actividades feriales."
     ]
   ],
   "peloton": [
@@ -216311,6 +216695,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-14",
       "Artículo 14. Secciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-96",
+      "Artículo 96. Indemnización de daños y perjuicios."
     ]
   ],
   "peseta": [
@@ -223827,6 +224217,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-13",
+      "Artículo 13. Técnicas de caza por razones de control, g"
     ]
   ],
   "perreros": [
@@ -225691,6 +226087,14 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-127",
       "Artículo 127. Gestión patrimonial de los edificios admi"
+    ]
+  ],
+  "pescas": [
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ]
 };

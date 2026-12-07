@@ -601,6 +601,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-24",
       "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ],
   "rol": [
@@ -8071,6 +8077,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de denominación."
     ]
   ],
   "rodadura": [
@@ -10807,6 +10819,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-8",
+      "Artículo 8. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos geológicos."
     ]
   ],
   "roj": [
@@ -11773,6 +11797,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "rotlo": [
@@ -12975,6 +13005,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-10",
+      "Artículo 10. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-42",
+      "Artículo 42. Autorizaciones para cambios de uso y rotur"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "romfea": [
@@ -14347,6 +14407,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title22",
       "art-238",
       "Artículo 238."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "rogatoria": [
@@ -14595,6 +14673,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-42",
+      "Artículo 42. Accesos rodados."
     ]
   ],
   "rosas": [
@@ -14729,6 +14813,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-39",
       "Artículo 39. Requisitos para realizar ventas de saldos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-56",
+      "Artículo 56. Requisitos de los comerciantes dedicados a"
     ]
   ],
   "rotaran": [
@@ -14841,6 +14931,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-47",
       "Artículo 47. Árboles singulares de Cantabria."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "rodeados": [
@@ -15719,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "romanones": [
@@ -15879,6 +15981,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-39",
       "Artículo 39. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-42",
+      "Artículo 42. Autorizaciones para cambios de uso y rotur"
     ]
   ],
   "romafobia": [
@@ -16463,6 +16571,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ]
+  ],
+  "roturen": [
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ]
 };

@@ -27911,6 +27911,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-23",
       "Artículo 23. Zonas de seguridad en los cotos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad ambiental, atmosférica, acústica y"
     ]
   ],
   "habilitantes": [
@@ -31353,6 +31359,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-42",
       "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2005-655",
+      "title2",
+      "art-8",
+      "Artículo 8. Estatuto personal de los miembros del Conse"
     ]
   ],
   "habilidades": [
@@ -32965,6 +32977,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-115",
       "Artículo 115. Funciones."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title1",
+      "art-5",
+      "Artículo 5. Delegación de funciones y encomienda de ges"
     ]
   ],
   "habilita": [
@@ -34073,6 +34097,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-44",
       "Artículo 44. Convocatorias."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-13",
+      "Artículo 13. Dictámenes."
     ]
   ],
   "haberla": [
@@ -55505,6 +55535,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-21",
       "Artículo 21. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-9",
+      "Artículo 9. Acreditación de no incompatibilidad en lici"
     ]
   ],
   "hayanse": [
@@ -57161,6 +57197,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-46",
+      "Artículo 46. Memoria y plan anual de gestión."
     ]
   ],
   "habria": [
@@ -58913,6 +58955,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "hallase": [
@@ -59903,6 +59951,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-90",
       "Artículo 90. Servicios especiales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "habitan": [
@@ -69121,6 +69175,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "hallazgo": [

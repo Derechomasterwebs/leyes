@@ -2887,6 +2887,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "facilitando": [
@@ -35711,6 +35717,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-49",
       "Artículo 49. Otros eventos relacionados con la caza."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-10",
+      "Artículo 10. Catálogo de Montes de Utilidad Pública."
     ]
   ],
   "fabricacion": [
@@ -56347,6 +56359,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-15",
+      "Artículo 15. Ventas a pérdida."
     ]
   ],
   "facturacion": [
@@ -59859,6 +59877,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-51",
       "Artículo 51. Guardias."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-38",
+      "Artículo 38. Ordenación de la fachada marítima de las p"
     ]
   ],
   "facial": [
@@ -72111,6 +72135,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-155",
       "Artículo 155. Infracciones y sanciones relativas a la d"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "facultara": [
@@ -72893,6 +72923,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-24",
+      "Artículo 24. Procedimiento ordinario de deslinde."
     ]
   ],
   "facilitan": [
@@ -77423,6 +77459,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "fallecido": [
@@ -84985,6 +85027,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-8",
+      "Artículo 8. Características fotométricas de los pavimen"
     ]
   ],
   "fabrique": [
@@ -90749,6 +90797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-48",
       "Artículo 48. Reserva de titularidad."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-15",
+      "Artículo 15. Proyecto de fusión."
     ]
   ],
   "factu": [
@@ -92053,6 +92107,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-26",
       "Artículo 26. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones ante la Inspección de Consumo."
     ]
   ],
   "facto": [
@@ -95473,6 +95533,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "fallecio": [
@@ -98869,6 +98935,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "familiarizadas": [
@@ -100285,6 +100357,22 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del documento."
+    ]
+  ],
+  "faisan": [
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ]
+  ],
+  "facultaria": [
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
     ]
   ]
 };

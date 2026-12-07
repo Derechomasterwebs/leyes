@@ -27503,6 +27503,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-40",
       "Artículo 40. Condiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "gasolinas": [
@@ -29219,6 +29225,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones."
     ]
   ],
   "galvanicos": [
@@ -30709,6 +30733,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-95",
       "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "gaseosas": [
@@ -36233,6 +36269,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-19",
+      "Artículo 19. Proyectos de ampliación de puertos e insta"
     ]
   ],
   "gama": [
@@ -41885,6 +41927,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "gancho": [
@@ -42427,6 +42475,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "garantir": [
@@ -45035,6 +45089,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "gafo": [
@@ -46619,6 +46679,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "galego": [
@@ -48623,6 +48689,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-38",
       "Artículo 38. Prórroga de los Presupuestos Generales de "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
     ]
   ],
   "gacion": [

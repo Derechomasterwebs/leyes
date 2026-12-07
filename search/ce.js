@@ -613,6 +613,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-60",
+      "Artículo 60. Ferias y exposiciones oficiales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-66",
+      "Artículo 66. Promoción de actividades feriales."
     ]
   ],
   "ceuta": [
@@ -19861,6 +19879,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-43",
       "Artículo 43. Supuestos de cierre provisional."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "certificara": [
@@ -22225,6 +22249,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-39",
       "Artículo 39. Asambleas Generales mediante Delegados."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-34",
+      "Artículo 34. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-59",
+      "Artículo 59. Clasificación de actividades feriales."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-50",
+      "Artículo 50. Clases de sesiones."
     ]
   ],
   "cedidas": [
@@ -34345,6 +34399,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. Atribuciones como miembros del Consejo de "
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-40",
+      "Artículo 40. Procesos electorales."
     ]
   ],
   "cerradas": [
@@ -35109,6 +35181,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
     ]
   ],
   "cerrado": [
@@ -37779,6 +37857,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-64",
       "Artículo 64. Definición y composición."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title5",
+      "art-17",
+      "Artículo 17. Imposibilidad de ocupar altos cargos."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición."
     ]
   ],
   "cesado": [
@@ -43409,6 +43499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Efectos del cese."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-11",
+      "Artículo 11. Vacantes."
     ]
   ],
   "cesa": [
@@ -48543,6 +48639,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones de los consejeros."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title3",
+      "art-29",
+      "Artículo 29. Sistema Estadístico de La Rioja."
     ]
   ],
   "certificarse": [
@@ -52659,6 +52761,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-60",
       "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen jurídico."
     ]
   ],
   "cedulas": [
@@ -55877,6 +55985,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-22",
+      "Artículo 22. Cerramientos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "cerveza": [
@@ -59251,6 +59377,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-113",
       "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title3",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ],
   "cedan": [
@@ -61835,6 +61973,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "centesima": [
@@ -68363,6 +68507,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Nombramiento, mandato y cese de miembros."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-25",
+      "Artículo 25. Incompatibilidades en la percepción de asi"
     ]
   ],
   "centralizara": [
@@ -68703,6 +68853,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "cesce": [
@@ -69967,6 +70123,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-36",
+      "Artículo 36. Modalidades de venta ambulante o no sedent"
     ]
   ],
   "cerebrales": [
@@ -71233,6 +71395,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-39",
+      "Artículo 39. Percepciones."
     ]
   ],
   "cercanas": [
@@ -72509,6 +72677,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-61",
       "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "centimetros": [
@@ -76091,6 +76283,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
     ]
   ],
   "cerramiento": [
@@ -76711,6 +76915,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividades recreativas y espectáculos púb"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-22",
+      "Artículo 22. Cerramientos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
     ]
   ],
   "certificadoras": [
@@ -80165,6 +80381,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "centralizando": [
@@ -81047,6 +81269,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-89",
       "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "centralizadamente": [
@@ -82001,6 +82241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Elección y estatuto de los miembros de la J"
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición, nombramiento y duración del ma"
     ]
   ],
   "censados": [
@@ -84059,6 +84305,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "cerraran": [
@@ -85485,6 +85737,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Comités organizadores."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-62",
+      "Artículo 62. Entidades organizadoras."
     ]
   ],
   "cebados": [
@@ -85651,6 +85909,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-17",
       "Artículo 17. Obligaciones de usuarios, propietarios, ad"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "cepario": [
@@ -86099,6 +86363,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-46",
       "Artículo 46. Caza con arco y caza con aves de cetrería."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "cer": [
@@ -86597,6 +86873,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-33",
       "Artículo 33. El Secretario."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-47",
+      "Artículo 47. Liquidación y fiscalización de los presupu"
     ]
   ],
   "cevhc": [
@@ -87815,6 +88097,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-56",
       "Artículo 56. Funciones de policía, vigilancia e inspecc"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-22",
+      "Artículo 22. Cerramientos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-54",
+      "Artículo 54. Ejemplares de especies cinegéticas en caut"
     ]
   ],
   "cenira": [
@@ -88303,6 +88609,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-53",
       "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-22",
+      "Artículo 22. Cerramientos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-66",
+      "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "centigramos": [
@@ -89701,6 +90043,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "cebaderos": [
@@ -89835,6 +90183,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "cepa": [
@@ -90655,6 +91009,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "cerrarlo": [
@@ -90721,6 +91081,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "cercare": [
@@ -92853,6 +93219,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "cesario": [
@@ -93053,6 +93431,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-12",
+      "Artículo 12. Cálculo de la capacidad de acogida."
     ]
   ],
   "cervical": [
@@ -93853,6 +94237,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "censurarse": [
@@ -96749,6 +97139,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-43",
       "Artículo 43. Tipificación de las infracciones."
+    ]
+  ],
+  "cegado": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "ceam": [
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-14",
+      "Artículo 14. La Comisión Permanente."
     ]
   ]
 };

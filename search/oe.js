@@ -153,6 +153,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "oepm": [
@@ -667,6 +673,22 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title5",
       "art-41",
       "Artículo 41. Financiación."
+    ]
+  ],
+  "oenas": [
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ]
+  ],
+  "oef": [
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ]
 };

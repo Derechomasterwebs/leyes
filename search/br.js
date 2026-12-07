@@ -7003,6 +7003,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-7",
       "Artículo 7. Zonificación."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
     ]
   ],
   "brechas": [
@@ -7333,6 +7345,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
     [
       "BOE-A-2008-13685",
       "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
       "art-61",
       "Artículo 61. Trabajos de extinción."
     ]
@@ -11347,6 +11365,22 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "bravia": [
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ]
+  ],
+  "branas": [
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
     ]
   ]
 };

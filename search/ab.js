@@ -355,6 +355,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "abanderamiento": [
@@ -29905,6 +29923,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-14",
+      "Artículo 14. Clases y efectos de fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-15",
+      "Artículo 15. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-19",
+      "Artículo 19. Período transitorio."
     ]
   ],
   "abiertas": [
@@ -32367,6 +32409,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-28",
       "Artículo 28. Consumo."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "absolutos": [
@@ -36211,6 +36259,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-69",
       "Artículo 69. Garantías derivadas del puesto de trabajo."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-10",
+      "Artículo 10. Del respeto a la intimidad."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-83",
+      "Artículo 83. Obra social."
     ]
   ],
   "absorbidas": [
@@ -36561,6 +36621,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-133",
       "Artículo 133. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-14",
+      "Artículo 14. Clases y efectos de fusión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-19",
+      "Artículo 19. Período transitorio."
     ]
   ],
   "abonos": [
@@ -41305,6 +41377,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-127",
       "Artículo 127. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-69",
+      "Artículo 69. Planificación de riesgos."
     ]
   ],
   "abstenciones": [
@@ -46161,6 +46239,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-12",
       "Artículo 12. Confidencialidad de otros datos personales"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Ley."
     ]
   ],
   "abstendra": [
@@ -49199,6 +49283,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-29",
       "Artículo 29. Cese del Consejo de Gobierno y sus efectos"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "abstracta": [
@@ -50949,6 +51045,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-24",
       "Artículo 24. Constitución."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de las organizaciones interp"
     ]
   ],
   "abreviados": [
@@ -52419,6 +52521,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-10",
+      "Artículo 10. Citaciones."
     ]
   ],
   "abastezca": [
@@ -54511,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-12",
       "Artículo 12. Ámbito."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "abogadas": [
@@ -55211,6 +55325,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas fitosanitarias."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-20",
+      "Artículo 20. Residuos."
     ]
   ],
   "abusividad": [
@@ -55545,6 +55665,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-27",
       "Artículo 27. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
     ]
   ],
   "abastecidas": [
@@ -59949,6 +60075,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-13",
+      "Artículo 13. Técnicas de caza por razones de control, g"
     ]
   ],
   "abonarle": [
@@ -61085,6 +61217,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-23",
       "Artículo 23. Aplicaciones generales y fomento de la coo"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "abriendo": [
@@ -61533,6 +61671,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "abrigada": [
@@ -61553,6 +61697,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abarloados": [
@@ -62495,6 +62645,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-170",
       "Artículo 170. Modificación del artículo 52 del texto re"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
     ]
   ],
   "abastezcan": [
@@ -63427,6 +63589,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen jurídico del Área de Ordenación Ec"
     ]
   ],
   "abordarse": [
@@ -64871,6 +65039,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificación."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "abordase": [
@@ -65487,6 +65661,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
     ]
   ],
   "abatidas": [
@@ -66877,6 +67057,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "abonadoras": [
@@ -67125,6 +67317,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "abatir": [
@@ -67241,6 +67439,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "abrillantadas": [

@@ -1551,6 +1551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ],
   "transporte": [
@@ -8757,6 +8763,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de las organizaciones interp"
     ]
   ],
   "tramos": [
@@ -42847,6 +42859,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title3",
+      "art-9",
+      "Artículo 9. Reclamación de compensación económica."
     ]
   ],
   "tripartito": [
@@ -43077,6 +43095,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento."
     ]
   ],
   "trazabilidad": [
@@ -57961,6 +57985,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-42",
       "Artículo 42. Subvenciones para la compra de ganado que "
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-123",
+      "Artículo 123. Derecho de superficie."
     ]
   ],
   "transmisibles": [
@@ -75287,6 +75323,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-51",
       "Artículo 51. Salvaguarda y promoción de tradiciones art"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "transitar": [
@@ -77321,6 +77363,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen presupuestario y contable."
     ]
   ],
   "transmisiones": [
@@ -82909,6 +82957,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-97",
+      "Artículo 97. Prescripción de las infracciones y sancion"
     ]
   ],
   "tramitaran": [
@@ -85359,6 +85413,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-32",
       "Artículo 32. Representación y defensa de las personas m"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-88",
+      "Artículo 88. Fundaciones y asociaciones de carácter for"
     ]
   ],
   "trabajarse": [
@@ -87979,6 +88039,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
     ]
   ],
   "transmitidos": [
@@ -120277,6 +120343,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Adscripción de bienes."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-14",
+      "Artículo 14. Clases y efectos de fusión."
     ]
   ],
   "transformarlo": [
@@ -125651,6 +125723,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-11",
+      "Artículo 11. Suspensión del plazo de resolución."
     ]
   ],
   "trazado": [
@@ -128931,6 +129009,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Transmisión de licencias."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-17",
+      "Artículo 17. Destino de patrimonios públicos de suelo a"
     ]
   ],
   "tributacion": [
@@ -132701,6 +132791,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-45",
       "Artículo 45. Condiciones de acceso, entrega y utilizaci"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "transeuntes": [
@@ -133771,6 +133867,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ],
   "tratantes": [
@@ -134509,6 +134611,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-54",
       "Artículo 54. Comisión de caza mayor y homologación de t"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-17",
+      "Artículo 17. Homologación de trofeos de caza."
     ]
   ],
   "tramitarlos": [
@@ -136767,6 +136887,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-61",
       "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
     ]
   ],
   "transmite": [
@@ -141107,6 +141233,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Parques Naturales."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos de una organización interprofesio"
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-8",
+      "Artículo 8. Grado de implantación significativo en Anda"
     ]
   ],
   "transportistas": [
@@ -142161,6 +142299,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-24",
       "Artículo 24. Medios personales adscritos a los servicio"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-15",
+      "Artículo 15. Proyecto de fusión."
     ]
   ],
   "traspasado": [
@@ -142361,6 +142505,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-79",
       "Artículo 79. Transferencias a los Territorios Histórico"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "tributaran": [
@@ -143215,6 +143365,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "tradiciones": [
@@ -148799,6 +148955,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos para ser designado administrador"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "tramitan": [
@@ -149637,6 +149799,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Subrogación."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-3",
+      "Artículo 3. Destino y otras condiciones de las vivienda"
     ]
   ],
   "transcribirse": [
@@ -152167,6 +152335,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-87",
+      "Artículo 87. Competencias."
     ]
   ],
   "trienio": [
@@ -155145,6 +155319,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-25",
       "Artículo 25. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "tranquilidad": [
@@ -167891,6 +168071,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de reconocimiento."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "trashumante": [
@@ -170723,6 +170909,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-17",
       "Artículo 17. Embargo de bienes o derechos de reducido v"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-64",
+      "Artículo 64. Determinación del inventario de activos y "
     ]
   ],
   "transcurren": [
@@ -173795,6 +173987,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Capacitación del personal al servicio d"
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos de una organización interprofesio"
     ]
   ],
   "transformadora": [
@@ -173983,6 +174181,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Educación y sensibilización social para el"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-79",
+      "Artículo 79. Industrias forestales."
     ]
   ],
   "transpone": [
@@ -174867,6 +175071,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Autorización, suspensión y revocación."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-61",
+      "Artículo 61. Suspensión y disolución de los órganos de "
     ]
   ],
   "trazados": [
@@ -176837,6 +177047,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Colectivos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-52",
+      "Artículo 52. Presidencia y asistencia."
     ]
   ],
   "traduzca": [
@@ -177867,6 +178083,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-104",
+      "Artículo 104. Comunidad privada."
     ]
   ],
   "transmitirlas": [
@@ -181407,6 +181629,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-46",
       "Artículo 46. Otros elementos susceptibles de protección"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones."
     ]
   ],
   "traen": [
@@ -184433,6 +184667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-136",
       "Artículo 136. Obligaciones generales y prohibiciones ap"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "transgredan": [
@@ -185935,6 +186175,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Aragonesa de Hemoterapia."
     ]
   ],
   "transfusional": [
@@ -186021,6 +186273,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "traduce": [
@@ -186579,6 +186843,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "trasladan": [
@@ -186993,6 +187269,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-43",
+      "Artículo 43. Publicidad."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-57",
+      "Artículo 57. Ventas con descuento."
     ]
   ],
   "tra": [
@@ -188405,6 +188693,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios generales de desarrollo urbaníst"
     ]
   ],
   "transhumacion": [
@@ -191169,6 +191469,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-187",
       "Artículo 187. Cuota."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos rectores."
     ]
   ],
   "trazara": [
@@ -191419,6 +191743,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "tramitaciones": [
@@ -194735,6 +195065,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "transcurriere": [
@@ -196377,6 +196713,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-102",
       "Artículo 102. Responsables."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 26/1997, de"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-79",
+      "Artículo 79. Industrias forestales."
     ]
   ],
   "trashumantes": [
@@ -196943,6 +197291,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-34",
       "Artículo 34. Perros."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "transceptores": [
@@ -198435,6 +198789,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-67",
       "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-53",
+      "Artículo 53. Taxidermia."
     ]
   ],
   "transportara": [
@@ -206607,6 +206973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-11",
       "Artículo 11. Fomento del crecimiento compacto."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-45",
+      "Artículo 45. Criterios generales de desarrollo urbaníst"
     ]
   ],
   "tripular": [

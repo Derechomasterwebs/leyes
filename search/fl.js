@@ -2023,6 +2023,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-94",
       "Artículo 94. Facultades y funciones de inspección."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "flote": [
@@ -9231,6 +9237,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-74",
+      "Artículo 74. La restauración hidrológico-forestal."
     ]
   ],
   "fletamento": [
@@ -13899,6 +13911,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-123",
       "Artículo 123. Contraprestación económica."
+    ],
+    [
+      "BOE-A-2004-16619",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "fluctuacion": [
@@ -17135,6 +17153,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "flamencas": [
@@ -17751,6 +17775,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "fluvio": [
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ]
 };

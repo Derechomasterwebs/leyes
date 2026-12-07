@@ -4693,6 +4693,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-6",
+      "Artículo 6. Sanciones."
     ]
   ],
   "guardadoras": [
@@ -13537,6 +13543,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-124",
+      "Artículo 124. Funciones."
     ]
   ],
   "gubernamental": [
@@ -13731,6 +13749,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-26",
       "Artículo 26. Fomento de la cooperación no gubernamental"
+    ],
+    [
+      "BOE-A-2005-8281",
+      "title2",
+      "art-13",
+      "Artículo 13. De los Consejos Locales de la Juventud."
     ]
   ],
   "guipuzcoa": [
@@ -17097,6 +17121,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-76",
       "Artículo 76. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-55",
+      "Artículo 55. Competencia."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-56",
+      "Artículo 56. Guarda jurado de caza."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-40",
+      "Artículo 40. Supervisión administrativa."
     ]
   ],
   "guinovart": [
@@ -17385,6 +17433,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-56",
       "Artículo 56. Funciones de policía, vigilancia e inspecc"
+    ],
+    [
+      "BOE-A-2004-16619",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-16619",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-16619",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2004-16619",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "guarismos": [
@@ -19003,6 +19075,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-11",
       "Artículo 11. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2005-2534",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-2534",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "guardado": [
@@ -21607,6 +21691,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "guarroman": [
@@ -21759,6 +21849,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-62",
+      "Artículo 62. Inspección y vigilancia."
     ]
   ],
   "guerras": [

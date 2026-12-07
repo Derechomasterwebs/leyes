@@ -26655,6 +26655,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen económico."
     ]
   ],
   "publicado": [
@@ -30847,6 +30853,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-116",
       "Artículo 116. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-36",
+      "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
     ]
   ],
   "puntual": [
@@ -33543,6 +33555,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-64",
       "Artículo 64. Definición y composición."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Retribuciones del personal alto cargo "
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title3",
+      "art-13",
+      "Artículo 13. Tramitación."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-39",
+      "Artículo 39. Concesiones."
     ]
   ],
   "publicaciones": [
@@ -44943,6 +44973,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "puros": [
@@ -52025,6 +52061,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-50",
       "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-40",
+      "Artículo 40. Concepto."
     ]
   ],
   "punta": [
@@ -60449,6 +60491,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "punteria": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ]
 };

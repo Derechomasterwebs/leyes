@@ -7415,6 +7415,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-38",
       "Artículo 38. Toma de muestras."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "benefico": [
@@ -7975,6 +7981,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-99",
       "Artículo 99. Duración por hora y día en la televisión."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-30",
+      "Artículo 30. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-64-2",
+      "Artículo 64.bis. Comisión de Obra Social."
     ]
   ],
   "becas": [
@@ -12661,6 +12679,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-95",
+      "Artículo 95. Sanciones accesorias."
     ]
   ],
   "beneficencia": [
@@ -17151,6 +17175,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-115",
       "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "belicismo": [

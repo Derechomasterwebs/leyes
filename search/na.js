@@ -3879,6 +3879,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "nauticas": [
@@ -9855,6 +9861,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-19",
       "Artículo 19. Contratos de obligación de servicio públic"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-56",
+      "Artículo 56. Responsables."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "nacionalidad": [
@@ -11613,6 +11631,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title14",
       "art-139",
       "Artículo 139. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "naval": [
@@ -12793,6 +12817,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Deberes referidos a los documentos de cont"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y supuestos de creación de cámar"
     ]
   ],
   "nacida": [
@@ -14325,6 +14355,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-20",
+      "Artículo 20. Ejecución de obras de dragados."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "nacimiento": [
@@ -21253,6 +21295,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-154",
       "Artículo 154. Sanciones en materia de actividades marít"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Cantabria."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios portuarios."
     ]
   ],
   "naciones": [
@@ -25781,6 +25835,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-50",
       "Artículo 50. Derecho a obtener las prestaciones del Fon"
+    ],
+    [
+      "BOE-A-2005-5837",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "navegado": [
@@ -30007,6 +30073,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
     ]
   ],
   "navegantes": [
@@ -30969,6 +31041,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "nazantini": [
@@ -32937,6 +33015,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-73",
       "Artículo 73. Objeto del registro de colegios profesio­n"
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "nabitantes": [
@@ -34229,6 +34319,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "naturalesoalaexistencia": [

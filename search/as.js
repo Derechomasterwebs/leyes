@@ -65843,6 +65843,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Comisión de Coordinación Jurídica."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-124",
+      "Artículo 124. Funciones."
     ]
   ],
   "asesoria": [
@@ -77025,6 +77031,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Autoridades públicas en materia de segurida"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title6",
+      "art-54",
+      "Artículo 54. La presidencia."
     ]
   ],
   "asamblearios": [
@@ -85659,6 +85671,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-43",
       "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "asimiladas": [
@@ -91827,6 +91851,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-308",
       "Artículo 308."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "asegurarles": [
@@ -94477,6 +94507,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-39",
       "Artículo 39. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "ascienda": [
@@ -106207,6 +106249,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-32",
       "Artículo 32. Parámetros de biblioteca de centros de ens"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-34",
+      "Artículo 34. Deber de caza ordenada."
     ]
   ],
   "asincronamente": [
@@ -110453,6 +110501,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-14",
       "Artículo 14. Cotos particulares."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "asimetria": [
@@ -111042,6 +111096,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2009-811",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2005-834",
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
@@ -112223,6 +112283,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen jurídico del Área de Ordenación Ec"
     ]
   ],
   "ascendiendo": [
@@ -113667,6 +113733,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-84",
       "Artículo 84. De las asociaciones y uniones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-58",
+      "Artículo 58. Agrupación de montes."
     ]
   ],
   "asesoraran": [
@@ -114121,6 +114193,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "aserradero": [
@@ -115337,6 +115415,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "asturianas": [
@@ -116813,6 +116903,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-27",
       "Artículo 27. El Fondo Asturiano de Cooperación al Desar"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title2",
+      "art-6",
+      "Artículo 6. Naturaleza del plan."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-9",
+      "Artículo 9. Órganos del Instituto Asturiano de Prevenci"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-10",
+      "Artículo 10. Naturaleza y funciones."
     ]
   ],
   "asumiere": [
@@ -119687,6 +119831,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-13",
+      "Artículo 13. Técnicas de caza por razones de control, g"
     ]
   ],
   "associacio": [
@@ -121011,6 +121161,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Zonificación."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
     ]
   ],
   "assistance": [
@@ -122727,6 +122883,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "asambleario": [
@@ -122805,6 +122967,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "assagador": [

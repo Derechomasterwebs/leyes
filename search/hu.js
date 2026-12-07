@@ -4805,6 +4805,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-48",
       "Artículo 48. Trabajos en la vía pública, obras públicas"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "hundido": [
@@ -10493,6 +10499,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los cotos de caza."
     ]
   ],
   "humanistico": [
@@ -12297,6 +12315,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-104",
+      "Artículo 104. Comunidad privada."
     ]
   ],
   "humanitaria": [
@@ -14055,6 +14085,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "huevos": [
@@ -15863,6 +15899,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-23",
       "Artículo 23. Concesión directa."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación de la cuantía."
     ]
   ],
   "humanidad": [
@@ -17347,6 +17389,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de los planes hidrológicos y red "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-1",
+      "Artículo 1. Red Natural de Aragón."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-73",
+      "Artículo 73. Inventario de humedales."
     ]
   ],
   "huerfanos": [
@@ -19157,6 +19217,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-73",
+      "Artículo 73. Inventario de humedales."
     ]
   ],
   "huerfano": [
@@ -23163,6 +23229,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "huron": [
@@ -23863,6 +23941,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-12",
       "Artículo 12. Protección del humedal y el acuífero en el"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "hubie": [

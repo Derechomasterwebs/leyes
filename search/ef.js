@@ -12615,6 +12615,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Exclusiones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "efectuara": [
@@ -26541,6 +26547,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-51",
       "Artículo 51. Competencia."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "efectuarlas": [

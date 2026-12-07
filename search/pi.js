@@ -9007,6 +9007,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "pinos": [
@@ -15789,6 +15807,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Dirección."
     ]
   ],
   "pidiera": [
@@ -18525,6 +18549,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "pignorado": [
@@ -24363,6 +24399,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Pérdida de la condición de miembro del Cons"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-6",
+      "Artículo 6. Pérdida de la condición de miembro."
     ]
   ],
   "piadosas": [
@@ -24439,6 +24481,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza, fines y actividades de las Caja"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "pignorada": [
@@ -27437,6 +27485,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
     ]
   ],
   "pintar": [

@@ -691,6 +691,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-18",
       "Artículo 18. De la coordinación general."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-42",
+      "Artículo 42. Subvenciones y donaciones."
     ]
   ],
   "globales": [

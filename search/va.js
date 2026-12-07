@@ -8161,6 +8161,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "vaya": [
@@ -16031,6 +16037,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-43",
       "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "valores": [
@@ -37107,6 +37119,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-215",
       "Artículo 215. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-18",
+      "Artículo 18. Patrimonio."
     ]
   ],
   "valorarse": [
@@ -49063,6 +49081,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-93",
       "Artículo 93. Condiciones de la concesión."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen de los crecimientos urbanísticos e"
     ]
   ],
   "variado": [
@@ -51055,6 +51079,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "variante": [
@@ -57137,6 +57167,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-45",
+      "Artículo 45. Ventas con obsequio."
     ]
   ],
   "vacunacion": [
@@ -57847,6 +57883,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "varsovia": [
@@ -59671,6 +59713,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Cantabria."
     ]
   ],
   "validen": [
@@ -60008,6 +60056,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19121",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19124",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -60433,6 +60505,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "vandalismo": [
@@ -61703,6 +61781,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valverde": [
@@ -62429,6 +62513,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "vanos": [
@@ -65975,6 +66065,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-56",
       "Artículo 56. Funciones de policía, vigilancia e inspecc"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "valiosa": [
@@ -67209,6 +67305,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-68",
       "Artículo 68. Responsabilidad patrimonial por daños prod"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "valdecanas": [
@@ -67985,6 +68087,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-115",
       "Artículo 115. Selección y provisión de plazas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "valian": [
@@ -72056,6 +72164,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
   "valdevacas": [
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-834",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

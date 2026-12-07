@@ -20443,6 +20443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-42",
       "Artículo 42. Causas y formas de extinción."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos de gobierno."
     ]
   ],
   "ratificar": [
@@ -21273,6 +21279,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-50",
       "Artículo 50. Competencias y régimen económico."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-98",
+      "Artículo 98. Procedimiento sancionador y medidas cautel"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones."
     ]
   ],
   "rastrojeras": [
@@ -29443,6 +29461,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos de una organización interprofesio"
     ]
   ],
   "razonadamente": [
@@ -30153,6 +30177,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-53",
       "Artículo 53. Agotamiento o disminución."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen jurídico."
     ]
   ],
   "ratio": [
@@ -39035,6 +39065,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Definición."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title4",
+      "art-19",
+      "Artículo 19. Adopción de acuerdos."
     ]
   ],
   "racionalidad": [
@@ -45011,6 +45047,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-111",
       "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-87",
+      "Artículo 87. Competencias."
     ]
   ],
   "ratificando": [
@@ -50241,6 +50283,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-17",
       "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-64",
+      "Artículo 64. Uso de fuego y quema de rastrojos."
     ]
   ],
   "rampas": [
@@ -50591,6 +50639,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "radios": [
@@ -51709,6 +51763,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-1",
+      "Artículo 1. Red Natural de Aragón."
     ]
   ],
   "racista": [
@@ -52561,6 +52621,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "radican": [
@@ -57797,6 +57863,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-18",
+      "Artículo 18. Proyectos de construcción de nuevos puerto"
     ]
   ],
   "ratificandola": [
@@ -63651,6 +63723,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "rastrillos": [
@@ -66771,6 +66849,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "racionalicen": [
@@ -67885,6 +67969,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-72",
       "Artículo 72. Condiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-10",
+      "Artículo 10. Modalidades deportivas y tradicionales de "
     ]
   ],
   "raso": [

@@ -11503,6 +11503,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-86",
       "Artículo 86. Responsabilidades en supuestos de extinció"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-88",
+      "Artículo 88. Responsabilidad."
     ]
   ],
   "negarse": [
@@ -25415,6 +25427,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-85",
       "Artículo 85. Funciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-28",
+      "Artículo 28. Aprobación de operaciones estadísticas no "
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-20",
+      "Artículo 20. Ejecución de obras de dragados."
     ]
   ],
   "negociadores": [
@@ -31587,6 +31611,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos de la protección de los espacios "
+    ],
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "negase": [
@@ -34993,6 +35023,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -36699,6 +36735,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-37",
       "Artículo 37. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
     ]
   ],
   "negando": [
@@ -43111,6 +43153,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "neae": [
@@ -45283,6 +45331,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-147",
       "Artículo 147. Multas coercitivas."
+    ]
+  ],
+  "nencia": [
+    [
+      "BOE-A-2005-5552",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
     ]
   ]
 };

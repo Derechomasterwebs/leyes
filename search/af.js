@@ -16097,6 +16097,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-123",
+      "Artículo 123. Derecho de superficie."
     ]
   ],
   "afiliado": [
@@ -21491,6 +21497,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-81",
       "Artículo 81. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principio de no discriminación."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "afloren": [
@@ -24337,6 +24355,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "afirmada": [
@@ -29563,6 +29587,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "afirma": [
@@ -30443,6 +30473,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividades recreativas y espectáculos púb"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
     ]
   ],
   "afianzar": [

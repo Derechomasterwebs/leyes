@@ -3077,6 +3077,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-14",
       "Artículo 14. Consejo Gallego de Pesca Continental."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "icticola": [

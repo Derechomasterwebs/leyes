@@ -14261,6 +14261,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-49",
       "Artículo 49. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title4",
+      "art-41",
+      "Artículo 41. Sanciones."
     ]
   ],
   "evidencia": [
@@ -19655,6 +19661,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios para la incorporación de los med"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-29",
+      "Artículo 29. Procedimiento de elaboración."
     ]
   ],
   "evacuar": [
@@ -20521,6 +20533,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title7",
+      "art-22",
+      "Artículo 22. Consejo Andaluz de las Organizaciones Inte"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimiento."
     ]
   ],
   "evaluadas": [
@@ -32685,6 +32709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-52",
+      "Artículo 52. Servidumbres y ocupaciones temporales de i"
     ]
   ],
   "eventualidad": [
@@ -34779,6 +34809,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "evacuo": [

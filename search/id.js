@@ -20981,6 +20981,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-22",
       "Artículo 22. Del respeto a la intimidad."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-10",
+      "Artículo 10. Del respeto a la intimidad."
     ]
   ],
   "idae": [
@@ -24121,6 +24127,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
     ]
   ],
   "idiomas": [
@@ -26439,6 +26451,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Registro de licencias de taxi."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-17",
+      "Artículo 17. Excepciones al secreto estadístico."
     ]
   ],
   "identificador": [
@@ -27775,6 +27793,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-21",
       "Artículo 21. Amojonamiento."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-6",
+      "Artículo 6. Limitaciones y garantías en período elector"
     ]
   ],
   "ida": [
@@ -28257,6 +28281,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de obligaciones de servicio pú"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "idoneamente": [

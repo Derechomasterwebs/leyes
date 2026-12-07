@@ -56165,6 +56165,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. La reposición de marras."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-48",
+      "Artículo 48. Órdenes de vedas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "mesas": [
@@ -57539,6 +57551,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-83",
       "Artículo 83. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "medirlos": [
@@ -65521,6 +65539,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-102",
       "Artículo 102. Emisiones y sujetos excluidos de la activ"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "meteorologicas": [
@@ -66755,6 +66779,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicios básicos y complementarios."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "medido": [
@@ -67459,6 +67489,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-7",
+      "Artículo 7. Libros obligatorios."
     ]
   ],
   "metodologias": [
@@ -72061,6 +72097,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-43",
       "Artículo 43. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-18",
+      "Artículo 18. Red viaria."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen jurídico."
     ]
   ],
   "meramente": [
@@ -83421,6 +83469,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "mentalmente": [
@@ -87607,6 +87661,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Dirección General."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de homogeneidad."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title3",
+      "art-30",
+      "Artículo 30. El Instituto de Estadística de La Rioja."
     ]
   ],
   "medias": [
@@ -90717,6 +90783,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "mensualidad": [
@@ -93995,6 +94067,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-73",
       "Artículo 73. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-52",
+      "Artículo 52. Urbanizaciones marítimas."
     ]
   ],
   "merman": [
@@ -95615,6 +95699,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-89",
       "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-16",
+      "Artículo 16. Ordenación urbanística de los puertos."
     ]
   ],
   "medioambiente": [
@@ -101327,6 +101417,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "medien": [
@@ -109099,6 +109195,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-18",
       "Artículo 18. Límite de edificación."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-52",
+      "Artículo 52. Urbanizaciones marítimas."
     ]
   ],
   "metodologico": [
@@ -109413,6 +109515,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Actividades estadísticas."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de actividad estadística."
     ]
   ],
   "mentol": [
@@ -114915,6 +115023,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección expresa por los ayuntamientos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-7",
+      "Artículo 7. Áreas del Plan de Ordenación del Litoral."
     ]
   ],
   "mede": [
@@ -116431,6 +116545,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la calidad del vino."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "medallones": [
@@ -117811,6 +117931,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "membrete": [
@@ -118709,6 +118835,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-55",
       "Artículo 55. Ejercicio de la actividad comercial."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-29",
+      "Artículo 29. De los mercadillos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-31",
+      "Artículo 31. Información sobre mercadillos."
     ]
   ],
   "mejorandolas": [
@@ -118935,6 +119073,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de Jurado de Defensa de la Compete"
+    ],
+    [
+      "BOE-A-2005-1083",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "medina": [
@@ -125319,6 +125469,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Agentes del Sistema gallego de investigació"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de actividad estadística."
     ]
   ],
   "mediaset": [
@@ -129913,6 +130069,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Supresión del ingreso a cuenta en el régime"
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-15",
+      "Artículo 15. Recursos económicos."
     ]
   ],
   "meiac": [
@@ -130533,6 +130695,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-85-bis",
       "Artículo 85 bis. Rendición de cuentas y transparencia e"
+    ]
+  ],
+  "mensajeros": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "mejorables": [
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-30",
+      "Artículo 30. Obligatoriedad del Plan de Ordenación de l"
     ]
   ]
 };

@@ -34397,6 +34397,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-45",
+      "Artículo 45. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-47",
+      "Artículo 47. Legislación aplicable en materia de sorteo"
     ]
   ],
   "solicitada": [
@@ -47239,6 +47257,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-42",
       "Artículo 42. Extinción y liquidación de organismos públ"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title5",
+      "art-52",
+      "Artículo 52. Adaptación del planeamiento urbanístico."
     ]
   ],
   "sola": [
@@ -64645,6 +64675,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2005-655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
     ]
   ],
   "someterla": [
@@ -64797,6 +64833,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-37",
       "Artículo 37. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-80",
+      "Artículo 80. Publicidad."
     ]
   ],
   "societaria": [
@@ -72283,6 +72325,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de vías pecuarias por su anchura."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-17",
+      "Artículo 17. Destino de patrimonios públicos de suelo a"
     ]
   ],
   "sobrepasara": [
@@ -75153,6 +75201,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-23",
       "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-66",
+      "Artículo 66. Anulación de la licencia de caza."
     ]
   ],
   "societarios": [
@@ -79771,6 +79825,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Exclusiones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "solicitase": [
@@ -86967,6 +87027,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-48",
       "Artículo 48. Red gallega de acogida."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-82",
+      "Artículo 82. Formación y divulgación forestal."
     ]
   ],
   "socioformativo": [
@@ -88149,6 +88215,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-36",
       "Artículo 36. Nombramiento."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-15",
+      "Artículo 15. La Presidencia."
     ]
   ],
   "solemnes": [
@@ -89131,6 +89203,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Toma de muestras."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "sobreviniera": [
@@ -91879,6 +91957,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Constitución de la empresa pública Sociedad"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-7",
+      "Artículo 7. Inhibición y abstención."
     ]
   ],
   "soberana": [
@@ -92601,6 +92685,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "socioambiental": [
@@ -97205,6 +97295,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title3",
+      "art-30",
+      "Artículo 30. El Instituto de Estadística de La Rioja."
     ]
   ],
   "sobrevenir": [
@@ -101179,6 +101275,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrumentos de intervención administrativa"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-6",
+      "Artículo 6. Sanciones."
     ]
   ],
   "sobrepasare": [
@@ -105309,6 +105411,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-57",
       "Artículo 57. Supuestos."
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "sofia": [
@@ -108597,6 +108705,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-73",
       "Artículo 73. Sociedades de pescadores."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sociosanitaria": [
@@ -116485,6 +116599,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19121",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19124",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "sobordo": [
@@ -117001,6 +117133,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-33",
       "Artículo 33. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones."
     ]
   ],
   "solucione": [
@@ -117411,6 +117549,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "sobriedad": [
@@ -117617,6 +117761,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
     ]
   ],
   "sobrevivir": [
@@ -117959,6 +118109,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-35",
+      "Artículo 35. Deber de fomento."
     ]
   ],
   "socializados": [
@@ -122273,6 +122429,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "sostenga": [
@@ -127381,6 +127543,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-17",
+      "Artículo 17. Suministro y transporte de energía."
     ]
   ],
   "soli": [
@@ -127799,6 +127967,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "sobresaliendo": [
@@ -128655,6 +128829,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "sobremadurada": [
@@ -130219,6 +130399,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-64",
       "Artículo 64. Funciones de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de la Inspección de Consumo."
     ]
   ],
   "socorra": [

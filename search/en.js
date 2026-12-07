@@ -35477,6 +35477,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-206",
       "Artículo 206."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-46",
+      "Artículo 46. Consejeros Generales representantes de Cor"
     ]
   ],
   "encuentran": [
@@ -41887,6 +41893,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-10",
       "Artículo 10. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-53",
+      "Artículo 53. Taxidermia."
     ]
   ],
   "encefalopatias": [
@@ -47593,6 +47605,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "encaminada": [
@@ -48453,6 +48471,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-26",
       "Artículo 26. De la educación y la formación no presenci"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-69",
+      "Artículo 69. Reforma de las estructuras comer­ciales."
     ]
   ],
   "enmarcadas": [
@@ -57953,6 +57977,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-61",
       "Artículo 61. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-9",
+      "Artículo 9. Acreditación de no incompatibilidad en lici"
     ]
   ],
   "enferma": [
@@ -61341,6 +61371,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-17",
       "Artículo 17. Inicio del procedimiento de evaluación amb"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-quinquies",
+      "Artículo 10 quinquies. Disposiciones generales."
     ]
   ],
   "entregado": [
@@ -71617,6 +71653,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-104",
       "Artículo 104. Enajenación de bienes inmuebles y derecho"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-18",
+      "Artículo 18. Patrimonio."
     ]
   ],
   "enunciado": [
@@ -76821,6 +76863,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-33",
       "Artículo 33. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación especial de áreas con destino a "
     ]
   ],
   "envie": [
@@ -81861,6 +81909,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-59",
       "Artículo 59. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "encuadrarse": [
@@ -82507,6 +82561,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
     ]
   ],
   "enumerados": [
@@ -91649,6 +91721,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-39",
       "Artículo 39. Pagos anticipados en las subvenciones conc"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-108",
+      "Artículo 108. Procedimiento de clasificación."
     ]
   ],
   "encontraran": [
@@ -96321,6 +96399,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-65",
       "Artículo 65. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title2",
+      "art-6",
+      "Artículo 6. El Presidente."
     ]
   ],
   "encaminados": [
@@ -111939,6 +112023,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-77",
       "Artículo 77. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
     ]
   ],
   "encontrara": [
@@ -122713,6 +122803,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-15",
       "Artículo 15. Cotos sociales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-28",
+      "Artículo 28. Titularidad de los cotos de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-32",
+      "Artículo 32. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-6",
+      "Artículo 6. Montes públicos y montes privados."
     ]
   ],
   "entorpecer": [
@@ -123351,6 +123477,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "energeticas": [
@@ -124979,6 +125117,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-103",
       "Artículo 103. Enajenación de bienes litigiosos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-66",
+      "Artículo 66. Limitaciones de actividades."
     ]
   ],
   "enaire": [
@@ -129423,6 +129567,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "enajenadas": [
@@ -134299,6 +134449,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto social de la empresa pública Socieda"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-7",
+      "Artículo 7. La secretaria general."
     ]
   ],
   "enmarquen": [
@@ -135567,6 +135723,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "entable": [
@@ -138793,6 +138955,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-168",
       "Artículo 168. Responsables."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "encontrare": [
@@ -140263,6 +140431,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-48",
+      "Artículo 48. Revocación."
     ]
   ],
   "enajenen": [
@@ -141863,6 +142037,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-23",
+      "Artículo 23. Ejecución de obras en la zona de servicio "
     ]
   ],
   "enterrados": [
@@ -143337,6 +143517,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-7",
+      "Artículo 7. Libros obligatorios."
     ]
   ],
   "enmarcarse": [
@@ -147235,6 +147421,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Evaluación de impacto de género."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "enfrentan": [
@@ -149611,6 +149803,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones y medidas provisionales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ],
   "enumerar": [
@@ -149791,6 +149989,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Concepto de archivo público."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal."
     ]
   ],
   "encargando": [
@@ -151237,6 +151441,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-19",
       "Artículo 19. Modificación parcial de la Ley 3/2000, de "
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "enmarcaran": [
@@ -152825,6 +153035,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Dispensación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "encubrirla": [
@@ -156639,6 +156855,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-28",
+      "Artículo 28. Usos autorizables con carácter general."
     ]
   ],
   "enajenante": [
@@ -157817,6 +158039,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "enfoques": [
@@ -160701,6 +160929,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-21",
       "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-28",
+      "Artículo 28. Titularidad de los cotos de caza."
     ]
   ],
   "encerradas": [
@@ -162325,6 +162559,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión de los aprovechamientos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos geológicos."
     ]
   ],
   "ende": [
@@ -165147,6 +165393,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-40",
       "Artículo 40. Preservación de la diversidad genética del"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-73",
+      "Artículo 73. Declaración de zona libre de plagas."
     ]
   ],
   "endogamia": [
@@ -167033,6 +167285,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-49",
       "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "entrenan": [
@@ -167325,6 +167583,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-20",
       "Art. 20."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
     ]
   ],
   "entramados": [
@@ -167497,6 +167761,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "endex": [
@@ -168531,6 +168801,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-30",
       "Artículo 30. Créditos, anteproyecto de presupuestos y c"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen económico."
     ]
   ],
   "eneficiario": [
@@ -172093,6 +172369,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-7990",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "entregaren": [
@@ -172631,6 +172913,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-19",
       "Artículo 19. Montes singulares."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title6",
+      "art-58",
+      "Artículo 58. Definición."
     ]
   ],
   "entidadoalapersona": [
@@ -174089,6 +174377,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-16",
       "Artículo 16. Sistemas fijos de extinción de incendios."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "entrevistados": [
@@ -177391,6 +177685,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-32",
+      "Artículo 32. Zonas de caza controlada."
     ]
   ],
   "envenenados": [
@@ -177543,6 +177843,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-89",
       "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "endemico": [
@@ -178007,6 +178325,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 4/2015, de 26 de mar"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "enebral": [
@@ -179235,6 +179559,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-71",
       "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "entierros": [
@@ -179939,6 +180269,22 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "entrene": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
+    ]
+  ],
+  "enfilacion": [
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ]
 };

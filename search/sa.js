@@ -22351,6 +22351,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-140",
       "Artículo 140. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "sala": [
@@ -32877,6 +32883,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-93",
       "Artículo 93. De la presunción de existencia de delito o"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-88",
+      "Artículo 88. Responsabilidad."
     ]
   ],
   "satisfaga": [
@@ -40161,6 +40173,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-97",
       "Artículo 97. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-10",
+      "Artículo 10. Modalidades deportivas y tradicionales de "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-13",
+      "Artículo 13. Técnicas de caza por razones de control, g"
     ]
   ],
   "sancionaran": [
@@ -43653,6 +43677,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Certificación y distintivos de calidad."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "satisfactorio": [
@@ -44339,6 +44369,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y supuestos de creación de cámar"
     ]
   ],
   "salvaguardando": [
@@ -44893,6 +44929,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-26",
       "Artículo 26. Copias, reproducciones y digitalización."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Ley."
     ]
   ],
   "satisfacerla": [
@@ -51801,6 +51843,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-50-ter",
       "Artículo 50 ter. Donación y trasplantes."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Aragonesa de Hemoterapia."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-19",
+      "Artículo 19. Personal."
     ]
   ],
   "salones": [
@@ -58105,6 +58177,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-89",
       "Artículo 89. Pluralismo e información ciudadana."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-37",
+      "Artículo 37. Funcionamiento de los órganos de gobierno "
     ]
   ],
   "salvaguardia": [
@@ -60537,6 +60615,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones y sanciones específicas de la"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-17",
+      "Artículo 17. Infracciones sancionables."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-87",
+      "Artículo 87. Competencias."
     ]
   ],
   "salvado": [
@@ -60971,6 +61061,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-296",
       "Artículo 296. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-88",
+      "Artículo 88. Responsabilidad."
     ]
   ],
   "saneen": [
@@ -65057,6 +65153,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-31",
+      "Artículo 31. Obras necesarias para la ejecución del Pla"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "santander": [
@@ -65449,6 +65563,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "santidad": [
@@ -68607,6 +68727,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 9/2000."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-21",
+      "Artículo 21. Cuantía de las sanciones."
     ]
   ],
   "sanos": [
@@ -69463,6 +69589,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title4",
+      "art-12",
+      "Artículo 12. Plazo para efectuar la declaración, obliga"
     ]
   ],
   "sanitariamente": [
@@ -72827,6 +72959,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-14472",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "salamanca": [
@@ -73108,6 +73252,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19121",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19124",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -75361,6 +75529,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title2",
+      "art-7",
+      "Artículo 7. El Director."
     ]
   ],
   "sancionatorio": [
@@ -82165,6 +82339,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos rectores."
     ]
   ],
   "saltillo": [
@@ -84613,6 +84805,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 5/2002, de 4 de abri"
     ]
   ],
   "salardo": [
@@ -84919,6 +85117,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-96",
       "Artículo 96. Titulización de derechos de cobro."
+    ]
+  ],
+  "saltadores": [
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ]
 };

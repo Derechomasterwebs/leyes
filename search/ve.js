@@ -13879,6 +13879,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbito de actuación de las Administraciones"
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title3",
+      "art-14",
+      "Artículo 14. Seguimiento y control."
     ]
   ],
   "verificacion": [
@@ -25377,6 +25383,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Contrato de concesión de obras públicas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión indirecta."
     ]
   ],
   "veinticinco": [
@@ -27651,6 +27663,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-52",
       "Artículo 52. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos y supuestos de creación de cámar"
     ]
   ],
   "versar": [
@@ -38735,6 +38753,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-61",
       "Artículo 61. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto."
     ]
   ],
   "veintisiete": [
@@ -54615,6 +54651,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-52",
       "Artículo 52. Adquisiciones a título oneroso."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-42",
+      "Artículo 42. Concesiones de dominio público portuario p"
     ]
   ],
   "venga": [
@@ -58507,6 +58549,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-28",
       "Artículo 28. Contratos de tracto continuado."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-14",
+      "Artículo 14. Agilización de plazos en el sistema de act"
     ]
   ],
   "verifique": [
@@ -62541,6 +62589,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-30",
+      "Artículo 30. De los mercados de ocasión."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-41",
+      "Artículo 41. Definición general."
     ]
   ],
   "verbal": [
@@ -65193,6 +65253,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-45",
       "Artículo 45. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
     ]
   ],
   "venzan": [
@@ -67043,6 +67109,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "venda": [
@@ -67405,6 +67477,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Precisiones sobre el ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-4",
+      "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
     ]
   ],
   "vendidos": [
@@ -71519,6 +71597,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "vecinas": [
@@ -77471,6 +77555,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-27",
       "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "venza": [
@@ -77737,6 +77827,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-23",
       "Artículo 23. Personal estatutario eventual."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-14",
+      "Artículo 14. Agilización de plazos en el sistema de act"
     ]
   ],
   "vecindario": [
@@ -79081,6 +79177,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Superficie."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-108",
+      "Artículo 108. Procedimiento de clasificación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-118",
+      "Artículo 118. Aprovechamientos mediante lotes y suertes"
     ]
   ],
   "ventanilla": [
@@ -83699,6 +83807,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-62",
       "Artículo 62. Trámites previos a la enajenación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
     ]
   ],
   "vegetacion": [
@@ -84969,6 +85083,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-101",
       "Artículo 101. Contaminación de aguas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
     ]
   ],
   "vestirse": [
@@ -86409,6 +86529,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-48",
+      "Artículo 48. Órdenes de vedas."
     ]
   ],
   "vendido": [
@@ -96761,6 +96887,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-33",
+      "Artículo 33. Zonas comunes de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-43",
+      "Artículo 43. Instrumentos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-44",
+      "Artículo 44. Directrices de ordenación cinegética de la"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title4",
+      "art-48",
+      "Artículo 48. Órdenes de vedas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "vestigios": [
@@ -97551,6 +97707,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-36",
       "Artículo 36. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-54",
+      "Artículo 54. Ventas de saldo."
     ]
   ],
   "vertices": [
@@ -98201,6 +98363,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Venta ocasional."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-39",
+      "Artículo 39. Concepto."
     ]
   ],
   "venceran": [
@@ -101001,6 +101175,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas en el ámbito publicitario."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-5",
+      "Artículo 5. Infracciones leves."
     ]
   ],
   "vector": [
@@ -101701,6 +101887,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-67",
       "Artículo 67. Hospitales y clínicas veterinarias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-54",
+      "Artículo 54. Ejemplares de especies cinegéticas en caut"
     ]
   ],
   "vertebrado": [
@@ -102447,6 +102639,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-80",
+      "Artículo 80. Publicidad."
     ]
   ],
   "velan": [
@@ -106799,6 +106997,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-33",
       "Artículo 33. Gestión de los montes catalogados, montes "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-34",
+      "Artículo 34. Criterios de gestión."
     ]
   ],
   "verum": [
@@ -107047,6 +107251,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Niveles de perturbación. Normas generales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "vegetativamente": [
@@ -107233,6 +107443,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "vedras": [

@@ -30073,6 +30073,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-88",
       "Artículo 88. El Consejo Cooperativo de Navarra."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento."
     ]
   ],
   "partidas": [
@@ -60105,6 +60111,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-89",
       "Artículo 89. Director o Directora de la Agencia: Nombra"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-19",
+      "Artículo 19. Personal."
     ]
   ],
   "pactaran": [
@@ -67357,6 +67375,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-64",
       "Artículo 64. Prescripción."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-97",
+      "Artículo 97. Prescripción de las infracciones y sancion"
     ]
   ],
   "parental": [
@@ -81743,6 +81767,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title5",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "pasajero": [
@@ -98413,6 +98443,60 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Red de Participación Ciudadana."
+    ],
+    [
+      "BOE-A-2005-8281",
+      "title2",
+      "art-13",
+      "Artículo 13. De los Consejos Locales de la Juventud."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-35",
+      "Artículo 35. Mandato y reelección."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-55",
+      "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-56",
+      "Artículo 56. Nombramiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-62",
+      "Artículo 62. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-64-3",
+      "Artículo 64.ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-81",
+      "Artículo 81. Financiación."
     ]
   ],
   "pasan": [
@@ -102475,6 +102559,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratación."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad con la administración del pa"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "paritarios": [
@@ -108661,6 +108757,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-104",
       "Artículo 104. Pantalla dividida."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección Litoral."
     ]
   ],
   "padecidos": [
@@ -114099,6 +114207,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "partituras": [
@@ -121707,6 +121821,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-238",
       "Artículo 238. Obligados a proporcionar información."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligación de declaración de actividades, "
     ]
   ],
   "paternofiliales": [
@@ -122133,6 +122253,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Situaciones de violencia ejercida contra la"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title3",
+      "art-10",
+      "Artículo 10. Guarda y régimen de visitas de los hijos e"
     ]
   ],
   "pasiva": [
@@ -125713,6 +125839,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "paralizados": [
@@ -130961,6 +131093,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. El presupuesto."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación de los Estudios de Implantació"
     ]
   ],
   "parque": [
@@ -141793,6 +141931,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title7",
+      "art-65",
+      "Artículo 65. Fase de liquidación."
     ]
   ],
   "patronal": [
@@ -143723,6 +143867,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Parlamento."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
     ]
   ],
   "paste": [
@@ -148709,6 +148859,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-16",
       "Artículo 16. Procedimiento de inclusión provisional."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "parametrizados": [
@@ -150251,6 +150407,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-75",
       "Artículo 75. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-80",
+      "Artículo 80. Registro de Cooperativas, Empresas e Indus"
     ]
   ],
   "parafrasis": [
@@ -159563,6 +159725,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-67",
       "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-21",
+      "Artículo 21. Gestión del agua."
     ]
   ],
   "partira": [
@@ -163389,6 +163557,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación de la riqueza cinegética."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-43",
+      "Artículo 43. Aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-66",
+      "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "pasten": [
@@ -163981,6 +164197,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-8",
+      "Artículo 8. Características fotométricas de los pavimen"
     ]
   ],
   "parece": [
@@ -164571,6 +164793,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19121",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19122",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-19124",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pausa": [
@@ -165105,6 +165351,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "paros": [
@@ -169361,6 +169613,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-47",
       "Artículo 47. Caza de especies migratorias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-51",
+      "Artículo 51. Palomares industriales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "pastar": [
@@ -169429,6 +169699,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-33",
       "Artículo 33. Uso propio."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-43",
+      "Artículo 43. Aprovechamiento de pastos."
     ]
   ],
   "pastaje": [
@@ -170771,6 +171047,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "patronas": [
@@ -172335,6 +172617,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-31",
       "Artículo 31. Ayudas por parto o adopción múltiple."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "pal": [
@@ -177069,6 +177357,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-51",
+      "Artículo 51. Palomares industriales."
     ]
   ],
   "pagarle": [
@@ -177579,6 +177879,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "panaderia": [
@@ -178643,6 +178949,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "patrocino": [
@@ -180705,6 +181017,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "palo": [
@@ -181371,6 +181689,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-47",
       "Artículo 47. Información sobre las resoluciones."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title4",
+      "art-19",
+      "Artículo 19. Emisión de dictámenes."
     ]
   ],
   "parafernales": [
@@ -185323,6 +185647,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "parafarmacia": [
@@ -185921,6 +186251,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-47",
       "Artículo 47. Caza de especies migratorias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
     ]
   ],
   "papila": [
@@ -187803,6 +188139,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "pardave": [

@@ -793,6 +793,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title8",
       "art-108",
       "Artículo 108. Sanciones principales."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen de funcionamiento."
     ]
   ],
   "rcxg": [

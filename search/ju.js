@@ -44807,6 +44807,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-36",
       "Artículo 36. Adquisición de la condición de funcionario"
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "juventud": [
@@ -46209,6 +46221,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. La Dirección de los Servicios Jurídicos."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición"
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "jurisdiccionalmente": [
@@ -62085,6 +62109,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-30",
       "Artículo 30. Excepciones al deber de indicación directa"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Desarrollo de actividades privadas tras"
     ]
   ],
   "jurados": [
@@ -62711,6 +62741,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-55",
+      "Artículo 55. Competencia."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-56",
+      "Artículo 56. Guarda jurado de caza."
     ]
   ],
   "juan": [
@@ -63535,6 +63577,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2005-9401",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "justificarlas": [
@@ -64231,6 +64279,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "justos": [
@@ -67147,6 +67201,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-108",
       "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-quinquies",
+      "Artículo 10 quinquies. Disposiciones generales."
     ]
   ],
   "justiciar": [

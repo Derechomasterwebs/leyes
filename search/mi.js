@@ -35711,6 +35711,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-48",
+      "Artículo 48. Usos prohibidos."
     ]
   ],
   "minoraciones": [
@@ -40215,6 +40221,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Retribuciones del personal alto cargo "
     ]
   ],
   "migracion": [
@@ -40925,6 +40937,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-47",
       "Artículo 47. Caza de especies migratorias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "minoria": [
@@ -42033,6 +42051,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-16",
       "Artículo 16. Oficina de iniciativas ciudadanas para la "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "ministras": [
@@ -59589,6 +59613,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-47",
       "Artículo 47. Caza de especies migratorias."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
     ]
   ],
   "minos": [
@@ -60398,6 +60434,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
     ],
     [
       "BOE-A-2006-14408",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2005-834",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -63763,6 +63805,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
     ]
   ],
   "minimum": [
@@ -66921,6 +66969,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-26",
       "Artículo 26. Incompatibilidades de los Síndicos."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de Incompatibilidades, Intereses, A"
     ]
   ],
   "migran": [
@@ -68201,6 +68255,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-135",
       "Artículo 135. Subordinación de los actos de adquisición"
+    ]
+  ],
+  "mirandilla": [
+    [
+      "BOE-A-2004-21142",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "mieses": [
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ]
 };

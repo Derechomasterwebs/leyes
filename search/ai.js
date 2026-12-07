@@ -6799,6 +6799,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title4",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
     ]
   ],
   "aislarlos": [
@@ -7207,6 +7213,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-123",
       "Artículo 123. Clasificación."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "aiv": [

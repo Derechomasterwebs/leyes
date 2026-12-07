@@ -11449,6 +11449,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-31",
       "Artículo 31. Órganos competentes para la formalización "
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
     ]
   ],
   "geograficos": [
@@ -19141,6 +19147,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-26",
       "Artículo 26. Adjudicación del aprovechamiento."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
     ]
   ],
   "gestionan": [
@@ -32977,6 +32989,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Contrato programa."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-41",
+      "Artículo 41. Autorización de aprovechamientos maderable"
     ]
   ],
   "geotermicos": [
@@ -39215,6 +39233,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-56",
       "Artículo 56. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-89",
+      "Artículo 89. Potestad sancionadora."
     ]
   ],
   "gestiones": [
@@ -52597,6 +52621,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-34",
+      "Artículo 34. Criterios de gestión."
     ]
   ],
   "gestoria": [
@@ -53249,6 +53279,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Políticas públicas de ahorro y eficiencia "
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-43",
+      "Artículo 43. Aparcamientos en playas semirrurales y rur"
     ]
   ],
   "generaria": [
@@ -53757,6 +53799,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-30",
       "Artículo 30. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2005-896",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y objetivos."
     ]
   ],
   "genericamente": [
@@ -55531,6 +55579,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-31",
       "Artículo 31. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-85",
+      "Artículo 85. Inspección."
     ]
   ],
   "geologicas": [
@@ -56801,6 +56855,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Áreas Naturales de Especial Interés."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos geológicos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-70",
+      "Artículo 70. Recursos geológicos."
     ]
   ],
   "geologico": [
@@ -62207,6 +62273,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
     ]
   ],
   "generalizaran": [
@@ -63049,6 +63121,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-70",
       "Artículo 70. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
     ]
   ],
   "gerontologica": [
@@ -67403,6 +67481,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2005-834",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "geoparques": [
@@ -69307,6 +69391,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-33",
+      "Artículo 33. Áreas de Interés Paisajístico."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "geriatricas": [
@@ -71319,6 +71421,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones de reutilización de la informa"
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
     ]
   ],
   "genomicos": [
@@ -73535,6 +73643,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-43",
       "Artículo 43. La liquidación de la germanía. Posibilidad"
+    ]
+  ],
+  "gestionandolo": [
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-127",
+      "Artículo 127. Gestión de los montes vecinales en mano c"
     ]
   ]
 };

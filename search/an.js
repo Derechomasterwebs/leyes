@@ -33613,6 +33613,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-37",
       "Artículo 37. Convocatoria y resolución del concurso de "
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "anticipos": [
@@ -37163,6 +37169,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-32",
+      "Artículo 32. Causas de incompatibilidad."
     ]
   ],
   "analogica": [
@@ -55229,6 +55241,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-54",
       "Artículo 54. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades."
     ]
   ],
   "anotaciones": [
@@ -58131,6 +58149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Ejercicio de la función consultiva."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de recursos, reclamaciones y revis"
     ]
   ],
   "anormalmente": [
@@ -59125,6 +59149,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25. Hojas de Reclamaciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-108",
+      "Artículo 108. Procedimiento de clasificación."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "anadido": [
@@ -61891,6 +61927,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-88",
       "Artículo 88. Restitución de cantidades indebidamente pe"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-18",
+      "Artículo 18. Exigibilidad de los precios anunciados."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-44",
+      "Artículo 44. Artículos promocionados."
     ]
   ],
   "anunciarse": [
@@ -62343,6 +62391,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Impugnación de las resoluciones de la Direc"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-44",
+      "Artículo 44. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-51",
+      "Artículo 51. Separación de los productos rebajados."
     ]
   ],
   "anunciado": [
@@ -62909,6 +62969,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-14",
+      "Artículo 14. De los precios."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-18",
+      "Artículo 18. Exigibilidad de los precios anunciados."
     ]
   ],
   "antecedente": [
@@ -64699,6 +64771,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-21",
       "Artículo 21. Plan General Piscícola de Extremadura."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación del Plan."
     ]
   ],
   "antiguedades": [
@@ -67067,6 +67145,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-97",
       "Artículo 97. Comunicación de incidencias ambientales."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "analizada": [
@@ -71015,6 +71099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "andorra": [
@@ -75119,6 +75209,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Derecho a la información sobre la programa"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-49",
+      "Artículo 49. Condiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-52",
+      "Artículo 52. Ventas en liquidación."
     ]
   ],
   "anuncie": [
@@ -77497,6 +77599,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de miembro del ple"
     ]
   ],
   "anular": [
@@ -83397,6 +83505,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2005-948",
+      "title3",
+      "art-14",
+      "Artículo 14. La Comisión Permanente."
     ]
   ],
   "anonimizar": [
@@ -85161,6 +85275,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-111",
       "Artículo 111. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-66",
+      "Artículo 66. Anulación de la licencia de caza."
     ]
   ],
   "andamios": [
@@ -88497,6 +88617,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16. Conservación del germoplasma."
+    ],
+    [
+      "BOE-A-2005-8281",
+      "title2",
+      "art-14",
+      "Artículo 14. De los Consejos Comarcales y Mancomunados "
     ]
   ],
   "anunciar": [
@@ -89803,6 +89929,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "antivertido": [
@@ -98295,6 +98427,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-50",
+      "Artículo 50. Información."
     ]
   ],
   "anada": [
@@ -99473,6 +99611,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "anticiclicos": [
@@ -100225,6 +100369,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "antropologia": [
@@ -110011,6 +110161,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-41",
+      "Artículo 41. Definición general."
     ]
   ],
   "antidiscriminatorios": [
@@ -110829,6 +110985,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Caracterización de cada nivel de protecció"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de riesgos."
     ]
   ],
   "antenupciales": [

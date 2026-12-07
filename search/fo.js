@@ -733,6 +733,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-75",
       "Artículo 75. Polígonos de cultivos marinos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "fondeados": [
@@ -51811,6 +51829,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-74",
+      "Artículo 74. Proyecto de Custodia del Territorio."
     ]
   ],
   "formalizados": [
@@ -66967,6 +66991,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-9",
       "Artículo 9. El Registro de Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2004-21335",
+      "title1",
+      "art-13",
+      "Artículo 13. Ratificación de las actuaciones."
     ]
   ],
   "forzoso": [
@@ -70103,6 +70133,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-40",
       "Artículo 40. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "formulase": [
@@ -77781,6 +77817,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de utilidad pública."
     ]
   ],
   "fotovoltaicas": [
@@ -80365,6 +80407,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "foso": [
@@ -83353,6 +83401,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-68",
+      "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad ambiental, atmosférica, acústica y"
     ]
   ],
   "foco": [
@@ -83901,6 +83961,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
     ]
   ],
   "fortaleciendo": [
@@ -88317,6 +88383,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "fosos": [
@@ -88421,6 +88493,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "formuladores": [
@@ -88892,6 +88970,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -90373,6 +90457,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Uso de los bienes demaniales."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorizaciones."
     ]
   ],
   "fotometria": [
@@ -90673,6 +90763,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-28",
+      "Artículo 28. Plan de Ordenación de los Recursos Foresta"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-42",
+      "Artículo 42. Autorizaciones para cambios de uso y rotur"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-50",
+      "Artículo 50. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "forppa": [
@@ -91955,6 +92081,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-46",
       "Artículo 46. Cambio de uso forestal."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
     ]
   ],
   "forestar": [
@@ -92357,6 +92489,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-44",
       "Artículo 44. Áreas especiales de pesca marítima recreat"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-37",
+      "Artículo 37. Conservación de la riqueza cinegética."
     ]
   ],
   "forestas": [
@@ -93523,6 +93661,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-8",
+      "Artículo 8. Características fotométricas de los pavimen"
     ]
   ],
   "fontinalis": [

@@ -825,6 +825,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-29",
       "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-54",
+      "Artículo 54. Naturaleza y funciones."
     ]
   ],
   "girar": [

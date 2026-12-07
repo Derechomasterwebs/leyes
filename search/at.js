@@ -2821,6 +2821,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "atribuido": [
@@ -18533,6 +18551,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. El Servicio instructor de los procedimiento"
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title3",
+      "art-34",
+      "Artículo 34. Funciones del Consejo Superior de Estadíst"
     ]
   ],
   "atribuira": [
@@ -25879,6 +25903,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-88",
       "Artículo 88. Modificación de la Ley 20/2009."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "atestigua": [
@@ -29307,6 +29337,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-20",
       "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-82",
+      "Artículo 82. Excedentes."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-83",
+      "Artículo 83. Obra social."
     ]
   ],
   "atenuantes": [
@@ -30203,6 +30251,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad ambiental, atmosférica, acústica y"
     ]
   ],
   "atribuible": [
@@ -39597,6 +39651,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-22",
       "Artículo 22. Declaración de Zonas de Especial Protecció"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "atribuirsele": [
@@ -42313,6 +42373,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "atraviesen": [
@@ -42549,6 +42615,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-11",
       "Artículo 11. Vías Pecuarias de Especial Interés."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-20",
+      "Artículo 20. Registro de Espacios Cinegéticos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-32",
+      "Artículo 32. Zonas de caza controlada."
     ]
   ],
   "atlantic": [
@@ -45401,6 +45479,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
     ]
   ],
   "atraer": [
@@ -46141,6 +46225,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "atenuacion": [
@@ -47201,6 +47297,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-18",
+      "Artículo 18. Inventario Forestal del Principado de Astu"
     ]
   ],
   "atendiendose": [
@@ -48967,6 +49069,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "atraquen": [
@@ -49165,6 +49273,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "atracada": [
@@ -51173,6 +51287,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-76",
       "Artículo 76. Delimitación de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ],
   "atentara": [
@@ -53185,6 +53305,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "atenderle": [
@@ -54155,6 +54281,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-54",
       "Artículo 54. Zonas prioritarias de restauración hidroló"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-8",
+      "Artículo 8. Declaración de utilidad pública."
     ]
   ],
   "aterramientos": [
@@ -55109,6 +55241,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "atada": [
@@ -57467,6 +57605,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "atrayente": [
@@ -58091,6 +58235,22 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-147",
       "Artículo 147. Multas coercitivas."
+    ]
+  ],
+  "atraillarlos": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
+    ]
+  ],
+  "atraillado": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-16",
+      "Artículo 16. Propiedad de las piezas de caza."
     ]
   ]
 };

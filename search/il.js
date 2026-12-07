@@ -5485,6 +5485,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "ilicitos": [
@@ -9479,6 +9485,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-83",
       "Artículo 83. Tipificación y calificación."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-94",
+      "Artículo 94. Sanciones pecuniarias."
     ]
   ],
   "ilustrada": [
@@ -10325,6 +10337,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-13",
       "Art. 13."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "iluminados": [
@@ -10825,6 +10843,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
     ]
   ],
   "ilevadas": [
@@ -10889,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las administraciones públi"
     ]
   ],
   "iluminadas": [
@@ -11693,6 +11723,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-11",
       "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "ilac": [

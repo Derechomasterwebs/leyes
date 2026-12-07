@@ -182,5 +182,21 @@ window.BOE_SEARCH_SHARDS["vs"] = {
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
     ]
+  ],
+  "vsbp": [
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ]
+  ],
+  "vsap": [
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ]
   ]
 };

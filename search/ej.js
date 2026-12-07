@@ -25881,6 +25881,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-44",
       "Artículo 44. Principio general."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ejercerla": [
@@ -38221,6 +38227,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-17",
       "Artículo 17. El Autocontrol."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-65",
+      "Artículo 65. Deberes de restauración."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-37",
+      "Artículo 37. Funcionamiento de los órganos de gobierno "
     ]
   ],
   "ejecutase": [
@@ -38283,6 +38307,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-22",
       "Artículo 22. Deber de conservación y rehabilitación edi"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-96",
+      "Artículo 96. Indemnización de daños y perjuicios."
     ]
   ],
   "ejecutaran": [
@@ -43929,6 +43959,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-56",
       "Artículo 56. Funciones de policía, vigilancia e inspecc"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-21",
+      "Artículo 21. Recuperación de la posesión."
     ]
   ],
   "ejecutorias": [
@@ -47613,6 +47649,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-7",
+      "Artículo 7. Inhibición y abstención."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-8",
+      "Artículo 8. Consecuencias de las situaciones de incompa"
     ]
   ],
   "ejecutante": [
@@ -50365,6 +50413,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-57",
       "Artículo 57. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-93",
+      "Artículo 93. Sujetos responsables."
     ]
   ],
   "ejecutores": [
@@ -53421,6 +53475,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Miembros y su designación"
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title2",
+      "art-7",
+      "Artículo 7. Inhibición y abstención."
     ]
   ],
   "ejecutandose": [
@@ -54027,6 +54087,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-43",
       "Artículo 43. Personas responsables."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-56",
+      "Artículo 56. Responsables."
     ]
   ],
   "ejerciese": [
@@ -54065,6 +54131,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-20",
       "Artículo 20. Desadscripción por incumplimiento del fin."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-24",
+      "Artículo 24. Asignación económica a ex altos cargos."
     ]
   ],
   "ejecutivamente": [

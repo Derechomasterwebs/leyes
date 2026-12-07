@@ -16563,6 +16563,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Forma de las disposiciones y actos."
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Secretario del Consejo de Ad"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "emanadas": [
@@ -34213,6 +34225,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-48",
       "Artículo 48. Requisitos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "empleado": [
@@ -63665,6 +63683,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición."
     ]
   ],
   "empotrados": [
@@ -68477,6 +68501,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-22",
+      "Artículo 22. Tratamiento de los datos de carácter perso"
     ]
   ],
   "empezada": [
@@ -69673,6 +69703,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y finalidad."
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "empadronamiento": [
@@ -71049,6 +71085,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-79",
+      "Artículo 79. Protección al cliente."
     ]
   ],
   "emanada": [
@@ -71383,6 +71425,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. Plazos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los puertos de Cantabri"
     ]
   ],
   "emergente": [
@@ -72633,6 +72681,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-56",
+      "Artículo 56. Guarda jurado de caza."
     ]
   ],
   "emblema": [
@@ -75051,6 +75105,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embalsadas": [
@@ -79291,6 +79351,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Concepto de voluntario."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos generales."
     ]
   ],
   "emplazando": [
@@ -79397,6 +79463,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-15",
       "Artículo 15. Suficiencia e idoneidad, información públi"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencias urbanísticas y construcción d"
     ]
   ],
   "emitieron": [
@@ -81253,6 +81325,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Articulo 11. Acreditación de la inscripción en el padró"
+    ],
+    [
+      "BOE-A-2005-9402",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "emprendidas": [
@@ -81761,6 +81839,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-32",
       "Artículo 32. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-113",
+      "Artículo 113. Estatutos de la comunidad."
     ]
   ],
   "embarazos": [
@@ -86693,6 +86777,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-69",
       "Artículo 69. Duración."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-7",
+      "Artículo 7. Ampliación de la zona de servicio y delimit"
     ]
   ],
   "embalados": [
@@ -87361,6 +87451,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-60",
       "Artículo 60. Reserva de suelo empresarial para recursos"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "emulsion": [
@@ -89489,6 +89585,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto de establecimiento comercial."
     ]
   ],
   "empleare": [
@@ -93247,6 +93349,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ]
+  ],
+  "emitiendolo": [
+    [
+      "BOE-A-2004-15260",
+      "title4",
+      "art-36",
+      "Artículo 36. Voto por correspondencia."
     ]
   ]
 };

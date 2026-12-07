@@ -715,6 +715,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-106",
       "Artículo 106. Sanciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-58",
+      "Artículo 58. Medidas adicionales."
     ]
   ],
   "iran": [
@@ -7411,6 +7417,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-224",
       "Artículo 224."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-40",
+      "Artículo 40. Concepto."
     ]
   ],
   "irse": [
@@ -13943,6 +13955,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-54",
       "Artículo 54. Voluntades anticipadas."
+    ]
+  ],
+  "irif": [
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ]
 };

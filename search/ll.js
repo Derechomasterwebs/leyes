@@ -23387,6 +23387,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-72",
       "Artículo 72. Transportes de ocio y recreo privados comp"
+    ],
+    [
+      "BOE-A-2005-8281",
+      "title2",
+      "art-13",
+      "Artículo 13. De los Consejos Locales de la Juventud."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-49",
+      "Artículo 49. Caducidad."
     ]
   ],
   "llevare": [
@@ -23739,6 +23751,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-111",
       "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-43",
+      "Artículo 43. Publicidad."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-57",
+      "Artículo 57. Ventas con descuento."
     ]
   ],
   "llevarlos": [
@@ -29073,6 +29097,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de los sujetos responsables."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "llevaba": [
@@ -30489,6 +30519,22 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "llevandolos": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
+    ]
+  ],
+  "llamandose": [
+    [
+      "BOE-A-2005-896",
+      "title4",
+      "art-20",
+      "Artículo 20. Composición y funcionamiento."
     ]
   ]
 };

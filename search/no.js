@@ -13483,6 +13483,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-19",
+      "Artículo 19. Proyectos de ampliación de puertos e insta"
     ]
   ],
   "notorio": [
@@ -14175,6 +14181,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-106",
       "Artículo 106. Sanciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "normalidad": [
@@ -28749,6 +28761,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen horario del alumbrado."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
     ]
   ],
   "noventa": [
@@ -31167,6 +31185,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-60",
       "Artículo 60. Jornada ordinaria de trabajo."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen estacional y horario de usos de alu"
     ]
   ],
   "normalmente": [
@@ -46427,6 +46451,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "notablemente": [
@@ -57509,6 +57539,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-15",
       "Artículo 15. Personal interino."
+    ],
+    [
+      "BOE-A-2005-655",
+      "title2",
+      "art-6",
+      "Artículo 6. Duración del mandato de los miembros."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-38",
+      "Artículo 38. Vacantes."
     ]
   ],
   "nombradas": [
@@ -60291,6 +60333,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-113",
+      "Artículo 113. Estatutos de la comunidad."
     ]
   ],
   "nombrando": [
@@ -60775,6 +60823,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-9401",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "normalizadoras": [
@@ -61117,6 +61171,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-21",
       "Artículo 21. De su naturaleza y composición."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-4",
+      "Artículo 4. La presidencia."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title4",
+      "art-13",
+      "Artículo 13. Dictámenes."
     ]
   ],
   "nominas": [
@@ -68753,6 +68825,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-51",
       "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-16",
+      "Artículo 16. Calidad ambiental, atmosférica, acústica y"
     ]
   ],
   "novedosos": [
@@ -69209,6 +69293,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-70",
+      "Artículo 70. Obligación de tratamientos fitosanitarios."
     ]
   ],
   "nociva": [
@@ -69927,6 +70017,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "novedad": [
@@ -71203,6 +71299,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "novatorios": [
@@ -71723,6 +71831,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. De la homogeneización y comparabilidad."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de homogeneidad."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title3",
+      "art-30",
+      "Artículo 30. El Instituto de Estadística de La Rioja."
     ]
   ],
   "nodo": [
@@ -74145,6 +74265,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección Ecológica."
     ]
   ],
   "normalizadamente": [
@@ -76413,6 +76539,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-151",
       "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title4",
+      "art-17",
+      "Artículo 17. Tipificación de infracciones."
     ]
   ],
   "nocidas": [
@@ -76631,6 +76763,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-103",
       "Artículo 103. Enajenación de bienes litigiosos."
+    ]
+  ],
+  "nordicos": [
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ]
 };

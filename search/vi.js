@@ -12425,6 +12425,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "vinculado": [
@@ -15397,6 +15403,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-57",
       "Artículo 57. Vertidos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-62",
+      "Artículo 62. Inspección y vigilancia."
     ]
   ],
   "visualizacion": [
@@ -23373,6 +23385,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-114",
       "Artículo 114. Organización."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-16",
+      "Artículo 16. Contenido del Catálogo de Montes de Utilid"
     ]
   ],
   "vinculada": [
@@ -29299,6 +29317,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección Litoral."
     ]
   ],
   "viceversa": [
@@ -47325,6 +47349,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-44",
+      "Artículo 44. Artículos promocionados."
     ]
   ],
   "viene": [
@@ -51157,6 +51187,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-44",
       "Artículo 44. Convocatorias."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title5",
+      "art-51",
+      "Artículo 51. Definición y clases."
     ]
   ],
   "viviendas": [
@@ -55205,6 +55247,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-57",
       "Artículo 57. Interrupción del plazo de prescripción."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title5",
+      "art-79",
+      "Artículo 79. Protección al cliente."
     ]
   ],
   "viniendo": [
@@ -62077,6 +62125,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title5",
+      "art-18",
+      "Artículo 18. Modificación parcial de la Ley 3/1991, de "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-78",
+      "Artículo 78. Convenios de reforestación."
     ]
   ],
   "visitas": [
@@ -65561,6 +65621,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-49",
+      "Artículo 49. Comercio de piezas de caza, vivas o muerta"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
     ]
   ],
   "viaductos": [
@@ -73231,6 +73309,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-655",
+      "title2",
+      "art-8",
+      "Artículo 8. Estatuto personal de los miembros del Conse"
     ]
   ],
   "videocasetes": [
@@ -89027,6 +89111,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-10",
       "Artículo 10. Intimidad y confidencialidad de la informa"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-19",
+      "Artículo 19. De los horarios comerciales."
     ]
   ],
   "victimizacion": [
@@ -90807,6 +90897,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
     ]
   ],
   "vitalicios": [
@@ -93221,6 +93317,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-26",
       "Artículo 26. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre los precios y medios de "
     ]
   ],
   "vinagre": [
@@ -100789,6 +100891,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-51",
       "Artículo 51. Competencia."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de gran establecimiento comercial"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-72",
+      "Artículo 72. Controles fitosanitarios."
     ]
   ],
   "visitan": [
@@ -102135,6 +102249,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-36",
       "Artículo 36. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-18",
+      "Artículo 18. Red viaria."
     ]
   ],
   "vigesimocuarta": [
@@ -107257,6 +107377,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-55",
       "Artículo 55. Acceso a instalaciones."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "vigiladas": [
@@ -109473,6 +109599,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Retribuciones del personal alto cargo "
+    ],
+    [
+      "BOE-A-2005-2730",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Administración."
     ]
   ],
   "visceras": [
@@ -111293,6 +111431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-8",
+      "Artículo 8. Declaración de utilidad pública."
     ]
   ],
   "viticultoras": [
@@ -114723,6 +114867,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-62",
       "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
     ]
   ],
   "vigi": [
@@ -116283,6 +116433,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "viviere": [
@@ -116785,6 +116941,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del artículo 71 del texto refu"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
     ]
   ],
   "visitable": [
@@ -118633,6 +118795,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-77",
       "Artículo 77. Vigilantes de pesca."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-38",
+      "Artículo 38. Enfermedades o epizootias."
     ]
   ],
   "virtudes": [
@@ -126233,6 +126401,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Retribuciones del personal alto cargo "
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-ter",
+      "Artículo 10 ter. Retribuciones del personal alto cargo "
     ]
   ],
   "vividas": [
@@ -126837,6 +127017,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Viceconsejeros."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones."
     ]
   ],
   "viajera": [

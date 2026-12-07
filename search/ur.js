@@ -12707,6 +12707,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-14",
+      "Artículo 14. Espacios libres y dotaciones."
     ]
   ],
   "url": [
@@ -13671,6 +13677,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "urbanas": [
@@ -16571,6 +16583,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de gran establecimiento comercial"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-8",
+      "Artículo 8. Tramitación de la ordenación especial de ár"
     ]
   ],
   "urbanizables": [
@@ -17275,6 +17299,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación del artículo 29 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación especial de áreas con destino a "
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-46",
+      "Artículo 46. Usos autorizables en el área de ordenación"
     ]
   ],
   "urbanisticamente": [

@@ -12329,6 +12329,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-24",
       "Artículo 24. Dispositivo de alarma."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-49",
+      "Artículo 49. Caducidad."
     ]
   ],
   "otorgantes": [
@@ -16855,6 +16861,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-38",
       "Artículo 38. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y acuerdos."
     ]
   ],
   "otc": [
@@ -17977,6 +17989,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "otis": [

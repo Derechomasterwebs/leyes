@@ -3339,6 +3339,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title7",
+      "art-22",
+      "Artículo 22. Publicación de los dictámenes."
     ]
   ],
   "educacion": [
@@ -10997,6 +11003,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen de los crecimientos urbanísticos e"
     ]
   ],
   "edificar": [
@@ -19739,6 +19751,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-32",
       "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-123",
+      "Artículo 123. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación de las playas."
     ]
   ],
   "edificatorio": [
@@ -21413,6 +21437,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-32",
       "Artículo 32. Cuerpos y Escalas de Administración Especi"
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "ede": [
@@ -26195,6 +26243,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-5838",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "edic": [

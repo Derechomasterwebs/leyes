@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "artificiales": [
@@ -50899,6 +50905,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas de control."
     ]
   ],
   "arrendador": [
@@ -64295,6 +64307,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title3",
+      "art-31",
+      "Artículo 31. Información sobre mercadillos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección Litoral."
     ]
   ],
   "artesanas": [
@@ -68881,6 +68905,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. Mapas de ruido."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "aragonesas": [
@@ -71915,6 +71945,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-60",
+      "Artículo 60. Delegación de funciones."
     ]
   ],
   "armonico": [
@@ -73247,6 +73283,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Cotos de caza."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-69",
+      "Artículo 69. Planificación de riesgos."
     ]
   ],
   "arrastren": [
@@ -74001,6 +74043,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-39",
+      "Artículo 39. Aprovechamientos forestales."
     ]
   ],
   "arborea": [
@@ -74219,6 +74267,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-43",
+      "Artículo 43. Aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "arbustiva": [
@@ -74437,6 +74497,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-102",
       "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "armada": [
@@ -77641,6 +77707,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "arrastre": [
@@ -78197,6 +78281,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-87",
       "Artículo 87. Red de corredores verdes (B)."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-52",
+      "Artículo 52. Servidumbres y ocupaciones temporales de i"
     ]
   ],
   "arqueologicas": [
@@ -79907,6 +79997,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-64-bis",
       "Artículo 64 bis. Procedimientos de selección de adquire"
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 26/1997, de"
     ]
   ],
   "artificiosos": [
@@ -81993,6 +82089,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-26",
       "Artículo 26. Competencia."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Ley."
     ]
   ],
   "arrendadora": [
@@ -83717,6 +83819,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-59",
       "Artículo 59. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-30",
+      "Artículo 30. Obligatoriedad del Plan de Ordenación de l"
     ]
   ],
   "aristas": [
@@ -93469,6 +93577,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-8459",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
     ]
   ],
   "archivistas": [
@@ -96171,6 +96285,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-7",
       "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "arrumbadores": [
@@ -97469,6 +97589,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-21",
       "Artículo 21. Planes Integrales para el Fomento de la Ar"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "arreglistas": [
@@ -100131,6 +100257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-38",
+      "Artículo 38. Prohibición de vertidos."
     ]
   ],
   "arbitrarias": [
@@ -103597,6 +103729,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "arboreas": [
@@ -104067,6 +104205,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Exigencia de instrumentos de gestión fores"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "arboreo": [
@@ -104219,6 +104381,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-27",
       "Artículo 27. Comisión."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "arboreos": [
@@ -105785,6 +105965,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
     ]
   ],
   "arcenes": [
@@ -107079,6 +107265,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "aridez": [
@@ -107993,6 +108203,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación administrativa."
     ]
   ],
   "arpa": [
@@ -110539,6 +110755,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-63",
       "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "armilla": [
@@ -112213,6 +112435,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-97",
       "Artículo 97. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-68",
+      "Artículo 68. Principios ordenadores."
     ]
   ],
   "arcangel": [
@@ -113735,6 +113963,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Redes terciarias de fajas de gestión d"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "armonizadora": [
@@ -114117,6 +114363,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Instrumentos de Ordenación del Territorio."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title6",
+      "art-58",
+      "Artículo 58. Definición."
     ]
   ],
   "arrel": [
@@ -114179,6 +114431,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-11",
+      "Artículo 11. Perros."
     ]
   ],
   "articulata": [

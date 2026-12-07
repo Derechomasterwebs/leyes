@@ -13071,6 +13071,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-116",
       "Artículo 116. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-40",
+      "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "localizados": [
@@ -16129,6 +16153,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-5837",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-5837",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2005-5837",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-5837",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2004-19173",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2004-19173",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "log": [
@@ -17583,6 +17643,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title5",
+      "art-54",
+      "Artículo 54. Régimen jurídico."
     ]
   ],
   "lograre": [
@@ -19051,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Retribuciones del personal alto cargo "
     ]
   ],
   "localizado": [
@@ -20891,6 +20963,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title2",
+      "art-23",
+      "Artículo 23. Ejecución de obras en la zona de servicio "
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho del propietario de suelo urbanizab"
     ]
   ],
   "losas": [
@@ -21839,6 +21923,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-14",
       "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-20",
+      "Artículo 20. Residuos."
     ]
   ],
   "lo3": [
@@ -22845,6 +22935,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-53",
+      "Artículo 53. Servidumbres y ocupaciones temporales de i"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-25",
+      "Artículo 25. Sistemas de espacios libres."
     ]
   ],
   "logo": [
@@ -23823,6 +23931,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-109",
       "Artículo 109. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipificación."
     ]
   ],
   "logrono": [
@@ -26421,6 +26535,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2004-19173",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "logopedia": [
@@ -26567,6 +26687,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-5837",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2004-19173",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "lorenzo": [
@@ -28451,6 +28583,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-122",
       "Artículo 122. Derecho de las personas adoptadas a conoc"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-53",
+      "Artículo 53. Servidumbres y ocupaciones temporales de i"
     ]
   ],
   "losconsignatarios": [

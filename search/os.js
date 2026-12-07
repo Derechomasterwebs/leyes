@@ -8031,6 +8031,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-7987",
+      "title6",
+      "art-27",
+      "Artículo 27. Consolidación de complemento de personal l"
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-35",
+      "Artículo 35. Mandato y reelección."
     ]
   ],
   "oscilara": [
@@ -9113,6 +9131,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-51",
+      "Artículo 51. Separación de los productos rebajados."
     ]
   ],
   "oscile": [

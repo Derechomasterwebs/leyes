@@ -39619,6 +39619,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-34",
+      "Artículo 34. Concepto."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "auxiliar": [
@@ -64533,6 +64545,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Salidas de documentos."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "autoabastecimiento": [
@@ -67517,6 +67535,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Verificación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2005-896",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del Instituto Asturiano de Preven"
     ]
   ],
   "autocar": [
@@ -70907,6 +70931,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-36",
+      "Artículo 36. Deber de gestión."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-36",
+      "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-8",
+      "Artículo 8. Área de Protección."
     ]
   ],
   "autorizan": [
@@ -73915,6 +73957,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-44",
       "Artículo 44. Emancipación juvenil."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "automatizacion": [
@@ -75707,6 +75755,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-35",
       "Artículo 35. Autorización de instalación."
+    ],
+    [
+      "BOE-A-2005-7614",
+      "title2",
+      "art-7",
+      "Artículo 7. El Director."
     ]
   ],
   "autocartera": [
@@ -77293,6 +77347,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-5",
+      "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
     ]
   ],
   "aumentarse": [
@@ -78135,6 +78195,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. La Secretaría Ejecutiva."
+    ],
+    [
+      "BOE-A-2004-19794",
+      "title2",
+      "art-7",
+      "Artículo 7. Secretaría General."
     ]
   ],
   "auditado": [
@@ -78695,6 +78761,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-87",
       "Artículo 87. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2005-5093",
+      "title2",
+      "art-9",
+      "Artículo 9. Remisión de documentación."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title2",
+      "art-15",
+      "Artículo 15. Proyecto de fusión."
     ]
   ],
   "autoconsumidos": [
@@ -80685,6 +80763,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas de funcionamiento de los Órganos."
+    ],
+    [
+      "BOE-A-2004-19174",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y acuerdos."
     ]
   ],
   "autoproductores": [
@@ -84971,6 +85061,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Registro de Instrucciones Previas."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title2",
+      "art-13",
+      "Artículo 13. Funcionamiento del Registro de Comerciante"
     ]
   ],
   "autocontratacion": [
@@ -90811,6 +90907,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-9",
+      "Artículo 9. Área de Ordenación."
     ]
   ],
   "autopromocion": [
@@ -92031,6 +92133,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title6",
+      "art-58",
+      "Artículo 58. Definición."
     ]
   ],
   "autopista": [
@@ -94361,6 +94469,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-49",
+      "Artículo 49. Usos autorizables en el dominio público fo"
+    ],
+    [
+      "BOE-A-2004-20810",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación de los Estudios de Implantació"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorización."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-28",
+      "Artículo 28. Usos autorizables con carácter general."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-29",
+      "Artículo 29. Protección Costera."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-30",
+      "Artículo 30. Protección Intermareal."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-31",
+      "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección Ecológica."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-33",
+      "Artículo 33. Áreas de Interés Paisajístico."
     ]
   ],
   "autentificacion": [
@@ -99881,6 +100043,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "autoevaluadas": [

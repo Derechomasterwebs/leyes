@@ -1357,6 +1357,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-75",
       "Artículo 75. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-80",
+      "Artículo 80. Registro de Cooperativas, Empresas e Indus"
     ]
   ],
   "chocolaterias": [
@@ -5531,6 +5537,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-54",
       "Artículo 54. Adquisición de edificios en construcción a"
+    ]
+  ],
+  "chantearla": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ]
 };

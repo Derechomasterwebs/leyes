@@ -16199,6 +16199,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vocacion": [
@@ -17041,6 +17047,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-33",
+      "Artículo 33. Planes forestales comarcales."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title2",
+      "art-102",
+      "Artículo 102. Concepto."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorización."
     ]
   ],
   "volcanicas": [
@@ -18035,6 +18059,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal laboral."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-38",
+      "Artículo 38. Certificación forestal."
     ]
   ],
   "volado": [
@@ -25225,6 +25255,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de la autorización ambiental i"
+    ],
+    [
+      "BOE-A-2005-2203",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
     ]
   ],
   "voltio": [

@@ -4152,5 +4152,13 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
     ]
+  ],
+  "olorosas": [
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
   ]
 };

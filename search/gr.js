@@ -22313,6 +22313,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-49",
       "Artículo 49. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title4",
+      "art-41",
+      "Artículo 41. Sanciones."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-59",
+      "Artículo 59. Medidas de prevención y lucha contra incen"
     ]
   ],
   "grandes": [
@@ -25449,6 +25461,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-105",
       "Artículo 105. Publicidad interactiva."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
     ]
   ],
   "granel": [
@@ -27417,6 +27435,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad del impuesto."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-90",
+      "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-92",
+      "Artículo 92. Infracciones leves."
     ]
   ],
   "gratuitas": [
@@ -30311,6 +30347,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones en el ejercicio de las modal"
     ]
   ],
   "gratuitamente": [
@@ -36749,6 +36791,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones para la mejora de la empleabi"
+    ],
+    [
+      "BOE-A-2005-9403",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión presupuestaria."
     ]
   ],
   "grabara": [
@@ -37757,6 +37805,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title6",
+      "art-75",
+      "Artículo 75. De las sanciones."
     ]
   ],
   "grabado": [
@@ -38843,6 +38897,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-102",
       "Artículo 102. Enajenación de bienes y derechos a título"
+    ],
+    [
+      "BOE-A-2004-15260",
+      "title5",
+      "art-45",
+      "Artículo 45. Operaciones especiales."
     ]
   ],
   "gravimetrica": [
@@ -40463,6 +40523,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-43",
       "Artículo 43. Transporte."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title2",
+      "art-14",
+      "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title3",
+      "art-39",
+      "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-49",
+      "Artículo 49. Comercio de piezas de caza, vivas o muerta"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-50",
+      "Artículo 50. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-51",
+      "Artículo 51. Palomares industriales."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-52",
+      "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-54",
+      "Artículo 54. Ejemplares de especies cinegéticas en caut"
     ]
   ],
   "gravan": [
@@ -43557,6 +43659,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-49",
       "Artículo 49. Información gráfica."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title5",
+      "art-55",
+      "Artículo 55. Régimen jurídico."
     ]
   ],
   "granallas": [
@@ -43983,6 +44091,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-79",
       "Artículo 79. Definición y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-33",
+      "Artículo 33. Infraestructuras portuarias susceptibles d"
     ]
   ],
   "grua": [
@@ -44211,6 +44325,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-129",
       "Artículo 129. Extinción del derecho de superficie."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-123",
+      "Artículo 123. Derecho de superficie."
     ]
   ],
   "gravosidad": [
@@ -44747,6 +44867,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-47",
       "Artículo 47. Transporte, comercialización y liberación "
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title5",
+      "art-50",
+      "Artículo 50. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-58",
+      "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-2358",
+      "title6",
+      "art-60",
+      "Artículo 60. Sanciones aplicables."
     ]
   ],
   "graciosa": [
@@ -46469,6 +46607,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-30",
       "Artículo 30. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-17",
+      "Artículo 17. Infracciones sancionables."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-22",
+      "Artículo 22. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title2",
+      "art-7",
+      "Artículo 7. Áreas del Plan de Ordenación del Litoral."
     ]
   ],
   "grifos": [
@@ -49329,6 +49485,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-22",
       "Artículo 22. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-8460",
+      "title6",
+      "art-22",
+      "Artículo 22. Gradación de las sanciones."
     ]
   ],
   "grgs": [
@@ -58923,6 +59085,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ]
+  ],
+  "gremiales": [
+    [
+      "BOE-A-2005-2530",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ]
+  ],
+  "gre": [
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-67",
+      "Artículo 67. Plan Especial de la Red de Sendas y Camino"
     ]
   ]
 };

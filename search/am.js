@@ -1547,6 +1547,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorizaciones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "ambiente": [
@@ -8091,6 +8103,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen jurídico y protección."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-21",
+      "Artículo 21. Recuperación de la posesión."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-57",
+      "Artículo 57. Normas generales."
     ]
   ],
   "ampliara": [
@@ -15485,6 +15509,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-64",
       "Artículo 64. Infracciones de los operadores acogidos a "
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-40",
+      "Artículo 40. Supervisión administrativa."
     ]
   ],
   "ampliaciones": [
@@ -16799,6 +16829,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-9",
+      "Artículo 9. Otras medidas."
     ]
   ],
   "amejoramiento": [
@@ -22009,6 +22057,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-2734",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
     ]
   ],
   "ampliados": [
@@ -28965,6 +29025,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-49",
       "Artículo 49. Catálogo Regional de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2005-4214",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad y difusión de las estadísticas "
     ]
   ],
   "ampararan": [
@@ -30383,6 +30449,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
     ]
   ],
   "amojonamiento": [
@@ -30943,6 +31015,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-42",
       "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos de deslinde."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title3",
+      "art-124",
+      "Artículo 124. Funciones."
     ]
   ],
   "amarres": [
@@ -35209,6 +35293,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title4",
+      "art-42",
+      "Artículo 42. Concesiones de dominio público portuario p"
     ]
   ],
   "amparadas": [
@@ -37375,6 +37477,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbito de actuación de las Administraciones"
+    ],
+    [
+      "BOE-A-2005-5660",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ],
   "amparar": [
@@ -41207,6 +41315,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "amplias": [
@@ -41509,6 +41623,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Sostenibilidad del recurso."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-84",
+      "Artículo 84. Fines preferentes."
     ]
   ],
   "amistosas": [
@@ -43439,6 +43559,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-20890",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas para garantizar el tráfico portuar"
     ]
   ],
   "amarra": [
@@ -48887,6 +49013,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2005-393",
+      "title1",
+      "art-55",
+      "Artículo 55. Mejoras y fondo de mejoras."
     ]
   ],
   "amoldarlo": [
@@ -50227,6 +50359,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-57",
       "Artículo 57. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2004-18333",
+      "title9",
+      "art-70",
+      "Artículo 70. Recursos geológicos."
     ]
   ],
   "aminorables": [
