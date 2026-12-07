@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-50",
       "Artículo 50. Reparación de daños."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones: clasificación."
     ]
   ],
   "iran": [
@@ -10113,6 +10119,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-91",
       "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-74",
+      "Artículo 74. Circunstancias modificativas de la respons"
     ]
   ],
   "irrenunciables": [
@@ -12989,6 +13001,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title6",
+      "art-44",
+      "Artículo 44. Utilización adecuada de los recursos y las"
     ]
   ],
   "irrepartibles": [
@@ -13583,6 +13601,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-116",
       "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "irrepartibilidad": [

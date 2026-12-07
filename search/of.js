@@ -13821,6 +13821,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-48",
       "Artículo 48. Ventas en rebajas."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones de las empresas turísticas."
     ]
   ],
   "ofrecerse": [
@@ -14483,6 +14489,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-42",
       "Artículo 42. Inspecciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-65",
+      "Artículo 65. Conciliación y subsanación."
     ]
   ],
   "ofertadas": [
@@ -16667,6 +16685,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-32",
+      "Artículo 32. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "ofrecido": [
@@ -22341,6 +22365,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión de ofertas de empleo."
     ]
   ],
   "ofreceran": [
@@ -25039,6 +25069,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-66",
       "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "oferte": [
@@ -27309,6 +27345,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
     ]
   ],
   "ofimaticos": [
@@ -29073,6 +29115,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. De la difusión y publicidad."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "ofrecerla": [
@@ -29515,6 +29563,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-58",
       "Artículo 58. Lenguas extranjeras."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito y fines de la Ley."
     ]
   ],
   "ofrecerles": [
@@ -30311,6 +30365,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "off": [
@@ -32323,6 +32383,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-116",
       "Artículo 116. Cuarta subasta."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-25",
+      "Artículo 25. Concepto y clases."
     ]
   ],
   "ofimatico": [

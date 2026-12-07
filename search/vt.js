@@ -123,6 +123,42 @@ window.BOE_SEARCH_SHARDS["vt"] = {
       "title6",
       "art-30-bis",
       "Artículo 30 bis. Títulos habilitantes y prestación del "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Título habilitante."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-quater",
+      "Artículo 18 quater. Registro de Comunicaciones de los S"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-quinquies",
+      "Artículo 18 quinquies. Requisitos de los conductores o "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-sexies",
+      "Artículo 18 sexies. Régimen de horarios y descansos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ]
 };

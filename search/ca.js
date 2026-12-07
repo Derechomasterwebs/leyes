@@ -37799,6 +37799,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de las entidades de voluntari"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-67",
+      "Artículo 67. Caducidad."
     ]
   ],
   "causen": [
@@ -53669,6 +53675,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-103",
       "Artículo 103. Cuotas."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "campanas": [
@@ -62663,6 +62675,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-87",
       "Artículo 87. Prescripción de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-69",
+      "Artículo 69. Registro de sanciones."
     ]
   ],
   "campos": [
@@ -90231,6 +90249,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-92",
       "Artículo 92. Servicio de internamiento."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
     ]
   ],
   "causalidad": [
@@ -91839,6 +91863,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "carentes": [
@@ -93457,6 +93487,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-103",
       "Artículo 103. Criterios de selección entre solicitantes"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-67",
+      "Artículo 67. Extinción."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-100",
+      "Artículo 100. Responsabilidades."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-49",
+      "Artículo 49. Condiciones de sacrificio en explotaciones"
     ]
   ],
   "carpetas": [
@@ -110427,6 +110475,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-16",
       "Artículo 16. Régimen General de Garantías."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cataluna": [
@@ -124691,6 +124745,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-71",
       "Artículo 71. De las licencias administrativas y del exa"
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de convivencia."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-17",
+      "Artículo 17. Centros Tecnológicos Regionales."
     ]
   ],
   "cancelado": [
@@ -141451,6 +141517,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-9",
       "Artículo 9. De la segunda actividad."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación favorable a la información y dec"
     ]
   ],
   "causales": [
@@ -145029,6 +145101,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "cancelen": [
@@ -146729,6 +146807,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-221",
       "Artículo 221. Instrumentos y procedimiento de delimitac"
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalización e informes."
     ]
   ],
   "cargaderos": [
@@ -152735,6 +152819,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-20",
+      "Artículo 20. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title9",
+      "art-21",
+      "Artículo 21. Instalaciones."
     ]
   ],
   "carpinteria": [
@@ -153541,6 +153661,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-135",
       "Artículo 135. Determinaciones sobre los usos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "camping": [
@@ -155193,6 +155319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-35",
+      "Artículo 35. Espectáculos ecuestres."
     ]
   ],
   "cama": [
@@ -160663,6 +160795,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Acuerdos de la asamblea general."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-53",
+      "Artículo 53. Prescripción."
     ]
   ],
   "cargados": [
@@ -162881,6 +163019,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-63",
       "Artículo 63. Tipos de medidas provisionales previas."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-quater",
+      "Artículo 18 quater. Registro de Comunicaciones de los S"
     ]
   ],
   "caldera": [
@@ -163951,6 +164095,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "cadiz": [
@@ -169113,6 +169269,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "caben": [
@@ -170511,6 +170673,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Pérdida de la condición de familia monopare"
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos personales."
     ]
   ],
   "candidatas": [
@@ -176539,6 +176707,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Recurso gubernativo."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "causarse": [
@@ -180225,6 +180399,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-61",
       "Artículo 61. Observatorio Andaluz de la Igualdad de Gén"
+    ],
+    [
+      "BOE-A-2003-7684",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "catastrales": [
@@ -191421,6 +191601,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
     ]
   ],
   "canjeables": [
@@ -201901,6 +202087,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-234",
       "Artículo 234. Ruina."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "canto": [
@@ -205953,6 +206145,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-25",
       "Artículo 25. Requisitos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-9",
+      "Artículo 9. Cesión y venta de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-11",
+      "Artículo 11. Cartilla sanitaria."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones leves."
     ]
   ],
   "camiones": [
@@ -207621,6 +207861,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Taxímetro, módulo y piloto."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "calcula": [
@@ -214439,6 +214685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Animales de experimentación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "carril": [
@@ -216287,6 +216539,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-30",
       "Artículo 30. Estimación indirecta de la base imponible."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-20",
+      "Artículo 20. Vigilancia y control de animales potencial"
     ]
   ],
   "caramelos": [
@@ -216833,6 +217091,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-101",
       "Artículo 101. Principios generales de las enseñanzas de"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de acción positiva para la promoci"
     ]
   ],
   "cac": [
@@ -217245,6 +217509,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-35",
       "Artículo 35. Regla de mantenimiento de los bienes o der"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "causahabiencia": [
@@ -218997,6 +219267,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-42",
       "Artículo 42. Subvenciones para la compra de ganado que "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "captara": [
@@ -222931,6 +223213,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-17",
+      "Artículo 17. Constitución de depósitos."
     ]
   ],
   "casual": [
@@ -223459,6 +223747,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "catedratica": [
@@ -227805,6 +228099,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-37",
       "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-19",
+      "Artículo 19. Del otorgamiento de escrituras públicas y "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-21",
+      "Artículo 21. Potestad de investigación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "castigo": [
@@ -230373,6 +230685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-27",
       "Artículo 27. Casinos de juego en los Centros de Ocio de"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "cabia": [
@@ -231267,6 +231585,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-49",
       "Artículo 49. Concepto."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-48",
+      "Artículo 48. Criterios para la calificación de las infr"
     ]
   ],
   "canalizan": [
@@ -231893,6 +232217,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-51",
+      "Artículo 51. Utilización de animales en procedimientos "
     ]
   ],
   "califica": [
@@ -233209,6 +233539,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-28",
       "Artículo 28. Refugios para animales abandonados y perdi"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
     ]
   ],
   "canjearse": [
@@ -235603,6 +235939,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-48",
       "Artículo 48. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "calzadas": [
@@ -241427,6 +241769,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo Asesor Regional de Ciencia, Tecnolo"
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo de Concertación Social y Económica."
     ]
   ],
   "carretes": [
@@ -245641,6 +245989,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-5",
+      "Artículo 5. Carnet de cuidador y manipulador de animale"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento de recogida y captura."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-28",
+      "Artículo 28. Comercio."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "cajitas": [
@@ -246035,6 +246407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "canoas": [
@@ -249093,6 +249471,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial y capitalidad."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento."
     ]
   ],
   "castuera": [
@@ -249687,6 +250083,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-35",
+      "Artículo 35. Infracciones administrativas en materia de"
     ]
   ],
   "capitalizada": [
@@ -250209,6 +250611,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-14",
+      "Artículo 14. Esterilización."
     ]
   ],
   "catch": [
@@ -251223,6 +251631,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "carruseles": [
@@ -251739,6 +252153,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "calibrados": [
@@ -253511,6 +253931,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "cascaras": [
@@ -255825,6 +256251,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-112",
       "Artículo 112. Carrera investigadora."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación favorable a la información y dec"
     ]
   ],
   "caballo": [
@@ -257555,6 +257987,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Del trazado como consecuencia de nueva ord"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "cabana": [
@@ -264651,6 +265095,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-248",
       "Artículo 248. Clasificación y tipificación de las infra"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "catolico": [
@@ -264853,6 +265309,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "castanas": [
@@ -267941,6 +268403,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "carpas": [
@@ -268085,6 +268553,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones de la Ley 2/1993, de 29 de o"
     ]
   ],
   "catalizador": [
@@ -268123,6 +268597,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Fin y funciones."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Asesor de Ciencia y Tecnología."
     ]
   ],
   "causes": [
@@ -270595,6 +271075,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Hipódromos, canódromos y frontones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-36",
+      "Artículo 36. Canódromos."
     ]
   ],
   "caiss": [
@@ -271809,6 +272295,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cayon": [
@@ -271973,6 +272465,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "calvi": [
@@ -272101,6 +272599,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "castilleja": [
@@ -272315,6 +272825,72 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
     ]
   ],
   "cabanes": [
@@ -272391,6 +272967,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cabrerizos": [
@@ -273969,6 +274551,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Funciones de la Dirección."
     ]
   ],
   "causaban": [
@@ -275779,6 +276367,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-14",
+      "Artículo 14. Esterilización."
     ]
   ],
   "caimanes": [
@@ -276611,6 +277205,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-33",
       "Artículo 33. Retención temporal."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones muy graves."
     ]
   ],
   "canten": [
@@ -277673,6 +278279,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "capitaneen": [
@@ -279381,6 +279993,78 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
     ]
   ],
   "cario": [
@@ -279733,6 +280417,142 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "caucionado": [
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
+    ]
+  ],
+  "castraciones": [
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ]
+  ],
+  "castelnou": [
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "campista": [
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ]
+  ],
+  "calomarde": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "carinena": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "castel": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "canizar": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

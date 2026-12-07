@@ -32967,6 +32967,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-32",
       "Artículo 32. Órgano de dirección."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title3",
+      "art-19",
+      "Artículo 19. Intervenciones específicas."
     ]
   ],
   "organizarse": [
@@ -33599,6 +33605,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-124",
       "Artículo 124. Asistencia."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-32",
+      "Artículo 32. Los sectores y los equipos de protección d"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación de las redes insulares de museos"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-43",
+      "Artículo 43. Fondo de arte."
     ]
   ],
   "organizan": [
@@ -47885,6 +47909,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-53",
       "Artículo 53. Servidumbres y ocupaciones temporales de i"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-32",
+      "Artículo 32. Los sectores y los equipos de protección d"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "organizaran": [
@@ -63731,6 +63767,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Alojamientos singulares."
     ]
   ],
   "originara": [
@@ -69919,6 +69961,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-52",
       "Artículo 52. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-25",
+      "Artículo 25. Afectación."
     ]
   ],
   "originarian": [
@@ -76735,6 +76783,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "orales": [
@@ -80987,6 +81041,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-84",
       "Artículo 84. Fines."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
     ]
   ],
   "originando": [
@@ -82157,6 +82217,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "orientativo": [
@@ -83475,6 +83547,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-31",
       "Artículo 31. Usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "orientarse": [
@@ -83963,6 +84041,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-36",
       "Artículo 36. Obligaciones generales de los sujetos que "
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-40",
+      "Artículo 40. Presupuesto."
     ]
   ],
   "ortogonal": [
@@ -85143,6 +85227,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
     ]
   ],
   "ortopedica": [
@@ -86619,6 +86709,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-16",
+      "Artículo 16. Prohibición de recomendaciones sobre honor"
     ]
   ],
   "origenes": [
@@ -87383,6 +87479,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
     ]
   ],
   "orlada": [
@@ -88711,6 +88813,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "originaren": [
@@ -91287,6 +91395,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-13",
       "Artículo 13. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "ordenantes": [
@@ -93657,6 +93771,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-259",
       "Artículo 259. Tarifa."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "oryza": [
@@ -95057,6 +95177,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-4-2",
       "Artículo 4. Potestades administrativas generales."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Potestades administrativas."
     ]
   ],
   "origi": [
@@ -95489,6 +95615,22 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-30",
       "Artículo 30. Duración de los cargos."
+    ]
+  ],
+  "orve": [
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ]
+  ],
+  "orillo": [
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ]
 };

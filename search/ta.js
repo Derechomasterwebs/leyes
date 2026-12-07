@@ -7259,6 +7259,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-9",
       "Artículo 9. Proclamación de los Senadores designados."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsables."
     ]
   ],
   "tareas": [
@@ -12403,6 +12409,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Deslindes y Delimitaciones."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "tasacion": [
@@ -15003,6 +15051,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "tabaquica": [
@@ -15041,6 +15101,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-92",
       "Artículo 92. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "tabacos": [
@@ -16329,6 +16395,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-41",
       "Artículo 41. Rendimientos de las tarifas."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-13",
+      "Artículo 13. Interés metropolitano."
     ]
   ],
   "tardar": [
@@ -20699,6 +20771,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "tanques": [
@@ -23905,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-41",
       "Artículo 41. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "tampones": [
@@ -31191,6 +31275,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -40501,6 +40591,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-160",
       "Artículo 160. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones: concepto y clasificación."
     ]
   ],
   "taludes": [

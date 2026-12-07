@@ -6723,6 +6723,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autorizaciones especiales de uso sobre"
     ]
   ],
   "esten": [
@@ -79277,6 +79283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "especificando": [
@@ -83989,6 +84001,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-23",
       "Artículo 23. Definición y estructura."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-27",
+      "Artículo 27. Estructura de los servicios regionales."
     ]
   ],
   "estudiantado": [
@@ -125687,6 +125705,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones derivadas de la calificación."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-10",
+      "Artículo 10. Del Ente Público de Servicios Tributarios "
     ]
   ],
   "estatutaria": [
@@ -130811,6 +130835,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
     ]
   ],
   "estarlo": [
@@ -131473,6 +131503,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-29",
       "Artículo 29. Cesión de animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesiones gratuitas de propiedad de bienes "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "estella": [
@@ -132845,6 +132893,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-71",
       "Artículo 71. Transportes turísticos, de ocio y recreo, "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "escanos": [
@@ -137701,6 +137761,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-53",
       "Artículo 53. Del procedimiento de elaboración de los re"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
     ]
   ],
   "especificidad": [
@@ -143217,6 +143283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-125",
       "Artículo 125. Verificación de las condiciones de explot"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-18",
+      "Artículo 18. Movilidad de los fondos."
     ]
   ],
   "estipulados": [
@@ -145047,6 +145119,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-84",
       "Artículo 84. Acceso a las prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-17",
+      "Artículo 17. Actividades."
     ]
   ],
   "escritura": [
@@ -148301,6 +148379,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-29",
       "Artículo 29. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización del Servicio Público de Emple"
     ]
   ],
   "estimarse": [
@@ -149265,6 +149349,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones del Texto Refundido del régi"
     ]
   ],
   "estipulen": [
@@ -149531,6 +149621,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Recursos económicos de la Sociedad de Gesti"
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas económicas."
     ]
   ],
   "estipule": [
@@ -149953,6 +150049,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-12",
       "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-15",
+      "Artículo 15. Integración en la plantilla del personal l"
     ]
   ],
   "especificada": [
@@ -151277,6 +151379,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-31",
+      "Artículo 31. Centros para personas mayores."
     ]
   ],
   "estructurado": [
@@ -158885,6 +158993,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-27",
       "Artículo 27. Taxímetro, módulo y piloto."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-13",
+      "Artículo 13. El Presidente."
     ]
   ],
   "esteticas": [
@@ -159531,6 +159645,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28",
       "Artículo 28. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "esencialmente": [
@@ -161107,6 +161227,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de estética."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-21",
+      "Artículo 21. Casas Rurales."
     ]
   ],
   "estacionamientos": [
@@ -162573,6 +162699,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la programación general de la "
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "escape": [
@@ -162977,6 +163115,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "espacial": [
@@ -167829,6 +167973,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-53",
       "Artículo 53. Consejo Balear de Caza y consejos insulare"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title5",
+      "art-47",
+      "Artículo 47. De los ayunta mientos."
     ]
   ],
   "escorias": [
@@ -180867,6 +181017,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-28",
       "Artículo 28. De los vedados de pesca."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "estimulen": [
@@ -188923,6 +189085,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "estribo": [
@@ -189379,6 +189553,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-52",
       "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "espontaneamente": [
@@ -191647,6 +191827,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-35",
       "Artículo 35. Selección de vehículos por los usuarios."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "estabulado": [
@@ -194655,6 +194841,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-25",
       "Artículo 25. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-28",
+      "Artículo 28. Respeto a las decisiones adoptadas sobre l"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector y régimen de f"
     ]
   ],
   "estimo": [
@@ -196999,6 +197197,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-38",
       "Artículo 38. Turismo joven."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la protección de la salud."
     ]
   ],
   "esfuercen": [
@@ -200049,6 +200253,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-35",
       "Artículo 35. Medidas de conservación de la Red Ecológic"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprobación."
     ]
   ],
   "estipular": [
@@ -200213,6 +200423,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-106",
       "Artículo 106. Formación para el ejercicio de actividade"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-46",
+      "Artículo 46. La prestación de servicios de protección d"
     ]
   ],
   "esth": [
@@ -204019,6 +204235,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-57",
       "Artículo 57. Imagen de la mujer y del hombre."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación de las actividades de promoc"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas de acción positiva para la superac"
     ]
   ],
   "estigmatizantes": [
@@ -204635,6 +204863,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-29",
       "Artículo 29. Cesión de animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-14",
+      "Artículo 14. Esterilización."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de gatos errantes que vivan en gru"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "espaciamiento": [
@@ -205009,6 +205255,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "estaticos": [
@@ -205301,6 +205553,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "estrategicamente": [
@@ -206497,6 +206755,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-23",
       "Artículo 23. Calidad en la gestión."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "escuchar": [
@@ -206927,6 +207191,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "espiritualistas": [
@@ -207029,6 +207299,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-47",
       "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title4",
+      "art-22",
+      "Artículo 22. Vigencia y efectos."
     ]
   ],
   "especulativa": [
@@ -207349,6 +207625,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-142",
       "Artículo 142. Vinculación de la cesión al fin."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesiones gratuitas de propiedad de bienes "
     ]
   ],
   "estipularse": [
@@ -213673,6 +213955,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-48",
       "Artículo 48. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-18",
+      "Artículo 18. Usos prohibidos."
     ]
   ],
   "escenica": [
@@ -219441,6 +219729,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones leves."
     ]
   ],
   "estereotipados": [
@@ -220227,6 +220521,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "esterilizados": [
@@ -220587,6 +220887,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "escenicos": [
@@ -221023,6 +221329,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-28",
       "Artículo 28. Refugios para animales abandonados y perdi"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "estresantes": [
@@ -221547,6 +221859,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-112",
       "Artículo 112. Innovación e investigación."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-2",
+      "Artículo 2. Políticas de desarrollo."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-16",
+      "Artículo 16. Difusión de la investigación científica, d"
     ]
   ],
   "estimulados": [
@@ -224877,6 +225201,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-24",
       "Artículo 24. Ayudas escolares."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-58",
+      "Artículo 58. Uso común especial."
     ]
   ],
   "estivella": [
@@ -226717,6 +227047,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-161",
       "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "estorbe": [
@@ -227097,6 +227433,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-62",
       "Artículo 62. Animales domésticos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ],
   "estercoleros": [
@@ -230253,6 +230595,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-13",
       "Artículo 13. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
     ]
   ],
   "estrenen": [
@@ -234941,6 +235289,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-45",
       "Artículo 45. Compatibilidad en el mismo inmueble de dis"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "esmaltadas": [
@@ -235261,6 +235615,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "estibadas": [
@@ -239571,6 +239931,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones leves."
     ]
   ],
   "esclavizadas": [
@@ -240727,6 +241093,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "escriture": [
+    [
+      "BOE-A-2003-10298",
+      "title8",
+      "art-97",
+      "Artículo 97. Inventario e inscripción."
     ]
   ]
 };

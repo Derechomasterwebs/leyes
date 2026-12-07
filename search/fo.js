@@ -51871,6 +51871,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-56",
       "Artículo 56. Objetivos generales del planeamiento urban"
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title2",
+      "art-20",
+      "Artículo 20. Reglamentación."
     ]
   ],
   "formalizados": [
@@ -55967,6 +55979,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "forense": [
@@ -76363,6 +76417,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-39",
       "Artículo 39. Instrumentos de Ordenación del Territorio."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido mínimo de la Estrategia."
     ]
   ],
   "formadores": [
@@ -79781,6 +79841,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-234",
       "Artículo 234. Ruina."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-41",
+      "Artículo 41. Incumplimiento de las condiciones esencial"
     ]
   ],
   "forjado": [
@@ -81213,6 +81279,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión, procedimiento de concesión y pago."
     ]
   ],
   "forrajes": [
@@ -88861,6 +88933,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "forrajeros": [
@@ -91455,6 +91533,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. El Consejo de Salud de Cataluña y los "
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Asesor."
     ]
   ],
   "forjas": [
@@ -92265,6 +92349,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-70",
       "Artículo 70. Internacionalización del Sistema universit"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "fosilizados": [
@@ -92639,6 +92729,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-37",
       "Artículo 37. Conservación de la riqueza cinegética."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios generales."
     ]
   ],
   "forestas": [
@@ -93639,6 +93735,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
     ]
   ],
   "foraneo": [
@@ -93871,6 +93973,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-20",
       "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ]
+  ],
+  "fonfria": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

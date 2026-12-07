@@ -9761,6 +9761,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "quinientos": [
@@ -10429,6 +10447,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "quorum": [
@@ -15765,6 +15789,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-15",
       "Artículo 15. De la situación de suspensión temporal de "
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector y régimen de f"
     ]
   ],
   "queja": [
@@ -30285,6 +30315,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Sanciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-50",
+      "Artículo 50. Sanciones."
     ]
   ],
   "quincena": [
@@ -31099,6 +31135,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quirurgicas": [
@@ -31617,6 +31659,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-15",
       "Artículo 15. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-33",
+      "Artículo 33. Consentimiento informado."
     ]
   ],
   "queriendo": [
@@ -37923,6 +37977,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-114",
       "Artículo 114. Responsables."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "quebrantase": [

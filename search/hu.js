@@ -12019,6 +12019,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-23",
+      "Artículo 23. Espacios sin humo de tabaco."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-24",
+      "Artículo 24. Centros o actividades sin humo de tabaco."
     ]
   ],
   "humos": [
@@ -16799,6 +16823,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-52",
       "Artículo 52. Financiación básica."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
     ]
   ],
   "humedales": [
@@ -18377,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-19",
       "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones, servicios y actuaciones del S"
     ]
   ],
   "humanisticos": [
@@ -25271,6 +25313,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-10",
       "Artículo 10. Organización comarcal. Órganos."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "huarte": [
@@ -25779,6 +25833,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-22",
       "Artículo 22. Promoción de la cultura científico-tecnoló"
+    ]
+  ],
+  "huesa": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

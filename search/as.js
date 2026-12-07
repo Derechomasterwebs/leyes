@@ -7131,6 +7131,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-76",
       "Artículo 76. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-21",
+      "Artículo 21. Garantía de la información."
     ]
   ],
   "asistencia": [
@@ -37891,6 +37897,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-22",
       "Artículo 22. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-6",
+      "Artículo 6. Promoción y educación para la salud."
     ]
   ],
   "asignaturas": [
@@ -64375,6 +64387,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-60-bis",
       "Artículo 60 bis. Acogimiento."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title6",
+      "art-12",
+      "Artículo 12. Normativa autonómica de Derecho Público."
     ]
   ],
   "ascensores": [
@@ -85737,6 +85755,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "asimiladas": [
@@ -91917,6 +91941,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "asegurarles": [
@@ -111673,6 +111709,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Suspensión de la condición."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-41",
+      "Artículo 41. Incumplimiento de las condiciones esencial"
     ]
   ],
   "aspiradoras": [
@@ -116101,6 +116143,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-23",
       "Artículo 23. Agentes de cooperación."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-39",
+      "Artículo 39. Fomento."
     ]
   ],
   "asturiania": [
@@ -118735,6 +118783,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-88",
       "Artículo 88. Consejo Rector: Funciones."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title5",
+      "art-23",
+      "Artículo 23. Servicio Jurídico."
     ]
   ],
   "asegurarle": [
@@ -119993,6 +120047,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-14",
+      "Artículo 14. Esterilización."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-15",
+      "Artículo 15. Animales errantes."
     ]
   ],
   "associacio": [

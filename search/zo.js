@@ -4985,6 +4985,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-17",
+      "Artículo 17. Actividades."
     ]
   ],
   "zootecnica": [
@@ -6605,6 +6611,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "zoosanitario": [
@@ -7119,6 +7137,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-20",
       "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-28",
+      "Artículo 28. Comercio."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zoo": [
@@ -7921,6 +7969,42 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-31",
+      "Artículo 31. Agrupaciones zoológicas lúdicas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zonificaciones": [
@@ -8067,6 +8151,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zooterapia": [
@@ -8235,6 +8331,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-7",
       "Artículo 7. Zonificación."
+    ]
+  ],
+  "zoma": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

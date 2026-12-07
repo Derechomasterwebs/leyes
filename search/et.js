@@ -6743,6 +6743,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "eticos": [
@@ -10853,6 +10859,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "etias": [
@@ -15293,6 +15305,48 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-31",
+      "Artículo 31. Agrupaciones zoológicas lúdicas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-32",
+      "Artículo 32. Normas generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "etologia": [
@@ -17237,6 +17291,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
     ]
   ],
   "etnografica": [

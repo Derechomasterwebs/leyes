@@ -16559,6 +16559,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
     ]
   ],
   "edictal": [
@@ -20683,6 +20689,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-16",
+      "Artículo 16. La Biblioteca de Navarra."
     ]
   ],
   "educador": [
@@ -23373,6 +23385,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-223",
       "Artículo 223. Reservas regionales de suelo."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "edifica": [
@@ -24341,6 +24359,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la calidad del vino."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "edu": [
@@ -25799,6 +25823,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "edita": [

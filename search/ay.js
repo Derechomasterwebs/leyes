@@ -3031,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
     ]
   ],
   "ayudar": [
@@ -7419,6 +7425,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-91",
       "Artículo 91. La constitución del usufructo poderoso."
+    ]
+  ],
+  "ayunta": [
+    [
+      "BOE-A-2003-8439",
+      "title5",
+      "art-47",
+      "Artículo 47. De los ayunta mientos."
     ]
   ]
 };

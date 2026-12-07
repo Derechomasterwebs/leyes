@@ -2669,6 +2669,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-18",
       "Artículo 18. Inventario Forestal del Principado de Astu"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
     ]
   ],
   "bloqueada": [
@@ -5343,6 +5349,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "blandas": [
@@ -6747,6 +6759,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "blesa": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

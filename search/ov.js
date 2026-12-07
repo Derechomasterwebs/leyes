@@ -951,6 +951,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-42",
       "Artículo 42. Subvenciones para la compra de ganado que "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "ovalos": [
@@ -1595,6 +1607,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-4",
       "Artículo 4. La Junta. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones del Texto Refundido del régi"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
     ]
   ],
   "overa": [

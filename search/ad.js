@@ -8203,6 +8203,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-36",
       "Artículo 36. Presupuesto y recursos."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-30",
+      "Artículo 30. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-38",
+      "Artículo 38. Tramitación y discrepancias en afectacione"
     ]
   ],
   "administrativas": [
@@ -28933,6 +28945,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-25",
       "Artículo 25. Puestos de carácter directivo."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-18",
+      "Artículo 18. Creación de la Empresa Pública con forma d"
     ]
   ],
   "adscriba": [
@@ -29763,6 +29787,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-38",
+      "Artículo 38. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-32",
+      "Artículo 32. Adscripción de bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-12",
+      "Artículo 12. Personal."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title5",
+      "art-19",
+      "Artículo 19. Personal."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title5",
+      "art-12",
+      "Artículo 12. Patrimonio."
     ]
   ],
   "adscritos": [
@@ -60711,6 +60765,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-17",
       "Artículo 17. Deberes de los titulares de los centros mu"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes generales de los museos y de las c"
     ]
   ],
   "advirtiera": [
@@ -62571,6 +62631,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. Desafectación."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 1/1986, de "
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-6",
+      "Artículo 6. De la personalidad y capacidad."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title3",
+      "art-29",
+      "Artículo 29. De la personalidad y capacidad."
     ]
   ],
   "adoptado": [
@@ -66915,6 +66993,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "adquirido": [
@@ -72763,6 +72847,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-24",
       "Artículo 24. Empleados públicos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-34",
+      "Artículo 34. Atención en situaciones de urgencia."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
     ]
   ],
   "adjudicara": [
@@ -75975,6 +76071,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "adaptarlos": [
@@ -85623,6 +85725,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-69",
       "Artículo 69. Garantías derivadas del puesto de trabajo."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-13",
+      "Artículo 13. Las Comisiones."
     ]
   ],
   "aduaneras": [
@@ -89667,6 +89781,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-19-bis",
       "Artículo 19 bis. Viviendas protegidas en régimen de alq"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-66",
+      "Artículo 66. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-75",
+      "Artículo 75. De los contratos de explotación de bienes "
     ]
   ],
   "aduanero": [
@@ -97795,6 +97921,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Del trazado como consecuencia de nueva ord"
+    ],
+    [
+      "BOE-A-2003-8337",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y Régimen Jurídico."
     ]
   ],
   "advirtiendole": [
@@ -102611,6 +102743,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-231",
       "Artículo 231. Cuentadantes."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-17",
+      "Artículo 17. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ],
   "admitir": [
@@ -111437,6 +111581,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-308",
       "Artículo 308."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
     ]
   ],
   "adaptan": [
@@ -112163,6 +112313,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de parcelas inedificables y f"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "adjudicatarias": [
@@ -117109,6 +117265,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-60",
       "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-47",
+      "Artículo 47. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "administre": [
@@ -120725,6 +120887,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-86",
       "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-69",
+      "Artículo 69. Pérdida de la condición de demanial."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-47",
+      "Artículo 47. Delimitación de la reincidencia."
     ]
   ],
   "adjuntara": [
@@ -125955,6 +126129,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-64",
       "Artículo 64. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
     ]
   ],
   "admiten": [
@@ -127007,6 +127187,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-26",
       "Artículo 26. Autorización."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title8",
+      "art-22",
+      "Artículo 22. Régimen económico-presupuestario de la Uni"
     ]
   ],
   "adjudicadoras": [
@@ -128441,6 +128627,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "adaptadores": [
@@ -130205,6 +130397,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-147",
       "Artículo 147. Objeto y contenido de los Programas y Pro"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
     ]
   ],
   "administracionespublicas": [
@@ -133205,6 +133403,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-29",
       "Artículo 29. El Pleno."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "adecuen": [
@@ -141477,6 +141681,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "adiciones": [
@@ -144157,6 +144367,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "adoptarla": [
@@ -146463,6 +146679,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. De los programas formativos."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de organización y funcionamiento"
     ]
   ],
   "adiestramiento": [
@@ -149947,6 +150169,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-81",
       "Artículo 81. Cooperativas de segundo y ulterior grado. "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "adhiera": [
@@ -153893,6 +154121,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-37",
+      "Artículo 37. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-81",
+      "Artículo 81. Bienes litigiosos."
     ]
   ],
   "adeude": [
@@ -155143,6 +155383,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitud de iniciación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-31",
+      "Artículo 31. Agrupaciones zoológicas lúdicas."
     ]
   ],
   "adicionen": [
@@ -157373,6 +157619,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-62",
       "Artículo 62. Investigación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "adhesiva": [
@@ -161659,6 +161911,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-123",
       "Artículo 123. Contraprestación económica."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-77",
+      "Artículo 77. Contraprestación económica."
     ]
   ],
   "adaptandolas": [
@@ -162485,6 +162743,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-21",
       "Artículo 21. De la creación y la autorización de centro"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "adverbios": [
@@ -162695,6 +162959,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-98",
       "Artículo 98. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-70",
+      "Artículo 70. Adquisición preferente."
     ]
   ],
   "adiprem": [
@@ -162973,6 +163243,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
     ]
   ],
   "adeudarseles": [
@@ -163489,6 +163765,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención psicológica."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "administrando": [
@@ -165409,6 +165691,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 1/1986, de "
     ]
   ],
   "adenda": [
@@ -166368,6 +166674,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     ],
     [
       "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
@@ -170741,6 +171053,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 2/1995, de 8"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
     ]
   ],
   "admitirlo": [
@@ -172989,6 +173319,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-43",
       "Artículo 43. Fomento de la competitividad, la calidad y"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-39",
+      "Artículo 39. Inventario de los fondos de los museos y d"
     ]
   ],
   "adecuandolas": [
@@ -174453,6 +174789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-59",
       "Art. 59."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección jurídica."
     ]
   ],
   "aderezos": [
@@ -176603,6 +176945,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-109",
       "Artículo 109. Reversión de bienes de dominio público ma"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-15",
+      "Artículo 15. Integración en la plantilla del personal l"
     ]
   ],
   "adventicia": [
@@ -178049,6 +178397,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-29",
+      "Artículo 29. Adiestramiento de animales potencialmente "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
     ]
   ],
   "adeudase": [
@@ -178717,6 +179077,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-29",
+      "Artículo 29. Adiestramiento de animales potencialmente "
     ]
   ],
   "adjudicandolos": [
@@ -179075,6 +179441,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-29",
+      "Artículo 29. Adiestramiento de animales potencialmente "
     ]
   ],
   "adultez": [

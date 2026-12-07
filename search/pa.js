@@ -30091,6 +30091,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-7-2",
+      "Artículo 7. Composición del Consejo de Dirección."
     ]
   ],
   "partidas": [
@@ -49695,6 +49707,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-30",
       "Artículo 30. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "parientes": [
@@ -60147,6 +60171,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Personal."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos personales."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos personales."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title4",
+      "art-7",
+      "Artículo 7. Regulación de la convivencia."
     ]
   ],
   "pactaran": [
@@ -64013,6 +64055,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-246",
       "Artículo 246."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
     ]
   ],
   "pagandose": [
@@ -64503,6 +64557,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Órganos de gestión de la Sociedad de Gestió"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
     ]
   ],
   "paliativos": [
@@ -65129,6 +65189,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-25",
       "Artículo 25. Asesoramiento en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-8",
+      "Artículo 8. Enfermos terminales."
     ]
   ],
   "pareja": [
@@ -92531,6 +92597,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-38",
       "Artículo 38. Alta voluntaria y alta forzosa del pacient"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-32",
+      "Artículo 32. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "paisaje": [
@@ -98599,6 +98671,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-72-sexies",
       "Artículo 72 sexies. Derecho de información."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "pasan": [
@@ -102795,6 +102873,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-19",
       "Artículo 19. Régimen especial de Madrid."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "parametro": [
@@ -112821,6 +112905,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias en materia de promoción de la "
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "patatas": [
@@ -114345,6 +114441,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-19",
       "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "partituras": [
@@ -115183,6 +115285,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos de la protección de los espacios "
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "pague": [
@@ -117359,6 +117473,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. La Comisión Rectora. Composición y funciona"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 2/1995, de 13 de m"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento."
     ]
   ],
   "parroquia": [
@@ -119197,6 +119329,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones, servicios y actuaciones del S"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-7",
+      "Artículo 7. Personas que padecen trastornos psíquicos."
     ]
   ],
   "parada": [
@@ -122311,6 +122467,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Integración e inclusión de la actividad fí"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "paterno": [
@@ -122421,6 +122583,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-9",
+      "Artículo 9. Guarda y régimen de visitas de los hijos."
     ]
   ],
   "pasiva": [
@@ -123999,6 +124167,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Compatibilidad con actividades por razón de"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-29",
+      "Artículo 29. Adopción de acuerdos."
     ]
   ],
   "par": [
@@ -126019,6 +126193,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "paralizados": [
@@ -130265,6 +130445,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección jurídica."
     ]
   ],
   "padecido": [
@@ -143745,6 +143931,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-26",
       "Artículo 26. Derecho a la asistencia jurídica gratuita."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "pavimento": [
@@ -154993,6 +155185,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "parteria": [
@@ -164805,6 +165009,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-77-bis",
       "Artículo 77 bis. Adecuación de la flota al estado de lo"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-67",
+      "Artículo 67. Caducidad."
     ]
   ],
   "palangreros": [
@@ -165126,6 +165336,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2004-19124",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1915",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1917",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -173025,6 +173253,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "pal": [
@@ -174953,6 +175187,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Zonas de esparcimiento."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ],
   "padecerla": [
@@ -179733,6 +179973,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "parafiscal": [
@@ -181485,6 +181731,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "palo": [
@@ -181541,6 +181793,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "paseillo": [
@@ -182041,6 +182299,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Instrumentos de financiación."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title4",
+      "art-33",
+      "Artículo 33. Del régimen jurídico."
     ]
   ],
   "paraplejia": [
@@ -189087,6 +189351,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-96",
       "Artículo 96. Titulización de derechos de cobro."
+    ]
+  ],
+  "paniza": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

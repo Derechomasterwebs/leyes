@@ -2075,6 +2075,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios generales."
     ]
   ],
   "italia": [
@@ -3823,6 +3829,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-53",
       "Artículo 53. Régimen administrativo."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-14",
+      "Artículo 14. Efectos de la integración."
     ]
   ],
   "ites": [

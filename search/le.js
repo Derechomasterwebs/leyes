@@ -787,6 +787,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-34",
       "Artículo 34. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title6",
+      "art-47",
+      "Artículo 47. Lealtad y veracidad en la aportación de da"
     ]
   ],
   "lecho": [
@@ -1251,6 +1257,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-20",
       "Artículo 20. Ejecución de obras en la zona de servicio "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "les": [
@@ -17925,6 +17937,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-42",
       "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
     ]
   ],
   "legitimados": [
@@ -32307,6 +32325,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Cese y vacantes."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignación mensual."
     ]
   ],
   "legitimos": [
@@ -37167,6 +37191,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-49",
       "Artículo 49. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-67",
+      "Artículo 67. Extinción."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-67",
+      "Artículo 67. Criterios de graduación."
     ]
   ],
   "levantandose": [
@@ -37373,6 +37415,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Duración."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones."
     ]
   ],
   "lenas": [
@@ -40431,6 +40479,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-36",
       "Artículo 36. De las situaciones de unión legalizadas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "levantaran": [
@@ -40799,6 +40853,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-25",
       "Artículo 25. Actas de control y toma de muestras."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-47",
+      "Artículo 47. Inspección y medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-83",
+      "Artículo 83. Medidas de carácter provisional."
     ]
   ],
   "letrada": [
@@ -49975,6 +50041,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-45",
       "Artículo 45. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-63",
+      "Artículo 63. Iniciación."
     ]
   ],
   "legatarios": [
@@ -54605,6 +54677,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Daños en las viviendas de las personas físi"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "legitiman": [
@@ -58313,6 +58427,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-32",
       "Artículo 32. Definición, alcance y forma de gestión del"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias en materia de promoción de la "
     ]
   ],
   "lecto": [
@@ -60305,6 +60425,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-69",
       "Artículo 69. Vigencia de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones."
     ]
   ],
   "leyendo": [
@@ -61805,6 +61931,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-18",
       "Artículo 18. Organización y competencias."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "lejona": [
@@ -62265,6 +62397,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "lee": [
@@ -63989,6 +64127,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-101",
       "Artículo 101. Contaminación de aguas."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-15",
+      "Artículo 15. Animales errantes."
     ]
   ],
   "leonardo": [
@@ -65009,6 +65153,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones del transporte, de los medios "
     ]
   ],
   "levedad": [
@@ -67647,6 +67797,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-37",
+      "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "lesionada": [
@@ -71655,6 +71817,34 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-101",
       "Artículo 101. Reserva demanial."
+    ]
+  ],
+  "legi": [
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "legs": [
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ]
 };

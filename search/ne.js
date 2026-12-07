@@ -12985,6 +12985,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-136",
       "Artículo 136. Sanciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "negociaciones": [
@@ -16489,6 +16495,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-105",
       "Artículo 105. Estructura de la negociación colectiva."
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejercicio de la Participación."
     ]
   ],
   "negociadoras": [
@@ -25997,6 +26009,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-25",
       "Artículo 25. Actas de control y toma de muestras."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "necesitados": [
@@ -31967,6 +31985,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-258",
       "Artículo 258. Actas de inspección urbanística."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-32",
+      "Artículo 32. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "negada": [
@@ -35119,6 +35143,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -36837,6 +36867,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21. Gestión del agua."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "negando": [
@@ -37065,6 +37101,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-29",
       "Artículo 29. Actas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "negado": [
@@ -41531,6 +41579,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsabilidades."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-100",
+      "Artículo 100. Responsabilidades."
     ]
   ],
   "neea": [
@@ -43685,6 +43739,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
     ]
   ],
   "nectarina": [
@@ -45175,6 +45235,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
     ]
   ],
   "neonata": [

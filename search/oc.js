@@ -9569,6 +9569,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-32",
       "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title2",
+      "art-21",
+      "Artículo 21. Concepto y calificación."
     ]
   ],
   "ocupacional": [
@@ -12757,6 +12763,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-74-octies",
       "Artículo 74 octies. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-octies",
+      "Artículo 18 octies. Régimen sancionador."
     ]
   ],
   "ocupados": [
@@ -24961,6 +24973,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-15",
+      "Artículo 15. Integración en la plantilla del personal l"
     ]
   ],
   "oculten": [
@@ -29017,6 +29035,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Investigación domiciliaria."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "ocde": [
@@ -30237,6 +30261,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-195",
       "Artículo 195. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "ocasionalmente": [
@@ -38051,6 +38081,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-74",
+      "Artículo 74. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "ocasionara": [
@@ -42603,6 +42645,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "ocupables": [

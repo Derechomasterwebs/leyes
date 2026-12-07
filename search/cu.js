@@ -57187,6 +57187,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento y plazos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "cuantificables": [
@@ -78613,6 +78625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-30",
       "Artículo 30. Conservación de la información."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Inventario General de Bienes y Derecho"
     ]
   ],
   "cualitativos": [
@@ -92087,6 +92105,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de creación o reconocimiento."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de miembro del Con"
     ]
   ],
   "cumpliria": [
@@ -93167,6 +93191,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-93",
       "Artículo 93. Desarrollo de los procedimientos de la Age"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-22",
+      "Artículo 22. Recuperación y cesión de animales abandona"
     ]
   ],
   "cumpliendose": [
@@ -93481,6 +93511,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Acto fundacional mortis causa."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
     ]
   ],
   "cubriera": [
@@ -101877,6 +101913,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12-quater",
       "Artículo 12 quáter. Nivel adicional de protección"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-5",
+      "Artículo 5. Carnet de cuidador y manipulador de animale"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento de recogida y captura."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-28",
+      "Artículo 28. Comercio."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-45",
+      "Artículo 45. Personal encargado del transporte."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "culto": [
@@ -102773,6 +102839,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Daños en las sedes de los partidos político"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libertad ideológica, religiosa"
     ]
   ],
   "cumplidamente": [
@@ -103003,6 +103075,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Autoprovisión de bienes y de servicios dent"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-36",
+      "Artículo 36. Canódromos."
     ]
   ],
   "curriculum": [
@@ -105249,6 +105327,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. De la conservación y custodia de la inform"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-11",
+      "Artículo 11. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-80",
+      "Artículo 80. Decomiso de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
     ]
   ],
   "curacion": [
@@ -108709,6 +108805,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la integración social."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-19",
+      "Artículo 19. Turismo juvenil."
     ]
   ],
   "cuidando": [
@@ -109077,6 +109179,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalaciones y servicios."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "cuantificado": [
@@ -110739,6 +110853,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuota íntegra y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
     ]
   ],
   "cup": [
@@ -111355,6 +111475,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-74-ter",
       "Artículo 74 ter. Declaración de las mancomunidades de i"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
     ]
   ],
   "cumplirla": [
@@ -112107,6 +112233,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
     ]
   ],
   "cubas": [
@@ -113721,6 +113853,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cumplimentarlo": [
@@ -115555,6 +115693,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-59",
       "Artículo 59. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-9",
+      "Artículo 9. Cesión y venta de animales."
     ]
   ],
   "curativos": [
@@ -116905,6 +117049,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-93",
       "Artículo 93. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-65",
+      "Artículo 65. Conciliación y subsanación."
     ]
   ],
   "cualitativamente": [
@@ -120215,6 +120365,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cuantificara": [
@@ -121293,6 +121449,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "cuestan": [
@@ -122251,6 +122413,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-45",
+      "Artículo 45. Personal encargado del transporte."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-47",
+      "Artículo 47. Inspección y medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de acción positiva para la promoci"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-14",
+      "Artículo 14. Protección económica."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "cundo": [
@@ -124809,6 +125001,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
     ]
   ],
   "cultivando": [
@@ -124909,6 +125107,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-48",
       "Artículo 48. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
     ]
   ],
   "culminarse": [
@@ -127207,6 +127411,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-13",
+      "Artículo 13. Vacunación, tratamiento sanitario y sacrif"
     ]
   ],
   "cuidarlas": [
@@ -130367,6 +130589,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Remisión de datos al Parlamento de Andalucí"
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de carácter económico, financi"
     ]
   ],
   "cuero": [
@@ -135579,6 +135807,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ]
+  ],
+  "cucalon": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

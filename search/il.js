@@ -9551,6 +9551,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-9",
       "Artículo 9. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title4",
+      "art-31",
+      "Artículo 31. Graduación."
     ]
   ],
   "ilustrada": [

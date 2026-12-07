@@ -8909,6 +8909,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title5",
+      "art-39",
+      "Artículo 39. Constancia documental del proceso sanitari"
     ]
   ],
   "logicos": [
@@ -12155,6 +12161,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title2",
+      "art-8",
+      "Artículo 8. Los servicios de soporte."
     ]
   ],
   "localizarse": [
@@ -13697,6 +13709,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Cotos sociales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición del Consejo Social."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "localizadas": [
@@ -24575,6 +24605,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición del Consejo Social."
     ]
   ],
   "longitudes": [
@@ -27099,6 +27135,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-126",
       "Artículo 126. La atención educativa hospitalaria y domi"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-43",
+      "Artículo 43. Fondo de arte."
     ]
   ],
   "localizaron": [
@@ -27963,6 +28005,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "loco": [
@@ -29169,6 +29217,22 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-33",
       "Artículo 33. Inembargabilidad de bienes y derechos."
+    ]
+  ],
+  "loscos": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "longares": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

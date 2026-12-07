@@ -46251,6 +46251,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title5",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "jurisdiccionalmente": [
@@ -58401,6 +58407,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. El interés casacional."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Consulta potestativa previa de adecuac"
     ]
   ],
   "juicios": [
@@ -60625,6 +60637,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-55",
       "Artículo 55. Causas de inelegibilidad y de incompatibil"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "juzgar": [
@@ -62965,6 +62989,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "jubilaciones": [
@@ -68257,6 +68287,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-16",
+      "Artículo 16. Prohibición de recomendaciones sobre honor"
     ]
   ],
   "juantegui": [
@@ -69043,6 +69079,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "judi": [

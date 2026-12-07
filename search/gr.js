@@ -31653,6 +31653,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-54",
       "Artículo 54. Obligaciones de los titulares de la licenc"
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
     ]
   ],
   "gravados": [
@@ -37871,6 +37877,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-75",
       "Artículo 75. De las sanciones."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-43",
+      "Artículo 43. Sanciones."
     ]
   ],
   "grabado": [
@@ -38975,6 +38987,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-89",
       "Artículo 89. Capacidad de las Entidades Locales en rela"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-80",
+      "Artículo 80. Enajenabilidad de los bienes de dominio pr"
     ]
   ],
   "gravimetrica": [
@@ -46745,6 +46763,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-56",
       "Artículo 56. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-50",
+      "Artículo 50. Sanciones."
     ]
   ],
   "grifos": [
@@ -49611,6 +49635,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-22",
       "Artículo 22. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-12",
+      "Artículo 12. Graduación de las sanciones."
     ]
   ],
   "grgs": [
@@ -50567,6 +50597,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-25",
       "Artículo 25. Control de otras sustancias adictivas o no"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "graveras": [
@@ -59245,6 +59281,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-67",
       "Artículo 67. Plan Especial de la Red de Sendas y Camino"
+    ]
+  ],
+  "gregaria": [
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
+    ]
+  ],
+  "griegos": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

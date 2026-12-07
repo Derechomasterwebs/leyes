@@ -7523,6 +7523,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-74-3",
       "Artículo 74 nonies. Aportaciones económicas de los muni"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "ostentaria": [
@@ -7741,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-26",
       "Artículo 26. Infraestructuras para la incubación y el d"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-31",
+      "Artículo 31. Adscripción de bienes demaniales a organis"
     ]
   ],
   "ostentado": [
@@ -9385,6 +9403,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-97",
       "Artículo 97. Apertura y valoración de las ofertas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "osuna": [

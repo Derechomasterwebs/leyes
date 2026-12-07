@@ -51885,6 +51885,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de nombramiento de los vocale"
     ]
   ],
   "obtenerla": [
@@ -60565,6 +60577,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-68",
       "Artículo 68. Tipificación."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento."
     ]
   ],
   "obrase": [
@@ -61689,6 +61707,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-27",
       "Artículo 27. Autorizaciones para el acondicionamiento, "
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-14",
+      "Artículo 14. El Registro de Turismo de Navarra."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-30",
+      "Artículo 30. Transporte de animales potencialmente peli"
     ]
   ],
   "obstaculizada": [
@@ -64729,6 +64759,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-47",
+      "Artículo 47. Inspección y medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "obstaculicen": [
@@ -69597,6 +69639,48 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-14",
       "Artículo 14. Terminación del proceso de mediación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
     ]
   ],
   "obtienen": [
@@ -72929,6 +73013,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la formalización del docume"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-30",
+      "Artículo 30. Instrucciones previas."
     ]
   ],
   "obviar": [
@@ -73107,6 +73197,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-37",
+      "Artículo 37. Información."
     ]
   ],
   "obstar": [
@@ -74145,6 +74241,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "observadora": [
@@ -75235,6 +75337,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-14",
       "Artículo 14. El Observatorio Catalán de la Movilidad."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas de acción positiva para la superac"
     ]
   ],
   "obteniendose": [
@@ -76893,6 +77001,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios del Sistema Público Riojano de S"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-43",
+      "Artículo 43. Información turística."
     ]
   ],
   "obro": [
@@ -78269,6 +78383,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-85",
+      "Artículo 85. Enajenación de bienes muebles."
     ]
   ],
   "obvio": [
@@ -79055,6 +79175,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-166",
       "Artículo 166. Cuotas."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "obstruya": [
@@ -80057,6 +80183,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Dotación, mantenimiento y uso del equipamie"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
     ]
   ],
   "obligarlas": [
@@ -81267,6 +81399,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "obon": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

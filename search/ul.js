@@ -8915,6 +8915,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "ultrasonicos": [

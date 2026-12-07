@@ -3987,6 +3987,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "herramientas": [
@@ -11205,6 +11211,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-28",
       "Artículo 28. Refugios para animales abandonados y perdi"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-40",
+      "Artículo 40. Cuidados sanitarios."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones del transporte, de los medios "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "herbicidas": [
@@ -18817,6 +18853,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Suspensión de la condición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "heladas": [
@@ -20865,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-50",
       "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-43",
+      "Artículo 43. Herencias, legados y donaciones."
     ]
   ],
   "hermetica": [
@@ -23741,6 +23795,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-32",
+      "Artículo 32. Normas generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "hematopoyeticas": [

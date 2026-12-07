@@ -30243,6 +30243,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-52",
       "Artículo 52. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-18",
+      "Artículo 18. Reglamento de organización y funcionamient"
     ]
   ],
   "ratio": [
@@ -42135,6 +42147,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ],
   "radioelectrico": [
@@ -45227,6 +45281,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-76",
       "Artículo 76. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-89",
+      "Artículo 89. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
     ]
   ],
   "ratificando": [
@@ -58103,6 +58169,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Proyectos de construcción de nuevos puerto"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de cría y venta de animales peligr"
     ]
   ],
   "ratificandola": [
@@ -62875,6 +62953,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-18",
+      "Artículo 18. Destino de los animales de los centros de "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de gatos errantes que vivan en gru"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-20",
+      "Artículo 20. Vigilancia y control de animales potencial"
     ]
   ],
   "radiooperador": [
@@ -63273,6 +63369,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "raimundo": [
@@ -65109,6 +65211,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "razonaran": [
@@ -68661,6 +68769,44 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-34",
       "Artículo 34. Perros."
+    ]
+  ],
+  "raci": [
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ]
 };

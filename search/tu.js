@@ -17009,6 +17009,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-52",
       "Artículo 52. De la tutela de los menores en situación d"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title5",
+      "art-49",
+      "Artículo 49. De la tutela de las personas mayores."
     ]
   ],
   "tudela": [
@@ -21547,6 +21553,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-23",
       "Artículo 23. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title5",
+      "art-49",
+      "Artículo 49. De la tutela de las personas mayores."
     ]
   ],
   "tuteladas": [
@@ -24399,6 +24411,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-22",
       "Artículo 22. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "turba": [
@@ -29135,6 +29153,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-52",
       "Artículo 52. Subvenciones en materia de comercio."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "tundido": [
@@ -31451,6 +31481,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-8",
       "Artículo 8. Acogimiento familiar de menores."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-8",
+      "Artículo 8. Acogimiento familiar de menores."
     ]
   ],
   "tui": [
@@ -31691,6 +31727,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-28",
       "Artículo 28. Servicios mínimos de los municipios turíst"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-15",
+      "Artículo 15. Concepto."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-42",
+      "Artículo 42. Fomento."
     ]
   ],
   "tutti": [

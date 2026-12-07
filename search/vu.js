@@ -2309,6 +2309,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-84",
       "Artículo 84. De la concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-45",
+      "Artículo 45. Sujetos responsables."
     ]
   ],
   "vuelva": [
@@ -2815,6 +2821,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-45",
+      "Artículo 45. Adquisición de inmuebles consecuencia de t"
     ]
   ],
   "vulnera": [
@@ -4327,6 +4339,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-26",
+      "Artículo 26. De las infracciones."
     ]
   ],
   "vulnerables": [
@@ -9111,6 +9129,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-12",
       "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "vulnerada": [
@@ -9221,6 +9281,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-46",
       "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "vulneradas": [
@@ -10007,6 +10073,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-47",
       "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "vuelvan": [
@@ -12279,6 +12351,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones: clasificación."
     ]
   ],
   "vuelto": [

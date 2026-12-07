@@ -1331,6 +1331,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ],
   "jardin": [
@@ -4119,6 +4125,30 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ]
+  ],
+  "jatiel": [
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "jabaloyas": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "jarque": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

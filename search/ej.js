@@ -14471,6 +14471,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-17",
       "Artículo 17. Ejecutividad."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecutividad y recursos."
     ]
   ],
   "ejes": [
@@ -25573,6 +25579,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-82",
       "Artículo 82. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "ejercerlos": [
@@ -33125,6 +33137,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-30",
+      "Artículo 30. Los directores de los servicios regionales"
     ]
   ],
   "ejercerse": [
@@ -46437,6 +46455,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-49",
       "Artículo 49. Órgano plenario."
+    ],
+    [
+      "BOE-A-2003-4503",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "ejercitando": [
@@ -46847,6 +46871,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
     ]
   ],
   "ejercitasen": [
@@ -50381,6 +50411,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-97",
       "Artículo 97. Competencias municipales."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-31",
+      "Artículo 31. Agencia de Salud Pública y Medio Ambiente "
     ]
   ],
   "ejecutor": [

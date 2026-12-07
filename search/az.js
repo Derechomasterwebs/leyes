@@ -3956,5 +3956,13 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "art-29",
       "Artículo 29. Construcciones e Infraestructuras Educativ"
     ]
+  ],
+  "azaila": [
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

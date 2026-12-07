@@ -8619,6 +8619,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "balizadas": [
@@ -23705,6 +23711,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso a establecimientos públicos."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "bancaria": [
@@ -38407,6 +38425,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-28",
       "Artículo 28. Ordenación del personal funcionario."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "bachillerato": [
@@ -43349,6 +43379,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "basicamente": [
@@ -43879,6 +43915,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-17",
       "Artículo 17. Los agentes de la cooperación internaciona"
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación de empresas innovadoras de base t"
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-22",
+      "Artículo 22. Iniciativas de desarrollo local e innovaci"
     ]
   ],
   "baile": [
@@ -45225,6 +45273,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "barracas": [
@@ -45915,6 +45969,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Del nombramiento."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "baterias": [
@@ -47881,6 +47977,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-80",
       "Artículo 80. Tramos de las multas."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "basando": [
@@ -50869,6 +50971,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-18",
+      "Artículo 18. Usos prohibidos."
     ]
   ],
   "bastare": [
@@ -53131,6 +53239,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Definición."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "batiduras": [
@@ -55857,6 +55971,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la disposición adicional s"
+    ],
+    [
+      "BOE-A-2003-7684",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "balagueras": [
@@ -56727,6 +56847,78 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
     ]
   ],
   "bailes": [
@@ -61163,6 +61355,46 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-132",
       "Artículo 132. Planes de Actuación."
+    ]
+  ],
+  "barrachina": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "banon": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "badenas": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "baguena": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "barcabo": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

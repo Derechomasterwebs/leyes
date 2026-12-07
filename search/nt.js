@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["nt"] = {
       "art-51",
       "Artículo 51. Metadatos de los documentos electrónicos."
     ]
+  ],
+  "ntk": [
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
+    ]
   ]
 };

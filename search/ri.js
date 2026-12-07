@@ -6163,6 +6163,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios de rigor y corrección técnica."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title5",
+      "art-37",
+      "Artículo 37. De los recursos turísticos naturales."
     ]
   ],
   "ritmo": [
@@ -12159,6 +12165,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-113",
       "Artículo 113. Estatutos de la comunidad."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-66",
+      "Artículo 66. Procedimiento."
     ]
   ],
   "rigurosa": [
@@ -15669,6 +15681,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan de desarrollo sostenible y programas "
     ]
   ],
   "rin": [
@@ -16477,6 +16495,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title11",
       "art-76",
       "Artículo 76. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-9",
+      "Artículo 9. Verificación y control."
     ]
   ],
   "ritmos": [
@@ -16892,6 +16916,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     ],
     [
       "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
@@ -20325,6 +20355,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
     ]
   ],
   "rigidas": [
@@ -22793,6 +22829,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Programación general de la enseñanza."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza del Consejo Social."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras competencias."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición del Consejo Social."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-9",
+      "Artículo 9. El Presidente."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
     ]
   ],
   "riojano": [
@@ -25177,6 +25243,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "ritmicas": [

@@ -1737,6 +1737,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "apoyado": [
@@ -51539,6 +51545,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-57",
       "Artículo 57. Denuncias."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-34",
+      "Artículo 34. Medidas provisionales."
     ]
   ],
   "aprecien": [
@@ -62651,6 +62663,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-85",
       "Artículo 85. Concurso de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ],
   "aprobatorio": [
@@ -85199,6 +85217,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-41",
       "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-4",
+      "Artículo 4. De la creación."
     ]
   ],
   "aparecido": [
@@ -86955,6 +86979,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "apartamento": [
@@ -87083,6 +87125,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-32",
       "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
     ]
   ],
   "apreciadas": [
@@ -94225,6 +94273,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-45",
       "Artículo 45. Información a los Consejeros Generales."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "apartarse": [
@@ -104255,6 +104309,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Derecho de caza."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-28",
+      "Artículo 28. Respeto a las decisiones adoptadas sobre l"
     ]
   ],
   "aproxime": [
@@ -104491,6 +104551,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-30",
+      "Artículo 30. Cooperación con la Unión Europea."
     ]
   ],
   "apoyando": [
@@ -105207,6 +105279,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-125",
       "Artículo 125. Colaboración."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de participación y asociación."
     ]
   ],
   "aporofobia": [
@@ -107869,6 +107947,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicabilidad de la legislación de patrimon"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title4",
+      "art-31",
+      "Artículo 31. Aplicabilidad de la Ley."
     ]
   ],
   "aprender": [
@@ -114673,6 +114763,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-39",
       "Artículo 39. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-42",
+      "Artículo 42. Adquisición por expropiación."
     ]
   ],
   "apercibir": [
@@ -119521,6 +119623,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-44",
       "Artículo 44. Clases de asambleas."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen jurídico."
     ]
   ],
   "apicola": [
@@ -121847,6 +121955,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title12",
       "art-91",
       "Artículo 91. Comisos."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones de la Ley 2/1993, de 29 de o"
     ]
   ],
   "aproximar": [
@@ -121921,6 +122035,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-13",
       "Artículo 13. El Circuito Valenciano de Teatro y Danza."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "aplazara": [
@@ -122961,6 +123081,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-58",
       "Artículo 58. Adquisición como consecuencia de transfere"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-45",
+      "Artículo 45. Adquisición de inmuebles consecuencia de t"
     ]
   ],
   "aprobatorias": [
@@ -126177,6 +126303,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "apartarlo": [
@@ -128179,6 +128317,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "apm": [
@@ -129697,6 +129841,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-32",
       "Artículo 32. Cuerpos y Escalas de Administración Especi"
+    ],
+    [
+      "BOE-A-2003-1917",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-1917",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones con la Administración Autonómica"
     ]
   ],
   "apunte": [
@@ -131277,6 +131433,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ],
   "apareja": [

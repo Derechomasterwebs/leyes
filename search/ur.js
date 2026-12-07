@@ -19527,6 +19527,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title19",
       "art-72",
       "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesiones gratuitas de propiedad de bienes "
     ]
   ],
   "urgentemente": [
@@ -20613,6 +20619,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "uranio": [
@@ -21851,6 +21863,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-15-bis",
       "Artículo 15 bis. Convenios patrimoniales y urbanís­tico"
+    ]
+  ],
+  "urrea": [
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

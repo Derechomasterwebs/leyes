@@ -42123,6 +42123,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "enfermedades": [
@@ -58025,6 +58031,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "enferma": [
@@ -61419,6 +61431,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-10-quinquies",
       "Artículo 10 quinquies. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "entregado": [
@@ -72559,6 +72577,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-76",
       "Artículo 76. Funciones registrales."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-51",
+      "Artículo 51. Otras medidas."
     ]
   ],
   "enviado": [
@@ -73293,6 +73317,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-46",
       "Artículo 46. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguimiento y evaluación del Plan Estratégi"
     ]
   ],
   "enjuiciamiento": [
@@ -76941,6 +76971,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-113",
       "Artículo 113. Suelo urbano."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "envie": [
@@ -82193,6 +82229,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-64",
       "Artículo 64. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Alojamientos singulares."
     ]
   ],
   "entranar": [
@@ -82675,6 +82717,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-68",
       "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "enumerados": [
@@ -83735,6 +83783,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-17",
+      "Artículo 17. Información asistencial."
     ]
   ],
   "engloben": [
@@ -83947,6 +84007,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Sistemas de calidad de los servicios públic"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-14",
+      "Artículo 14. Promoción de la salud de los jóvenes."
     ]
   ],
   "entres": [
@@ -87879,6 +87945,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-40",
       "Artículo 40. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-20",
+      "Artículo 20. Enumeración de potestades."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-42",
+      "Artículo 42. Fomento."
     ]
   ],
   "ensayo": [
@@ -90533,6 +90611,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-86",
       "Artículo 86. Prohibición de la doble sanción."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Asesor de Ciencia y Tecnología."
     ]
   ],
   "encargos": [
@@ -96531,6 +96615,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. El Presidente."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-2",
+      "Artículo 2. Plano de delimitación de las urbanizaciones"
     ]
   ],
   "encaminados": [
@@ -104463,6 +104553,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-71",
       "Artículo 71. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "entiendase": [
@@ -104827,6 +104923,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-139",
       "Artículo 139. Cesiones gratuitas de derecho de superfic"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title7",
+      "art-92",
+      "Artículo 92. Cesiones gratuitas de derecho de superfici"
     ]
   ],
   "enuncian": [
@@ -111413,6 +111515,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Prioridades sociales."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "encauzar": [
@@ -112197,6 +112305,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones leves."
     ]
   ],
   "encontrara": [
@@ -119811,6 +119931,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-55",
+      "Artículo 55. Competencias sancionadoras de la Administr"
     ]
   ],
   "entorpezca": [
@@ -121007,6 +121133,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-156",
       "Artículo 156. Normas generales del procedimiento discip"
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "entecedentes": [
@@ -123723,6 +123855,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "energeticas": [
@@ -125363,6 +125501,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-66",
       "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-80",
+      "Artículo 80. Enajenabilidad de los bienes de dominio pr"
     ]
   ],
   "enaire": [
@@ -127679,6 +127823,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-62",
       "Artículo 62. Trámites previos a la enajenación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-80",
+      "Artículo 80. Enajenabilidad de los bienes de dominio pr"
     ]
   ],
   "entendidas": [
@@ -129197,6 +129347,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-16",
       "Artículo 16. Efectos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title3",
+      "art-19",
+      "Artículo 19. Intervenciones específicas."
     ]
   ],
   "entrenador": [
@@ -130647,6 +130803,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-222",
       "Artículo 222. Obligaciones de los propietarios afectado"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-80",
+      "Artículo 80. Enajenabilidad de los bienes de dominio pr"
     ]
   ],
   "engano": [
@@ -134743,6 +134905,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "enmarquen": [
@@ -136017,6 +136185,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "entable": [
@@ -144129,6 +144303,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "enlacen": [
@@ -144791,6 +144971,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "envolvente": [
@@ -146067,6 +146253,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
     ]
   ],
   "encontrando": [
@@ -146759,6 +146951,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-6",
       "Artículo 6. Garantía de la información asistencial."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-21",
+      "Artículo 21. Garantía de la información."
     ]
   ],
   "enfermeros": [
@@ -147061,6 +147259,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title13",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-16",
+      "Artículo 16. Integración en las Escalas de Médicos y de"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
     ]
   ],
   "encarga": [
@@ -147945,6 +148155,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title6",
+      "art-13",
+      "Artículo 13. Apoyo a la familia."
     ]
   ],
   "enunciativo": [
@@ -152785,6 +153001,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "endosados": [
@@ -155811,6 +156033,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "encuestados": [
@@ -157367,6 +157595,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-30",
       "Artículo 30. Derechos públicos de adquisición preferent"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-85",
+      "Artículo 85. Enajenación de bienes muebles."
     ]
   ],
   "enajenandolos": [
@@ -158007,6 +158241,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-30",
       "Artículo 30. Liquidación y extinción."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-46",
+      "Artículo 46. La prestación de servicios de protección d"
     ]
   ],
   "enclaves": [
@@ -163587,6 +163827,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-20",
       "Artículo 20. Oficinas de información al consumidor."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "enzootia": [
@@ -164493,6 +164739,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-49",
+      "Artículo 49. Calificación de las infracciones."
     ]
   ],
   "englobar": [
@@ -165299,6 +165551,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "enfocado": [
@@ -166227,6 +166485,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-57",
       "Artículo 57. Bienes y derechos enajenables."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-80",
+      "Artículo 80. Enajenabilidad de los bienes de dominio pr"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-88",
+      "Artículo 88. Permuta de bienes inmuebles."
     ]
   ],
   "encamine": [
@@ -169957,6 +170227,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de parcelas inedificables y f"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "enjambre": [
@@ -173441,6 +173717,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-58",
       "Artículo 58. Definición."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación de las actividades de promoc"
     ]
   ],
   "entidadoalapersona": [
@@ -173661,6 +173943,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y excepciones."
     ]
   ],
   "enarbolar": [
@@ -174163,6 +174457,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "enlatadas": [
@@ -177177,6 +177477,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "encintadas": [
@@ -177253,6 +177559,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-123",
       "Artículo 123. Tarifas."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "enmarcar": [
@@ -177567,6 +177879,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas higiénicas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "ent": [
@@ -178967,6 +179291,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title36",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "encarecer": [
@@ -179037,6 +179367,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "endemicos": [
@@ -180879,6 +181215,44 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-22",
       "Artículo 22. Residencias."
+    ]
+  ],
+  "enajenabilidad": [
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-80",
+      "Artículo 80. Enajenabilidad de los bienes de dominio pr"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-82",
+      "Artículo 82. Enajenación a título oneroso de bienes inm"
+    ]
+  ],
+  "enroscamiento": [
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ]
+  ],
+  "encajando": [
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
+    ]
+  ],
+  "encinacorba": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

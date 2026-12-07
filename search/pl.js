@@ -20777,6 +20777,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-64",
       "Artículo 64. Determinaciones relativas al uso industria"
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "planteara": [
@@ -24543,6 +24549,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Consulta potestativa previa de adecuac"
     ]
   ],
   "pluralidad": [
@@ -38723,6 +38735,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "plantacion": [
@@ -43857,6 +43881,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. El sistema universitario de la Región de Mu"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-35",
+      "Artículo 35. Normas aplicables."
     ]
   ],
   "pluripatologias": [
@@ -49257,6 +49287,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-22",
       "Artículo 22. Participación de los vecinos."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-13",
+      "Artículo 13. Las Comisiones."
     ]
   ],
   "plenarios": [
@@ -50831,6 +50867,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-45",
       "Artículo 45. Planes técnicos de ordenación cinegética."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title6",
+      "art-13",
+      "Artículo 13. Apoyo a la familia."
     ]
   ],
   "planificadas": [
@@ -55149,6 +55191,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-54",
       "Artículo 54. Planeamiento de los recursos naturales."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "plurinacionales": [
@@ -55719,6 +55767,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-132",
       "Artículo 132. Planes de Actuación."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan anual de actividades."
     ]
   ],
   "plenipotenciarios": [
@@ -60869,6 +60923,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento como museo de Euskadi."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
     ]
   ],
   "plasticidad": [
@@ -64941,6 +65001,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-43",
       "Artículo 43. Aparcamientos en playas semirrurales y rur"
+    ]
+  ],
+  "pluridisciplinario": [
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-32",
+      "Artículo 32. Los sectores y los equipos de protección d"
+    ]
+  ],
+  "plou": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

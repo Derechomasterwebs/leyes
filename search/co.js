@@ -124905,6 +124905,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-211",
       "Artículo 211. Contenido."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-18",
+      "Artículo 18. Movilidad de los fondos."
     ]
   ],
   "constituido": [
@@ -160485,6 +160491,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-16",
       "Artículo 16. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones."
     ]
   ],
   "contenedores": [
@@ -233003,6 +233015,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title4",
+      "art-32",
+      "Artículo 32. Régimen de uso."
     ]
   ],
   "comparabilidad": [
@@ -242999,6 +243017,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "comercializarse": [
@@ -245747,6 +245771,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Dirección."
     ]
   ],
   "continuacion": [
@@ -258789,6 +258819,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-54",
       "Artículo 54. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
     ]
   ],
   "colocados": [
@@ -259415,6 +259451,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "constancia": [
@@ -273389,6 +273437,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-17",
       "Artículo 17. Funcionamiento de la Comisión Mixta de Coo"
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Funcionamiento del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "correra": [
@@ -282677,6 +282737,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-7",
+      "Artículo 7. Mandato de los vocales."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-14",
+      "Artículo 14. El Presidente o la Presidenta."
     ]
   ],
   "colegiados": [
@@ -292815,6 +292887,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-42",
       "Artículo 42. Inspecciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title2",
+      "art-15",
+      "Artículo 15. Gestión de ofertas de empleo."
     ]
   ],
   "consistentes": [
@@ -299813,6 +299891,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-16",
       "Artículo 16. Bienes Patrimoniales."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-38",
+      "Artículo 38. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "componente": [
@@ -329655,6 +329745,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Prevención en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
     ]
   ],
   "conformen": [
@@ -330521,6 +330617,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "concretado": [
@@ -343865,6 +343967,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración del mandato de los miembros."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-85",
+      "Artículo 85. Procedimiento administrativo sancionador."
     ]
   ],
   "consignarse": [
@@ -357561,6 +357669,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-31",
       "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "consejero": [
@@ -373791,6 +373905,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-31",
       "Artículo 31. Derechos de las organizaciones o asociacio"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title3",
+      "art-23",
+      "Artículo 23. Voluntariado."
     ]
   ],
   "conservara": [
@@ -387429,6 +387549,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Hacienda."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de aprobación del Consejo Soci"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 1/1983, de "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación parcial de la Ley 1/1984, de "
     ]
   ],
   "concierta": [
@@ -410993,6 +411131,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-46",
+      "Artículo 46. La prestación de servicios de protección d"
     ]
   ],
   "comite": [
@@ -413703,6 +413847,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan de desarrollo sostenible y programas "
     ]
   ],
   "convenga": [
@@ -416819,6 +416969,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-53",
       "Artículo 53. Imputación de las pérdidas."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title4",
+      "art-22",
+      "Artículo 22. Vigencia y efectos."
     ]
   ],
   "compensarlas": [
@@ -417627,6 +417783,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-14",
+      "Artículo 14. Multas coercitivas."
     ]
   ],
   "comporten": [
@@ -418897,6 +419059,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de acción positiva para la formaci"
     ]
   ],
   "continuo": [
@@ -419921,6 +420089,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-93",
       "Artículo 93. Definición y regulación."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejecución de las obras."
     ]
   ],
   "continuado": [
@@ -424319,6 +424493,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-35",
       "Artículo 35. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-10",
+      "Artículo 10. Vocales."
     ]
   ],
   "convivientes": [
@@ -424879,6 +425059,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-19",
       "Artículo 19. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de convivencia."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-7",
+      "Artículo 7. Reclamación de compensación económica."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficios respecto a la función pública."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title4",
+      "art-8",
+      "Artículo 8. Inscripción de los pactos de convivencia."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title6",
+      "art-11",
+      "Artículo 11. Beneficiarios respecto de la función públi"
     ]
   ],
   "coincidan": [
@@ -428399,6 +428609,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title21",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title4",
+      "art-7",
+      "Artículo 7. Regulación de la convivencia."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación o suspensión de la autorizaci"
     ]
   ],
   "computar": [
@@ -437167,6 +437389,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicio de atención a los colegiados y a "
     ]
   ],
   "contraten": [
@@ -440295,6 +440523,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-21",
       "Artículo 21. Eficacia del documento de expresión antici"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-37",
+      "Artículo 37. Mutación demanial externa."
     ]
   ],
   "consistieren": [
@@ -476795,6 +477029,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad y difusión de las estadísticas "
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "convocada": [
@@ -479907,6 +480147,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "correo": [
@@ -520407,6 +520689,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Órganos administrativos."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "comprendiendo": [
@@ -521177,6 +521465,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-90",
       "Artículo 90. Adquisición de bienes."
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejercicio de la Participación."
     ]
   ],
   "conceder": [
@@ -525413,6 +525707,60 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-16",
       "Artículo 16. Recursos financieros."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias en materia de promoción de la"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-24",
+      "Artículo 24. Del ejercicio de las profesiones colegiada"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
     ]
   ],
   "confiera": [
@@ -526231,6 +526579,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-15",
+      "Artículo 15. El Secretario."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 2/1995, de 8"
     ]
   ],
   "concerniente": [
@@ -528769,6 +529129,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-34",
       "Artículo 34. Contabilidad."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
     ]
   ],
   "complemento": [
@@ -531077,6 +531443,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-54",
       "Artículo 54. Traslado por razones de violencia de géner"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección jurídica."
     ]
   ],
   "corrientes": [
@@ -535737,6 +536109,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación parcial de la Ley 26/1997, de"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-27",
+      "Artículo 27. Recursos de los Consorcios de Transporte M"
     ]
   ],
   "comprometidas": [
@@ -536537,6 +536915,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-74-3",
       "Artículo 74 nonies. Aportaciones económicas de los muni"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "correspondido": [
@@ -538167,6 +538551,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrumentos de planificación y gestión del"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title3",
+      "art-5",
+      "Artículo 5. Educación juvenil y formación para la parti"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-11",
+      "Artículo 11. Elaboración y tramitación."
     ]
   ],
   "compartiendo": [
@@ -542679,6 +543081,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Incorporación de las personas voluntarias "
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación de las redes insulares de museos"
     ]
   ],
   "convocarse": [
@@ -546973,6 +547381,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-81",
       "Artículo 81. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-23",
+      "Artículo 23. Licencia y limitaciones de tenencia de per"
     ]
   ],
   "comete": [
@@ -552929,6 +553343,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-90",
       "Artículo 90. Responsabilidades en supuestos de extinció"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones de la Ley 2/1993, de 29 de o"
     ]
   ],
   "comodoros": [
@@ -555193,6 +555613,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. El proyecto."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-43",
+      "Artículo 43. Prescripción de las infracciones."
     ]
   ],
   "convencion": [
@@ -569847,6 +570273,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-17",
       "Artículo 17. De la iniciación."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-15",
+      "Artículo 15. Animales errantes."
     ]
   ],
   "colecciones": [
@@ -580431,6 +580863,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-24",
       "Artículo 24. Atribuciones del síndico mayor."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Consulta potestativa previa de adecuac"
     ]
   ],
   "confluya": [
@@ -604661,6 +605099,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Convocatoria y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-14",
+      "Artículo 14. El Presidente o la Presidenta."
     ]
   ],
   "condena": [
@@ -607951,6 +608395,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-19",
+      "Artículo 19. Respeto a la voluntad de no ser informado."
     ]
   ],
   "contenciosa": [
@@ -625493,6 +625943,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. De la configuración jurídica y de la presta"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-29",
+      "Artículo 29. Adopción de acuerdos."
     ]
   ],
   "convoque": [
@@ -627923,6 +628379,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title2",
+      "art-13",
+      "Artículo 13. Itinerario de inserción sociolaboral."
     ]
   ],
   "comercializadoras": [
@@ -633019,6 +633481,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-20",
       "Artículo 20. Las autoridades territoriales de la movili"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de la integración."
     ]
   ],
   "corporacion": [
@@ -643819,6 +644287,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-79-septies",
       "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "cobros": [
@@ -649731,6 +650205,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Asesoramiento jurídico y representación y d"
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "contraviniendo": [
@@ -656955,6 +657435,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "combinan": [
@@ -658545,6 +659031,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-38",
       "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas cautelares."
     ]
   ],
   "corresponderse": [
@@ -669011,6 +669503,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-208",
       "Artículo 208. Actuación a través de un agente edificado"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 6/1984, de 5 de juli"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones de la Ley 2/1995, de 13 de m"
     ]
   ],
   "compartimento": [
@@ -670389,6 +670893,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "contrastadas": [
@@ -676781,6 +677291,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-81",
+      "Artículo 81. Bienes litigiosos."
     ]
   ],
   "consecuentemente": [
@@ -683291,6 +683807,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-122",
       "Artículo 122. Sometimiento a la legislación administrat"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
     ]
   ],
   "contrapartida": [
@@ -689607,6 +690129,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-51",
       "Artículo 51. Actas de inspección."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-51",
+      "Artículo 51. Actas de inspección."
     ]
   ],
   "constare": [
@@ -694409,6 +694937,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la acción administra"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "conllevase": [
@@ -697545,6 +698079,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-31",
       "Artículo 31. De los cotos deportivos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de servicios regulares."
     ]
   ],
   "competitivo": [
@@ -701209,6 +701749,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuación de la Administración frente al r"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-32",
+      "Artículo 32. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "concernidas": [
@@ -716641,6 +717187,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrumentos de planificación y gestión del"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-11",
+      "Artículo 11. Elaboración y tramitación."
     ]
   ],
   "coloquios": [
@@ -726431,6 +726989,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-54",
       "Artículo 54. Documentación de las cooperativas."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "condonarlo": [
@@ -729231,6 +729831,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-12",
       "Artículo 12. Fines."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "comitente": [
@@ -732157,6 +732769,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-82",
       "Artículo 82. Competencia para la elaboración de los esc"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias en la formación del inventari"
     ]
   ],
   "coleccion": [
@@ -737319,6 +737937,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title3",
+      "art-18",
+      "Artículo 18. Intervenciones generales."
     ]
   ],
   "comedor": [
@@ -738149,6 +738773,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-24",
+      "Artículo 24. Modalidades y clasificación."
     ]
   ],
   "compositores": [
@@ -742113,6 +742743,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-18",
+      "Artículo 18. Circulación."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-16",
+      "Artículo 16. Perros y gatos errantes."
     ]
   ],
   "compania": [
@@ -757059,6 +757701,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso a establecimientos públicos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-24",
+      "Artículo 24. Modalidades y clasificación."
     ]
   ],
   "combinada": [
@@ -759489,6 +760143,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-52",
       "Artículo 52. Financiación básica."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
     ]
   ],
   "consumir": [
@@ -762773,6 +763469,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-51",
       "Artículo 51. Propietarios."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Servicios y prestaciones exigidos en s"
     ]
   ],
   "contabilizadas": [
@@ -771241,6 +771943,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "compensable": [
@@ -778621,6 +779329,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones para el ahorro de energía y l"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-9",
+      "Artículo 9. Autonomía patrimonial de las Cortes Valenci"
     ]
   ],
   "continuarlos": [
@@ -786473,6 +787187,258 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-39",
       "Artículo 39. De las Directrices de Ordenación Cinegétic"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "consellers": [
@@ -793103,6 +794069,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. De las enseñanzas formales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ],
   "contravenida": [
@@ -800967,6 +801939,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-26",
+      "Artículo 26. Sección Registral de «Animales Potencialme"
     ]
   ],
   "contraido": [
@@ -801593,6 +802577,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos para acceder al cargo."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficios respecto a la función pública."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title6",
+      "art-11",
+      "Artículo 11. Beneficiarios respecto de la función públi"
     ]
   ],
   "concatenacion": [
@@ -802025,6 +803021,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del cargo de los vocales del Con"
     ]
   ],
   "concatenados": [
@@ -809317,6 +810319,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-62",
       "Artículo 62. Advertencias."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas cautelares."
     ]
   ],
   "comisarios": [
@@ -811949,6 +812957,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-68",
       "Artículo 68. Composición."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguimiento y evaluación del Plan Estratégi"
     ]
   ],
   "completaran": [
@@ -815231,6 +816245,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Reclamación de compensación económica."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de convivencia."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-7",
+      "Artículo 7. Reclamación de compensación económica."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficios respecto a la función pública."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de prestaciones sociales."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title4",
+      "art-8",
+      "Artículo 8. Inscripción de los pactos de convivencia."
     ]
   ],
   "confrontacion": [
@@ -815991,6 +817035,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-36",
+      "Artículo 36. Canódromos."
     ]
   ],
   "completarla": [
@@ -825141,6 +826191,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-57",
       "Artículo 57. Denuncias."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-19",
+      "Artículo 19. Del otorgamiento de escrituras públicas y "
     ]
   ],
   "comparecencias": [
@@ -828437,6 +829493,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-65",
+      "Artículo 65. Conciliación y subsanación."
     ]
   ],
   "comprobados": [
@@ -829321,6 +830383,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-40",
       "Artículo 40. Vigilancia e inspección en materia de vías"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-71",
+      "Artículo 71. Actas de inspección."
     ]
   ],
   "competera": [
@@ -831929,6 +832997,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-70",
       "Artículo 70. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-26",
+      "Artículo 26. Sistema de Acción Social."
     ]
   ],
   "corporativas": [
@@ -832735,6 +833809,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Atribuciones."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y relaciones con la Administra"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-26",
+      "Artículo 26. De las infracciones."
     ]
   ],
   "colisionar": [
@@ -833191,6 +834277,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "consumadas": [
@@ -833587,6 +834685,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "conformidades": [
@@ -834773,6 +835877,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-119",
       "Artículo 119. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación favorable a la información y dec"
     ]
   ],
   "correspodientes": [
@@ -837673,6 +838783,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-50",
       "Artículo 50. Coordinación con el Estado y las universid"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ],
   "cooficialidad": [
@@ -838641,6 +839781,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-58",
       "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-26",
+      "Artículo 26. Sección Registral de «Animales Potencialme"
     ]
   ],
   "colectividades": [
@@ -839093,6 +840239,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-45",
+      "Artículo 45. Los servicios mínimos de los entes locales"
     ]
   ],
   "condicionen": [
@@ -839551,6 +840703,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de riesgos."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de acción positiva para la promoci"
     ]
   ],
   "colindantes": [
@@ -840901,6 +842059,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-55",
       "Artículo 55. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
     ]
   ],
   "concejal": [
@@ -844935,6 +846099,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "contenerse": [
@@ -848239,6 +849409,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "coordinen": [
@@ -848759,6 +849935,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan anual de actividades."
     ]
   ],
   "contrastara": [
@@ -850971,6 +852153,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title12",
       "art-257",
       "Artículo 257. Ejercicio de las funciones de inspección."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "contradictoria": [
@@ -854069,6 +855293,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitud de iniciación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-40",
+      "Artículo 40. Competencias."
     ]
   ],
   "contraccion": [
@@ -857425,6 +858655,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsables."
     ]
   ],
   "concilie": [
@@ -857563,6 +858799,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-10",
+      "Artículo 10. Declaración."
     ]
   ],
   "competir": [
@@ -862225,6 +863467,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-130",
       "Artículo 130. Usos agrícolas y ganaderos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-46",
+      "Artículo 46. Fomento del asociacionismo."
     ]
   ],
   "cofides": [
@@ -864945,6 +866193,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "concesionarias": [
@@ -865793,6 +867047,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-127",
       "Artículo 127. Prestación del Servicio de Inspección Téc"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-101",
+      "Artículo 101. Tipificación de infracciones."
     ]
   ],
   "conectar": [
@@ -878449,6 +879709,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-108",
       "Artículo 108. Enajenación de acciones, participaciones "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-86",
+      "Artículo 86. Enajenación de acciones, participaciones y"
     ]
   ],
   "comitentes": [
@@ -879565,6 +880831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "conglomerado": [
@@ -880519,6 +881791,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-58",
       "Artículo 58. Objeto del planeamiento general."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes de Igualdad de Oportunidades entre M"
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "confian": [
@@ -885651,6 +886935,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-23",
       "Artículo 23. De la convergencia de actuaciones."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguimiento y evaluación del Plan Estratégi"
     ]
   ],
   "conglomerados": [
@@ -887915,6 +889205,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-50",
       "Artículo 50. Reparación de daños."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-40",
+      "Artículo 40. Clases de infracciones."
     ]
   ],
   "cometio": [
@@ -888421,6 +889717,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-248",
       "Artículo 248. Clasificación y tipificación de las infra"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-63",
+      "Artículo 63. Prescripción de las infracciones."
     ]
   ],
   "consume": [
@@ -890881,6 +892183,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-86",
       "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-69",
+      "Artículo 69. Pérdida de la condición de demanial."
     ]
   ],
   "corrigiendo": [
@@ -891033,6 +892341,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la programación pública de vivien"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "constituirlos": [
@@ -893167,6 +894481,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
     ]
   ],
   "conciernen": [
@@ -893893,6 +895249,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "conducir": [
@@ -904327,6 +905689,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-46",
       "Artículo 46. Bajas de oficio y modificación de la clasi"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title4",
+      "art-25",
+      "Artículo 25. Órganos competentes."
     ]
   ],
   "contrae": [
@@ -904997,6 +906365,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de acción positiva para la promoci"
     ]
   ],
   "confirmando": [
@@ -905433,6 +906807,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-45",
       "Artículo 45. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "complemente": [
@@ -905759,6 +907139,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Acciones de la administración."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Centros colaboradores."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-13-2",
+      "Artículo 13. Centros Colaboradores."
     ]
   ],
   "conteste": [
@@ -920299,6 +921691,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-16",
       "Artículo 16. Actuaciones en la liquidación de los presu"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title6",
+      "art-34",
+      "Artículo 34. Contabilidad."
     ]
   ],
   "comprobatorias": [
@@ -927333,6 +928731,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-23",
+      "Artículo 23. De la colegiación de los profesionales vin"
     ]
   ],
   "conserje": [
@@ -930411,6 +931815,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-51",
       "Artículo 51. Multa coercitiva."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-48",
+      "Artículo 48. Daños."
     ]
   ],
   "contracautelas": [
@@ -931239,6 +932649,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-20",
       "Artículo 20. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title4",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "consignandose": [
@@ -934087,6 +935503,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-117",
       "Artículo 117. Principios generales."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-30",
+      "Artículo 30. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "conservada": [
@@ -943785,6 +945207,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-33",
       "Artículo 33. Uso propio."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "consumiendo": [
@@ -944629,6 +946057,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-279",
       "Artículo 279. Plan anual de auditorías."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "contactar": [
@@ -949601,6 +951035,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-34",
+      "Artículo 34. Contenido del documento de consentimiento "
     ]
   ],
   "contingentar": [
@@ -950381,6 +951821,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "confinamiento": [
@@ -952063,6 +953515,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-107",
       "Artículo 107. Información pública, informes sectoriales"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-10",
+      "Artículo 10. Organización de la atención."
     ]
   ],
   "constructivo": [
@@ -960881,6 +962339,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "colegial": [
@@ -966111,6 +967575,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. La Comisión Rectora. Composición y funciona"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento."
     ]
   ],
   "controlarse": [
@@ -966233,6 +967715,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de especies."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
     ]
   ],
   "convocarla": [
@@ -966501,6 +967989,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-65",
       "Artículo 65. Documentación."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de acción positiva para la promoci"
     ]
   ],
   "conservadores": [
@@ -967237,6 +968731,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title12",
       "art-116",
       "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "consumible": [
@@ -968873,6 +970373,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-47",
       "Artículo 47. Revisiones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-18",
+      "Artículo 18. Destino de los animales de los centros de "
     ]
   ],
   "cotas": [
@@ -970369,6 +971875,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-81",
       "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de nombramiento de los vocale"
     ]
   ],
   "compactos": [
@@ -974693,6 +976205,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-109",
       "Artículo 109. Adaptación al entorno."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de colección museográfica."
     ]
   ],
   "conservadas": [
@@ -975143,6 +976667,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-36",
       "Artículo 36. Efectos del confinamiento por ministerio d"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
     ]
   ],
   "contaminador": [
@@ -978823,6 +980359,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones y modalidades."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y principios de la actuación públ"
     ]
   ],
   "concebir": [
@@ -982291,6 +983833,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-27",
+      "Artículo 27. Afectación tácita."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-35",
+      "Artículo 35. Advertencia acerca de procedimientos exper"
     ]
   ],
   "cordon": [
@@ -984559,6 +986113,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Límite de las indemnizaciones por daños fís"
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-9",
+      "Artículo 9. Verificación y control."
     ]
   ],
   "conservarlo": [
@@ -985529,6 +987089,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-88",
       "Artículo 88. El Consejo Cooperativo de Navarra."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "concentrador": [
@@ -986357,6 +987923,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-31",
       "Artículo 31. Obras de construcción."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "coinversion": [
@@ -987843,6 +989415,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-32",
       "Artículo 32. Presupuesto de las administraciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas Territoriales de Prestación Conjunta"
     ]
   ],
   "confluyen": [
@@ -988739,6 +990317,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-41",
       "Artículo 41. Municipios turísticos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "cons": [
@@ -996729,6 +998313,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-199",
       "Artículo 199. Relación con el orden jurisdiccional pena"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "componga": [
@@ -996863,6 +998453,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejecución del Plan Estratégico Plurianual R"
     ]
   ],
   "concluyente": [
@@ -998935,6 +1000531,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-43",
       "Artículo 43. Subvenciones a la polinización para los ti"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "colmena": [
@@ -999567,6 +1001169,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-51",
       "Artículo 51. Responsabilidad por la comisión de infracc"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "comunicandoselo": [
@@ -1002767,6 +1004375,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-19",
+      "Artículo 19. Del contenido."
     ]
   ],
   "correduria": [
@@ -1006001,6 +1007615,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-33",
+      "Artículo 33. Distribución de los recursos."
     ]
   ],
   "confirmarlo": [
@@ -1010133,6 +1011759,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-42",
       "Artículo 42. Reparación de daños."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "cortos": [
@@ -1011307,6 +1012939,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-quinquies",
+      "Artículo 18 quinquies. Requisitos de los conductores o "
     ]
   ],
   "configurara": [
@@ -1013243,6 +1014881,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones leves."
     ]
   ],
   "concesionadas": [
@@ -1015221,6 +1016871,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-44",
       "Artículo 44. Adscripción."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-34",
+      "Artículo 34. Adscripción a otras administraciones."
     ]
   ],
   "conformandose": [
@@ -1015235,6 +1016891,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title28",
       "art-627",
       "Artículo 627."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Navarro de Desarrollo Rural."
     ]
   ],
   "concentradamente": [
@@ -1016045,6 +1017707,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-65",
       "Artículo 65. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-8",
+      "Artículo 8. Renuncia y revocación de los derechos y pre"
     ]
   ],
   "comparencia": [
@@ -1023399,6 +1025067,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-18",
+      "Artículo 18. Circulación."
     ]
   ],
   "condecoradas": [
@@ -1024049,6 +1025723,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-59",
+      "Artículo 59. Sujetos responsables."
     ]
   ],
   "coros": [
@@ -1025731,6 +1027411,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-24",
       "Artículo 24. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
     ]
   ],
   "compararlos": [
@@ -1026419,6 +1028105,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. De los consorcios."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title2",
+      "art-11",
+      "Artículo 11. Los Consorcios de Turismo."
     ]
   ],
   "consorciarse": [
@@ -1028863,6 +1030555,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-36",
       "Artículo 36. Otras modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "coche": [
@@ -1034657,6 +1036361,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "consignarlos": [
@@ -1041557,6 +1043267,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
     ]
   ],
   "contrastacion": [
@@ -1042429,6 +1044145,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
     ]
   ],
   "compulsivo": [
@@ -1048881,6 +1050603,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Conservación y defensa."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "colectoras": [
@@ -1050777,6 +1052511,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-153",
       "Artículo 153. Sanciones en materia de ordenación del se"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-80",
+      "Artículo 80. Decomiso de animales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-83",
+      "Artículo 83. Medidas de carácter provisional."
     ]
   ],
   "coladas": [
@@ -1057507,6 +1059253,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-73",
       "Artículo 73. Etnia gitana."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-21",
+      "Artículo 21. Reproducciones."
     ]
   ],
   "correspendiente": [
@@ -1061545,6 +1063297,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-48",
       "Artículo 48. Tarifas."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "convienen": [
@@ -1064289,6 +1066047,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones sancionables."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "congele": [
@@ -1064893,6 +1066657,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
     ]
   ],
   "cofinanciara": [
@@ -1068457,6 +1070233,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "copiandolas": [
@@ -1068583,6 +1070365,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-40",
       "Artículo 40. Fianzas."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencia y procedimiento de autorizació"
     ]
   ],
   "confiadas": [
@@ -1071889,6 +1073677,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "coorganizador": [
@@ -1072185,6 +1073979,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-32",
       "Artículo 32. Atención en situaciones de riesgo para la "
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-12",
+      "Artículo 12. Creación de la Agencia de Protección de la"
     ]
   ],
   "condujeron": [
@@ -1076605,6 +1078405,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-57",
       "Artículo 57. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-83",
+      "Artículo 83. Medidas de carácter provisional."
     ]
   ],
   "conceptuan": [
@@ -1078187,6 +1079993,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
     ]
   ],
   "contrabarrera": [
@@ -1079471,6 +1081283,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-22",
       "Artículo 22. Residencias."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
     ]
   ],
   "contracuartelado": [
@@ -1081227,6 +1083045,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-18",
+      "Artículo 18. Circulación."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas a adoptar sobre la circulación de "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "cosmicos": [
@@ -1081487,6 +1083335,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de sacrificio."
     ]
   ],
   "coav": [
@@ -1084945,6 +1086799,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-139",
       "Artículo 139. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-101",
+      "Artículo 101. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "colisionen": [
@@ -1085869,6 +1087735,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-28",
       "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libertad ideológica, religiosa"
     ]
   ],
   "confites": [
@@ -1086099,6 +1087971,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-67",
       "Artículo 67. Adquisición de acciones, participaciones y"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-53",
+      "Artículo 53. Adquisición a título oneroso de acciones, "
     ]
   ],
   "comentando": [
@@ -1090897,6 +1092775,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "condicionarlo": [
@@ -1091517,6 +1093401,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title26",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-36",
+      "Artículo 36. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
     ]
   ],
   "correspondinetes": [
@@ -1095159,6 +1097055,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-62",
       "Artículo 62. Control administrativo posterior."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-83",
+      "Artículo 83. Medidas de carácter provisional."
     ]
   ],
   "contraceptivos": [
@@ -1095835,6 +1097737,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-93",
       "Artículo 93. Condiciones de la concesión."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-65",
+      "Artículo 65. Condiciones de la concesión."
     ]
   ],
   "conseguirlas": [
@@ -1095963,6 +1097871,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-140",
       "Artículo 140. El arbitraje y la mediación en materia de"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias en materia de promoción de la "
     ]
   ],
   "coercitivo": [
@@ -1098547,6 +1100461,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-40",
       "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "comarketing": [
@@ -1098617,6 +1100537,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "coparticipado": [
@@ -1103705,6 +1105637,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title11",
+      "art-25",
+      "Artículo 25. Publicaciones."
     ]
   ],
   "compilador": [
@@ -1103977,6 +1105915,62 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-40",
       "Artículo 40. Identificación de los productos."
+    ]
+  ],
+  "compatiblizar": [
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-52",
+      "Artículo 52. Constitución y disolución de sociedades."
+    ]
+  ],
+  "colidante": [
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
+    ]
+  ],
+  "consumistas": [
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de acción positiva para la promoci"
+    ]
+  ],
+  "cobo": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "congregue": [
+    [
+      "BOE-A-2003-3839",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ]
+  ],
+  "cosuenda": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "compresivos": [
+    [
+      "BOE-A-2003-1813",
+      "title4",
+      "art-36",
+      "Artículo 36. De los medios instrumentales."
     ]
   ]
 };

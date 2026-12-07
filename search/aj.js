@@ -4325,6 +4325,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-12",
       "Artículo 12. Programa Anual de Gestión."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-27",
+      "Artículo 27. Recursos de los Consorcios de Transporte M"
     ]
   ],
   "ajena": [
@@ -16747,6 +16753,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-62",
       "Artículo 62. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
     ]
   ],
   "ajustarla": [

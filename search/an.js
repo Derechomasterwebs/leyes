@@ -26571,6 +26571,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-38",
+      "Artículo 38. Libros de registro."
     ]
   ],
   "anotadas": [
@@ -37187,6 +37193,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-43",
+      "Artículo 43. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
     ]
   ],
   "analogica": [
@@ -57403,6 +57421,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-48",
       "Artículo 48. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones del Texto Refundido del régi"
     ]
   ],
   "anulables": [
@@ -58191,6 +58215,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de recursos, reclamaciones y revis"
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-15",
+      "Artículo 15. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title6",
+      "art-23",
+      "Artículo 23. Revisión de oficio."
     ]
   ],
   "anormalmente": [
@@ -68237,6 +68273,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de acción positiva para la promoci"
     ]
   ],
   "anadiran": [
@@ -68929,6 +68971,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-64",
       "Artículo 64. Determinaciones relativas al uso industria"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "anatomia": [
@@ -73475,6 +73523,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "andalucia": [
@@ -75505,6 +75565,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-22",
       "Artículo 22. Quórums y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "anexion": [
@@ -76407,6 +76479,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Destino de los terrenos desafectados."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "animacion": [
@@ -79977,6 +80055,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Medidas en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias en materia de asistencia a la"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan anual de actividades."
     ]
   ],
   "anticipen": [
@@ -80497,6 +80587,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Otras instituciones de la Generalidad."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
     ]
   ],
   "antarticas": [
@@ -88287,6 +88383,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "anclajes": [
@@ -89457,6 +89559,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-30",
       "Artículo 30. Transmisión de las autorizaciones."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "anunciante": [
@@ -92155,6 +92263,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-58",
       "Artículo 58. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-35",
+      "Artículo 35. La red de laboratorios de salud ambiental "
     ]
   ],
   "anestesia": [
@@ -92331,6 +92445,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Sacrificio y esterilización."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "analizandolos": [
@@ -93023,6 +93143,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-58",
       "Artículo 58. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title3",
+      "art-10",
+      "Artículo 10. Control analítico."
     ]
   ],
   "antropologico": [
@@ -93217,6 +93343,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "antenas": [
@@ -95795,6 +95927,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-44",
       "Artículo 44. Contenido."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación, fines y participación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-31",
+      "Artículo 31. Régimen general del Ente Público."
     ]
   ],
   "andaluza": [
@@ -103479,6 +103623,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "anime": [
@@ -103705,6 +103855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-15",
+      "Artículo 15. Prevención y atención sanitaria integral."
     ]
   ],
   "analitos": [
@@ -107959,6 +108115,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "analgesicos": [
@@ -107967,6 +108129,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-26",
       "Artículo 26. Anestesia y analgesia durante el procedimi"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-58",
+      "Artículo 58. Comités éticos de experimentación animal."
     ]
   ],
   "analgesico": [
@@ -111313,6 +111481,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "antropicos": [
@@ -112387,6 +112561,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-32",
+      "Artículo 32. Normas generales."
     ]
   ],
   "antocianos": [
@@ -113269,6 +113449,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Planes andaluces de caza y de pesca contin"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación, fines y participación."
     ]
   ],
   "antropizadas": [
@@ -113319,6 +113505,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Recogida de animales domésticos en vía púb"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-58",
+      "Artículo 58. Comités éticos de experimentación animal."
     ]
   ],
   "anfiteatros": [
@@ -114133,6 +114325,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-82",
       "Artículo 82. Autores."
+    ]
+  ],
+  "andar": [
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
+    ]
+  ],
+  "anadon": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

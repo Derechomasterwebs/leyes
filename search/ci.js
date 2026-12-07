@@ -47587,6 +47587,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "cif": [
@@ -53831,6 +53837,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-34",
+      "Artículo 34. Espectáculos circenses."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "cinematicas": [
@@ -55737,6 +55761,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-15",
       "Artículo 15. Circulación de las labores del tabaco."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ],
   "cigarrillo": [
@@ -58681,6 +58711,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-48-2",
       "Artículo 48.bis. Consejeros Generales representantes de"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "circulados": [
@@ -59589,6 +59625,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas fitosanitarias."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "cin": [
@@ -68179,6 +68221,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
     ]
   ],
   "ciclologistica": [
@@ -72785,6 +72833,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-37",
       "Artículo 37. Usos complementarios."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ],
   "ciervo": [

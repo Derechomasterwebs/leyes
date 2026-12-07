@@ -10995,6 +10995,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-24",
       "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-16",
+      "Artículo 16. Perros y gatos errantes."
     ]
   ],
   "usufructuario": [
@@ -15705,6 +15711,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-23",
+      "Artículo 23. La potestad de recuperación de oficio."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-104",
+      "Artículo 104. Sanciones."
     ]
   ],
   "usurpados": [
@@ -16075,6 +16099,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-12",
       "Artículo 12. Montes patrimoniales."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-39",
+      "Artículo 39. Formas de adquisición."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-46",
+      "Artículo 46. Adquisición por usucapión, accesión u ocup"
     ]
   ],
   "usuj": [

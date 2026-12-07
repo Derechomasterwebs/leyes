@@ -19413,6 +19413,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "solidos": [
@@ -39167,6 +39179,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Delegación de facultades y apoderamientos."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-27",
+      "Artículo 27. Participación ciudadana y voluntariado."
     ]
   ],
   "solidez": [
@@ -79289,6 +79307,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "sondeos": [
@@ -82665,6 +82689,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-15",
       "Artículo 15. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "soportaron": [
@@ -88975,6 +89005,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-33",
       "Artículo 33. Desarrollo del catálogo de servicios socia"
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la participación."
     ]
   ],
   "sostuvieren": [
@@ -90885,6 +90921,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Eficacia de la declaración."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-99",
+      "Artículo 99. Deber de custodia de los bienes y colabora"
     ]
   ],
   "socializacion": [
@@ -91703,6 +91745,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-13-bis",
       "Artículo 13 bis. Perro de asistencia en formación."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
     ]
   ],
   "societario": [
@@ -100109,6 +100157,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-87",
       "Artículo 87. Obligaciones en materia de difusión de obr"
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejercicio de la Participación."
     ]
   ],
   "sordociegas": [
@@ -102257,6 +102311,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-20",
       "Artículo 20. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-54",
+      "Artículo 54. Órganos de la Generalidad competentes para"
     ]
   ],
   "solapa": [
@@ -105161,6 +105221,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-91",
       "Artículo 91. Acogimientos residenciales especiales."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "socioprofesionales": [
@@ -106673,6 +106739,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-22",
       "Artículo 22. De las enseñanzas impartidas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "socioeducativas": [
@@ -110215,6 +110287,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title5",
+      "art-47",
+      "Artículo 47. Coordinación sociosanitaria."
     ]
   ],
   "soportando": [
@@ -112657,6 +112741,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Incorporación de nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
     ]
   ],
   "soportarlos": [
@@ -113105,6 +113195,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-15",
       "Artículo 15. Indicadores de movilidad."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "socioculturales": [
@@ -113857,6 +113953,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "solados": [
@@ -115393,6 +115501,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-13",
+      "Artículo 13. Vacunación, tratamiento sanitario y sacrif"
     ]
   ],
   "solventes": [
@@ -116986,6 +117136,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2004-19124",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1915",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1917",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -119501,6 +119669,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-31",
+      "Artículo 31. Centros para personas mayores."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "sobrepeso": [
@@ -120113,6 +120293,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de las bibliotecas de la red de"
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de biblioteca pública."
     ]
   ],
   "somatico": [
@@ -122045,6 +122231,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-67",
       "Artículo 67. Determinación de la modalidad de acogimien"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a un alojamiento adecuado."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title5",
+      "art-49",
+      "Artículo 49. De la tutela de las personas mayores."
     ]
   ],
   "sometiera": [
@@ -129079,6 +129289,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de las personas usuarias de los Se"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title5",
+      "art-43",
+      "Artículo 43. Principios específicos."
     ]
   ],
   "sobrevienen": [
@@ -131261,6 +131477,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-106",
       "Artículo 106. Tipología de los centros de acogimiento r"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-27",
+      "Artículo 27. Finalidad."
     ]
   ],
   "sodiar": [
@@ -131755,6 +131977,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "solson": [
@@ -131833,6 +132061,80 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Constitución de la empresa pública Sociedad"
+    ]
+  ],
+  "sobrarbe": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ]
 };

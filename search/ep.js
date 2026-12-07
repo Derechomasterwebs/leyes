@@ -7365,6 +7365,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones del Instituto Asturiano de Preven"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-17",
+      "Artículo 17. Actividades."
     ]
   ],
   "epresa": [
@@ -9651,6 +9657,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-6",
       "Artículo 6. Denominación."
+    ]
+  ],
+  "epidemiovigilancia": [
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-17",
+      "Artículo 17. Centros de depósito de animales."
     ]
   ]
 };

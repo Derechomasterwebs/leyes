@@ -4035,5 +4035,45 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2003-10726": {
     "fechaAct": "20251218T200334Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-7685": {
+    "fechaAct": "20251218T200326Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-8799": {
+    "fechaAct": "20251218T200317Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-8794": {
+    "fechaAct": "20251218T200316Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-7872": {
+    "fechaAct": "20251218T200313Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-7528": {
+    "fechaAct": "20251218T200311Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-7533": {
+    "fechaAct": "20251218T200311Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-7534": {
+    "fechaAct": "20251218T200311Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-7535": {
+    "fechaAct": "20251218T200311Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-4505": {
+    "fechaAct": "20251218T200301Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-1913": {
+    "fechaAct": "20251218T200252Z",
+    "motivo": "sin fecha informada"
   }
 };

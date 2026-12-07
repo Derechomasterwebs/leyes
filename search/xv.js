@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-35",
       "Artículo 35. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xvi": [
@@ -567,6 +573,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsabilidad extracontractual frente a "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xviii": [
@@ -803,6 +815,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title4",
       "art-24",
       "Artículo 24. Empresas de juegos de azar en los Centros "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ]
 };

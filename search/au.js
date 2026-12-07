@@ -36683,6 +36683,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "aulas": [
@@ -39655,6 +39661,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
     ]
   ],
   "auxiliar": [
@@ -43765,6 +43777,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-120",
       "Artículo 120. Enajenación de títulos valores."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "audioconferencias": [
@@ -49799,6 +49817,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "autenticara": [
@@ -53473,6 +53497,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-18",
       "Artículo 18. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title4",
+      "art-36",
+      "Artículo 36. De los medios instrumentales."
     ]
   ],
   "aumentar": [
@@ -58869,6 +58899,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Verificación de la capacidad y requisitos f"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-37",
+      "Artículo 37. Responsabilidad administrativa."
     ]
   ],
   "autores": [
@@ -63681,6 +63717,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Número mínimo de conductores."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-14",
+      "Artículo 14. Licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de las licencias de autot"
     ]
   ],
   "auditorios": [
@@ -66511,6 +66559,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-33",
       "Artículo 33. Concurso de nueva adjudicación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-101",
+      "Artículo 101. Tipificación de infracciones."
     ]
   ],
   "ausentado": [
@@ -67147,6 +67201,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de servicios regulares."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-11",
+      "Artículo 11. Servicios discrecionales en autobús."
     ]
   ],
   "autotutela": [
@@ -67989,6 +68055,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-87",
       "Artículo 87. Consejo Rector: Composición."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección jurídica."
     ]
   ],
   "auditiva": [
@@ -72977,6 +73049,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-16",
+      "Artículo 16. Consumo responsable."
     ]
   ],
   "autoliquidaran": [
@@ -75893,6 +75971,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-27",
       "Artículo 27. Del vicepresidente y del secretario."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 1/1983, de "
     ]
   ],
   "autocartera": [
@@ -76659,6 +76749,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Fomento de la información."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones del Texto Refundido del régi"
     ]
   ],
   "auna": [
@@ -77491,6 +77587,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "aumentarse": [
@@ -78911,6 +79013,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "autoconsumidos": [
@@ -79271,6 +79379,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Actividades sujetas a la Ley."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "autoliquidadas": [
@@ -81493,6 +81607,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. La financiación de la prestación del servi"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "autoseguimiento": [
@@ -89791,6 +89911,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. La Construcción."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autenticado": [
@@ -90301,6 +90427,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-196",
       "Artículo 196."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
     ]
   ],
   "auxiliarlas": [
@@ -90309,6 +90441,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
     ]
   ],
   "auxiliarlo": [
@@ -93489,6 +93627,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-54",
       "Artículo 54. Condiciones específicas para la autorizaci"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "autonomias": [
@@ -96131,6 +96275,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "autocertificacion": [
@@ -96951,6 +97101,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Otorgamiento de las licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-14",
+      "Artículo 14. Licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Título habilitante."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-41",
+      "Artículo 41. Incumplimiento de las condiciones esencial"
     ]
   ],
   "aurata": [
@@ -97767,6 +97941,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsables."
     ]
   ],
   "autosostenida": [
@@ -101221,6 +101401,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Apoyo al movimiento asociativo."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-38",
+      "Artículo 38. Educación, formación e investigación."
     ]
   ],
   "autocuidados": [
@@ -101979,6 +102165,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-16",
+      "Artículo 16. Difusión de la investigación científica, d"
     ]
   ],
   "autorresponsabilidad": [

@@ -41345,6 +41345,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ],
   "telematico": [
@@ -44807,6 +44849,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-12",
       "Artículo 12. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación de museos o de colecciones museog"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación de centros de interpretación de l"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-41",
+      "Artículo 41. La promoción turística."
     ]
   ],
   "tercio": [
@@ -61385,6 +61451,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-21",
       "Artículo 21. De premios, becas y otros reconocimientos."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-17",
+      "Artículo 17. Creación artística, promoción cultural e i"
     ]
   ],
   "telefericos": [
@@ -69539,6 +69617,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-37",
       "Artículo 37. Actuaciones, omisiones o usos en ejecución"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "tenerse": [
@@ -80759,6 +80843,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title7",
+      "art-64",
+      "Artículo 64. Educación."
     ]
   ],
   "telecomunicacion": [
@@ -88811,6 +88901,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Dispositivo de alarma."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "teatros": [
@@ -89341,6 +89437,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-17",
+      "Artículo 17. Creación artística, promoción cultural e i"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "tervicies": [
@@ -89825,6 +89933,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
     ]
   ],
   "temperatura": [
@@ -97447,6 +97567,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-41",
       "Artículo 41. Registros de los productos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "ternas": [
@@ -99767,6 +99893,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-39",
       "Artículo 39. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "terrorista": [
@@ -101473,6 +101605,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-52",
       "Artículo 52. Financiación básica."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
     ]
   ],
   "tendente": [
@@ -106149,6 +106329,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-52",
       "Artículo 52. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-38",
+      "Artículo 38. Régimen patrimonial."
     ]
   ],
   "tenderse": [
@@ -113807,6 +113993,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "telegrama": [
@@ -123481,6 +123673,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-34",
       "Artículo 34. Innovación y servicios públicos."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Asesor de Ciencia y Tecnología."
     ]
   ],
   "telemedidas": [
@@ -128239,6 +128437,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
     ]
   ],
   "terremoto": [
@@ -128957,6 +129161,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-22",
+      "Artículo 22. Iniciativas de desarrollo local e innovaci"
     ]
   ],
   "televisivos": [
@@ -129557,6 +129767,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones de los titulares de concesion"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "telemandos": [
@@ -133081,6 +133297,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "tetraciclinas": [
@@ -138583,6 +138805,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-55",
       "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-11",
+      "Artículo 11. Rendimientos del patrimonio y custodia de "
     ]
   ],
   "temporalizado": [
@@ -139269,6 +139497,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Estructura de las bibliotecas integrantes "
+    ],
+    [
+      "BOE-A-2003-916",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios de extensión bibliotecaria."
     ]
   ],
   "tex": [
@@ -140099,6 +140333,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14-quinquies",
       "Artículo 14 quinquies. Transformación de cajas de ahorr"
+    ]
+  ],
+  "tella": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "terriente": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

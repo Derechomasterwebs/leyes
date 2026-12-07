@@ -42901,6 +42901,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Reclamación de compensación económica."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-7",
+      "Artículo 7. Reclamación de compensación económica."
     ]
   ],
   "tripartito": [
@@ -43149,6 +43155,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo de Concertación Social y Económica."
     ]
   ],
   "trazabilidad": [
@@ -58057,6 +58069,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-66",
+      "Artículo 66. Procedimiento."
     ]
   ],
   "transmisibles": [
@@ -74517,6 +74535,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
     ]
   ],
   "tradicion": [
@@ -75709,6 +75733,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-31",
       "Artículo 31. Usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "trece": [
@@ -77471,6 +77507,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "transmisiones": [
@@ -86691,6 +86733,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-17",
       "Artículo 17. Potestades específicas que se reservan el "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "transcripcion": [
@@ -94315,6 +94363,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-35",
       "Artículo 35. Procedimiento y aprobación de los Planes E"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y funciones de índole económic"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
     ]
   ],
   "transfronteriza": [
@@ -99069,6 +99129,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-48",
       "Artículo 48. Las especialidades tradicionales garantiza"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "transfiera": [
@@ -101993,6 +102059,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Materias susceptibles de transferencia o de"
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title4",
+      "art-15-2",
+      "Artículo 15. Recursos económicos."
     ]
   ],
   "transitorias": [
@@ -118407,6 +118485,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "traspasando": [
@@ -121301,6 +121385,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-40",
       "Artículo 40. De los Planes de Ordenación Cinegética y P"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de nombramiento de los vocale"
     ]
   ],
   "trayectorias": [
@@ -129249,6 +129339,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-45",
       "Artículo 45. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-88",
+      "Artículo 88. Permuta de bienes inmuebles."
     ]
   ],
   "tributacion": [
@@ -130963,6 +131059,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Formas de gestión."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones del transporte, de los medios "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-45",
+      "Artículo 45. Personal encargado del transporte."
     ]
   ],
   "transformados": [
@@ -134131,6 +134239,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-35",
       "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "tratantes": [
@@ -134543,6 +134657,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-23",
       "Artículo 23. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-31",
+      "Artículo 31. Adscripción de bienes demaniales a organis"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-19",
+      "Artículo 19. Empresa Pública «Ciudad Deportiva de la Co"
     ]
   ],
   "trofeos": [
@@ -140213,6 +140339,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-44",
       "Artículo 44. Decisión."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "trasbordo": [
@@ -148983,6 +149115,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-19",
+      "Artículo 19. Del otorgamiento de escrituras públicas y "
     ]
   ],
   "tramitarla": [
@@ -153455,6 +153593,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-43",
       "Artículo 43. Caducidad de la declaración de interés aut"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
     ]
   ],
   "trancurrido": [
@@ -159697,6 +159841,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-48",
       "Artículo 48. Coordinación intermunicipal. Áreas Territo"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas Territoriales de Prestación Conjunta"
     ]
   ],
   "transcendencia": [
@@ -171389,6 +171539,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-64",
       "Artículo 64. Determinación del inventario de activos y "
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "transcurren": [
@@ -175871,6 +176027,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "trenes": [
@@ -176569,6 +176731,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "tranvia": [
@@ -177563,6 +177737,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-52",
       "Artículo 52. Presidencia y asistencia."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-48",
+      "Artículo 48. Condiciones de sacrificio de los animales "
     ]
   ],
   "traduzca": [
@@ -180157,6 +180337,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "trasferir": [
@@ -182355,6 +182541,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-18",
       "Artículo 18. Escisión de Fundaciones."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title4",
+      "art-18",
+      "Artículo 18. Bibliotecas universitarias."
     ]
   ],
   "transmiten": [
@@ -183753,6 +183945,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-47",
       "Artículo 47. Limitaciones al derecho de transmisión."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-20",
+      "Artículo 20. Vigilancia y control de animales potencial"
     ]
   ],
   "traducciones": [
@@ -184255,6 +184453,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-42",
+      "Artículo 42. Transporte."
     ]
   ],
   "transicional": [
@@ -187185,6 +187389,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-107",
       "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-41",
+      "Artículo 41. Incumplimiento de las condiciones esencial"
     ]
   ],
   "transbordarse": [
@@ -189311,6 +189521,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-72",
       "Artículo 72. Catálogos urbanísticos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ],
   "transhumacion": [
@@ -189427,6 +189643,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
     ]
   ],
   "troquelacion": [
@@ -201043,6 +201265,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-42",
       "Artículo 42. Tácticas operativas y movilización de recu"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-37",
+      "Artículo 37. Mutación demanial externa."
     ]
   ],
   "tronchados": [
@@ -205407,6 +205635,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidades y requisitos mínimos de las org"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-23",
+      "Artículo 23. De la colegiación de los profesionales vin"
     ]
   ],
   "trt": [
@@ -206043,6 +206277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "transportarian": [
@@ -212657,6 +212897,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-66",
       "Artículo 66. Requerimientos de subsanación."
+    ]
+  ],
+  "trujales": [
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
+    ]
+  ],
+  "tramacastilla": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tremedal": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

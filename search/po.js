@@ -16369,6 +16369,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-47",
       "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "posterior": [
@@ -18349,6 +18361,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Concepto de vino de calidad producido en r"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones."
     ]
   ],
   "poseerse": [
@@ -18411,6 +18429,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-77",
       "Artículo 77. Acceso por turno libre."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-34",
+      "Artículo 34. Espectáculos circenses."
     ]
   ],
   "posibilidad": [
@@ -33709,6 +33733,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-41",
       "Artículo 41. Comité Ético de Investigación Clínica Auto"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "porciones": [
@@ -36201,6 +36231,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "porcino": [
@@ -36785,6 +36821,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "porcinas": [
@@ -47453,6 +47501,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Equipos de Salud Pública."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-32",
+      "Artículo 32. Los sectores y los equipos de protección d"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "posiciones": [
@@ -50517,6 +50577,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Materias susceptibles de transferencia o de"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-16",
+      "Artículo 16. Consumo responsable."
     ]
   ],
   "polizas": [
@@ -64947,6 +65013,66 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Inscripción."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-70",
+      "Artículo 70. Adquisición preferente."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Consulta potestativa previa de adecuac"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-14",
+      "Artículo 14. El Registro de Turismo de Navarra."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
     ]
   ],
   "ponderara": [
@@ -80313,6 +80439,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-29",
+      "Artículo 29. Adopción de acuerdos."
     ]
   ],
   "potestativas": [
@@ -80399,6 +80531,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-17",
       "Artículo 17. Ventajas para entidades participantes en l"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title5",
+      "art-39",
+      "Artículo 39. De las inscripciones."
     ]
   ],
   "posibilitara": [
@@ -93927,6 +94065,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-18",
       "Artículo 18. Acuerdos para la conservación de los Espac"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de acción positiva en favor de la "
     ]
   ],
   "potencialmente": [
@@ -96105,6 +96249,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-40",
       "Artículo 40. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-67",
+      "Artículo 67. Extinción."
     ]
   ],
   "poblado": [
@@ -102731,6 +102887,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-144",
       "Artículo 144. Ayudas públicas para la conservación y re"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "potencialidades": [
@@ -103213,6 +103375,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Planificación de las energías renovables en"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title2",
+      "art-5",
+      "Artículo 5. El Plan Estratégico Plurianual Regional y C"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de cría y venta de animales peligr"
     ]
   ],
   "poseidos": [
@@ -104333,6 +104513,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-52",
       "Artículo 52. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "potenciados": [
@@ -108569,6 +108761,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-50",
       "Artículo 50. Catálogo colectivo del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
     ]
   ],
   "poseedora": [
@@ -108931,6 +109129,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-20",
+      "Artículo 20. Vigilancia y control de animales potencial"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-47",
+      "Artículo 47. Personas responsables."
     ]
   ],
   "poderse": [
@@ -109643,6 +109859,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Planes y programas."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
     ]
   ],
   "pormenorizada": [
@@ -112583,6 +112805,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-63",
       "Artículo 63. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "pontificias": [
@@ -114273,6 +114501,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-13",
+      "Artículo 13. Vacunación, tratamiento sanitario y sacrif"
     ]
   ],
   "poliuretano": [
@@ -115979,6 +116219,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-30",
       "Artículo 30. La gestión forestal sostenible."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "postcombustion": [
@@ -117741,6 +117987,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-166",
       "Artículo 166. Cuotas."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "ponentes": [
@@ -118231,6 +118483,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-28",
       "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-13",
+      "Artículo 13. Formación."
     ]
   ],
   "poseia": [
@@ -119763,6 +120021,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "poquer": [
@@ -121617,6 +121881,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-68",
       "Artículo 68. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "pollen": [
@@ -126295,6 +126565,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-88",
       "Artículo 88. Cuota variable en función de la carga cont"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
     ]
   ],
   "polinomicas": [
@@ -126851,6 +127127,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones y modalidades."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "postre": [
@@ -130287,6 +130569,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
     ]
   ],
   "poseerlas": [
@@ -131411,6 +131699,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-122",
       "Artículo 122. Sistema público de becas y ayudas al estu"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-6",
+      "Artículo 6. Promoción y educación para la salud."
     ]
   ],
   "porto": [
@@ -131539,6 +131833,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-8",
+      "Artículo 8. Plan rector de uso y gestión."
     ]
   ],
   "pompas": [
@@ -133041,6 +133341,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "ponedoras": [
@@ -135835,6 +136141,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias sobre centros y titulaciones."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias sobre centros y titulaciones."
     ]
   ],
   "ponderandolas": [
@@ -137711,6 +138029,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title4",
+      "art-21",
+      "Artículo 21. Elaboración, aprobación y revisión del Pla"
     ]
   ],
   "poderan": [
@@ -138659,6 +138983,22 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "pozuel": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pozondon": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

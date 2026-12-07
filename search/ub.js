@@ -9945,6 +9945,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-200",
       "Artículo 200. Obtención de terrenos destinados a dotaci"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes y derechos de dominio público."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "ubicara": [

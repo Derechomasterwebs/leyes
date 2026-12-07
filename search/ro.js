@@ -4469,6 +4469,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-28",
+      "Artículo 28. Actos registrables y obligaciones de la pe"
     ]
   ],
   "rodio": [
@@ -5709,6 +5715,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-10",
+      "Artículo 10. Nombramiento de los vocales del Consejo So"
     ]
   ],
   "rotulacion": [
@@ -8113,6 +8125,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-43",
       "Artículo 43. Prohibición de los productos no conformes."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "rodadura": [
@@ -10533,6 +10557,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "romanos": [
@@ -11411,6 +11441,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "rodada": [
@@ -12729,6 +12765,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-68",
       "Artículo 68. Medicamentos veterinarios no sujetos a pre"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "rodenticida": [
@@ -16707,6 +16749,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "rott": [
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
+    ]
+  ],
+  "royuela": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "rodenas": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -165,6 +165,18 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title2",
       "art-35",
       "Artículo 35. Composición y organización interna."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos rectores y periféricos del lnstitut"
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title5",
+      "art-13",
+      "Artículo 13. Régimen económico."
     ]
   ],
   "lnr": [

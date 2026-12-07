@@ -5095,6 +5095,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-30",
       "Artículo 30. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "ninos": [
@@ -12441,6 +12447,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-23",
       "Artículo 23. Regulación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "nieguen": [
@@ -15795,6 +15807,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "nido": [

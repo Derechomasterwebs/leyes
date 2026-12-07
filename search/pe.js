@@ -13055,6 +13055,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "personalidad": [
@@ -21661,6 +21703,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-43",
       "Artículo 43. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-51",
+      "Artículo 51. Medidas cautelares."
     ]
   ],
   "perdure": [
@@ -35969,6 +36017,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "perjuicios": [
@@ -41953,6 +42007,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-53",
       "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "perfil": [
@@ -53747,6 +53813,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-39",
       "Artículo 39. Requisitos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "periodicamente": [
@@ -65237,6 +65309,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido mínimo de la Estrategia."
     ]
   ],
   "permitiendose": [
@@ -66585,6 +66663,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-53",
       "Artículo 53. De las autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "permanentes": [
@@ -70843,6 +70927,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones formativas."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito penitenciario."
     ]
   ],
   "pescadores": [
@@ -84615,6 +84705,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-30",
       "Artículo 30. Personación de la Comunidad de Madrid en l"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias en materia de asistencia a la"
     ]
   ],
   "pedira": [
@@ -85175,6 +85271,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-46",
       "Artículo 46. Ámbito y duración."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-20",
+      "Artículo 20. Vigilancia y control de animales potencial"
     ]
   ],
   "permaneceran": [
@@ -92979,6 +93081,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-82",
       "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "perteneciere": [
@@ -95645,6 +95753,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-36",
       "Artículo 36. Personación de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Funciones de la Dirección."
     ]
   ],
   "pertenecen": [
@@ -105209,6 +105323,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-22",
+      "Artículo 22. Recuperación y cesión de animales abandona"
     ]
   ],
   "permanecen": [
@@ -118661,6 +118787,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-17",
+      "Artículo 17. Centros Tecnológicos Regionales."
     ]
   ],
   "pedida": [
@@ -126511,6 +126643,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-42",
       "Artículo 42. Actuaciones para evitar la desocupación pe"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de acción positiva en favor de la "
     ]
   ],
   "pesar": [
@@ -127865,6 +128003,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-87",
       "Artículo 87. Prescripción de las infracciones y caducid"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-32",
+      "Artículo 32. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "periodificarse": [
@@ -151199,6 +151343,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-55",
       "Artículo 55. De la protección de los cultivos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-15",
+      "Artículo 15. Animales errantes."
     ]
   ],
   "permanencias": [
@@ -161615,6 +161765,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-110",
       "Artículo 110. Competencias en relación con los funciona"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-85",
+      "Artículo 85. Enajenación de bienes muebles."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-88",
+      "Artículo 88. Permuta de bienes inmuebles."
     ]
   ],
   "perciben": [
@@ -163095,6 +163257,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Destino de los terrenos desafectados."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-88",
+      "Artículo 88. Permuta de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-89",
+      "Artículo 89. Permuta por cosa futura."
     ]
   ],
   "pertenecieran": [
@@ -166731,6 +166905,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección jurídica."
     ]
   ],
   "perturben": [
@@ -169583,6 +169763,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-28",
+      "Artículo 28. Actos registrables y obligaciones de la pe"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-29",
+      "Artículo 29. Adiestramiento de animales potencialmente "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-30",
+      "Artículo 30. Transporte de animales potencialmente peli"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "peligrosa": [
@@ -183627,6 +183837,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades y cuantía de las becas y ayudas"
     ]
   ],
   "perturbado": [
@@ -188461,6 +188677,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los centros, establecimientos"
     ]
   ],
   "pedagogicas": [
@@ -188961,6 +189183,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. De la finalidad y los objetivos de la educa"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "pedagogicos": [
@@ -191475,6 +191703,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-64",
       "Artículo 64. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-37",
+      "Artículo 37. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "perfecto": [
@@ -192029,6 +192269,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-28",
+      "Artículo 28. Comercio."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de calidad de los establecimie"
     ]
   ],
   "peritacion": [
@@ -195951,6 +196203,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
     ]
   ],
   "periodificacion": [
@@ -201651,6 +201909,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-27",
       "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras competencias."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición del Consejo Social."
     ]
   ],
   "pelagicas": [
@@ -206153,6 +206423,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-19",
       "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-45",
+      "Artículo 45. Personal encargado del transporte."
     ]
   ],
   "perteneciese": [
@@ -210309,6 +210585,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-62",
       "Artículo 62. De la taxidermia y peletería."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "pecuarios": [
@@ -210787,6 +211075,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-32",
+      "Artículo 32. Normas generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
     ]
   ],
   "perdiera": [
@@ -210939,6 +211245,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-124",
       "Artículo 124. Potestad de desahucio."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-10",
+      "Artículo 10. Vocales."
     ]
   ],
   "perturba": [
@@ -212729,6 +213041,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-92",
       "Artículo 92. Parcelas sobrantes."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-88",
+      "Artículo 88. Permuta de bienes inmuebles."
     ]
   ],
   "pesan": [
@@ -216315,6 +216633,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-111",
       "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-89",
+      "Artículo 89. Permuta por cosa futura."
     ]
   ],
   "perseguirlo": [
@@ -220603,6 +220927,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-86",
       "Artículo 86. Información al consumidor."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "peladas": [
@@ -225393,6 +225723,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title2",
+      "art-4",
+      "Artículo 4. Análisis del riesgo."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-17",
+      "Artículo 17. Actividades."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-45",
+      "Artículo 45. Los servicios mínimos de los entes locales"
     ]
   ],
   "perchas": [
@@ -226929,6 +227277,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "permutarlo": [
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-85",
+      "Artículo 85. Enajenación de bienes muebles."
+    ]
+  ],
+  "peracense": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "perci": [
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ]
 };

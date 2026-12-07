@@ -6037,6 +6037,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-143",
       "Artículo 143. Sanciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-104",
+      "Artículo 104. Sanciones."
     ]
   ],
   "bellas": [
@@ -8065,6 +8071,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-74-bis",
       "Artículo 74 bis. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-80",
+      "Artículo 80. Decomiso de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title6",
+      "art-31",
+      "Artículo 31. Asociaciones de protección y defensa."
     ]
   ],
   "becas": [
@@ -11085,6 +11103,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title2",
+      "art-4",
+      "Artículo 4. Comisión Interdepartamental de Juventud."
     ]
   ],
   "beneficiarse": [
@@ -12757,6 +12781,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-95",
       "Artículo 95. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
     ]
   ],
   "beneficencia": [
@@ -14509,6 +14539,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-5",
+      "Artículo 5. Pensión de viudedad."
     ]
   ],
   "benefician": [
@@ -16811,6 +16847,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-19",
       "Artículo 19. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de becas y ayudas al estudio."
     ]
   ],
   "becarios": [
@@ -23239,6 +23281,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "bello": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bea": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bezas": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

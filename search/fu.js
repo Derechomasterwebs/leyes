@@ -35891,6 +35891,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "fumar": [
@@ -36757,6 +36769,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos generales."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-22",
+      "Artículo 22. Señalización."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-23",
+      "Artículo 23. Espacios sin humo de tabaco."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones."
     ]
   ],
   "funiculares": [
@@ -37163,6 +37211,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Inviolabilidad y fuero judicial."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "funcionara": [
@@ -48549,6 +48603,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Promoción y difusión de las actividades de"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title5",
+      "art-43",
+      "Artículo 43. Principios específicos."
     ]
   ],
   "funerales": [
@@ -50893,6 +50953,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "fundamenten": [
@@ -56729,6 +56795,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-26",
       "Artículo 26. Inventario General de Bienes y Derechos."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes y derechos de dominio público."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-6",
+      "Artículo 6. Bienes y derechos de dominio privado."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Inventario General de Bienes y Derecho"
     ]
   ],
   "fusiones": [
@@ -59007,6 +59091,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-72",
       "Artículo 72. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fundare": [
@@ -66239,6 +66329,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "fuensalida": [
@@ -67171,6 +67267,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-18",
+      "Artículo 18. Creación de la Empresa Pública con forma d"
     ]
   ],
   "fuencarral": [
@@ -68007,6 +68109,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "fueba": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fueva": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fuenferrada": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

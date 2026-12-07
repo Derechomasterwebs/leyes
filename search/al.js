@@ -15065,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
     ]
   ],
   "albaranes": [
@@ -17619,6 +17625,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas higiénicas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
     ]
   ],
   "alimenticias": [
@@ -18181,6 +18199,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "almacen": [
@@ -31479,6 +31509,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-187",
       "Artículo 187. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
     ]
   ],
   "alertas": [
@@ -43677,6 +43713,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Acciones de la administración."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
     ]
   ],
   "alijen": [
@@ -50861,6 +50903,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-170",
       "Artículo 170. Modificación de la calificación del secto"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-55",
+      "Artículo 55. Competencias sancionadoras de la Administr"
     ]
   ],
   "alterado": [
@@ -56621,6 +56669,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "alzado": [
@@ -58483,6 +58537,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-61",
       "Artículo 61. Reserva de suelo litoral."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprobación."
     ]
   ],
   "alzara": [
@@ -61829,6 +61889,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Dominio público."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alojados": [
@@ -71849,6 +71915,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones del transporte, de los medios "
     ]
   ],
   "alhajas": [
@@ -72721,6 +72799,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "alcanzable": [
@@ -74077,6 +74161,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-68",
       "Artículo 68. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "alumno": [
@@ -80301,6 +80391,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-15",
       "Artículo 15. Infracciones."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "alcaldias": [
@@ -84141,6 +84237,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-11",
       "Artículo 11. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "altamente": [
@@ -89221,6 +89329,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-122",
       "Artículo 122. Categorías de suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
     ]
   ],
   "almagro": [
@@ -89507,6 +89621,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-123",
       "Artículo 123. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-15",
+      "Artículo 15. Integración en la plantilla del personal l"
     ]
   ],
   "aludidos": [
@@ -90237,6 +90357,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-19",
       "Artículo 19. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-22",
+      "Artículo 22. Señalización."
     ]
   ],
   "alzadas": [
@@ -91915,6 +92041,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-20",
+      "Artículo 20. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title9",
+      "art-21",
+      "Artículo 21. Instalaciones."
     ]
   ],
   "aljibes": [
@@ -93551,6 +93695,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-24",
       "Artículo 24. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-12",
+      "Artículo 12. Defensa judicial, transacciones y arbitraj"
     ]
   ],
   "allanadas": [
@@ -94391,6 +94541,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-46",
+      "Artículo 46. La prestación de servicios de protección d"
     ]
   ],
   "allanare": [
@@ -95625,6 +95781,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "alcaloides": [
@@ -96917,6 +97079,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-32",
       "Artículo 32. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
     ]
   ],
   "alimentarias": [
@@ -104023,6 +104197,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación relativa al procedimiento de t"
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-10",
+      "Artículo 10. Nombramiento de los vocales del Consejo So"
     ]
   ],
   "albacea": [
@@ -112201,6 +112381,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Clasificación de las aguas por su régimen "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aloja": [
@@ -114301,6 +114487,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Organización y principios del procedimiento"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-8",
+      "Artículo 8. Enfermos terminales."
     ]
   ],
   "alfanumericos": [
@@ -116037,6 +116229,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "aloctono": [
@@ -116125,6 +116323,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "albergado": [
@@ -116623,6 +116833,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Ayudas y Subvenciones."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de acción positiva para la promoci"
     ]
   ],
   "alternan": [
@@ -120083,6 +120299,78 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
     ]
   ],
   "alfarp": [
@@ -120261,6 +120549,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title43",
       "art-45-7",
       "Artículo 45. Medidas de protección del estado de las ma"
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "almacenable": [
@@ -123709,6 +124003,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-49",
       "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title6",
+      "art-43",
+      "Artículo 43. Respeto a las prescripciones y medidas san"
     ]
   ],
   "alcubierre": [
@@ -125801,6 +126101,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "alcanzaria": [
@@ -127213,6 +127519,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "alardos": [
@@ -127341,6 +127659,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-9",
+      "Artículo 9. El Consejo Asesor."
     ]
   ],
   "alfabeticas": [
@@ -129863,6 +130193,46 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "allueva": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aladren": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "almuden": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alcaine": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aliaga": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -32415,6 +32415,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-67",
       "Artículo 67. Plan Especial de la Red de Sendas y Camino"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title13",
+      "art-28",
+      "Artículo 28. Cooperación con el Estado y otras instituc"
     ]
   ],
   "undecies": [
@@ -35281,6 +35287,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de nombramiento de los vocale"
     ]
   ],
   "uniforme": [
@@ -38465,6 +38477,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-124",
       "Artículo 124. Documentación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-75",
+      "Artículo 75. De los contratos de explotación de bienes "
     ]
   ],
   "unidos": [
@@ -43447,6 +43465,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-17",
       "Artículo 17. Gestión financiera."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title4",
+      "art-22",
+      "Artículo 22. Tesorería."
     ]
   ],
   "unguiculata": [

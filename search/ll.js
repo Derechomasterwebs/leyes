@@ -14395,6 +14395,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-236",
       "Artículo 236. Paralización de actuaciones en curso sin "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de las licencias de autot"
     ]
   ],
   "llegasen": [
@@ -23841,6 +23847,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-57",
       "Artículo 57. Ventas con descuento."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-89",
+      "Artículo 89. Permuta por cosa futura."
     ]
   ],
   "llevarlos": [
@@ -24155,6 +24167,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-69",
       "Artículo 69. De los requisitos para cazar."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -25423,6 +25441,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-24",
       "Artículo 24. Socios de trabajo."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "llano": [
@@ -27139,6 +27163,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-174",
       "Artículo 174. Procedimiento conjunto."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-3",
+      "Artículo 3. Pensión vitalicia."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "llubi": [
@@ -28071,6 +28143,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-9",
+      "Artículo 9. El Consejo Asesor."
     ]
   ],
   "llobregat": [
@@ -28891,6 +28975,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "llevandolas": [
@@ -29229,6 +29319,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-59",
       "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title5",
+      "art-45",
+      "Artículo 45. Supuestos especiales."
     ]
   ],
   "llevaba": [
@@ -30679,6 +30775,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-20",
       "Artículo 20. Composición y funcionamiento."
+    ]
+  ],
+  "llamarle": [
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

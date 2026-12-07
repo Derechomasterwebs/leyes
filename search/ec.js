@@ -8603,6 +8603,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-13",
+      "Artículo 13. Interés metropolitano."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "eco": [
@@ -8977,6 +8989,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-17",
       "Artículo 17. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "ecologicas": [
@@ -17637,6 +17655,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-76",
       "Artículo 76. Actividades ecuestres (B)."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-35",
+      "Artículo 35. Espectáculos ecuestres."
     ]
   ],
   "echarle": [
@@ -19935,6 +19959,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ]
+  ],
+  "economicofinancieras": [
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación, fines y participación."
     ]
   ]
 };

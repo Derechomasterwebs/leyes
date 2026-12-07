@@ -9409,6 +9409,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. El Vicepresidente."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-7",
+      "Artículo 7. Mandato de los vocales."
     ]
   ],
   "naviero": [
@@ -11673,6 +11685,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "naval": [
@@ -23371,6 +23389,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-44",
       "Artículo 44. Entes legitimados para el acceso a datos p"
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-16",
+      "Artículo 16. La Biblioteca de Navarra."
     ]
   ],
   "navarro": [
@@ -25901,6 +25925,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-8337",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y Régimen Jurídico."
     ]
   ],
   "navegado": [
@@ -32237,6 +32267,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-12",
+      "Artículo 12. Declaración de utilidad pública."
     ]
   ],
   "navallana": [
@@ -33995,6 +34055,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Adiestramiento."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-23",
+      "Artículo 23. Licencia y limitaciones de tenencia de per"
     ]
   ],
   "nas": [

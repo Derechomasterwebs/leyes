@@ -3845,6 +3845,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-46",
       "Artículo 46. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "psicologico": [
@@ -5643,6 +5649,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-24",
       "Artículo 24. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "psiquicamente": [
@@ -8015,6 +8027,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-7",
+      "Artículo 7. Personas que padecen trastornos psíquicos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-46",
+      "Artículo 46. Graduación de las sanciones."
     ]
   ],
   "psicotecnicas": [
@@ -13737,6 +13767,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-5",
       "Artículo 5. De los mediadores familiares."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "psicofarmacos": [
@@ -15235,6 +15271,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-18",
       "Artículo 18. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "psicometricas": [
@@ -16699,6 +16741,20 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-15",
       "Artículo 15. Ámbito de actuación de las Administracione"
+    ]
+  ],
+  "psic": [
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ]
 };

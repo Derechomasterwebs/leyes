@@ -12621,6 +12621,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones y clasificaciones."
     ]
   ],
   "efectuara": [
@@ -26571,6 +26577,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-33",
       "Artículo 33. Inventario de productos de la tierra."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-23",
+      "Artículo 23. La potestad de recuperación de oficio."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "efectuarlas": [
@@ -27815,6 +27833,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
     ]
   ],
   "efluentes": [

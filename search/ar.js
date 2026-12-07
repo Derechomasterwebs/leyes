@@ -22207,6 +22207,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-53",
       "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "artistas": [
@@ -27833,6 +27839,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de coordinación interadminis"
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades y cuantía de las becas y ayudas"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios generales."
     ]
   ],
   "aras": [
@@ -37529,6 +37547,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "archiveros": [
@@ -39867,6 +39897,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-112",
       "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
     ]
   ],
   "arbitrara": [
@@ -40433,6 +40469,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-23",
       "Artículo 23. Garantía de fondos de solidaridad."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-33",
+      "Artículo 33. Distribución de los recursos."
     ]
   ],
   "armonizadas": [
@@ -54009,6 +54051,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-38",
       "Artículo 38. Realización del depósito."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "arrendados": [
@@ -54569,6 +54617,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-95",
       "Artículo 95. Desclasificación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "arquitectonicas": [
@@ -57989,6 +58043,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Jurado de Expropiación del Principado de A"
+    ],
+    [
+      "BOE-A-2003-1917",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-1917",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones con la Administración Autonómica"
     ]
   ],
   "arrendatarios": [
@@ -61997,6 +62063,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-53",
       "Artículo 53. Actas de inspección y requerimientos de la"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title5",
+      "art-39",
+      "Artículo 39. Constancia documental del proceso sanitari"
     ]
   ],
   "archivarse": [
@@ -72089,6 +72161,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias del Gobierno de Navarra."
     ]
   ],
   "armonico": [
@@ -73439,6 +73517,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "arrastren": [
@@ -74459,6 +74543,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "arbustiva": [
@@ -74683,6 +74779,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "armada": [
@@ -81611,6 +81713,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-55",
       "Artículo 55. Reintegro del sobrecoste, sobreprecio o so"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "arrendaticia": [
@@ -82949,6 +83057,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
     ]
   ],
   "arrojan": [
@@ -87191,6 +87305,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Actividades deportivas y turísticas."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "arqueologia": [
@@ -89271,6 +89391,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-32",
       "Artículo 32. Custodia y gestión."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-18",
+      "Artículo 18. Documentación y acceso al Inventario Gener"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title7",
+      "art-34",
+      "Artículo 34. Control veterinario de los animales."
     ]
   ],
   "artis": [
@@ -89611,6 +89743,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-48",
       "Artículo 48. De la delegación legislativa."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido mínimo de la Estrategia."
     ]
   ],
   "articulandose": [
@@ -91093,6 +91231,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title8",
+      "art-95",
+      "Artículo 95. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
     ]
   ],
   "arrendando": [
@@ -92919,6 +93075,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Recaudación de las tasas de la Administrac"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "arbitrios": [
@@ -97877,6 +98039,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "arreglistas": [
@@ -100599,6 +100767,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-52",
       "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "arbitrarias": [
@@ -107353,6 +107527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "arinaga": [
@@ -107655,6 +107835,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-31",
       "Artículo 31. Usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "aridez": [
@@ -108383,6 +108569,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-35",
       "Artículo 35. Tramitación de la declaración."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicio de atención a los colegiados y a "
     ]
   ],
   "armads": [
@@ -108435,6 +108627,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "arbitrando": [
@@ -108581,6 +108785,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a un alojamiento adecuado."
     ]
   ],
   "arpa": [
@@ -109725,6 +109935,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "arponcillo": [
@@ -110911,6 +111127,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-116",
       "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "articulaciones": [
@@ -112697,6 +112919,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
     ]
   ],
   "armoniza": [
@@ -115285,6 +115513,78 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
     ]
   ],
   "aranuelas": [
@@ -115333,6 +115633,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "araguas": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

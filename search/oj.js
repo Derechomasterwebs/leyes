@@ -141,6 +141,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title6",
       "art-36",
       "Artículo 36. Dimensiones mínimas."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "oja": [

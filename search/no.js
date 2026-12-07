@@ -13489,6 +13489,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-19",
       "Artículo 19. Proyectos de ampliación de puertos e insta"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación de las redes insulares de museos"
     ]
   ],
   "notorio": [
@@ -48919,6 +48925,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title5",
+      "art-39",
+      "Artículo 39. Constancia documental del proceso sanitari"
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "nominados": [
@@ -50337,6 +50355,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-69",
       "Artículo 69. Cambios de uso."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "nominales": [
@@ -56269,6 +56293,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-66",
       "Artículo 66. Responsabilidad por las infracciones"
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización de apoyo."
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "notoria": [
@@ -60925,6 +60961,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-87",
       "Artículo 87. Modificación y supresión de las Entidades "
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-33",
+      "Artículo 33. Consentimiento informado."
     ]
   ],
   "normalizadoras": [
@@ -68981,6 +69023,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-16",
       "Artículo 16. Calidad ambiental, atmosférica, acústica y"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "novedosos": [
@@ -69449,6 +69497,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nociva": [
@@ -70179,6 +70233,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "novedad": [
@@ -70955,6 +71015,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de parcelas inedificables y f"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "notificarselo": [
@@ -73399,6 +73465,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "novillas": [
@@ -75525,6 +75597,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
     ]
   ],
   "novilladas": [
@@ -75641,6 +75719,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
     ]
   ],
   "novillostoros": [
@@ -76199,6 +76283,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "nonnato": [
@@ -76215,6 +76305,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "noguera": [
@@ -76241,6 +76337,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "noge": [
@@ -76847,6 +76949,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-156-2",
       "Artículo 156 cuarto. Tarifas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "nose": [
@@ -76975,6 +77083,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-67",
       "Artículo 67. Plan Especial de la Red de Sendas y Camino"
+    ]
+  ],
+  "nonasp": [
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

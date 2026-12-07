@@ -3414,5 +3414,37 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
+  ],
+  "ibias": [
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-12",
+      "Artículo 12. Declaración de utilidad pública."
+    ]
   ]
 };

@@ -30205,6 +30205,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-173",
       "Artículo 173. Incorporaciones y expropiaciones."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento."
     ]
   ],
   "hitos": [
@@ -42279,6 +42285,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-43",
       "Artículo 43. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title5",
+      "art-39",
+      "Artículo 39. Constancia documental del proceso sanitari"
     ]
   ],
   "hincapie": [
@@ -42599,6 +42611,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title7",
+      "art-63",
+      "Artículo 63. Información."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-37",
+      "Artículo 37. Información."
     ]
   ],
   "hito": [
@@ -44529,6 +44559,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "hilados": [
@@ -44761,6 +44809,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho al honor, a la intimidad y a la pro"
     ]
   ],
   "hipodermicas": [
@@ -45129,6 +45183,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-35",
+      "Artículo 35. Espectáculos ecuestres."
     ]
   ],
   "hipicas": [
@@ -45717,6 +45777,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
     ]
   ],
   "higienizarse": [
@@ -46081,6 +46147,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-35",
+      "Artículo 35. Espectáculos ecuestres."
     ]
   ],
   "hihi205": [
@@ -47479,6 +47551,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4503",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "hidroalcoholica": [
@@ -48289,6 +48367,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Cooperación Internacional."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-29",
+      "Artículo 29. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-31",
+      "Artículo 31. Cooperación con Hispanoamérica."
     ]
   ],
   "hispasat": [
@@ -49383,6 +49473,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "hip": [
@@ -49529,6 +49625,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "hispanoamericanas": [
@@ -49537,6 +49645,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición del Patronato del Instituto Cer"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-31",
+      "Artículo 31. Cooperación con Hispanoamérica."
     ]
   ],
   "hispanoamericana": [
@@ -49761,6 +49875,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4503",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-4503",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4503",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-4503",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "hirio": [
@@ -50735,6 +50873,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ]
+  ],
+  "higienicamente": [
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-48",
+      "Artículo 48. Condiciones de sacrificio de los animales "
     ]
   ]
 };

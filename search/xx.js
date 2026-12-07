@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title9",
       "art-73",
       "Artículo 73. Inventario de humedales."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxii": [
@@ -483,6 +489,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxiii": [
@@ -593,6 +605,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-42",
       "Artículo 42. Modificación del título XXI del texto refu"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxiv": [
@@ -727,6 +745,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-47",
       "Artículo 47. Modificación del título XXIV del texto ref"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxvi": [
@@ -825,6 +849,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del título XXVI bis del texto"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxv": [
@@ -983,6 +1013,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-48",
       "Artículo 48. Modificación del título XXV del texto refu"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxvii": [
@@ -1003,6 +1039,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-116",
       "Artículo 116. Modificación del título XXVII del texto r"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxviii": [
@@ -1023,6 +1065,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxxxxxx": [
@@ -1053,6 +1101,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
       "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxx": [
@@ -1109,6 +1163,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title9",
       "art-146",
       "Artículo 146. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxiv": [
@@ -1129,6 +1189,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxviii": [
@@ -1149,6 +1215,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxv": [
@@ -1169,6 +1241,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxix": [
@@ -1189,6 +1267,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxvii": [
@@ -1209,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxiii": [
@@ -1223,6 +1313,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxix": [
@@ -1237,6 +1333,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-269",
       "Artículo 269. Devengo."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxvi": [
@@ -1251,6 +1353,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xxxi": [
@@ -1259,6 +1367,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ]
 };

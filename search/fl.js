@@ -13953,6 +13953,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-77",
+      "Artículo 77. Contraprestación económica."
     ]
   ],
   "fluctuacion": [
@@ -15377,6 +15383,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas de promoción y uso de los biocarbu"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "flojamente": [

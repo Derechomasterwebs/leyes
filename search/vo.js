@@ -17077,6 +17077,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-26",
       "Artículo 26. Autorización."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "volcanicas": [
@@ -28843,6 +28849,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-41",
       "Artículo 41. Actuaciones en la vía pública."
+    ]
+  ],
+  "voltajes": [
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ]
 };

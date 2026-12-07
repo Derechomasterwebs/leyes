@@ -3253,6 +3253,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. Reclamaciones económico-administrativas."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title3",
+      "art-20",
+      "Artículo 20. Recursos."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title5",
+      "art-24",
+      "Artículo 24. Actos y recursos administrativos."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-17",
+      "Artículo 17. Recursos."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-10",
+      "Artículo 10. Del Ente Público de Servicios Tributarios "
     ]
   ],
   "agrupar": [
@@ -7109,6 +7133,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
     ]
   ],
   "agencias": [
@@ -27209,6 +27239,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-53",
       "Artículo 53. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la protección de la salud."
     ]
   ],
   "agrupados": [
@@ -30111,6 +30147,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "agenda": [
@@ -39809,6 +39851,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-49",
       "Artículo 49. Circunstancias mixtas."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "agilizar": [
@@ -44477,6 +44525,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-36",
       "Artículo 36. Recursos contra sus actos."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen de impugnación de los actos."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico-administrativo de los acu"
     ]
   ],
   "agruparan": [
@@ -45357,6 +45417,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-72",
       "Artículo 72. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-47",
+      "Artículo 47. Delimitación de la reincidencia."
     ]
   ],
   "agotar": [
@@ -47273,6 +47339,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "agrupada": [
@@ -56535,6 +56607,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Transporte de los animales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "agresividad": [
@@ -56639,6 +56723,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de cría y venta de animales peligr"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
     ]
   ],
   "agredirlos": [
@@ -57279,6 +57381,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "agroseguro": [
@@ -57687,6 +57801,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-55",
       "Artículo 55. De la protección de los cultivos."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "agresivas": [
@@ -58105,6 +58225,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-242",
       "Artículo 242. Tipología y aplicación de las medidas edu"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-37",
+      "Artículo 37. Concepto y principios generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-49",
+      "Artículo 49. Condiciones de sacrificio en explotaciones"
     ]
   ],
   "agarrar": [
@@ -58271,6 +58403,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones muy graves."
     ]
   ],
   "aglutinarse": [
@@ -62051,6 +62201,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-41",
       "Artículo 41. Agravaciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-47",
+      "Artículo 47. Delimitación de la reincidencia."
     ]
   ],
   "agilizarlas": [
@@ -62111,6 +62267,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Gestión del agua."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "agrologica": [
@@ -63297,6 +63459,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
     ]
   ],
   "aglutinen": [
@@ -63481,6 +63649,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "agroambiente": [
@@ -63877,6 +64051,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Agregación."
+    ]
+  ],
+  "aguaron": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aguilon": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

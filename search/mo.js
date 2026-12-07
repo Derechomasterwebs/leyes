@@ -45829,6 +45829,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-19",
+      "Artículo 19. Del contenido."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-22",
+      "Artículo 22. De los derechos y deberes."
     ]
   ],
   "monumental": [
@@ -46221,6 +46233,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-15",
       "Artículo 15. Uso educativo."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las entidades locales."
     ]
   ],
   "montana": [
@@ -54113,6 +54131,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-53",
+      "Artículo 53. Adquisición a título oneroso de acciones, "
     ]
   ],
   "motivados": [
@@ -57931,6 +57955,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-36",
       "Artículo 36. Contabilidad."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-33",
+      "Artículo 33. Régimen jurídico."
     ]
   ],
   "montadas": [
@@ -65395,6 +65425,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-32",
       "Artículo 32. Usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "moldes": [
@@ -68025,6 +68067,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-25",
       "Artículo 25. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
     ]
   ],
   "monitores": [
@@ -70555,6 +70603,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Valoración de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-73",
+      "Artículo 73. Obligación de explotación del dominio priv"
     ]
   ],
   "mojones": [
@@ -78819,6 +78873,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "moroso": [
@@ -79683,6 +79743,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-72-ter",
       "Artículo 72 ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-83",
+      "Artículo 83. Medidas de carácter provisional."
     ]
   ],
   "mostrasen": [
@@ -83901,6 +83967,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "modulares": [
@@ -85011,6 +85083,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "modulaciones": [
@@ -86993,6 +87071,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-52",
       "Artículo 52. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-74",
+      "Artículo 74. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "moluscos": [
@@ -87553,6 +87643,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "molido": [
@@ -89653,6 +89749,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-48",
       "Artículo 48. Régimen de los crecimientos urbanísticos e"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Alojamientos singulares."
     ]
   ],
   "modificarlas": [
@@ -91687,6 +91789,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "mondonedo": [
@@ -92123,6 +92231,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title2",
+      "art-4",
+      "Artículo 4. Análisis del riesgo."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-17",
+      "Artículo 17. Actividades."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-45",
+      "Artículo 45. Los servicios mínimos de los entes locales"
     ]
   ],
   "moderado": [
@@ -93057,6 +93183,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-15",
       "Artículo 15. Trámites administrativos «post mortem»."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "moderada": [
@@ -94021,6 +94153,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-35",
       "Artículo 35. Uso de vehículos motorizados."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "monitorizado": [
@@ -99141,6 +99279,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "mojonera": [
@@ -99791,6 +99941,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "moverlos": [
@@ -102343,6 +102499,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "morsas": [
@@ -102677,6 +102839,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "mocejon": [
@@ -104903,6 +105077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-20",
+      "Artículo 20. Vigilancia y control de animales potencial"
     ]
   ],
   "motobomba": [
@@ -105571,6 +105751,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ]
+  ],
+  "moyuela": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "moscardon": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "monterde": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

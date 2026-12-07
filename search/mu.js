@@ -13999,6 +13999,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "mundial": [
@@ -28541,6 +28553,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-8",
+      "Artículo 8. Inspección."
     ]
   ],
   "mutua": [
@@ -31877,6 +31895,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-49",
       "Artículo 49. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "mutual": [
@@ -34523,6 +34547,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-146",
       "Artículo 146. La biblioteca escolar."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-16",
+      "Artículo 16. La Biblioteca de Navarra."
     ]
   ],
   "murales": [
@@ -40507,6 +40543,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios de fomento y colaboración."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación de las redes insulares de museos"
     ]
   ],
   "mueble": [
@@ -41349,6 +41391,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-137",
       "Artículo 137. Actuaciones de Colaboración."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "mutualista": [
@@ -42717,6 +42765,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "muface": [
@@ -45031,6 +45091,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-126",
       "Artículo 126. Extinción."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-21",
+      "Artículo 21. Reproducciones."
     ]
   ],
   "mutualizacion": [
@@ -48199,6 +48265,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-30",
       "Artículo 30. Plan museológico"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de la integración."
     ]
   ],
   "museologia": [
@@ -49005,6 +49077,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la integración en el Sistema de"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-17",
+      "Artículo 17. Constitución de depósitos."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-30",
+      "Artículo 30. La Comisión Técnica Insular de Museos."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-35",
+      "Artículo 35. Normas aplicables."
     ]
   ],
   "museisticos": [
@@ -50311,6 +50401,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan anual de actividades."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-35",
+      "Artículo 35. Normas aplicables."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-42",
+      "Artículo 42. Mapas museísticos insulares."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title5",
+      "art-46",
+      "Artículo 46. De los consejos insulares."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones: clasificación."
     ]
   ],
   "museograficos": [
@@ -50741,6 +50873,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-66",
       "Artículo 66. Declaración de emergencia."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-58",
+      "Artículo 58. Uso común especial."
     ]
   ],
   "multidimensional": [
@@ -53609,6 +53747,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-28",
       "Artículo 28. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title6",
+      "art-33",
+      "Artículo 33. Reparto de subvenciones e ingresos."
     ]
   ],
   "multiviaje": [
@@ -56411,6 +56555,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-188",
       "Artículo 188. Bienes de dominio público y expropiación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-35",
+      "Artículo 35. Mutaciones demaniales. Concepto y clases."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-36",
+      "Artículo 36. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-37",
+      "Artículo 37. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-38",
+      "Artículo 38. Tramitación y discrepancias en afectacione"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-42",
+      "Artículo 42. Adquisición por expropiación."
     ]
   ],
   "mutilado": [
@@ -59411,6 +59585,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-74",
       "Artículo 74. Mutaciones demaniales. Concepto y clases."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-35",
+      "Artículo 35. Mutaciones demaniales. Concepto y clases."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-37",
+      "Artículo 37. Mutación demanial externa."
     ]
   ],
   "musicas": [
@@ -62219,6 +62405,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen de acceso y derechos económicos po"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de colección museográfica."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-19",
+      "Artículo 19. Depósito forzoso de fondo."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-21",
+      "Artículo 21. Reproducciones."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-26",
+      "Artículo 26. Dirección."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-35",
+      "Artículo 35. Normas aplicables."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones: clasificación."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsables."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "mutualizar": [
@@ -62729,6 +62969,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-9",
       "Artículo 9. Autorización de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "multisocio": [
@@ -63515,6 +63761,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mutagenicidad": [
@@ -63773,6 +64025,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "multilingue": [
@@ -64007,6 +64265,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-9",
+      "Artículo 9. El Consejo Asesor."
     ]
   ],
   "multidosis": [
@@ -64321,6 +64585,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-13",
       "Artículo 13. Concepto."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento."
     ]
   ],
   "multiplicandolo": [
@@ -65889,6 +66159,22 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ]
+  ],
+  "muel": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "muniesa": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

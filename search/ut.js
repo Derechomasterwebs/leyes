@@ -16301,6 +16301,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-41",
       "Artículo 41. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-24",
+      "Artículo 24. Accesibilidad."
     ]
   ],
   "utensilios": [
@@ -16915,6 +16927,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "utilizo": [
@@ -17705,6 +17729,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-30",
+      "Artículo 30. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "utiliza": [
@@ -19019,6 +19049,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos generales para el ingreso."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
     ]
   ],
   "utilidades": [
@@ -20087,6 +20123,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-121",
       "Artículo 121. Régimen del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibición de malos tratos."
     ]
   ],
   "uti": [
@@ -20569,6 +20617,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-13",
       "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "uterinos": [
@@ -21423,6 +21477,20 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-141",
       "Artículo 141. Competencia."
+    ]
+  ],
+  "utrillas": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ]
 };

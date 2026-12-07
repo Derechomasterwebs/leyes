@@ -13331,6 +13331,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Disponibilidad de los resultados."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-17",
+      "Artículo 17. Constitución de depósitos."
     ]
   ],
   "halle": [
@@ -15581,6 +15587,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Suspensión y ejecución de intervenciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-81",
+      "Artículo 81. Bienes litigiosos."
     ]
   ],
   "hacerlo": [
@@ -31371,6 +31383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Estatuto personal de los miembros del Conse"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
     ]
   ],
   "habilidades": [
@@ -34681,6 +34699,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-49",
       "Artículo 49. Circunstancias mixtas."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
     ]
   ],
   "habil": [
@@ -45661,6 +45727,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-79",
       "Artículo 79. Modificación de la Ley 9/1998, de 2 de jul"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
     ]
   ],
   "habitaciones": [
@@ -46215,6 +46293,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-20",
+      "Artículo 20. Albergues turísticos."
     ]
   ],
   "haciendas": [
@@ -56761,6 +56857,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "habiendolos": [
@@ -63135,6 +63237,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-15",
       "Artículo 15. Coordinación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-10",
+      "Artículo 10. Ejercicio de las facultades y funciones do"
     ]
   ],
   "habilitarlos": [
@@ -66217,6 +66325,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "haberlas": [
@@ -68467,6 +68587,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-27",
       "Artículo 27. Grupos políticos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-45",
+      "Artículo 45. Sujetos responsables."
     ]
   ],
   "habitando": [
@@ -69161,6 +69287,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-24",
       "Artículo 24. Otras acciones de promoción y fomento."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito penitenciario."
     ]
   ],
   "hacerle": [
@@ -70299,6 +70431,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47",
       "Artículo 47. Zonas de protección acústica especial (ZPA"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-17",
+      "Artículo 17. Actividades."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-45",
+      "Artículo 45. Los servicios mínimos de los entes locales"
     ]
   ],
   "hallaba": [
@@ -71499,6 +71643,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "habilitarla": [
@@ -72951,6 +73107,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-34",
+      "Artículo 34. Espectáculos circenses."
     ]
   ],
   "halar": [
@@ -73647,6 +73809,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas higiénicas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-36",
+      "Artículo 36. Canódromos."
     ]
   ],
   "hacinamiento": [
@@ -73775,6 +73967,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "hablado": [

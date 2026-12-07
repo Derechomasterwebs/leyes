@@ -4507,6 +4507,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-38",
       "Artículo 38. Alta voluntaria y alta forzosa del pacient"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-32",
+      "Artículo 32. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "oiran": [

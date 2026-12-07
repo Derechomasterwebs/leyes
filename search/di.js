@@ -21439,6 +21439,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title12",
       "art-45",
       "Artículo 45. Reconocimiento de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-8",
+      "Artículo 8. Estructura y Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title2",
+      "art-7",
+      "Artículo 7. Funcionamiento del Consejo de Dirección."
     ]
   ],
   "directivos": [
@@ -32397,6 +32409,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-34",
       "Artículo 34. Entrega."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "directivo": [
@@ -34425,6 +34443,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Atribuciones."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Funcionamiento del Consejo de Dirección."
     ]
   ],
   "dicte": [
@@ -50505,6 +50529,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Prioridades de Actuación."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-46",
+      "Artículo 46. Graduación de las sanciones."
     ]
   ],
   "discriminacion": [
@@ -72291,6 +72333,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title3",
+      "art-6",
+      "Artículo 6. Autorización sanitaria."
     ]
   ],
   "disociacion": [
@@ -88253,6 +88301,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Cotos de sociedades locales."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento, atención y apoyo."
     ]
   ],
   "disponga": [
@@ -100185,6 +100239,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones de las empresas turísticas."
     ]
   ],
   "digital": [
@@ -106909,6 +106969,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-61",
       "Artículo 61. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
     ]
   ],
   "diferencias": [
@@ -112537,6 +112603,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-220",
       "Artículo 220. Delimitación de áreas sujetas a los derec"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Consulta potestativa previa de adecuac"
     ]
   ],
   "disfrutadas": [
@@ -115067,6 +115139,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-106",
       "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "distribuye": [
@@ -120683,6 +120761,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principio de no discriminación."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto: principio de no discriminación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-31",
+      "Artículo 31. Derechos de los usuarios turísticos."
     ]
   ],
   "distribuira": [
@@ -128883,6 +128973,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-38",
+      "Artículo 38. Tramitación y discrepancias en afectacione"
     ]
   ],
   "directos": [
@@ -138179,6 +138275,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. De las excepciones al secreto estadístico."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos de las empresas turísticas."
     ]
   ],
   "diecinueve": [
@@ -146251,6 +146353,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Disolución de cámaras."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title1",
+      "art-5",
+      "Artículo 5. Disolución de la pareja de hecho."
     ]
   ],
   "discurra": [
@@ -164425,6 +164533,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-53",
       "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
     ]
   ],
   "dinerario": [
@@ -166165,6 +166279,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. De la difusión y publicidad."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-16",
+      "Artículo 16. Difusión de la investigación científica, d"
     ]
   ],
   "diferidas": [
@@ -174019,6 +174139,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-16",
       "Artículo 16. Educación y sensibilización social para el"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "diferenciable": [
@@ -176267,6 +176393,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-45",
       "Artículo 45. Base imponible."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title5",
+      "art-37",
+      "Artículo 37. De la creación."
     ]
   ],
   "dictarla": [
@@ -179437,6 +179569,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de animales potencialmente p"
     ]
   ],
   "divergentes": [
@@ -184669,6 +184807,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-234",
       "Artículo 234. Ruina."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title6",
+      "art-44",
+      "Artículo 44. Utilización adecuada de los recursos y las"
     ]
   ],
   "diere": [
@@ -189021,6 +189165,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "distorsionen": [
@@ -191153,6 +191303,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. La Junta. Funciones."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-3",
+      "Artículo 3. La Junta."
     ]
   ],
   "distincion": [
@@ -193701,6 +193857,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-32",
       "Artículo 32. Cuerpos y Escalas de Administración Especi"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "diplomatico": [
@@ -199929,6 +200097,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-121",
       "Artículo 121. Cesiones."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "disfruten": [
@@ -207779,6 +207953,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-47",
       "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a un alojamiento adecuado."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "diagonal": [
@@ -211493,6 +211679,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-87",
       "Artículo 87. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-25",
+      "Artículo 25. De la potestad disciplinaria."
     ]
   ],
   "dividan": [
@@ -212927,6 +213119,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "dictarlas": [
@@ -220799,6 +220997,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-13",
+      "Artículo 13. Vacunación, tratamiento sanitario y sacrif"
     ]
   ],
   "discrecion": [
@@ -221185,6 +221401,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-11",
       "Artículo 11. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejercicio de la Participación."
     ]
   ],
   "disfrutarla": [
@@ -227015,6 +227237,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-96",
       "Artículo 96. Deber de información."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "dificultado": [
@@ -227827,6 +228055,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-16",
+      "Artículo 16. Consumo responsable."
     ]
   ],
   "diferirse": [
@@ -236859,6 +237093,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la programación pública de vivien"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-11",
+      "Artículo 11. Servicios discrecionales en autobús."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de las licencias de autot"
     ]
   ],
   "difundido": [
@@ -237247,6 +237499,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-15",
       "Artículo 15. Mantenimiento de la iniciativa en caso de "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-19",
+      "Artículo 19. Empresa Pública «Ciudad Deportiva de la Co"
     ]
   ],
   "dispusiese": [
@@ -237707,6 +237965,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-23",
+      "Artículo 23. Información epidemiológica."
     ]
   ],
   "dinamicas": [
@@ -238099,6 +238363,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-11",
       "Artículo 11. Capacidad de acogida."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "digitalizaran": [
@@ -240311,6 +240581,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-12",
       "Artículo 12. Acciones de la Administración."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 1/1986, de "
     ]
   ],
   "dictaminado": [
@@ -242247,6 +242523,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Distribución entre las islas."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title4",
+      "art-22",
+      "Artículo 22. Vigencia y efectos."
     ]
   ],
   "diese": [
@@ -243807,6 +244089,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 2/1995, de 8"
     ]
   ],
   "dispensan": [
@@ -248531,6 +248819,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-43",
       "Artículo 43. Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
     ]
   ],
   "distension": [
@@ -248939,6 +249233,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-41",
       "Artículo 41. Comunicación a otros órganos."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-23",
+      "Artículo 23. La potestad de recuperación de oficio."
     ]
   ],
   "dictarlo": [
@@ -252415,6 +252715,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Relación con el Defensor del Pueblo del Est"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Presidencia."
     ]
   ],
   "dictase": [
@@ -253309,6 +253615,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "discrepe": [
@@ -261841,6 +262153,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-22",
       "Artículo 22. Dispensas."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "diagnosticar": [
@@ -263515,6 +263833,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-28",
       "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones de acceso y visita."
     ]
   ],
   "discutidos": [
@@ -264649,6 +264979,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-53",
       "Artículo 53. Inversiones y financiación."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "distinguida": [
@@ -265711,6 +266047,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-25",
       "Artículo 25. De la formación del profesorado."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "didactica": [
@@ -267777,6 +268119,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title7",
+      "art-63",
+      "Artículo 63. Información."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title7",
+      "art-64",
+      "Artículo 64. Educación."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-37",
+      "Artículo 37. Información."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-38",
+      "Artículo 38. Educación."
     ]
   ],
   "difusas": [
@@ -270027,6 +270399,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de acción positiva en favor de la "
     ]
   ],
   "disenadas": [
@@ -270779,6 +271157,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-36",
       "Artículo 36. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title3",
+      "art-6",
+      "Artículo 6. Estrategia Regional de I + D + I."
     ]
   ],
   "difunden": [
@@ -271009,6 +271393,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "disidentes": [
@@ -271611,6 +272001,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-56",
       "Artículo 56. Objetivos generales del planeamiento urban"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title2",
+      "art-5",
+      "Artículo 5. El Plan Estratégico Plurianual Regional y C"
     ]
   ],
   "discapacitadas": [
@@ -272015,6 +272411,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-14",
       "Artículo 14. Igualdad y mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "distribuirlos": [
@@ -274777,6 +275185,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-63",
       "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-16",
+      "Artículo 16. Prohibición de recomendaciones sobre honor"
     ]
   ],
   "diversificar": [
@@ -275181,6 +275595,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la programación pública de vivien"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
     ]
   ],
   "discurrira": [
@@ -277121,6 +277541,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-47",
+      "Artículo 47. Inspección y medidas cautelares."
     ]
   ],
   "dificultosa": [
@@ -277927,6 +278353,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "diferimiento": [
@@ -278321,6 +278753,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Garantías procedimentales."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
     ]
   ],
   "disfrutada": [
@@ -279905,6 +280343,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-18",
       "Artículo 18. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
     ]
   ],
   "disconformes": [
@@ -285873,6 +286317,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la información y a la libertad de"
     ]
   ],
   "difunde": [
@@ -286159,6 +286609,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-39",
       "Artículo 39. Funciones públicas de los colegios profesi"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "diluyentes": [
@@ -286933,6 +287389,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-141",
       "Artículo 141. Señales con el brazo y otras."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-16",
+      "Artículo 16. Identificación."
     ]
   ],
   "disena": [
@@ -288069,6 +288531,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de uso."
     ]
   ],
   "dira": [
@@ -288395,6 +288869,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "dictatorial": [
@@ -290107,6 +290587,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-32",
       "Artículo 32. Estancias y atención diurnas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-31",
+      "Artículo 31. Centros para personas mayores."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "diurna": [
@@ -290403,6 +290895,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-32",
       "Artículo 32. Estancias y atención diurnas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-31",
+      "Artículo 31. Centros para personas mayores."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "disipar": [
@@ -299499,6 +300003,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "diminucion": [
@@ -300933,6 +301443,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "dispongo": [
@@ -301163,6 +301679,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-56",
       "Artículo 56. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "difuso": [
@@ -301621,6 +302149,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas para el profesorado."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "distinguidamente": [
@@ -302017,6 +302551,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-58",
       "Artículo 58. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones: clasificación."
     ]
   ],
   "divulgan": [
@@ -305065,6 +305605,22 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ]
+  ],
+  "diversificador": [
+    [
+      "BOE-A-2003-5702",
+      "title2",
+      "art-11",
+      "Artículo 11. Los Consorcios de Turismo."
+    ]
+  ],
+  "disquete": [
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ]
 };

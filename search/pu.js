@@ -26685,6 +26685,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-20",
       "Artículo 20. Protección de los símbolos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
     ]
   ],
   "publicado": [
@@ -42603,6 +42609,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-147",
       "Artículo 147. Acuerdo de delegación y controles autonóm"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "puentes": [
@@ -45033,6 +45045,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "puros": [
@@ -50623,6 +50647,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-22",
       "Artículo 22. Combinaciones aleatorias."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "puerta": [
@@ -51291,6 +51327,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "publicitadas": [
@@ -57719,6 +57761,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "purisima": [
@@ -59671,6 +59719,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "puntagorda": [
@@ -60051,6 +60105,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "putt": [
@@ -60595,6 +60655,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "puertolas": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

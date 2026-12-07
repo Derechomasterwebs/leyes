@@ -7489,6 +7489,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-5",
+      "Artículo 5. Elaboración del proyecto de obras."
     ]
   ],
   "nulo": [
@@ -29003,6 +29009,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-66",
       "Artículo 66. Régimen económico de las cooperativas agra"
+    ]
+  ],
+  "nublo": [
+    [
+      "BOE-A-2003-7684",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

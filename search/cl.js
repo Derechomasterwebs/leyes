@@ -20373,6 +20373,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "clave": [
@@ -22029,6 +22035,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la protección e información y obl"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "clasificaciones": [
@@ -34999,6 +35011,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal laboral."
+    ],
+    [
+      "BOE-A-2003-7684",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "clasifiquen": [
@@ -35367,6 +35385,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-77",
       "Artículo 77. Determinación de las cuantías de los conce"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones del Texto Refundido del régi"
     ]
   ],
   "clasifique": [
@@ -38647,6 +38671,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de las actividades turíst"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "clausurar": [
@@ -40991,6 +41027,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "cl2006m": [

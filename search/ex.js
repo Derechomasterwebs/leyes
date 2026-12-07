@@ -52303,6 +52303,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-7536",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "extraccion": [
@@ -55353,6 +55359,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-132",
       "Artículo 132. Créditos extraordinarios y suplementos de"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "exigido": [
@@ -72009,6 +72021,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "expresion": [
@@ -74397,6 +74415,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-63",
       "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title7",
+      "art-65",
+      "Artículo 65. Fomento."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperación."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-39",
+      "Artículo 39. Fomento."
     ]
   ],
   "examinar": [
@@ -83677,6 +83713,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-40",
       "Artículo 40. Tarifas."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "extremos": [
@@ -93205,6 +93253,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. De las reservas regionales de caza."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "exceptuados": [
@@ -117921,6 +117975,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-67",
       "Artículo 67. Cooperativas de trabajo asociado."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas de acción positiva para la concili"
     ]
   ],
   "externalizaciones": [
@@ -121271,6 +121331,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-52",
       "Artículo 52. Ventas en liquidación."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title5",
+      "art-10",
+      "Artículo 10. Inscripción."
     ]
   ],
   "extinguirse": [
@@ -122379,6 +122445,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico de las subvenciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-10",
+      "Artículo 10. Del Ente Público de Servicios Tributarios "
     ]
   ],
   "expresando": [
@@ -139633,6 +139705,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-62",
       "Artículo 62. Reversión de terrenos e instalaciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title8",
+      "art-96",
+      "Artículo 96. Extinción del organismo."
     ]
   ],
   "excluido": [
@@ -140765,6 +140843,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-16",
       "Artículo 16. Régimen General de Garantías."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-45",
+      "Artículo 45. Personal encargado del transporte."
     ]
   ],
   "extingue": [
@@ -143363,6 +143447,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Control y certificación de las denominacio"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-35",
+      "Artículo 35. Espectáculos ecuestres."
     ]
   ],
   "examinarse": [
@@ -149267,6 +149357,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-18",
       "Artículo 18. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-20",
+      "Artículo 20. Máquinas expendedoras."
     ]
   ],
   "expoliacion": [
@@ -149395,6 +149491,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-46",
       "Artículo 46. Caza con arco y caza con aves de cetrería."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección jurídica."
     ]
   ],
   "extienda": [
@@ -157537,6 +157639,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-47",
       "Artículo 47. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title5",
+      "art-40",
+      "Artículo 40. Efectos."
     ]
   ],
   "expuestas": [
@@ -161713,6 +161821,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-54",
       "Artículo 54. La presidencia."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title6",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "extrajudicialmente": [
@@ -173311,6 +173425,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-19",
+      "Artículo 19. Del otorgamiento de escrituras públicas y "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-21",
+      "Artículo 21. Potestad de investigación."
     ]
   ],
   "excluyentes": [
@@ -179607,6 +179733,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Animales de experimentación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-51",
+      "Artículo 51. Utilización de animales en procedimientos "
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-35",
+      "Artículo 35. Advertencia acerca de procedimientos exper"
     ]
   ],
   "explotar": [
@@ -181617,6 +181755,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes de los turistas."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones de los usuarios turísticos."
     ]
   ],
   "expida": [
@@ -185359,6 +185503,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-56",
       "Artículo 56. Requisitos para operaciones financieras co"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
     ]
   ],
   "eximirse": [
@@ -187941,6 +188091,48 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de títulos representativos de"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "excusion": [
@@ -190927,6 +191119,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Personalidad jurídica y competencia."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "extendiendose": [
@@ -192657,6 +192855,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-119",
       "Artículo 119. Obligación de explotación del dominio pri"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-73",
+      "Artículo 73. Obligación de explotación del dominio priv"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "extraordinariamente": [
@@ -195483,6 +195693,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-81",
       "Artículo 81. Uso privativo."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-57",
+      "Artículo 57. Uso común general."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-59",
+      "Artículo 59. Uso privativo."
     ]
   ],
   "expresiva": [
@@ -200141,6 +200363,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-10",
       "Artículo 10. Intimidad y confidencialidad de la informa"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-13",
+      "Artículo 13. Respeto a la intimidad del cuerpo."
     ]
   ],
   "exportador": [
@@ -205275,6 +205503,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-53",
       "Artículo 53. Del procedimiento de elaboración de los re"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-88",
+      "Artículo 88. Permuta de bienes inmuebles."
     ]
   ],
   "exacciones": [
@@ -211009,6 +211243,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-82",
       "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-26",
+      "Artículo 26. Competencias."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-24",
+      "Artículo 24. Del ejercicio de las profesiones colegiada"
     ]
   ],
   "extravio": [
@@ -211791,6 +212037,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-84",
       "Artículo 84. Faltas leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "expulsadas": [
@@ -213763,6 +214015,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-217",
       "Artículo 217. Destino."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title8",
+      "art-22",
+      "Artículo 22. Régimen económico-presupuestario de la Uni"
     ]
   ],
   "exconyuge": [
@@ -221079,6 +221337,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-204",
       "Artículo 204. Deber de edificar los solares."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
     ]
   ],
   "exigieren": [
@@ -221263,6 +221527,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de la integración."
     ]
   ],
   "expulsados": [
@@ -225109,6 +225379,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-20",
       "Artículo 20. Entidad fundadora."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title8",
+      "art-22",
+      "Artículo 22. Régimen económico-presupuestario de la Uni"
     ]
   ],
   "expira": [
@@ -229513,6 +229789,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-31",
       "Artículo 31. Administración de la Comunidad Autónoma, O"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-65",
+      "Artículo 65. Condiciones de la concesión."
     ]
   ],
   "exceptuado": [
@@ -230551,6 +230833,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-92",
       "Artículo 92. Tramitación de los Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-63",
+      "Artículo 63. Iniciación."
     ]
   ],
   "examinadas": [
@@ -232663,6 +232951,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. De las atribuciones del Consejo de Gobiern"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-32",
+      "Artículo 32. Facultades expropiatorias."
     ]
   ],
   "expansion": [
@@ -238113,6 +238407,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-143",
       "Artículo 143. Límite del deber de conservación y rehabi"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-43",
+      "Artículo 43. Herencias, legados y donaciones."
     ]
   ],
   "excesivos": [
@@ -238667,6 +238967,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "exigirsele": [
@@ -239295,6 +239607,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperativas y economatos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "excede": [
@@ -244669,6 +244993,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
     ]
   ],
   "externamente": [
@@ -247255,6 +247591,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "examinada": [
@@ -250983,6 +251325,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "exhiba": [
@@ -253937,6 +254285,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-21",
       "Artículo 21. Atribuciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de sacrificio."
     ]
   ],
   "extremadamente": [
@@ -255241,6 +255601,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-21-bis",
       "Artículo 21 bis. Vivienda habitual."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Alojamientos singulares."
     ]
   ],
   "excederse": [
@@ -256353,6 +256719,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-17",
+      "Artículo 17. Constitución de depósitos."
     ]
   ],
   "expropiatorio": [
@@ -262673,6 +263045,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-53",
       "Artículo 53. Del procedimiento de elaboración de los re"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de colección museográfica."
     ]
   ],
   "extensivos": [
@@ -263199,6 +263577,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento."
     ]
   ],
   "exp": [
@@ -264655,6 +265039,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de museo."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "exhibido": [
@@ -264877,6 +265267,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-65",
       "Artículo 65. Los Espacios Naturales de la Montaña Cantá"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "expositivas": [
@@ -267965,6 +268361,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-47",
       "Artículo 47. Otras actividades."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "extraviados": [
@@ -278495,6 +278897,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-26",
       "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-16",
+      "Artículo 16. Perros y gatos errantes."
     ]
   ],
   "extensible": [
@@ -278725,6 +279133,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas a adoptar sobre la circulación de "
     ]
   ],
   "experimentara": [
@@ -282237,6 +282651,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "extremeno": [
@@ -284551,6 +284971,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Del objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "extraviado": [
@@ -285679,6 +286105,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas higiénicas."
     ]
   ],
   "exigiendoseles": [
@@ -286191,6 +286623,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Animales de experimentación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "experimento": [
@@ -288475,6 +288925,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "expolio": [
@@ -290993,6 +291449,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-71",
       "Artículo 71. Del personal de la inspección."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-70",
+      "Artículo 70. Personal inspector."
     ]
   ],
   "expectante": [
@@ -291647,6 +292109,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-120",
       "Artículo 120. Explotación por medio de Organismo Públic"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-74",
+      "Artículo 74. Explotación por medio de organismo público"
     ]
   ],
   "exhibiendo": [
@@ -297091,6 +297559,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-14",
       "Artículo 14. Fondos de suelo agrario."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "extricto": [
@@ -298087,6 +298567,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-12",
       "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a limitar la grabación y difusión "
     ]
   ],
   "exaccionara": [
@@ -299347,6 +299833,14 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "extreme": [
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-8",
+      "Artículo 8. Enfermos terminales."
     ]
   ]
 };

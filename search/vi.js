@@ -29329,6 +29329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-34",
       "Artículo 34. Protección Litoral."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de gatos errantes que vivan en gru"
     ]
   ],
   "viceversa": [
@@ -39459,6 +39465,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "videoconferencias": [
@@ -44621,6 +44633,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-29",
       "Artículo 29. Campañas de información e igualdad de muje"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias en la formación del inventari"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-79",
+      "Artículo 79. Vigilancia de la utilización."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento."
     ]
   ],
   "vinieran": [
@@ -55307,6 +55343,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-82",
       "Artículo 82. Planes de iniciativa particular en suelo u"
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "viniendo": [
@@ -56105,6 +56147,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-74",
       "Artículo 74. Fraccionamiento de la liquidación por segu"
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-3",
+      "Artículo 3. Pensión vitalicia."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-4",
+      "Artículo 4. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-5",
+      "Artículo 5. Pensión de viudedad."
     ]
   ],
   "vincula": [
@@ -61207,6 +61267,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-211",
       "Artículo 211. Contenido."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-8-2",
+      "Artículo 8. Funciones del Consejo de Dirección."
     ]
   ],
   "violentamente": [
@@ -62221,6 +62293,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-78",
       "Artículo 78. Convenios de reforestación."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "visitas": [
@@ -65753,6 +65831,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "viaductos": [
@@ -72077,6 +72161,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Los planes directores de movilidad (PDM)."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "videojuegos": [
@@ -81097,6 +81187,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-141",
       "Artículo 141. Deberes derivados de la normativa sectori"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-66",
+      "Artículo 66. Vinculaciones al orden jurisdiccional pena"
     ]
   ],
   "vinculandose": [
@@ -82467,6 +82563,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-10",
+      "Artículo 10. Confidencialidad de los datos genéticos."
     ]
   ],
   "vive": [
@@ -89273,6 +89375,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a limitar la grabación y difusión "
     ]
   ],
   "victimizacion": [
@@ -95123,6 +95231,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-308",
       "Artículo 308."
+    ],
+    [
+      "BOE-A-2003-10530",
+      "title1",
+      "art-5",
+      "Artículo 5. Pensión de viudedad."
     ]
   ],
   "viuda": [
@@ -98377,6 +98491,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "virgen": [
@@ -107717,6 +107837,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones de los usuarios turísticos."
     ]
   ],
   "visillos": [
@@ -107795,6 +107921,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "viceconsules": [
@@ -107967,6 +108099,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vigesimosegunda": [
@@ -108385,6 +108523,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de acción positiva para la promoci"
     ]
   ],
   "vitoria": [
@@ -109405,6 +109549,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-35",
       "Artículo 35. Selección."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de la integración."
     ]
   ],
   "viceconsejeria": [
@@ -111671,6 +111821,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "viticultoras": [
@@ -112907,6 +113063,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas a adoptar sobre la circulación de "
     ]
   ],
   "visionados": [
@@ -114089,6 +114251,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-26",
       "Artículo 26. Visado."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-15",
+      "Artículo 15. Visado."
     ]
   ],
   "visitado": [
@@ -114753,6 +114921,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vilafranca": [
@@ -114873,6 +115053,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Organización comarcal. Órganos."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "villaviciosa": [
@@ -115695,6 +115881,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Donación y consentimiento informado de los "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "viscosidad": [
@@ -116791,6 +116983,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "visualizando": [
@@ -117327,6 +117525,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vicario": [
@@ -126455,6 +126665,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-79-septies",
       "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-27-ter",
+      "Artículo 27 ter. Garantía frente a la insolvencia en lo"
     ]
   ],
   "vincularlos": [
@@ -127971,6 +128187,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-35",
       "Artículo 35. El Consejo Navarro de la Cultura y las Art"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "viajaran": [
@@ -128461,6 +128683,38 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-47",
       "Artículo 47. Facultades de la inspección y acceso a est"
+    ]
+  ],
+  "villahermosa": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vinaceite": [
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vistabella": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vivel": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -2255,6 +2255,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "homologacion": [
@@ -22267,6 +22273,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. De la homogeneidad."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-15",
+      "Artículo 15. Censos municipales."
     ]
   ],
   "hoteles": [
@@ -23031,6 +23043,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso a establecimientos públicos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "hostales": [
@@ -31679,6 +31709,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
+    ],
+    [
+      "BOE-A-2003-8337",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito Personal."
     ]
   ],
   "hotelera": [
@@ -34425,6 +34467,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-16",
       "Artículo 16. Inhabilitados para la organización y explo"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-23",
+      "Artículo 23. Licencia y limitaciones de tenencia de per"
     ]
   ],
   "honores": [
@@ -40621,6 +40669,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-54",
       "Artículo 54. Comisión de caza mayor y homologación de t"
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Funciones de la Dirección."
     ]
   ],
   "homologarse": [
@@ -44311,6 +44365,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "homogeneizados": [
@@ -48937,6 +49009,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-71",
       "Artículo 71. Transportes turísticos, de ocio y recreo, "
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
     ]
   ],
   "horticultor": [
@@ -50437,6 +50515,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-32",
       "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros."
     ]
   ],
   "hoz": [
@@ -50445,6 +50529,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "holgura": [

@@ -685,6 +685,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "ferroviarias": [
@@ -5033,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-35",
       "Artículo 35. Órgano unipersonal."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "fermentacion": [
@@ -19307,6 +19319,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-48",
       "Artículo 48. Acta."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-53",
+      "Artículo 53. Adquisición a título oneroso de acciones, "
     ]
   ],
   "federal": [
@@ -20807,6 +20825,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "feder": [
@@ -22025,6 +22055,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-60",
       "Artículo 60. Embarazo, maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-33",
+      "Artículo 33. Consentimiento informado."
     ]
   ],
   "felicitaciones": [
@@ -26539,6 +26575,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-17",
       "Artículo 17. La asamblea de compromisarios."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-19",
+      "Artículo 19. Del otorgamiento de escrituras públicas y "
     ]
   ],
   "festival": [
@@ -34945,6 +34987,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-64",
       "Artículo 64. Publicidad destinada a las personas facult"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title5",
+      "art-39",
+      "Artículo 39. Constancia documental del proceso sanitari"
     ]
   ],
   "fermentados": [
@@ -36499,6 +36547,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-26",
       "Artículo 26. La feminización de la pobreza."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de acción positiva para la asisten"
     ]
   ],
   "fenecido": [
@@ -37189,6 +37243,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "fertilizadas": [
@@ -39269,6 +39329,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-29",
       "Artículo 29. Estimación objetiva de la base imponible."
+    ]
+  ],
+  "ferreruela": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

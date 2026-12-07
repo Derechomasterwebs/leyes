@@ -20857,6 +20857,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1915",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "averiguando": [
@@ -20897,6 +20915,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-26",
       "Artículo 26. Centros para alojamiento temporal."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
     ]
   ],
   "avisando": [
@@ -22621,6 +22645,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-45",
       "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "avalan": [

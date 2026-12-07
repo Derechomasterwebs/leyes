@@ -15863,6 +15863,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-85",
       "Artículo 85. Funciones."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y relaciones con la Administra"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Servicios y prestaciones exigidos en s"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title6",
+      "art-40",
+      "Artículo 40. De la naturaleza."
     ]
   ],
   "tipificacion": [
@@ -19037,6 +19061,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-36",
       "Artículo 36. Modalidades de venta ambulante o no sedent"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "tiendan": [
@@ -21903,6 +21933,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-47",
       "Artículo 47. Lugar de comisión de la infracción."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "titulizaciones": [
@@ -22449,6 +22485,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-33",
       "Artículo 33. Inventario de productos de la tierra."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
     ]
   ],
   "tic": [
@@ -23131,6 +23173,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones."
     ]
   ],
   "titulizar": [
@@ -27725,6 +27773,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-57",
       "Artículo 57. Creación de los consejos de colegios profe"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones"
     ]
   ],
   "tintas": [
@@ -31641,6 +31695,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-82",
       "Artículo 82. Contratos para la explotación de bienes pa"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-75",
+      "Artículo 75. De los contratos de explotación de bienes "
     ]
   ],
   "tipifi": [
@@ -32377,6 +32437,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y excepciones."
     ]
   ],
   "titeres": [
@@ -32447,6 +32519,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "tipicamente": [
@@ -34711,6 +34789,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-243",
       "Artículo 243. Actuación municipal en caso de inactivida"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-59",
+      "Artículo 59. Sujetos responsables."
     ]
   ],
   "tirfaa": [

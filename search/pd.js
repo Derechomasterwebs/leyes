@@ -266,5 +266,13 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-7",
       "Artículo 7. Los planes directores de movilidad (PDM)."
     ]
+  ],
+  "pds": [
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan de desarrollo sostenible y programas "
+    ]
   ]
 };

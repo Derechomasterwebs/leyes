@@ -10309,6 +10309,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-61",
       "Artículo 61. Actuación de los órganos de defensa del co"
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-9",
+      "Artículo 9. Verificación y control."
     ]
   ],
   "frecuencia": [
@@ -14463,6 +14469,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "fronteriza": [
@@ -16409,6 +16421,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35",
       "Artículo 35. Deber de fomento."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión, procedimiento de concesión y pago."
     ]
   ],
   "frutas": [
@@ -23515,6 +23533,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-34",
       "Artículo 34. Vías de servicio sobre vías pecuarias en l"
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "frustrar": [
@@ -27041,6 +27071,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "frutales": [
@@ -27463,6 +27499,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-46",
       "Artículo 46. Suministro y venta."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
     ]
   ],
   "fruto": [
@@ -31523,6 +31565,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "frescura": [
@@ -36623,6 +36671,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "fraguado": [

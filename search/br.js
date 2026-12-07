@@ -10937,6 +10937,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "broncodisplasia": [
@@ -11393,6 +11399,22 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-64",
       "Artículo 64. Uso de fuego y quema de rastrojos."
+    ]
+  ],
+  "broto": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bronchales": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

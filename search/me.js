@@ -57393,6 +57393,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-84",
+      "Artículo 84. Enajenación de parcelas inedificables y fi"
     ]
   ],
   "meras": [
@@ -72169,6 +72175,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-21",
+      "Artículo 21. Potestad de investigación."
     ]
   ],
   "meramente": [
@@ -86413,6 +86425,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones, servicios y actuaciones del S"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-12",
+      "Artículo 12. Levantamiento de la confidencialidad en cu"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-31",
+      "Artículo 31. Supuestos de sustitución de la decisión de"
     ]
   ],
   "mezclados": [
@@ -94187,6 +94217,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-64",
       "Artículo 64. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libertad ideológica, religiosa"
     ]
   ],
   "merman": [
@@ -99551,6 +99587,54 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. Normas especiales para sistemas ferroviari"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección de los usuarios."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de servicios regulares."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-12",
+      "Artículo 12. Conceptos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-13",
+      "Artículo 13. Interés metropolitano."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-17",
+      "Artículo 17. Supuestos especiales de demanda."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title4",
+      "art-19",
+      "Artículo 19. Concepto."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido del Plan de Transporte Metropoli"
     ]
   ],
   "metas": [
@@ -101549,6 +101633,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Agregación."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
     ]
   ],
   "medien": [
@@ -101863,6 +101989,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-28",
       "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "mecanizacion": [
@@ -108359,6 +108491,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-62",
       "Artículo 62. Vigencia y revisión."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title5",
+      "art-37",
+      "Artículo 37. De la creación."
     ]
   ],
   "menoscabara": [
@@ -109369,6 +109507,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-64",
       "Artículo 64. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-15",
+      "Artículo 15. Zona de afección."
     ]
   ],
   "metodologico": [
@@ -115963,6 +116113,54 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-160",
       "Artículo 160. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-12",
+      "Artículo 12. Conceptos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title4",
+      "art-19",
+      "Artículo 19. Concepto."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-25",
+      "Artículo 25. Concepto y creación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-26",
+      "Artículo 26. Competencias."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title6",
+      "art-32",
+      "Artículo 32. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "mejilloneras": [
@@ -125667,6 +125865,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "melonares": [
@@ -130255,6 +130459,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-12",
       "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-9",
+      "Artículo 9. Verificación y control."
     ]
   ],
   "menorquina": [
@@ -131027,6 +131237,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ]
+  ],
+  "mezalocha": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

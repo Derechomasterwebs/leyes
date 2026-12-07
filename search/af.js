@@ -18973,6 +18973,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de los consumidores."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los miembros del Consejo S"
     ]
   ],
   "afronta": [
@@ -22023,6 +22029,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-16",
       "Artículo 16. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-25",
+      "Artículo 25. Afectación."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-38",
+      "Artículo 38. Tramitación y discrepancias en afectacione"
     ]
   ],
   "afectarlo": [
@@ -34041,6 +34059,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
     ]
   ],
   "afrontando": [
@@ -34385,6 +34409,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-62",
       "Artículo 62. Reversión de terrenos e instalaciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes y derechos de dominio público."
     ]
   ],
   "afiliaran": [

@@ -18157,6 +18157,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de autorización previa."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title4",
+      "art-29",
+      "Artículo 29. Prescripción de las infracciones y sancion"
     ]
   ],
   "impuesta": [
@@ -33757,6 +33769,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-48",
       "Artículo 48. Órdenes de vedas."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-75",
+      "Artículo 75. De los contratos de explotación de bienes "
     ]
   ],
   "implementados": [
@@ -35765,6 +35783,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-33",
       "Artículo 33. Investigación sobre la violencia de género"
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión, procedimiento de concesión y pago."
     ]
   ],
   "impidan": [
@@ -38447,6 +38471,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-24",
       "Artículo 24. Del personal docente y no docente."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-5",
+      "Artículo 5. Carnet de cuidador y manipulador de animale"
     ]
   ],
   "impartirse": [
@@ -53221,6 +53251,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-50",
+      "Artículo 50. Competencia."
     ]
   ],
   "impedimento": [
@@ -73369,6 +73405,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-59",
       "Artículo 59. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title3",
+      "art-20",
+      "Artículo 20. Recursos."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-17",
+      "Artículo 17. Recursos."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico-administrativo de los acu"
     ]
   ],
   "imperativo": [
@@ -91159,6 +91213,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-87",
+      "Artículo 87. Prescripción de infracción y sanción."
     ]
   ],
   "imposibilitada": [
@@ -93811,6 +93871,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación o suspensión de la autorizaci"
     ]
   ],
   "implicase": [
@@ -96231,6 +96297,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Procedimiento de concesión de la licen"
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-16",
+      "Artículo 16. La Biblioteca de Navarra."
     ]
   ],
   "importaciones": [
@@ -100903,6 +100975,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "impresionados": [
@@ -111653,6 +111731,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de acción positiva para la formaci"
     ]
   ],
   "implicado": [
@@ -114311,6 +114395,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-94",
       "Artículo 94. Régimen."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes y derechos de dominio público."
     ]
   ],
   "imputan": [
@@ -116809,6 +116899,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. La recepción de la obra."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de acción positiva para la promoci"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "impulsados": [
@@ -119005,6 +119107,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Tutela Institucional."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos exigibles."
     ]
   ],
   "impugnando": [
@@ -119897,6 +120005,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-53",
       "Artículo 53. Del procedimiento de elaboración de los re"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "imperativas": [
@@ -122195,6 +122309,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de riesgos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-sexies",
+      "Artículo 18 sexies. Régimen de horarios y descansos."
     ]
   ],
   "impositora": [
@@ -123331,6 +123451,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-17",
       "Artículo 17. El Presidente o Director."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones del Texto Refundido del régi"
     ]
   ],
   "impropio": [
@@ -125443,6 +125569,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-48",
       "Artículo 48. Finalidad de la licencia."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la tenencia de animales."
     ]
   ],
   "impidieren": [
@@ -126987,6 +127119,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-25",
+      "Artículo 25. Información sobre los mecanismos de calida"
     ]
   ],
   "implementaran": [
@@ -133409,6 +133547,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "importcion": [
@@ -133481,6 +133631,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
     ]
   ],
   "imprimiendose": [
@@ -138387,6 +138543,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Ejercicio de la coordinación de servicios m"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios generales."
     ]
   ],
   "importantisimo": [
@@ -140181,6 +140343,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-31",
       "Artículo 31. Composición, competencias, organización y "
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "imprencindible": [
@@ -140869,6 +141037,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-61",
       "Artículo 61. Determinaciones de carácter específico en "
+    ]
+  ],
+  "imder": [
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-19",
+      "Artículo 19. Empresa Pública «Ciudad Deportiva de la Co"
     ]
   ]
 };

@@ -8839,6 +8839,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "billetes": [
@@ -15903,6 +15909,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-27",
       "Artículo 27. Extinción de las academias."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2003-916",
+      "title2",
+      "art-6",
+      "Artículo 6. Efectos de la integración en el Sistema Bib"
     ]
   ],
   "biometricos": [
@@ -19505,6 +19529,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-16",
+      "Artículo 16. La Biblioteca de Navarra."
     ]
   ],
   "bibliotecaria": [
@@ -19999,6 +20029,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-54",
       "Artículo 54. Digitalización y microfilmación."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2003-916",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios de extensión bibliotecaria."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title2",
+      "art-8",
+      "Artículo 8. Los servicios de soporte."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-13",
+      "Artículo 13. Mapa de Lectura Pública."
     ]
   ],
   "bibliotecarias": [
@@ -25985,6 +26039,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-42",
       "Artículo 42. Investigación biomédica."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización y funcionamiento del Comité Co"
     ]
   ],
   "bilingue": [
@@ -26975,6 +27035,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones y composición."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-6",
+      "Artículo 6. Promoción y educación para la salud."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-14",
+      "Artículo 14. Promoción de la salud de los jóvenes."
     ]
   ],
   "biopsicosociales": [
@@ -29059,6 +29131,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-32",
       "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "bioenergia": [
@@ -31145,6 +31223,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-52",
       "Artículo 52. Depósitos bibliográficos."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-16",
+      "Artículo 16. La Biblioteca de Navarra."
     ]
   ],
   "bibliometria": [
@@ -33841,6 +33925,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-20",
       "Artículo 20. Atribuciones del Gobierno de Cantabria."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades y cuantía de las becas y ayudas"
     ]
   ],
   "bisabuelo": [
@@ -37181,6 +37271,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-37",
       "Artículo 37. Derecho sobre los tejidos o muestras bioló"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-36",
+      "Artículo 36. Derechos sobre los tejidos o muestras biol"
     ]
   ],
   "biomicroscopia": [
@@ -38165,6 +38261,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-38",
       "Artículo 38. Características mínimas de los locales."
+    ]
+  ],
+  "bielsa": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bidas": [
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ]
 };

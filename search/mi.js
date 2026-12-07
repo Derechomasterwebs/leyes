@@ -26527,6 +26527,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-63",
       "Artículo 63. Servicios Farmacéuticos de los Centros de "
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "mineros": [
@@ -30901,6 +30907,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-78",
       "Artículo 78. De las cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "mitigacion": [
@@ -36803,6 +36815,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Costes de gestión."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones del Texto Refundido del régi"
     ]
   ],
   "mineralogia": [
@@ -45209,6 +45227,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-81",
       "Artículo 81. Transmisión de las participaciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "microempresa": [
@@ -48033,6 +48063,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
     ]
   ],
   "minusvalido": [
@@ -55489,6 +55525,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. La junta directiva."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio del cargo de los vocales del Con"
     ]
   ],
   "milimetro": [
@@ -61075,6 +61117,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Adquisición y reconocimiento de la condició"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-12",
+      "Artículo 12. Identificación y censo de animales de comp"
     ]
   ],
   "mimos": [
@@ -64203,6 +64251,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-218",
       "Artículo 218. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title5",
+      "art-47",
+      "Artículo 47. De los ayunta mientos."
     ]
   ],
   "minal": [

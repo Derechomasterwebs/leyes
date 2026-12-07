@@ -15321,6 +15321,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-16",
       "Artículo 16. Rehabilitación de símbolos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la información y a la libertad de"
     ]
   ],
   "identificarse": [
@@ -24175,6 +24181,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-21",
+      "Artículo 21. Reproducciones."
     ]
   ],
   "idiomas": [
@@ -27853,6 +27865,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Limitaciones y garantías en período elector"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho al honor, a la intimidad y a la pro"
     ]
   ],
   "ida": [
@@ -30359,6 +30377,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-96",
       "Artículo 96. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-27",
+      "Artículo 27. Recursos de los Consorcios de Transporte M"
     ]
   ],
   "idiomaticos": [
@@ -32731,6 +32755,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la libertad ideológica, religiosa"
     ]
   ],
   "ideologia": [
@@ -33921,6 +33951,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-16",
+      "Artículo 16. Identificación."
     ]
   ],
   "ideacion": [
@@ -34315,6 +34351,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-9",
       "Artículo 9. Órgano competente."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-46",
+      "Artículo 46. Documentos e identificaciones."
     ]
   ],
   "idem": [
@@ -35061,6 +35109,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "identificaron": [

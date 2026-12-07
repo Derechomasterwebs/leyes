@@ -7421,6 +7421,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-28",
       "Artículo 28. Del director gerente."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de acción positiva en favor de la "
     ]
   ],
   "elaboracion": [
@@ -62013,6 +62019,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Consejería competente en materia de cooper"
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title2",
+      "art-8",
+      "Artículo 8. Dirección del Instituto de la Mujer."
     ]
   ],
   "elevarlas": [
@@ -62165,6 +62177,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Del Secretario o Secretaria General."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title2",
+      "art-8",
+      "Artículo 8. Dirección del Instituto de la Mujer."
     ]
   ],
   "electrificado": [
@@ -62869,6 +62887,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-100",
       "Artículo 100. Procedimiento de restauración de la legal"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-23",
+      "Artículo 23. Espacios sin humo de tabaco."
     ]
   ],
   "elor": [
@@ -63225,6 +63249,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-24",
       "Artículo 24. Programas de educación y formación."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-32",
+      "Artículo 32. Los sectores y los equipos de protección d"
     ]
   ],
   "electromecanicos": [
@@ -70889,6 +70919,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-84",
       "Artículo 84. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-63",
+      "Artículo 63. Prescripción de las infracciones."
     ]
   ],
   "eligiese": [

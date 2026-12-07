@@ -2713,6 +2713,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "drenajes": [
@@ -4177,6 +4183,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-62",
       "Artículo 62. Servicios Farmacéuticos de los Centros de "
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones, servicios y actuaciones del S"
     ]
   ],
   "droga": [

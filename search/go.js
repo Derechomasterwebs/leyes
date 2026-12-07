@@ -14477,6 +14477,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-222-2",
       "Artículo 222-2. Poder en previsión de pérdida sobreveni"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección jurídica."
     ]
   ],
   "gozaba": [
@@ -15235,6 +15241,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ]
+  ],
+  "golpearlos": [
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
+    ]
+  ],
+  "gorbea": [
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-20",
+      "Artículo 20. Integración en el Instituto Madrileño de l"
     ]
   ]
 };

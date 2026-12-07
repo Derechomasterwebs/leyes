@@ -16061,6 +16061,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso común, prioritario y específico."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "valores": [
@@ -29447,6 +29453,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-251",
       "Artículo 251. Tribunales."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de biblioteca pública."
     ]
   ],
   "vascoparlantes": [
@@ -32561,6 +32573,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas en viviendas de nueva construcción."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de las licencias de autot"
     ]
   ],
   "variar": [
@@ -45763,6 +45781,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Servicios de atención infantil."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "valorarlo": [
@@ -49183,6 +49207,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-65",
+      "Artículo 65. Condiciones de la concesión."
     ]
   ],
   "variado": [
@@ -52439,6 +52469,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-86",
       "Artículo 86. Obligaciones con relación a la presencia d"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-33",
+      "Artículo 33. El Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "vallado": [
@@ -53007,6 +53049,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
     ]
   ],
   "vainilla": [
@@ -58033,6 +58081,48 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-29",
       "Artículo 29. Cesión de animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title6",
+      "art-43",
+      "Artículo 43. Respeto a las prescripciones y medidas san"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-13",
+      "Artículo 13. Vacunación, tratamiento sanitario y sacrif"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title7",
+      "art-34",
+      "Artículo 34. Control veterinario de los animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones leves."
     ]
   ],
   "varsovia": [
@@ -60236,6 +60326,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2004-19124",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1915",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1917",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -62557,6 +62665,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
     ]
   ],
   "valorizara": [
@@ -63659,6 +63773,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-12",
+      "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "vaga": [
@@ -66627,6 +66759,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vacas": [
@@ -66815,6 +66953,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
     ]
   ],
   "vaciar": [
@@ -67809,6 +67953,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "valiosas": [
@@ -68117,6 +68267,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-29",
       "Artículo 29. Cesión de animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-18",
+      "Artículo 18. Destino de los animales de los centros de "
     ]
   ],
   "vacunado": [
@@ -68513,6 +68669,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-34",
       "Artículo 34. Derecho de rectificación y acción de cesac"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
     ]
   ],
   "vaguadas": [
@@ -71367,6 +71535,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "valoro": [
@@ -71701,6 +71875,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
     ]
   ],
   "valladas": [
@@ -72545,6 +72725,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Cese de los Consejeros del Consejo Escolar"
+    ]
+  ],
+  "vacien": [
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ]
+  ],
+  "valdecuenca": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vallecillo": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

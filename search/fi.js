@@ -46351,6 +46351,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de contratación."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title1",
+      "art-5",
+      "Artículo 5. Estudio de necesidades y evaluación de actu"
     ]
   ],
   "fiel": [
@@ -56575,6 +56581,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-40",
       "Artículo 40. Espacios destinados a reuniones, espectácu"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y excepciones."
     ]
   ],
   "finalizara": [
@@ -72185,6 +72197,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title4",
+      "art-36",
+      "Artículo 36. De los medios instrumentales."
     ]
   ],
   "filosoficas": [
@@ -85659,6 +85677,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-48",
+      "Artículo 48. Daños."
     ]
   ],
   "financien": [
@@ -99599,6 +99629,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Las Comisiones Territoriales de Seguridad "
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencia y procedimiento de autorizació"
     ]
   ],
   "fijase": [
@@ -102479,6 +102515,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-158",
       "Artículo 158. Adjudicaciones en propiedad de explotacio"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-30",
+      "Artículo 30. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-49",
+      "Artículo 49. Arrendamientos de bienes inmuebles por la "
     ]
   ],
   "filas": [
@@ -105741,6 +105789,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-32",
+      "Artículo 32. Normas generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "fitogeneticos": [
@@ -107325,6 +107409,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-12",
       "Artículo 12. Sistema de formación, investigación e inno"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
     ]
   ],
   "fine": [
@@ -114249,6 +114339,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "fideicomisaria": [
@@ -114547,6 +114649,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-51",
+      "Artículo 51. Utilización de animales en procedimientos "
     ]
   ],
   "fiscalizada": [

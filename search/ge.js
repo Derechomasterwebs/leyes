@@ -11473,6 +11473,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación parcial de la Ley 1/1984, de "
     ]
   ],
   "geograficos": [
@@ -24875,6 +24887,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-23",
       "Artículo 23. Registro de Derechos de Replantación de Vi"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "generalista": [
@@ -25755,6 +25773,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de actividades y uso de denominac"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-13",
+      "Artículo 13. Las Comisiones."
     ]
   ],
   "gestionado": [
@@ -27795,6 +27819,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "generasen": [
@@ -30571,6 +30601,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-31",
       "Artículo 31. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-21",
+      "Artículo 21. Innovación tecnológica y servicios público"
     ]
   ],
   "generalizado": [
@@ -33091,6 +33127,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. La igualdad en la negociación colectiva."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de acción positiva para la formaci"
     ]
   ],
   "geotermicos": [
@@ -51869,6 +51911,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Colaboración entre las Administraciones co"
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos de dirección y gestión"
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title2",
+      "art-13",
+      "Artículo 13. Las Gerencias Provinciales."
     ]
   ],
   "gestionaran": [
@@ -52759,6 +52813,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title2",
+      "art-13",
+      "Artículo 13. Interés metropolitano."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-35",
+      "Artículo 35. Normas aplicables."
     ]
   ],
   "gestoria": [
@@ -53937,6 +54003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-41",
+      "Artículo 41. Incumplimiento de las condiciones esencial"
     ]
   ],
   "genericamente": [
@@ -62441,6 +62513,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-56",
       "Artículo 56. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-48",
+      "Artículo 48. Criterios para la calificación de las infr"
     ]
   ],
   "generalizaran": [
@@ -67685,6 +67763,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "geoparques": [
@@ -69309,6 +69393,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas de protección ambiental."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "geomorfologia": [
@@ -70503,6 +70593,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title3",
+      "art-19",
+      "Artículo 19. Intervenciones específicas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "genica": [
@@ -73393,6 +73501,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-25",
       "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "georreferenciaran": [

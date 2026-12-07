@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-178",
       "Artículo 178. Medios de pago de los ingresos a favor de"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "cheques": [
@@ -3479,6 +3485,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
     ]
   ],
   "chirivel": [
@@ -4963,6 +4975,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-72",
       "Artículo 72. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "chacinerias": [
@@ -5533,6 +5551,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "choza": [
@@ -5563,6 +5587,22 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "chuan": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "chisten": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

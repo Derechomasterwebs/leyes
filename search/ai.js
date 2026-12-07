@@ -6573,6 +6573,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones leves."
     ]
   ],
   "aitat": [
@@ -7587,6 +7599,20 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Área de Influencia Socioeconómica."
+    ]
+  ],
+  "ainsa": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ]
 };

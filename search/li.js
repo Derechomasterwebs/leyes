@@ -5971,6 +5971,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "libremente": [
@@ -24255,6 +24267,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title6",
+      "art-32",
+      "Artículo 32. Otras asociaciones."
     ]
   ],
   "limitada": [
@@ -32061,6 +32079,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2003-10297",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "limiten": [
@@ -36869,6 +36899,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-72-bis",
       "Artículo 72 bis. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title2",
+      "art-21",
+      "Artículo 21. Concepto y calificación."
     ]
   ],
   "liquidar": [
@@ -48391,6 +48427,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-29",
       "Artículo 29. Cese del Consejo de Gobierno y sus efectos"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-16",
+      "Artículo 16. Definición de los tipos de usos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title5",
+      "art-39",
+      "Artículo 39. Especial protección de los recursos turíst"
     ]
   ],
   "licitacion": [
@@ -54899,6 +54947,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-17",
+      "Artículo 17. Creación artística, promoción cultural e i"
     ]
   ],
   "litigiosas": [
@@ -65557,6 +65611,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-92",
       "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-36",
+      "Artículo 36. Derechos sobre los tejidos o muestras biol"
     ]
   ],
   "liquidadoras": [
@@ -68591,6 +68651,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-103",
       "Artículo 103. Enajenación de bienes litigiosos."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-81",
+      "Artículo 81. Bienes litigiosos."
     ]
   ],
   "litispendencia": [
@@ -69053,6 +69119,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-40",
       "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "liberacion": [
@@ -77251,6 +77323,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. La secretaría general."
+    ],
+    [
+      "BOE-A-2003-9101",
+      "title6",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "liquidan": [
@@ -79715,6 +79793,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-81",
+      "Artículo 81. Bienes litigiosos."
     ]
   ],
   "librador": [
@@ -80235,6 +80319,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-33",
       "Artículo 33. Deducciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
     ]
   ],
   "lisboa": [
@@ -81209,6 +81299,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Régimen de convivencia."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de convivencia."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title4",
+      "art-8",
+      "Artículo 8. Inscripción de los pactos de convivencia."
     ]
   ],
   "liberalizadoras": [
@@ -86561,6 +86663,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Régimen de convivencia."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de convivencia."
     ]
   ],
   "liberando": [
@@ -94957,6 +95065,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Instalaciones autorizadas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
     ]
   ],
   "limpiados": [
@@ -97841,6 +97955,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "ligamento": [
@@ -98153,6 +98273,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "liferos": [
@@ -99433,6 +99559,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-321",
       "Artículo 321. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lidie": [
@@ -100413,6 +100545,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-116",
       "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "limpiadores": [
@@ -100877,6 +101015,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lix": [
@@ -100897,6 +101041,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "liii": [
@@ -100911,6 +101061,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-269",
       "Artículo 269. Devengo."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lindero": [
@@ -102393,6 +102549,50 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "liquidase": [
+    [
+      "BOE-A-2003-8226",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ]
 };

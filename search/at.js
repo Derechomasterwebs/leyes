@@ -17051,6 +17051,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-49",
       "Artículo 49. Circunstancias mixtas."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "atribuir": [
@@ -25709,6 +25715,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas de protección de la información."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho al honor, a la intimidad y a la pro"
     ]
   ],
   "atmosferico": [
@@ -29475,6 +29487,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-74",
       "Artículo 74. Gestión de la Obra Social."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "atenuantes": [
@@ -34703,6 +34721,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title1",
+      "art-4",
+      "Artículo 4. Inventario."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-10",
+      "Artículo 10. Declaración."
     ]
   ],
   "ateniendo": [
@@ -35821,6 +35851,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión de Comunicación Institucional."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-10",
+      "Artículo 10. Presupuesto."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title4",
+      "art-17",
+      "Artículo 17. Presupuesto."
     ]
   ],
   "atravesar": [
@@ -39905,6 +39953,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title4",
+      "art-15-2",
+      "Artículo 15. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-7531",
+      "title3",
+      "art-27",
+      "Artículo 27. Competencias del Gobierno de La Rioja."
     ]
   ],
   "atmosferas": [
@@ -43903,6 +43975,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "atracadas": [
@@ -45659,6 +45737,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "atraer": [
@@ -46851,6 +46935,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-65",
+      "Artículo 65. Conciliación y subsanación."
     ]
   ],
   "atenderlas": [
@@ -47057,6 +47147,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title2",
+      "art-4",
+      "Artículo 4. Coordinación interdepartamental."
     ]
   ],
   "atraiga": [
@@ -47979,6 +48075,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-34",
+      "Artículo 34. Adscripción a otras administraciones."
     ]
   ],
   "ataque": [
@@ -48293,6 +48395,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de animales potencialmente p"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas a adoptar sobre la circulación de "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "aterrizaje": [
@@ -50841,6 +50967,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-40",
       "Artículo 40. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-23",
+      "Artículo 23. Sacrificio de animales recogidos."
     ]
   ],
   "aticos": [
@@ -51287,6 +51419,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-16",
+      "Artículo 16. Perros y gatos errantes."
     ]
   ],
   "atacados": [
@@ -52007,6 +52169,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-49",
       "Artículo 49. Adquisiciones onerosas de inmuebles y dere"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 3/2001, de "
     ]
   ],
   "atentados": [
@@ -53981,6 +54149,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-82",
       "Artículo 82. Contratos para la explotación de bienes pa"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-75",
+      "Artículo 75. De los contratos de explotación de bienes "
     ]
   ],
   "atado": [
@@ -56301,6 +56475,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Sacrificio y esterilización."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-48",
+      "Artículo 48. Condiciones de sacrificio de los animales "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "atmb": [

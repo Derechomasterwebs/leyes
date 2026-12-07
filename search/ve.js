@@ -25401,6 +25401,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-41",
+      "Artículo 41. Incumplimiento de las condiciones esencial"
     ]
   ],
   "veinticinco": [
@@ -28349,6 +28355,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. Amojonamiento."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencia."
     ]
   ],
   "vendra": [
@@ -38807,6 +38819,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "veintisiete": [
@@ -50553,6 +50571,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title6",
+      "art-47",
+      "Artículo 47. Lealtad y veracidad en la aportación de da"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico de las actividades turíst"
     ]
   ],
   "vencimientos": [
@@ -54735,6 +54765,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-40",
+      "Artículo 40. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "venga": [
@@ -58271,6 +58313,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-45",
       "Artículo 45. Información a los Consejeros Generales."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-17",
+      "Artículo 17. Información asistencial."
     ]
   ],
   "vencida": [
@@ -65791,6 +65839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "vegetales": [
@@ -67621,6 +67675,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitaciones a la venta."
     ]
   ],
   "vendidos": [
@@ -77711,6 +77777,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "venza": [
@@ -84005,6 +84077,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-37",
       "Artículo 37. Concepto."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "vegetacion": [
@@ -94395,6 +94473,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-17",
       "Artículo 17. Inicio del procedimiento de evaluación amb"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title2",
+      "art-4",
+      "Artículo 4. Análisis del riesgo."
     ]
   ],
   "venciese": [
@@ -95971,6 +96055,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Acuerdos y compromisos de solidaridad de es"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector y régimen de f"
     ]
   ],
   "vehiculares": [
@@ -97903,6 +97993,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-86",
       "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-69",
+      "Artículo 69. Pérdida de la condición de demanial."
     ]
   ],
   "venden": [
@@ -100863,6 +100959,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-47",
       "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-12",
+      "Artículo 12. Levantamiento de la confidencialidad en cu"
     ]
   ],
   "velez": [
@@ -101571,6 +101673,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "vector": [
@@ -102467,6 +102575,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "vejatorios": [
@@ -102625,6 +102739,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas de acción positiva para la superac"
     ]
   ],
   "vendedoras": [
@@ -103563,6 +103683,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "vecina": [
@@ -109473,6 +109599,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejecución de las funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "venales": [
@@ -109527,6 +109659,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-8",
       "Artículo 8. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title3",
+      "art-23",
+      "Artículo 23. Información epidemiológica."
     ]
   ],
   "verificaria": [
@@ -110107,6 +110245,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "veneguera": [
+    [
+      "BOE-A-2003-7684",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

@@ -15935,6 +15935,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Socios."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-31",
+      "Artículo 31. Cooperación con Hispanoamérica."
     ]
   ],
   "lamina": [
@@ -18503,6 +18509,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-63",
       "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ],
   "lapso": [
@@ -19331,6 +19343,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-51",
       "Artículo 51. Multa coercitiva."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-78",
+      "Artículo 78. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -25515,6 +25533,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-32",
       "Artículo 32. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de acción positiva para la asisten"
     ]
   ],
   "lavadero": [
@@ -29331,6 +29355,54 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ]
+  ],
+  "lagomorfa": [
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ]
+  ],
+  "lamerse": [
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ]
+  ],
+  "lanzuela": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lagueruela": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "labuerda": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "laspuna": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

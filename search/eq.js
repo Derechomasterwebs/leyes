@@ -15827,6 +15827,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-20",
       "Artículo 20. Vivienda pública de la Administración de l"
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title3",
+      "art-10",
+      "Artículo 10. Beneficios respecto a la función pública."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen de prestaciones sociales."
     ]
   ],
   "equipararse": [
@@ -20597,6 +20609,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-41",
+      "Artículo 41. Incumplimiento de las condiciones esencial"
     ]
   ],
   "equipan": [
@@ -21003,6 +21021,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
     ]
   ],
   "equipar": [
@@ -22615,6 +22639,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-8",
+      "Artículo 8. Plan rector de uso y gestión."
     ]
   ],
   "equivalga": [
@@ -23621,6 +23651,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
     ]
   ],
   "equiparse": [
@@ -24353,6 +24389,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "equidistribucion": [
@@ -25697,6 +25739,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-35",
+      "Artículo 35. Espectáculos ecuestres."
     ]
   ],
   "equipa": [
@@ -26741,6 +26789,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuerpo de Letrados."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
     ]
   ],
   "equipamien": [
@@ -26843,6 +26897,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-41",
       "Artículo 41. Régimen de dispensa."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-16",
+      "Artículo 16. Clases, categorías y distintivos."
     ]
   ],
   "equis": [

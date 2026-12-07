@@ -77,6 +77,12 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "title4",
       "art-54",
       "Artículo 54. Determinaciones sobre vivienda."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "vpij": [

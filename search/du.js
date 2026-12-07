@@ -6609,6 +6609,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-66",
+      "Artículo 66. Sanciones accesorias."
     ]
   ],
   "duradero": [
@@ -12033,6 +12039,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-17",
       "Artículo 17. Adopción de medidas cautelares en supuesto"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-51",
+      "Artículo 51. Medidas cautelares."
     ]
   ],
   "duodecima": [
@@ -14995,6 +15007,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-42",
       "Artículo 42. Decomisos."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-22",
+      "Artículo 22. Recuperación y cesión de animales abandona"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title6",
+      "art-60",
+      "Artículo 60. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-79",
+      "Artículo 79. Reglas generales en materia de decomisos."
     ]
   ],
   "duplicaran": [
@@ -16595,6 +16637,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y finalidad de la Mediación Famili"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-51",
+      "Artículo 51. Utilización de animales en procedimientos "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "duales": [
@@ -17605,6 +17659,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-18",
+      "Artículo 18. Destino de los animales de los centros de "
     ]
   ],
   "duplicandose": [
@@ -18599,6 +18665,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-77-bis",
       "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "dudarse": [

@@ -39451,6 +39451,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-66",
       "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos para la obtención de la licenci"
     ]
   ],
   "matadero": [
@@ -45735,6 +45741,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-48",
+      "Artículo 48. Condiciones de sacrificio de los animales "
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "mantendran": [
@@ -46965,6 +46983,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Combinaciones aleatorias."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación de empresas innovadoras de base t"
     ]
   ],
   "manifestar": [
@@ -62351,6 +62375,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-11",
       "Artículo 11. Causas de abstención."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-77",
+      "Artículo 77. Responsabilidad de las personas jurídicas."
     ]
   ],
   "mayorias": [
@@ -75057,6 +75087,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-28",
       "Artículo 28. Otros órganos."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title3",
+      "art-5",
+      "Artículo 5. Educación juvenil y formación para la parti"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title12",
+      "art-26",
+      "Artículo 26. Educación ambiental."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-31",
+      "Artículo 31. Cooperación con Hispanoamérica."
     ]
   ],
   "madrid": [
@@ -78727,6 +78775,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-39",
       "Artículo 39. Protección a las víctimas de malos tratos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de acción positiva para la asisten"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-11",
+      "Artículo 11. Confidencialidad de otros datos personales"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibición de malos tratos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "madres": [
@@ -83437,6 +83521,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-165",
       "Artículo 165. Modificación de la Ley 12/1999, de 15 de "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mantenidos": [
@@ -94763,6 +94853,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-191",
       "Artículo 191. Procedimiento para la reparcelación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "mandamientos": [
@@ -100395,6 +100491,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-66",
       "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "mapas": [
@@ -104103,6 +104205,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-35",
       "Artículo 35. Seguimiento e información sobre las actuac"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de acción positiva para la asisten"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-37",
+      "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "maria": [
@@ -106283,6 +106409,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title6",
+      "art-13",
+      "Artículo 13. Apoyo a la familia."
     ]
   ],
   "masiva": [
@@ -110779,6 +110917,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-33",
       "Artículo 33. Prescripción."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "mantenida": [
@@ -117561,6 +117705,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-39",
       "Artículo 39. Infracciones de los obligados a prestar co"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-74",
+      "Artículo 74. Circunstancias modificativas de la respons"
     ]
   ],
   "manuel": [
@@ -120685,6 +120835,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Mutualidades de previsión social."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "materializaciones": [
@@ -121841,6 +121997,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-46",
       "Artículo 46. Edificios e instalaciones colindantes con "
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de la comunicación comercial, "
     ]
   ],
   "madera": [
@@ -123189,6 +123351,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-70",
       "Artículo 70. Solicitud."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-14",
+      "Artículo 14. El Registro de Turismo de Navarra."
     ]
   ],
   "marcadores": [
@@ -131025,6 +131193,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibición de malos tratos."
     ]
   ],
   "manipular": [
@@ -131843,6 +132023,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-47",
+      "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "marquista": [
@@ -137241,6 +137433,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas higiénicas."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "manuscritos": [
@@ -137357,6 +137561,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
     ]
   ],
   "mandos": [
@@ -140225,6 +140435,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "maestras": [
@@ -140389,6 +140605,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan de Desarrollo Sostenible."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan director."
+    ],
+    [
+      "BOE-A-2003-1811",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan de desarrollo sostenible y programas "
     ]
   ],
   "masivos": [
@@ -141661,6 +141889,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "macroprudenciales": [
@@ -142585,6 +142819,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-18",
       "Artículo 18. Pérdida de la condición de entidad de volu"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "manipuladas": [
@@ -146547,6 +146787,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-40",
+      "Artículo 40. Cuidados sanitarios."
     ]
   ],
   "marcacion": [
@@ -147149,6 +147401,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificaciones de la Ley 2/1993, de 29 de o"
     ]
   ],
   "manchar": [
@@ -148599,6 +148857,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Directrices en planes y proyectos educativo"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de acción positiva en favor de la "
     ]
   ],
   "manteniendolos": [
@@ -152075,6 +152339,90 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "matea": [
@@ -153031,6 +153379,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento para el otorgamiento de lice"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "matricularan": [
@@ -154819,6 +155173,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-85",
       "Artículo 85. Integración en el Cuerpo de Profesores de "
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "mazarron": [
@@ -156681,6 +157041,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-55",
       "Artículo 55. Ejercicio de la actividad comercial."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-5",
+      "Artículo 5. Carnet de cuidador y manipulador de animale"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento de recogida y captura."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-28",
+      "Artículo 28. Comercio."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "marchar": [
@@ -156719,6 +157109,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "marcharan": [
@@ -156885,6 +157287,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-42",
       "Artículo 42. Medidas de protección en situaciones de ri"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "matanza": [
@@ -157013,6 +157421,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-48",
+      "Artículo 48. Condiciones de sacrificio de los animales "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-49",
+      "Artículo 49. Condiciones de sacrificio en explotaciones"
     ]
   ],
   "mantillos": [
@@ -157105,6 +157525,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación del personal docente."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-6",
+      "Artículo 6. Promoción y educación para la salud."
     ]
   ],
   "materializandose": [
@@ -158397,6 +158823,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-21",
       "Artículo 21. Los Cooperantes."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "marchena": [
@@ -160453,6 +160891,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
     ]
   ],
   "maximiza": [
@@ -162925,6 +163369,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones muy graves."
     ]
   ],
   "maderable": [
@@ -164031,6 +164499,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title7",
+      "art-65",
+      "Artículo 65. Fomento."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-39",
+      "Artículo 39. Fomento."
     ]
   ],
   "mandoles": [
@@ -164443,6 +164923,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "macael": [
@@ -164617,6 +165103,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "maltratara": [
@@ -165831,6 +166323,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Federaciones o asociaciones de Entidades Lo"
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title4",
+      "art-22",
+      "Artículo 22. La Conferencia de Consejos Sociales."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-19",
+      "Artículo 19. Empresa Pública «Ciudad Deportiva de la Co"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-20",
+      "Artículo 20. Integración en el Instituto Madrileño de l"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title8",
+      "art-22",
+      "Artículo 22. Régimen económico-presupuestario de la Uni"
     ]
   ],
   "masculinizadas": [
@@ -166177,6 +166693,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-12",
       "Artículo 12. Confidencialidad de otros datos personales"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-12",
+      "Artículo 12. Levantamiento de la confidencialidad en cu"
     ]
   ],
   "mainstreaming": [
@@ -166533,6 +167055,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-72",
       "Artículo 72. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "marcajes": [
@@ -167693,6 +168221,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title4",
+      "art-9",
+      "Artículo 9. Formación para el empleo."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-31",
+      "Artículo 31. Cooperación con Hispanoamérica."
     ]
   ],
   "machacar": [
@@ -168497,6 +169037,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "malabares": [
@@ -169583,6 +170129,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-93",
       "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de acción positiva para la asisten"
     ]
   ],
   "matabuena": [
@@ -169749,6 +170301,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-156",
       "Artículo 156. Polígonos o unidades de actuación con apr"
+    ]
+  ],
+  "manipuladoras": [
+    [
+      "BOE-A-2003-10531",
+      "title2",
+      "art-4",
+      "Artículo 4. Análisis del riesgo."
+    ]
+  ],
+  "matarifes": [
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-48",
+      "Artículo 48. Condiciones de sacrificio de los animales "
+    ]
+  ],
+  "maicas": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

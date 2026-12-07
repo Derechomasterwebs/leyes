@@ -4847,6 +4847,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-98",
       "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-quater",
+      "Artículo 18 quater. Registro de Comunicaciones de los S"
     ]
   ],
   "omfn": [

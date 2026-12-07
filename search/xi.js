@@ -1497,6 +1497,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-24",
       "Artículo 24. Empresas de juegos de azar en los Centros "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xiii": [
@@ -2213,6 +2219,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-22",
       "Artículo 22. Acoso por razón de sexo o acoso sexual en "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xiphias": [
@@ -2457,6 +2469,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-24",
       "Artículo 24. Empresas de juegos de azar en los Centros "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "xinzo": [

@@ -3603,6 +3603,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-19-bis",
       "Artículo 19 bis. Información necesaria en la oferta com"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "optimizacion": [
@@ -19599,6 +19605,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-161",
       "Artículo 161. Actuación en caso de vencimiento del plaz"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "optar": [
@@ -34415,6 +34427,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-145",
       "Artículo 145. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "oportunamente": [
@@ -38619,6 +38637,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "optativo": [
@@ -45235,6 +45265,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "oponibles": [
@@ -47375,6 +47411,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "opcionales": [
@@ -48071,6 +48113,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Transparencia en el ciclo urbano del agua."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title5",
+      "art-39",
+      "Artículo 39. Constancia documental del proceso sanitari"
     ]
   ],
   "optoacoplador": [
@@ -48177,6 +48225,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-111",
       "Artículo 111. Redes de aprendizaje permanente."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "operada": [
@@ -49713,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Protección de la víctima en los procedimie"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Asesor."
     ]
   ],
   "opuesta": [
@@ -50213,6 +50273,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "optimistas": [

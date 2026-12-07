@@ -14599,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-29",
+      "Artículo 29. Cooperación internacional."
     ]
   ],
   "abandona": [
@@ -32475,6 +32481,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibición de malos tratos."
     ]
   ],
   "absolutos": [
@@ -44907,6 +44925,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-48",
       "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-15",
+      "Artículo 15. Visado."
     ]
   ],
   "absolucion": [
@@ -46377,6 +46401,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-20",
       "Artículo 20. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-12",
+      "Artículo 12. Levantamiento de la confidencialidad en cu"
     ]
   ],
   "abstendra": [
@@ -52071,6 +52101,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title5",
+      "art-39",
+      "Artículo 39. Constancia documental del proceso sanitari"
     ]
   ],
   "abrevadero": [
@@ -57927,6 +57963,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-30-bis",
       "Artículo 30 bis. Títulos habilitantes y prestación del "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "abanico": [
@@ -62425,6 +62467,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias del Gobierno de Navarra."
     ]
   ],
   "abonandoseles": [
@@ -62835,6 +62883,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-24",
       "Artículo 24. Deber de información."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-37",
+      "Artículo 37. Concepto y principios generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-38",
+      "Artículo 38. Condiciones generales de conducción y esta"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-41",
+      "Artículo 41. Responsabilidad de los productores."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title8",
+      "art-37",
+      "Artículo 37. Información."
     ]
   ],
   "abandonada": [
@@ -63869,6 +63947,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-43",
       "Artículo 43. Traslado por causa de salud."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-15",
+      "Artículo 15. Integración en la plantilla del personal l"
     ]
   ],
   "abocadas": [
@@ -64511,6 +64595,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "abstracto": [
@@ -64983,6 +65073,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-15",
       "Artículo 15. Medida provisional de inmovilización de lo"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "abolida": [
@@ -66033,6 +66129,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-15",
+      "Artículo 15. Animales errantes."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-20",
+      "Artículo 20. Vigilancia y control de animales potencial"
     ]
   ],
   "abatidas": [
@@ -68639,6 +68747,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-42",
+      "Artículo 42. Transporte."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-10",
+      "Artículo 10. Transporte de animales."
     ]
   ],
   "abrirles": [
@@ -69399,6 +69519,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "abizanda": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

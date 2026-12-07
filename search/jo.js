@@ -3783,6 +3783,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-11",
       "Artículo 11. Patrimonio computable de la unidad familia"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-11",
+      "Artículo 11. Rendimientos del patrimonio y custodia de "
     ]
   ],
   "joyeria": [
@@ -4277,6 +4283,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-168",
       "Artículo 168. Exención."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "jojoba": [
@@ -4917,6 +4929,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ]
+  ],
+  "josa": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

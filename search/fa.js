@@ -35729,6 +35729,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "fabricacion": [
@@ -41681,6 +41687,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-40",
       "Artículo 40. Otras funciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "facilmente": [
@@ -68133,6 +68151,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-72",
       "Artículo 72. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "faltaran": [
@@ -73573,6 +73597,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Las bibliotecas de centros de enseñanza no"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-30",
+      "Artículo 30. Recursos sociales."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-12",
+      "Artículo 12. Conceptos."
     ]
   ],
   "favorecen": [
@@ -77555,6 +77591,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "fallecido": [
@@ -85147,6 +85189,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-15",
+      "Artículo 15. Prevención y atención sanitaria integral."
     ]
   ],
   "fabrique": [
@@ -89241,6 +89289,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "favorecedora": [
@@ -89699,6 +89759,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "factoria": [
@@ -90813,6 +90879,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-116",
       "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "faltara": [
@@ -91103,6 +91175,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-63",
       "Artículo 63. Transmisión de la concesión."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title4",
+      "art-41",
+      "Artículo 41. Criterios generales."
     ]
   ],
   "falsean": [
@@ -92245,6 +92323,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-38",
       "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-17",
+      "Artículo 17. Creación artística, promoción cultural e i"
     ]
   ],
   "facto": [
@@ -93585,6 +93669,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-15",
       "Artículo 15. Derechos relacionados con el respeto a la "
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-28",
+      "Artículo 28. Respeto a las decisiones adoptadas sobre l"
     ]
   ],
   "facultando": [
@@ -93799,6 +93889,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas en el ámbito de los medios de comun"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "fallecieran": [
@@ -94377,6 +94473,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-54",
       "Artículo 54. Centros penitenciarios."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
     ]
   ],
   "farmacologicas": [
@@ -94541,6 +94643,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de actuación."
     ]
   ],
   "fasciculo": [
@@ -94799,6 +94907,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-49",
+      "Artículo 49. Calificación de las infracciones."
     ]
   ],
   "falsificada": [
@@ -95621,6 +95735,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-83",
+      "Artículo 83. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "falleciese": [
@@ -95701,6 +95821,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "fallecio": [
@@ -95769,6 +95895,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "faitanar": [
@@ -98043,6 +98175,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "fasnia": [
@@ -99511,6 +99649,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "facul": [
@@ -100577,6 +100721,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-78",
       "Artículo 78. Convenios de reforestación."
+    ]
+  ],
+  "faio": [
+    [
+      "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fanlo": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "facturarlos": [
+    [
+      "BOE-A-2003-5702",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones de las empresas turísticas."
     ]
   ]
 };

@@ -38037,6 +38037,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Derechos."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-24",
+      "Artículo 24. Del ejercicio de las profesiones colegiada"
     ]
   ],
   "sigilo": [
@@ -46255,6 +46261,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-14",
       "Artículo 14. De la relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-9",
+      "Artículo 9. El Presidente."
     ]
   ],
   "similares": [
@@ -60107,6 +60119,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-37",
       "Artículo 37. Relaciones con el Parlamento de las Illes "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "silvicultura": [
@@ -60688,6 +60706,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2003-9511",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-1811",
       "title1",
       "art-1",
       "Artículo 1. Declaración de espacio protegido y finalida"
@@ -76537,6 +76567,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-138",
       "Artículo 138. Régimen de las variaciones de los presupu"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-10",
+      "Artículo 10. Del Ente Público de Servicios Tributarios "
     ]
   ],
   "sitos": [
@@ -77085,6 +77121,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-50",
       "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias sobre centros y titulaciones."
     ]
   ],
   "sirvieren": [
@@ -80593,6 +80635,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "sientan": [
@@ -84565,6 +84613,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-6",
+      "Artículo 6. Constitución de la servidumbre forzosa y de"
     ]
   ],
   "sinteticas": [
@@ -88117,6 +88171,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-84",
       "Artículo 84. Fines preferentes."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "significara": [
@@ -88371,6 +88431,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Órganos competentes para la adscripción y "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-30",
+      "Artículo 30. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "sinteticos": [
@@ -89845,6 +89911,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-104",
       "Artículo 104. Enajenación de bienes inmuebles y derecho"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-35",
+      "Artículo 35. Mutaciones demaniales. Concepto y clases."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "simulaciones": [
@@ -90373,6 +90451,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-19",
       "Artículo 19. Plan de Estadística de Extremadura."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title3",
+      "art-6",
+      "Artículo 6. Estrategia Regional de I + D + I."
     ]
   ],
   "sistematicas": [
@@ -95961,6 +96045,84 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-80",
       "Artículo 80. Registro de Cooperativas, Empresas e Indus"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "silicatos": [
@@ -102805,6 +102967,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Calidad agroalimentaria."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title2",
+      "art-4",
+      "Artículo 4. Coordinación interdepartamental."
     ]
   ],
   "sinac": [
@@ -105641,6 +105809,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-64",
       "Artículo 64. Plan estratégico y planes de actuación en "
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "simplificadora": [
@@ -106029,6 +106203,22 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-80",
       "Artículo 80. Uso común especial."
+    ]
+  ],
+  "sisones": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "singra": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

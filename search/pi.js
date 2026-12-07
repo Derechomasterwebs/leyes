@@ -3783,6 +3783,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-57",
       "Artículo 57. Causas de cese."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de las licencias de autot"
     ]
   ],
   "pierdan": [
@@ -4337,6 +4343,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-90",
       "Artículo 90. Servicios especiales."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-69",
+      "Artículo 69. Pérdida de la condición de demanial."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title3",
+      "art-7",
+      "Artículo 7. Mandato de los vocales."
     ]
   ],
   "piden": [
@@ -10199,6 +10217,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-81",
       "Artículo 81. De la proyección exterior de Arán."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "piscicola": [
@@ -12489,6 +12513,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title5",
+      "art-45",
+      "Artículo 45. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "pivat": [
@@ -22469,6 +22505,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-35",
+      "Artículo 35. Espectáculos ecuestres."
     ]
   ],
   "pinoso": [
@@ -27659,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y excepciones."
     ]
   ],
   "pintar": [
@@ -28175,6 +28223,90 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector y régimen de f"
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-8",
+      "Artículo 8. La Dirección."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-9",
+      "Artículo 9. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Asesor."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-11",
+      "Artículo 11. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-12",
+      "Artículo 12. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de personal."
     ]
   ],
   "pins": [
@@ -28595,6 +28727,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-9",
+      "Artículo 9. El Consejo Asesor."
     ]
   ],
   "piscivoras": [

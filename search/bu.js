@@ -11379,6 +11379,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-4503",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "buscando": [
@@ -12197,6 +12203,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-20",
       "Artículo 20. Espacios de gestión integrada."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Funcionamiento del Consejo de Dirección."
     ]
   ],
   "buscaran": [
@@ -12485,6 +12497,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-35",
+      "Artículo 35. Advertencia acerca de procedimientos exper"
     ]
   ],
   "buger": [
@@ -12911,6 +12929,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-79-septies",
       "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "burgos": [
@@ -13264,6 +13288,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
     ],
     [
       "BOE-A-2004-19124",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1915",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1917",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -16517,6 +16559,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-19",
       "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title7",
+      "art-15",
+      "Artículo 15. Prevención y atención sanitaria integral."
     ]
   ],
   "built": [
@@ -17153,6 +17201,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "buscandose": [
@@ -17211,6 +17265,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "burbaguena": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "buerda": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

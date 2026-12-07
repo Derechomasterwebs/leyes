@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxxiv": [
@@ -43,6 +49,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxv": [
@@ -57,6 +69,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxiii": [
@@ -65,6 +83,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxvii": [
@@ -87,6 +111,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxiv": [
@@ -95,6 +125,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxiv": [
@@ -103,6 +139,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxix": [
@@ -119,6 +161,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxii": [
@@ -133,6 +181,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxxii": [
@@ -155,6 +209,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxxix": [
@@ -177,6 +237,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxvi": [
@@ -185,6 +251,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxv": [
@@ -193,6 +265,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxxv": [
@@ -215,6 +293,12 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "lxxxvi": [
@@ -267,6 +351,14 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ]
+  ],
+  "lxxiii": [
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ]
 };

@@ -2875,6 +2875,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-92",
       "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Funciones."
     ]
   ],
   "europeos": [
@@ -4855,6 +4867,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "eutanasia": [
@@ -7707,6 +7725,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-10",
       "Artículo 10. Convenios marco de colaboración."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "eurosistema": [
@@ -10807,6 +10831,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-58",
+      "Artículo 58. Comités éticos de experimentación animal."
     ]
   ],
   "eudravigilance": [
@@ -11661,6 +11691,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-70",
       "Artículo 70. Principios generales."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de biblioteca pública."
     ]
   ],
   "eupl": [
@@ -11889,6 +11925,20 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ]
+  ],
+  "eutanasicamente": [
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-20",
+      "Artículo 20. Abandono y recogida."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-80",
+      "Artículo 80. Decomiso de animales."
     ]
   ]
 };

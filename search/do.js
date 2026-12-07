@@ -25755,6 +25755,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-50",
+      "Artículo 50. Condiciones del sacrificio domiciliario."
     ]
   ],
   "dotados": [
@@ -29677,6 +29683,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-37",
+      "Artículo 37. Concepto y principios generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-49",
+      "Artículo 49. Condiciones de sacrificio en explotaciones"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-51",
+      "Artículo 51. Utilización de animales en procedimientos "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-58",
+      "Artículo 58. Comités éticos de experimentación animal."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-8",
+      "Artículo 8. Enfermos terminales."
     ]
   ],
   "domestico": [
@@ -44405,6 +44453,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "donativos": [
@@ -45139,6 +45193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen económico."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
     ]
   ],
   "documenten": [
@@ -45693,6 +45753,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-31",
       "Artículo 31. Elevación a escritura pública, inscripción"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
     ]
   ],
   "dominante": [
@@ -53953,6 +54019,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-45",
       "Artículo 45. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-28",
+      "Artículo 28. Afectación presunta."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "donatario": [
@@ -54887,6 +54965,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-29",
       "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-20",
+      "Artículo 20. Albergues turísticos."
     ]
   ],
   "donado": [
@@ -56357,6 +56441,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-10",
+      "Artículo 10. Ejercicio de las facultades y funciones do"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-26",
+      "Artículo 26. Afectación expresa."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-30",
+      "Artículo 30. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-36",
+      "Artículo 36. Mutación demanial interna."
     ]
   ],
   "documentes": [
@@ -59489,6 +59597,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-36",
       "Artículo 36. Personación de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas de acción positiva para la concili"
     ]
   ],
   "donantes": [
@@ -61137,6 +61251,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-111",
       "Artículo 111. Autorizaciones y compromisos de gastos co"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a un alojamiento adecuado."
     ]
   ],
   "dor": [
@@ -64871,6 +64991,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-14",
       "Artículo 14. Otras aportaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "domain": [
@@ -65997,6 +66129,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Potenciación de la investigación sobre la "
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-13",
+      "Artículo 13. Formación."
     ]
   ],
   "dominios": [
@@ -66875,6 +67013,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-39",
       "Artículo 39. Prestación periódica para mujeres que sufr"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dozava": [
@@ -68131,6 +68275,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "dotarlo": [
@@ -70061,6 +70211,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "donar": [
@@ -70159,6 +70321,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-32",
       "Artículo 32. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-55",
+      "Artículo 55. Especies animales utilizadas en experiment"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "donador": [
@@ -71149,6 +71323,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "documentarla": [
@@ -72485,6 +72665,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "dose": [
@@ -72799,6 +72985,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "dogo": [

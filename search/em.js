@@ -3045,6 +3045,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-50",
       "Artículo 50. Objeto de la coordinación."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimiento administrativo y órganos com"
     ]
   ],
   "empresario": [
@@ -27293,6 +27299,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos de los profesionales de los servic"
+    ],
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "empresarios": [
@@ -29061,6 +29085,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-55",
       "Artículo 55. Realización de estudios y publicidad de su"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de sacrificio."
     ]
   ],
   "embutida": [
@@ -35891,6 +35921,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
     ]
   ],
   "empleara": [
@@ -43639,6 +43675,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-61",
       "Artículo 61. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
     ]
   ],
   "embriaguez": [
@@ -56481,6 +56523,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Nombramiento, mandato y cese de miembros."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-53",
+      "Artículo 53. Prescripción."
     ]
   ],
   "emiten": [
@@ -69811,6 +69859,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "empadronamiento": [
@@ -71161,6 +71215,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-83",
       "Artículo 83. Procedimiento de creación."
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos personales."
     ]
   ],
   "emanar": [
@@ -72819,6 +72879,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-37",
+      "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "emblema": [
@@ -76449,6 +76521,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Eficacia del documento de instrucciones pre"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-33",
+      "Artículo 33. Consentimiento informado."
     ]
   ],
   "empadronado": [
@@ -76655,6 +76733,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de los titulares."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "embotellado": [
@@ -79519,6 +79603,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-71",
       "Artículo 71. De las licencias administrativas y del exa"
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos personales."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-28",
+      "Artículo 28. Respeto a las decisiones adoptadas sobre l"
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos personales."
     ]
   ],
   "emplazando": [
@@ -82261,6 +82363,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-41",
       "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de acción positiva para la promoci"
     ]
   ],
   "emigracion": [
@@ -83829,6 +83937,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-25",
       "Artículo 25. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title4",
+      "art-28",
+      "Artículo 28. Respeto a las decisiones adoptadas sobre l"
     ]
   ],
   "empatica": [
@@ -88391,6 +88505,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-55",
       "Artículo 55. Asociaciones infantiles y juveniles."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title1",
+      "art-5",
+      "Artículo 5. Aplicación favorable a la información y dec"
     ]
   ],
   "emprenderse": [
@@ -92627,6 +92747,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-24",
+      "Artículo 24. Modalidades y clasificación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "empriu": [
@@ -92997,6 +93129,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Funciones de la Dirección."
     ]
   ],
   "empre": [
@@ -93609,6 +93747,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-36",
       "Artículo 36. Voto por correspondencia."
+    ]
+  ],
+  "employment": [
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ]
 };

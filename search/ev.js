@@ -19335,6 +19335,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Acciones de la administración."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title9",
+      "art-102",
+      "Artículo 102. Calificación de las infracciones."
     ]
   ],
   "evaluarse": [
@@ -24437,6 +24443,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-251",
       "Artículo 251."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias en materia de asistencia a la"
     ]
   ],
   "evacuaran": [
@@ -26957,6 +26969,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "evidencias": [
@@ -33265,6 +33283,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-31",
       "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Consulta potestativa previa de adecuac"
     ]
   ],
   "evaluativa": [
@@ -34935,6 +34959,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-37",
+      "Artículo 37. Concepto y principios generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-49",
+      "Artículo 49. Condiciones de sacrificio en explotaciones"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "evacuo": [
@@ -37203,6 +37245,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-71",
       "Artículo 71. Medidas en evitación de perjuicios a perso"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibición de malos tratos."
     ]
   ],
   "evolucione": [

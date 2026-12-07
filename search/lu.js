@@ -7335,6 +7335,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-19",
       "Artículo 19. Entidades Colaboradoras."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title6",
+      "art-32",
+      "Artículo 32. Otras asociaciones."
     ]
   ],
   "lubricantes": [
@@ -9403,6 +9409,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-43",
       "Artículo 43. Liquidación."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
     ]
   ],
   "luminica": [
@@ -10591,6 +10609,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-18",
       "Artículo 18. Tipificación."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación, fines y participación."
     ]
   ],
   "lucernarios": [
@@ -11095,6 +11119,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicios de carácter general."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-19",
+      "Artículo 19. Usos autorizables."
     ]
   ],
   "ludicas": [
@@ -11415,6 +11445,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación del Índice General."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-31",
+      "Artículo 31. Agrupaciones zoológicas lúdicas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "lujo": [
@@ -12019,6 +12067,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos reconocidos a las personas físicas"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "lusitania": [
@@ -13221,6 +13275,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones del museo."
     ]
   ],
   "lumbreras": [

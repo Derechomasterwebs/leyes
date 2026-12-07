@@ -30775,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-3",
+      "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
     ]
   ],
   "gaseosas": [
@@ -41941,6 +41947,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-54",
+      "Artículo 54. Alojamiento y personal."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gardunas": [
@@ -42283,6 +42301,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Inmersión, traslado y suelta de especie"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "garantizandoles": [
@@ -43821,6 +43845,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-9",
+      "Artículo 9. Cesión y venta de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-12",
+      "Artículo 12. Identificación y censo de animales de comp"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-16",
+      "Artículo 16. Perros y gatos errantes."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-17",
+      "Artículo 17. Centros de depósito de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-18",
+      "Artículo 18. Destino de los animales de los centros de "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de gatos errantes que vivan en gru"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones leves."
     ]
   ],
   "gala": [
@@ -46071,6 +46149,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "ganen": [
@@ -47001,6 +47085,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Limitación de la actividad de sociedades ga"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-24",
+      "Artículo 24. Modalidades y clasificación."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "gastadores": [
@@ -47517,6 +47613,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "garantizo": [
@@ -47907,6 +48009,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-32",
+      "Artículo 32. Normas generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones muy graves."
     ]
   ],
   "garse": [

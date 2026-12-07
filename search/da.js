@@ -13335,6 +13335,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-12",
       "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Consejo Rector."
     ]
   ],
   "danoso": [
@@ -14731,6 +14737,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-80",
+      "Artículo 80. Decomiso de animales."
     ]
   ],
   "dandosele": [
@@ -16449,6 +16461,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-38",
       "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title5",
+      "art-47",
+      "Artículo 47. De los ayunta mientos."
     ]
   ],
   "dacion": [
@@ -17015,6 +17033,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-60",
       "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-47",
+      "Artículo 47. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de elaboración y aprobación."
     ]
   ],
   "danosa": [
@@ -18241,6 +18271,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "danando": [
@@ -20775,6 +20811,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-96",
       "Artículo 96. Indemnización de daños y perjuicios."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "damasquinados": [

@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
     ]
   ],
   "kilogramos": [

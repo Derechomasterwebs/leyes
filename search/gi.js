@@ -3283,6 +3283,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-9",
+      "Artículo 9. El Consejo Asesor."
     ]
   ],
   "giran": [
@@ -4971,6 +4983,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "gistain": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

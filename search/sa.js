@@ -20815,6 +20815,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-27",
       "Artículo 27. Animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-20",
+      "Artículo 20. Abandono y recogida."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-23",
+      "Artículo 23. Sacrificio de animales recogidos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-40",
+      "Artículo 40. Cuidados sanitarios."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-49",
+      "Artículo 49. Condiciones de sacrificio en explotaciones"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-80",
+      "Artículo 80. Decomiso de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-13",
+      "Artículo 13. Vacunación, tratamiento sanitario y sacrif"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-45",
+      "Artículo 45. Sanciones accesorias."
     ]
   ],
   "sacrificio": [
@@ -25365,6 +25413,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sanitaria": [
@@ -44459,6 +44519,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-129",
       "Artículo 129. Usos industriales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title3",
+      "art-19",
+      "Artículo 19. Intervenciones específicas."
     ]
   ],
   "salvaguardando": [
@@ -45839,6 +45917,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "saldos": [
@@ -52691,6 +52787,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "sabia": [
@@ -55067,6 +55169,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "salvoconductos": [
@@ -60789,6 +60897,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-76",
       "Artículo 76. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-43",
+      "Artículo 43. Prescripción de las infracciones."
     ]
   ],
   "salvado": [
@@ -64477,6 +64591,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Imparcialidad y neutralidad."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-57",
+      "Artículo 57. Procedimientos de experimentación."
     ]
   ],
   "sancionarla": [
@@ -66311,6 +66431,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "sacas": [
@@ -67339,6 +67465,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "satisficiera": [
@@ -67365,6 +67497,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificación de la Orden de 27 de junio de "
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-45-bis",
+      "Artículo 45 bis. Inmovilización."
     ]
   ],
   "sacros": [
@@ -68919,6 +69057,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-21",
       "Artículo 21. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-11",
+      "Artículo 11. Sanciones."
     ]
   ],
   "sanos": [
@@ -69269,6 +69413,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-43",
+      "Artículo 43. Condiciones del transporte, de los medios "
     ]
   ],
   "sanas": [
@@ -70979,6 +71129,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title5",
+      "art-39",
+      "Artículo 39. Especial protección de los recursos turíst"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-42",
+      "Artículo 42. Fomento."
     ]
   ],
   "sargento": [
@@ -73501,6 +73663,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1915",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "satisfaciendose": [
@@ -73987,6 +74167,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-161",
       "Artículo 161. Administración y gestión."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title8",
+      "art-22",
+      "Artículo 22. Régimen económico-presupuestario de la Uni"
     ]
   ],
   "salvada": [
@@ -75963,6 +76149,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-54",
       "Artículo 54. Comisión de caza mayor y homologación de t"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salmo": [
@@ -78953,6 +79145,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-32",
       "Artículo 32. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "sacrifico": [
@@ -80687,6 +80885,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-90",
       "Artículo 90. Especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "sacrificarlos": [
@@ -80731,6 +80935,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Internamiento o aislamiento de animales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-28",
+      "Artículo 28. Comercio."
     ]
   ],
   "sacando": [
@@ -81077,6 +81293,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones de los comerciantes u operado"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-23",
+      "Artículo 23. Sacrificio de animales recogidos."
     ]
   ],
   "satisficiere": [
@@ -85439,6 +85661,46 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "salz": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "samper": [
+    [
+      "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "saldon": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sandoval": [
+    [
+      "BOE-A-2003-4507",
+      "title6",
+      "art-20",
+      "Artículo 20. Integración en el Instituto Madrileño de l"
+    ]
+  ],
+  "salcedillo": [
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

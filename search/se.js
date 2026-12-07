@@ -6963,6 +6963,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-33",
       "Artículo 33. Recursos económicos de los órganos de gest"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-9",
+      "Artículo 9. Autonomía patrimonial de las Cortes Valenci"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title2",
+      "art-11",
+      "Artículo 11. De las funciones y obligaciones."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title5",
+      "art-11",
+      "Artículo 11. Recursos económicos."
     ]
   ],
   "sector": [
@@ -35101,6 +35119,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-74-septies",
       "Artículo 74 septies. Modificación, supresión o fusión d"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-septies",
+      "Artículo 18 septies. Especificaciones técnicas de los v"
     ]
   ],
   "sexual": [
@@ -39457,6 +39481,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2003-1813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "separar": [
@@ -62235,6 +62265,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al acompañamiento."
     ]
   ],
   "sesgos": [
@@ -88987,6 +89023,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalización e informes."
     ]
   ],
   "senalizada": [
@@ -89259,6 +89301,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-21",
+      "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-22",
+      "Artículo 22. Señalización."
     ]
   ],
   "separadas": [
@@ -101265,6 +101319,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-20",
       "Artículo 20. De los enclavados."
+    ],
+    [
+      "BOE-A-2003-10622",
+      "title1",
+      "art-9",
+      "Artículo 9. Verificación y control."
     ]
   ],
   "serian": [
@@ -111033,6 +111093,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-49",
       "Artículo 49. Concesiones de dominio público portuario p"
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title4",
+      "art-10",
+      "Artículo 10. Personal al servicio del Instituto."
     ]
   ],
   "seguidos": [
@@ -127641,6 +127707,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas higiénicas."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ],
   "sendos": [
@@ -127961,6 +128039,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Producción propia."
+    ],
+    [
+      "BOE-A-2003-10080",
+      "title1",
+      "articulo-unico-composicion-del-consejo-navarro-asesor-de-com",
+      "Artículo único. Composición del Consejo Navarro Asesor "
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title2",
+      "art-10",
+      "Artículo 10. Declaración."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Asesor de Ciencia y Tecnología."
     ]
   ],
   "seleccionaran": [
@@ -129417,6 +129513,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de demarcaciones territoriale"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title6",
+      "art-80",
+      "Artículo 80. Enajenabilidad de los bienes de dominio pr"
     ]
   ],
   "segregarse": [
@@ -138995,6 +139097,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Limpieza viaria."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "seco": [
@@ -140539,6 +140653,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-71",
+      "Artículo 71. Sanciones pecuniarias."
     ]
   ],
   "separen": [
@@ -151207,6 +151327,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
     ]
   ],
   "sebc": [
@@ -155159,6 +155321,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1915",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1916",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-1917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "semaforico": [
@@ -157579,6 +157759,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-30",
+      "Artículo 30. Agrupaciones zoológicas de animales de fau"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-69",
+      "Artículo 69. Infracciones graves."
     ]
   ],
   "sead0412": [
@@ -159323,6 +159515,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-32",
       "Artículo 32. Usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
     ]
   ],
   "senalandole": [
@@ -161121,6 +161319,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-36",
       "Artículo 36. Criterios generales de actuación."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos generales de la política de desar"
     ]
   ],
   "sentiran": [
@@ -161743,6 +161947,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "semisilvestres": [
@@ -169779,6 +169989,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-35",
       "Artículo 35. Órgano unipersonal."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "senia": [
@@ -170545,6 +170761,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "semiexcavadas": [
@@ -172561,6 +172783,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. El Plan Director de Cooperación: elaboració"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title14",
+      "art-30",
+      "Artículo 30. Cooperación con la Unión Europea."
     ]
   ],
   "separandolo": [
@@ -173837,6 +174065,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-49",
       "Artículo 49. Supuestos de concesión."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-40",
+      "Artículo 40. Cuidados sanitarios."
     ]
   ],
   "sepad": [
@@ -174139,6 +174373,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Los planes específicos."
+    ]
+  ],
+  "services": [
+    [
+      "BOE-A-2003-8798",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ]
 };

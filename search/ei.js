@@ -1043,6 +1043,18 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title2",
+      "art-9",
+      "Artículo 9. Titularidad."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title5",
+      "art-46",
+      "Artículo 46. De los consejos insulares."
     ]
   ],
   "einecs": [

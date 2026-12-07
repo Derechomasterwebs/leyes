@@ -4847,6 +4847,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-98",
       "Artículo 98. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-70",
+      "Artículo 70. Adquisición preferente."
     ]
   ],
   "erupciones": [
@@ -10261,6 +10267,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-10",
       "Artículo 10. Control e inspección."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-15",
+      "Artículo 15. Animales errantes."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-16",
+      "Artículo 16. Perros y gatos errantes."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-17",
+      "Artículo 17. Centros de depósito de animales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-19",
+      "Artículo 19. Control de gatos errantes que vivan en gru"
     ]
   ],
   "errante": [
@@ -10287,6 +10323,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-25",
       "Artículo 25. Entidades colaboradoras de protección anim"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-15",
+      "Artículo 15. Animales errantes."
     ]
   ],
   "ergonomicas": [

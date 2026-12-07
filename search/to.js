@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-19",
       "Artículo 19. La junta directiva."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title2",
+      "art-8",
+      "Artículo 8. Estructura y Funcionamiento."
     ]
   ],
   "totalidad": [
@@ -14777,6 +14783,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-33",
       "Artículo 33. Retención temporal."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-7",
+      "Artículo 7. Decomisos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y excepciones."
     ]
   ],
   "totalitarismos": [
@@ -21729,6 +21747,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-23",
+      "Artículo 23. Licencia y limitaciones de tenencia de per"
     ]
   ],
   "toga": [
@@ -22633,6 +22657,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "toxico": [
@@ -22827,6 +22857,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-2",
+      "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
     ]
   ],
   "tormentas": [
@@ -23641,6 +23677,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-72",
       "Artículo 72. Tipo impositivo y cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "toponimia": [
@@ -25525,6 +25567,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de vigilancia especial."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "totalizacion": [
@@ -29547,6 +29595,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "tomarlos": [
@@ -30663,6 +30723,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-249",
       "Artículo 249. Responsables."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title4",
+      "art-26",
+      "Artículo 26. Sujetos responsables."
     ]
   ],
   "tomate": [
@@ -31855,6 +31921,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title4",
+      "art-33",
+      "Artículo 33. Espectáculos taurinos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y excepciones."
     ]
   ],
   "totalizadas": [
@@ -33335,6 +33413,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "torremolinos": [
@@ -34927,6 +35011,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title17",
       "art-28-10",
       "Artículo 28. Masas de agua sobre las que se plantean nu"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "toracica": [
@@ -35665,6 +35755,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-85",
       "Artículo 85. Integración en el Cuerpo de Profesores de "
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "torrelaguna": [
@@ -36217,6 +36313,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "torilero": [
@@ -36941,6 +37043,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-156",
       "Artículo 156. Medidas especiales en competiciones o enc"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "torniquetes": [
@@ -37079,6 +37187,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "torroella": [
@@ -37109,6 +37223,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "torrecillas": [
@@ -38425,6 +38545,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-43",
       "Artículo 43. Operadores con posición de dominio o influ"
+    ]
+  ],
+  "torla": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "toril": [
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tosos": [
+    [
+      "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

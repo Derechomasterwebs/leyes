@@ -631,6 +631,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-66",
       "Artículo 66. Promoción de actividades feriales."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-50",
+      "Artículo 50. Competencia."
+    ],
+    [
+      "BOE-A-2003-5701",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-18",
+      "Artículo 18. Deportes."
     ]
   ],
   "ceuta": [
@@ -19909,6 +19927,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-8525",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de la política de des"
     ]
   ],
   "certificara": [
@@ -20505,6 +20529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-80",
       "Artículo 80. Procedimiento aplicable a los instrumentos"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "certificar": [
@@ -28281,6 +28311,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-112",
       "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesiones gratuitas de propiedad de bienes "
     ]
   ],
   "celeridad": [
@@ -34477,6 +34513,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. Registro."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title2",
+      "art-10",
+      "Artículo 10. Nombramiento de los vocales del Consejo So"
     ]
   ],
   "cerradas": [
@@ -37959,6 +38001,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-48",
       "Artículo 48. Comisión gestora en casos de incorporación"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title3",
+      "art-16",
+      "Artículo 16. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title3",
+      "art-16",
+      "Artículo 16. Vicepresidentes."
     ]
   ],
   "cesado": [
@@ -48777,6 +48831,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Del Sistema Estadístico de Extremadura"
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Condiciones de prestación del servicio"
     ]
   ],
   "certificarse": [
@@ -52911,6 +52971,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. De las declaraciones responsables."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-47",
+      "Artículo 47. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "cedulas": [
@@ -58733,6 +58799,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "cesionarios": [
@@ -59557,6 +59629,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-17",
+      "Artículo 17. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesiones gratuitas de uso de bienes inmueb"
     ]
   ],
   "cedan": [
@@ -60003,6 +60087,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-30",
       "Artículo 30. Liquidación y extinción."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-44",
+      "Artículo 44. Cesiones administrativas."
     ]
   ],
   "cero": [
@@ -64187,6 +64277,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-27",
       "Artículo 27. Declaraciones censales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-15",
+      "Artículo 15. Censos municipales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
     ]
   ],
   "centrara": [
@@ -68075,6 +68177,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Registro Central de Animales de Compañía."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-15",
+      "Artículo 15. Censos municipales."
     ]
   ],
   "centrarse": [
@@ -70029,6 +70137,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Dirección General."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title2",
+      "art-8",
+      "Artículo 8. Dirección del Instituto de la Mujer."
     ]
   ],
   "centraran": [
@@ -70351,6 +70465,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-36",
       "Artículo 36. Modalidades de venta ambulante o no sedent"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title1",
+      "art-8",
+      "Artículo 8. Capacidad para celebrar contratos privados "
     ]
   ],
   "cerebrales": [
@@ -71659,6 +71779,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-63",
       "Artículo 63. Atribución al Presidente de funciones ejec"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-22",
+      "Artículo 22. Recuperación y cesión de animales abandona"
+    ],
+    [
+      "BOE-A-2003-7683",
+      "title2",
+      "art-5",
+      "Artículo 5. Publicidad y cesión de datos."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones de la Ley 1/1991, de 21 de f"
     ]
   ],
   "cercanas": [
@@ -75363,6 +75501,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro Informático Centralizado"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los centros, establecimientos"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-26",
+      "Artículo 26. Sección Registral de «Animales Potencialme"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-28",
+      "Artículo 28. Actos registrables y obligaciones de la pe"
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-29",
+      "Artículo 29. Adiestramiento de animales potencialmente "
     ]
   ],
   "celestes": [
@@ -76143,6 +76311,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. Servicios de capacitación sociolaboral."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title3",
+      "art-5",
+      "Artículo 5. Educación juvenil y formación para la parti"
     ]
   ],
   "cercanos": [
@@ -78369,6 +78543,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
     ]
   ],
   "certificable": [
@@ -79113,6 +79293,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-100",
       "Artículo 100. Debates."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-28",
+      "Artículo 28. Actos registrables y obligaciones de la pe"
     ]
   ],
   "cesadas": [
@@ -80687,6 +80873,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-78",
+      "Artículo 78. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-81",
+      "Artículo 81. Decomiso de los instrumentos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-82",
+      "Artículo 82. Competencia."
     ]
   ],
   "centralizando": [
@@ -82081,6 +82285,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-916",
+      "title4",
+      "art-21",
+      "Artículo 21. Bibliotecas especializadas."
     ]
   ],
   "centesimas": [
@@ -82461,6 +82671,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias en materia de promoción de la "
     ]
   ],
   "cesantes": [
@@ -82807,6 +83023,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-25",
       "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-15",
+      "Artículo 15. Censos municipales."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-12",
+      "Artículo 12. Identificación y censo de animales de comp"
     ]
   ],
   "cerqueros": [
@@ -87683,6 +87917,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo electoral."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title3",
+      "art-12",
+      "Artículo 12. Identificación y censo de animales de comp"
     ]
   ],
   "cerradura": [
@@ -92649,6 +92889,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2003-2409",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "cea": [
@@ -94043,6 +94289,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-88",
       "Artículo 88. Tipificación de sanciones."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-71",
+      "Artículo 71. Sanciones pecuniarias."
     ]
   ],
   "centralizan": [
@@ -96023,6 +96275,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "cenir": [
@@ -96333,6 +96591,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-15",
+      "Artículo 15. Censos municipales."
     ]
   ],
   "cele": [
@@ -96721,6 +96985,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-140",
       "Artículo 140. Características generales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "cevex": [
@@ -97643,6 +97913,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-24",
       "Artículo 24. De los cercados y vallados."
+    ]
+  ],
+  "cerida": [
+    [
+      "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

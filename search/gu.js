@@ -7475,6 +7475,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-67",
+      "Artículo 67. Criterios de graduación."
     ]
   ],
   "guardar": [
@@ -13585,6 +13591,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-40",
       "Artículo 40. Vigilancia e inspección en materia de vías"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición."
     ]
   ],
   "gubernamental": [
@@ -13791,6 +13803,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-17",
       "Artículo 17. Cooperación No Gubernamental."
+    ],
+    [
+      "BOE-A-2003-1692",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Consejo de Dirección."
     ]
   ],
   "guipuzcoa": [
@@ -15871,6 +15889,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title7",
+      "art-64",
+      "Artículo 64. Adopción de medidas cautelares."
     ]
   ],
   "guiara": [
@@ -16157,6 +16181,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-36",
       "Artículo 36. Principios de intervención mínima y propor"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title6",
+      "art-42",
+      "Artículo 42. Fomento."
     ]
   ],
   "guiar": [
@@ -16609,6 +16639,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-4",
       "Artículo 4. Directrices y planes sectoriales de impulso"
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
     ]
   ],
   "guardas": [
@@ -17193,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-84",
       "Artículo 84. De la concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
     ]
   ],
   "guinovart": [
@@ -17511,6 +17553,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-17",
       "Artículo 17. Conciliación de vida familiar y laboral."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento temporal."
     ]
   ],
   "guarismos": [
@@ -20615,6 +20663,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "guadalest": [
@@ -20859,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-113",
       "Artículo 113. Actividades."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-17",
+      "Artículo 17. Creación artística, promoción cultural e i"
     ]
   ],
   "guardada": [
@@ -21523,6 +21583,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-15",
+      "Artículo 15. Censos municipales."
     ]
   ],
   "guirnaldas": [
@@ -22623,6 +22689,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ]
+  ],
+  "guardian": [
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
     ]
   ]
 };

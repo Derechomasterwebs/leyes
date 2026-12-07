@@ -13673,6 +13673,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la programación pública de vivien"
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-16",
+      "Artículo 16. Definición de los tipos de usos."
     ]
   ],
   "amistad": [
@@ -16895,6 +16901,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Otras medidas."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-17",
+      "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "amejoramiento": [
@@ -27009,6 +27033,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
     ]
   ],
   "amueblamiento": [
@@ -27117,6 +27147,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-65-bis",
       "Artículo 65 bis. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-22",
+      "Artículo 22. Apartamentos turísticos y viviendas turíst"
     ]
   ],
   "ambulatoria": [
@@ -31153,6 +31189,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-22",
+      "Artículo 22. De la potestad de deslinde."
     ]
   ],
   "amarres": [
@@ -36767,6 +36809,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-30",
+      "Artículo 30. La Comisión Técnica Insular de Museos."
     ]
   ],
   "ambulatorio": [
@@ -37099,6 +37147,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "amistosos": [
@@ -38959,6 +39013,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-27",
       "Artículo 27. Fomento de acciones."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-40",
+      "Artículo 40. Instituciones de fomento y promoción cultu"
     ]
   ],
   "amiotrofica": [
@@ -41486,6 +41546,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2005-2732",
+      "title1",
+      "art-1",
+      "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-4507",
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
@@ -45741,6 +45807,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones de manejo."
     ]
   ],
   "ambientacion": [

@@ -13597,6 +13597,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "bocas": [
@@ -15927,6 +15939,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-64",
       "Artículo 64. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title3",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
     ]
   ],
   "bombas": [
@@ -17775,6 +17793,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-42",
       "Artículo 42. Subvenciones para la compra de ganado que "
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "bonn": [
@@ -18369,6 +18393,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Establecimientos y actividades de inte"
     ]
   ],
   "bolsos": [
@@ -22937,6 +22967,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-25",
       "Artículo 25. Requisitos."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación parcial del texto refundido de"
     ]
   ],
   "borrado": [
@@ -23899,6 +23935,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2003-2905",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificaciones del Texto Refundido de las "
     ]
   ],
   "bozal": [
@@ -23961,6 +24003,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-12",
       "Artículo 12. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-19",
+      "Artículo 19. Transporte."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title4",
+      "art-16",
+      "Artículo 16. Perros y gatos errantes."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title5",
+      "art-22",
+      "Artículo 22. Medidas a adoptar sobre la circulación de "
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-41",
+      "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "bolera": [
@@ -24293,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-144",
       "Artículo 144. Ayudas públicas para la conservación y re"
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de acción positiva en favor de la "
     ]
   ],
   "bombon": [
@@ -26555,6 +26639,20 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "boltana": [
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ]
 };

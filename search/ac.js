@@ -60769,6 +60769,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-22",
       "Artículo 22. Extensión de las prestaciones."
+    ],
+    [
+      "BOE-A-2003-8439",
+      "title3",
+      "art-37",
+      "Artículo 37. Protocolo de emergencia."
     ]
   ],
   "accesible": [
@@ -67797,6 +67803,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "acorde": [
@@ -96079,6 +96091,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Sujetos de la mediación familiar."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "acudir": [
@@ -97597,6 +97615,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-24",
       "Artículo 24. Otorgamiento de las licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico de las licencias de autot"
     ]
   ],
   "acogedor": [
@@ -107495,6 +107519,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-69",
       "Artículo 69. Remisión a la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title6",
+      "art-33",
+      "Artículo 33. Régimen jurídico."
     ]
   ],
   "acusar": [
@@ -125089,6 +125119,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-2003-7405",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Principios de organización y funcionamiento"
     ]
   ],
   "acompanando": [
@@ -131985,6 +132021,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-29",
       "Artículo 29. Transmisión de titularidad."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-76",
+      "Artículo 76. Duración de los contratos de explotación d"
     ]
   ],
   "acuerda": [
@@ -144711,6 +144753,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-60",
       "Artículo 60. Deber de información y de emisión de infor"
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-63",
+      "Artículo 63. Iniciación."
     ]
   ],
   "aconsejan": [
@@ -145373,6 +145421,66 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-10531",
+      "title6",
+      "art-51",
+      "Artículo 51. Otras medidas."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-75",
+      "Artículo 75. De los contratos de explotación de bienes "
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-76",
+      "Artículo 76. Duración de los contratos de explotación d"
+    ],
+    [
+      "BOE-A-2003-8226",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2003-8227",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2003-6601",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2003-5695",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2003-5181",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2003-1812",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2003-1494",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
     ]
   ],
   "acudira": [
@@ -152165,6 +152273,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2003-8796",
+      "title6",
+      "art-46",
+      "Artículo 46. Respeto debido a las personas."
     ]
   ],
   "acondicionamiento": [
@@ -156999,6 +157113,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-26",
       "Artículo 26. Cese de los patronos."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acreditarlo": [
@@ -160495,6 +160615,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-101",
       "Artículo 101. Reserva demanial."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title8",
+      "art-88",
+      "Artículo 88. Caducidad."
     ]
   ],
   "acompanen": [
@@ -162263,6 +162389,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-51",
       "Artículo 51. Libre designación."
+    ],
+    [
+      "BOE-A-2003-4507",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 1/1986, de "
     ]
   ],
   "acumulando": [
@@ -167695,6 +167827,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-90",
       "Artículo 90. Adquisición de bienes."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-43",
+      "Artículo 43. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-44",
+      "Artículo 44. Cesiones administrativas."
     ]
   ],
   "accedieran": [
@@ -177211,6 +177355,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-58",
       "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2003-5910",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de acción positiva para la promoci"
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de promoción e impulso de las "
     ]
   ],
   "accionarial": [
@@ -183909,6 +184065,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-54",
       "Artículo 54. La inspección."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "acabados": [
@@ -184507,6 +184669,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-19",
       "Artículo 19. De las capturas."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title4",
+      "art-16",
+      "Artículo 16. El secretario-director o la secretaria-dir"
     ]
   ],
   "acoplados": [
@@ -184727,6 +184895,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-45",
       "Artículo 45. Uso social y recreativo."
+    ],
+    [
+      "BOE-A-2003-7529",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "acondicionen": [
@@ -187369,6 +187543,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title5",
+      "art-75",
+      "Artículo 75. De los contratos de explotación de bienes "
     ]
   ],
   "actora": [
@@ -197699,6 +197879,54 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-26",
       "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title3",
+      "art-18",
+      "Artículo 18. Intervenciones generales."
+    ],
+    [
+      "BOE-A-2003-7530",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de promoción y estímulo de act"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-17",
+      "Artículo 17. Creación artística, promoción cultural e i"
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title8",
+      "art-19",
+      "Artículo 19. Turismo juvenil."
+    ],
+    [
+      "BOE-A-2003-4502",
+      "title9",
+      "art-21",
+      "Artículo 21. Instalaciones."
+    ],
+    [
+      "BOE-A-2003-3839",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones relativas al rendi"
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Asesor de Ciencia y Tecnología."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-22",
+      "Artículo 22. Iniciativas de desarrollo local e innovaci"
     ]
   ],
   "acepto": [
@@ -201955,6 +202183,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Anotaciones marginales."
+    ],
+    [
+      "BOE-A-2003-4506",
+      "title3",
+      "art-17",
+      "Artículo 17. Sesiones."
     ]
   ],
   "acusaran": [
@@ -205321,6 +205555,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-12100",
+      "title7",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "acaben": [
@@ -207411,6 +207651,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-36",
       "Artículo 36. De los ayuntamientos."
+    ],
+    [
+      "BOE-A-2003-1914",
+      "title4",
+      "art-16",
+      "Artículo 16. Difusión de la investigación científica, d"
     ]
   ],
   "acondiciona": [
@@ -207439,6 +207685,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-179",
       "Artículo 179. Modificación de la Ley 5/2003 (prevención"
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-10529",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones."
     ]
   ],
   "aclaradas": [
@@ -207541,6 +207799,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-96",
       "Artículo 96. Ordenación sucesoria del caserío."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias en la formación del inventari"
     ]
   ],
   "aconteciendo": [
@@ -207683,6 +207947,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title11",
       "art-248",
       "Artículo 248. Clasificación y tipificación de las infra"
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-39",
+      "Artículo 39. Formas de adquisición."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title4",
+      "art-46",
+      "Artículo 46. Adquisición por usucapión, accesión u ocup"
     ]
   ],
   "acudiesen": [
@@ -210043,6 +210319,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de manejo y mantenimiento de l"
     ]
   ],
   "acompasada": [
@@ -211965,6 +212247,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-48",
       "Artículo 48. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
     ]
   ],
   "acampada": [
@@ -212393,6 +212681,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-12",
       "Artículo 12. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title3",
+      "art-19",
+      "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-5702",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "achique": [
@@ -213933,6 +214239,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-21",
       "Artículo 21. Primates."
+    ],
+    [
+      "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acaros": [
@@ -215005,6 +215317,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-11",
       "Artículo 11. Acogimiento familiar y adopción."
+    ],
+    [
+      "BOE-A-2003-9450",
+      "title2",
+      "art-8",
+      "Artículo 8. Acogimiento familiar de menores."
+    ],
+    [
+      "BOE-A-2003-9100",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios y programas."
     ]
   ],
   "aceptarian": [
@@ -215263,6 +215587,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2003-10298",
+      "title3",
+      "art-37",
+      "Artículo 37. Mutación demanial externa."
     ]
   ],
   "acostumbro": [
@@ -218365,6 +218695,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-11",
       "Artículo 11. Tenencia y mantenimiento de animales."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones generales."
     ]
   ],
   "acorazada": [
@@ -221569,6 +221905,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2003-8225",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "acccion": [
