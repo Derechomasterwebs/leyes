@@ -7,8 +7,11 @@ jobs:
   build-and-test-msix:
     runs-on: windows-latest
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
+      - name: Descargar repositorio (soporte SHA-256)
+        shell: pwsh
+        run: |
+          git clone --depth=1 --branch "${{ github.ref_name }}" `
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
 
       - name: Laboratorio 1 — Comprobar que el portal responde online
         shell: pwsh
