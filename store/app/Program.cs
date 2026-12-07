@@ -168,7 +168,7 @@ namespace BcloudPortal
                         "index.html",
                         "sw.js",
                         "manifest.json",
-                        "offline-manifest.js"
+                        "app-pwa.js"
                     };
                     foreach (string file in requiredFiles)
                     {
@@ -272,17 +272,12 @@ namespace BcloudPortal
                     "  try {" +
                     "    const responses = await Promise.all([" +
                     "      fetch('/manifest.json', { cache: 'no-store' })," +
-                    "      fetch('/offline-manifest.js', { cache: 'no-store' })" +
+                    "      fetch('/app-pwa.js', { cache: 'no-store' })" +
                     "    ]);" +
-                    "    if (!responses[0].ok || !responses[1].ok) throw new Error('No se pudieron cargar los manifests');" +
+                    "    if (!responses[0].ok || !responses[1].ok) throw new Error('No se pudieron cargar manifest.json o app-pwa.js');" +
                     "    const manifest = await responses[0].json();" +
-                    "    const offlineSource = await responses[1].text();" +
-                    "    const offlineJson = offlineSource.trim()" +
-                    "      .replace(/^\\s*(?:self|window)\\.OFFLINE_MANIFEST\\s*=\\s*/, '')" +
-                    "      .replace(/;\\s*$/, '');" +
-                    "    const offlineManifest = JSON.parse(offlineJson);" +
-                    "    if (!manifest.name || !offlineManifest.files || Object.keys(offlineManifest.files).length === 0)" +
-                    "      throw new Error('Manifest PWA o listado offline vacío');" +
+                    "    if (!manifest.name || !Array.isArray(manifest.icons) || manifest.icons.length === 0)" +
+                    "      throw new Error('Manifest PWA incompleto');" +
                     "    const registration = await navigator.serviceWorker.register('/sw.js', { scope: '/' });" +
                     "    const ready = await navigator.serviceWorker.ready;" +
                     "    if (!registration.active || !ready.active || !registration.active.scriptURL.endsWith('/sw.js'))" +
