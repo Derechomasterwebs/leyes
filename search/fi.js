@@ -17163,6 +17163,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Convalidaciones cuya resolución le correspo"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "firme": [
@@ -53387,6 +53393,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-24",
       "Artículo 24. Seguridad pública."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-33",
+      "Artículo 33. Otras formas de convocatoria."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-38",
+      "Artículo 38. Acta de la Asamblea."
     ]
   ],
   "fijo": [
@@ -66893,6 +66911,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-41",
       "Artículo 41. Registros de los productos."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-14",
+      "Artículo 14. Actas."
     ]
   ],
   "financieramente": [
@@ -68145,6 +68169,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-211",
       "Artículo 211. Contenido."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-128",
+      "Artículo 128. Acuerdos intercooperativos."
     ]
   ],
   "fiscalizacion": [
@@ -69109,6 +69139,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-131",
       "Artículo 131. Créditos extraordinarios y suplementos de"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
     ]
   ],
   "financiarse": [
@@ -72221,6 +72257,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-36",
       "Artículo 36. De los medios instrumentales."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan anual de fiscalizaciones."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-6",
+      "Artículo 6. Técnicas de fiscalización."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-7",
+      "Artículo 7. Fiscalización de la Cuenta General de la Co"
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimientos de fiscalización y requerim"
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-14",
+      "Artículo 14. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones del Pleno."
     ]
   ],
   "filosoficas": [
@@ -72373,6 +72457,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-10",
       "Artículo 10. Intimidad y confidencialidad de la informa"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos relacionados con la intimidad y la"
     ]
   ],
   "fiscalidad": [
@@ -83313,6 +83403,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25-bis",
+      "Artículo 25 bis. Venta con descuento preferencial."
     ]
   ],
   "figuraban": [
@@ -84865,6 +84961,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Veracidad informativa."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-73",
+      "Artículo 73. Mejora de las condiciones de venta de la p"
     ]
   ],
   "fisicamente": [
@@ -97515,6 +97617,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Cuerpos y fuerzas de seguridad."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de la Administración de la Gen"
     ]
   ],
   "finalizare": [
@@ -98059,6 +98167,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-55",
+      "Artículo 55. Del Director."
     ]
   ],
   "ficticios": [
@@ -98547,6 +98661,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-99",
       "Artículo 99. Liquidación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-92",
+      "Artículo 92. Intervención de la liquidación."
     ]
   ],
   "fiscalizara": [
@@ -98699,6 +98819,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-127",
+      "Artículo 127. Corporaciones cooperativas."
     ]
   ],
   "fiador": [
@@ -103025,6 +103151,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones de los síndicos."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan anual de fiscalizaciones."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-21",
+      "Artículo 21. El Presidente del Consejo de Cuentas."
     ]
   ],
   "fiscalizadas": [
@@ -107639,6 +107789,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-22",
+      "Artículo 22. Comiso de animales utilizados en infraccio"
     ]
   ],
   "fiscalizado": [
@@ -113737,6 +113893,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-137",
+      "Artículo 137. Infracciones."
     ]
   ],
   "financiandose": [
@@ -115669,6 +115831,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio profesional."
     ]
   ],
   "firmarlas": [
@@ -116831,6 +117005,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "filantropicas": [
@@ -117515,6 +117719,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
     ]
   ],
   "fijaciones": [
@@ -119083,6 +119293,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "fisterra": [

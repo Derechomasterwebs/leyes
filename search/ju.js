@@ -28321,6 +28321,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas para el profesorado."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-28",
+      "Artículo 28. Jubilación."
     ]
   ],
   "justifique": [
@@ -44837,6 +44843,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-10",
+      "Artículo 10. Nombramiento."
     ]
   ],
   "juventud": [
@@ -46257,6 +46269,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "jurisdiccionalmente": [
@@ -49829,6 +49847,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes de los voluntarios."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-20",
+      "Artículo 20. Selección."
     ]
   ],
   "justificante": [
@@ -57249,6 +57273,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-49-quater",
       "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title10",
+      "art-106",
+      "Artículo 106. Medidas preventivas."
     ]
   ],
   "juezas": [
@@ -61645,6 +61675,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-22",
       "Artículo 22. Emisiones fugitivas y difusas en operacion"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title4",
+      "art-22",
+      "Artículo 22. Documentos que deberán facilitarse al Cons"
     ]
   ],
   "juzguen": [
@@ -63016,6 +63052,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
     ],
     [
       "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7202",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -64393,6 +64435,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "justos": [
@@ -69101,6 +69155,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-13",
+      "Artículo 13. Estatutos."
     ]
   ],
   "juss": [

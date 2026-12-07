@@ -55371,6 +55371,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title10",
+      "art-106",
+      "Artículo 106. Medidas preventivas."
     ]
   ],
   "exigido": [
@@ -97177,6 +97183,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-25",
       "Artículo 25. Gestión del alta y finalización de la pres"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "exceder": [
@@ -117993,6 +118005,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas de acción positiva para la concili"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-103",
+      "Artículo 103. Actividad laboral y protección social."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-104",
+      "Artículo 104. Suspensión y excedencias."
     ]
   ],
   "externalizaciones": [
@@ -121349,6 +121373,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-10",
       "Artículo 10. Inscripción."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-22",
+      "Artículo 22. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-28",
+      "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2002-4374",
+      "title4",
+      "art-7",
+      "Artículo 7. Inscripción."
     ]
   ],
   "extinguirse": [
@@ -122029,6 +122077,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-48",
       "Artículo 48. Reversión."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-53",
+      "Artículo 53. Extinción de la autorización."
     ]
   ],
   "extrapresupuestarias": [
@@ -128143,6 +128197,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-38",
       "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición de la venta con pérdida."
     ]
   ],
   "extenderan": [
@@ -143477,6 +143543,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios materiales."
     ]
   ],
   "examinarse": [
@@ -162219,6 +162297,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-48",
       "Artículo 48. Transacción y arbitraje."
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title2",
+      "art-18",
+      "Artículo 18. Director general del Instituto."
     ]
   ],
   "expedirse": [
@@ -163855,6 +163939,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-79",
+      "Artículo 79. Fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-80",
+      "Artículo 80. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-83",
+      "Artículo 83. Derecho de separación del socio."
     ]
   ],
   "expedidas": [
@@ -165759,6 +165861,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-75",
       "Artículo 75. De los precios y de las ayudas a jóvenes a"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de la historia clínica."
     ]
   ],
   "extinguida": [
@@ -173485,6 +173593,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-21",
       "Artículo 21. Potestad de investigación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "excluyentes": [
@@ -174005,6 +174125,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-216",
       "Artículo 216. Criterios de aplicación de los principios"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen presupuestario y contable."
     ]
   ],
   "explicacion": [
@@ -176043,6 +176169,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-42",
+      "Artículo 42. Elección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-75",
+      "Artículo 75. Imputación de pérdidas."
     ]
   ],
   "externalizar": [
@@ -179799,6 +179937,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-35",
       "Artículo 35. Advertencia acerca de procedimientos exper"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-54",
+      "Artículo 54. Experiencias de cultivos marinos."
     ]
   ],
   "explotar": [
@@ -185285,6 +185429,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title12",
       "art-257",
       "Artículo 257. Ejercicio de las funciones de inspección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-86",
+      "Artículo 86. Transformación en sociedad cooperativa."
     ]
   ],
   "exceptuarse": [
@@ -188253,6 +188403,60 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "excusion": [
@@ -188971,6 +189175,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-42",
       "Artículo 42. Superficies a transformar a cada propietar"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-33",
+      "Artículo 33. Otras formas de convocatoria."
     ]
   ],
   "externalidades": [
@@ -191251,6 +191461,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-41",
       "Artículo 41. Clasificación geográfica."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-28",
+      "Artículo 28. De las prohibiciones."
     ]
   ],
   "extendiendose": [
@@ -192035,6 +192251,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-21",
       "Artículo 21. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración de personas y entidades privad"
     ]
   ],
   "expondran": [
@@ -193603,6 +193825,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalaciones de tratamiento previo."
     ]
   ],
   "expropiado": [
@@ -193941,6 +194169,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-224",
       "Artículo 224. Pago del justiprecio y adjudicación de la"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-43",
+      "Artículo 43. Expropiaciones a favor del Fondo de Tierra"
     ]
   ],
   "expirar": [
@@ -194363,6 +194597,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-47",
       "Artículo 47. Intervención temporal."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-27",
+      "Artículo 27. Pérdida de la condición de Consejero."
     ]
   ],
   "exento": [
@@ -202981,6 +203227,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-60",
       "Artículo 60. Ferias y exposiciones oficiales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
     ]
   ],
   "exportados": [
@@ -205171,6 +205423,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos y deberes específicos de los usuar"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "excluirse": [
@@ -209293,6 +209551,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-61",
       "Artículo 61. Del transporte y la comercialización de pi"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-71",
+      "Artículo 71. Controles documentales y de identidad."
     ]
   ],
   "exportadas": [
@@ -211405,6 +211669,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-24",
       "Artículo 24. Del ejercicio de las profesiones colegiada"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "extravio": [
@@ -214555,6 +214831,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-28",
       "Artículo 28. Actas de la Inspección del Juego."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "explotadores": [
@@ -215933,6 +216215,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-16",
       "Artículo 16. Determinación y reclamaciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-32",
+      "Artículo 32. Clases de Asamblea general y convocatoria."
     ]
   ],
   "expulsada": [
@@ -219167,6 +219455,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Reserva de terrenos para la construcción de"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
     ]
   ],
   "extracontractuales": [
@@ -221499,6 +221793,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-22",
       "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-16",
+      "Artículo 16. Escritura de constitución."
     ]
   ],
   "exigieren": [
@@ -229049,6 +229349,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-77",
       "Artículo 77. Órganos competentes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "extralimitacion": [
@@ -231007,6 +231313,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-63",
       "Artículo 63. Iniciación."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-25",
+      "Artículo 25. Actuaciones tras el ingreso."
     ]
   ],
   "examinadas": [
@@ -232193,6 +232505,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-54",
       "Artículo 54. La inspección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "excelentes": [
@@ -235717,6 +236035,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "excluyendose": [
@@ -237451,6 +237775,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de control previo: plantación de"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "eximida": [
@@ -238255,6 +238585,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-101",
       "Artículo 101. Criterios de aplicación."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones que se atribuyen a los Consejos I"
     ]
   ],
   "exceden": [
@@ -241963,6 +242299,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-62",
       "Artículo 62. Otras actividades de control. Estudios y p"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
     ]
   ],
   "extinguiera": [
@@ -243021,6 +243363,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-161",
       "Artículo 161. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-72",
+      "Artículo 72. Fondo de Educación y Promoción."
     ]
   ],
   "extrana": [
@@ -246035,6 +246383,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-90",
       "Artículo 90. Consultas transfronterizas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-70",
+      "Artículo 70. Control de la comercialización en destino."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-7",
+      "Artículo 7. Creación y autorización de museos y colecci"
     ]
   ],
   "examinarlos": [
@@ -248641,6 +249001,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-104",
       "Artículo 104. Valoración y selección de los solicitante"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-77",
+      "Artículo 77. Contabilidad y cuentas anuales."
     ]
   ],
   "exponiendose": [
@@ -252659,6 +253025,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-39",
       "Artículo 39. Concesiones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-63",
+      "Artículo 63. Obligaciones y derechos de los inspecciona"
     ]
   ],
   "extraprocesalmente": [
@@ -255835,6 +256207,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Alojamientos singulares."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-23",
+      "Artículo 23. Ubicación."
     ]
   ],
   "excederse": [
@@ -256965,6 +257343,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Constitución de depósitos."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "expropiatorio": [
@@ -262117,6 +262501,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Recuperación."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-79",
+      "Artículo 79. Del Patrimonio."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-63",
+      "Artículo 63. Régimen Patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-83",
+      "Artículo 83. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-100",
+      "Artículo 100. Régimen patrimonial."
     ]
   ],
   "exteriormente": [
@@ -263321,6 +263735,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
     ]
   ],
   "extensivos": [
@@ -265315,6 +265735,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
     ]
   ],
   "exhibido": [
@@ -265909,6 +266335,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos de las personas cántabras en el e"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-138",
+      "Artículo 138. Sanciones, reincidencia y descalificación"
     ]
   ],
   "extraacademicas": [
@@ -267031,6 +267463,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-35",
       "Artículo 35. Actas."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-5",
+      "Artículo 5. De los derechos y obligaciones de los Conse"
     ]
   ],
   "explotarse": [
@@ -269867,6 +270305,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
     ]
   ],
   "extrapolar": [
@@ -273401,6 +273845,54 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-29",
+      "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-34",
+      "Artículo 34. Autorización para llevar acabo obras de mo"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-41",
+      "Artículo 41. Naturaleza, funciones y órganos de las cof"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-42",
+      "Artículo 42. Constitución de cofradías de pescadores y "
     ]
   ],
   "extracomunitarios": [
@@ -273761,6 +274253,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-173",
       "Artículo 173. Incorporaciones y expropiaciones."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios materiales."
     ]
   ],
   "expropiante": [
@@ -275657,6 +276155,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-66",
       "Artículo 66. Régimen económico de las cooperativas agra"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-71",
+      "Artículo 71. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-73",
+      "Artículo 73. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-74",
+      "Artículo 74. Aplicación de excedentes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-125",
+      "Artículo 125. Cooperativas de segundo grado."
     ]
   ],
   "expedito": [
@@ -277179,6 +277701,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-202",
       "Artículo 202. Obtención de los terrenos mediante exprop"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas administrativas de protección."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-54",
+      "Artículo 54. Superficie máxima a transformar."
     ]
   ],
   "examinarlas": [
@@ -282987,6 +283521,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-11",
       "Artículo 11. De las funciones y obligaciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title3",
+      "art-42",
+      "Artículo 42. Principios y objetivos."
     ]
   ],
   "extremeno": [
@@ -286517,6 +287057,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Documento de instrucciones previas: concept"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "exitoso": [
@@ -286627,6 +287173,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-60",
       "Artículo 60. Extinción de los contratos de gestión de s"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-58",
+      "Artículo 58. Objeto."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-62",
+      "Artículo 62. Bienes y derechos."
     ]
   ],
   "extintas": [
@@ -287187,6 +287745,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-40",
       "Artículo 40. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "export": [
@@ -289811,6 +290375,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrocinio de deportistas y entidades."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25",
+      "Artículo 25. Venta con obsequio."
     ]
   ],
   "expresandole": [
@@ -291247,6 +291817,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
     ]
   ],
   "exigian": [
@@ -291847,6 +292429,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "explotarla": [
@@ -294913,6 +295501,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos de las máquinas expendedoras."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-16",
+      "Artículo 16. Venta automática."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-49",
+      "Artículo 49. Advertencias obligatorias."
     ]
   ],
   "expidiendosele": [
@@ -295381,6 +295981,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-69",
       "Artículo 69. Fomento de la transformación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios básicos para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-41",
+      "Artículo 41. Naturaleza, funciones y órganos de las cof"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-64",
+      "Artículo 64. Mercados en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-73",
+      "Artículo 73. Mejora de las condiciones de venta de la p"
     ]
   ],
   "exageradas": [
@@ -296339,6 +296963,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-113",
       "Artículo 113. Aplicación efectiva del bien al fin y su "
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
     ]
   ],
   "expusieran": [
@@ -296529,6 +297159,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-21-bis",
       "Artículo 21 bis. Vivienda habitual."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "expendido": [
@@ -297753,6 +298389,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "extinguieron": [
@@ -298563,6 +299205,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-234",
       "Artículo 234. Situación expropiable."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-54",
+      "Artículo 54. Superficie máxima a transformar."
     ]
   ],
   "examinandose": [

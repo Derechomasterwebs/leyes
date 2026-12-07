@@ -70169,6 +70169,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-14",
       "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-107",
+      "Artículo 107. Infracciones leves."
     ]
   ],
   "accede": [
@@ -92971,6 +92977,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-39",
+      "Artículo 39. Impugnación de los acuerdos de la Asamblea"
     ]
   ],
   "acumulables": [
@@ -93669,6 +93681,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-96",
+      "Artículo 96. Clases de sanciones."
     ]
   ],
   "acogedoras": [
@@ -97651,6 +97669,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2002-14841",
+      "title4",
+      "art-45",
+      "Artículo 45. Información pública."
     ]
   ],
   "acogedor": [
@@ -110613,6 +110637,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-104",
       "Artículo 104. Valoración y selección de los solicitante"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-33",
+      "Artículo 33. Otras formas de convocatoria."
     ]
   ],
   "accederse": [
@@ -115925,6 +115955,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-61",
       "Artículo 61. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-36",
+      "Artículo 36. Voto por representación."
     ]
   ],
   "acuicultura": [
@@ -125215,6 +125251,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title5",
+      "art-24",
+      "Artículo 24. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-36",
+      "Artículo 36. Voto por representación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-88",
+      "Artículo 88. Procedimiento de la escisión."
     ]
   ],
   "acompanando": [
@@ -135623,6 +135677,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-95",
       "Artículo 95. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-86",
+      "Artículo 86. Transformación en sociedad cooperativa."
     ]
   ],
   "actor": [
@@ -138475,6 +138535,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-70",
       "Artículo 70. Obligación de tratamientos fitosanitarios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-97",
+      "Artículo 97. Libertad de objeto."
     ]
   ],
   "aceptaran": [
@@ -143259,6 +143325,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-110",
       "Artículo 110. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "acuse": [
@@ -145661,6 +145733,66 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-23",
       "Artículo 23. Gerente Comarcal."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente Comarcal."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente Comarcal."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente Comarcal."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-24",
+      "Artículo 24. Traslados."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
     ]
   ],
   "acudira": [
@@ -152465,6 +152597,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-46",
       "Artículo 46. Respeto debido a las personas."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
     ]
   ],
   "acondicionamiento": [
@@ -156375,6 +156513,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-38",
       "Artículo 38. Funciones del órgano de control de natural"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
     ]
   ],
   "acabe": [
@@ -156823,6 +156967,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-78",
+      "Artículo 78. Objeto."
     ]
   ],
   "acoja": [
@@ -158433,6 +158583,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-121",
       "Artículo 121. Acumulación de sanciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-59",
+      "Artículo 59. De la cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2002-2517",
+      "title1",
+      "art-1",
+      "Artículo 1. Acceso con carácter general."
     ]
   ],
   "aceptandose": [
@@ -162581,6 +162743,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación parcial de la Ley 1/1986, de "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title10",
+      "art-84",
+      "Artículo 84. De la Inspección pesquera."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "acumulando": [
@@ -168037,6 +168211,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-44",
       "Artículo 44. Cesiones administrativas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
     ]
   ],
   "accedieran": [
@@ -170103,6 +170283,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "academia": [
@@ -174427,6 +174613,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-24",
       "Artículo 24. Constitución y composición de las federaci"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-11",
+      "Artículo 11. Dictámenes preceptivos."
     ]
   ],
   "acaecidas": [
@@ -177571,6 +177763,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de promoción e impulso de las "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-69",
+      "Artículo 69. Del Gobierno de La Rioja."
     ]
   ],
   "accionarial": [
@@ -184293,6 +184491,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
     ]
   ],
   "acabados": [
@@ -184897,6 +185101,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-16",
       "Artículo 16. El secretario-director o la secretaria-dir"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-24",
+      "Artículo 24. De las capturas."
     ]
   ],
   "acoplados": [
@@ -185965,6 +186175,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-76",
       "Artículo 76. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-20",
+      "Artículo 20. Selección."
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-primero-modificacion-del-estatuto-del-personal-al-s",
+      "Artículo primero. Modificación del Estatuto del Persona"
     ]
   ],
   "acudan": [
@@ -186225,6 +186447,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. De los destinatarios."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-3",
+      "Artículo 3. De los destinatarios."
     ]
   ],
   "acosada": [
@@ -186891,6 +187119,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-30",
       "Artículo 30. Registro de Organizaciones No Gubernamenta"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-21",
+      "Artículo 21. Promoción interna."
     ]
   ],
   "acogiendo": [
@@ -187359,6 +187593,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-71",
       "Artículo 71. Resolución y formalización."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
     ]
   ],
   "acordare": [
@@ -190145,6 +190385,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-25",
+      "Artículo 25. Motivos para el pase a la situación de seg"
     ]
   ],
   "acatar": [
@@ -190593,6 +190839,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-18",
       "Artículo 18. Ámbito de la salud física."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-71",
+      "Artículo 71. Sobre la separación de funciones."
     ]
   ],
   "aceptan": [
@@ -191361,6 +191613,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-99",
       "Artículo 99. Procedimiento de ingreso en los centros."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-21",
+      "Artículo 21. Promoción interna."
     ]
   ],
   "acometer": [
@@ -194813,6 +195071,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-40",
       "Artículo 40. Formación del personal de investigación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-33",
+      "Artículo 33. Otras formas de convocatoria."
     ]
   ],
   "acogeran": [
@@ -197583,6 +197847,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-66",
       "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-21",
+      "Artículo 21. Población adscrita a una zona farmacéutica"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-28",
+      "Artículo 28. Requisitos previos."
     ]
   ],
   "acercamiento": [
@@ -198197,6 +198479,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-17",
       "Artículo 17. Juventud y Deporte."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-80",
+      "Artículo 80. Fines."
     ]
   ],
   "acepto": [
@@ -199997,6 +200285,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
     ]
   ],
   "acentos": [
@@ -202275,6 +202569,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-10",
+      "Artículo 10. La sociedad cooperativa en constitución."
     ]
   ],
   "aceptantes": [
@@ -205037,6 +205337,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
     ]
   ],
   "acusadora": [
@@ -206053,6 +206359,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-16",
+      "Artículo 16. Venta automática."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-48",
+      "Artículo 48. Concepto."
     ]
   ],
   "acaben": [
@@ -206691,6 +207009,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-23",
       "Artículo 23. Jurados ciudadanos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-34",
+      "Artículo 34. Autorización para llevar acabo obras de mo"
     ]
   ],
   "acedia": [
@@ -209027,6 +209351,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento de acceso."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "acompasar": [
@@ -209047,6 +209377,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-65",
+      "Artículo 65. Coordinación."
     ]
   ],
   "actualizandolas": [
@@ -211275,6 +211611,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-43",
+      "Artículo 43. Expropiaciones a favor del Fondo de Tierra"
     ]
   ],
   "acumulan": [
@@ -216245,6 +216587,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title10",
       "art-134",
       "Artículo 134. Reparos de fiscalización."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-43",
+      "Artículo 43. Expropiaciones a favor del Fondo de Tierra"
     ]
   ],
   "acordandolo": [
@@ -218557,6 +218905,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-158",
       "Artículo 158. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "acusadoras": [
@@ -221631,6 +221985,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "acojedora": [

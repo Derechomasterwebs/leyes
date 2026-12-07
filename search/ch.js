@@ -5017,6 +5017,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
     ]
   ],
   "chacinerias": [
@@ -5644,6 +5650,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
   "chimillas": [
     [
       "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "chia": [
+    [
+      "BOE-A-2002-11910",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

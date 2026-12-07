@@ -14853,6 +14853,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de personal."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-59",
+      "Artículo 59. Inmersión de especies acuícolas."
     ]
   ],
   "negociados": [
@@ -17019,6 +17031,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-108",
       "Artículo 108. Procedimientos de solución extrajudicial "
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "negociacion": [
@@ -26039,6 +26057,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-22",
+      "Artículo 22. Deber de firmar la negativa a las actuacio"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-50",
+      "Artículo 50. Inspección."
     ]
   ],
   "necesitados": [
@@ -35185,6 +35215,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "negociable": [
@@ -37003,6 +37045,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de las sociedades mercantiles ope"
     ]
   ],
   "negacion": [
@@ -40209,6 +40257,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-48-bis",
       "Artículo 48 bis. Mujeres gitanas."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negandoles": [
@@ -43539,6 +43593,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-104",
       "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-100",
+      "Artículo 100. Normas generales."
     ]
   ],
   "nerales": [
@@ -43585,6 +43645,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de carreteras."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-67",
+      "Artículo 67. Actividades en general."
     ]
   ],
   "necesitaria": [

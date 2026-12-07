@@ -17083,6 +17083,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-116",
+      "Artículo 116. Fines."
     ]
   ],
   "volcanicas": [
@@ -18107,6 +18113,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-108",
       "Artículo 108. Servicios de mediación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "volado": [
@@ -21415,6 +21427,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "volveran": [
@@ -26173,6 +26191,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-7",
       "Artículo 7. Formas de constitución."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-13",
+      "Artículo 13. Excepciones a la exigencia del consentimie"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido de la historia clínica."
     ]
   ],
   "volviesen": [
@@ -28555,6 +28591,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "voltreg": [

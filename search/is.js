@@ -5852,5 +5852,13 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "isabena": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

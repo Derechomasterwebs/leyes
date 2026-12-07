@@ -1293,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-21",
       "Artículo 21. Oficinas Municipales de Información al Con"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fletes": [
@@ -2053,6 +2059,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-27",
       "Artículo 27. Embarcaciones y otros aparatos de flotació"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title10",
+      "art-88",
+      "Artículo 88. Lugares de inspección y acceso a los mismo"
     ]
   ],
   "flote": [
@@ -10193,6 +10205,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "fletadores": [
@@ -10255,6 +10273,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-102",
       "Artículo 102. Responsables."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-99",
+      "Artículo 99. Responsabilidad."
     ]
   ],
   "flete": [
@@ -13983,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-77",
       "Artículo 77. Contraprestación económica."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "fluctuacion": [
@@ -15011,6 +15041,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-6",
+      "Artículo 6. De las distribuidoras."
     ]
   ],
   "flexibilizada": [
@@ -17187,6 +17223,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-19",
       "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "floristerias": [

@@ -9043,6 +9043,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-23",
       "Artículo 23. Planes de alerta sanitaria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-29",
+      "Artículo 29. Salud pública."
     ]
   ],
   "bromo": [

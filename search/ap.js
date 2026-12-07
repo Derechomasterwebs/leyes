@@ -16351,6 +16351,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-44",
       "Artículo 44. Creación."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-6",
+      "Artículo 6. Retribuciones e incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-55",
+      "Artículo 55. Del Director."
     ]
   ],
   "aprecie": [
@@ -41435,6 +41447,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de organización y funcionamiento"
     ]
   ],
   "apreciara": [
@@ -44749,6 +44767,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-18",
       "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "aparejada": [
@@ -49127,6 +49151,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-240",
       "Artículo 240. Legalización de obras sin licencia."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-100",
+      "Artículo 100. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-27",
+      "Artículo 27. Pérdida de la condición de Consejero."
     ]
   ],
   "aprendizajes": [
@@ -51569,6 +51611,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-56",
       "Artículo 56. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-15",
+      "Artículo 15. Calificación previa."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-138",
+      "Artículo 138. Sanciones, reincidencia y descalificación"
     ]
   ],
   "aprecien": [
@@ -57531,6 +57591,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-42",
       "Artículo 42. Segunda actividad. Ámbito y Naturaleza."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-25",
+      "Artículo 25. Motivos para el pase a la situación de seg"
     ]
   ],
   "aportacion": [
@@ -60985,6 +61051,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-60",
       "Artículo 60. Principios del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-94",
+      "Artículo 94. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
     ]
   ],
   "aplicarse": [
@@ -62693,6 +62771,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-38",
       "Artículo 38. Condiciones generales de conducción y esta"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
     ]
   ],
   "aprobatorio": [
@@ -63259,6 +63343,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-193",
       "Artículo 193. Efectos del acuerdo aprobatorio de la rep"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-31",
+      "Artículo 31. Selección del procedimiento abreviado."
     ]
   ],
   "aparta": [
@@ -67329,6 +67425,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-48",
       "Artículo 48. Naturaleza y competencias. Representación "
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-49",
+      "Artículo 49. Conflicto de intereses con la cooperativa."
     ]
   ],
   "aplicandolos": [
@@ -83561,6 +83663,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-67",
       "Artículo 67. Informe de legalidad de la Comunidad de Ma"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-47",
+      "Artículo 47. Inspección farmacéutica."
     ]
   ],
   "aparicion": [
@@ -86435,6 +86543,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-14",
       "Artículo 14. Delegaciones y apoderamientos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-40",
+      "Artículo 40. Naturaleza, competencia y representación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-41",
+      "Artículo 41. Composición."
     ]
   ],
   "aparejador": [
@@ -87033,6 +87153,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-21",
+      "Artículo 21. Población adscrita a una zona farmacéutica"
     ]
   ],
   "apartamento": [
@@ -88737,6 +88863,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-61",
       "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-73",
+      "Artículo 73. Mejora de las condiciones de venta de la p"
     ]
   ],
   "aperitivos": [
@@ -90899,6 +91031,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-52",
       "Artículo 52. Solicitantes."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-41",
+      "Artículo 41. Características."
     ]
   ],
   "aportarse": [
@@ -93891,6 +94029,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones en materia de transacciones c"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "apatrida": [
@@ -105345,6 +105489,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos económicos y laborales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-35",
+      "Artículo 35. Definición y organización."
     ]
   ],
   "aporofobia": [
@@ -109421,6 +109571,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-119",
       "Artículo 119. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-107",
+      "Artículo 107. Cuestiones contenciosas."
     ]
   ],
   "apostolico": [
@@ -112995,6 +113151,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "apelante": [
@@ -114779,6 +114941,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-106",
       "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
     ]
   ],
   "aparecieren": [
@@ -115217,6 +115385,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-16",
       "Artículo 16. Procedimiento de alteración."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-16",
+      "Artículo 16. Escritura de constitución."
     ]
   ],
   "apercibimientos": [
@@ -116761,6 +116935,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
     ]
   ],
   "aparto": [
@@ -119011,6 +119191,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-26",
       "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "aplicaria": [
@@ -122093,6 +122279,66 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-65",
       "Artículo 65. Decomiso."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes específicos de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title4",
+      "art-27",
+      "Artículo 27. De las especies y útiles de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-94",
+      "Artículo 94. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-96",
+      "Artículo 96. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-106",
+      "Artículo 106. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-111",
+      "Artículo 111. Sanciones accesorias."
     ]
   ],
   "aproximar": [
@@ -122173,6 +122419,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-31",
+      "Artículo 31. Objeto."
     ]
   ],
   "aplazara": [
@@ -122809,6 +123061,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento financiero."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-60",
+      "Artículo 60. Aportaciones obligatorias."
     ]
   ],
   "aprovecharse": [
@@ -124183,6 +124441,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-107",
+      "Artículo 107. Infracciones leves."
     ]
   ],
   "apendices": [
@@ -127041,6 +127311,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-26",
       "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "apostadas": [
@@ -128037,6 +128313,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-73",
       "Artículo 73. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-61",
+      "Artículo 61. Traslado de derechos y situaciones jurídic"
     ]
   ],
   "aprovechan": [
@@ -128479,6 +128761,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-28",
+      "Artículo 28. Requisitos previos."
     ]
   ],
   "apm": [
@@ -130587,6 +130875,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. De la acción de cazar y pescar."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "apologia": [
@@ -131693,6 +131993,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-27",
       "Artículo 27. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "ap7": [
@@ -131787,6 +132093,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-11",
+      "Artículo 11. Dictámenes preceptivos."
     ]
   ],
   "aprobaren": [
@@ -135001,6 +135313,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-23",
+      "Artículo 23. Situaciones jurídicas."
     ]
   ],
   "apartante": [

@@ -24749,6 +24749,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-30",
+      "Artículo 30. Actividad en domingos y festivos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-14",
+      "Artículo 14. Horarios de apertura y cierre."
     ]
   ],
   "domingo": [
@@ -25123,6 +25135,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Convocatoria."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-14",
+      "Artículo 14. Horarios de apertura y cierre."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-23",
+      "Artículo 23. Temporada de rebajas."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "domiciliario": [
@@ -25785,6 +25821,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-50",
       "Artículo 50. Condiciones del sacrificio domiciliario."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-49",
+      "Artículo 49. De la atención primaria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-50",
+      "Artículo 50. De la atención especializada."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-51",
+      "Artículo 51. De la atención primaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-52",
+      "Artículo 52. De la atención especializada."
     ]
   ],
   "dotados": [
@@ -29749,6 +29809,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Enfermos terminales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "domestico": [
@@ -35543,6 +35609,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-90",
       "Artículo 90. Vehículos no domiciliados en Canarias."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title3",
+      "art-41",
+      "Artículo 41. Requisitos generales."
     ]
   ],
   "dolencia": [
@@ -36393,6 +36465,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones en materia de normalización, "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-15",
+      "Artículo 15. Venta domiciliaria."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-66",
+      "Artículo 66. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-67",
+      "Artículo 67. Requisitos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-68",
+      "Artículo 68. Información."
     ]
   ],
   "domiciliada": [
@@ -39119,6 +39221,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Declaración de puesta en riego."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "documentados": [
@@ -40467,6 +40575,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-59",
+      "Artículo 59. Contrato de subasta."
     ]
   ],
   "dotar": [
@@ -49533,6 +49647,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title5",
+      "art-52",
+      "Artículo 52. Incentivos a la participación."
     ]
   ],
   "dotado": [
@@ -53007,6 +53127,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-20",
+      "Artículo 20. Selección."
     ]
   ],
   "domesticos": [
@@ -56501,6 +56627,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-36",
       "Artículo 36. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-20",
+      "Artículo 20. Determinación de la situación jurídica de "
     ]
   ],
   "documentes": [
@@ -57567,6 +57699,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-66",
+      "Artículo 66. Concepto."
     ]
   ],
   "domina": [
@@ -68403,6 +68547,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Universidad."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "dotarlas": [

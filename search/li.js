@@ -5983,6 +5983,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title3",
+      "art-42",
+      "Artículo 42. Principios y objetivos."
     ]
   ],
   "libremente": [
@@ -19479,6 +19485,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Distribución entre los cabildos insulares y"
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-9",
+      "Artículo 9. Libramiento de fondos."
     ]
   ],
   "listado": [
@@ -22035,6 +22047,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-31",
       "Artículo 31. Usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "liderazgo": [
@@ -32091,6 +32109,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "limiten": [
@@ -33511,6 +33535,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-30",
       "Artículo 30. Extinción."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-91",
+      "Artículo 91. Liquidación."
     ]
   ],
   "liquidables": [
@@ -36911,6 +36941,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Artículo 21. Concepto y calificación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
     ]
   ],
   "liquidar": [
@@ -48457,6 +48493,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-42",
+      "Artículo 42. Elección."
     ]
   ],
   "licitacion": [
@@ -54971,6 +55019,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-17",
       "Artículo 17. Creación artística, promoción cultural e i"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. De los medios de comunicación y otras medid"
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades y régimen retributivo."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen de incompatibilidades."
     ]
   ],
   "litigiosas": [
@@ -56919,6 +56991,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-41",
+      "Artículo 41. Características."
     ]
   ],
   "licitante": [
@@ -58767,6 +58845,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-6",
+      "Artículo 6. Retribuciones e incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "libranzas": [
@@ -65647,6 +65737,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-23",
+      "Artículo 23. Obligaciones de los socios."
     ]
   ],
   "liquidadoras": [
@@ -69021,6 +69117,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
     ]
   ],
   "libere": [
@@ -70551,6 +70653,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-186",
       "Artículo 186. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-23",
+      "Artículo 23. Obligaciones de los socios."
     ]
   ],
   "librara": [
@@ -74831,6 +74939,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "limpio": [
@@ -77383,6 +77497,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2002-218",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "liquidan": [
@@ -77457,6 +77577,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-36",
       "Artículo 36. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "liquidarse": [
@@ -83045,6 +83171,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-186",
       "Artículo 186. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
     ]
   ],
   "limito": [
@@ -84251,6 +84383,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25. Créditos ampliables por naturaleza."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-72",
+      "Artículo 72. Fondo de Educación y Promoción."
     ]
   ],
   "liar": [
@@ -89993,6 +90131,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. De las librerías."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
     ]
   ],
   "librerias": [
@@ -90127,6 +90271,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-36",
       "Artículo 36. Difusión."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
     ]
   ],
   "licitas": [
@@ -91317,6 +91467,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-149",
       "Artículo 149. Exigencia de responsabilidad disciplinari"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-86",
+      "Artículo 86. Transformación en sociedad cooperativa."
     ]
   ],
   "liberase": [
@@ -92735,6 +92891,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Terminación del proceso de mediación."
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-9",
+      "Artículo 9. Libramiento de fondos."
     ]
   ],
   "libretas": [
@@ -92947,6 +93109,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-137",
+      "Artículo 137. Infracciones."
     ]
   ],
   "listadas": [
@@ -95553,6 +95727,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "limpiar": [
@@ -98743,6 +98923,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-46",
       "Artículo 46. Edificios e instalaciones colindantes con "
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
     ]
   ],
   "liechtenstein": [
@@ -99191,6 +99377,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-18",
       "Artículo 18. Promoción de actividades feriales en el se"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-6",
+      "Artículo 6. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Libro."
     ]
   ],
   "lidiados": [
@@ -99961,6 +100165,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-33",
       "Artículo 33. Declaración de zona de protección pesquera"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos relacionados con la información g"
     ]
   ],
   "liberalizarlas": [
@@ -100499,6 +100709,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "lig": [
@@ -102547,6 +102763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
     ]
   ],
   "lillo": [
@@ -102803,6 +103025,60 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "lidon": [
@@ -102827,6 +103103,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen urbanístico de los cementerios."
+    ]
+  ],
+  "libreras": [
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
+    ]
+  ],
+  "liestra": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lierp": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

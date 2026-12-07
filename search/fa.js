@@ -23701,6 +23701,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-45",
       "Artículo 45. Uso social y recreativo."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title2",
+      "art-5",
+      "Artículo 5. Consultas facultativas."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title2",
+      "art-6",
+      "Artículo 6. Consultas facultativas de las Corporaciones"
     ]
   ],
   "fase": [
@@ -35735,6 +35747,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title5",
+      "art-46",
+      "Artículo 46. Publicidad de los medicamentos."
     ]
   ],
   "fabricacion": [
@@ -56461,6 +56479,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-29",
       "Artículo 29. Estimación objetiva de la base imponible."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición de la venta con pérdida."
     ]
   ],
   "facturacion": [
@@ -59991,6 +60015,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de local."
     ]
   ],
   "facial": [
@@ -60949,6 +60985,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Causas de destitución."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Permuta de puestos."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title4",
+      "art-22",
+      "Artículo 22. Documentos que deberán facilitarse al Cons"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-10",
+      "Artículo 10. Farmacéutico regente."
     ]
   ],
   "facture": [
@@ -70345,6 +70405,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-24",
       "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "facultativos": [
@@ -71917,6 +71983,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-35",
       "Artículo 35. Derechos del paciente relacionados con el "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos relacionados con la información a"
     ]
   ],
   "falsedades": [
@@ -73061,6 +73133,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-24",
       "Artículo 24. Procedimiento ordinario de deslinde."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos del Decreto Foral."
     ]
   ],
   "facilitan": [
@@ -77161,6 +77239,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-42",
       "Artículo 42. Limitaciones al cambio de ubicación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-17",
+      "Artículo 17. Jornadas y horarios de atención al público"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos de la transmisión de autorizaci"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-28",
+      "Artículo 28. Requisitos previos."
     ]
   ],
   "fallecimientos": [
@@ -79333,6 +79435,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
     ]
   ],
   "fabricarse": [
@@ -85279,6 +85387,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "fabrique": [
@@ -85599,6 +85719,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-43",
       "Artículo 43. Modificación del título XXI del texto refu"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad comercial."
     ]
   ],
   "farmaceutico": [
@@ -88293,6 +88419,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-48",
       "Artículo 48. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-16",
+      "Artículo 16. Ámbito laboral."
     ]
   ],
   "favorece": [
@@ -88613,6 +88745,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facilitadores": [
@@ -89421,6 +89559,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-35",
+      "Artículo 35. Información."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-36",
+      "Artículo 36. Control de la prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-38",
+      "Artículo 38. Sustancias de abuso en el deporte."
     ]
   ],
   "favorecedora": [
@@ -89495,6 +89663,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivos generales."
     ]
   ],
   "facultar": [
@@ -89671,6 +89845,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-49",
       "Artículo 49. Leyes de bases y textos refundidos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-56",
+      "Artículo 56. Otros órganos colegiados."
     ]
   ],
   "facturaran": [
@@ -90305,6 +90485,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-74",
       "Artículo 74. Organización."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title5",
+      "art-64",
+      "Artículo 64. Deber de confidencialidad y reserva."
     ]
   ],
   "facilitarle": [
@@ -90847,6 +91033,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "facilitarlos": [
@@ -91233,6 +91431,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-57",
       "Artículo 57. Participación económica de las personas us"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-7",
+      "Artículo 7. Criterios de actuación."
     ]
   ],
   "favorecerse": [
@@ -91859,6 +92063,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-119",
       "Artículo 119. Procedimientos de control e inspección."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-36",
+      "Artículo 36. Actuaciones prioritarias."
     ]
   ],
   "facilidades": [
@@ -92461,6 +92671,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-17",
       "Artículo 17. Creación artística, promoción cultural e i"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-63",
+      "Artículo 63. Obligaciones y derechos de los inspecciona"
     ]
   ],
   "facto": [
@@ -93457,6 +93673,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-63",
+      "Artículo 63. Desembarcos de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "facsimiles": [
@@ -93825,6 +94059,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-119",
       "Artículo 119. Criterios generales para la ejecución de "
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de la actividad de los centros."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "facultando": [
@@ -94057,6 +94303,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-38",
       "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "fallecieran": [
@@ -94301,6 +94559,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de organización y funcionamiento"
     ]
   ],
   "factibilidad": [
@@ -94429,6 +94693,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-50",
       "Artículo 50. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-38",
+      "Artículo 38. Naturaleza y características."
     ]
   ],
   "farmacologica": [
@@ -95075,6 +95345,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-49",
       "Artículo 49. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "falsificada": [
@@ -97047,6 +97335,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
     ]
   ],
   "farmacoterapeutica": [
@@ -97169,6 +97463,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-43",
       "Artículo 43. Funciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipificación y calificación."
     ]
   ],
   "farmacocinetica": [
@@ -97439,6 +97757,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "facturae": [
@@ -98121,6 +98445,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-223",
       "Artículo 223."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25",
+      "Artículo 25. Venta con obsequio."
     ]
   ],
   "fabrico": [
@@ -99747,6 +100077,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "farmacognosia": [
@@ -100239,6 +100575,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-14",
       "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "facilitandola": [
@@ -100431,6 +100773,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "facilitandoseles": [
@@ -100559,6 +100907,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-35",
       "Artículo 35. Derechos del enfermo afectado por un proce"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "fascista": [
@@ -100775,6 +101129,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-30",
       "Artículo 30. Movilidad."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "falconiformes": [
@@ -100849,6 +101209,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "fasciatus": [

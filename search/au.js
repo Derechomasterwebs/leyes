@@ -39685,6 +39685,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-36",
+      "Artículo 36. Registro de Ventas Especiales."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "auxiliar": [
@@ -41249,6 +41279,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-24",
       "Artículo 24. Personal estatutario sustituto."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-21",
+      "Artículo 21. Ausencias del Presidente."
     ]
   ],
   "ausentarse": [
@@ -42507,6 +42543,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-46",
       "Artículo 46. Plazos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "automaticamente": [
@@ -55897,6 +55939,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-12",
       "Artículo 12. Auditorías de cuentas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-78",
+      "Artículo 78. Auditoría de cuentas."
     ]
   ],
   "automoviles": [
@@ -64019,6 +64073,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "aumenten": [
@@ -64585,6 +64645,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen presupuestario y contable."
     ]
   ],
   "autorizarla": [
@@ -64817,6 +64883,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de los inspectores."
     ]
   ],
   "autenticada": [
@@ -66625,6 +66697,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-101",
       "Artículo 101. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "ausentado": [
@@ -67891,6 +67969,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "auxiliado": [
@@ -69851,6 +69935,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-20",
+      "Artículo 20. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "autorizare": [
@@ -71201,6 +71297,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "autorizan": [
@@ -76827,6 +76929,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones del Texto Refundido del régi"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-45",
+      "Artículo 45. Objetivo."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-51",
+      "Artículo 51. De la atención primaria."
     ]
   ],
   "auna": [
@@ -81117,6 +81231,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-55",
       "Artículo 55. Causas de inelegibilidad y de incompatibil"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-39",
+      "Artículo 39. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-45",
+      "Artículo 45. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "autoproductores": [
@@ -81337,6 +81463,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-29",
+      "Artículo 29. Clases de traslados."
     ]
   ],
   "auditable": [
@@ -84601,6 +84733,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
     ]
   ],
   "autoaprendizaje": [
@@ -85439,6 +85577,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Creación."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title5",
+      "art-63",
+      "Artículo 63. Expedientes personales de los menores y lo"
     ]
   ],
   "autocontratacion": [
@@ -87261,6 +87405,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones."
     ]
   ],
   "audicion": [
@@ -90019,6 +90169,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento de equipos."
     ]
   ],
   "autenticado": [
@@ -93323,6 +93479,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-143",
       "Artículo 143. Residencias escolares públicas."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-15",
+      "Artículo 15. Deber de autocuidado."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones."
     ]
   ],
   "autoocupacion": [
@@ -97607,6 +97775,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "autoexcluirse": [
@@ -99515,6 +99689,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-26",
       "Artículo 26. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-46",
+      "Artículo 46. Traslado de derechos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-55",
+      "Artículo 55. Superficie máxima a equipar con financiaci"
     ]
   ],
   "auxilia": [
@@ -101551,6 +101737,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivos generales."
     ]
   ],
   "autocuidados": [
@@ -101601,6 +101799,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de asistencia sanitaria ante e"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-70",
+      "Artículo 70. Competencias."
     ]
   ],
   "automatizarse": [

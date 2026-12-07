@@ -16951,6 +16951,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-59",
+      "Artículo 59. Contrato de subasta."
     ]
   ],
   "gratificaciones": [
@@ -36881,6 +36887,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-16",
       "Artículo 16. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-75",
+      "Artículo 75. Gestión presupuestaria."
     ]
   ],
   "grabara": [
@@ -39023,6 +39035,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-80",
       "Artículo 80. Enajenabilidad de los bienes de dominio pr"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación del Servicio Meteorológico de Cata"
     ]
   ],
   "gravimetrica": [
@@ -39493,6 +39511,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "gradualmente": [
@@ -43061,6 +43085,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title5",
+      "art-11",
+      "Artículo 11. Finalidad del Depósito Legal."
     ]
   ],
   "granada": [
@@ -43821,6 +43851,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-151",
       "Artículo 151. Procedimiento para la delimitación de pol"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de las bases."
     ]
   ],
   "granallas": [
@@ -44423,6 +44459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación de la tasa por los servicios admin"
     ]
   ],
   "grada": [
@@ -45053,6 +45095,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-67",
       "Artículo 67. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
     ]
   ],
   "graciosa": [
@@ -46205,6 +46259,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-569-34",
       "Artículo 569-34. Hipoteca del derecho de superficie."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
     ]
   ],
   "gradualidad": [
@@ -50451,6 +50511,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-38",
       "Artículo 38. Características mínimas de los locales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad de las oficinas de farmacia."
     ]
   ],
   "graduable": [
@@ -50663,6 +50729,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-28",
+      "Artículo 28. De las prohibiciones."
     ]
   ],
   "graveras": [
@@ -59365,6 +59437,28 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ]
+  ],
+  "graus": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ]
+  ],
+  "grisen": [
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

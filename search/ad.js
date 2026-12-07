@@ -8221,6 +8221,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-16",
       "Artículo 16. Coordinación con el patrimonio de la Comun"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-35",
+      "Artículo 35. Organización."
     ]
   ],
   "administrativas": [
@@ -28963,6 +28969,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-18",
       "Artículo 18. Creación de la Empresa Pública con forma d"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-82",
+      "Artículo 82. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-99",
+      "Artículo 99. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-118",
+      "Artículo 118. Bienes y derechos."
     ]
   ],
   "adscriba": [
@@ -29823,6 +29847,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-12",
       "Artículo 12. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-35",
+      "Artículo 35. Recursos humanos del Sistema Público de Sa"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-75",
+      "Artículo 75. Personal."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title4",
+      "art-24",
+      "Artículo 24. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-58",
+      "Artículo 58. Personal."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-63",
+      "Artículo 63. Régimen Patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-83",
+      "Artículo 83. Régimen patrimonial."
     ]
   ],
   "adscritos": [
@@ -62679,6 +62745,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-29",
       "Artículo 29. De la personalidad y capacidad."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-27",
+      "Artículo 27. Firmeza administrativa."
     ]
   ],
   "adoptado": [
@@ -73767,6 +73839,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-31",
       "Artículo 31. Liquidación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-94",
+      "Artículo 94. Adjudicación del Haber social."
     ]
   ],
   "adjudicacion": [
@@ -76113,6 +76191,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-38",
+      "Artículo 38. Procedimiento de ingreso."
     ]
   ],
   "adaptarlos": [
@@ -89829,6 +89913,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-75",
       "Artículo 75. De los contratos de explotación de bienes "
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-59",
+      "Artículo 59. Fincas sobrantes."
     ]
   ],
   "aduanero": [
@@ -92055,6 +92145,156 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-39",
       "Artículo 39. Del Observatorio Regional sobre drogodepen"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-3",
+      "Artículo 3. De los destinatarios."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-7",
+      "Artículo 7. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación y documentación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-16",
+      "Artículo 16. Ámbito laboral."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-40",
+      "Artículo 40. Otros trastornos adictivos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-41",
+      "Artículo 41. De la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-42",
+      "Artículo 42. De la Consejería de Sanidad."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-44",
+      "Artículo 44. Del Organismo autónomo competente sobre la"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-45",
+      "Artículo 45. De las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-46",
+      "Artículo 46. De las instituciones públicas y privadas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title6",
+      "art-47",
+      "Artículo 47. Compromisos presupuestarios."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title6",
+      "art-49",
+      "Artículo 49. De las Entidades sin ánimo de lucro y Orga"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-15",
+      "Artículo 15. Salud Pública."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title11",
+      "art-133",
+      "Artículo 133. Competencia."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title11",
+      "art-134",
+      "Artículo 134. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title11",
+      "art-136",
+      "Artículo 136. Principios generales."
     ]
   ],
   "adquieren": [
@@ -102091,6 +102331,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Fases de proyecto."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title4",
+      "art-34",
+      "Artículo 34. Suspensión de vertidos."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title4",
+      "art-35",
+      "Artículo 35. Subsanación de defectos."
     ]
   ],
   "administran": [
@@ -102857,6 +103109,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-38",
       "Artículo 38. Condiciones generales de conducción y esta"
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos para la elección de los Conseje"
     ]
   ],
   "admitir": [
@@ -106503,6 +106761,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-62",
       "Artículo 62. Liquidación del Fondo de Garantía de las C"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-12",
+      "Artículo 12. Prohibición de ventas al por menor."
     ]
   ],
   "admisibles": [
@@ -113323,6 +113587,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Arbitraje de consumo."
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
     ]
   ],
   "adjudiquen": [
@@ -121019,6 +121289,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-47",
       "Artículo 47. Delimitación de la reincidencia."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "adjuntara": [
@@ -123173,6 +123449,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento financiero."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-60",
+      "Artículo 60. Aportaciones obligatorias."
     ]
   ],
   "adjunte": [
@@ -124507,6 +124789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-59",
       "Artículo 59. Medidas de fomento para las fusiones de mu"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-40",
+      "Artículo 40. Procedimiento."
     ]
   ],
   "adaptarlas": [
@@ -125303,6 +125591,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "admitieran": [
@@ -126261,6 +126555,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
     ]
   ],
   "admiten": [
@@ -126689,6 +126989,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-24",
       "Artículo 24. Competencias y estructura."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-16",
+      "Artículo 16. Venta automática."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-49",
+      "Artículo 49. Advertencias obligatorias."
     ]
   ],
   "adjudicandose": [
@@ -128765,6 +129077,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-19",
       "Artículo 19. Usos autorizables."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
     ]
   ],
   "adaptadores": [
@@ -141837,6 +142155,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de actuación."
     ]
   ],
   "adiciones": [
@@ -143143,6 +143467,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-12",
+      "Artículo 12. Farmacéuticos adjuntos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-35",
+      "Artículo 35. Definición y organización."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title3",
+      "art-41",
+      "Artículo 41. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-43",
+      "Artículo 43. Distribución."
     ]
   ],
   "aducidos": [
@@ -144529,6 +144883,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title4",
+      "art-15",
+      "Artículo 15. Patrimonio."
     ]
   ],
   "adoptarla": [
@@ -144803,6 +145163,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos y obligaciones de la integración e"
     ]
   ],
   "administraran": [
@@ -154289,6 +154655,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-81",
       "Artículo 81. Bienes litigiosos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "adeude": [
@@ -157611,6 +157983,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-31",
       "Artículo 31. Ámbito laboral."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-24",
+      "Artículo 24. Definición de centros de asistencia e inte"
     ]
   ],
   "adictivo": [
@@ -157829,6 +158207,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Juego patológico."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-39",
+      "Artículo 39. Juego patológico."
     ]
   ],
   "adhesiva": [
@@ -158137,6 +158533,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Juego patológico."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-39",
+      "Artículo 39. Juego patológico."
     ]
   ],
   "adr": [
@@ -162127,6 +162529,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-77",
       "Artículo 77. Contraprestación económica."
+    ],
+    [
+      "BOE-A-2002-2517",
+      "title1",
+      "art-4",
+      "Artículo 4. Formación y perfeccionamiento."
     ]
   ],
   "adaptandolas": [
@@ -162977,6 +163385,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanzas."
     ]
   ],
   "adverbios": [
@@ -163193,6 +163619,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-70",
       "Artículo 70. Adquisición preferente."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "adiprem": [
@@ -164011,6 +164443,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-34",
       "Artículo 34. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación para la salud."
     ]
   ],
   "administrando": [
@@ -165065,6 +165509,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
     ]
   ],
   "adiciona": [
@@ -165961,6 +166411,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación parcial de la Ley 1/1986, de "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación de la tasa por los servicios admin"
     ]
   ],
   "adenda": [
@@ -167603,6 +168059,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación parcial de la Ley 26/1997, de"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con la calidad asist"
     ]
   ],
   "admitiese": [
@@ -169299,6 +169761,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-93",
       "Artículo 93. Condiciones de la concesión."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-61",
+      "Artículo 61. Funciones."
     ]
   ],
   "advirtiesen": [
@@ -173977,6 +174445,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Tribunal Administrativo de Contratación Púb"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones a la pesca con artes de arras"
     ]
   ],
   "adherir": [
@@ -177401,6 +177875,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "adeudare": [
@@ -180091,6 +180571,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "administrandolos": [
@@ -180681,6 +181167,22 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-19",
       "Artículo 19. Régimen jurídico del personal."
+    ]
+  ],
+  "adelgazamiento": [
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ]
+  ],
+  "adahuesca": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

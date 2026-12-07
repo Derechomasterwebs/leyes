@@ -8565,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-250",
       "Artículo 250. Sanciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-93",
+      "Artículo 93. Funciones de los Liquidadores."
     ]
   ],
   "atribuciones": [
@@ -10075,6 +10081,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-97",
+      "Artículo 97. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de costas."
     ]
   ],
   "atender": [
@@ -18683,6 +18701,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-33",
+      "Artículo 33. Creación."
     ]
   ],
   "atribuira": [
@@ -37155,6 +37179,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-255",
       "Artículo 255."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-55",
+      "Artículo 55. Del Director."
     ]
   ],
   "atenten": [
@@ -40079,6 +40109,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-27",
       "Artículo 27. Competencias del Gobierno de La Rioja."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-92",
+      "Artículo 92. Funciones del Gerente del Servicio Riojano"
     ]
   ],
   "atmosferas": [
@@ -45875,6 +45911,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-30",
+      "Artículo 30. Actividad en domingos y festivos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-32",
+      "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-14",
+      "Artículo 14. Horarios de apertura y cierre."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "atraer": [
@@ -47073,6 +47133,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-65",
       "Artículo 65. Conciliación y subsanación."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title5",
+      "art-16",
+      "Artículo 16. Subsanación."
     ]
   ],
   "atenderlas": [
@@ -58575,6 +58641,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-144",
       "Artículo 144. Régimen especial de fiscalización e inter"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ],
   "atleticas": [

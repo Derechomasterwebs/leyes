@@ -523,6 +523,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-48",
       "Artículo 48. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ],
   "epoca": [
@@ -5323,6 +5335,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-41",
+      "Artículo 41. Zona Básica de Salud."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-60",
+      "Artículo 60. Fines."
     ]
   ],
   "epidemiologicos": [
@@ -5847,6 +5871,66 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-35",
       "Artículo 35. La investigación."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-40",
+      "Artículo 40. Área de Salud."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-45",
+      "Artículo 45. De la salud laboral."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación y documentación."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-31",
+      "Artículo 31. Salud laboral."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-46",
+      "Artículo 46. Estructura territorial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-7",
+      "Artículo 7. Actividades del Sistema."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-17",
+      "Artículo 17. Salud Laboral."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-68",
+      "Artículo 68. Actividad de asignación presupuestaria o f"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-106",
+      "Artículo 106. Con carácter específico."
     ]
   ],
   "epizootias": [
@@ -7135,6 +7219,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-60",
       "Artículo 60. Investigación, Experimentación y Especiali"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "epidemiologico": [
@@ -7407,6 +7497,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-41",
       "Artículo 41. Contenidos del Plan Regional de Drogas."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-48",
+      "Artículo 48. Zona de salud."
     ]
   ],
   "epresa": [
@@ -9035,6 +9131,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-17",
       "Artículo 17. Control analítico en laboratorios."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-29",
+      "Artículo 29. Salud pública."
     ]
   ],
   "epidemica": [

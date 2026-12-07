@@ -3357,6 +3357,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-13",
       "Artículo 13. Facultades y funciones de los miembros del"
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones."
     ]
   ],
   "rubrica": [
@@ -7789,6 +7795,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de la actividad de los centros."
     ]
   ],
   "ruinosas": [
@@ -15547,6 +15559,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "rueda": [

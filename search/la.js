@@ -9643,6 +9643,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-60",
       "Artículo 60. Embarazo, maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "laborables": [
@@ -10239,6 +10245,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-19",
       "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-28",
+      "Artículo 28. Horario en días laborables."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-14",
+      "Artículo 14. Horarios de apertura y cierre."
     ]
   ],
   "laborable": [
@@ -14261,6 +14279,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-18",
       "Artículo 18. Servicio de provisión inmediata de aliment"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanciones disciplinarias."
     ]
   ],
   "laser": [
@@ -15087,6 +15111,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "lanzamientos": [
@@ -24453,6 +24495,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "lanos": [
@@ -29121,6 +29169,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-9",
       "Artículo 9. Artes prohibidas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "laicismo": [
@@ -29506,6 +29560,54 @@ window.BOE_SEARCH_SHARDS["la"] = {
   "langa": [
     [
       "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lascuarre": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "laspauls": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "laspaules": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "laluenga": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lascellas": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "laperdiguera": [
+    [
+      "BOE-A-2002-7203",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

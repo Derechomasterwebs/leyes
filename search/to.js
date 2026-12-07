@@ -715,6 +715,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-8",
       "Artículo 8. Estructura y Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-37",
+      "Artículo 37. Adopción de acuerdos."
     ]
   ],
   "totalidad": [
@@ -3265,6 +3271,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-34",
       "Artículo 34. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-138",
+      "Artículo 138. Sanciones, reincidencia y descalificación"
     ]
   ],
   "toxicas": [
@@ -14521,6 +14539,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "toxinicas": [
@@ -22421,6 +22451,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes."
     ]
   ],
   "torres": [
@@ -22684,6 +22720,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
     ],
     [
       "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1222",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -24469,6 +24517,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-52",
+      "Artículo 52. Características básicas."
     ]
   ],
   "torneo": [
@@ -26293,6 +26359,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-89",
       "Artículo 89. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title4",
+      "art-26",
+      "Artículo 26. Regulación de la actividad."
     ]
   ],
   "toxicidad": [
@@ -28229,6 +28301,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-31",
       "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "totalizador": [
@@ -29353,6 +29437,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-60",
+      "Artículo 60. Del Departamento responsable de Salud."
     ]
   ],
   "torre": [
@@ -29664,6 +29754,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -30589,6 +30697,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-47",
       "Artículo 47. Control de ruidos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes específicos de pesca."
     ]
   ],
   "toleren": [
@@ -35107,6 +35221,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "toracica": [
@@ -35405,6 +35531,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "topografias": [
@@ -35643,6 +35775,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "tomarlas": [
@@ -38729,6 +38867,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "toscar": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tolba": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "torrevelilla": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tormo": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "torredarques": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "torrijas": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

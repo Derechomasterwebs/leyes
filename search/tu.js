@@ -28565,6 +28565,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
     ]
   ],
   "tuberosum": [
@@ -31489,6 +31495,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tubuladura": [

@@ -19341,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-102",
       "Artículo 102. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "evaluarse": [
@@ -20611,6 +20617,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-37",
+      "Artículo 37. Solicitud del informe comercial."
     ]
   ],
   "evaluadas": [
@@ -22521,6 +22533,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-28",
       "Artículo 28. Información pública."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "evidente": [
@@ -23417,6 +23435,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanciones disciplinarias."
     ]
   ],
   "evaporada": [
@@ -24681,6 +24705,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-35",
+      "Artículo 35. Medios de contención."
     ]
   ],
   "eviten": [
@@ -29677,6 +29707,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción interna de la escala de guardas "
     ]
   ],
   "evaluadores": [
@@ -31009,6 +31045,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-25",
       "Artículo 25. El Consejo Asesor del Voluntariado de la R"
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-6",
+      "Artículo 6. Técnicas de fiscalización."
     ]
   ],
   "evacue": [
@@ -33307,6 +33349,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Consulta potestativa previa de adecuac"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "evaluativa": [
@@ -37259,6 +37307,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-31",
       "Artículo 31. Ingreso en el centro."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-22",
+      "Artículo 22. El ingreso en el centro."
     ]
   ],
   "evacuandose": [

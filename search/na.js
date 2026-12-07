@@ -8151,6 +8151,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title10",
+      "art-88",
+      "Artículo 88. Lugares de inspección y acceso a los mismo"
     ]
   ],
   "naturaleza": [
@@ -17761,6 +17767,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-30",
+      "Artículo 30. Actividad en domingos y festivos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-14",
+      "Artículo 14. Horarios de apertura y cierre."
     ]
   ],
   "natividad": [

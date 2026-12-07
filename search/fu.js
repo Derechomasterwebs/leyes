@@ -24529,6 +24529,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Autorizaciones para el acondicionamiento, "
+    ],
+    [
+      "BOE-A-2002-915",
+      "title5",
+      "art-46",
+      "Artículo 46. Publicidad de los medicamentos."
     ]
   ],
   "fundamento": [
@@ -31653,6 +31659,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-85",
+      "Artículo 85. Fusión especial."
     ]
   ],
   "futuros": [
@@ -35939,6 +35951,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-34",
+      "Artículo 34. Derecho preferente."
     ]
   ],
   "fumar": [
@@ -36915,6 +36939,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Reservas en el transporte."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "fuero": [
@@ -37253,6 +37283,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-58",
+      "Artículo 58. Fincas de desconocidos."
     ]
   ],
   "funcionara": [
@@ -44101,6 +44137,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Competencia."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-20",
+      "Artículo 20. Determinación de la situación jurídica de "
     ]
   ],
   "fundadamente": [
@@ -51019,6 +51061,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-21",
+      "Artículo 21. Matrícula anual para cotos privados de caz"
     ]
   ],
   "fundamenten": [
@@ -51869,6 +51923,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-46",
+      "Artículo 46. Comunicaciones por escrito."
     ]
   ],
   "fundamentarlo": [
@@ -55337,6 +55397,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-79",
+      "Artículo 79. Fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-82",
+      "Artículo 82. Acuerdo de fusión."
     ]
   ],
   "funcionen": [
@@ -57703,6 +57775,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-85",
+      "Artículo 85. Fusión especial."
     ]
   ],
   "funcionariado": [
@@ -58375,6 +58453,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-24",
       "Artículo 24. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title1",
+      "art-3",
+      "Artículo 3. Vinculación de los dictámenes."
     ]
   ],
   "funebres": [
@@ -59175,6 +59259,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
     ]
   ],
   "fundare": [
@@ -61613,6 +61703,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-8",
       "Artículo 8. Del Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-6",
+      "Artículo 6. Patrimonio del Instituto Tecnológico Agrari"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title4",
+      "art-26",
+      "Artículo 26. Inventario."
     ]
   ],
   "fumadoras": [
@@ -62207,6 +62309,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación y categorización de suelos c"
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "fundador": [
@@ -63347,6 +63467,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-24",
+      "Artículo 24. Traslados."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "fuerte": [
@@ -64303,6 +64435,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-80",
+      "Artículo 80. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-85",
+      "Artículo 85. Fusión especial."
     ]
   ],
   "funcione": [
@@ -67843,6 +67987,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-131",
       "Artículo 131. Objeto y contenido de los Planes y Progra"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ],
   "funcio": [
@@ -68045,6 +68195,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-32",
+      "Artículo 32. Ámbito del proceso de funcionarización del"
     ]
   ],
   "fustes": [
@@ -68309,6 +68465,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "funcionamien": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
+    ]
+  ],
+  "fuentespalda": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "funcionarizables": [
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-32",
+      "Artículo 32. Ámbito del proceso de funcionarización del"
     ]
   ]
 };

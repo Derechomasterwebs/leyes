@@ -4331,6 +4331,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-27",
       "Artículo 27. Recursos de los Consorcios de Transporte M"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-62",
+      "Artículo 62. Contenido de las actas."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-53",
+      "Artículo 53. Principios."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-54",
+      "Artículo 54. Objeto."
     ]
   ],
   "ajena": [
@@ -16858,6 +16876,60 @@ window.BOE_SEARCH_SHARDS["aj"] = {
     ],
     [
       "BOE-A-2002-13250",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-1223",
       "title3",
       "art-17",
       "Artículo 17. Comisión de Gobierno."

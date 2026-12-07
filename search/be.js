@@ -5771,6 +5771,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-55",
       "Artículo 55. De las entidades colaboradoras, asociacion"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "beneficioso": [
@@ -6049,6 +6055,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-27",
       "Artículo 27. Derecho a las relaciones familiares, inter"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-26",
+      "Artículo 26. Grupos de separación interior."
     ]
   ],
   "bellas": [
@@ -6717,6 +6729,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title26",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "beneficas": [
@@ -11115,6 +11133,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-4",
       "Artículo 4. Comisión Interdepartamental de Juventud."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-6",
+      "Artículo 6. De las distribuidoras."
     ]
   ],
   "beneficiarse": [
@@ -12793,6 +12817,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-22",
       "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de las bases."
     ]
   ],
   "beneficencia": [
@@ -13929,6 +13959,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-70",
       "Artículo 70. Reserva de espacio público de comunicación"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-53",
+      "Artículo 53. Principios."
     ]
   ],
   "becada": [
@@ -14563,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "benefician": [
@@ -14969,6 +15011,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-129",
       "Artículo 129. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-123-bis",
+      "Artículo 123 bis. Objeto y normas generales."
     ]
   ],
   "beber": [
@@ -18225,6 +18273,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-112",
+      "Artículo 112. Sanciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-145",
+      "Artículo 145. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -18961,6 +19021,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-121",
       "Artículo 121. Espacios Naturales Protegidos."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
     ]
   ],
   "becario": [
@@ -20049,6 +20115,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "benicarlo": [
@@ -22071,6 +22143,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "benitatxell": [
@@ -23435,6 +23513,122 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "benas": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "benabarre": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-10",
+      "Artículo 10. Órganos."
+    ]
+  ],
+  "benasque": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "benavarri": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "benatanduz": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "berdun": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bellmunt": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "beric": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "berge": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bergantes": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "beceite": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "beseit": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "berbegal": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

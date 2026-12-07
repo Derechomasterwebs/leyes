@@ -6539,6 +6539,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-220",
       "Artículo 220."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-83",
+      "Artículo 83. Derecho de separación del socio."
     ]
   ],
   "erasmus": [

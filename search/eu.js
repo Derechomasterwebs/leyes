@@ -10955,6 +10955,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la integridad de la persona."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "euromab": [
@@ -11107,6 +11113,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-14",
       "Artículo 14. Inhalables y colas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-37",
+      "Artículo 37. Inhalables y colas."
     ]
   ],
   "euglobinas": [

@@ -53081,6 +53081,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-97",
+      "Artículo 97. Libertad de objeto."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-124",
+      "Artículo 124. Objeto y normas generales."
     ]
   ],
   "anticipo": [
@@ -56721,6 +56733,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-17",
+      "Artículo 17. Centros específicos para menores y jóvenes"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-36",
+      "Artículo 36. Finalidad y ámbito del régimen disciplinar"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-53",
+      "Artículo 53. Programas de actuación especializada."
     ]
   ],
   "analizadas": [
@@ -58269,6 +58299,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-23",
       "Artículo 23. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-86",
+      "Artículo 86. Régimen jurídico de los actos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-39",
+      "Artículo 39. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-45",
+      "Artículo 45. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-49",
+      "Artículo 49. Conflicto de intereses con la cooperativa."
     ]
   ],
   "anormalmente": [
@@ -59293,6 +59347,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Determinación y reclamaciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-25",
+      "Artículo 25. Aprobación de bases."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del acuerdo."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
     ]
   ],
   "anadido": [
@@ -61763,6 +61835,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-115",
+      "Artículo 115. Objeto y normas generales."
     ]
   ],
   "anunciados": [
@@ -62089,6 +62167,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-44",
       "Artículo 44. Restitución de cantidades percibidas indeb"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad comercial."
     ]
   ],
   "anunciarse": [
@@ -62553,6 +62637,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-51",
       "Artículo 51. Separación de los productos rebajados."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-22",
+      "Artículo 22. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-27",
+      "Artículo 27. Deber de información."
     ]
   ],
   "anunciado": [
@@ -65415,6 +65511,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "anuarios": [
@@ -67891,6 +67999,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-58",
       "Artículo 58. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del acuerdo."
     ]
   ],
   "anadidos": [
@@ -68247,6 +68361,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
     ]
   ],
   "anticonceptivos": [
@@ -75539,6 +75659,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-86",
       "Artículo 86. Aprobación inicial e información pública d"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-24",
+      "Artículo 24. Ventas con precio reducido."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "anuncie": [
@@ -76641,6 +76773,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-56",
+      "Artículo 56. Acta de Reorganización de la Propiedad."
     ]
   ],
   "animacion": [
@@ -78861,6 +78999,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Permuta de puestos."
     ]
   ],
   "ancianidad": [
@@ -85701,6 +85845,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-66",
       "Artículo 66. Anulación de la licencia de caza."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos."
     ]
   ],
   "andamios": [
@@ -88557,6 +88707,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Infracciones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-23",
+      "Artículo 23. Señalización de terrenos cerrados a efecto"
     ]
   ],
   "anclajes": [
@@ -89573,6 +89729,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-164",
       "Artículo 164. Procedimiento de aprobación de los Proyec"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-5",
+      "Artículo 5. De los derechos y obligaciones de los Conse"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-24",
+      "Artículo 24. Ventas con precio reducido."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-17",
+      "Artículo 17. Información."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "anunciadores": [
@@ -89647,6 +89845,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
     ]
   ],
   "anulando": [
@@ -90011,6 +90215,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-63",
       "Artículo 63. Personas responsables."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-53",
+      "Artículo 53. Personas responsables."
     ]
   ],
   "anexas": [
@@ -90403,6 +90613,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-36",
       "Artículo 36. Red Regional."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-66",
+      "Artículo 66. Ocupación y servidumbres."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios materiales."
     ]
   ],
   "antivertido": [
@@ -92467,6 +92689,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-35",
       "Artículo 35. La red de laboratorios de salud ambiental "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "anestesia": [
@@ -96191,6 +96419,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro de Parejas de Hecho."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-35",
+      "Artículo 35. Objetivos de las ayudas a la flota."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-61",
+      "Artículo 61. Objetivo."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-65",
+      "Artículo 65. Actividades comerciales de primera venta."
     ]
   ],
   "andaluza": [
@@ -99111,6 +99357,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-50",
       "Artículo 50. Información."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-29",
+      "Artículo 29. Ejecución del acuerdo y régimen sancionado"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
     ]
   ],
   "anada": [
@@ -99859,6 +100117,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-82",
       "Artículo 82. Autores."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "anuncian": [
@@ -100155,6 +100419,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido y vigencia de la autorización."
     ]
   ],
   "anzuelos": [
@@ -100319,6 +100589,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "anticiclicos": [
@@ -100597,6 +100873,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-64",
       "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "anulase": [
@@ -100865,6 +101147,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title4",
+      "art-27",
+      "Artículo 27. De las especies y útiles de pesca."
     ]
   ],
   "anclaje": [
@@ -101417,6 +101705,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "antartico": [
@@ -102421,6 +102715,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-21",
+      "Artículo 21. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-44",
+      "Artículo 44. Del Organismo autónomo competente sobre la"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title11",
+      "art-134",
+      "Artículo 134. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title11",
+      "art-135",
+      "Artículo 135. Objeto de la Agencia Antidroga."
     ]
   ],
   "anodos": [
@@ -103277,6 +103601,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-29",
+      "Artículo 29. Salud pública."
     ]
   ],
   "antibioticos": [
@@ -107975,6 +108311,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "anticipan": [
@@ -110597,6 +110939,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
     ]
   ],
   "antequera": [
@@ -112685,6 +113033,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Sustancias de abuso en el deporte."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-38",
+      "Artículo 38. Sustancias de abuso en el deporte."
     ]
   ],
   "antiinfecciosas": [
@@ -114097,6 +114451,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-119",
       "Artículo 119. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-24",
+      "Artículo 24. De las capturas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-94",
+      "Artículo 94. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
     ]
   ],
   "antitiroideos": [
@@ -114613,6 +114985,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "anticontaminacion": [

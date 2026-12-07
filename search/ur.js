@@ -18405,6 +18405,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-118",
+      "Artículo 118. Normas generales."
     ]
   ],
   "urbanizador": [

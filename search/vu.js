@@ -9237,6 +9237,66 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-40",
+      "Artículo 40. Prescripción de las faltas y las sanciones"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "vulnerada": [
@@ -12533,6 +12593,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-191",
       "Artículo 191"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-22",
+      "Artículo 22. El ingreso en el centro."
     ]
   ],
   "vuelquen": [

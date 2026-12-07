@@ -14279,6 +14279,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-18",
       "Artículo 18. Obligación de disponer de libro de quejas "
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-13",
+      "Artículo 13. Adopción de acuerdos."
     ]
   ],
   "racionalizacion": [
@@ -20485,6 +20491,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-152",
       "Artículo 152. El Presidente."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-102",
+      "Artículo 102. Régimen disciplinario."
     ]
   ],
   "ratificar": [
@@ -21339,6 +21357,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Competencias."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "rastrojeras": [
@@ -33787,6 +33817,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones."
     ]
   ],
   "ramos": [
@@ -37251,6 +37287,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-15",
       "Artículo 15. Juventud y Educación."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "rapido": [
@@ -39147,6 +39189,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-20",
       "Artículo 20. Obligaciones de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-5",
+      "Artículo 5. De los derechos y obligaciones de los Conse"
     ]
   ],
   "razonados": [
@@ -41857,6 +41905,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Régimen General de Garantías."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos de tanteo y retracto."
     ]
   ],
   "radicara": [
@@ -42282,6 +42336,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2002-13250",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-1223",
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
@@ -62621,6 +62729,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-61",
       "Artículo 61. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
     ]
   ],
   "radiofarmaco": [
@@ -62901,6 +63015,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-61",
       "Artículo 61. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-4",
+      "Artículo 4. Establecimientos y servicios de atención fa"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
     ]
   ],
   "rancio": [
@@ -67361,6 +67487,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-36",
       "Artículo 36. Promoción de proyectos en IGC."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-116",
+      "Artículo 116. Fines."
     ]
   ],
   "ratificandose": [
@@ -67743,6 +67875,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-71",
       "Artículo 71. Tipología de venta ambulante o no sedentar"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "radiot": [
@@ -68969,6 +69107,58 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ]
+  ],
+  "rafels": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "rafales": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

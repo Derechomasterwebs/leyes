@@ -30135,6 +30135,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
     ]
   ],
   "criminalidad": [
@@ -31351,6 +31357,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros"
     ]
   ],
   "creaciones": [
@@ -32391,6 +32451,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-38",
       "Artículo 38. Libros de registro."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-21",
+      "Artículo 21. Libro de registro e inventario de fondos."
     ]
   ],
   "creciente": [
@@ -38039,6 +38105,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "criticamente": [
@@ -41951,6 +42023,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-79",
       "Artículo 79. Piezas de pesca fluvial."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cruciales": [
@@ -43079,6 +43157,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-63",
       "Artículo 63. Personas responsables."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-53",
+      "Artículo 53. Personas responsables."
     ]
   ],
   "cruceros": [
@@ -43237,6 +43321,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-60",
       "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "creativos": [
@@ -45437,6 +45527,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Cesión y venta de animales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
     ]
   ],
   "credibilidad": [
@@ -45559,6 +45661,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-62",
       "Artículo 62. Apercibimiento."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-53",
+      "Artículo 53. Principios."
     ]
   ],
   "cromatografico": [
@@ -48133,6 +48241,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-16",
       "Artículo 16. Penal del Fuerte Alfonso XII."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "criogenico": [
@@ -50329,6 +50443,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-96",
       "Artículo 96. Instrumentos financieros vinculados a la D"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "crite": [

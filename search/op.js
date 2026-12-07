@@ -39087,6 +39087,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-61",
       "Artículo 61. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "optimizar": [
@@ -44111,6 +44117,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-16",
       "Artículo 16. Cambios de adscripción por reestructuració"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-40",
+      "Artículo 40. Naturaleza, competencia y representación."
     ]
   ],
   "opis": [
@@ -45707,6 +45719,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-39",
       "Artículo 39. Concesiones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-84",
+      "Artículo 84. Derecho de oposición de los acreedores."
     ]
   ],
   "opuesto": [
@@ -49561,6 +49579,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-24",
+      "Artículo 24. Características."
     ]
   ],
   "opiaceos": [
@@ -49641,6 +49665,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
     ]
   ],
   "optimiza": [

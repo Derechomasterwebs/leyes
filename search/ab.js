@@ -20909,6 +20909,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-27",
       "Artículo 27. Animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-50",
+      "Artículo 50. Características básicas."
     ]
   ],
   "abandonar": [
@@ -26817,6 +26823,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-86",
       "Artículo 86. Prohibición de la doble sanción."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades y régimen retributivo."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-80",
+      "Artículo 80. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-26",
+      "Artículo 26. Causas de abstención y recusación."
     ]
   ],
   "abonada": [
@@ -29127,6 +29151,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
     ]
   ],
   "absorbido": [
@@ -30019,6 +30049,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-79",
+      "Artículo 79. Fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-80",
+      "Artículo 80. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-81",
+      "Artículo 81. Convocatoria de Asamblea general para la f"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-82",
+      "Artículo 82. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-83",
+      "Artículo 83. Derecho de separación del socio."
     ]
   ],
   "abiertas": [
@@ -31601,6 +31661,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-77",
+      "Artículo 77. Contabilidad y cuentas anuales."
     ]
   ],
   "abiotica": [
@@ -36753,6 +36819,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-19",
       "Artículo 19. Período transitorio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-79",
+      "Artículo 79. Fusión."
     ]
   ],
   "abonos": [
@@ -40289,6 +40361,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de carreteras."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-25",
+      "Artículo 25. Actuaciones tras el ingreso."
     ]
   ],
   "abonarsele": [
@@ -41751,6 +41829,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-46",
       "Artículo 46. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-37",
+      "Artículo 37. Adopción de acuerdos."
     ]
   ],
   "abandonados": [
@@ -46443,6 +46527,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-14",
+      "Artículo 14. Informes de fiscalización."
     ]
   ],
   "abstendra": [
@@ -48993,6 +49083,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-43",
       "Artículo 43. Servicios de guardia permanente y turnos d"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones para la ejecución de medidas e"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-54",
+      "Artículo 54. Sistema de informes."
     ]
   ],
   "absteniendose": [
@@ -50003,6 +50105,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Precio de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-46",
+      "Artículo 46. Traslado de derechos."
     ]
   ],
   "abonandose": [
@@ -51285,6 +51393,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-220",
       "Artículo 220. Delimitación de áreas sujetas a los derec"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-68",
+      "Artículo 68. Actividad de asignación presupuestaria o f"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-23",
+      "Artículo 23. Ubicación."
     ]
   ],
   "abreviados": [
@@ -51871,6 +51991,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-87",
+      "Artículo 87. Modalidades de escisión."
     ]
   ],
   "abreviaturas": [
@@ -52143,6 +52269,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-39",
       "Artículo 39. Constancia documental del proceso sanitari"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "abrevadero": [
@@ -54949,6 +55081,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-8",
+      "Artículo 8. Clases de centros."
     ]
   ],
   "abogadas": [
@@ -56175,6 +56313,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "abertura": [
@@ -56609,6 +56753,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-135",
+      "Artículo 135. Medidas de fomento."
     ]
   ],
   "abarquen": [
@@ -60353,6 +60503,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Principios de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ],
   "abonaron": [
@@ -65947,6 +66103,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Contrato de concesión de obras públicas."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title3",
+      "art-42",
+      "Artículo 42. Continuidad del servicio."
     ]
   ],
   "abiotico": [
@@ -66425,6 +66587,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-45",
       "Artículo 45. Cuota del canon de gestión de depuradoras."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "abrasamiento": [
@@ -67027,6 +67201,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-35",
       "Artículo 35. Funciones de los Servicios Sociales especi"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "abres": [
@@ -67141,6 +67321,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-88",
+      "Artículo 88. Procedimiento de la escisión."
     ]
   ],
   "abonarseles": [
@@ -69363,6 +69549,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
     ]
   ],
   "abastecedores": [
@@ -69645,6 +69837,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración y ámbito territorial."
+    ]
+  ],
+  "abadesa": [
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "abiego": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "abejuela": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

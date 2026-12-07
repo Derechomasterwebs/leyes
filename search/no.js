@@ -39203,6 +39203,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-64",
       "Artículo 64. Comisión Ejecutiva y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "nominativas": [
@@ -46499,6 +46505,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-137",
+      "Artículo 137. Infracciones."
     ]
   ],
   "notablemente": [
@@ -48973,6 +48991,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
     ]
   ],
   "nominados": [
@@ -50249,6 +50273,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-39",
       "Artículo 39. Causas de cese."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19",
+      "Artículo 19. Disposición general."
     ]
   ],
   "notifican": [
@@ -55971,6 +56001,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
     ]
   ],
   "notorias": [
@@ -61021,6 +61057,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-33",
       "Artículo 33. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-53",
+      "Artículo 53. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
     ]
   ],
   "normalizadoras": [
@@ -65187,6 +65241,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-208",
       "Artículo 208. Actuación a través de un agente edificado"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-24",
+      "Artículo 24. Normas de disciplina social."
     ]
   ],
   "notificante": [
@@ -71117,6 +71177,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Idioma."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-74",
+      "Artículo 74. Revalorización de la producción."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-24",
+      "Artículo 24. Definición de centros de asistencia e inte"
     ]
   ],
   "notificarselo": [
@@ -72853,6 +72925,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-52",
       "Artículo 52. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-29",
+      "Artículo 29. Promoción."
     ]
   ],
   "novedosa": [
@@ -73175,6 +73253,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. De los medios de comunicación y otras medid"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación o suspensión de la autorizació"
     ]
   ],
   "noia": [
@@ -73293,6 +73383,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-55",
       "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-38",
+      "Artículo 38. Depósitos de medicamentos."
     ]
   ],
   "notificadora": [
@@ -73429,6 +73531,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-77",
       "Artículo 77. Participaciones obligatorias."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-60",
+      "Artículo 60. Aportaciones obligatorias."
     ]
   ],
   "no2": [
@@ -73609,6 +73717,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "novillas": [
@@ -76351,6 +76465,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-163",
       "Artículo 163. Auditoría de contratos-programa y de segu"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
     ]
   ],
   "noain": [
@@ -76490,6 +76610,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -77254,6 +77380,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
   "nombrevilla": [
     [
       "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "nogueruelas": [
+    [
+      "BOE-A-2002-1223",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

@@ -7297,6 +7297,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-77",
       "Artículo 77. Presidente o Presidenta."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-30",
+      "Artículo 30. Deberes de los ciudadanos."
     ]
   ],
   "otorgue": [
@@ -11149,6 +11155,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves y muy graves."
     ]
   ],
   "otorgante": [
@@ -13237,6 +13255,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-195",
       "Artículo 195."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-16",
+      "Artículo 16. Escritura de constitución."
     ]
   ],
   "otorgaran": [
@@ -16649,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-16",
       "Artículo 16. Competencias en materia de apertura de ofi"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
     ]
   ],
   "otorgandose": [

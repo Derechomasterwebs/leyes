@@ -5007,6 +5007,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title25",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-62",
+      "Artículo 62. La comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-64",
+      "Artículo 64. Mercados en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-65",
+      "Artículo 65. Actividades comerciales de primera venta."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-66",
+      "Artículo 66. Control de la comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-73",
+      "Artículo 73. Mejora de las condiciones de venta de la p"
     ]
   ],
   "frontera": [
@@ -9639,6 +9669,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "fraudulentas": [
@@ -12791,6 +12833,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-71",
       "Artículo 71. Seguimiento de la ejecución y revisión del"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
     ]
   ],
   "francesa": [
@@ -13801,6 +13849,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de Franquiciadores."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "frio": [
@@ -16457,6 +16517,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión, procedimiento de concesión y pago."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
     ]
   ],
   "frutas": [
@@ -19235,6 +19301,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-71",
+      "Artículo 71. Controles documentales y de identidad."
     ]
   ],
   "fraudulentamente": [
@@ -19899,6 +19971,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-32",
+      "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "fraudulenta": [
@@ -23581,6 +23665,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
     ]
   ],
   "frustrar": [
@@ -26601,6 +26691,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
     ]
   ],
   "frenado": [
@@ -27395,6 +27491,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Deber de confidencialidad del franquiciado."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "frontal": [
@@ -27565,6 +27667,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
     ]
   ],
   "fruto": [
@@ -30427,6 +30535,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-22",
       "Artículo 22. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de Franquiciadores."
     ]
   ],
   "fruncirse": [
@@ -31771,6 +31885,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuotas tributarias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-70",
+      "Artículo 70. Control de la comercialización en destino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-71",
+      "Artículo 71. Controles documentales y de identidad."
     ]
   ],
   "franquista": [
@@ -35491,6 +35617,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Deber de confidencialidad del franquiciado."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "franquiciadora": [
@@ -35535,6 +35667,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-85",
       "Artículo 85. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "franquiciada": [
@@ -35573,6 +35711,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "fruticolas": [
@@ -36995,6 +37139,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-7",
+      "Artículo 7. Creación de Registros."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de Franquiciadores."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "fresnedas": [
@@ -37041,11 +37203,33 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-74",
       "Artículo 74. Calificación y graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "frago": [
     [
       "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fresneda": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "freixneda": [
+    [
+      "BOE-A-2002-9668",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

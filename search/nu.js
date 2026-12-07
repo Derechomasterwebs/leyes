@@ -20513,6 +20513,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-140",
+      "Artículo 140. Inspección."
     ]
   ],
   "num": [
@@ -21809,6 +21821,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-14",
       "Artículo 14. Fondo económico."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-72",
+      "Artículo 72. Fondo de Educación y Promoción."
     ]
   ],
   "nuda": [
@@ -27315,6 +27333,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "nutritivas": [
@@ -27443,6 +27473,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-15",
+      "Artículo 15. Salud Pública."
     ]
   ],
   "nutriran": [
@@ -27481,6 +27517,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-52",
       "Artículo 52. Aplicación de los excedentes netos disponi"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-69",
+      "Artículo 69. Cuotas y otros pagos."
     ]
   ],
   "nuts": [
@@ -28659,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-26",
       "Artículo 26. Fondo de Protección del Ambiente Atmosféri"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-14",
+      "Artículo 14. Base de datos meteorológicos de Cataluña."
     ]
   ],
   "nucleido": [

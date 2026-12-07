@@ -33675,6 +33675,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-155",
       "Artículo 155. Reestructuración del sector público empre"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-5",
+      "Artículo 5. De los derechos y obligaciones de los Conse"
     ]
   ],
   "valiendose": [
@@ -37185,6 +37191,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-18",
       "Artículo 18. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-72",
+      "Artículo 72. Patrimonio."
     ]
   ],
   "valorarse": [
@@ -40513,6 +40525,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-22",
       "Artículo 22. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "valencia": [
@@ -43971,6 +43989,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la acción administra"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-4",
+      "Artículo 4. De los autores."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-5",
+      "Artículo 5. De las editoriales."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-6",
+      "Artículo 6. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
     ]
   ],
   "valencianidad": [
@@ -46357,6 +46399,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-54",
+      "Artículo 54. Del Administrador único."
     ]
   ],
   "valora": [
@@ -49231,6 +49279,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-65",
       "Artículo 65. Condiciones de la concesión."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligación de suelo especifico comercial p"
     ]
   ],
   "variado": [
@@ -52505,6 +52559,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vallado": [
@@ -56863,6 +56929,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-89",
       "Artículo 89. Régimen de los centros de acogimiento resi"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones para la ejecución de medidas e"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-54",
+      "Artículo 54. Sistema de informes."
     ]
   ],
   "vajdmi": [
@@ -57371,6 +57449,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-45",
       "Artículo 45. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25",
+      "Artículo 25. Venta con obsequio."
     ]
   ],
   "vacunacion": [
@@ -59661,6 +59745,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "valorativos": [
@@ -60395,6 +60491,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "valoran": [
@@ -61649,6 +61757,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "valles": [
@@ -62161,6 +62275,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "valuta": [
@@ -67525,6 +67645,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title15",
       "art-18-11",
       "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vallbona": [
@@ -70735,6 +70861,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Libro."
     ]
   ],
   "valorizaran": [
@@ -71691,6 +71823,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vaquerias": [
@@ -72904,6 +73042,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
   "valdehorna": [
     [
       "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valdealgorfa": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valjunquera": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valdeltormo": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valljunquera": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valderrobres": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ]
+  ],
+  "valdelinares": [
+    [
+      "BOE-A-2002-1223",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

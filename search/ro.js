@@ -607,6 +607,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-45",
       "Artículo 45. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "rol": [
@@ -4941,6 +4947,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-34",
+      "Artículo 34. Vigilancia y seguridad."
     ]
   ],
   "ropas": [
@@ -11913,6 +11925,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-61",
       "Artículo 61. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title1",
+      "art-3",
+      "Artículo 3. Planes y programas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title10",
+      "art-89",
+      "Artículo 89. De las actas de inspección."
     ]
   ],
   "rombica": [
@@ -12337,6 +12361,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-137",
       "Artículo 137. Los proyectos."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de costas."
     ]
   ],
   "robotizacion": [
@@ -16829,6 +16859,20 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "roures": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ]
 };

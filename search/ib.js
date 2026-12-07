@@ -3454,5 +3454,13 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "ibap": [
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción interna de la escala de guardas "
+    ]
   ]
 };

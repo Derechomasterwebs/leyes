@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-63",
+      "Artículo 63. Desembarcos de los productos de la pesca."
     ]
   ],
   "municipal": [
@@ -34639,6 +34645,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "multiplicando": [
@@ -40579,6 +40591,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación de las redes insulares de museos"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-9",
+      "Artículo 9. Principio de colaboración."
     ]
   ],
   "mueble": [
@@ -41433,6 +41451,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal y dirección."
     ]
   ],
   "mutualista": [
@@ -48313,6 +48337,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos de la integración."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos de tanteo y retracto."
     ]
   ],
   "museologia": [
@@ -49137,6 +49167,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-35",
       "Artículo 35. Normas aplicables."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-9",
+      "Artículo 9. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de la Comunidad Autónoma de Cant"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos y obligaciones de la integración e"
     ]
   ],
   "museisticos": [
@@ -50485,6 +50533,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones: clasificación."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-8",
+      "Artículo 8. Museos y colecciones de interés autonómico."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de la Comunidad Autónoma de Cant"
     ]
   ],
   "museograficos": [
@@ -50565,6 +50625,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-29",
       "Artículo 29. El sistema de gestión documental."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-26",
+      "Artículo 26. Expropiación."
     ]
   ],
   "muchos": [
@@ -55535,6 +55601,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento de equipos."
     ]
   ],
   "mudas": [
@@ -58673,6 +58745,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
     ]
   ],
   "mucosas": [
@@ -64651,6 +64729,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "multiplicandolo": [
@@ -64769,6 +64853,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-40",
       "Artículo 40. Creación, fines y objetivos."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title9",
+      "art-103",
+      "Artículo 103. Investigación sanitaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title8",
+      "art-63",
+      "Artículo 63. Investigación sanitaria."
     ]
   ],
   "mucosa": [
@@ -66257,6 +66353,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "multiusos": [
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto y autorización."
     ]
   ]
 };

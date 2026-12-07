@@ -13615,6 +13615,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-49",
       "Artículo 49. Registro Oficial de Centros."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-4",
+      "Artículo 4. Establecimientos y servicios de atención fa"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-14",
+      "Artículo 14. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-45",
+      "Artículo 45. Botiquines de urgencia."
     ]
   ],
   "bocas": [
@@ -19015,6 +19039,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "botanico": [
@@ -22979,6 +23009,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-5",
+      "Artículo 5. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-22",
+      "Artículo 22. Módulos de aplicación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-45",
+      "Artículo 45. Botiquines de urgencia."
     ]
   ],
   "borrado": [
@@ -23325,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-49",
       "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "borren": [
@@ -25347,6 +25407,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "bonany": [
@@ -26673,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "bozoo": [
@@ -26703,6 +26775,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "bonansa": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

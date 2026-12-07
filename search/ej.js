@@ -14483,6 +14483,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-68",
       "Artículo 68. Ejecutividad y recursos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-33",
+      "Artículo 33. Eficacia de los actos de la Administración"
     ]
   ],
   "ejes": [
@@ -25929,6 +25935,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la educación y formación."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "ejercerla": [
@@ -45143,6 +45155,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-43",
       "Artículo 43. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-62",
+      "Artículo 62. Publicidad de las sanciones."
     ]
   ],
   "ejercientes": [
@@ -47545,6 +47563,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos al honor, a la intimidad y a la p"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-45",
+      "Artículo 45. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "ejecutoriados": [
@@ -53873,6 +53897,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-26",
       "Artículo 26. Derechos de adquisición preferente."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-23",
+      "Artículo 23. Situaciones jurídicas."
     ]
   ],
   "ejercieran": [

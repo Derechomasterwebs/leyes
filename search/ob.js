@@ -21095,6 +21095,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-74",
       "Artículo 74. Calificación y graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición de la venta con pérdida."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-19",
+      "Artículo 19. Determinación de los artículos ofertados."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de los obsequios."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "obtendra": [
@@ -30719,6 +30743,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-52",
+      "Artículo 52. Participación de los menores y los jóvenes"
     ]
   ],
   "obtenga": [
@@ -33407,6 +33437,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "obrantes": [
@@ -46765,6 +46801,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-46",
       "Artículo 46. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-29",
+      "Artículo 29. Clases de traslados."
     ]
   ],
   "observado": [
@@ -47451,6 +47493,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-79",
       "Artículo 79. Atenuantes y agravantes."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-50",
+      "Artículo 50. Inspección."
     ]
   ],
   "obren": [
@@ -49093,6 +49141,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los ciudadanos."
     ]
   ],
   "obligarse": [
@@ -49569,6 +49623,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. De sus funciones."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación del Servicio Meteorológico de Cata"
     ]
   ],
   "objeciones": [
@@ -51915,6 +51975,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de nombramiento de los vocale"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-10",
+      "Artículo 10. Presidente."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos de la transmisión de autorizaci"
     ]
   ],
   "obtenerla": [
@@ -58061,6 +58133,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-30",
       "Artículo 30. Actuaciones del órgano de gestión como org"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-97",
+      "Artículo 97. Libertad de objeto."
     ]
   ],
   "observadas": [
@@ -60607,6 +60685,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "obrase": [
@@ -63153,6 +63237,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-74",
       "Artículo 74. Calificación y graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25",
+      "Artículo 25. Venta con obsequio."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "obligandose": [
@@ -63353,6 +63461,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas de protección ambiental."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos de tanteo y retracto."
     ]
   ],
   "obsolescencia": [
@@ -63949,6 +64063,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-110",
       "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-21",
+      "Artículo 21. Venta de saldos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto."
     ]
   ],
   "obliterados": [
@@ -64807,6 +64933,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-59",
       "Artículo 59. Obligación de reponer."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-49",
+      "Artículo 49. Objeto."
     ]
   ],
   "obstaculicen": [
@@ -65187,6 +65319,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-91",
       "Artículo 91. Criterios de aplicación del acogimiento fa"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-40",
+      "Artículo 40. Procedimiento."
     ]
   ],
   "obtuvo": [
@@ -67537,6 +67675,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-24",
       "Artículo 24. La igualdad en la negociación colectiva."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-63",
+      "Artículo 63. Obligaciones y derechos de los inspecciona"
     ]
   ],
   "obstaculizado": [
@@ -68993,6 +69137,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-107",
       "Artículo 107. Baja obligatoria por causas económicas, t"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-105",
+      "Artículo 105. Baja obligatoria por causas económicas, t"
     ]
   ],
   "obtenciones": [
@@ -69792,6 +69942,60 @@ window.BOE_SEARCH_SHARDS["ob"] = {
     ],
     [
       "BOE-A-2002-13250",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-1223",
       "title2",
       "art-9",
       "Artículo 9. Ejercicio de las competencias."
@@ -71681,6 +71885,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
     ]
   ],
   "obste": [
@@ -71737,6 +71947,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-23",
       "Artículo 23. Localización, exhumación e identificación "
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-33",
+      "Artículo 33. Eficacia de los actos de la Administración"
     ]
   ],
   "observe": [
@@ -78219,6 +78435,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-60",
       "Artículo 60. De las entidades miembros."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-23",
+      "Artículo 23. Señalización de terrenos cerrados a efecto"
     ]
   ],
   "obligatario": [
@@ -80985,6 +81207,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Obstrucción."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones leves."
     ]
   ],
   "obvie": [

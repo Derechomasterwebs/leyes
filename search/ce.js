@@ -649,6 +649,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-18",
       "Artículo 18. Deportes."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-29",
+      "Artículo 29. Promoción."
     ]
   ],
   "ceuta": [
@@ -16043,6 +16049,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-28",
+      "Artículo 28. De las prohibiciones."
     ]
   ],
   "cebo": [
@@ -35331,6 +35343,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-120",
+      "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-42",
+      "Artículo 42. Elección."
     ]
   ],
   "cerrado": [
@@ -39463,6 +39493,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-111",
+      "Artículo 111. Régimen económico."
     ]
   ],
   "cesionarias": [
@@ -41035,6 +41083,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-25",
       "Artículo 25. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-10",
+      "Artículo 10. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-38",
+      "Artículo 38. Acta de la Asamblea."
     ]
   ],
   "celebrarlo": [
@@ -43697,6 +43757,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesa": [
@@ -46331,6 +46397,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "certificaran": [
@@ -51711,6 +51783,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición de la venta con pérdida."
     ]
   ],
   "centralizacion": [
@@ -57761,6 +57839,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen urbanístico de los cementerios."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias de las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-137",
+      "Artículo 137. Competencias."
     ]
   ],
   "centralicen": [
@@ -60153,6 +60255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-44",
       "Artículo 44. Cesiones administrativas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "cero": [
@@ -66005,6 +66113,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-73",
       "Artículo 73. Lengua gallega en el exterior."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazo de funcionamiento de la Universidad y"
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-7",
+      "Artículo 7. Memoria de las actividades."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento para el cese de actividades."
     ]
   ],
   "certificando": [
@@ -73963,6 +74113,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-23",
+      "Artículo 23. Señalización de terrenos cerrados a efecto"
     ]
   ],
   "cervezas": [
@@ -78951,6 +79107,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ],
   "centralidad": [
@@ -80411,6 +80573,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-52",
       "Artículo 52. Autorización de instalación, de funcionami"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
     ]
   ],
   "cederlas": [
@@ -81047,6 +81221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-82",
       "Artículo 82. Competencia."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title5",
+      "art-20",
+      "Artículo 20. Régimen de contratación."
     ]
   ],
   "centralizando": [
@@ -82205,6 +82385,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones a la pesca con artes de arras"
     ]
   ],
   "centrado": [
@@ -85911,6 +86103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-87",
       "Artículo 87. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-81",
+      "Artículo 81. Convocatoria de Asamblea general para la f"
     ]
   ],
   "cenelec": [
@@ -87561,6 +87759,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. De los medios de comunicación y otras medid"
     ]
   ],
   "certificante": [
@@ -89077,6 +89281,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Procedimiento de aprobación del gasto."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-13",
+      "Artículo 13. Dictámenes facultativos en procedimientos "
     ]
   ],
   "ceee": [
@@ -89263,6 +89473,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-101",
       "Artículo 101. Balance final."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-95",
+      "Artículo 95. Balance final de la liquidación."
     ]
   ],
   "cesase": [
@@ -89313,6 +89529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-106",
       "Artículo 106. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-111",
+      "Artículo 111. Régimen económico."
     ]
   ],
   "cereza": [
@@ -91613,6 +91835,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-93",
       "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-28",
+      "Artículo 28. De las prohibiciones."
     ]
   ],
   "certificarlos": [
@@ -91857,6 +92085,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-131",
       "Artículo 131. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto, ámbito y normas generales."
     ]
   ],
   "centrar": [
@@ -93607,6 +93841,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-56",
       "Artículo 56. Informe de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-47",
+      "Artículo 47. Informe de cuentas anuales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-95",
+      "Artículo 95. Balance final de la liquidación."
     ]
   ],
   "cetareas": [
@@ -94517,6 +94763,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-71",
       "Artículo 71. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-77",
+      "Artículo 77. Graduación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-78",
+      "Artículo 78. Medidas sancionadoras."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "centralizan": [
@@ -96623,6 +96887,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-70",
       "Artículo 70. Coordinación."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ],
   "cecopal": [
@@ -98193,6 +98463,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "ces": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
+    ]
+  ],
+  "cerollera": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

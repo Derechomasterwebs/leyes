@@ -1957,6 +1957,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "dure": [
@@ -9593,6 +9599,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Garantía de los bienes duraderos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
     ]
   ],
   "dueno": [
@@ -15923,6 +15935,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-49",
       "Artículo 49. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-104",
+      "Artículo 104. Suspensión y excedencias."
     ]
   ],
   "dura": [
@@ -17092,6 +17110,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
     ],
     [
       "BOE-A-2002-9246",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9247",
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
@@ -19045,6 +19087,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "dudaren": [

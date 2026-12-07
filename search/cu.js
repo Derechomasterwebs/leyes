@@ -29935,6 +29935,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-45",
       "Artículo 45. Competencias."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-15",
+      "Artículo 15. Salud Pública."
     ]
   ],
   "cubierto": [
@@ -59293,6 +59299,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-53",
+      "Artículo 53. Asamblea general de Delegados."
     ]
   ],
   "cumpliran": [
@@ -67881,6 +67893,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-65",
+      "Artículo 65. Transmisión de las aportaciones."
     ]
   ],
   "culpa": [
@@ -72681,6 +72705,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-30",
       "Artículo 30. Liquidación y extinción."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "custodiar": [
@@ -83805,6 +83835,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-231",
       "Artículo 231. Cuentadantes."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos para la elección de los Conseje"
     ]
   ],
   "cuartas": [
@@ -90773,6 +90809,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-23",
+      "Artículo 23. Muestreo."
     ]
   ],
   "cualitativas": [
@@ -91231,6 +91279,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-23",
+      "Artículo 23. Muestreo."
     ]
   ],
   "cumplimente": [
@@ -92601,6 +92661,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-55",
+      "Artículo 55. Lugares de venta."
     ]
   ],
   "cuidara": [
@@ -93245,6 +93311,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Recuperación y cesión de animales abandona"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-36",
+      "Artículo 36. Actuaciones."
     ]
   ],
   "cumpliendose": [
@@ -96099,6 +96171,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-81",
+      "Artículo 81. Convocatoria de Asamblea general para la f"
     ]
   ],
   "cuantificandolos": [
@@ -96253,6 +96337,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-125",
       "Artículo 125. Daños y perjuicios."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de los conciertos."
     ]
   ],
   "cubren": [
@@ -104489,6 +104579,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Sustitución, cese y suspensión de los patr"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-14",
+      "Artículo 14. Medios materiales y personales."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal al servicio del Consejo de Cuenta"
     ]
   ],
   "cubre": [
@@ -105977,6 +106091,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-33",
+      "Artículo 33. Características."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-46",
+      "Artículo 46. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-24",
+      "Artículo 24. Características."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-30",
+      "Artículo 30. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-57",
+      "Artículo 57. Asistencia sanitaria."
     ]
   ],
   "cultiven": [
@@ -108141,6 +108291,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones generales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-46",
+      "Artículo 46. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-30",
+      "Artículo 30. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-60",
+      "Artículo 60. Fines."
     ]
   ],
   "curvas": [
@@ -110985,6 +111159,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "cup": [
@@ -111607,6 +111787,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-27",
+      "Artículo 27. Transmisión «mortis causa»."
     ]
   ],
   "cumplirla": [
@@ -111735,6 +111921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "cubrirla": [
@@ -114243,6 +114435,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Centros de interpretación del patrimonio cu"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro de museos y colecciones."
     ]
   ],
   "cuestionada": [
@@ -117211,6 +117409,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-89",
+      "Artículo 89. Actividad."
     ]
   ],
   "cualitativamente": [
@@ -117321,6 +117525,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-32",
+      "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "cultivado": [
@@ -119373,6 +119589,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-113",
       "Artículo 113. Principios de equidad."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de la actividad de los centros."
     ]
   ],
   "custodian": [
@@ -124669,6 +124891,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-13",
       "Artículo 13. Pastos provenientes de la actividad agríco"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación."
     ]
   ],
   "cuarentena": [
@@ -126917,6 +127145,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-35",
       "Artículo 35. Auditoría."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-78",
+      "Artículo 78. Medidas sancionadoras."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-22",
+      "Artículo 22. Módulos de aplicación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "cubricion": [
@@ -128625,6 +128877,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-127",
       "Artículo 127. Corresponsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-10",
+      "Artículo 10. La sociedad cooperativa en constitución."
     ]
   ],
   "cuadruplicado": [
@@ -130319,6 +130577,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-79",
       "Artículo 79. Creación y características del Fondo de Ti"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "cultivar": [
@@ -130513,6 +130777,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-33",
       "Artículo 33. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-51",
+      "Artículo 51. Obligaciones de la autorización."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "cultivan": [
@@ -131361,6 +131643,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Capacidad para otorgar la declaración."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
     ]
   ],
   "cubicaciones": [
@@ -132275,6 +132563,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cualificadora": [
@@ -132351,6 +132645,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-51",
       "Artículo 51. Contenido."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-40",
+      "Artículo 40. Procedimiento."
     ]
   ],
   "cuantificaciones": [
@@ -132979,6 +133279,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los Jefes de Servicios Asisten"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title9",
+      "art-103",
+      "Artículo 103. Investigación sanitaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title8",
+      "art-63",
+      "Artículo 63. Investigación sanitaria."
     ]
   ],
   "culmine": [
@@ -134405,6 +134717,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "cugat": [
@@ -134961,6 +135279,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con la calidad asist"
     ]
   ],
   "curaduria": [

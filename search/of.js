@@ -13827,6 +13827,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-34",
       "Artículo 34. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-22",
+      "Artículo 22. Concepto."
     ]
   ],
   "ofrecerse": [
@@ -14501,6 +14513,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-65",
       "Artículo 65. Conciliación y subsanación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-29",
+      "Artículo 29. Promoción."
     ]
   ],
   "ofertadas": [
@@ -22371,6 +22389,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-15",
       "Artículo 15. Gestión de ofertas de empleo."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-19",
+      "Artículo 19. Información del precio de promoción."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-18",
+      "Artículo 18. Constancia de la reducción de precios."
     ]
   ],
   "ofreceran": [
@@ -25075,6 +25117,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-101",
+      "Artículo 101. De colaboración con las oficinas de farma"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-44",
+      "Artículo 44. Dispensación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title5",
+      "art-46",
+      "Artículo 46. Publicidad de los medicamentos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipificación y calificación."
     ]
   ],
   "oferte": [
@@ -25317,6 +25395,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-31",
       "Artículo 31. De los cotos deportivos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "ofendida": [
@@ -25475,6 +25559,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-102",
       "Artículo 102. Medidas educativas correctoras."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento disciplinario y órganos comp"
     ]
   ],
   "ofertaran": [
@@ -26449,6 +26539,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31. Del derecho a la inclusión social de las p"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-32",
+      "Artículo 32. Concepto."
     ]
   ],
   "oficios": [
@@ -28215,6 +28311,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-91-bis",
       "Artículo 91 bis. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-16",
+      "Artículo 16. Venta automática."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-49",
+      "Artículo 49. Advertencias obligatorias."
     ]
   ],
   "ofreciese": [
@@ -29127,6 +29241,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad de las estadísticas oficiales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "ofrecerla": [
@@ -29575,6 +29695,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito y fines de la Ley."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-50",
+      "Artículo 50. De la atención especializada."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-52",
+      "Artículo 52. De la atención especializada."
     ]
   ],
   "ofrecerles": [

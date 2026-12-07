@@ -14143,6 +14143,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-52",
+      "Artículo 52. Comité de Recursos."
     ]
   ],
   "ampliables": [
@@ -21983,6 +21989,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-19",
       "Artículo 19. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-32",
+      "Artículo 32. Ámbito del proceso de funcionarización del"
     ]
   ],
   "ambulancia": [
@@ -27497,6 +27509,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-60",
       "Artículo 60. Depósitos de medicamentos en hospitales y "
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-52",
+      "Artículo 52. De la atención especializada."
     ]
   ],
   "amparado": [
@@ -31219,6 +31237,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-22",
       "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "amarres": [
@@ -36845,6 +36875,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-30",
       "Artículo 30. La Comisión Técnica Insular de Museos."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones."
     ]
   ],
   "ambulatorio": [
@@ -37189,6 +37225,66 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-49",
+      "Artículo 49. De la atención primaria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-50",
+      "Artículo 50. De la atención especializada."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-51",
+      "Artículo 51. De la atención primaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-52",
+      "Artículo 52. De la atención especializada."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-53",
+      "Artículo 53. De la atención a la salud mental."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalidad de la intervención en medio abie"
     ]
   ],
   "amistosos": [
@@ -37735,6 +37831,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-35",
       "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-36",
+      "Artículo 36. Registro de Ventas Especiales."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-53",
+      "Artículo 53. Ordenanzas municipales."
     ]
   ],
   "amparar": [
@@ -38439,6 +38553,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-241",
       "Artículo 241. Actuaciones terminadas sin licencia u ord"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
     ]
   ],
   "amenace": [
@@ -38621,6 +38741,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-18",
       "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "amigo": [
@@ -39055,6 +39181,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-40",
       "Artículo 40. Instituciones de fomento y promoción cultu"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal y dirección."
     ]
   ],
   "amiotrofica": [
@@ -41911,6 +42043,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-84",
       "Artículo 84. Fines preferentes."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración del Servicio M"
     ]
   ],
   "amistosas": [
@@ -43483,6 +43621,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "amonestaciones": [
@@ -45075,6 +45219,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-9",
+      "Artículo 9. Documentos para la integración ambiental."
     ]
   ],
   "amplificacion": [
@@ -47027,6 +47177,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-105",
+      "Artículo 105. Baja obligatoria por causas económicas, t"
     ]
   ],
   "amenazase": [
@@ -47815,6 +47971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Fomento de las asociaciones de consumidore"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones."
     ]
   ],
   "amansado": [

@@ -13347,6 +13347,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-21",
       "Artículo 21. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento disciplinario y órganos comp"
     ]
   ],
   "danoso": [
@@ -18289,6 +18295,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-28",
+      "Artículo 28. Restauración."
     ]
   ],
   "danando": [
@@ -22031,6 +22049,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Voluntariedad."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-14",
+      "Artículo 14. Otorgamiento del consentimiento por sustit"
     ]
   ],
   "davis": [
@@ -24217,6 +24241,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-53",
       "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-86",
+      "Artículo 86. Régimen jurídico de los actos."
     ]
   ],
   "datacion": [

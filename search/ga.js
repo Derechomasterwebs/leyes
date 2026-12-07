@@ -21391,6 +21391,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-62",
       "Artículo 62. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "ganaderia": [
@@ -27527,6 +27533,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25",
+      "Artículo 25. Venta con obsequio."
     ]
   ],
   "gasolinas": [
@@ -30837,6 +30849,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14841",
+      "title4",
+      "art-44",
+      "Artículo 44. Proyecto técnico."
     ]
   ],
   "galenicas": [
@@ -44009,6 +44027,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-16",
+      "Artículo 16. Uniformidad."
     ]
   ],
   "garros": [
@@ -44821,6 +44845,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-53",
+      "Artículo 53. Principios."
     ]
   ],
   "ganaderias": [
@@ -47401,6 +47431,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "garriga": [

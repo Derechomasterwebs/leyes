@@ -4198,5 +4198,29 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "olmos": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "olvena": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "olba": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

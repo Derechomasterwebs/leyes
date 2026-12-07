@@ -26541,6 +26541,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. De las excepciones al secreto estadístico."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-80",
+      "Artículo 80. Proyecto de fusión."
     ]
   ],
   "identificador": [
@@ -30401,6 +30407,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-27",
       "Artículo 27. Recursos de los Consorcios de Transporte M"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento de inspección."
     ]
   ],
   "idiomaticos": [
@@ -32785,6 +32797,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho a la libertad ideológica y de cree"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
     ]
   ],
   "ideologia": [
@@ -34393,6 +34411,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-46",
       "Artículo 46. Documentos e identificaciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "idem": [

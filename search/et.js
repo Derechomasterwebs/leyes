@@ -10877,6 +10877,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
     ]
   ],
   "etias": [
@@ -12275,6 +12281,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-48",
+      "Artículo 48. Concepto."
     ]
   ],
   "etnica": [

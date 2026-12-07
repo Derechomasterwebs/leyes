@@ -12431,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipificación."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de costas."
     ]
   ],
   "vinculado": [
@@ -15975,6 +15981,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-53",
+      "Artículo 53. Principios."
     ]
   ],
   "violencia": [
@@ -25805,6 +25823,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-55",
+      "Artículo 55. Del Director."
     ]
   ],
   "virtuales": [
@@ -39483,6 +39507,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-63",
+      "Artículo 63. Efectos de la venta en subasta."
     ]
   ],
   "videoconferencias": [
@@ -49497,6 +49527,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-10",
+      "Artículo 10. Órganos."
     ]
   ],
   "vicepresidentes": [
@@ -55367,6 +55409,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-45",
+      "Artículo 45. Botiquines de urgencia."
     ]
   ],
   "viniendo": [
@@ -59889,6 +59943,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-24",
       "Artículo 24. Socios de trabajo."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-26",
+      "Artículo 26. Valoración para acceder a la situación de "
     ]
   ],
   "viables": [
@@ -62329,6 +62389,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-28",
+      "Artículo 28. Toma de posesión."
     ]
   ],
   "visitas": [
@@ -73567,6 +73633,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Estatuto personal de los miembros del Conse"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "videocasetes": [
@@ -84399,6 +84471,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
     ]
   ],
   "visibilidad": [
@@ -89453,6 +89531,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "victimizacion": [
@@ -91039,6 +91129,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-47",
+      "Artículo 47. Informe de cuentas anuales."
     ]
   ],
   "vieran": [
@@ -92465,6 +92561,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-42",
       "Artículo 42. Distancias en presas y escalas."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "viudos": [
@@ -93665,6 +93767,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "vinagre": [
@@ -99671,6 +99779,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
     ]
   ],
   "vid": [
@@ -101347,6 +101467,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-96",
       "Artículo 96. De las sanciones a explotaciones industria"
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios materiales."
     ]
   ],
   "visitan": [
@@ -101947,6 +102073,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
     ]
   ],
   "visor": [
@@ -103791,6 +103923,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantías de los derechos."
     ]
   ],
   "violento": [
@@ -111523,6 +111661,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-64",
       "Artículo 64. Infracciones de los operadores acogidos a "
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de las bases."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-46",
+      "Artículo 46. Traslado de derechos."
     ]
   ],
   "vinilos": [
@@ -114071,6 +114221,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-57",
       "Artículo 57. Supuestos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalidad de la intervención en medio abie"
     ]
   ],
   "viejos": [
@@ -117619,6 +117775,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-52",
       "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-16",
+      "Artículo 16. Autocontrol de vertidos."
     ]
   ],
   "visitable": [
@@ -119539,6 +119701,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-84",
       "Artículo 84. De la concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de Policías Locales."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-33",
+      "Artículo 33. Creación."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-35",
+      "Artículo 35. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-36",
+      "Artículo 36. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-37",
+      "Artículo 37. Régimen estatutario."
     ]
   ],
   "virtudes": [
@@ -122089,6 +122311,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-33",
+      "Artículo 33. Creación."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-38",
+      "Artículo 38. Procedimiento de ingreso."
     ]
   ],
   "visiten": [
@@ -129069,6 +129303,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "villadoz": [
@@ -129109,6 +129349,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "viacamp": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "villanoba": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "villanova": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "villarluengo": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "villanua": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vilella": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

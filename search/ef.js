@@ -18323,6 +18323,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-73",
       "Artículo 73. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-20",
+      "Artículo 20. Selección."
     ]
   ],
   "efectue": [
@@ -24087,6 +24093,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-18",
       "Artículo 18. Instrucción."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-12",
+      "Artículo 12. Solicitud del dictamen."
     ]
   ],
   "eficazmente": [
@@ -26589,6 +26601,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-66",
+      "Artículo 66. Reembolso de las aportaciones."
     ]
   ],
   "efectuarlas": [
@@ -27839,6 +27857,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-20",
       "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-11",
+      "Artículo 11. Necesidad del tratamiento previo."
     ]
   ],
   "efluentes": [
@@ -28339,6 +28369,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-17",
+      "Artículo 17. Información a la Administración."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento de equipos."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de los inspectores."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title4",
+      "art-27",
+      "Artículo 27. Infracciones leves."
     ]
   ],
   "efectuarle": [

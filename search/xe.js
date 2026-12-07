@@ -1528,5 +1528,19 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "art-56",
       "Artículo 56. Incentivos en las condiciones de enajenaci"
     ]
+  ],
+  "xemec": [
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
+    ]
   ]
 };

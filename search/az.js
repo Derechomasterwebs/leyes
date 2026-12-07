@@ -3986,5 +3986,21 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "azlor": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "azara": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

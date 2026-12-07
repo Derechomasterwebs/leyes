@@ -3019,6 +3019,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-32",
       "Artículo 32. Derecho a limitar la grabación y difusión "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos relacionados con la intimidad y la"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición y alcance del derecho a la inti"
     ]
   ],
   "iconografico": [

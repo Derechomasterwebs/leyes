@@ -33085,6 +33085,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-27",
       "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades y régimen retributivo."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen de incompatibilidades."
     ]
   ],
   "publicandose": [
@@ -33609,6 +33621,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-61",
       "Artículo 61. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title5",
+      "art-24",
+      "Artículo 24. Relación de puestos de trabajo."
     ]
   ],
   "publicaciones": [
@@ -50501,6 +50519,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "publicitados": [
@@ -52175,6 +52199,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-40",
       "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "punta": [
@@ -55713,6 +55749,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-20",
       "Artículo 20. Ayudas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "pusieren": [
@@ -56057,6 +56111,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title4",
+      "art-26",
+      "Artículo 26. Regulación de la actividad."
     ]
   ],
   "puntilleros": [
@@ -56261,6 +56321,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-40",
       "Artículo 40. Publicidad de la gestión del Ente."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25",
+      "Artículo 25. Venta con obsequio."
     ]
   ],
   "pulica": [
@@ -57791,6 +57857,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "purisima": [
@@ -58089,6 +58167,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-65-bis",
       "Artículo 65 bis. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
     ]
   ],
   "punitivo": [
@@ -59749,6 +59833,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "puntagorda": [
@@ -60091,6 +60181,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
     ]
   ],
   "pumita": [
@@ -60721,6 +60817,28 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "puertomingalvo": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "puericultura": [
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-36",
+      "Artículo 36. Promoción interna de los funcionarios del "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-37",
+      "Artículo 37. Extinción de la escala de guardas forestal"
     ]
   ]
 };

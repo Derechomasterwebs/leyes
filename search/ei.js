@@ -1055,6 +1055,36 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title5",
       "art-46",
       "Artículo 46. De los consejos insulares."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-32",
+      "Artículo 32. Ámbito del proceso de funcionarización del"
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios materiales."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-9",
+      "Artículo 9. Expedientes en tramitación."
     ]
   ],
   "einecs": [

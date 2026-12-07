@@ -3789,6 +3789,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "pierdan": [
@@ -4355,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-7",
       "Artículo 7. Mandato de los vocales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-21",
+      "Artículo 21. Baja obligatoria del socio."
     ]
   ],
   "piden": [
@@ -9847,6 +9859,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos relacionados con la intimidad y la"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-22",
+      "Artículo 22. Deber de firmar la negativa a las actuacio"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición y alcance del derecho a la inti"
     ]
   ],
   "pidieren": [
@@ -12537,6 +12567,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "pivat": [
@@ -16321,6 +16363,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-76",
       "Artículo 76. Fondo de Formación y Promoción."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-72",
+      "Artículo 72. Fondo de Educación y Promoción."
     ]
   ],
   "pidiere": [
@@ -17741,6 +17789,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Ubicación del nuevo juzgado de Manacor."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "pirotecnia": [
@@ -25989,6 +26043,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-27",
+      "Artículo 27. Venta en pirámide."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "picos": [
@@ -26571,6 +26643,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "pinsapares": [
@@ -27415,6 +27493,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "pinor": [
@@ -28911,6 +28995,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ]
+  ],
+  "pitarque": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

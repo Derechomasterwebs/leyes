@@ -16103,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-123",
       "Artículo 123. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-24",
+      "Artículo 24. Normas de disciplina social."
     ]
   ],
   "afiliado": [
@@ -17817,6 +17823,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho preferente."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-34",
+      "Artículo 34. Derecho preferente."
     ]
   ],
   "afiliados": [
@@ -18677,6 +18689,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-62",
       "Artículo 62. Características del Pleno."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-40",
+      "Artículo 40. Asociaciones pesqueras de carácter comerci"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-41",
+      "Artículo 41. Naturaleza, funciones y órganos de las cof"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-43",
+      "Artículo 43. Principios generales."
     ]
   ],
   "afectarles": [
@@ -22683,6 +22713,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-50",
       "Artículo 50. Valoración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "afectividad": [
@@ -30991,6 +31027,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
     ]
   ],
   "afinidades": [
@@ -36005,6 +36047,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuación de la Administración frente al r"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-44",
+      "Artículo 44. Régimen económico, presupuestario y contab"
     ]
   ],
   "afec": [
@@ -36355,6 +36403,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-8",
       "Artículo 8. Administración urbanística actuante."
+    ]
+  ],
+  "afluencias": [
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ]
 };

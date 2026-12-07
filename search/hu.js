@@ -11625,6 +11625,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-81",
       "Artículo 81. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19",
+      "Artículo 19. Disposición general."
     ]
   ],
   "huespedes": [
@@ -16549,6 +16555,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-31",
       "Artículo 31. Formación y educación ambiental."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-32",
+      "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "humillen": [
@@ -16997,6 +17015,60 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
     ]
   ],
   "humedales": [
@@ -18581,6 +18653,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones, servicios y actuaciones del S"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios Rectores."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-60",
+      "Artículo 60. Fines."
     ]
   ],
   "humanisticos": [
@@ -25939,6 +26023,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "huvh": [

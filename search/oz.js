@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["oz"] = {
       "title6",
       "art-37",
       "Artículo 37. Administración Pública de la Xunta de Gali"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ],
   "ozonizacion": [

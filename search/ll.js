@@ -23507,6 +23507,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-36",
       "Artículo 36. Carácter prioritario de la prevención."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-24",
+      "Artículo 24. Traslados."
     ]
   ],
   "llevare": [
@@ -23877,6 +23883,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-89",
       "Artículo 89. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
     ]
   ],
   "llevarlos": [
@@ -25471,6 +25483,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-25",
+      "Artículo 25. Socio de trabajo."
     ]
   ],
   "llano": [
@@ -27295,6 +27313,66 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros"
     ]
   ],
   "llubi": [
@@ -30965,6 +31043,22 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ]
+  ],
+  "lliter": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lledo": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

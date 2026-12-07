@@ -11361,6 +11361,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-41",
       "Artículo 41. Formación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title9",
+      "art-80",
+      "Artículo 80. Competencias."
     ]
   ],
   "horarios": [
@@ -19951,6 +19957,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-60",
       "Artículo 60. Permisos por maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos."
     ]
   ],
   "homogeneas": [
@@ -22291,6 +22303,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. De homogeneidad."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de coordinación."
     ]
   ],
   "hoteles": [
@@ -23073,6 +23091,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias de las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-137",
+      "Artículo 137. Competencias."
     ]
   ],
   "hostales": [
@@ -31733,6 +31769,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito Personal."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
     ]
   ],
   "hotelera": [
@@ -32647,6 +32689,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-12",
       "Artículo 12. Cálculo de la capacidad de acogida."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-21",
+      "Artículo 21. Población adscrita a una zona farmacéutica"
     ]
   ],
   "hologramas": [
@@ -43185,6 +43233,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Sustancias de abuso en el deporte."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-38",
+      "Artículo 38. Sustancias de abuso en el deporte."
     ]
   ],
   "horticola": [
@@ -44833,6 +44887,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-24",
+      "Artículo 24. Traslados."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-25",
+      "Artículo 25. Actuaciones tras el ingreso."
     ]
   ],
   "homonimas": [
@@ -50039,6 +50111,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-53",
+      "Artículo 53. De la atención a la salud mental."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
     ]
   ],
   "hostia": [
@@ -50682,6 +50766,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7203",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

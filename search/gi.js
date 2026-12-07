@@ -4998,5 +4998,13 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "ginebrosa": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

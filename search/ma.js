@@ -26801,6 +26801,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. El presidente del consejo de administración"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-10",
+      "Artículo 10. Dirección, planificación y programación."
     ]
   ],
   "matricula": [
@@ -45765,6 +45777,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-19",
       "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-15",
+      "Artículo 15. Salud Pública."
     ]
   ],
   "mantendran": [
@@ -62127,6 +62145,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-17",
+      "Artículo 17. Acuerdos."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-16",
+      "Artículo 16. Aprobación de los dictámenes."
     ]
   ],
   "mandatarios": [
@@ -74075,6 +74105,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
     ]
   ],
   "magistrados": [
@@ -78865,6 +78901,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
     ]
   ],
   "madres": [
@@ -83593,6 +83635,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-32",
       "Artículo 32. Convocatoria del proceso electoral."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos relacionados con la intimidad y la"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "mantenidos": [
@@ -87607,6 +87661,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-72",
+      "Artículo 72. Fondo de Educación y Promoción."
     ]
   ],
   "malversacion": [
@@ -94563,6 +94623,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-74-2",
       "Artículo 74 sexties. Órganos de gobierno de las mancomu"
+    ],
+    [
+      "BOE-A-2002-14841",
+      "title4",
+      "art-42",
+      "Artículo 42. Competencias."
     ]
   ],
   "manifestados": [
@@ -94931,6 +94997,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
     ]
   ],
   "mandamientos": [
@@ -104293,6 +104365,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-16",
       "Artículo 16. Juventud y Servicios Sociales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación para la salud."
     ]
   ],
   "maltratadas": [
@@ -104561,6 +104639,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-50",
       "Artículo 50. Protección de la Basílica de Santa María."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "manutencion": [
@@ -106993,6 +107077,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
     ]
   ],
   "materializar": [
@@ -110201,6 +110291,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-76",
       "Artículo 76. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "mandar": [
@@ -111067,6 +111163,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalaciones de tratamiento previo."
     ]
   ],
   "mantenida": [
@@ -112551,6 +112653,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-66",
       "Artículo 66. Asamblea de Concejales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-137",
+      "Artículo 137. Competencias."
     ]
   ],
   "manuscrita": [
@@ -117581,6 +117689,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-21",
+      "Artículo 21. Libro de registro e inventario de fondos."
     ]
   ],
   "mayoracion": [
@@ -120239,6 +120353,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-29",
       "Artículo 29. Protección Costera."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-17",
+      "Artículo 17. De las licencias de pesca y marisqueo."
     ]
   ],
   "mancomunada": [
@@ -121633,6 +121753,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-33",
       "Artículo 33. Derecho de sufragio."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes específicos de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-49",
+      "Artículo 49. Requisitos y criterios para el otorgamient"
     ]
   ],
   "matriculas": [
@@ -124033,6 +124165,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-38",
       "Artículo 38. Características mínimas de los locales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad de las oficinas de farmacia."
     ]
   ],
   "marcador": [
@@ -127771,6 +127909,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad comercial mayorista."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad comercial."
     ]
   ],
   "manejen": [
@@ -130055,6 +130205,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. Aprovechamientos resineros."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "maquina": [
@@ -132227,6 +132383,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
     ]
   ],
   "marquista": [
@@ -137661,6 +137829,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-46",
       "Artículo 46. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones graves."
     ]
   ],
   "manuscritos": [
@@ -139822,6 +139996,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2011-17399",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -142123,6 +142303,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-34",
       "Artículo 34. Consumo y comercio."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "macroprudenciales": [
@@ -148281,6 +148467,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-41",
+      "Artículo 41. Características."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-45",
+      "Artículo 45. Requisitos."
     ]
   ],
   "manufacturadas": [
@@ -151573,6 +151771,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "manantial": [
@@ -155303,6 +155507,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-236",
       "Artículo 236."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title1",
+      "art-3",
+      "Artículo 3. Pareja estable."
     ]
   ],
   "maestrazgo": [
@@ -155323,6 +155533,78 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title15",
       "art-18-11",
       "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "masica": [
@@ -156293,6 +156575,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-43",
       "Artículo 43. Parcelario."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-28",
+      "Artículo 28. De las prohibiciones."
     ]
   ],
   "mazapanes": [
@@ -156559,6 +156847,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "maratones": [
@@ -157377,6 +157671,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-54",
+      "Artículo 54. Autorizaciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-56",
+      "Artículo 56. Productos objeto de venta."
     ]
   ],
   "marchar": [
@@ -159347,6 +159653,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-27",
       "Artículo 27. Mandatario o mandataria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-62",
+      "Artículo 62. Documentación."
     ]
   ],
   "maut": [
@@ -160193,6 +160505,78 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "maceuticos": [
@@ -160913,6 +161297,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-29",
       "Artículo 29. Protección Costera."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones."
     ]
   ],
   "martillos": [
@@ -163251,6 +163641,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Artes prohibidas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "mascara": [
@@ -163349,6 +163745,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "manorreductores": [
@@ -163491,6 +163893,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. Aprovechamientos resineros."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "magenta": [
@@ -163717,6 +164125,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "maderable": [
@@ -166671,6 +167085,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-22",
       "Artículo 22. Régimen económico-presupuestario de la Uni"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-5",
+      "Artículo 5. Red sanitaria Única de Utilización Pública."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejería de Sanidad."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-58",
+      "Artículo 58. Objeto."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-59",
+      "Artículo 59. Naturaleza."
     ]
   ],
   "masculinizadas": [
@@ -167391,6 +167841,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
     ]
   ],
   "marcajes": [
@@ -168563,6 +169019,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-31",
       "Artículo 31. Cooperación con Hispanoamérica."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-2002-4374",
+      "title5",
+      "art-9",
+      "Artículo 9. Normativa de derecho público."
     ]
   ],
   "machacar": [
@@ -168779,6 +169247,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-38",
+      "Artículo 38. Definición y objetivo."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-39",
+      "Artículo 39. Funciones de las organizaciones del sector"
     ]
   ],
   "mariscador": [
@@ -169097,6 +169577,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-124",
+      "Artículo 124. Objeto y normas generales."
     ]
   ],
   "mara": [
@@ -169437,6 +169923,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-56",
       "Artículo 56. Concesiones experimentales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-46",
+      "Artículo 46. Atribuciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-48",
+      "Artículo 48. Autorización de actividad."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-54",
+      "Artículo 54. Experiencias de cultivos marinos."
     ]
   ],
   "maduren": [
@@ -169999,6 +170503,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "marcharse": [
@@ -170701,6 +171211,112 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "matarranya": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "mazaleon": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "massalio": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "manzanera": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mayorizacion": [
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ]
 };

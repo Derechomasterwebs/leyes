@@ -4849,6 +4849,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-14",
       "Artículo 14. De los lectores y lectoras."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "iglesia": [
@@ -6935,6 +6941,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "igualacion": [
@@ -7735,6 +7747,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-77",
+      "Artículo 77. Graduación."
     ]
   ],
   "igualen": [
@@ -7905,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-46",
       "Artículo 46. Fomento de la igualdad en el ámbito de la "
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
     ]
   ],
   "igd": [
@@ -9575,6 +9599,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-27",
       "Artículo 27. Consolidación de complemento de personal l"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-30",
+      "Artículo 30. Del complemento de destino de los funciona"
     ]
   ],
   "igualara": [
@@ -10214,6 +10244,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
   "igries": [
     [
       "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "iglesuela": [
+    [
+      "BOE-A-2002-10791",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

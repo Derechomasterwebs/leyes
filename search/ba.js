@@ -5935,6 +5935,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-83",
       "Artículo 83. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "baja": [
@@ -23735,6 +23741,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso de menores a locales."
     ]
   ],
   "bancaria": [
@@ -30185,6 +30203,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-62",
       "Artículo 62. Características del Pleno."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-32",
+      "Artículo 32. Clases de Asamblea general y convocatoria."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director o Directora del Servicio Meteor"
     ]
   ],
   "bancarias": [
@@ -38455,6 +38485,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulación exigida."
     ]
   ],
   "bachillerato": [
@@ -42645,6 +42681,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-27",
       "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "bastar": [
@@ -43409,6 +43451,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-107",
+      "Artículo 107. Infracciones leves."
     ]
   ],
   "basicamente": [
@@ -43951,6 +43999,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-22",
       "Artículo 22. Iniciativas de desarrollo local e innovaci"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-35",
+      "Artículo 35. Objetivos de las ayudas a la flota."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
     ]
   ],
   "baile": [
@@ -44235,6 +44295,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso de menores a locales."
     ]
   ],
   "bajos": [
@@ -45315,6 +45381,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "barracas": [
@@ -48891,6 +48963,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-224",
       "Artículo 224. Competencias de la Intervención General c"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title1",
+      "art-3",
+      "Artículo 3. Planes y programas."
     ]
   ],
   "bar": [
@@ -50137,6 +50215,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-83",
       "Artículo 83. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios básicos para el otorgamiento de"
     ]
   ],
   "baremada": [
@@ -50741,6 +50825,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-33",
       "Artículo 33. Modificación de la Ley 6/1995, de 28 de ju"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-41",
+      "Artículo 41. Naturaleza, funciones y órganos de las cof"
     ]
   ],
   "basuras": [
@@ -57237,6 +57327,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "bastanteada": [
@@ -57805,6 +57901,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "balizaje": [
@@ -58283,6 +58385,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "balistico": [
@@ -59147,6 +59255,78 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Comarca."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "barbadas": [
@@ -61649,6 +61829,38 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "bardaji": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bailo": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "barbunales": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "barboles": [
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

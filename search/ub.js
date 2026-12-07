@@ -6753,6 +6753,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-25",
       "Artículo 25. Acceso y uso de los servicios de biblio­te"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de local."
     ]
   ],
   "ubicada": [
@@ -8109,6 +8115,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-48",
+      "Artículo 48. Autorización de actividad."
     ]
   ],
   "ubicado": [
@@ -9969,6 +9981,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-12",
       "Artículo 12. Delimitación de zonas de vuelo."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-21",
+      "Artículo 21. Población adscrita a una zona farmacéutica"
     ]
   ],
   "ubicara": [
@@ -10479,6 +10497,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-32",
+      "Artículo 32. Cierre temporal."
     ]
   ],
   "ubicua": [

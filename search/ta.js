@@ -12511,6 +12511,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-14841",
+      "title4",
+      "art-45",
+      "Artículo 45. Información pública."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros"
     ]
   ],
   "tasacion": [
@@ -21517,6 +21577,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tarjetas": [
@@ -27015,6 +27081,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación."
     ]
   ],
   "taric": [
@@ -38225,6 +38297,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-24",
+      "Artículo 24. De las capturas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-94",
+      "Artículo 94. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-99",
+      "Artículo 99. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-101",
+      "Artículo 101. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "tallas": [
@@ -38395,6 +38527,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-32",
       "Artículo 32. Planes de aprovechamiento de las aguas lib"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-60",
+      "Artículo 60. Comercialización."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
     ]
   ],
   "tacos": [
@@ -43405,6 +43555,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
     ]
   ],
   "taco": [
@@ -46211,6 +46367,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "tarios": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-92",
+      "Artículo 92. Funciones del Gerente del Servicio Riojano"
+    ]
+  ],
+  "tastavins": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

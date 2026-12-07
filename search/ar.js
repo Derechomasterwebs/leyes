@@ -529,6 +529,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "artificiales": [
@@ -1823,6 +1835,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "arsenales": [
@@ -10665,6 +10689,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-38",
+      "Artículo 38. Definición y objetivo."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-99",
+      "Artículo 99. Responsabilidad."
     ]
   ],
   "armas": [
@@ -14155,6 +14191,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Planificación de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "articule": [
@@ -37625,6 +37667,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-21",
+      "Artículo 21. Marisqueo y pesca artesanal con artes meno"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-35",
+      "Artículo 35. Objetivos de las ayudas a la flota."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-36",
+      "Artículo 36. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-41",
+      "Artículo 41. Naturaleza, funciones y órganos de las cof"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-61",
+      "Artículo 61. Objetivo."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-73",
+      "Artículo 73. Mejora de las condiciones de venta de la p"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-74",
+      "Artículo 74. Revalorización de la producción."
     ]
   ],
   "archiveros": [
@@ -39173,6 +39263,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Los sistemas de protección de la calidad ag"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-69",
+      "Artículo 69. El Contrato Sanitario."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-89",
+      "Artículo 89. Actividad."
     ]
   ],
   "aranceles": [
@@ -40553,6 +40655,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas para favorecer la movilidad geográ"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title5",
+      "art-52",
+      "Artículo 52. Incentivos a la participación."
     ]
   ],
   "armonizadas": [
@@ -45161,6 +45269,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-18",
+      "Artículo 18. Equipo y armamento."
     ]
   ],
   "aritmetico": [
@@ -46209,6 +46323,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. La obtención de datos."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-55",
+      "Artículo 55. De la atención a la dependencia."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "arquitectura": [
@@ -64607,6 +64733,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "artesanas": [
@@ -69217,6 +69349,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-24",
+      "Artículo 24. Características."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aragonesas": [
@@ -72281,6 +72431,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-5",
+      "Artículo 5. De las editoriales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-55",
+      "Artículo 55. De la atención a la dependencia."
     ]
   ],
   "armonico": [
@@ -72829,6 +72991,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho al libre y pleno desarrollo de la "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title3",
+      "art-42",
+      "Artículo 42. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "arroje": [
@@ -78573,6 +78747,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones a la pesca con artes de arras"
     ]
   ],
   "arboladas": [
@@ -86073,6 +86259,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Internaci"
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad."
     ]
   ],
   "archivandose": [
@@ -87763,6 +87955,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Técnica de Coordinación en materia"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "armonicos": [
@@ -88067,6 +88265,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de la actividad de promoción "
     ]
   ],
   "articuladas": [
@@ -89881,6 +90085,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido mínimo de la Estrategia."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "articulandose": [
@@ -91399,6 +91609,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-118",
+      "Artículo 118. Normas generales."
     ]
   ],
   "arrendando": [
@@ -91631,6 +91847,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
     ]
   ],
   "arada": [
@@ -92849,6 +93077,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
     ]
   ],
   "articulo15": [
@@ -93228,6 +93462,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -94171,6 +94411,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades y régimen retributivo."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen de incompatibilidades."
     ]
   ],
   "archivistas": [
@@ -94387,6 +94639,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Zonas de acondicionamiento marino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de protección y recuperación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-9",
+      "Artículo 9. Zonas marítimas protegidas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-11",
+      "Artículo 11. Arrecifes artificiales."
     ]
   ],
   "armados": [
@@ -95067,6 +95337,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto y denominación."
     ]
   ],
   "armazon": [
@@ -95221,6 +95497,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-27",
       "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title4",
+      "art-27",
+      "Artículo 27. De las especies y útiles de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "archivistico": [
@@ -96271,6 +96559,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "aritmeticas": [
@@ -96717,6 +97011,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación."
     ]
   ],
   "arrancado": [
@@ -98207,6 +98507,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29-bis",
       "Artículo 29 bis. Establecimientos y actividades de inte"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividad comercial mayorista."
     ]
   ],
   "arreglistas": [
@@ -98303,6 +98615,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "arona": [
@@ -99955,6 +100273,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "articulo102": [
@@ -103569,6 +103893,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-153",
       "Artículo 153. Infracciones y sanciones en materia verti"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-24",
+      "Artículo 24. Toma de muestras."
     ]
   ],
   "aromaticos": [
@@ -109553,6 +109883,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "arnes": [
@@ -115793,6 +116129,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "arago": [
@@ -115995,6 +116337,46 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "areny": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aren": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "artieda": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "armonizandola": [
+    [
+      "BOE-A-2002-9667",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ]
+  ],
+  "arens": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

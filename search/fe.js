@@ -5063,6 +5063,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-37",
       "Artículo 37. Sistema de Información."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación y documentación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "fermentacion": [
@@ -5473,6 +5497,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-28",
+      "Artículo 28. De las prohibiciones."
     ]
   ],
   "febrero": [
@@ -16225,6 +16255,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-60",
       "Artículo 60. Ferias y exposiciones oficiales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
     ]
   ],
   "ferroviarios": [
@@ -19343,6 +19379,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-53",
       "Artículo 53. Adquisición a título oneroso de acciones, "
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "federal": [
@@ -22091,6 +22133,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-33",
       "Artículo 33. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "felicitaciones": [
@@ -28425,6 +28473,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. Convocatoria."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-30",
+      "Artículo 30. Actividad en domingos y festivos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-14",
+      "Artículo 14. Horarios de apertura y cierre."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-23",
+      "Artículo 23. Temporada de rebajas."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "ferreas": [
@@ -29019,6 +29097,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitud de autorización de vertido."
     ]
   ],
   "fertilizante": [

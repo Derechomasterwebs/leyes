@@ -3283,6 +3283,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director Gerente del Centro."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title5",
+      "art-19",
+      "Artículo 19. Actos y recursos administrativos."
     ]
   ],
   "agrupar": [
@@ -7145,6 +7151,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de costas."
     ]
   ],
   "agencias": [
@@ -12505,6 +12517,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-46",
       "Artículo 46. Resolución."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
     ]
   ],
   "agregados": [
@@ -18219,6 +18249,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-53",
       "Artículo 53. Proyecto."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-135",
+      "Artículo 135. Medidas de fomento."
     ]
   ],
   "agilidad": [
@@ -21841,6 +21877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-108",
       "Artículo 108. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-102",
+      "Artículo 102. Régimen disciplinario."
     ]
   ],
   "agrupacion": [
@@ -26805,6 +26847,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-50",
       "Artículo 50. Designación de vocales en agregación."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-92",
+      "Artículo 92. Funciones."
     ]
   ],
   "agravamiento": [
@@ -28587,6 +28635,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas para favorecer la movilidad geográ"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-54",
+      "Artículo 54. Desplazamientos."
     ]
   ],
   "agregadas": [
@@ -30210,6 +30264,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2002-20197",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-218",
       "title1",
       "art-2",
       "Artículo 2."
@@ -32511,6 +32571,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agraria": [
@@ -35307,6 +35373,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Del concepto."
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-primero-modificacion-del-estatuto-del-personal-al-s",
+      "Artículo primero. Modificación del Estatuto del Persona"
     ]
   ],
   "agraviado": [
@@ -35393,6 +35465,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-101",
       "Artículo 101. Balance final."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-95",
+      "Artículo 95. Balance final de la liquidación."
     ]
   ],
   "agresor": [
@@ -37141,6 +37219,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-220",
       "Artículo 220. Delimitación de áreas sujetas a los derec"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos de la transmisión de autorizaci"
     ]
   ],
   "agresion": [
@@ -49223,6 +49307,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-72",
       "Artículo 72. Estudios agrológicos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones en materia de infraestructuras "
     ]
   ],
   "agronomicas": [
@@ -49465,6 +49555,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-52",
+      "Artículo 52. Características básicas."
     ]
   ],
   "agronomica": [
@@ -49653,6 +49755,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-39",
       "Artículo 39. El olivar y el patrimonio natural e histór"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación."
     ]
   ],
   "agrupadoras": [
@@ -54825,6 +54933,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-33",
       "Artículo 33. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-79",
+      "Artículo 79. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-97",
+      "Artículo 97. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-115",
+      "Artículo 115. Naturaleza."
     ]
   ],
   "agotarse": [
@@ -55031,6 +55157,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-57",
       "Artículo 57. Ventas con descuento."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
     ]
   ],
   "agotase": [
@@ -55235,6 +55367,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Distancias."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-41",
+      "Artículo 41. Características."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-45",
+      "Artículo 45. Requisitos."
     ]
   ],
   "agaete": [
@@ -55405,6 +55549,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "agroambientales": [
@@ -56891,6 +57041,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanciones disciplinarias."
     ]
   ],
   "agredirlos": [
@@ -56997,6 +57153,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-17",
+      "Artículo 17. Salud Laboral."
     ]
   ],
   "aguda": [
@@ -57957,6 +58119,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "agresivas": [
@@ -58145,6 +58313,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-25",
       "Artículo 25. Requisitos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes."
     ]
   ],
   "aglutine": [
@@ -58571,6 +58745,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-70",
       "Artículo 70. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "aglutinarse": [
@@ -58853,6 +59033,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-46",
       "Artículo 46. Agroindustria."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
     ]
   ],
   "aglutinar": [
@@ -59231,6 +59417,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "aguilar": [
@@ -61403,6 +61595,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-41",
+      "Artículo 41. Características."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-45",
+      "Artículo 45. Requisitos."
     ]
   ],
   "aga346": [
@@ -62737,6 +62941,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-32",
+      "Artículo 32. Concepto."
     ]
   ],
   "aguardos": [
@@ -63109,6 +63319,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-20",
       "Artículo 20. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas administrativas de protección."
     ]
   ],
   "agarradas": [
@@ -63653,6 +63869,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-38",
       "Artículo 38. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
     ]
   ],
   "agroalimentacion": [
@@ -64248,6 +64470,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
   "aguero": [
     [
       "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "agroenergetica": [
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
+    ]
+  ],
+  "aguaviva": [
+    [
+      "BOE-A-2002-10793",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

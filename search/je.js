@@ -7083,6 +7083,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-63",
       "Artículo 63. Deberes."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "jefa": [
@@ -9081,6 +9087,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-20",
       "Artículo 20. Definición y creación de Policías Locales."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto y denominación."
     ]
   ],
   "jers": [
@@ -9227,6 +9239,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-25",
       "Artículo 25. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-21",
+      "Artículo 21. Niveles asistenciales."
     ]
   ],
   "jerarquizaran": [

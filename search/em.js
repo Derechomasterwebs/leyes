@@ -1919,6 +1919,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-34",
       "Artículo 34. Actuaciones susceptibles de afectar a los "
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-26",
+      "Artículo 26. Infracciones y sanciones en materia de cos"
     ]
   ],
   "embarcacion": [
@@ -29097,6 +29109,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-24",
       "Artículo 24. Procedimiento de sacrificio."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-50",
+      "Artículo 50. Características básicas."
     ]
   ],
   "embutida": [
@@ -29719,6 +29737,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-57",
       "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-41",
+      "Artículo 41. Naturaleza, funciones y órganos de las cof"
     ]
   ],
   "empleen": [
@@ -39759,6 +39783,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen de Impugnación de los Actos."
     ]
   ],
   "emitirse": [
@@ -43699,6 +43729,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-3",
+      "Artículo 3. De los destinatarios."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-53",
+      "Artículo 53. Programas de actuación especializada."
     ]
   ],
   "embriaguez": [
@@ -43971,6 +44025,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "empate": [
@@ -64535,6 +64595,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-31",
       "Artículo 31. Determinaciones de las Directrices Regiona"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title9",
+      "art-78",
+      "Artículo 78. De la coordinación de las actuaciones de i"
     ]
   ],
   "eminentemente": [
@@ -64831,6 +64897,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-15",
+      "Artículo 15. Finalidad de la actividad de los centros."
     ]
   ],
   "emprestitos": [
@@ -65019,6 +65091,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title16",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de las sociedades mercantiles ope"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-67",
+      "Artículo 67. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-11",
+      "Artículo 11. Fiscalización del Patrimonio."
     ]
   ],
   "embarcar": [
@@ -69907,6 +69997,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title1",
+      "art-3",
+      "Artículo 3. Pareja estable."
     ]
   ],
   "empadronamiento": [
@@ -71263,6 +71359,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos personales."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-4374",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "emanar": [
@@ -71483,6 +71591,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes especiales y planes específicos."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
     ]
   ],
   "emitiera": [
@@ -76587,6 +76701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-33",
       "Artículo 33. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "empadronado": [
@@ -76799,6 +76919,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-4374",
+      "title4",
+      "art-6",
+      "Artículo 6. Extinción de la unión."
     ]
   ],
   "embotellado": [
@@ -79699,6 +79825,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Constitución de la asociación."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-14",
+      "Artículo 14. Otorgamiento del consentimiento por sustit"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2002-4374",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos personales."
     ]
   ],
   "emplazando": [
@@ -82211,6 +82355,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-113",
       "Artículo 113. Estatutos de la comunidad."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-24",
+      "Artículo 24. Normas de disciplina social."
     ]
   ],
   "embarazos": [
@@ -83541,6 +83691,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Igualdad y mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-23",
+      "Artículo 23. Segunda actividad. Concepto."
     ]
   ],
   "embajador": [
@@ -84033,6 +84189,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-28",
       "Artículo 28. Respeto a las decisiones adoptadas sobre l"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-14",
+      "Artículo 14. Otorgamiento del consentimiento por sustit"
     ]
   ],
   "empatica": [
@@ -84857,6 +85025,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Capacidad para otorgar la declaración."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
     ]
   ],
   "empeorado": [
@@ -90053,6 +90227,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimiento comercial."
     ]
   ],
   "empleare": [
@@ -92077,6 +92257,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "emission": [

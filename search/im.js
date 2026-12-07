@@ -13285,6 +13285,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-42",
       "Artículo 42. Medidas de protección en situaciones de ri"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-25",
+      "Artículo 25. Motivos para el pase a la situación de seg"
     ]
   ],
   "imponer": [
@@ -38507,6 +38513,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales."
     ]
   ],
   "impartirse": [
@@ -39079,6 +39091,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-8",
+      "Artículo 8. Clases de centros."
     ]
   ],
   "implementara": [
@@ -44547,6 +44565,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-19",
       "Artículo 19. Los Consejeros y Consejeras."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-106",
+      "Artículo 106. Con carácter específico."
     ]
   ],
   "implementarse": [
@@ -45333,6 +45357,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-37",
       "Artículo 37. Competencias de las administraciones públi"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "impartan": [
@@ -52857,6 +52887,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-7",
       "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-42",
+      "Artículo 42. Creación y características."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-90",
+      "Artículo 90. Disolución."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-104",
+      "Artículo 104. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-29",
+      "Artículo 29. Clases de traslados."
     ]
   ],
   "impugnarla": [
@@ -62979,6 +63039,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-29",
       "Artículo 29. Documentación e impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-31",
+      "Artículo 31. Competencia."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-52",
+      "Artículo 52. Comité de Recursos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-96",
+      "Artículo 96. Extinción."
     ]
   ],
   "imponerse": [
@@ -67367,6 +67445,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title5",
+      "art-29",
+      "Artículo 29. Autorizaciones de gasto."
     ]
   ],
   "imparta": [
@@ -70207,6 +70291,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
     ]
   ],
   "imprudencia": [
@@ -70791,6 +70881,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "impuestos": [
@@ -73525,6 +73621,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-23",
       "Artículo 23. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-86",
+      "Artículo 86. Régimen jurídico de los actos."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen de Impugnación de los Actos."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen jurídico de los actos del Servicio "
     ]
   ],
   "imperativo": [
@@ -74313,6 +74427,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificaciones estatutarias."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-53",
+      "Artículo 53. Asamblea general de Delegados."
     ]
   ],
   "implicito": [
@@ -79907,6 +80027,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-60",
       "Artículo 60. Registro Regional de Infractores."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-75",
+      "Artículo 75. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-13",
+      "Artículo 13. Estatutos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-73",
+      "Artículo 73. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-75",
+      "Artículo 75. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-94",
+      "Artículo 94. Adjudicación del Haber social."
     ]
   ],
   "imposible": [
@@ -87295,6 +87445,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-75",
+      "Artículo 75. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-75",
+      "Artículo 75. Imputación de pérdidas."
     ]
   ],
   "imputados": [
@@ -88361,6 +88523,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-34",
       "Artículo 34. Evaluación de la Administración."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-56",
+      "Artículo 56. Planes de aprovechamiento integral."
     ]
   ],
   "impedido": [
@@ -94961,6 +95129,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-6",
       "Artículo 6. Actividades y agentes de la edificación."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la función fiscalizadora."
     ]
   ],
   "imponen": [
@@ -99769,6 +99943,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "imponibles": [
@@ -101113,6 +101293,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-22",
       "Artículo 22. Características de la papeleta de votación"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "impresionados": [
@@ -105259,6 +105445,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-70",
       "Artículo 70. Cooperativas de crédito."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-57",
+      "Artículo 57. Iniciación."
     ]
   ],
   "impactos": [
@@ -110167,6 +110359,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-59",
       "Artículo 59. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-48",
+      "Artículo 48. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "impar": [
@@ -110601,6 +110799,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-46",
+      "Artículo 46. Naturaleza y funciones de los Interventore"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-91",
+      "Artículo 91. Liquidación."
     ]
   ],
   "imputa": [
@@ -113953,6 +114163,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-71",
       "Artículo 71. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-66",
+      "Artículo 66. Reembolso de las aportaciones."
     ]
   ],
   "impulsan": [
@@ -117067,6 +117283,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Interferencias y turnos de vuelo."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "impulsados": [
@@ -117426,6 +117660,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-2513",
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
@@ -119287,6 +119527,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos exigibles."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
     ]
   ],
   "impugnando": [
@@ -119965,6 +120211,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanzas."
     ]
   ],
   "implementado": [
@@ -120191,6 +120443,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-116",
+      "Artículo 116. Fines."
     ]
   ],
   "imperativas": [
@@ -120571,6 +120829,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-44",
       "Artículo 44. El régimen legal supletorio del matrimonio"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-137",
+      "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-138",
+      "Artículo 138. Sanciones, reincidencia y descalificación"
     ]
   ],
   "imputara": [
@@ -122495,6 +122765,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18-sexies",
       "Artículo 18 sexies. Régimen de horarios y descansos."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Libro."
     ]
   ],
   "impositora": [
@@ -123711,6 +123987,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "impugnabilidad": [
@@ -124473,6 +124755,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-53",
       "Artículo 53. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-45",
+      "Artículo 45. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "improrrogabilidad": [
@@ -127335,6 +127623,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
     ]
   ],
   "implementaran": [
@@ -131863,6 +132157,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "impositiva": [
@@ -133415,6 +133715,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
     ]
   ],
   "impedidas": [
@@ -134599,6 +134905,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-73",
+      "Artículo 73. Mejora de las condiciones de venta de la p"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
     ]
   ],
   "impermeabilizaciones": [
@@ -136409,6 +136727,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-44",
       "Artículo 44. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-52",
+      "Artículo 52. Características básicas."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "impermeabilizados": [
@@ -137957,6 +138287,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "impugnan": [
@@ -138173,6 +138509,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-79",
       "Artículo 79. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-73",
+      "Artículo 73. Determinación de los resultados del ejerci"
     ]
   ],
   "imputarlas": [
@@ -138235,6 +138577,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-81",
       "Artículo 81. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-75",
+      "Artículo 75. Imputación de pérdidas."
     ]
   ],
   "impugnadores": [
@@ -140021,6 +140369,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-98",
       "Artículo 98. Rutas de transporte de sustancias peligros"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligación de suelo especifico comercial p"
     ]
   ],
   "impe": [
@@ -140405,6 +140759,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-136",
       "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "implicarlas": [

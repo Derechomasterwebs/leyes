@@ -37823,6 +37823,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-67",
       "Artículo 67. Caducidad."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-114",
+      "Artículo 114. Otras medidas."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-148",
+      "Artículo 148. Otras medidas."
     ]
   ],
   "causen": [
@@ -53109,6 +53121,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-107",
+      "Artículo 107. Infracciones leves."
     ]
   ],
   "cancelaciones": [
@@ -62001,6 +62019,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title4",
+      "art-27",
+      "Artículo 27. De las especies y útiles de pesca."
     ]
   ],
   "canceladas": [
@@ -64975,6 +64999,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-31",
       "Artículo 31. Obligaciones docentes e investigadoras."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad."
     ]
   ],
   "caracterizan": [
@@ -65523,6 +65553,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-121",
       "Artículo 121. Espacios Naturales Protegidos."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "calificaciones": [
@@ -67665,6 +67701,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-49",
+      "Artículo 49. De la atención primaria."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-51",
+      "Artículo 51. De la atención primaria."
     ]
   ],
   "calendario": [
@@ -70457,6 +70511,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-26",
       "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "carezcan": [
@@ -71715,6 +71775,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-68",
       "Artículo 68. Remuneración de las aportaciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
     ]
   ],
   "cabran": [
@@ -128967,6 +129033,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Pérdida de la condición de miembro del Con"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-21",
+      "Artículo 21. Baja obligatoria del socio."
     ]
   ],
   "campana": [
@@ -139155,6 +139227,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Información relativa a adquisición de vivi"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "caracterizarlos": [
@@ -141685,6 +141763,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-51",
       "Artículo 51. Prescripción de medicamentos veterinarios "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos relacionados con la información a"
     ]
   ],
   "causales": [
@@ -143541,6 +143625,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Beneficios que comporta la calificación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de costas."
     ]
   ],
   "cableado": [
@@ -145287,6 +145383,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-55",
+      "Artículo 55. De la atención a la dependencia."
     ]
   ],
   "cancelen": [
@@ -149745,6 +149847,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-30",
       "Artículo 30. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "calificada": [
@@ -153053,6 +153161,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-43",
       "Artículo 43. Red de Instalaciones Juveniles de Castilla"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias de las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-137",
+      "Artículo 137. Competencias."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "carpinteria": [
@@ -154047,6 +154179,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-30",
       "Artículo 30. Tipos de establecimientos de alojamiento t"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-21",
+      "Artículo 21. Población adscrita a una zona farmacéutica"
     ]
   ],
   "casa": [
@@ -156017,6 +156155,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuotas tributarias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-66",
+      "Artículo 66. Control de la comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-70",
+      "Artículo 70. Control de la comercialización en destino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-71",
+      "Artículo 71. Controles documentales y de identidad."
     ]
   ],
   "carburantes": [
@@ -161777,6 +161939,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title1",
+      "art-3",
+      "Artículo 3. Tasa fiscal sobre el juego."
     ]
   ],
   "calcularse": [
@@ -169571,6 +169739,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-51",
       "Artículo 51. Impugnación de los actos de los organismos"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
     ]
   ],
   "caduque": [
@@ -170928,6 +171102,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2003-7683",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos personales."
+    ],
+    [
+      "BOE-A-2002-4374",
       "title1",
       "art-2",
       "Artículo 2. Requisitos personales."
@@ -174713,6 +174893,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "careos": [
@@ -182066,6 +182252,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -196775,6 +196967,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-47",
       "Artículo 47. Recursos propios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-73",
+      "Artículo 73. Determinación de los resultados del ejerci"
     ]
   ],
   "caducadas": [
@@ -202393,6 +202591,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-14841",
+      "title4",
+      "art-44",
+      "Artículo 44. Proyecto técnico."
     ]
   ],
   "canto": [
@@ -207065,6 +207269,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-43",
       "Artículo 43. Autorizaciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto y autorización."
     ]
   ],
   "calamidades": [
@@ -209837,6 +210047,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-9",
       "Artículo 9. Extinción de las Cámaras de la Propiedad Ur"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "calcularla": [
@@ -211085,6 +211301,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "categoricamente": [
@@ -216875,6 +217103,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "caramelos": [
@@ -218343,6 +218583,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-64",
       "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "carlos": [
@@ -219757,6 +220003,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "capacite": [
@@ -219921,6 +220173,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-74",
       "Artículo 74. Extensión, policía y custodia forestal."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
     ]
   ],
   "catalogacion": [
@@ -222221,6 +222479,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Tenencia y transporte."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-24",
+      "Artículo 24. De las capturas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-66",
+      "Artículo 66. Control de la comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "canalizados": [
@@ -223573,6 +223849,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-17",
       "Artículo 17. Constitución de depósitos."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "casual": [
@@ -227509,6 +227791,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-25",
       "Artículo 25. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios materiales."
     ]
   ],
   "cajero": [
@@ -227845,6 +228133,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-102",
       "Artículo 102. Medidas educativas correctoras."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-37",
+      "Artículo 37. Principios de la potestad disciplinaria."
     ]
   ],
   "cabida": [
@@ -230767,6 +231061,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-100",
       "Artículo 100. Libre ejercicio de la actividad de admini"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de las sociedades mercantiles ope"
     ]
   ],
   "casino": [
@@ -231219,6 +231519,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho de preferencia en la contratación d"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-33",
+      "Artículo 33. Veracidad de la oferta."
     ]
   ],
   "cambiarios": [
@@ -231981,6 +232287,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-110",
+      "Artículo 110. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-54",
+      "Artículo 54. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-143",
+      "Artículo 143. Calificación de las infracciones."
     ]
   ],
   "canalizan": [
@@ -233088,6 +233418,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10793",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -234527,6 +234869,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-52",
       "Artículo 52. Concepto de puerto base."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-33",
+      "Artículo 33. Alcance de las autorizaciones de construcc"
     ]
   ],
   "caladeros": [
@@ -234793,6 +235141,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de protección y recuperación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-29",
+      "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios básicos para el otorgamiento de"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-37",
+      "Artículo 37. Ayudas a la construcción de embarcaciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "caneros": [
@@ -241051,6 +241435,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes específicos de pesca."
     ]
   ],
   "cacea": [
@@ -244777,6 +245167,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "caceres": [
@@ -246733,6 +247129,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "careciesen": [
@@ -250539,6 +250941,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-35",
       "Artículo 35. Infracciones administrativas en materia de"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "capitalizada": [
@@ -253419,6 +253827,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-60",
       "Artículo 60. Depósitos de medicamentos en hospitales y "
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
     ]
   ],
   "carestia": [
@@ -256159,6 +256573,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "camporrobles": [
@@ -263647,6 +264067,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cabezales": [
@@ -268189,6 +268615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-40",
       "Artículo 40. Plazo de entrega de los obsequios."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega de los obsequios."
     ]
   ],
   "caninos": [
@@ -268481,6 +268913,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title2",
+      "art-4",
+      "Artículo 4. Consultas preceptivas."
     ]
   ],
   "capellanes": [
@@ -271229,6 +271667,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "calvario": [
@@ -272723,6 +273167,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "calonge": [
@@ -273086,6 +273536,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10793",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -273600,6 +274056,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7203",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -276207,6 +276675,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-104",
       "Artículo 104. Previsiones de obligado cumplimiento para"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "cambiarla": [
@@ -280987,6 +281461,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-52",
       "Artículo 52. Salvaguarda y promoción de la lengua."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cantor": [
@@ -281307,6 +281787,152 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "canalizandose": [
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ]
+  ],
+  "castigaleu": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "caixigar": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cajigar": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "castellote": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cantavieja": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ]
+  ],
+  "castiello": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "canyada": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "calaceit": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ]
+  ],
+  "calaceite": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ]
+  ],
+  "castronuno": [
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "castillazuelo": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "camarena": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

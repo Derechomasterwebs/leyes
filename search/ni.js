@@ -7345,6 +7345,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-26",
       "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "niquel": [
@@ -12725,6 +12731,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-120",
       "Artículo 120. Explotación por medio de Organismo Públic"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ],
   "nima": [
@@ -15321,6 +15333,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
       "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-58",
+      "Artículo 58. Objeto."
     ]
   ],
   "nidificacion": [
@@ -16413,6 +16431,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-110",
       "Artículo 110. Permuta de bienes y derechos."
+    ]
+  ],
+  "nistradas": [
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-61",
+      "Artículo 61. Funciones."
     ]
   ]
 };

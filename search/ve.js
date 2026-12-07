@@ -31939,6 +31939,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-16",
       "Artículo 16. Reorganización de los instrumentos de gest"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-86",
+      "Artículo 86. Transformación en sociedad cooperativa."
     ]
   ],
   "veintidos": [
@@ -47725,6 +47737,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de las personas en cuanto destinat"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas de tratamiento y modelos de inte"
     ]
   ],
   "verificable": [
@@ -51721,6 +51745,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-161",
       "Artículo 161. Administradores."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-119",
+      "Artículo 119. Construcciones por fases o promociones."
     ]
   ],
   "venido": [
@@ -53519,6 +53549,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-43",
       "Artículo 43. Concesiones."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-11",
+      "Artículo 11. Dictámenes preceptivos."
     ]
   ],
   "vendedores": [
@@ -54103,6 +54139,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-99",
+      "Artículo 99. Responsabilidad."
     ]
   ],
   "ventajosa": [
@@ -58337,6 +58379,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-58",
       "Artículo 58. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-30",
+      "Artículo 30. Peticiones y quejas."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-31",
+      "Artículo 31. Recursos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento disciplinario y órganos comp"
     ]
   ],
   "vencida": [
@@ -62793,6 +62853,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas para favorecer la movilidad geográ"
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "verbal": [
@@ -67331,6 +67403,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-28",
+      "Artículo 28. Jubilación."
     ]
   ],
   "venda": [
@@ -67711,6 +67789,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso de menores a locales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-45",
+      "Artículo 45. De las Corporaciones Locales."
     ]
   ],
   "vendidos": [
@@ -71641,6 +71737,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-10",
       "Artículo 10. Obras audiovisuales y cinematográficas val"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligaciones."
     ]
   ],
   "verificarlos": [
@@ -71831,6 +71933,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "vecinas": [
@@ -82919,6 +83045,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de la función fiscalizadora."
     ]
   ],
   "veraces": [
@@ -83197,6 +83329,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información y libertad de exp"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos relacionados con la promoción y p"
     ]
   ],
   "vendida": [
@@ -83751,6 +83889,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-63",
       "Artículo 63. Destinatarios de las viviendas de protecci"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-63",
+      "Artículo 63. Efectos de la venta en subasta."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-66",
+      "Artículo 66. Concepto."
     ]
   ],
   "venderse": [
@@ -85413,6 +85563,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-52",
       "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "vestirse": [
@@ -86901,6 +87063,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-66",
+      "Artículo 66. Control de la comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -88195,6 +88393,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-14",
       "Artículo 14. Inexactitud."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "ventilaran": [
@@ -88397,6 +88601,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-44",
       "Artículo 44. Informe de la Comisión para Asuntos Medioa"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-35",
+      "Artículo 35. Medios de contención."
     ]
   ],
   "venciera": [
@@ -89463,6 +89673,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-42",
       "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-26",
+      "Artículo 26. Venta con pérdida."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-67",
+      "Artículo 67. Requisitos."
     ]
   ],
   "ventanillas": [
@@ -95387,6 +95615,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-41",
       "Artículo 41. De la forma de suministrar la información."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-8",
+      "Artículo 8. Definición y alcance del derecho a la infor"
     ]
   ],
   "verifican": [
@@ -96783,6 +97017,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido y vigencia de la autorización."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencia."
     ]
   ],
   "vedas": [
@@ -97439,6 +97691,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación."
     ]
   ],
   "vestigios": [
@@ -102499,6 +102757,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-52",
       "Artículo 52. Libro de Registro de Tratamientos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-44",
+      "Artículo 44. Dispensación."
     ]
   ],
   "vertebrado": [
@@ -102945,6 +103209,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-101",
       "Artículo 101. Comunicación de datos."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "ventilados": [
@@ -103269,6 +103539,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-80",
       "Artículo 80. Publicidad."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "velan": [
@@ -103705,6 +103987,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "vertebrar": [
@@ -103791,6 +104079,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-13",
+      "Artículo 13. Coordinación sanitaria."
     ]
   ],
   "vecina": [
@@ -105895,6 +106189,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Uso de armas y uniforme."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-16",
+      "Artículo 16. Uniformidad."
     ]
   ],
   "verificabilidad": [
@@ -106361,6 +106661,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-38",
       "Artículo 38. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de protección y recuperación."
     ]
   ],
   "venganza": [
@@ -106741,6 +107047,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "venturimetricos": [
@@ -108379,6 +108691,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
     ]
   ],
   "vehicule": [
@@ -108509,6 +108827,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-39",
       "Artículo 39. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title3",
+      "art-25",
+      "Artículo 25. Vertebración de las organizaciones sanitar"
     ]
   ],
   "vedar": [
@@ -108765,6 +109089,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes técnicos de gestión."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "vecindarios": [
@@ -109965,6 +110301,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
     ]
   ],
   "vetadas": [
@@ -110420,6 +110762,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
   "vensillo": [
     [
       "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "veracruz": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "verich": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vero": [
+    [
+      "BOE-A-2002-7203",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

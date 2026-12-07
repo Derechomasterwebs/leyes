@@ -328,5 +328,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-22",
       "Artículo 22. Capacitación profesional del adiestrador o"
     ]
+  ],
+  "ssolo": [
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-28",
+      "Artículo 28. Requisitos previos."
+    ]
   ]
 };

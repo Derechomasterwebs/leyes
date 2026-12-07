@@ -30267,6 +30267,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-33",
       "Artículo 33. Diseño e implantación de dispositivos de a"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-8",
+      "Artículo 8. Sociedades mercantiles operativas."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "terrorismo": [
@@ -41453,6 +41465,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Información a los ciudadanos."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ],
   "telematico": [
@@ -44939,6 +45005,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-41",
       "Artículo 41. La promoción turística."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-6",
+      "Artículo 6. Grandes Establecimientos Comerciales."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-6",
+      "Artículo 6. Otros museos de titularidad pública."
     ]
   ],
   "tercio": [
@@ -54791,6 +54869,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Otras funciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "temas": [
@@ -58329,6 +58413,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title14",
       "art-130",
       "Artículo 130. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipificación y calificación."
     ]
   ],
   "tecnologicos": [
@@ -61553,6 +61643,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-17",
       "Artículo 17. Creación artística, promoción cultural e i"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "telefericos": [
@@ -61633,6 +61729,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "telefonicas": [
@@ -62379,6 +62481,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-45",
+      "Artículo 45. Comunicaciones telefónicas."
     ]
   ],
   "terminando": [
@@ -76323,6 +76431,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-51",
       "Artículo 51. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "telefono": [
@@ -85241,6 +85355,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
     ]
   ],
   "termica": [
@@ -88593,6 +88713,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
     ]
   ],
   "teleasistencia": [
@@ -92493,6 +92619,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2002-2517",
+      "title1",
+      "art-1",
+      "Artículo 1. Acceso con carácter general."
     ]
   ],
   "temarios": [
@@ -93639,6 +93771,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-224",
       "Artículo 224. Pago del justiprecio y adjudicación de la"
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones que se atribuyen a los Consejos I"
     ]
   ],
   "templo": [
@@ -101875,6 +102013,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
     ]
   ],
   "tendente": [
@@ -104773,6 +104959,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Los resultados."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-6",
+      "Artículo 6. Grandes Establecimientos Comerciales."
     ]
   ],
   "tensiones": [
@@ -105895,6 +106087,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "tenian": [
@@ -106563,6 +106761,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-38",
       "Artículo 38. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-23",
+      "Artículo 23. Situaciones jurídicas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-89",
+      "Artículo 89. Transformación de cooperativas en otro tip"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-63",
+      "Artículo 63. Régimen Patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-83",
+      "Artículo 83. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-100",
+      "Artículo 100. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-119",
+      "Artículo 119. Régimen patrimonial."
     ]
   ],
   "tenderse": [
@@ -106735,6 +106969,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Daños en las viviendas de las personas físi"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-18",
+      "Artículo 18. Corporaciones Locales."
     ]
   ],
   "tercerista": [
@@ -110835,6 +111075,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
     ]
   ],
   "terraplenes": [
@@ -124807,6 +125053,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-43",
       "Artículo 43. Permiso de pesca."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-38",
+      "Artículo 38. Depósitos de medicamentos."
     ]
   ],
   "teniendola": [
@@ -126777,6 +127029,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Concepto de establecimiento comercial."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimiento comercial."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-23",
+      "Artículo 23. Temporada de rebajas."
     ]
   ],
   "telescopicas": [
@@ -129817,6 +130093,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-84",
       "Artículo 84. Acceso de las personas con discapacidad a "
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "tenadas": [
@@ -132959,6 +133241,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-17-10",
       "Artículo 17. Dotaciones y demanda de agua para riego de"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tectonicos": [
@@ -140705,6 +140993,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-33",
       "Artículo 33. Derecho de sufragio."
+    ]
+  ],
+  "tenta": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ]
 };

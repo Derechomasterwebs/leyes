@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["xl"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de una tasa por reportajes publici"
     ]
   ],
   "xli": [
@@ -83,6 +89,12 @@ window.BOE_SEARCH_SHARDS["xl"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title1",
+      "art-7",
+      "Artículo 7. Creación de una tasa específica por la pres"
     ]
   ],
   "xlvii": [

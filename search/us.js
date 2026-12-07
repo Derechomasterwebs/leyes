@@ -2363,6 +2363,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
     ]
   ],
   "uso": [
@@ -8277,6 +8283,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usufructo": [
@@ -13225,6 +13237,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-102",
       "Artículo 102. Enajenación de bienes y derechos a título"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-111",
+      "Artículo 111. Régimen económico."
     ]
   ],
   "usura": [
@@ -13913,6 +13931,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Función consultiva."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-11",
+      "Artículo 11. Dictámenes preceptivos."
     ]
   ],
   "usurarios": [

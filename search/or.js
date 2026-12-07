@@ -28475,6 +28475,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de ordenación de los recursos acuático"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-96",
+      "Artículo 96. Efectos de los convenios y conciertos."
     ]
   ],
   "ordenara": [
@@ -33635,6 +33647,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-43",
       "Artículo 43. Fondo de arte."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title3",
+      "art-23",
+      "Artículo 23. Áreas."
     ]
   ],
   "organizan": [
@@ -55585,6 +55603,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-47",
       "Artículo 47. Facultades de la inspección y acceso a est"
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación."
     ]
   ],
   "oral": [
@@ -63469,6 +63493,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-38",
       "Artículo 38. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title5",
+      "art-29",
+      "Artículo 29. Autorizaciones de gasto."
     ]
   ],
   "ordenandose": [
@@ -65279,6 +65309,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-52",
       "Artículo 52. De la potestad reglamentaria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-43",
+      "Artículo 43. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-48",
+      "Artículo 48. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-49",
+      "Artículo 49. Estructuras operativas."
     ]
   ],
   "ornamentacion": [
@@ -70391,6 +70439,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39. Definiciones."
+    ],
+    [
+      "BOE-A-2002-2517",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema específico de acceso."
     ]
   ],
   "originadas": [
@@ -78233,6 +78287,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-52",
       "Artículo 52. Autorización de instalación, de funcionami"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
     ]
   ],
   "ordeno": [
@@ -79793,6 +79853,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones generales para los titulares "
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-38",
+      "Artículo 38. Medidas preventivas."
     ]
   ],
   "ordenare": [
@@ -82271,6 +82337,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-61",
       "Artículo 61. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-61",
+      "Artículo 61. Traslado de derechos y situaciones jurídic"
     ]
   ],
   "orientativo": [
@@ -84339,6 +84411,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-120",
       "Artículo 120. Explotación por medio de Organismo Públic"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-58",
+      "Artículo 58. Objeto."
     ]
   ],
   "organohalogenados": [
@@ -85281,6 +85365,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-53",
+      "Artículo 53. Asamblea general de Delegados."
     ]
   ],
   "ortopedica": [
@@ -85723,6 +85813,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Las Directrices nacionales de movilidad (DN"
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos."
     ]
   ],
   "orientadora": [
@@ -89905,6 +90001,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "orotava": [

@@ -43681,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "cientificas": [
@@ -47617,6 +47623,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "cif": [
@@ -48487,6 +48499,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-5",
+      "Artículo 5. Áreas."
     ]
   ],
   "circuito": [
@@ -49347,6 +49365,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-21",
+      "Artículo 21. Niveles asistenciales."
     ]
   ],
   "circunstanciada": [
@@ -59703,6 +59727,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
     ]
   ],
   "cin": [
@@ -59941,6 +59971,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de Jurado de Defensa de la Compete"
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cic": [
@@ -61581,6 +61617,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-60",
+      "Artículo 60. Del Departamento responsable de Salud."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-32",
+      "Artículo 32. Cierre temporal."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-48",
+      "Artículo 48. Medidas provisionales."
     ]
   ],
   "ciemat": [
@@ -65071,6 +65125,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-98",
       "Artículo 98. Competencias de las Diputaciones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-32",
+      "Artículo 32. Ámbito del proceso de funcionarización del"
     ]
   ],
   "cierra": [
@@ -65979,6 +66039,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-77",
       "Artículo 77. Publicidad y ejecución de las san­ciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
     ]
   ],
   "circunstancialmente": [
@@ -68801,6 +68867,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. La consejería o las consejerías competente"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ],
   "cito": [
@@ -69373,6 +69445,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cianobacterias": [
@@ -69586,6 +69664,78 @@ window.BOE_SEARCH_SHARDS["ci"] = {
     ],
     [
       "BOE-A-2002-20475",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Comarca."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-7202",
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
@@ -70229,6 +70379,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-116",
       "Artículo 116. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
     ]
   ],
   "ciclicos": [
@@ -70357,6 +70513,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
     ]
   ],
   "ciberdefensa": [
@@ -75645,6 +75807,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "cionario": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
+    ]
+  ],
+  "cilia": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -7635,6 +7635,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "ainsa": [
@@ -7657,6 +7663,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-12",
       "Artículo 12. Delimitación de zonas de vuelo."
+    ]
+  ],
+  "aiguaviva": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

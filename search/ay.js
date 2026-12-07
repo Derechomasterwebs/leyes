@@ -5527,6 +5527,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-33",
       "Artículo 33. Cuerpos especiales."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción interna de la escala de guardas "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-36",
+      "Artículo 36. Promoción interna de los funcionarios del "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-37",
+      "Artículo 37. Extinción de la escala de guardas forestal"
     ]
   ],
   "ayudarse": [
@@ -6285,6 +6303,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas formativos."
     ]
   ],
   "ayude": [
@@ -7227,6 +7251,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-5",
       "Artículo 5. Los entrenadores profesionales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ayegui": [

@@ -1647,6 +1647,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
     ]
   ],
   "psicologica": [
@@ -2689,6 +2701,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipificación y calificación."
     ]
   ],
   "psiquica": [
@@ -3893,6 +3911,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-58",
+      "Artículo 58. Asistencia psicológica y social."
     ]
   ],
   "psicologico": [
@@ -6283,6 +6307,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-10",
       "Artículo 10. Formación del personal sanitario, docente,"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "psiquicas": [
@@ -13017,6 +13053,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-86",
       "Artículo 86. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "psicopedagogia": [
@@ -13157,6 +13199,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-8",
       "Artículo 8. Ejercicio de la mediación."
+    ],
+    [
+      "BOE-A-2002-218",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "psicomotriz": [
@@ -13833,6 +13881,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "psicofarmacos": [
@@ -14133,6 +14187,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-58",
       "Artículo 58. Atención farmacéutica en los centros socio"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
     ]
   ],
   "psiquiatria": [
@@ -14273,6 +14333,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
     ]
   ],
   "psicopedagogico": [
@@ -14483,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
     ]
   ],
   "psiquiatricas": [
@@ -14575,6 +14647,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-91",
       "Artículo 91. Acogimientos residenciales especiales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-53",
+      "Artículo 53. De la atención a la salud mental."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
     ]
   ],
   "psics": [
@@ -14989,6 +15079,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-13",
       "Artículo 13. Medicamentos estupefacientes y psicotropos"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-36",
+      "Artículo 36. Control de la prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-38",
+      "Artículo 38. Depósitos de medicamentos."
     ]
   ],
   "psitacidas": [
@@ -15635,6 +15755,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
     ]
   ],
   "psicotecnico": [
@@ -15889,6 +16015,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-73",
       "Artículo 73. Estupefacientes y sustancias psicotrópicas"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-35",
+      "Artículo 35. Información."
     ]
   ],
   "psicotropas": [

@@ -13337,6 +13337,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Constitución de depósitos."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "halle": [
@@ -34133,6 +34139,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-13",
       "Artículo 13. Dictámenes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "haberla": [
@@ -34804,6 +34816,60 @@ window.BOE_SEARCH_SHARDS["ha"] = {
     ],
     [
       "BOE-A-2002-13250",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-1223",
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
@@ -40951,6 +41017,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-24",
       "Artículo 24. Régimen administrativo, financiero y conta"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-77",
+      "Artículo 77. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-146",
+      "Artículo 146. Competencia sancionadora."
     ]
   ],
   "haberle": [
@@ -54079,6 +54157,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-211",
       "Artículo 211. Contenido."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación o suspensión de la autorizació"
     ]
   ],
   "habida": [
@@ -55811,6 +55895,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-195",
       "Artículo 195. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-25",
+      "Artículo 25. Actuaciones tras el ingreso."
     ]
   ],
   "hayanse": [
@@ -69419,6 +69521,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Ámbito penitenciario."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones a la venta."
     ]
   ],
   "hacerle": [
@@ -71787,6 +71895,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-104",
       "Artículo 104. Valoración y selección de los solicitante"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones para la ejecución de medidas e"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-27",
+      "Artículo 27. Organización y normativa de funcionamiento"
     ]
   ],
   "habilitarla": [
@@ -75461,6 +75581,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48. Desafectación."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-116",
+      "Artículo 116. Fines."
     ]
   ],
   "hacemos": [

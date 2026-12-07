@@ -4653,6 +4653,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-14",
+      "Artículo 14. Informes de fiscalización."
     ]
   ],
   "irregularidades": [
@@ -8879,6 +8885,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-161",
       "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "irrespetuosas": [
@@ -10711,6 +10723,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-84",
       "Artículo 84. Efectos de la venta en subasta pública."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-63",
+      "Artículo 63. Efectos de la venta en subasta."
     ]
   ],
   "irpf": [
@@ -11503,6 +11521,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-13",
+      "Artículo 13. Excepciones a la exigencia del consentimie"
     ]
   ],
   "irrecuperable": [
@@ -12265,6 +12295,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-50",
       "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "irrision": [
@@ -12825,6 +12861,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-51",
       "Artículo 51. De los fondos obligatorios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-71",
+      "Artículo 71. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-72",
+      "Artículo 72. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-73",
+      "Artículo 73. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-74",
+      "Artículo 74. Aplicación de excedentes."
     ]
   ],
   "iris": [
@@ -13533,6 +13593,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "irrespetuoso": [

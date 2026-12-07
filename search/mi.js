@@ -16711,6 +16711,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. La Educación para el Desarrollo y la Sensib"
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "micromodulos": [
@@ -26533,6 +26545,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-48",
+      "Artículo 48. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "mineros": [
@@ -30913,6 +30931,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen de visitas."
     ]
   ],
   "mitigacion": [
@@ -52671,6 +52695,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "minuto": [
@@ -55573,6 +55603,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejercicio del cargo de los vocales del Con"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-23",
+      "Artículo 23. Señalización de terrenos cerrados a efecto"
     ]
   ],
   "milimetro": [
@@ -62177,6 +62213,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title14",
       "art-52",
       "Art. 52."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos específicos de los menores de edad"
     ]
   ],
   "mina": [
@@ -62783,6 +62825,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universidad."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-5",
+      "Artículo 5. Plazo de funcionamiento de la Universidad y"
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-7",
+      "Artículo 7. Memoria de las actividades."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento para el cese de actividades."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "milagros": [
@@ -63749,6 +63839,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los conciertos."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "microfilmacion": [
@@ -65403,6 +65499,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ],
   "mijaran": [
@@ -68495,6 +68597,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "miravete": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mirambel": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mianos": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

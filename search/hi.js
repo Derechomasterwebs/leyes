@@ -12617,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-libertad-de-ordenacion",
       "Artículo único. Libertad de ordenación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
     ]
   ],
   "higiene": [
@@ -22391,6 +22397,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "hipotecaria": [
@@ -30223,6 +30235,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-33",
+      "Artículo 33. Creación."
     ]
   ],
   "hitos": [
@@ -32293,6 +32311,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-19",
       "Artículo 19. Emisión de dictámenes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-106",
+      "Artículo 106. Sucesión de empresas, contratas y concesi"
     ]
   ],
   "hipocarbonicos": [
@@ -32905,6 +32929,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-70",
       "Artículo 70. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-61",
+      "Artículo 61. Relaciones entre la empresa subastadora y "
     ]
   ],
   "higienicas": [
@@ -42327,6 +42357,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-39",
       "Artículo 39. Constancia documental del proceso sanitari"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-19",
+      "Artículo 19. Historia clínica única."
     ]
   ],
   "hincapie": [
@@ -45825,6 +45861,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-66",
+      "Artículo 66. Control de la comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-120",
+      "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "higienizarse": [

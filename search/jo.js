@@ -4023,6 +4023,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "jornales": [
@@ -4942,6 +4948,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
   "jorcas": [
     [
       "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "joyosa": [
+    [
+      "BOE-A-2002-1222",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

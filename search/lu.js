@@ -9427,6 +9427,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-31",
       "Artículo 31. Liquidación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-48",
+      "Artículo 48. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "luminica": [
@@ -10621,6 +10627,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-30",
       "Artículo 30. Creación, fines y participación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "lucernarios": [
@@ -11469,6 +11481,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "lujo": [
@@ -12157,6 +12175,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-137",
+      "Artículo 137. Infracciones."
     ]
   ],
   "lucharan": [
@@ -14589,6 +14613,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "lujar": [
@@ -15071,6 +15101,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-16",
       "Artículo 16. Juego patológico."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-39",
+      "Artículo 39. Juego patológico."
     ]
   ],
   "lucion": [
@@ -15473,6 +15509,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "lud": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
     ]
   ]
 };

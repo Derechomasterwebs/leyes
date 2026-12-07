@@ -26859,6 +26859,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitaciones a la pesca con artes de arras"
     ]
   ],
   "mencion": [
@@ -52567,6 +52573,84 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-55",
       "Artículo 55. De la protección de los cultivos."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación del Servicio Meteorológico de Cata"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen jurídico de los actos del Servicio "
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen del personal del Servicio Meteoroló"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización del Servicio Meteorológico de "
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración del Servicio M"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director o Directora del Servicio Meteor"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-10",
+      "Artículo 10. Patrimonio del Servicio Meteorológico de C"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos económicos del Servicio Meteoroló"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-12",
+      "Artículo 12. Información meteorológica."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-14",
+      "Artículo 14. Base de datos meteorológicos de Cataluña."
     ]
   ],
   "mecanismo": [
@@ -56225,6 +56309,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos económicos del Servicio Meteoroló"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-14",
+      "Artículo 14. Base de datos meteorológicos de Cataluña."
     ]
   ],
   "mesas": [
@@ -65665,6 +65773,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-12",
+      "Artículo 12. Información meteorológica."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
     ]
   ],
   "meteorologicas": [
@@ -66495,6 +66633,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistemas de control y medida."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-12",
+      "Artículo 12. Información meteorológica."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-14",
+      "Artículo 14. Base de datos meteorológicos de Cataluña."
     ]
   ],
   "meteorologia": [
@@ -66935,6 +67097,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-30",
       "Artículo 30. Investigación y desarrollo científico y té"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración del Servicio M"
     ]
   ],
   "medido": [
@@ -67645,6 +67831,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Libros obligatorios."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "metodologias": [
@@ -77615,6 +77807,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-21",
       "Artículo 21. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "mediando": [
@@ -84307,6 +84505,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-29",
       "Artículo 29. El Pleno."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "mecenazgo": [
@@ -86551,6 +86755,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-31",
       "Artículo 31. Supuestos de sustitución de la decisión de"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "mezclados": [
@@ -87527,6 +87737,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-57",
       "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "metodologica": [
@@ -88575,6 +88791,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-41",
       "Artículo 41. Carriles guagua-taxi y de vehículos de alt"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-77",
+      "Artículo 77. Graduación."
     ]
   ],
   "menguadas": [
@@ -98797,6 +99019,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-37",
       "Artículo 37. Sistema de Información."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-40",
+      "Artículo 40. Asociaciones pesqueras de carácter comerci"
     ]
   ],
   "mejoraran": [
@@ -100501,6 +100729,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-106",
+      "Artículo 106. Con carácter específico."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-125",
+      "Artículo 125. Plan de Actuación para la Formación y la "
     ]
   ],
   "mediatica": [
@@ -101870,6 +102110,66 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2002-13250",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de coordinación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-1223",
       "title2",
       "art-7",
       "Artículo 7. Competencias transferidas y delegadas."
@@ -105323,6 +105623,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "mediata": [
@@ -108297,6 +108609,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-88",
       "Artículo 88. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-84",
+      "Artículo 84. Derecho de oposición de los acreedores."
     ]
   ],
   "meros": [
@@ -109001,6 +109319,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-223",
       "Artículo 223."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
     ]
   ],
   "medidos": [
@@ -110583,6 +110913,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-49",
       "Artículo 49. La producción integrada."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
     ]
   ],
   "mezclaran": [
@@ -111207,6 +111543,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title3",
+      "art-42",
+      "Artículo 42. Principios y objetivos."
     ]
   ],
   "mencionando": [
@@ -118009,6 +118351,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-12",
+      "Artículo 12. Instalaciones de tratamiento previo."
     ]
   ],
   "mejoramiento": [
@@ -118371,6 +118719,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-74",
       "Artículo 74. Cooperativas de transportes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-115",
+      "Artículo 115. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-116",
+      "Artículo 116. Objeto y normas generales."
     ]
   ],
   "mezcladas": [
@@ -119555,6 +119921,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Información sobre mercadillos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
     ]
   ],
   "mejorandolas": [
@@ -123659,6 +124031,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
     ]
   ],
   "meteoritos": [
@@ -126435,6 +126813,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-99",
       "Artículo 99. Obligaciones."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-57",
+      "Artículo 57. Asistencia sanitaria."
     ]
   ],
   "metamorficas": [
@@ -126875,6 +127259,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-42",
       "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
     ]
   ],
   "membresia": [
@@ -130049,6 +130439,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Juego patológico."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-39",
+      "Artículo 39. Juego patológico."
     ]
   ],
   "mentariamente": [
@@ -130371,6 +130767,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-48",
       "Artículo 48. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-53",
+      "Artículo 53. Ordenanzas municipales."
     ]
   ],
   "mentoras": [
@@ -130659,6 +131061,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Deberes."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-23",
+      "Artículo 23. Deber de aceptar el alta."
     ]
   ],
   "membretes": [
@@ -131619,6 +132027,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ]
+  ],
+  "mesqui": [
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "medicosanitario": [
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-57",
+      "Artículo 57. Asistencia sanitaria."
     ]
   ]
 };

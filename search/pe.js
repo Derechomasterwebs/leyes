@@ -13169,6 +13169,60 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "personalidad": [
@@ -21787,6 +21841,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-44",
       "Artículo 44. Permisos en zonas libres."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "perdure": [
@@ -48369,6 +48429,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-25",
       "Artículo 25. Archivos Históricos Provinciales."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title2",
+      "art-12",
+      "Artículo 12. Organización territorial."
     ]
   ],
   "peculiaridades": [
@@ -53909,6 +53975,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-52",
+      "Artículo 52. Características básicas."
     ]
   ],
   "periodicamente": [
@@ -71059,6 +71131,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-30",
       "Artículo 30. Ámbito penitenciario y judicial."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
     ]
   ],
   "pescadores": [
@@ -82171,6 +82249,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-23",
       "Artículo 23. Baja obligatoria del socio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-21",
+      "Artículo 21. Baja obligatoria del socio."
     ]
   ],
   "percibirse": [
@@ -84843,6 +84927,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias en materia de asistencia a la"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-139",
+      "Artículo 139. Procedimiento."
     ]
   ],
   "pedira": [
@@ -95897,6 +95987,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-12-2",
       "Artículo 12. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-133",
+      "Artículo 133. Normas complementarias y supletorias."
     ]
   ],
   "pertenecen": [
@@ -116073,6 +116169,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbitos prioritarios."
+    ],
+    [
+      "BOE-A-2002-14841",
+      "title5",
+      "art-49",
+      "Artículo 49. Órganos competentes."
     ]
   ],
   "percibiran": [
@@ -121377,6 +121479,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-16",
       "Artículo 16. Elementos formales."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "perciban": [
@@ -130231,6 +130339,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-30",
+      "Artículo 30. Concepto."
     ]
   ],
   "permitidos": [
@@ -134699,6 +134813,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-43",
       "Artículo 43. Concesiones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-25",
+      "Artículo 25. Fianza por la autorización de vertidos al "
     ]
   ],
   "personificados": [
@@ -137457,6 +137577,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-12",
       "Artículo 12. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-13",
+      "Artículo 13. Comercio electrónico."
     ]
   ],
   "perjudicara": [
@@ -141709,6 +141841,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-43",
       "Artículo 43. Concesiones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-33",
+      "Artículo 33. Otras formas de convocatoria."
     ]
   ],
   "pesada": [
@@ -142057,6 +142195,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-111",
       "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "penalizables": [
@@ -143413,6 +143557,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-19",
+      "Artículo 19. Información del precio de promoción."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-26",
+      "Artículo 26. Venta con pérdida."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición de la venta con pérdida."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-68",
+      "Artículo 68. Información."
     ]
   ],
   "personandose": [
@@ -145195,6 +145363,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-22",
+      "Artículo 22. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-12",
+      "Artículo 12. Prohibición de ventas al por menor."
     ]
   ],
   "petroleos": [
@@ -150685,6 +150871,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-76",
       "Artículo 76. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "persisten": [
@@ -155239,6 +155431,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Objeto y finalidad de la relación laboral."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
     ]
   ],
   "perseguibles": [
@@ -161951,6 +162149,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-88",
       "Artículo 88. Permuta de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-28",
+      "Artículo 28. Toma de posesión."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-42",
+      "Artículo 42. Creación y características."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Permuta de puestos."
     ]
   ],
   "perciben": [
@@ -163443,6 +163659,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-89",
       "Artículo 89. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación del Servicio Meteorológico de Cata"
     ]
   ],
   "pertenecieran": [
@@ -163655,6 +163877,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-58",
       "Artículo 58. Convenios con otras Entidades Locales."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto."
     ]
   ],
   "perteneciera": [
@@ -169979,6 +170207,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos económicos y laborales."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-13",
+      "Artículo 13. Emergencia o peligro."
     ]
   ],
   "peligrosa": [
@@ -170877,6 +171111,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-48",
+      "Artículo 48. Relaciones perjudiciales para los menores "
     ]
   ],
   "perturbadoras": [
@@ -174895,6 +175141,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Rehabilitación."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "periferico": [
@@ -176389,6 +176641,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Delimitación de zonas de vuelo."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-36",
+      "Artículo 36. La implantación de equipamientos comercial"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto y autorización."
     ]
   ],
   "perimetro": [
@@ -186601,6 +186871,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión de Coordinación de las Policías"
     ]
   ],
   "perfilado": [
@@ -188911,6 +189187,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de los centros, establecimientos"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias de las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-137",
+      "Artículo 137. Competencias."
     ]
   ],
   "pedagogicas": [
@@ -190453,6 +190747,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Ejercicio de la mediación."
+    ],
+    [
+      "BOE-A-2002-218",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "personalizacion": [
@@ -191955,6 +192255,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-34",
+      "Artículo 34. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "perfecto": [
@@ -192545,6 +192857,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones generales de las empresas dist"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento de equipos."
     ]
   ],
   "peritacion": [
@@ -192763,6 +193081,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-16",
+      "Artículo 16. Escritura de constitución."
     ]
   ],
   "personalista": [
@@ -194139,6 +194463,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-76",
       "Artículo 76. Estancias para el perfeccionamiento de idi"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "periurbanas": [
@@ -195591,6 +195927,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-238",
       "Artículo 238. Actuaciones en curso sin ajustarse a las "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-61",
+      "Artículo 61. Actuaciones de los Inspectores."
     ]
   ],
   "pedimentos": [
@@ -196241,6 +196583,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuotas tributarias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-34",
+      "Artículo 34. Autorización para llevar acabo obras de mo"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-70",
+      "Artículo 70. Control de la comercialización en destino."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "peritajes": [
@@ -201159,6 +201519,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-30",
       "Artículo 30. Suspensión o baja obligatoria de la person"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-105",
+      "Artículo 105. Baja obligatoria por causas económicas, t"
     ]
   ],
   "percibiendose": [
@@ -202215,6 +202581,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición del Consejo Social."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title3",
+      "art-16",
+      "Artículo 16. Funcionamiento."
     ]
   ],
   "pelagicas": [
@@ -202525,6 +202897,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-47-bis",
       "Artículo 47 bis. Planes de gestión de especies incluida"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title6",
+      "art-39",
+      "Artículo 39. Funciones de las organizaciones del sector"
     ]
   ],
   "pelagico": [
@@ -203953,6 +204331,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación del artículo 93."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios materiales."
     ]
   ],
   "peluqueria": [
@@ -204485,6 +204869,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-26",
       "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "pecuniariamente": [
@@ -204751,6 +205141,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-51",
       "Artículo 51. Guardias."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-23",
+      "Artículo 23. Señalización de terrenos cerrados a efecto"
     ]
   ],
   "pegandoles": [
@@ -208803,6 +209199,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de las bases."
     ]
   ],
   "perros": [
@@ -210753,6 +211161,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
     ]
   ],
   "persuadan": [
@@ -213413,6 +213827,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Bienes inmuebles adscritos al Centro."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-72",
+      "Artículo 72. Patrimonio."
     ]
   ],
   "pesan": [
@@ -214119,6 +214539,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "pedro": [
@@ -215361,6 +215787,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-53",
       "Artículo 53. Permutas."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Permuta de puestos."
     ]
   ],
   "penosos": [
@@ -216333,6 +216765,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-47",
       "Artículo 47. Citaciones y requerimientos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-47",
+      "Artículo 47. Inspección farmacéutica."
     ]
   ],
   "penetraran": [
@@ -219917,6 +220355,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes específicos de pesca."
     ]
   ],
   "pescan": [
@@ -220819,6 +221263,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-135",
       "Artículo 135. Permuta por inmuebles futuros."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-19",
+      "Artículo 19. Corralizas."
     ]
   ],
   "perita": [
@@ -221335,6 +221785,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-70",
+      "Artículo 70. Control de la comercialización en destino."
     ]
   ],
   "peladas": [
@@ -223023,6 +223479,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "penascosa": [
@@ -227521,6 +227983,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios de actuación de los profesional"
+    ],
+    [
+      "BOE-A-2002-218",
+      "title1",
+      "art-1",
+      "Artículo 1"
+    ],
+    [
+      "BOE-A-2002-218",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "peguerinos": [
@@ -227765,6 +228239,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "penalba": [
@@ -227829,6 +228309,44 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "perarrua": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pesupuestaria": [
+    [
+      "BOE-A-2002-7202",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ]
+  ],
+  "peraltilla": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pedagogas": [
+    [
+      "BOE-A-2002-218",
+      "title1",
+      "art-1",
+      "Artículo 1"
+    ],
+    [
+      "BOE-A-2002-218",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ]
 };

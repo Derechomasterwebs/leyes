@@ -15887,6 +15887,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-40",
       "Artículo 40. De la naturaleza."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title3",
+      "art-24",
+      "Artículo 24. Autorización Previa."
     ]
   ],
   "tipificacion": [
@@ -17645,6 +17651,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Liquidación e ingreso."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
     ]
   ],
   "tir": [
@@ -19097,6 +19109,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-41",
       "Artículo 41. Instalaciones acogidas al ámbito de aplica"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "tiendan": [
@@ -19987,6 +20011,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas generales en materia de reducción d"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-4",
+      "Artículo 4. De los autores."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
     ]
   ],
   "ticu": [
@@ -21987,6 +22023,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo de los Ecosistemas Acuáticos y d"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "titulizaciones": [
@@ -29641,6 +29689,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-99",
+      "Artículo 99. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto y autorización."
     ]
   ],
   "tipologicas": [
@@ -30605,6 +30665,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-249",
       "Artículo 249. Responsables."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-52",
+      "Artículo 52. Del régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "titularidades": [
@@ -32527,6 +32617,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones y excepciones."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "titeres": [

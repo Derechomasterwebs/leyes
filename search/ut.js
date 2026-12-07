@@ -5761,6 +5761,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-36",
       "Artículo 36. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "utiles": [
@@ -16957,6 +16963,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-33",
       "Artículo 33. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes específicos de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "utilizo": [
@@ -19073,6 +19097,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-47",
       "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-20",
+      "Artículo 20. Selección."
     ]
   ],
   "utilidades": [
@@ -19417,6 +19447,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-9",
       "Artículo 9. Medios económicos y presupuesto de las acad"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
     ]
   ],
   "utilizable": [
@@ -20411,6 +20447,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-57",
+      "Artículo 57. Coordinación Registro de la Riqueza Territ"
     ]
   ],
   "utillaje": [

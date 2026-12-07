@@ -7541,6 +7541,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "ostentaria": [
@@ -7697,6 +7703,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-32",
       "Artículo 32. Vacantes."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-28",
+      "Artículo 28. Jubilación."
     ]
   ],
   "ostentadas": [
@@ -8213,6 +8225,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "ostensiblemente": [
@@ -9203,6 +9221,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-27",
+      "Artículo 27. Deber de información."
     ]
   ],
   "oscile": [

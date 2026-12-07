@@ -381,6 +381,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los puertos de Canarias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title10",
+      "art-88",
+      "Artículo 88. Lugares de inspección y acceso a los mismo"
     ]
   ],
   "avales": [
@@ -5687,6 +5693,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-202",
       "Artículo 202. Finalidad de los créditos avalados."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos relacionados con la calidad asist"
     ]
   ],
   "avanza": [
@@ -20613,6 +20625,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "avituallarse": [

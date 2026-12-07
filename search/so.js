@@ -34047,6 +34047,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad del impuesto."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-68",
+      "Artículo 68. Actividad de asignación presupuestaria o f"
     ]
   ],
   "sorteos": [
@@ -34457,6 +34469,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Formación de las Mesas electorales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25",
+      "Artículo 25. Venta con obsequio."
     ]
   ],
   "solicitada": [
@@ -68543,6 +68561,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones y composición."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-98",
+      "Artículo 98. Fines y funciones."
     ]
   ],
   "soportara": [
@@ -70427,6 +70451,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-70",
       "Artículo 70. De los requisitos para pescar."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-99",
+      "Artículo 99. Causas de denuncia o extinción del conveni"
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-7",
+      "Artículo 7. Creación y autorización de museos y colecci"
     ]
   ],
   "sobrevaloracion": [
@@ -71597,6 +71633,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-120",
+      "Artículo 120. Auditoría externa en las cooperativas de "
     ]
   ],
   "sobrepase": [
@@ -75339,6 +75381,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-15",
       "Artículo 15. Recursos humanos."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-7",
+      "Artículo 7. Destinos."
     ]
   ],
   "societarios": [
@@ -75977,6 +76025,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-120",
       "Artículo 120. Condiciones de las autorizaciones y conce"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-60",
+      "Artículo 60. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-73",
+      "Artículo 73. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-100",
+      "Artículo 100. Normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-111",
+      "Artículo 111. Régimen económico."
     ]
   ],
   "solucionar": [
@@ -76603,6 +76675,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-28",
+      "Artículo 28. Actuaciones."
     ]
   ],
   "solicitarlos": [
@@ -82749,6 +82827,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-93",
+      "Artículo 93. Funciones de los Liquidadores."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-94",
+      "Artículo 94. Adjudicación del Haber social."
     ]
   ],
   "soportaron": [
@@ -85029,6 +85119,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-29",
+      "Artículo 29. Promoción."
     ]
   ],
   "solidarios": [
@@ -87863,6 +87959,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-36",
       "Artículo 36. De los cotos de repoblación sostenida."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title9",
+      "art-77",
+      "Artículo 77. Actuaciones."
     ]
   ],
   "solicitare": [
@@ -88871,6 +88973,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-28",
+      "Artículo 28. Jubilación."
     ]
   ],
   "sometiendo": [
@@ -91065,6 +91173,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-99",
       "Artículo 99. Deber de custodia de los bienes y colabora"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación o suspensión de la autorizació"
     ]
   ],
   "socializacion": [
@@ -91901,6 +92015,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalidad de la intervención en medio abie"
     ]
   ],
   "societario": [
@@ -92365,6 +92485,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Estatutos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-102",
+      "Artículo 102. Régimen disciplinario."
     ]
   ],
   "soberana": [
@@ -97403,6 +97529,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios básicos para el otorgamiento de"
     ]
   ],
   "sostenidas": [
@@ -106023,6 +106155,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-17",
+      "Artículo 17. Centros específicos para menores y jóvenes"
     ]
   ],
   "sofia": [
@@ -106973,6 +107111,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "socioeducativas": [
@@ -107221,6 +107365,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-43",
       "Artículo 43. Otras sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-49",
+      "Artículo 49. Contenido y principios."
     ]
   ],
   "socia": [
@@ -110527,6 +110677,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-47",
       "Artículo 47. Coordinación sociosanitaria."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-42",
+      "Artículo 42. De la Consejería de Sanidad."
     ]
   ],
   "soportando": [
@@ -111661,6 +111823,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-51",
       "Artículo 51. Inmovilización de productos."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-38",
+      "Artículo 38. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-60",
+      "Artículo 60. Del Departamento responsable de Salud."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-140",
+      "Artículo 140. Inspección."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-48",
+      "Artículo 48. Medidas provisionales."
     ]
   ],
   "solicitandole": [
@@ -113513,6 +113699,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title5",
+      "art-11",
+      "Artículo 11. Finalidad del Depósito Legal."
     ]
   ],
   "socioculturales": [
@@ -114283,6 +114475,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-34",
       "Artículo 34. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-49",
+      "Artículo 49. Contenido y principios."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title4",
+      "art-61",
+      "Artículo 61. Actuaciones de apoyo."
     ]
   ],
   "solados": [
@@ -115867,6 +116083,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Vacunación, tratamiento sanitario y sacrif"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title3",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones."
     ]
   ],
   "solventes": [
@@ -118547,6 +118769,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-93",
       "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "sobreimpresion": [
@@ -120059,6 +120287,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-53",
+      "Artículo 53. Programas de actuación especializada."
     ]
   ],
   "sobrepeso": [
@@ -123023,6 +123257,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-16",
+      "Artículo 16. Autocontrol de vertidos."
     ]
   ],
   "sobrepasarlos": [
@@ -123461,6 +123701,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "sostenga": [
@@ -124736,6 +124988,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -129153,6 +129411,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "sorban": [
@@ -132643,6 +132907,104 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "sopeira": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sorderas": [
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
+    ]
+  ],
+  "somontano": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Comarca."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "sobradiel": [
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -10465,6 +10465,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-53",
       "Artículo 53. De los requisitos específicos de las forma"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-32",
+      "Artículo 32. Clases de Asamblea general y convocatoria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-6",
+      "Artículo 6. Grandes Establecimientos Comerciales."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title5",
+      "art-20",
+      "Artículo 20. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "quorum": [
@@ -15807,6 +15831,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones del Consejo Rector y régimen de f"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-37",
+      "Artículo 37. Adopción de acuerdos."
     ]
   ],
   "queja": [
@@ -18559,6 +18589,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-46",
       "Artículo 46. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-22",
+      "Artículo 22. Los Consejeros."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-27",
+      "Artículo 27. Pérdida de la condición de Consejero."
     ]
   ],
   "quieran": [
@@ -19735,6 +19795,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-48",
+      "Artículo 48. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "quedase": [
@@ -20199,6 +20265,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de cesión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-43",
+      "Artículo 43. Duración, cese y vacantes."
     ]
   ],
   "quedado": [
@@ -25301,6 +25373,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "querella": [
@@ -29631,6 +29709,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Extinción de las concesiones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-93",
+      "Artículo 93. Funciones de los Liquidadores."
     ]
   ],
   "quieres": [
@@ -30351,6 +30435,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-64",
       "Artículo 64. Sanciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-145",
+      "Artículo 145. Sanciones."
     ]
   ],
   "quincena": [
@@ -31177,6 +31267,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "quirurgicas": [
@@ -31707,6 +31803,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-33",
       "Artículo 33. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
     ]
   ],
   "queriendo": [
@@ -31715,6 +31823,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-262",
       "Artículo 262. Objeto de la protección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "queroseno": [
@@ -32149,6 +32263,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-41",
       "Artículo 41. Régimen general de inicio de la actividad "
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "quisiere": [
@@ -34227,6 +34347,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-36",
       "Artículo 36. Otros usos del fuego."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
     ]
   ],
   "quebrante": [
@@ -35565,6 +35697,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-81",
       "Artículo 81. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-75",
+      "Artículo 75. Imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -39322,6 +39460,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
   "quicena": [
     [
       "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "quilez": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "queretes": [
+    [
+      "BOE-A-2002-9668",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

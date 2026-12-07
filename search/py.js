@@ -787,6 +787,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title3",
+      "art-42",
+      "Artículo 42. Principios y objetivos."
     ]
   ],
   "pymes": [

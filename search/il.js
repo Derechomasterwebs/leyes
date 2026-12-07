@@ -5527,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-42",
       "Artículo 42. Decomisos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-106",
+      "Artículo 106. Sanciones accesorias."
     ]
   ],
   "ilicitos": [
@@ -8531,6 +8537,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-16",
       "Artículo 16. Acuerdos de la asamblea general."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-39",
+      "Artículo 39. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-45",
+      "Artículo 45. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "ilicitud": [
@@ -8851,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-83",
       "Artículo 83. Otros responsables."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-36",
+      "Artículo 36. Finalidad y ámbito del régimen disciplinar"
     ]
   ],
   "ilegitimos": [
@@ -10083,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-18",
       "Artículo 18. Licencia de pesca profesional."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-33",
+      "Artículo 33. Alcance de las autorizaciones de construcc"
     ]
   ],
   "iluminadores": [
@@ -11639,6 +11669,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "ilegalizables": [
@@ -11773,6 +11809,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Libro."
     ]
   ],
   "ilicitana": [

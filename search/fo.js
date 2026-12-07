@@ -14181,6 +14181,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-114",
       "Artículo 114. Organización."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "formulados": [
@@ -56093,6 +56099,66 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones básicas."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "forense": [
@@ -67189,6 +67255,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-81",
       "Artículo 81. Documentación de la inspección."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
     ]
   ],
   "forzoso": [
@@ -68411,6 +68489,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación de la tasa por la prestación de se"
     ]
   ],
   "formaciones": [
@@ -72737,6 +72821,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-53",
       "Artículo 53. Traslados forzosos del puesto de trabajo."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-29",
+      "Artículo 29. Clases de traslados."
     ]
   ],
   "formalizando": [
@@ -74869,6 +74965,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2002-10229",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimientos con silencio desestimatorio."
     ]
   ],
   "fotocopia": [
@@ -77079,6 +77181,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-25",
       "Artículo 25. Titulaciones en materia de formación juven"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title9",
+      "art-81",
+      "Artículo 81. Actuaciones."
     ]
   ],
   "fotogrametria": [
@@ -79955,6 +80063,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-41",
       "Artículo 41. Incumplimiento de las condiciones esencial"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-22",
+      "Artículo 22. Venta en liquidación."
     ]
   ],
   "forjado": [
@@ -81399,6 +81513,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Juego patológico."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-39",
+      "Artículo 39. Juego patológico."
     ]
   ],
   "forrajes": [
@@ -89993,6 +90113,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-25",
       "Artículo 25. Procedimientos de modificación de los dato"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-20",
+      "Artículo 20. Baja voluntaria."
     ]
   ],
   "fotogramas": [
@@ -90433,6 +90559,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Participación social y política."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "formularlo": [
@@ -92383,6 +92515,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "fonelas": [
@@ -92447,6 +92585,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "formulacin": [
@@ -94202,6 +94346,54 @@ window.BOE_SEARCH_SHARDS["fo"] = {
   "fombuena": [
     [
       "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "foradada": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fortanete": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fornols": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fontdespatla": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fornoles": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "formiche": [
+    [
+      "BOE-A-2002-1223",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

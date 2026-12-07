@@ -9189,6 +9189,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-51",
+      "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
     ]
   ],
   "equivalentes": [
@@ -15899,6 +15911,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-21",
       "Artículo 21. Equiparación a la función pública."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title3",
+      "art-7",
+      "Artículo 7. Empleados públicos de la Administración del"
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title3",
+      "art-10",
+      "Artículo 10. Viviendas propiedad de la Administración d"
     ]
   ],
   "equipararse": [
@@ -17259,6 +17283,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-109",
       "Artículo 109. Movilidad."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title5",
+      "art-27",
+      "Artículo 27. Provisión de puestos de trabajo."
     ]
   ],
   "equiparable": [
@@ -19931,6 +19961,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-22",
       "Artículo 22. Equiparación al matrimonio."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title3",
+      "art-9",
+      "Artículo 9. Prestaciones y servicios."
     ]
   ],
   "equiparen": [
@@ -21209,6 +21245,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-38",
       "Artículo 38. Juventud."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-55",
+      "Artículo 55. Superficie máxima a equipar con financiaci"
     ]
   ],
   "equivaler": [
@@ -25665,6 +25713,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-166",
       "Artículo 166. Derechos y obligaciones del urbanizador."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title4",
+      "art-44",
+      "Artículo 44. Composición."
     ]
   ],
   "equitacion": [
@@ -26801,6 +26855,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equipe": [

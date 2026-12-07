@@ -11979,6 +11979,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-25",
+      "Artículo 25. Prohibición de simultanear las rebajas con"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "sindical": [
@@ -17367,6 +17379,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-190",
       "Artículo 190. Reparcelación urbanística. Concepto y fun"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad comercial."
     ]
   ],
   "significar": [
@@ -17555,6 +17573,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-65",
       "Artículo 65. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-138",
+      "Artículo 138. Participación."
     ]
   ],
   "simulacion": [
@@ -34279,6 +34303,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-31",
       "Artículo 31. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "significativa": [
@@ -36959,6 +36989,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-32",
       "Artículo 32. Desinfección, desparasitación y prácticas "
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "sindicato": [
@@ -37801,6 +37837,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-39",
       "Artículo 39. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-58",
+      "Artículo 58. Fincas de desconocidos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-59",
+      "Artículo 59. Fincas sobrantes."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-6",
+      "Artículo 6. Retribuciones e incompatibilidades."
     ]
   ],
   "sindicacion": [
@@ -39259,6 +39313,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-44",
       "Artículo 44. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-25",
+      "Artículo 25. Prohibición de simultanear las rebajas con"
     ]
   ],
   "singularmente": [
@@ -46279,6 +46339,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "similares": [
@@ -65541,6 +65607,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-38",
+      "Artículo 38. Depósitos de medicamentos."
     ]
   ],
   "significativamente": [
@@ -72031,6 +72103,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición de la venta con pérdida."
     ]
   ],
   "sistemicos": [
@@ -82021,6 +82099,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Integración en el Sistema de Archivos de C"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-94",
+      "Artículo 94. Colaboración con la iniciativa privada."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-36",
+      "Artículo 36. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-112",
+      "Artículo 112. Objeto y normas generales."
     ]
   ],
   "significa": [
@@ -84965,6 +85061,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-161",
       "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de protección y recuperación."
     ]
   ],
   "sitges": [
@@ -85343,6 +85445,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-27",
       "Artículo 27. Declaraciones censales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-21",
+      "Artículo 21. Baja obligatoria del socio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-34",
+      "Artículo 34. Constitución y funcionamiento de la Asambl"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-65",
+      "Artículo 65. Transmisión de las aportaciones."
     ]
   ],
   "simulada": [
@@ -90535,6 +90655,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-6",
       "Artículo 6. Estrategia Regional de I + D + I."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-73",
+      "Artículo 73. Obras de interés general en transformación"
     ]
   ],
   "sistematicas": [
@@ -92453,6 +92585,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-31",
       "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimientos de fiscalización y requerim"
     ]
   ],
   "siniestrados": [
@@ -96309,6 +96447,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "silicatos": [
@@ -101555,6 +101705,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Ideario educativo y valores constitucionale"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-95",
+      "Artículo 95. Balance final de la liquidación."
     ]
   ],
   "silenciadores": [
@@ -106500,6 +106656,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
   "sijena": [
     [
       "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sigues": [
+    [
+      "BOE-A-2002-10792",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

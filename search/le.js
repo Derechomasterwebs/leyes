@@ -799,6 +799,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-21",
+      "Artículo 21. Deber de identificación leal de la filiaci"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "lecho": [
@@ -14799,6 +14811,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-48",
       "Artículo 48. Acta."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title3",
+      "art-23",
+      "Artículo 23. Muestreo."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-38",
+      "Artículo 38. Acta de la Asamblea."
     ]
   ],
   "lenguaje": [
@@ -32373,6 +32397,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. De las competencias en materia de Juventud"
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "legitimos": [
@@ -37263,6 +37293,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-53",
+      "Artículo 53. Medidas cautelares."
     ]
   ],
   "levantandose": [
@@ -37475,6 +37511,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspecciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-119",
+      "Artículo 119. Construcciones por fases o promociones."
     ]
   ],
   "lenas": [
@@ -40925,6 +40967,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-65",
       "Artículo 65. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-61",
+      "Artículo 61. Actuaciones de los Inspectores."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-47",
+      "Artículo 47. Inspección farmacéutica."
     ]
   ],
   "letrada": [
@@ -42243,6 +42297,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-65",
       "Artículo 65. Establecimientos de dispensación de medica"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-45",
+      "Artículo 45. Botiquines de urgencia."
     ]
   ],
   "lesa": [
@@ -45627,6 +45693,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
     ]
   ],
   "lesionen": [
@@ -46205,6 +46277,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-39",
+      "Artículo 39. Impugnación de los acuerdos de la Asamblea"
     ]
   ],
   "legitime": [
@@ -54863,6 +54947,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen económico."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "legitiman": [
@@ -57641,6 +57785,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-41",
       "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de las bases."
     ]
   ],
   "lenosas": [
@@ -58137,6 +58287,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-16",
       "Artículo 16. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-71",
+      "Artículo 71. Controles documentales y de identidad."
     ]
   ],
   "lenguajes": [
@@ -61825,6 +61981,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-26-bis",
       "Artículo 26 bis. Locales de apuestas deportivas."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad de las oficinas de farmacia."
     ]
   ],
   "lea": [
@@ -62105,6 +62267,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de costas."
     ]
   ],
   "lejona": [
@@ -62369,6 +62537,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-4",
+      "Artículo 4. De los autores."
     ]
   ],
   "letristas": [
@@ -65215,6 +65389,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones de la Dirección de Competencia."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-85",
+      "Artículo 85. Régimen de contratación administrativa."
     ]
   ],
   "lentejas": [
@@ -65339,6 +65519,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-43",
       "Artículo 43. Condiciones del transporte, de los medios "
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "levedad": [
@@ -68951,6 +69137,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title2",
+      "art-4",
+      "Artículo 4. Consultas preceptivas."
     ]
   ],
   "leonesa": [
@@ -69139,6 +69331,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
     ]
   ],
   "lesionare": [
@@ -71513,6 +71711,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-113",
       "Artículo 113. Condiciones específicas en determinadas c"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ],
   "lesbofobica": [

@@ -13789,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "salvaguardar": [
@@ -33003,6 +33009,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-77",
       "Artículo 77. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-56",
+      "Artículo 56. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-12",
+      "Artículo 12. Prohibición de ventas al por menor."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-75",
+      "Artículo 75. Reincidencia."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-76",
+      "Artículo 76. Prescripción de infracciones."
     ]
   ],
   "satisfaga": [
@@ -43821,6 +43851,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-21",
       "Artículo 21. Gratuidad de la mediación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-37",
+      "Artículo 37. Recursos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-75",
+      "Artículo 75. Imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -44561,6 +44603,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Intervenciones específicas."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "salvaguardando": [
@@ -45965,6 +46013,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title5",
+      "art-50",
+      "Artículo 50. Funciones."
     ]
   ],
   "saldos": [
@@ -55259,6 +55313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "salvoconductos": [
@@ -61439,6 +61499,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-78",
       "Artículo 78. Personas responsables."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-20",
+      "Artículo 20. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "saneen": [
@@ -63205,6 +63277,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones de los titulares de concesion"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "saludables": [
@@ -65053,6 +65131,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "saturacion": [
@@ -66905,6 +66995,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "sabor": [
@@ -67693,6 +67789,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-63",
       "Artículo 63. Liquidación."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-21",
+      "Artículo 21. Venta de saldos."
     ]
   ],
   "sacarse": [
@@ -70329,6 +70431,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-39",
       "Artículo 39. Declaración de explotaciones ganaderas cal"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos relacionados con la igualdad y la "
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-60",
+      "Artículo 60. Del Departamento responsable de Salud."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-48",
+      "Artículo 48. Medidas provisionales."
     ]
   ],
   "satisfacen": [
@@ -75435,6 +75555,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-26",
       "Artículo 26. Obras de interés agrícola general."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones en materia de infraestructuras "
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-15",
+      "Artículo 15. Principios."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "sarrollo": [
@@ -75931,6 +76069,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias de las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-137",
+      "Artículo 137. Competencias."
     ]
   ],
   "saturados": [
@@ -77453,6 +77609,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-60",
       "Artículo 60. Planificación de medidas de circularidad e"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salinos": [
@@ -78354,6 +78516,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2006-8942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -81447,6 +81615,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
     ]
   ],
   "salda": [
@@ -81709,6 +81883,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-82",
       "Artículo 82. Relación entre las partes intervinientes."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-61",
+      "Artículo 61. Relaciones entre la empresa subastadora y "
     ]
   ],
   "saquee": [
@@ -83295,6 +83475,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro voluntario de importadores y expor"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-92",
+      "Artículo 92. Funciones del Gerente del Servicio Riojano"
     ]
   ],
   "salvaguardan": [
@@ -83847,6 +84033,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "salmeroncillos": [
@@ -84767,6 +84959,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "sables": [
@@ -86197,6 +86395,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "sahun": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "salvarle": [
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-57",
+      "Artículo 57. Asistencia sanitaria."
     ]
   ]
 };

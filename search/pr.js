@@ -120125,6 +120125,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-17",
       "Artículo 17. Información asistencial."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-84",
+      "Artículo 84. Derecho de oposición de los acreedores."
     ]
   ],
   "practicajes": [
@@ -137281,6 +137287,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-73",
       "Artículo 73. Obligación de explotación del dominio priv"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "prevision": [
@@ -147007,6 +147019,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "prestaran": [
@@ -155113,6 +155137,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ],
   "productivos": [
@@ -164697,6 +164727,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-39",
       "Artículo 39. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "preparaciones": [
@@ -164927,6 +164963,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-36",
       "Artículo 36. Derechos sobre los tejidos o muestras biol"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la investigación "
     ]
   ],
   "preparacion": [
@@ -207775,6 +207817,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "prepara": [
@@ -219103,6 +219151,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-118",
       "Artículo 118. Criterios generales para la ejecución de "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
     ]
   ],
   "practicandose": [
@@ -235655,6 +235709,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos y obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-20",
+      "Artículo 20. Baja voluntaria."
     ]
   ],
   "previsibles": [
@@ -256245,6 +256305,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Acción de pescar."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-8",
+      "Artículo 8. Fases de la constitución."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-10",
+      "Artículo 10. La sociedad cooperativa en constitución."
     ]
   ],
   "progenitor": [
@@ -262663,6 +262735,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-23",
       "Artículo 23. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantías de los derechos."
     ]
   ],
   "precedida": [
@@ -266751,6 +266835,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-51",
       "Artículo 51. Actas de inspección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-104",
+      "Artículo 104. Suspensión y excedencias."
     ]
   ],
   "priorizara": [
@@ -272795,6 +272885,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-107",
       "Artículo 107. Prórroga de los presupuestos generales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de los conciertos."
     ]
   ],
   "propuesto": [
@@ -282867,6 +282963,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-47",
       "Artículo 47. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-48",
+      "Artículo 48. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "proclamados": [
@@ -283705,6 +283807,60 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros"
     ]
   ],
   "proclamacion": [
@@ -315345,6 +315501,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-46",
       "Artículo 46. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-17",
+      "Artículo 17. Acuerdos."
     ]
   ],
   "presidira": [
@@ -318365,6 +318527,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-228-ter",
       "Artículo 228 ter. Régimen y efectos de las declaracione"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-6",
+      "Artículo 6. Técnicas de fiscalización."
     ]
   ],
   "proviene": [
@@ -318849,6 +319023,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title7",
+      "art-50",
+      "Artículo 50. Inspección."
     ]
   ],
   "precursores": [
@@ -321823,6 +322003,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-204",
       "Artículo 204. Deber de edificar los solares."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-85",
+      "Artículo 85. Fusión especial."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-67",
+      "Artículo 67. Requisitos."
     ]
   ],
   "prensa": [
@@ -322647,6 +322839,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8. Estatuto personal de los miembros del Conse"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-12",
+      "Artículo 12. Ventas a distancia."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "provoca": [
@@ -322955,6 +323165,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "provistos": [
@@ -326425,6 +326641,60 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-22",
       "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title5",
+      "art-22",
+      "Artículo 22. Funcionarios con habilitación de carácter "
     ]
   ],
   "provista": [
@@ -326829,6 +327099,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-70",
       "Artículo 70. De los requisitos para pescar."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-15",
+      "Artículo 15. La Jefatura del Cuerpo."
     ]
   ],
   "propone": [
@@ -328021,6 +328297,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-52",
       "Artículo 52. Libro de Registro de Tratamientos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "prevaleceran": [
@@ -329239,6 +329521,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2002-12608",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
     ]
   ],
   "provisionales": [
@@ -341491,6 +341779,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-52",
       "Artículo 52. Autorización de instalación, de funcionami"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-37",
+      "Artículo 37. Ayudas a la construcción de embarcaciones."
     ]
   ],
   "presentarla": [
@@ -342925,6 +343219,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-17",
       "Artículo 17. Información e intervención sanitaria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la investigación "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-12",
+      "Artículo 12. Información meteorológica."
     ]
   ],
   "promueve": [
@@ -351567,6 +351885,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
     ]
   ],
   "practicadas": [
@@ -352609,6 +352933,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
     ]
   ],
   "prudencial": [
@@ -354059,6 +354389,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-8",
       "Artículo 8. Acciones de la administración en la promoci"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-60",
+      "Artículo 60. Aportaciones obligatorias."
     ]
   ],
   "prestador": [
@@ -355539,6 +355875,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de información."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "prospectivo": [
@@ -358861,6 +359203,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones del presidente o presidenta del "
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-35",
+      "Artículo 35. Definición y organización."
     ]
   ],
   "proveedora": [
@@ -362667,6 +363015,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de disposición normativa de caráct"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-70",
+      "Artículo 70. Otras formas de financiación."
     ]
   ],
   "predeterminada": [
@@ -377095,6 +377449,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-33",
       "Artículo 33. Sanciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-24",
+      "Artículo 24. Productos rebajados."
     ]
   ],
   "proveedor": [
@@ -378613,6 +378973,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-53",
+      "Artículo 53. Asamblea general de Delegados."
     ]
   ],
   "precisados": [
@@ -378795,6 +379161,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-75",
       "Artículo 75. Comarcas."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura."
     ]
   ],
   "proposicion": [
@@ -388899,6 +389271,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title5",
+      "art-46",
+      "Artículo 46. Publicidad de los medicamentos."
     ]
   ],
   "pruebe": [
@@ -392337,6 +392715,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-22",
       "Artículo 22. Vigencia y efectos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-100",
+      "Artículo 100. Normas generales."
     ]
   ],
   "precisarse": [
@@ -400501,6 +400885,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-46",
+      "Artículo 46. Traslado de derechos."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-29",
+      "Artículo 29. Clases de traslados."
     ]
   ],
   "prospecciones": [
@@ -401043,6 +401439,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-17",
       "Artículo 17. Constitución de depósitos."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "protectoras": [
@@ -408973,6 +409375,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido mínimo de la Estrategia."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligación de suelo especifico comercial p"
     ]
   ],
   "problema": [
@@ -414667,6 +415075,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "protesicos": [
@@ -414942,6 +415356,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
     ],
     [
       "BOE-A-2002-11820",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11819",
       "title1",
       "art-2",
       "Artículo 2."
@@ -440679,6 +441105,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-26",
       "Artículo 26. Mapas acústicos."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
     ]
   ],
   "prostitucion": [
@@ -443107,6 +443539,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-119",
       "Artículo 119. Criterios generales para la ejecución de "
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-17",
+      "Artículo 17. Centros específicos para menores y jóvenes"
     ]
   ],
   "provocada": [
@@ -447529,6 +447967,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-41",
       "Artículo 41. Conciliación prejudicial."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-84",
+      "Artículo 84. Asesoramiento y defensa jurídica."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-21",
+      "Artículo 21. Representación y defensa en juicio."
     ]
   ],
   "protegeran": [
@@ -451341,6 +451791,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-52",
       "Artículo 52. Iniciación."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones inspectoras."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-14",
+      "Artículo 14. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-47",
+      "Artículo 47. Inspección farmacéutica."
     ]
   ],
   "practicables": [
@@ -451625,6 +452093,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-24",
       "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-23",
+      "Artículo 23. Señalización de terrenos cerrados a efecto"
     ]
   ],
   "prevenida": [
@@ -455279,6 +455753,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-43",
       "Artículo 43. Modificación del artículo 19 de la Ley 20/"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-52",
+      "Artículo 52. Características básicas."
     ]
   ],
   "procesado": [
@@ -460379,6 +460859,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-46",
       "Artículo 46. Deber de comunicación y denuncia."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-91",
+      "Artículo 91. Liquidación."
     ]
   ],
   "produciendo": [
@@ -464879,6 +465365,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-6",
+      "Artículo 6. Retribuciones e incompatibilidades."
     ]
   ],
   "procuraduria": [
@@ -480517,6 +481009,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-11",
+      "Artículo 11. Asamblea constituyente."
     ]
   ],
   "presupuestado": [
@@ -480789,6 +481287,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-54",
       "Artículo 54. Carácter de las dotaciones y recursos."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación del canon por vertidos desde ti"
     ]
   ],
   "prescindir": [
@@ -485655,6 +486159,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-30",
       "Artículo 30. Ámbito penitenciario y judicial."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-49",
+      "Artículo 49. Contenido y principios."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title4",
+      "art-61",
+      "Artículo 61. Actuaciones de apoyo."
     ]
   ],
   "propicien": [
@@ -486155,6 +486677,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-6",
+      "Artículo 6. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. De los medios de comunicación y otras medid"
     ]
   ],
   "prestarian": [
@@ -489449,6 +489983,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-33",
       "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-36",
+      "Artículo 36. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación para la salud."
     ]
   ],
   "proyectadas": [
@@ -504465,6 +505011,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Artículo 9. Red general de vigilancia de la calidad del"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
     ]
   ],
   "prolongada": [
@@ -505513,6 +506071,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-91",
       "Artículo 91. Cesiones gratuitas de uso de bienes inmueb"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-40",
+      "Artículo 40. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-58",
+      "Artículo 58. Fincas de desconocidos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-59",
+      "Artículo 59. Fincas sobrantes."
     ]
   ],
   "prescritos": [
@@ -508227,6 +508803,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "prueben": [
@@ -508643,6 +509225,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-21",
       "Artículo 21. Recuperación de la posesión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "progresivas": [
@@ -512619,6 +513207,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de aprobación del Consejo Soci"
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-13",
+      "Artículo 13. Control por las Cortes de Castilla y León."
     ]
   ],
   "probado": [
@@ -515639,6 +516233,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-9",
       "Artículo 9. Duración."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-39",
+      "Artículo 39. Inspección."
     ]
   ],
   "promoverla": [
@@ -516613,6 +517213,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-11",
       "Artículo 11. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "precisase": [
@@ -518583,6 +519189,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-41",
       "Artículo 41. Cambios de ubicación excepcionales provisi"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "prejuzgaran": [
@@ -520177,6 +520789,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-35",
       "Artículo 35. Seguimiento e información sobre las actuac"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "predeterminados": [
@@ -522881,6 +523499,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-108",
       "Artículo 108. Programa de participación ciudadana en el"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligaciones."
     ]
   ],
   "presumiese": [
@@ -523273,6 +523897,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-39",
       "Artículo 39. Concepto."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-59",
+      "Artículo 59. Alimentación."
     ]
   ],
   "pretendiendo": [
@@ -529089,6 +529719,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-123",
       "Artículo 123. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-100",
+      "Artículo 100. Normas generales."
     ]
   ],
   "promocional": [
@@ -529769,6 +530405,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-42",
       "Artículo 42. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-19",
+      "Artículo 19. Información del precio de promoción."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-25",
+      "Artículo 25. Prohibición de simultanear las rebajas con"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos."
     ]
   ],
   "profundas": [
@@ -529891,6 +530569,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
     ]
   ],
   "prestadora": [
@@ -536863,6 +537547,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
     ]
   ],
   "proporcionarles": [
@@ -538927,6 +539617,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-38",
       "Artículo 38. Educación."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-15",
+      "Artículo 15. Formación del profesorado."
     ]
   ],
   "prestatarios": [
@@ -543995,6 +544691,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-26",
       "Artículo 26. Derecho a un medio ambiente saludable y a "
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
     ]
   ],
   "prado": [
@@ -546909,6 +547611,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-16",
       "Artículo 16. Difusión de la investigación científica, d"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-42",
+      "Artículo 42. Incentivos."
     ]
   ],
   "programen": [
@@ -548621,6 +549329,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-41",
       "Artículo 41. Promoción y comercialización del turismo."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "preguntada": [
@@ -548859,6 +549573,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de información."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "protocolizacion": [
@@ -549077,6 +549797,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-125",
       "Artículo 125. Competencias de la Administración de la C"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-34",
+      "Artículo 34. Actos potestativos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-56",
+      "Artículo 56. Acta de Reorganización de la Propiedad."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-58",
+      "Artículo 58. Fincas de desconocidos."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-59",
+      "Artículo 59. Fincas sobrantes."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-106",
+      "Artículo 106. Con carácter específico."
     ]
   ],
   "protocolizarse": [
@@ -549221,6 +549971,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-11",
       "Artículo 11. Atención Temprana."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición y alcance del derecho a la inti"
     ]
   ],
   "preservativo": [
@@ -549941,6 +550697,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-29",
       "Artículo 29. Repoblaciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-113",
+      "Artículo 113. Principios generales."
     ]
   ],
   "predictiva": [
@@ -553405,6 +554179,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "protege": [
@@ -558513,6 +559293,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-51",
       "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas cautelares."
     ]
   ],
   "prefabricado": [
@@ -558805,6 +559591,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio inspirador básico."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-73",
+      "Artículo 73. Obras de interés general en transformación"
     ]
   ],
   "program": [
@@ -559651,6 +560443,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-137",
+      "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title3",
+      "art-138",
+      "Artículo 138. Sanciones, reincidencia y descalificación"
     ]
   ],
   "previera": [
@@ -561749,6 +562553,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimientos de fiscalización y requerim"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "proxi": [
@@ -561891,6 +562713,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-11",
       "Artículo 11. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-25-bis",
+      "Artículo 25 bis. Venta con descuento preferencial."
     ]
   ],
   "precomercalizacion": [
@@ -562403,6 +563243,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-33",
       "Artículo 33. La formación."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title9",
+      "art-102",
+      "Artículo 102. Docencia."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title8",
+      "art-62",
+      "Artículo 62. Docencia."
     ]
   ],
   "precisada": [
@@ -562757,6 +563609,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligación de suelo especifico comercial p"
     ]
   ],
   "primarse": [
@@ -563177,6 +564035,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-56",
+      "Artículo 56. Acta de Reorganización de la Propiedad."
     ]
   ],
   "pragrama": [
@@ -564983,6 +565847,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title3",
+      "art-23",
+      "Artículo 23. Definición."
     ]
   ],
   "propanado": [
@@ -569449,6 +570319,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-49",
       "Artículo 49. Proyecto de reordenación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido del acuerdo."
     ]
   ],
   "programe": [
@@ -569553,6 +570429,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-59",
       "Artículo 59. Autopromotor."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanzas."
     ]
   ],
   "premium": [
@@ -571541,6 +572423,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title25",
       "art-167",
       "Artículo 167."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title3",
+      "art-9",
+      "Artículo 9. Prestaciones y servicios."
     ]
   ],
   "prestandola": [
@@ -571947,6 +572835,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-119",
       "Artículo 119. Medidas provisionales adoptadas antes del"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "pronunciase": [
@@ -572113,6 +573007,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-34",
+      "Artículo 34. Autorización para llevar acabo obras de mo"
     ]
   ],
   "protocolizada": [
@@ -572175,6 +573075,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Urgencia social."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-98",
+      "Artículo 98. Fines y funciones."
     ]
   ],
   "prive": [
@@ -574319,6 +575225,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-115",
       "Artículo 115. Actuaciones de apoyo post-medida y de seg"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "protagonista": [
@@ -574513,6 +575425,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de coope"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-7",
+      "Artículo 7. De las librerías."
     ]
   ],
   "prosperas": [
@@ -575843,6 +576761,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de actuación."
     ]
   ],
   "propulsadas": [
@@ -576303,6 +577227,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-114",
       "Artículo 114. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-74",
+      "Artículo 74. Obras de interés agrícola privado."
     ]
   ],
   "proteina": [
@@ -576659,6 +577589,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-58",
+      "Artículo 58. Fincas de desconocidos."
     ]
   ],
   "prestandole": [
@@ -577243,6 +578179,60 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-9668",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros"
     ]
   ],
   "programandose": [
@@ -577581,6 +578571,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-20",
       "Artículo 20. Transportes regulares de uso especial."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title5",
+      "art-69",
+      "Artículo 69. Regulación del régimen de franquicia."
     ]
   ],
   "precediendo": [
@@ -580377,6 +581373,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-22",
       "Artículo 22. Solicitud."
+    ],
+    [
+      "BOE-A-2002-14841",
+      "title4",
+      "art-44",
+      "Artículo 44. Proyecto técnico."
     ]
   ],
   "preferiran": [
@@ -580547,6 +581549,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "precipitacion": [
@@ -581337,6 +582345,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-52",
       "Artículo 52. Acción premial."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-5",
+      "Artículo 5. De las editoriales."
     ]
   ],
   "preocupara": [
@@ -583221,6 +584235,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-42",
+      "Artículo 42. Funciones generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-113",
+      "Artículo 113. Principios generales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-117",
+      "Artículo 117. Funciones."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-37",
+      "Artículo 37. Definición y organización."
     ]
   ],
   "privarsele": [
@@ -583934,6 +584984,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
     ],
     [
       "BOE-A-2002-11820",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11819",
       "title1",
       "art-3",
       "Artículo 3."
@@ -586099,6 +587161,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "prefijan": [
@@ -586975,6 +588043,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Artículo 9. De los deberes de las partes en litigio."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "preferir": [
@@ -587027,6 +588101,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la información clínica."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "profundizando": [
@@ -587077,6 +588157,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-25",
       "Artículo 25. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-5",
+      "Artículo 5. Áreas."
     ]
   ],
   "proyectase": [
@@ -588499,6 +589585,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "profesionalizadora": [
@@ -589015,6 +590107,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-188",
       "Artículo 188. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismos de colaboración y cooperación in"
     ]
   ],
   "preceptuan": [
@@ -590241,6 +591339,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title22",
       "art-461",
       "Art. 461."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-44",
+      "Artículo 44. Comunicaciones con los abogados y otros pr"
     ]
   ],
   "profanacion": [
@@ -590299,6 +591403,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-39",
       "Artículo 39. Participación de órganos de la Administrac"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title3",
+      "art-12",
+      "Artículo 12. Solicitud del dictamen."
     ]
   ],
   "promoverlas": [
@@ -590419,6 +591529,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-55",
+      "Artículo 55. Formación académica y profesional."
     ]
   ],
   "preguntarsele": [
@@ -591329,6 +592445,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-81",
       "Artículo 81. Requisitos de la oferta en subasta pública"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta de venta en subasta."
     ]
   ],
   "promediara": [
@@ -591513,6 +592635,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "prepararlas": [
@@ -591589,6 +592717,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-23",
       "Artículo 23. El Centro de Coordinación de Emergencias d"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "prosperase": [
@@ -591829,6 +592963,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-94",
       "Artículo 94. Organizaciones sindicales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-46",
+      "Artículo 46. De las instituciones públicas y privadas."
     ]
   ],
   "protesica": [
@@ -594069,6 +595209,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "preembriones": [
@@ -594499,6 +595645,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades instrumentales del sistema."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-7",
+      "Artículo 7. Actividades del Sistema."
     ]
   ],
   "proteolitica": [
@@ -594753,6 +595911,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-27",
       "Artículo 27. Parque de la Prehistoria, S.A.U."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "prehistoricas": [
@@ -595307,6 +596471,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-54",
+      "Artículo 54. Autorizaciones."
     ]
   ],
   "procedieron": [
@@ -596383,6 +597553,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-42",
       "Artículo 42. Segunda actividad. Ámbito y Naturaleza."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-25",
+      "Artículo 25. Motivos para el pase a la situación de seg"
     ]
   ],
   "predisponente": [
@@ -596637,6 +597813,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-114",
       "Artículo 114. Defensa de los intereses comunales."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-28",
+      "Artículo 28. Toma de posesión."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-37",
+      "Artículo 37. Recursos."
     ]
   ],
   "provocarlo": [
@@ -597177,6 +598365,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-44",
       "Artículo 44. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos generales."
     ]
   ],
   "prevaleciente": [
@@ -597251,6 +598445,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
     ]
   ],
   "preservarle": [
@@ -607903,6 +609103,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-30",
+      "Artículo 30. Del complemento de destino de los funciona"
     ]
   ],
   "proyectarla": [
@@ -607965,6 +609171,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-133",
       "Artículo 133. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-24",
+      "Artículo 24. Ventas con precio reducido."
     ]
   ],
   "prohibirles": [
@@ -608037,6 +609249,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-65-bis",
       "Artículo 65 bis. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-53",
+      "Artículo 53. Principios."
     ]
   ],
   "proyectarlos": [
@@ -608233,6 +609451,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Juego responsable."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios."
     ]
   ],
   "profesionalizaran": [
@@ -608355,6 +609579,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-23",
+      "Artículo 23. Deber de aceptar el alta."
     ]
   ],
   "prendidas": [
@@ -608879,6 +610109,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-126",
       "Artículo 126. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-73",
+      "Artículo 73. Obras de interés general en transformación"
     ]
   ],
   "proponiendose": [
@@ -608899,6 +610135,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-38",
       "Artículo 38. Duración de los proyectos."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-10",
+      "Artículo 10. Presidente."
     ]
   ],
   "presentadora": [
@@ -608957,6 +610199,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-34",
       "Artículo 34. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-10",
+      "Artículo 10. La sociedad cooperativa en constitución."
     ]
   ],
   "prorratean": [
@@ -610735,6 +611983,52 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "presi": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-86",
+      "Artículo 86. Régimen jurídico de los actos."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
+    ]
+  ],
+  "predisponerles": [
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
+    ]
+  ],
+  "presar": [
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-3",
+      "Artículo 3. Facultades del Instituto."
+    ]
+  ],
+  "pradilla": [
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pronosticar": [
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ]
 };

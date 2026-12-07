@@ -12213,6 +12213,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-24",
       "Artículo 24. Subrogación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-53",
+      "Artículo 53. Asamblea general de Delegados."
     ]
   ],
   "motivo": [
@@ -21935,6 +21941,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-15",
+      "Artículo 15. Acciones de fomento."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-17",
+      "Artículo 17. Salud Laboral."
     ]
   ],
   "monitorizacion": [
@@ -33725,6 +33749,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-168",
       "Artículo 168. Potestades de la Administración."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-60",
+      "Artículo 60. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "motivaran": [
@@ -34475,6 +34517,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "motivadoras": [
@@ -37619,6 +37673,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-152",
       "Artículo 152. El Presidente."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "motivar": [
@@ -53331,6 +53391,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Concepto."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-16",
+      "Artículo 16. Venta automática."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-49",
+      "Artículo 49. Advertencias obligatorias."
     ]
   ],
   "mobiliarios": [
@@ -54155,6 +54233,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-53",
       "Artículo 53. Adquisición a título oneroso de acciones, "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "motivados": [
@@ -66917,6 +67001,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades y régimen retributivo."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen de incompatibilidades."
     ]
   ],
   "modular": [
@@ -69597,6 +69693,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title26",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "modernos": [
@@ -70905,6 +71007,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-41",
       "Artículo 41. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
     ]
   ],
   "morado": [
@@ -76251,6 +76359,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-17",
+      "Artículo 17. Salud Laboral."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
     ]
   ],
   "monoparental": [
@@ -77837,6 +77963,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-24",
+      "Artículo 24. Traslados."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-35",
+      "Artículo 35. Medios de contención."
     ]
   ],
   "mosto": [
@@ -79049,6 +79187,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-66",
       "Artículo 66. Mora del socio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-60",
+      "Artículo 60. Aportaciones obligatorias."
     ]
   ],
   "moderacion": [
@@ -83699,6 +83843,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-47",
       "Artículo 47. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes específicos de pesca."
     ]
   ],
   "moleculas": [
@@ -84027,6 +84177,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
     ]
   ],
   "modulares": [
@@ -84843,6 +84999,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-73",
+      "Artículo 73. Obras de interés general en transformación"
     ]
   ],
   "modernicen": [
@@ -85551,6 +85713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-26",
       "Artículo 26. Ampliación por recaudación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
     ]
   ],
   "monetarios": [
@@ -86727,6 +86895,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-10",
       "Artículo 10. Intimidad y confidencialidad de la informa"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos relacionados con la intimidad y la"
     ]
   ],
   "modifico": [
@@ -87715,6 +87889,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-71",
+      "Artículo 71. Controles documentales y de identidad."
     ]
   ],
   "molido": [
@@ -90411,6 +90597,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "motonave": [
@@ -92315,6 +92507,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-45",
       "Artículo 45. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias de las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title10",
+      "art-104",
+      "Artículo 104. Actuaciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-29",
+      "Artículo 29. Salud pública."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-36",
+      "Artículo 36. Actuaciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title12",
+      "art-137",
+      "Artículo 137. Competencias."
     ]
   ],
   "moderado": [
@@ -94019,6 +94259,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "motorizado": [
@@ -96443,6 +96695,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "morfologicas": [
@@ -96957,6 +97215,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "modelaciones": [
@@ -97945,6 +98209,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title3",
+      "art-42",
+      "Artículo 42. Principios y objetivos."
     ]
   ],
   "monografia": [
@@ -103207,6 +103477,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "montcada": [
@@ -103855,6 +104137,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "molusco": [
@@ -105121,6 +105409,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-18",
       "Artículo 18. Notificación obligatoria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
     ]
   ],
   "modali": [
@@ -105717,6 +106011,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "morgovejo": [
@@ -105893,6 +106193,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-18",
       "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "monport": [
@@ -106063,6 +106369,62 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "modernizados": [
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-48",
+      "Artículo 48. Valores de referencia y garantías."
+    ]
+  ],
+  "monesma": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "montanuy": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "montanui": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "monroyo": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "montroig": [
+    [
+      "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mosqueruela": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -11485,6 +11485,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación parcial de la Ley 1/1984, de "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-93",
+      "Artículo 93. Áreas de Salud y Gerentes de Área."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-74",
+      "Artículo 74. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-109",
+      "Artículo 109. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-130",
+      "Artículo 130. Consejo de Administración."
     ]
   ],
   "geograficos": [
@@ -24899,6 +24929,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "generalista": [
@@ -25797,6 +25833,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-87",
       "Artículo 87. De la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2002-838",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones que se atribuyen a los Consejos I"
     ]
   ],
   "gestionado": [
@@ -48593,6 +48635,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Accesibilidad universal del sistema de tran"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "gestiona": [
@@ -53573,6 +53621,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
     ]
   ],
   "generaria": [
@@ -54383,6 +54443,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y destinatarios."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19",
+      "Artículo 19. Disposición general."
     ]
   ],
   "geoportal": [
@@ -58725,6 +58791,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-44",
       "Artículo 44. Naturaleza de las infracciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title6",
+      "art-47",
+      "Artículo 47. Compromisos presupuestarios."
     ]
   ],
   "generarse": [
@@ -60401,6 +60479,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "generase": [
@@ -62633,6 +62723,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-39",
       "Artículo 39. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-110",
+      "Artículo 110. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-143",
+      "Artículo 143. Calificación de las infracciones."
     ]
   ],
   "generalizaran": [
@@ -63499,6 +63607,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonas de especial protección."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la constitución g"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "gerontologica": [
@@ -67075,6 +67195,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "gesiton": [
@@ -69611,6 +69737,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "geomorfologicos": [
@@ -71115,6 +71247,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos relacionados con la confidencialid"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la constitución g"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "genealogia": [
@@ -71897,6 +72041,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos relacionados con la constitución g"
     ]
   ],
   "generable": [

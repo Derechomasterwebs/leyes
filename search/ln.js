@@ -384,5 +384,19 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-13",
       "Artículo 13. lnformes definitivos."
     ]
+  ],
+  "lnteruniversitario": [
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección y control."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-7",
+      "Artículo 7. Memoria de las actividades."
+    ]
   ]
 };

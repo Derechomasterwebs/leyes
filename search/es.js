@@ -83361,6 +83361,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-48",
       "Artículo 48. Ventas en rebajas."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-32",
+      "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
     ]
   ],
   "escalamiento": [
@@ -84013,6 +84031,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-27",
       "Artículo 27. Estructura de los servicios regionales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-93",
+      "Artículo 93. Clasificación de las infracciones."
     ]
   ],
   "estudiantado": [
@@ -92921,6 +92945,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-15",
+      "Artículo 15. Calificación previa."
     ]
   ],
   "estimatoria": [
@@ -130871,6 +130901,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "estarlo": [
@@ -132711,6 +132747,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-16",
+      "Artículo 16. Uniformidad."
     ]
   ],
   "estrellas": [
@@ -133923,6 +133965,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-60",
+      "Artículo 60. Del Departamento responsable de Salud."
     ]
   ],
   "escolares": [
@@ -137833,6 +137881,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-30",
       "Artículo 30. La Federación Nacional Catalana de Cofradí"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con el acceso a la a"
     ]
   ],
   "especificidad": [
@@ -143993,6 +144047,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-75",
+      "Artículo 75. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-10",
+      "Artículo 10. La sociedad cooperativa en constitución."
     ]
   ],
   "estipulado": [
@@ -148475,6 +148541,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-19",
       "Artículo 19. Servicios administrativos."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estructura orgánica básica."
     ]
   ],
   "estimarse": [
@@ -155411,6 +155483,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-43",
       "Artículo 43. Escisión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-88",
+      "Artículo 88. Procedimiento de la escisión."
     ]
   ],
   "estuvieren": [
@@ -161939,6 +162017,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-31",
       "Artículo 31. Liquidación."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-59",
+      "Artículo 59. Contrato de subasta."
     ]
   ],
   "esperados": [
@@ -162831,6 +162915,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "escape": [
@@ -166925,6 +167015,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-22",
       "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Libro."
     ]
   ],
   "estibadoras": [
@@ -168715,6 +168811,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-19",
       "Artículo 19. Red ferroviaria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
     ]
   ],
   "esquejes": [
@@ -177567,6 +177669,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-113",
       "Artículo 113. Deber de información de las Entidades Loc"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title4",
+      "art-22",
+      "Artículo 22. Documentos que deberán facilitarse al Cons"
     ]
   ],
   "estimaren": [
@@ -179611,6 +179719,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-93",
       "Artículo 93. Estructura de los estados de gastos."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-14",
+      "Artículo 14. Escalas y categorías."
     ]
   ],
   "estructuralmente": [
@@ -180131,6 +180245,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-55",
+      "Artículo 55. Formación académica y profesional."
     ]
   ],
   "esperas": [
@@ -183841,6 +183961,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-117",
+      "Artículo 117. Funciones."
     ]
   ],
   "estamental": [
@@ -188227,6 +188353,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-228-bis",
       "Artículo 228 bis. Declaración responsable en materia de"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "estuario": [
@@ -190017,6 +190149,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-79",
       "Artículo 79. Atenuantes y agravantes."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title5",
+      "art-63",
+      "Artículo 63. Obligaciones y derechos de los inspecciona"
     ]
   ],
   "estadio": [
@@ -191867,6 +192005,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimiento comercial."
     ]
   ],
   "estacionado": [
@@ -193387,6 +193537,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "espontaneos": [
@@ -194181,6 +194343,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-69",
       "Artículo 69. Deberes de colaboración."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección y control."
     ]
   ],
   "escalonada": [
@@ -195045,6 +195213,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones del Consejo Rector y régimen de f"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Libro."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-14",
+      "Artículo 14. Otorgamiento del consentimiento por sustit"
     ]
   ],
   "estimo": [
@@ -196357,6 +196537,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Asuntos objeto de la consulta popular local"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con el acceso a la a"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipificación y calificación."
     ]
   ],
   "escojan": [
@@ -197407,6 +197599,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-35",
       "Artículo 35. La investigación."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-20",
+      "Artículo 20. Deber de respetar las normas y a los profe"
     ]
   ],
   "esfuercen": [
@@ -199743,6 +199941,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "esir": [
@@ -202591,6 +202795,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Consumo y utilización de determinados produ"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-22",
+      "Artículo 22. Deducciones de las aportaciones."
     ]
   ],
   "escolarizarse": [
@@ -205781,6 +205997,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos, competencias y funciones."
     ]
   ],
   "estrategicamente": [
@@ -206049,6 +206271,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación y documentación."
     ]
   ],
   "estimatorios": [
@@ -206225,6 +206453,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-17",
+      "Artículo 17. De la inscripción registral."
     ]
   ],
   "estandarizar": [
@@ -208693,6 +208927,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title3",
+      "art-24",
+      "Artículo 24. Autorización Previa."
     ]
   ],
   "esporadica": [
@@ -210283,6 +210523,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estacionadas": [
@@ -210719,6 +210965,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-240",
       "Artículo 240. Legalización de obras sin licencia."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-59",
+      "Artículo 59. Capital social."
     ]
   ],
   "especulativo": [
@@ -215651,6 +215903,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Sector público."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title3",
+      "art-23",
+      "Artículo 23. Temporada de rebajas."
     ]
   ],
   "esteres": [
@@ -217729,6 +217993,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "especuladores": [
@@ -220263,6 +220533,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-93",
       "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "estiercoles": [
@@ -228275,6 +228551,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-37",
       "Artículo 37. Escisión de las entidades de previsión soc"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-88",
+      "Artículo 88. Procedimiento de la escisión."
     ]
   ],
   "escindidas": [
@@ -228349,6 +228631,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-93",
       "Artículo 93. Escisión."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-87",
+      "Artículo 87. Modalidades de escisión."
     ]
   ],
   "estabilizarse": [
@@ -230621,6 +230909,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-11",
       "Artículo 11. Resultados del ejercicio."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-121",
+      "Artículo 121. Transmisión de derechos."
     ]
   ],
   "estabece": [
@@ -234429,6 +234723,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
     ]
   ],
   "escarpe": [
@@ -234695,6 +235001,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-24",
+      "Artículo 24. Traslados."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-35",
+      "Artículo 35. Medios de contención."
     ]
   ],
   "estimulada": [
@@ -235363,6 +235681,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "escalonilla": [
@@ -236023,6 +236347,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title14",
       "art-201",
       "Artículo 201. Infracciones en materia de concentración "
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
     ]
   ],
   "estructurante": [
@@ -237271,6 +237607,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-30",
       "Artículo 30. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "estudia": [
@@ -237841,6 +238183,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-51",
       "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-69",
+      "Artículo 69. Normas de comercialización en destino."
     ]
   ],
   "escolarizara": [
@@ -241457,6 +241805,46 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "estopinan": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "estopanya": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "esca": [
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "estada": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "estratosferico": [
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ]
 };

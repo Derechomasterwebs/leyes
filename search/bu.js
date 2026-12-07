@@ -11385,6 +11385,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-46",
+      "Artículo 46. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-30",
+      "Artículo 30. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia Sanitaria."
     ]
   ],
   "buscando": [
@@ -12209,6 +12227,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-9-2",
       "Artículo 9. Funcionamiento del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-53",
+      "Artículo 53. De la atención a la salud mental."
     ]
   ],
   "buscaran": [
@@ -15921,6 +15945,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-29",
+      "Artículo 29. Promoción."
     ]
   ],
   "bubalus": [
@@ -17327,6 +17357,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "buyen": [
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-87-bis",
+      "Artículo 87 bis. El Presidente del Servicio Riojano de "
     ]
   ]
 };

@@ -31319,6 +31319,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "paleta": [
@@ -60207,6 +60213,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-19",
       "Artículo 19. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title2",
+      "art-5",
+      "Artículo 5. Regulación de la convivencia."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title9",
+      "art-73",
+      "Artículo 73. Régimen de personal."
+    ],
+    [
+      "BOE-A-2002-4374",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos personales."
     ]
   ],
   "pactaran": [
@@ -65219,6 +65243,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Enfermos terminales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "pareja": [
@@ -86245,6 +86281,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "paralelo": [
@@ -106379,6 +106427,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-50",
       "Artículo 50. Competencias y régimen económico."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas administrativas de protección."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-15",
+      "Artículo 15. Venta domiciliaria."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "participada": [
@@ -111073,6 +111139,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Los Consejeros y Consejeras."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibiciones."
     ]
   ],
   "paralimpico": [
@@ -114501,6 +114573,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
     ]
   ],
   "partituras": [
@@ -122649,6 +122727,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Guarda y régimen de visitas de los hijos."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title2",
+      "art-6",
+      "Artículo 6. Guarda y régimen de visitas de los menores."
     ]
   ],
   "pasiva": [
@@ -123293,6 +123377,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-35",
+      "Artículo 35. Medios de contención."
     ]
   ],
   "paternidad": [
@@ -126259,6 +126349,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-36",
+      "Artículo 36. Voto por representación."
     ]
   ],
   "paralizados": [
@@ -127855,6 +127951,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-16",
       "Artículo 16. Juego patológico."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-39",
+      "Artículo 39. Juego patológico."
     ]
   ],
   "participasen": [
@@ -130529,6 +130631,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "padecido": [
@@ -140439,6 +140553,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-78",
+      "Artículo 78. Auditoría de cuentas."
     ]
   ],
   "pagan": [
@@ -142199,6 +142319,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-84",
+      "Artículo 84. Derecho de oposición de los acreedores."
     ]
   ],
   "pagando": [
@@ -156579,6 +156705,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-23",
+      "Artículo 23. Depósitos."
     ]
   ],
   "parpadeo": [
@@ -160087,6 +160219,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos relacionados con el acceso a la a"
     ]
   ],
   "papiloma": [
@@ -165793,6 +165931,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-50",
       "Artículo 50. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title4",
+      "art-36",
+      "Artículo 36. Plazos de prescripción."
     ]
   ],
   "patinetes": [
@@ -166923,6 +167067,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11819",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "palinurus": [
@@ -170753,6 +170909,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-74-septies",
       "Artículo 74 septies. Modificación, supresión o fusión d"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
     ]
   ],
   "paulatino": [
@@ -172549,6 +172711,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-30",
       "Artículo 30. De los cotos sociales de pesca fluvial."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-29",
+      "Artículo 29. Promoción."
     ]
   ],
   "patrocinador": [
@@ -174119,6 +174287,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "paramagnetica": [
@@ -174489,6 +174669,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-20",
       "Artículo 20. Censo electoral."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "partio": [
@@ -177379,6 +177565,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. De la función preventiva y de la función pa"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "paletizados": [
@@ -178965,6 +179157,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-19",
       "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "panaderia": [
@@ -179003,6 +179207,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-37",
       "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "palautordera": [
@@ -180879,6 +181089,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-118",
+      "Artículo 118. Normas generales."
     ]
   ],
   "pandeo": [
@@ -187799,6 +188021,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "paraolimpico": [
@@ -188549,6 +188777,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-35",
       "Artículo 35. Publicidad, promoción y patrocinio de bebi"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-106",
+      "Artículo 106. Con carácter específico."
     ]
   ],
   "panxon": [
@@ -189934,6 +190168,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
   "pancrudo": [
     [
       "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "parras": [
+    [
+      "BOE-A-2002-10793",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

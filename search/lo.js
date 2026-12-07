@@ -13185,6 +13185,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-64",
+      "Artículo 64. Mercados en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-65",
+      "Artículo 65. Actividades comerciales de primera venta."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-66",
+      "Artículo 66. Control de la comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-73",
+      "Artículo 73. Mejora de las condiciones de venta de la p"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title10",
+      "art-88",
+      "Artículo 88. Lugares de inspección y acceso a los mismo"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-99",
+      "Artículo 99. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "localizados": [
@@ -16345,6 +16387,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración autonómica"
+    ],
+    [
+      "BOE-A-2002-5341",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-5341",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-5341",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2002-5341",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "log": [
@@ -18193,6 +18259,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-44",
+      "Artículo 44. Funcionamiento."
     ]
   ],
   "longitudinal": [
@@ -21173,6 +21245,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-20",
       "Artículo 20. Ejecución de obras en la zona de servicio "
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-32",
+      "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "losas": [
@@ -24183,6 +24267,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuotas tributarias."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-63",
+      "Artículo 63. Desembarcos de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-65",
+      "Artículo 65. Actividades comerciales de primera venta."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-66",
+      "Artículo 66. Control de la comercialización en origen."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-74",
+      "Artículo 74. Revalorización de la producción."
     ]
   ],
   "logrono": [
@@ -26987,6 +27095,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2002-5341",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "lorenzo": [
@@ -27845,6 +27959,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-12",
       "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-90",
+      "Artículo 90. Disolución."
     ]
   ],
   "loe": [
@@ -28095,6 +28215,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos."
     ]
   ],
   "loco": [

@@ -8615,6 +8615,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "eco": [
@@ -10867,6 +10873,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial minorista."
     ]
   ],
   "ecologicamente": [
@@ -13371,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-14",
       "Artículo 14. Nombramiento."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos para la elección de los Conseje"
     ]
   ],
   "ecosistemicos": [

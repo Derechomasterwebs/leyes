@@ -6987,6 +6987,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-126",
       "Artículo 126. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-25",
+      "Artículo 25. Actuaciones tras el ingreso."
     ]
   ],
   "sector": [
@@ -50225,6 +50231,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-63",
+      "Artículo 63. Desembarcos de los productos de la pesca."
     ]
   ],
   "secundarias": [
@@ -62289,6 +62301,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-48",
       "Artículo 48. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-140",
+      "Artículo 140. Principio general."
     ]
   ],
   "sesgos": [
@@ -76301,6 +76319,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-22",
       "Artículo 22. Acciones de la administración."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "sello": [
@@ -87049,6 +87091,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de los asociados."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-57",
+      "Artículo 57. Requisitos de las modificaciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-83",
+      "Artículo 83. Derecho de separación del socio."
     ]
   ],
   "separase": [
@@ -87317,6 +87377,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. La presidencia."
+    ],
+    [
+      "BOE-A-2002-13253",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección y control."
     ]
   ],
   "servido": [
@@ -89077,6 +89143,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonas de especial protección."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad de las oficinas de farmacia."
     ]
   ],
   "senalizada": [
@@ -98745,6 +98823,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-18",
       "Artículo 18. Personación de la Comunidad Autónoma de Ca"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-55",
+      "Artículo 55. De la atención a la dependencia."
     ]
   ],
   "sensorial": [
@@ -101379,6 +101463,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Verificación y control."
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-110",
+      "Artículo 110. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "serian": [
@@ -103949,6 +104045,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-99",
+      "Artículo 99. Causas de denuncia o extinción del conveni"
     ]
   ],
   "segregada": [
@@ -107231,6 +107333,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-61",
+      "Artículo 61. Traslado de derechos y situaciones jurídic"
     ]
   ],
   "secretas": [
@@ -107887,6 +107995,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-34",
+      "Artículo 34. Constitución y funcionamiento de la Asambl"
     ]
   ],
   "senalamiento": [
@@ -115135,6 +115249,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-32",
+      "Artículo 32. Zonas de afluencia turística."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "secuestro": [
@@ -115637,6 +115763,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-47",
       "Artículo 47. Establecimiento de los servicios."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Salud y seguridad laboral."
     ]
   ],
   "sexto": [
@@ -120261,6 +120393,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-233",
       "Artículo 233."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-109",
+      "Artículo 109. Régimen de los socios."
     ]
   ],
   "sexiesdecies": [
@@ -122349,6 +122493,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-51",
       "Artículo 51. Cesiones administrativas."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-89",
+      "Artículo 89. Atribuciones y funciones del Consejo de Ad"
     ]
   ],
   "septimo": [
@@ -126825,6 +126975,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-246",
       "Artículo 246. Actuación del Principado de Asturias en c"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title8",
+      "art-98",
+      "Artículo 98. Contenido de los conciertos."
     ]
   ],
   "servidas": [
@@ -127809,6 +127965,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-39",
       "Artículo 39. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "sendos": [
@@ -129767,6 +129929,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-189",
       "Artículo 189. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-88",
+      "Artículo 88. Procedimiento de la escisión."
     ]
   ],
   "segregaciones": [
@@ -130451,6 +130619,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-49",
       "Artículo 49. Comisión Gestora en caso de segregación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-87",
+      "Artículo 87. Modalidades de escisión."
     ]
   ],
   "senorios": [
@@ -131395,6 +131569,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-31",
       "Artículo 31. Gestión, recaudación e inspección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "senala": [
@@ -140259,6 +140439,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-37",
       "Artículo 37. Regulación estatutaria."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title4",
+      "art-21",
+      "Artículo 21. Libro de registro e inventario de fondos."
     ]
   ],
   "servidor": [
@@ -140761,6 +140947,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-71",
       "Artículo 71. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title6",
+      "art-78",
+      "Artículo 78. Medidas sancionadoras."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "separen": [
@@ -146115,6 +146313,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "sestra": [
@@ -147575,6 +147779,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ],
   "sexualidad": [
@@ -149271,6 +149481,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-44",
       "Artículo 44. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "semipresenciales": [
@@ -151719,6 +151935,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "senalaba": [
@@ -153203,6 +153425,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title6",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "semirremolque": [
@@ -154069,6 +154303,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-58",
       "Artículo 58. Definición."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-41",
+      "Artículo 41. Características."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-42",
+      "Artículo 42. Creación y características."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-43",
+      "Artículo 43. Expropiaciones a favor del Fondo de Tierra"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-48",
+      "Artículo 48. Valores de referencia y garantías."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title4",
+      "art-54",
+      "Artículo 54. Superficie máxima a transformar."
     ]
   ],
   "sebo": [
@@ -154861,6 +155131,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-35",
+      "Artículo 35. Objetivos de las ayudas a la flota."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-37",
+      "Artículo 37. Ayudas a la construcción de embarcaciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "semipelagico": [
@@ -155921,6 +156209,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a los cuidados paliativos integral"
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
+      "Artículo segundo. Modificación de la Ley Foral, de Cont"
     ]
   ],
   "separable": [
@@ -156865,6 +157159,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad de las oficinas de farmacia."
     ]
   ],
   "sedimentacion": [
@@ -157213,6 +157513,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-93",
       "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "seriales": [
@@ -158155,6 +158461,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-22",
       "Artículo 22. Protección de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-15",
+      "Artículo 15. Finalidad de la actividad de los centros."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-26",
+      "Artículo 26. Grupos de separación interior."
     ]
   ],
   "sentenciadores": [
@@ -164509,6 +164833,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "semiconstruida": [
@@ -166665,6 +166995,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-119",
       "Artículo 119. Criterios generales para la ejecución de "
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-21",
+      "Artículo 21. Tipos de regímenes de internamiento."
     ]
   ],
   "sec": [
@@ -167435,6 +167771,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-55",
       "Artículo 55. Diferenciación de mercancías en ventas de "
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-36",
+      "Artículo 36. Registro de Ventas Especiales."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto y autorización."
     ]
   ],
   "setiembre": [
@@ -170025,6 +170373,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-38",
+      "Artículo 38. Faltas disciplinarias."
     ]
   ],
   "seraampliable": [
@@ -170593,6 +170947,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-61",
       "Artículo 61. Técnicas de drenaje sostenibles."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "seriados": [
@@ -171129,6 +171489,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-86",
+      "Artículo 86. Régimen jurídico de los actos."
     ]
   ],
   "sedimentables": [
@@ -174691,6 +175057,38 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ]
+  ],
+  "secastilla": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "seira": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sesue": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sentenciadas": [
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas de tratamiento y modelos de inte"
     ]
   ]
 };

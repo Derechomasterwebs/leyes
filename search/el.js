@@ -6639,6 +6639,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. Del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-8",
+      "Artículo 8. Presidente del Consejo Consultivo."
     ]
   ],
   "elaborando": [
@@ -7427,6 +7433,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas de acción positiva en favor de la "
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-68",
+      "Artículo 68. Actividad de asignación presupuestaria o f"
     ]
   ],
   "elaboracion": [
@@ -11199,6 +11211,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Atribuciones del órgano directivo competen"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-74",
+      "Artículo 74. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-109",
+      "Artículo 109. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-130",
+      "Artículo 130. Consejo de Administración."
     ]
   ],
   "elaboraran": [
@@ -38809,6 +38845,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-90",
+      "Artículo 90. Disolución."
     ]
   ],
   "eluda": [
@@ -39169,6 +39211,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "elabora": [
@@ -39933,6 +39981,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Planes Territoriales."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title5",
+      "art-23",
+      "Artículo 23. Anteproyecto de presupuesto."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-68",
+      "Artículo 68. Actividad de asignación presupuestaria o f"
     ]
   ],
   "elevada": [
@@ -42107,6 +42167,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-22",
       "Artículo 22. Autorización, inscripción, suspensión, rev"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-43",
+      "Artículo 43. Duración, cese y vacantes."
     ]
   ],
   "eligen": [
@@ -45183,6 +45249,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones básicas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "elevaran": [
@@ -47753,6 +47831,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Convocatoria y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-34",
+      "Artículo 34. Constitución y funcionamiento de la Asambl"
     ]
   ],
   "electivos": [
@@ -51947,6 +52031,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-67",
       "Artículo 67. Funciones."
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title2",
+      "art-17",
+      "Artículo 17. Consejo del Instituto."
     ]
   ],
   "elegidas": [
@@ -61927,6 +62017,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. El Pleno."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-74",
+      "Artículo 74. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-109",
+      "Artículo 109. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-130",
+      "Artículo 130. Consejo de Administración."
     ]
   ],
   "elevarla": [
@@ -62237,6 +62351,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-65",
       "Artículo 65. Comisiones de Valoración."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-74",
+      "Artículo 74. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-109",
+      "Artículo 109. Funciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-130",
+      "Artículo 130. Consejo de Administración."
     ]
   ],
   "electrificado": [
@@ -63309,6 +63447,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Los sectores y los equipos de protección d"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-41",
+      "Artículo 41. Zona Básica de Salud."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title6",
+      "art-48",
+      "Artículo 48. Zona de salud."
     ]
   ],
   "electromecanicos": [
@@ -67911,6 +68061,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-79",
       "Artículo 79. Definición y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title3",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones."
     ]
   ],
   "electoras": [
@@ -70415,6 +70571,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-60",
+      "Artículo 60. Del Departamento responsable de Salud."
     ]
   ],
   "elaborasen": [
@@ -71405,6 +71567,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-41",
       "Artículo 41. Asamblea general de delegados."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-53",
+      "Artículo 53. Asamblea general de Delegados."
     ]
   ],
   "elparrafo": [

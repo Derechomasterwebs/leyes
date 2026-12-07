@@ -3169,6 +3169,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-46",
       "Artículo 46. Los bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "gozar": [
@@ -14287,6 +14293,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-7",
+      "Artículo 7. Superficie útil de exposición y venta al pú"
     ]
   ],
   "goverment": [
@@ -14547,6 +14559,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-38",
       "Artículo 38. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title7",
+      "art-63",
+      "Artículo 63. Régimen Patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title8",
+      "art-83",
+      "Artículo 83. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title9",
+      "art-100",
+      "Artículo 100. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-119",
+      "Artículo 119. Régimen patrimonial."
     ]
   ],
   "golpear": [

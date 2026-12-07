@@ -24891,6 +24891,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-87",
       "Artículo 87. De la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-54",
+      "Artículo 54. Disposiciones comunes."
     ]
   ],
   "alegado": [
@@ -57873,6 +57879,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-47",
       "Artículo 47. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title11",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "alzando": [
@@ -59429,6 +59441,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2002-9332",
+      "title4",
+      "art-22",
+      "Artículo 22. Los Consejeros."
     ]
   ],
   "alimentario": [
@@ -76785,6 +76809,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-101",
       "Artículo 101. Criterios de aplicación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones básicas."
     ]
   ],
   "alegasen": [
@@ -79109,6 +79139,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-27",
       "Artículo 27. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-9",
+      "Artículo 9. El titular del derecho a la información clí"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-14",
+      "Artículo 14. Otorgamiento del consentimiento por sustit"
     ]
   ],
   "alcaldes": [
@@ -80439,6 +80481,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title4",
+      "art-31",
+      "Artículo 31. Reparación de daños."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "alcaldias": [
@@ -86873,6 +86927,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "almacenada": [
@@ -88285,6 +88345,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "alumbramiento": [
@@ -92125,6 +92191,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-43",
       "Artículo 43. Red de Instalaciones Juveniles de Castilla"
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aljibes": [
@@ -92511,6 +92583,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-41",
+      "Artículo 41. Zona Básica de Salud."
     ]
   ],
   "almacenarse": [
@@ -93429,6 +93507,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-33",
       "Artículo 33. Designación, denominación, presentación y "
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "alquitranes": [
@@ -93621,6 +93705,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-41",
       "Artículo 41. Plazo del ejercicio del poder testatorio."
+    ],
+    [
+      "BOE-A-2002-12610",
+      "title1",
+      "articulo-primero-modificacion-del-estatuto-del-personal-al-s",
+      "Artículo primero. Modificación del Estatuto del Persona"
     ]
   ],
   "allanarse": [
@@ -96375,6 +96465,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-50",
       "Artículo 50. De las repoblaciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-144",
+      "Artículo 144. Infracciones."
     ]
   ],
   "albergar": [
@@ -99723,6 +99825,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-17",
       "Artículo 17. Información e intervención sanitaria."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-27",
+      "Artículo 27. Derechos de los ciudadanos en relación con"
     ]
   ],
   "alzarse": [
@@ -102911,6 +103031,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-88",
       "Artículo 88. Derechos de los usuarios de servicios de c"
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title2",
+      "art-6",
+      "Artículo 6. Programas formativos."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-11",
+      "Artículo 11. Enseñanzas."
     ]
   ],
   "alternando": [
@@ -109141,6 +109273,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
     ]
   ],
   "alzadamente": [
@@ -109517,6 +109655,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-42",
       "Artículo 42. Superficies a transformar a cada propietar"
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-10",
+      "Artículo 10. Presidente."
     ]
   ],
   "alfabeticamente": [
@@ -110139,6 +110283,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-23",
+      "Artículo 23. Pesca con almadrabas."
     ]
   ],
   "aludan": [
@@ -115867,6 +116023,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alzira": [
@@ -116397,6 +116565,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-34",
       "Artículo 34. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-10",
+      "Artículo 10. Educación para la salud."
     ]
   ],
   "aloctono": [
@@ -119845,6 +120019,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "alberche": [
@@ -122031,6 +122217,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "alelicas": [
@@ -123671,6 +123863,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "almoguera": [
@@ -124283,6 +124481,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Día de recuerdo y homenaje a la democracia."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "alcarras": [
@@ -126379,6 +126589,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-50",
       "Artículo 50. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-54",
+      "Artículo 54. Objeto."
     ]
   ],
   "alaquas": [
@@ -127221,6 +127437,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alcaraz": [
@@ -127379,6 +127601,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Programación universitaria, su formación y "
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alcocer": [
@@ -127819,6 +128047,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alardos": [
@@ -127903,6 +128137,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Autoridades públicas en materia de segurida"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación de Cuerpos de Policía Local."
     ]
   ],
   "alt": [
@@ -128269,6 +128509,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación del Servicio Meteorológico de Cata"
     ]
   ],
   "alimentarla": [
@@ -130621,6 +130867,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Inhalables y colas."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-37",
+      "Artículo 37. Inhalables y colas."
     ]
   ],
   "albalatillo": [
@@ -130693,6 +130945,62 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "alquilable": [
+    [
+      "BOE-A-2002-11417",
+      "title2",
+      "art-35",
+      "Artículo 35. Definiciones."
+    ]
+  ],
+  "allepuz": [
+    [
+      "BOE-A-2002-10791",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alfantega": [
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alcofea": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alquezar": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alcanadre": [
+    [
+      "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "albentosa": [
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

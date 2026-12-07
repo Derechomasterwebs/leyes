@@ -1783,6 +1783,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title7",
       "art-77",
       "Artículo 77. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-14",
+      "Artículo 14. Incompatibilidades."
     ]
   ],
   "ods": [

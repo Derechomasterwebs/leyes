@@ -17045,6 +17045,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-36",
       "Artículo 36. Modalidades de venta ambulante o no sedent"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-52",
+      "Artículo 52. Concepto y autorización."
     ]
   ],
   "ochenta": [
@@ -24985,6 +24997,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-15",
       "Artículo 15. Integración en la plantilla del personal l"
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "oculten": [
@@ -27167,6 +27185,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-19",
       "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-22",
+      "Artículo 22. Módulos de aplicación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title6",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "occitana": [
@@ -30273,6 +30303,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-63",
+      "Artículo 63. Efectos de la venta en subasta."
     ]
   ],
   "ocasionalmente": [
@@ -30803,6 +30839,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-37",
       "Artículo 37. Concepto."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title3",
+      "art-14",
+      "Artículo 14. Colaboradores."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "octiesdecies": [
@@ -36339,6 +36387,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Titularidad de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
     ]
   ],
   "ocupaba": [
@@ -41217,6 +41271,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad del impuesto."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen disciplinario."
     ]
   ],
   "oct": [

@@ -1623,6 +1623,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-19",
       "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-53",
+      "Artículo 53. Principios."
     ]
   ],
   "guias": [
@@ -4711,6 +4717,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title13",
+      "art-145",
+      "Artículo 145. Sanciones."
     ]
   ],
   "guardadoras": [
@@ -7487,6 +7499,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-67",
       "Artículo 67. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title3",
+      "art-15",
+      "Artículo 15. Las voluntades anticipadas."
     ]
   ],
   "guardar": [
@@ -13603,6 +13627,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-25",
       "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción interna de la escala de guardas "
     ]
   ],
   "gubernamental": [
@@ -17247,6 +17277,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-12",
+      "Artículo 12. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción interna de la escala de guardas "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-37",
+      "Artículo 37. Extinción de la escala de guardas forestal"
     ]
   ],
   "guinovart": [
@@ -17571,6 +17619,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-29",
       "Artículo 29. Mantenimiento temporal."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title7",
+      "art-61",
+      "Artículo 61. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-36",
+      "Artículo 36. Promoción interna de los funcionarios del "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-37",
+      "Artículo 37. Extinción de la escala de guardas forestal"
     ]
   ],
   "guarismos": [
@@ -20679,6 +20745,78 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-1223",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "guadalaviar": [
@@ -22377,6 +22515,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-93",
       "Artículo 93. Subrogación de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-92",
+      "Artículo 92. Funciones del Gerente del Servicio Riojano"
     ]
   ],
   "guridad": [

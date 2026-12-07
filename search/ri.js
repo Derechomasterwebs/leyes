@@ -6253,6 +6253,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos económicos y laborales."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos."
     ]
   ],
   "ritmo": [
@@ -12109,6 +12115,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones posteriores a la Declaración d"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title3",
+      "art-42",
+      "Artículo 42. Creación y características."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title5",
+      "art-59",
+      "Artículo 59. Fincas sobrantes."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-68",
+      "Artículo 68. Ejecución de las obras."
     ]
   ],
   "rigiendo": [
@@ -12593,6 +12623,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-33",
       "Artículo 33. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title9",
+      "art-103",
+      "Artículo 103. Investigación sanitaria."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title8",
+      "art-63",
+      "Artículo 63. Investigación sanitaria."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title5",
+      "art-46",
+      "Artículo 46. Publicidad de los medicamentos."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-6",
+      "Artículo 6. Otros museos de titularidad pública."
     ]
   ],
   "riqueza": [
@@ -14373,6 +14427,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-13",
       "Artículo 13. Obras y aprovechamientos."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9247",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "rio": [
@@ -15703,6 +15781,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio, por las Entidades Locales, de co"
+    ],
+    [
+      "BOE-A-2002-919",
+      "title2",
+      "art-23",
+      "Artículo 23. Señalización de terrenos cerrados a efecto"
     ]
   ],
   "rigido": [
@@ -21487,6 +21571,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-24",
       "Artículo 24. Tratados internacionales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-33",
+      "Artículo 33. Características."
     ]
   ],
   "riojanas": [
@@ -22979,6 +23069,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-60",
       "Artículo 60. Investigación, Experimentación y Especiali"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-34-bis",
+      "Artículo 34 bis. Gestión y administración de los centro"
     ]
   ],
   "riojano": [
@@ -25509,6 +25605,86 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "ribagorza": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Comarca."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-10",
+      "Artículo 10. Órganos."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-11910",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ]
 };

@@ -3253,6 +3253,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-20",
       "Artículo 20. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title3",
+      "art-16",
+      "Artículo 16. Uniformidad."
     ]
   ],
   "unicamente": [
@@ -16723,6 +16735,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-191",
       "Artículo 191. Procedimiento para la reparcelación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title2",
+      "art-5",
+      "Artículo 5. Consultas facultativas."
     ]
   ],
   "uniendose": [
@@ -16887,6 +16911,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-20",
       "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-14",
+      "Artículo 14. Actas."
     ]
   ],
   "uniones": [
@@ -17881,6 +17911,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-80",
+      "Artículo 80. Proyecto de fusión."
     ]
   ],
   "uniprovinciales": [
@@ -27615,6 +27651,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2002-13017",
+      "title1",
+      "art-3",
+      "Artículo 3. Pareja estable."
     ]
   ],
   "unido": [
@@ -37845,6 +37887,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-99",
       "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title3",
+      "art-44",
+      "Artículo 44. La salud pública."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-116",
+      "Artículo 116. Fines."
     ]
   ],
   "unira": [
@@ -42625,6 +42679,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-37",
       "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad y acreditación."
     ]
   ],
   "unirlos": [
@@ -42761,6 +42821,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios Rectores."
     ]
   ],
   "uns": [
@@ -43489,6 +43567,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Tesorería."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title4",
+      "art-18",
+      "Artículo 18. Tesorería."
     ]
   ],
   "unguiculata": [
@@ -44149,6 +44233,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title3",
+      "art-8",
+      "Artículo 8. Las bibliotecas como lugar de lectura."
     ]
   ],
   "unibertsitatea": [

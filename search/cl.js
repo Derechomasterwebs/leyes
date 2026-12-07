@@ -4259,6 +4259,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-14",
       "Artículo 14. Pastos permanentes."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Servicio Meteorológico de Cat"
     ]
   ],
   "clase": [
@@ -25485,6 +25491,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. De la clasificación."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales."
     ]
   ],
   "claros": [
@@ -35029,6 +35041,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-13252",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura del Cuerpo de Agentes Forestales"
     ]
   ],
   "clasifiquen": [
@@ -36601,6 +36619,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-87",
       "Artículo 87. Contenido del informe de sostenibilidad am"
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-12",
+      "Artículo 12. Información meteorológica."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-14",
+      "Artículo 14. Base de datos meteorológicos de Cataluña."
     ]
   ],
   "cloro": [
@@ -39167,6 +39197,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2001-24177",
+      "title3",
+      "art-13",
+      "Artículo 13. Red de Equipamientos Meteorológicos de la "
     ]
   ],
   "climatizado": [
@@ -39501,6 +39537,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-61",
       "Artículo 61. Reinicio de la actividad."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title2",
+      "art-32",
+      "Artículo 32. Cierre temporal."
     ]
   ],
   "climatologico": [
@@ -40575,6 +40617,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibición para uso reproductivo."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "clavijo": [

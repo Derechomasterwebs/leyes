@@ -17891,6 +17891,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-127",
+      "Artículo 127. Centros y entidades dependientes de la Ag"
     ]
   ],
   "bidireccional": [
@@ -26051,6 +26057,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-9",
       "Artículo 9. Organización y funcionamiento del Comité Co"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-113-bis",
+      "Artículo 113 bis. Fundaciones para la Investigación Bio"
     ]
   ],
   "bilingue": [
@@ -26979,6 +26991,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-40",
       "Artículo 40. Composición."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-7",
+      "Artículo 7. De la integridad de la persona."
     ]
   ],
   "biopsicosocial": [
@@ -28139,6 +28157,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-40",
       "Artículo 40. Consejo Asesor de Bioética y comités de bi"
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title4",
+      "art-26",
+      "Artículo 26. Principios generales."
     ]
   ],
   "bioliquido": [
@@ -31247,6 +31271,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-16",
       "Artículo 16. La Biblioteca de Navarra."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-127",
+      "Artículo 127. Centros y entidades dependientes de la Ag"
     ]
   ],
   "bibliometria": [
@@ -35249,6 +35279,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title8",
+      "art-71",
+      "Artículo 71. Controles documentales y de identidad."
     ]
   ],
   "birf": [
@@ -36349,6 +36385,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bisabuela": [
@@ -36551,6 +36593,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "binissalem": [
@@ -37337,6 +37385,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-36",
       "Artículo 36. Derechos sobre los tejidos o muestras biol"
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos relacionados con la investigación "
     ]
   ],
   "biomicroscopia": [
@@ -38358,6 +38412,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
   "bizien": [
     [
       "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bisaurri": [
+    [
+      "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bierge": [
+    [
+      "BOE-A-2002-7203",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

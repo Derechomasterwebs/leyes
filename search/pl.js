@@ -17511,6 +17511,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-23922",
+      "title1",
+      "art-6",
+      "Artículo 6. Otros museos de titularidad pública."
     ]
   ],
   "planteadas": [
@@ -21879,6 +21885,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Evaluación de la cooperación internacional "
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title7",
+      "art-80",
+      "Artículo 80. Financiación."
     ]
   ],
   "plantearse": [
@@ -24567,6 +24579,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Consulta potestativa previa de adecuac"
+    ],
+    [
+      "BOE-A-2002-9245",
+      "title3",
+      "art-18",
+      "Artículo 18. Documentación."
     ]
   ],
   "pluralidad": [
@@ -27667,6 +27685,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-79",
       "Artículo 79. Protección al cliente."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-104",
+      "Artículo 104. Suspensión y excedencias."
     ]
   ],
   "plenaria": [
@@ -33657,6 +33687,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones de los consejeros."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos relacionados con la información a"
     ]
   ],
   "planos": [
@@ -49323,6 +49359,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-13",
       "Artículo 13. Las Comisiones."
+    ],
+    [
+      "BOE-A-2002-12507",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "plenarios": [
@@ -52221,6 +52263,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de otros vertidos."
     ]
   ],
   "planificaciones": [
@@ -53555,6 +53603,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-69",
       "Artículo 69. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas administrativas de protección."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-64",
+      "Artículo 64. Actualización de las aportaciones."
     ]
   ],
   "playa": [
@@ -54181,6 +54241,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-165",
       "Artículo 165. Modificación de la Ley 12/1999, de 15 de "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-33",
+      "Artículo 33. Limitaciones al consumo."
     ]
   ],
   "plastica": [
@@ -54593,6 +54665,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-62",
+      "Artículo 62. Definición y tipos de infracciones."
     ]
   ],
   "placenta": [
@@ -55827,6 +55905,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. La Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2002-1996",
+      "title2",
+      "art-10",
+      "Artículo 10. El Director Gerente."
     ]
   ],
   "plenipotenciarios": [
@@ -58777,6 +58861,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-91-quater",
       "Artículo 91 quáter. Garantías de la ejecución del plane"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "platica": [
@@ -60407,6 +60497,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-31",
+      "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title2",
+      "art-15",
+      "Artículo 15. Comercios con libertad de horarios."
     ]
   ],
   "pluridisciplinares": [
@@ -65177,6 +65279,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-100",
       "Artículo 100. Contenido."
+    ]
+  ],
+  "pleitas": [
+    [
+      "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

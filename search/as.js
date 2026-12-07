@@ -42121,6 +42121,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-103",
       "Artículo 103. Cuotas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-74",
+      "Artículo 74. Aplicación de excedentes."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-100",
+      "Artículo 100. Normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-101",
+      "Artículo 101. Socios en situación de prueba."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-104",
+      "Artículo 104. Suspensión y excedencias."
     ]
   ],
   "asumiendo": [
@@ -67191,6 +67215,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-33",
       "Artículo 33. Promoción interna."
+    ],
+    [
+      "BOE-A-2002-14084",
+      "title4",
+      "art-21",
+      "Artículo 21. Promoción interna."
     ]
   ],
   "asignen": [
@@ -77115,6 +77145,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y naturaleza del Servicio Andaluz de"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido del acuerdo."
     ]
   ],
   "asamblearios": [
@@ -84633,6 +84669,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-15",
       "Artículo 15. Caracterización de los bienes inmuebles y "
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title7",
+      "art-47",
+      "Artículo 47. Establecimientos de cultivos marinos."
     ]
   ],
   "asistidos": [
@@ -85205,6 +85247,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Artículo 18. El secretario o secretaria."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-29",
+      "Artículo 29. Miembros."
     ]
   ],
   "asegurables": [
@@ -85785,6 +85833,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2002-11417",
+      "title1",
+      "art-33",
+      "Artículo 33. Limitación de apertura a los grupos de dis"
     ]
   ],
   "asimiladas": [
@@ -94651,6 +94705,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-123",
       "Artículo 123. Facultades del Instituto de Fomento de An"
+    ],
+    [
+      "BOE-A-2002-10231",
+      "title1",
+      "art-3",
+      "Artículo 3. Facultades del Instituto."
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-7",
+      "Artículo 7. Facultades."
     ]
   ],
   "ascienda": [
@@ -96735,6 +96801,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-83",
       "Artículo 83. Procedimiento de creación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-80",
+      "Artículo 80. Proyecto de fusión."
     ]
   ],
   "asignarle": [
@@ -97685,6 +97757,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
     ]
   ],
   "asumiendolas": [
@@ -103387,6 +103465,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de las entidades de voluntari"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-100",
+      "Artículo 100. Normas generales."
     ]
   ],
   "aseguraba": [
@@ -111775,6 +111859,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-41",
       "Artículo 41. Incumplimiento de las condiciones esencial"
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligaciones."
     ]
   ],
   "aspiradoras": [
@@ -113387,6 +113477,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro oficial de la flota pesquera anda"
     ]
   ],
   "asesorarle": [
@@ -113517,6 +113613,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-85",
       "Artículo 85. Federaciones."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "asilvestrado": [
@@ -114003,6 +114105,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-14187",
+      "title2",
+      "art-11",
+      "Artículo 11. Necesidad del tratamiento previo."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "asesoraran": [
@@ -114629,6 +114743,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo de Seguridad Ciudadana."
+    ],
+    [
+      "BOE-A-2002-9667",
+      "title5",
+      "art-33",
+      "Artículo 33. Creación."
     ]
   ],
   "asilada": [
@@ -115317,6 +115437,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-53",
       "Artículo 53. Consejo Asesor de Consumo del Principado d"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de las sociedades mercantiles ope"
+    ],
+    [
+      "BOE-A-2002-10338",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "asturianos": [
@@ -118685,6 +118817,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-76",
       "Artículo 76. Cooperativas educacionales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-115",
+      "Artículo 115. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-116",
+      "Artículo 116. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-117",
+      "Artículo 117. Objeto."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title4",
+      "art-144",
+      "Artículo 144. Normas comunes a las Uniones, Federacione"
     ]
   ],
   "asesorias": [
@@ -119439,6 +119613,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-38",
       "Artículo 38. Atención a quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2002-14085",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
     ]
   ],
   "asociando": [
@@ -119483,6 +119663,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-68",
       "Artículo 68. Cooperativas de viviendas."
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title2",
+      "art-108",
+      "Artículo 108. Objeto, ámbito y normas generales."
     ]
   ],
   "asesinato": [
@@ -119913,6 +120099,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2002-9331",
+      "title1",
+      "art-51",
+      "Artículo 51. Responsabilidad."
     ]
   ],
   "asesoran": [

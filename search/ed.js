@@ -13831,6 +13831,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-5",
+      "Artículo 5. De las editoriales."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-6",
+      "Artículo 6. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. De los medios de comunicación y otras medid"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor del Libro."
     ]
   ],
   "editorial": [
@@ -17825,6 +17849,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-15",
       "Artículo 15. Ayudas a la promoción del sector del libro"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-5",
+      "Artículo 5. De las editoriales."
     ]
   ],
   "editoriales": [
@@ -18157,6 +18187,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title2",
+      "art-5",
+      "Artículo 5. De las editoriales."
     ]
   ],
   "editara": [
@@ -20381,6 +20417,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-15",
       "Artículo 15. Vinos con denominación de origen."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido mínimo."
     ]
   ],
   "editadas": [
@@ -20701,6 +20743,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title4",
+      "art-27",
+      "Artículo 27. De las limitaciones a la publicidad."
     ]
   ],
   "educador": [
@@ -21605,6 +21659,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-58",
+      "Artículo 58. Asistencia psicológica y social."
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-36",
+      "Artículo 36. Promoción interna de los funcionarios del "
+    ],
+    [
+      "BOE-A-2002-919",
+      "title3",
+      "art-37",
+      "Artículo 37. Extinción de la escala de guardas forestal"
     ]
   ],
   "ede": [
@@ -22655,6 +22733,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-23",
       "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2002-14188",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "editarse": [
@@ -23965,6 +24049,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-228-bis",
       "Artículo 228 bis. Declaración responsable en materia de"
+    ],
+    [
+      "BOE-A-2002-6232",
+      "title1",
+      "art-6",
+      "Artículo 6. Grandes Establecimientos Comerciales."
     ]
   ],
   "edifico": [
@@ -24401,6 +24491,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
     ]
   ],
   "edu": [
@@ -25611,6 +25707,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-25",
+      "Artículo 25. Aprobación de bases."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del acuerdo."
     ]
   ],
   "edifact": [
@@ -27453,6 +27561,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-76",
       "Artículo 76. Cooperativas educacionales."
+    ],
+    [
+      "BOE-A-2002-8489",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos relacionados con la información a"
     ]
   ],
   "edificatorios": [
@@ -27981,6 +28095,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-23",
       "Artículo 23. Currículos educativos."
+    ],
+    [
+      "BOE-A-2002-9333",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "edifi": [

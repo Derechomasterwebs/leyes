@@ -20741,6 +20741,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title6",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "hemicelulosa": [
@@ -22757,6 +22763,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas de sensibilización."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title10",
+      "art-127",
+      "Artículo 127. Centros y entidades dependientes de la Ag"
     ]
   ],
   "hemorragicas": [

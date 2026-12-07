@@ -4997,6 +4997,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-17",
       "Artículo 17. Actividades."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title2",
+      "art-15",
+      "Artículo 15. Salud Pública."
+    ],
+    [
+      "BOE-A-2002-4375",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones."
     ]
   ],
   "zootecnica": [
@@ -6647,6 +6659,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-915",
+      "title4",
+      "art-44",
+      "Artículo 44. Dispensación."
     ]
   ],
   "zoosanitario": [

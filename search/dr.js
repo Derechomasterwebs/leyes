@@ -1999,6 +1999,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-8",
       "Artículo 8. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2002-8352",
+      "title7",
+      "art-71",
+      "Artículo 71. Clasificación."
     ]
   ],
   "dragados": [
@@ -4291,6 +4297,96 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-114",
       "Artículo 114. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-16",
+      "Artículo 16. Ámbito laboral."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-20",
+      "Artículo 20. Características generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-21",
+      "Artículo 21. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-24",
+      "Artículo 24. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-25",
+      "Artículo 25. De otros centros y servicios."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-26",
+      "Artículo 26. De los requisitos mínimos de los centros d"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title5",
+      "art-42",
+      "Artículo 42. De la Consejería de Sanidad."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title6",
+      "art-47",
+      "Artículo 47. Compromisos presupuestarios."
     ]
   ],
   "droga": [
@@ -4449,6 +4545,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-56",
       "Artículo 56. Consumo de drogas, estupefacientes y susta"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "drv": [
@@ -4921,6 +5023,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-55",
       "Artículo 55. Competencias de las Diputaciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2002-2513",
+      "title3",
+      "art-17",
+      "Artículo 17. Centros específicos para menores y jóvenes"
     ]
   ],
   "drogadiccion": [
@@ -5267,6 +5399,90 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-27",
       "Artículo 27. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-13",
+      "Artículo 13. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-16",
+      "Artículo 16. Ámbito laboral."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-20",
+      "Artículo 20. Características generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-21",
+      "Artículo 21. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-22",
+      "Artículo 22. De los criterios generales."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-23",
+      "Artículo 23. De la integración social."
+    ],
+    [
+      "BOE-A-2002-14844",
+      "title3",
+      "art-24",
+      "Artículo 24. Definición de centros de asistencia e inte"
     ]
   ],
   "dramaturgia": [
@@ -5365,6 +5581,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2002-8488",
+      "title3",
+      "art-20",
+      "Artículo 20. Regulación de las artes de pesca."
     ]
   ],
   "drenando": [
