@@ -3033,6 +3033,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-44",
       "Artículo 44. Zonas de emergencia cinegética temporal."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de elaboración."
     ]
   ],
   "zonificacion": [
@@ -5481,6 +5487,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-67",
       "Artículo 67. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-43",
+      "Artículo 43. Definición y ayudas."
     ]
   ],
   "zootecnicos": [
@@ -6623,6 +6635,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "zoosanitario": [
@@ -7573,6 +7597,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-32",
+      "Artículo 32. Desinfección, desparasitación y prácticas "
     ]
   ],
   "zoonoticos": [

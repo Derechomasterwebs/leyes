@@ -4931,6 +4931,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-56",
       "Artículo 56. Del aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-11",
+      "Artículo 11. Caudales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "ciudadano": [
@@ -32603,6 +32615,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-35",
+      "Artículo 35. Deberes de los menores."
     ]
   ],
   "civica": [
@@ -47593,6 +47611,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "cif": [
@@ -48451,6 +48475,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-38",
+      "Artículo 38. Declaración de interés público."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "circuito": [
@@ -49287,6 +49323,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-38",
       "Artículo 38. Sistema de reclamaciones y retirada de pro"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-19",
+      "Artículo 19. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-24",
+      "Artículo 24. Características generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-25",
+      "Artículo 25. Niveles asistenciales."
     ]
   ],
   "circunstanciada": [
@@ -50565,6 +50625,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "cifrada": [
@@ -53757,6 +53823,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-137",
       "Artículo 137. Requisitos para la delimitación de núcleo"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-23",
+      "Artículo 23. Control de las emisiones urbanas no indust"
     ]
   ],
   "circenses": [
@@ -61503,6 +61575,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "ciemat": [
@@ -69445,6 +69523,72 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-51",
       "Artículo 51. Actualización del Plan Medioambiental del "
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "citricos": [
@@ -72523,6 +72667,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "ciberamenaza": [
@@ -73524,6 +73674,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
     ],
     [
       "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
@@ -75403,6 +75559,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "cidas": [
@@ -75475,6 +75637,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "cientificotecnicas": [
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

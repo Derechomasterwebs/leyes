@@ -4009,6 +4009,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-86",
       "Artículo 86. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title2",
+      "art-16",
+      "Artículo 16. Infracciones."
     ]
   ],
   "irregulares": [
@@ -9799,6 +9805,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Irrenunciabilidad de los derechos de los co"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-4",
+      "Artículo 4. Irrenunciabilidad."
     ]
   ],
   "irreducibles": [
@@ -14101,6 +14113,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-59",
       "Artículo 59. Medidas de prevención y lucha contra incen"
+    ]
+  ],
+  "irresistibles": [
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ]
 };

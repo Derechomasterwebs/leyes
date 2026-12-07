@@ -25961,6 +25961,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades de control y certificación."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "ordena": [
@@ -28463,6 +28469,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-24",
       "Artículo 24. Del personal docente y no docente."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de ordenación de los recursos acuático"
     ]
   ],
   "ordenara": [
@@ -53725,6 +53737,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "originen": [
@@ -66881,6 +66899,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Niveles de vibraciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-45",
+      "Artículo 45. Infracciones administrativas."
     ]
   ],
   "ortopedias": [
@@ -79763,6 +79787,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-45",
       "Artículo 45. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones generales para los titulares "
     ]
   ],
   "ordenare": [
@@ -81047,6 +81077,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias y funciones relativas al rendi"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "originando": [
@@ -82229,6 +82265,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-61",
+      "Artículo 61. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "orientativo": [
@@ -83553,6 +83595,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "orientarse": [
@@ -86195,6 +86243,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Control y certificación de las denominacio"
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones del capítulo."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-34",
+      "Artículo 34. Censo electoral."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-35",
+      "Artículo 35. Elección."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "orquestas": [
@@ -86715,6 +86787,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Prohibición de recomendaciones sobre honor"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido."
     ]
   ],
   "origenes": [
@@ -87485,6 +87569,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos especiales de los menores protegi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-108",
+      "Artículo 108. Servicios de mediación."
     ]
   ],
   "orlada": [
@@ -87543,6 +87645,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-73",
       "Artículo 73. Promoción de la formación, investigación, "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "orientan": [
@@ -89791,6 +89899,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "orotava": [
@@ -91191,6 +91305,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-39",
+      "Artículo 39. Cotos de pesca."
     ]
   ],
   "ordenarte": [
@@ -94335,6 +94455,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-46",
       "Artículo 46. Competencias del departamento responsable "
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de ordenación de los recursos acuático"
     ]
   ],
   "organologicas": [
@@ -94835,6 +94961,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-122",
       "Artículo 122. Deberes legales de uso, conservación y re"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-10",
+      "Artículo 10. Control sanitario."
     ]
   ],
   "orografica": [
@@ -95631,6 +95763,38 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Usos permitidos."
+    ]
+  ],
+  "orrios": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ores": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ortilla": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "orcajo": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

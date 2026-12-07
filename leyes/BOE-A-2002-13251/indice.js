@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2002-13251 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2002-13251"] = {
+  "idBoe": "BOE-A-2002-13251",
+  "titulo": "Ley 14/2002, de 10 de junio, de creación del Colegio Profesional de Delineantes de Huesca.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20020610",
+  "fechaPublicacion": "20020705",
+  "fechaVigencia": "20020618",
+  "fechaActualizacionBoe": "20251218T194115Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ar/l/2002/06/10/14",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-13251/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-13251/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-13251/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-13251/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Normativas reguladora.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-13251/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relaciones con la Administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2002-13251/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "epoca": [
@@ -5829,6 +5835,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones del Instituto Asturiano de Preven"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title10",
+      "art-60",
+      "Artículo 60. Investigación, Experimentación y Especiali"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-35",
+      "Artículo 35. La investigación."
     ]
   ],
   "epizootias": [
@@ -6989,6 +7007,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "epidemiologia": [
@@ -7105,6 +7129,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-9",
       "Artículo 9. Desarrollo de la estructura orgánica del In"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title10",
+      "art-60",
+      "Artículo 60. Investigación, Experimentación y Especiali"
     ]
   ],
   "epidemiologico": [
@@ -7371,6 +7401,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-17",
       "Artículo 17. Actividades."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title5",
+      "art-41",
+      "Artículo 41. Contenidos del Plan Regional de Drogas."
     ]
   ],
   "epresa": [
@@ -7921,6 +7957,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-67",
       "Artículo 67. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-11",
+      "Artículo 11. Documentación sanitaria."
     ]
   ],
   "epizootico": [
@@ -8657,6 +8699,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto."
     ]
   ],
   "epizootiologicas": [
@@ -8677,6 +8725,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-30",
+      "Artículo 30. Densidad ganadera."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de vectores y reservorios."
     ]
   ],
   "epidemico": [
@@ -8727,6 +8787,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
     ]
   ],
   "epistolarios": [
@@ -9665,6 +9737,20 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-17",
       "Artículo 17. Centros de depósito de animales."
+    ]
+  ],
+  "epizootiologia": [
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-22",
+      "Artículo 22. Extinción oficial de la enfermedad."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ]
 };

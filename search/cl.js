@@ -3199,6 +3199,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-110",
       "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title3",
+      "art-23",
+      "Artículo 23. Responsabilidades."
     ]
   ],
   "clausulas": [
@@ -17949,6 +17955,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Recursos económicos de la organización col"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-14",
+      "Artículo 14. Entrega de palomos."
     ]
   ],
   "climatica": [

@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-07T05:06:17.826722+00:00",
+  "actualizado": "2026-12-07T06:04:49.584657+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -798931,7 +798931,2105 @@ window.BOE_REMISIONES = {
           }
         ]
       }
+    },
+    "BOE-A-2003-1495": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2003-1495",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2003-1495",
+            "articulo": "art-39-y",
+            "texto": "artículos 39 y"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2003-1495",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2003-1495",
+            "articulo": "art-70",
+            "texto": "artículo 70"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2003-1495",
+            "articulo": "art-70",
+            "texto": "artículo 70"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-1415": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2003-1415",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-1416": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2003-1416",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2003-1416",
+            "articulo": "art-69-d",
+            "texto": "artículo 69 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2003-1416",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-1266": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2003-1266",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2003-1266",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2003-1266",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2003-1266",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-912": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2003-912",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2003-912",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2003-912",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2003-912",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2003-912",
+            "articulo": "art-130",
+            "texto": "artículo 130"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-915": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2003-915",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-613": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2003-613",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-2003-613",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2003-613",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-53-bis": [
+          {
+            "idBoe": "BOE-A-2003-613",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2003-613",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          }
+        ],
+        "art-61": [
+          {
+            "idBoe": "BOE-A-2003-613",
+            "articulo": "art-98-d",
+            "texto": "artículo 98 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2003-613",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-616": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2003-616",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-707": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2003-707",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-771": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2003-771",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2003-771",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-5700": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2003-6500": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2003-6500",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2003-6500",
+            "articulo": "art-39-d",
+            "texto": "artículo 39 d"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2003-6500",
+            "articulo": "art-30-r",
+            "texto": "artículo 30 r"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-6600": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2003-6600",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2003-6600",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-25141": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2002-25141",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2002-25141",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2002-25141",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2002-25141",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2002-25141",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-24536": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-24536",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-24536",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-24537": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-24537",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-24537",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-24540": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-17-f",
+            "texto": "artículo 17 f"
+          },
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-52",
+            "texto": "artículo 52"
+          }
+        ],
+        "art-54": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-52-d",
+            "texto": "artículo 52 d"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-44",
+            "texto": "artículo 44"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2002-24540",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-24156": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-39-bis": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-38-q",
+            "texto": "artículo 38 q"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-28-d",
+            "texto": "artículo 28 d"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-24156",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-23926": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-23926",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-23926",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-23927": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-23927",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-23927",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-23344": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2002-23344",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-22651": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2002-22651",
+            "articulo": "art-96-d",
+            "texto": "artículo 96 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-21675": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-20475": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-20475",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-20475",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-20197": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-19489": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-19378": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-unico": [
+          {
+            "idBoe": "BOE-A-2002-19378",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2002-19378",
+            "articulo": "art-101-d",
+            "texto": "artículo 101 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-19378",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-19381": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          },
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-31-y",
+            "texto": "artículos 31 y"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-129",
+            "texto": "artículo 129"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-44-y",
+            "texto": "artículos 44 y"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-44-y",
+            "texto": "artículos 44 y"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2002-19381",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-18534": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-18104": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-5-a",
+            "texto": "artículo 5 a"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-21-e",
+            "texto": "artículo 21 e"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-47",
+            "texto": "artículos 47"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-54": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-53-y",
+            "texto": "artículos 53 y"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-67",
+            "texto": "artículo 67"
+          }
+        ],
+        "art-57": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-67",
+            "texto": "artículo 67"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2002-18104",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-17588": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-17588",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-17588",
+            "articulo": "art-9",
+            "texto": "artículo\n\n9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-17491": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-17491",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-17491",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-17492": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-17492",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-17492",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-16590": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-102": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-108": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-109": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-102",
+            "texto": "artículo 102"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-103",
+            "texto": "artículo 103"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-104",
+            "texto": "artículo 104"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-107-d",
+            "texto": "artículo 107 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-123": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-32",
+            "texto": "artículos 32"
+          }
+        ],
+        "art-124": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-125": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-8-y",
+            "texto": "artículos 8 y"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-50",
+            "texto": "artículo 50"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-126",
+            "texto": "artículo 126"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-73",
+            "texto": "artículos 73"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-126": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-78-d",
+            "texto": "artículo 78 d"
+          }
+        ],
+        "art-129": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-126-d",
+            "texto": "artículo 126 d"
+          }
+        ],
+        "art-131": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-137": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-112",
+            "texto": "artículo 112"
+          }
+        ],
+        "art-141": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-143": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-140-a",
+            "texto": "artículos 140 a"
+          }
+        ],
+        "art-144": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-145",
+            "texto": "artículo 145"
+          }
+        ],
+        "art-145": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-143-y",
+            "texto": "artículos 143 y"
+          }
+        ],
+        "art-146": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-140-a",
+            "texto": "artículos 140 a"
+          }
+        ],
+        "art-148": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-141",
+            "texto": "artículo 141"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-140-y",
+            "texto": "artículos 140 y"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-142-e",
+            "texto": "artículo 142 e"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-126-d",
+            "texto": "artículo 126 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-46-d",
+            "texto": "artículo 46 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-47-y",
+            "texto": "artículos 47 y"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-55-y",
+            "texto": "artículos 55 y"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-77-y",
+            "texto": "artículos 77 y"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-50",
+            "texto": "artículo 50"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-78",
+            "texto": "artículo 78"
+          }
+        ],
+        "art-54": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-75-d",
+            "texto": "artículo 75 d"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-172",
+            "texto": "artículo 172"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-172",
+            "texto": "artículo 172"
+          }
+        ],
+        "art-57": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-62-p",
+            "texto": "artículo 62 p"
+          }
+        ],
+        "art-58": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-60",
+            "texto": "artículo 60"
+          }
+        ],
+        "art-60": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-62",
+            "texto": "artículo 62"
+          }
+        ],
+        "art-63": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-58",
+            "texto": "artículo 58"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-60-d",
+            "texto": "artículo 60 d"
+          }
+        ],
+        "art-64": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-60",
+            "texto": "artículo 60"
+          }
+        ],
+        "art-67": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-58",
+            "texto": "artículo 58"
+          }
+        ],
+        "art-68": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-62-y",
+            "texto": "artículos 62 y"
+          }
+        ],
+        "art-71": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-64-a",
+            "texto": "artículos 64 a"
+          }
+        ],
+        "art-73": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-78": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-75",
+            "texto": "artículos 75"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-50",
+            "texto": "artículos 50"
+          }
+        ],
+        "art-80": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-78",
+            "texto": "artículo 78"
+          }
+        ],
+        "art-81": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-172",
+            "texto": "artículo 172"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-63-d",
+            "texto": "artículo 63 d"
+          }
+        ],
+        "art-83": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-234-y",
+            "texto": "artículos 234 y"
+          }
+        ],
+        "art-86": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-78",
+            "texto": "artículo 78"
+          }
+        ],
+        "art-87": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-125",
+            "texto": "artículo 125"
+          },
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-72-d",
+            "texto": "artículo 72 d"
+          }
+        ],
+        "art-89": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-173",
+            "texto": "artículo 173"
+          }
+        ],
+        "art-90": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-173-d",
+            "texto": "artículo 173 d"
+          }
+        ],
+        "art-92": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-64-a",
+            "texto": "artículos 64 a"
+          }
+        ],
+        "art-96": [
+          {
+            "idBoe": "BOE-A-2002-16590",
+            "articulo": "art-76",
+            "texto": "artículo 76"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-16627": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-16661": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2002-16661",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2002-16661",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2002-16661",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-16661",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2002-16661",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-16661",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2002-16661",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-15998": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-36-d",
+            "texto": "artículo 36 d"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-137",
+            "texto": "artículo 137"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-6-a",
+            "texto": "artículo 6 a"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          }
+        ],
+        "art-60": [
+          {
+            "idBoe": "BOE-A-2002-15998",
+            "articulo": "art-99-d",
+            "texto": "artículo 99 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-15546": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          },
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2002-15546",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-15890": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2002-15890",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2002-15890",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2002-15890",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2002-15890",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2002-15890",
+            "articulo": "art-13",
+            "texto": "artículos 13"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-15890",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2002-15890",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-15459": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-15544": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-41": [
+          {
+            "idBoe": "BOE-A-2002-15544",
+            "articulo": "art-43-d",
+            "texto": "artículo 43 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-15094": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-unico": [
+          {
+            "idBoe": "BOE-A-2002-15094",
+            "articulo": "art-21-y",
+            "texto": "artículos 21 y"
+          },
+          {
+            "idBoe": "BOE-A-2002-15094",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-11487": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-15-a",
+            "texto": "artículos 15 a"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-18-p",
+            "texto": "artículo 18 p"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-44-y",
+            "texto": "artículos 44 y"
+          },
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-45-d",
+            "texto": "artículo 45 d"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-155-d",
+            "texto": "artículo 155 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-5",
+            "texto": "artículos 5"
+          },
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2002-11487",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-12509": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2002-12509",
+            "articulo": "art-77-y",
+            "texto": "artículos 77 y"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2002-12509",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-12509",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2002-12509",
+            "articulo": "art-7-n",
+            "texto": "artículo 7 n"
+          },
+          {
+            "idBoe": "BOE-A-2002-12509",
+            "articulo": "art-7-c",
+            "texto": "artículo 7 c"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2002-12509",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-10908": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-108",
+            "texto": "artículo 108"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-19-y",
+            "texto": "artículo 19 y"
+          },
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2002-10908",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-13250": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2002-13250",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-13250",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-13251": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-18100": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2002-18100",
+            "articulo": "art-89",
+            "texto": "artículo 89"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2002-18100",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2002-18100",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2002-18100",
+            "articulo": "art-91",
+            "texto": "artículo 91"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-9246": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2002-11820": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2002-11820",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 5373
+  "totalNormasIndexadas": 5423
 };

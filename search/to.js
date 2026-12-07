@@ -9525,6 +9525,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-34",
       "Artículo 34. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title5",
+      "art-46",
+      "Artículo 46. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-50",
+      "Artículo 50. Valoración de la situación de riesgo."
     ]
   ],
   "tomo": [
@@ -22663,6 +22675,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "toxico": [
@@ -23683,6 +23707,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuotas tributarias."
     ]
   ],
   "toponimia": [
@@ -24433,6 +24463,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-41",
       "Artículo 41. Accesos peatonales."
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "torneo": [
@@ -24851,6 +24887,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-35",
       "Artículo 35. Períodos hábiles."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-46",
+      "Artículo 46. Plazos."
     ]
   ],
   "toxicos": [
@@ -25573,6 +25615,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-7",
+      "Artículo 7. Consumo y utilización de determinados produ"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-34",
+      "Artículo 34. Consumo y comercio."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "totalizacion": [
@@ -29753,6 +29813,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores de la calidad del aire."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
     ]
   ],
   "tornilleria": [
@@ -30919,6 +30997,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "toledo": [
@@ -34811,6 +34895,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "tormenta": [
@@ -35251,6 +35341,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-32",
       "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "toleradas": [
@@ -35969,6 +36065,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "touro": [
@@ -37229,6 +37331,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "torrecillas": [
@@ -38065,6 +38179,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-10",
+      "Artículo 10. Control sanitario."
     ]
   ],
   "tocadiscos": [
@@ -38569,6 +38689,46 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "torrelacarcel": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tormon": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "torrico": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "torralbilla": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "torregamones": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

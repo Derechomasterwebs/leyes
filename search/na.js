@@ -9421,6 +9421,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-7",
       "Artículo 7. Mandato de los vocales."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-4",
+      "Artículo 4"
     ]
   ],
   "naviero": [
@@ -14113,6 +14119,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "navegabilidad": [
@@ -18101,6 +18113,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-3",
+      "Artículo 3. Condición de regresado o regresada."
     ]
   ],
   "nacido": [
@@ -23395,6 +23413,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-16",
       "Artículo 16. La Biblioteca de Navarra."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "navarro": [
@@ -24467,6 +24497,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-12",
       "Artículo 12. Constitución de la asociación."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-5",
+      "Artículo 5. Constitución de la asociación."
     ]
   ],
   "nacientes": [
@@ -28057,6 +28093,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la identidad."
     ]
   ],
   "naturalmente": [
@@ -35229,6 +35271,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-83",
       "Artículo 83. Extinción de las autorizaciones y concesio"
+    ]
+  ],
+  "navardun": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -7069,6 +7069,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-46",
       "Artículo 46. Libre elección de canales, neutralidad y p"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios materiales y personales."
     ]
   ],
   "avalista": [
@@ -13189,6 +13195,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-49",
       "Artículo 49. Colaboración con los Servicios de Inspecci"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de urgencia y procedimiento sumari"
     ]
   ],
   "avenidas": [
@@ -16153,6 +16171,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-36",
       "Artículo 36. Colaboración con la inspección de consumo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-60",
+      "Artículo 60. Comprobaciones iniciales e investigación p"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-63",
+      "Artículo 63. Fase de evaluación."
     ]
   ],
   "averiguar": [

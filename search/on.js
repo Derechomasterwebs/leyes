@@ -4319,6 +4319,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-5",
+      "Artículo 5. Calidad del suministro eléctrico."
     ]
   ],
   "onr": [
@@ -6543,6 +6549,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibición de introducciones, repoblacion"
+    ]
+  ],
+  "onsella": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

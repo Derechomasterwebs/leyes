@@ -3489,6 +3489,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "brevedad": [
@@ -9031,6 +9037,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-69",
       "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-23",
+      "Artículo 23. Planes de alerta sanitaria."
     ]
   ],
   "bromo": [

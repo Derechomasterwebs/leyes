@@ -10363,6 +10363,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-92",
       "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "muestreo": [
@@ -13409,6 +13415,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-73",
+      "Artículo 73. Actuaciones complementarias."
     ]
   ],
   "multidisciplinares": [
@@ -28559,6 +28571,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Inspección."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-40",
+      "Artículo 40. Comunicación e información."
     ]
   ],
   "mutua": [
@@ -38653,6 +38671,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-41",
+      "Artículo 41. Efectos acumulativos."
     ]
   ],
   "municipalizacion": [
@@ -41397,6 +41427,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "mutualista": [
@@ -43977,6 +44013,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-55-bis",
       "Artículo 55 bis."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "multiplicada": [
@@ -55163,6 +55205,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-149",
       "Artículo 149. Proyectos de Actuación."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-30",
+      "Artículo 30. Emergencias no catastróficas."
     ]
   ],
   "musculatura": [
@@ -62571,6 +62625,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad del Atlán"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "multifuncional": [
@@ -66172,6 +66232,28 @@ window.BOE_SEARCH_SHARDS["mu"] = {
   "muniesa": [
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "muniellos": [
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ]
+  ],
+  "murero": [
+    [
+      "BOE-A-2002-17492",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

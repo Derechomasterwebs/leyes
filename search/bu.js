@@ -12935,6 +12935,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "burgos": [
@@ -14447,6 +14453,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-31",
       "Artículo 31. Acciones específicas de fomento e impulso."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-109",
+      "Artículo 109. Criterios generales de actuación y normat"
     ]
   ],
   "buzon": [
@@ -15903,6 +15915,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del título III del texto refu"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "bubalus": [
@@ -16565,6 +16583,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-15",
       "Artículo 15. Prevención y atención sanitaria integral."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-18",
+      "Artículo 18. Juventud y Salud."
     ]
   ],
   "built": [
@@ -16955,6 +16979,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "butanol": [
@@ -17281,6 +17311,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bujaraloz": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "buey": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title9",
       "art-145",
       "Artículo 145. Otros supuestos de restablecimiento de la"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "olvido": [
@@ -3749,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "olias": [
@@ -4177,6 +4189,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "olivas": [
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

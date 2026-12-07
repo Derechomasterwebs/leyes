@@ -18691,6 +18691,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-60",
       "Artículo 60. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-54",
+      "Artículo 54. Sanciones."
     ]
   ],
   "laminada": [
@@ -19765,6 +19771,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "labrar": [
@@ -22635,6 +22647,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-14",
+      "Artículo 14. Detención, aislamiento y observación de lo"
     ]
   ],
   "lapiz": [
@@ -22891,6 +22909,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-17",
       "Artículo 17. Uso de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "lacradas": [
@@ -25443,6 +25467,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "lalueza": [
@@ -25451,6 +25481,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "laxina": [
@@ -26619,6 +26655,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "laviana": [
@@ -26819,6 +26861,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-12",
       "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "law": [
@@ -27281,6 +27329,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-22",
+      "Artículo 22. Distancia entre pescadores."
     ]
   ],
   "laboriosidad": [
@@ -27823,6 +27877,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "laxantes": [
@@ -29400,6 +29466,46 @@ window.BOE_SEARCH_SHARDS["la"] = {
   "laspuna": [
     [
       "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "laudinos": [
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "layana": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lascasas": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lagata": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "langa": [
+    [
+      "BOE-A-2002-17492",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

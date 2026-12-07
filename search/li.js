@@ -33505,6 +33505,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-99",
       "Artículo 99. Liquidación."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-30",
+      "Artículo 30. Extinción."
     ]
   ],
   "liquidables": [
@@ -48439,6 +48445,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-39",
       "Artículo 39. Especial protección de los recursos turíst"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-42",
+      "Artículo 42. Trabajos con empleo de maquinaria."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "licitacion": [
@@ -58435,6 +58453,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-38",
       "Artículo 38. Separación obligatoria."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "liberales": [
@@ -65617,6 +65641,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-36",
       "Artículo 36. Derechos sobre los tejidos o muestras biol"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "liquidadoras": [
@@ -69125,6 +69155,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-22",
+      "Artículo 22. Distancia entre pescadores."
     ]
   ],
   "liberacion": [
@@ -74783,6 +74819,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la actuación pública."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "limpio": [
@@ -75655,6 +75703,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-15",
+      "Artículo 15. Transporte de animales."
     ]
   ],
   "ligas": [
@@ -90315,6 +90369,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-41",
       "Artículo 41. Definición general."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "libranza": [
@@ -94329,6 +94389,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "liberalidad": [
@@ -94515,6 +94581,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title4",
+      "art-33",
+      "Artículo 33. Obligaciones de los liquidadores."
     ]
   ],
   "libertada": [
@@ -100355,6 +100427,78 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-14",
       "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "lig": [
@@ -101931,6 +102075,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25. Supuestos de elaboración."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de elaboración."
     ]
   ],
   "limitadora": [
@@ -102593,6 +102743,90 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "lidon": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "liestos": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "litologias": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ]
 };

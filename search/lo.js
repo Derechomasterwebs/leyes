@@ -6877,6 +6877,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Símbolos de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "lotes": [
@@ -12167,6 +12173,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Los servicios de soporte."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Funciones de las escalas y categorías "
     ]
   ],
   "localizarse": [
@@ -13137,6 +13149,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title7",
+      "art-40",
+      "Artículo 40. Recursos."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title7",
+      "art-43",
+      "Artículo 43. Lonjas."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones formales."
     ]
   ],
   "localizados": [
@@ -13727,6 +13775,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-9",
+      "Artículo 9. Red general de vigilancia de la calidad del"
     ]
   ],
   "localizadas": [
@@ -14591,6 +14645,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación de la Administració"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
     ]
   ],
   "logisticas": [
@@ -19563,6 +19623,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-10",
       "Artículo 10. Extinción de la garantía."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto."
     ]
   ],
   "longitud": [
@@ -24105,6 +24171,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuotas tributarias."
     ]
   ],
   "logrono": [
@@ -26269,6 +26347,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitud de aprobación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "logias": [
@@ -29233,6 +29317,70 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "loscuales": [
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento del Consejo Re"
+    ]
+  ],
+  "lobera": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "longas": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "loscorrales": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "loporzano": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "loarre": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lobarre": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "loredo": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

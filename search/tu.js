@@ -17015,6 +17015,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-49",
       "Artículo 49. De la tutela de las personas mayores."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "tudela": [
@@ -18793,6 +18799,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-170",
       "Artículo 170. Fuerza mayor."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "tuneles": [
@@ -19491,6 +19503,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-32",
       "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "turisticas": [
@@ -21559,6 +21577,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-49",
       "Artículo 49. De la tutela de las personas mayores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-10",
+      "Artículo 10. Difusión e información."
     ]
   ],
   "tuteladas": [
@@ -25001,6 +25025,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-3",
+      "Artículo 3. Condición de regresado o regresada."
     ]
   ],
   "tutelante": [
@@ -29357,6 +29387,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "tupidos": [

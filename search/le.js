@@ -793,6 +793,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-47",
       "Artículo 47. Lealtad y veracidad en la aportación de da"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "lecho": [
@@ -1263,6 +1269,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-11",
+      "Artículo 11. Caudales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "les": [
@@ -16201,6 +16219,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Conciliación de la vida personal, familiar "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-17",
+      "Artículo 17. Juventud y Deporte."
     ]
   ],
   "lectiva": [
@@ -32331,6 +32355,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Asignación mensual."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-4",
+      "Artículo 4"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title2",
+      "art-9",
+      "Artículo 9. De las competencias en materia de Juventud "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title2",
+      "art-10",
+      "Artículo 10. De las competencias en materia de Juventud"
     ]
   ],
   "legitimos": [
@@ -36249,6 +36291,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-36",
       "Artículo 36. Contabilidad."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen administrativo, financiero y conta"
     ]
   ],
   "lege": [
@@ -37209,6 +37257,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-67",
       "Artículo 67. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "levantandose": [
@@ -40865,6 +40919,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-83",
       "Artículo 83. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title11",
+      "art-65",
+      "Artículo 65. Competencia y procedimiento."
     ]
   ],
   "letrada": [
@@ -45555,6 +45615,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones en materia de normalización, "
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen disciplinario."
     ]
   ],
   "lesionen": [
@@ -51657,6 +51729,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-96",
       "Artículo 96. De las sanciones a explotaciones industria"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-11",
+      "Artículo 11. Caudales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "levantarla": [
@@ -54719,6 +54803,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "legitiman": [
@@ -55395,6 +55539,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-26",
       "Artículo 26. Combatir el acoso y favorecer la visibilid"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-17",
+      "Artículo 17. El Plan de Estadística de las Illes Balear"
     ]
   ],
   "legatario": [
@@ -57981,6 +58131,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-16",
+      "Artículo 16. Información en materia de precios."
     ]
   ],
   "lenguajes": [
@@ -61357,6 +61513,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-59",
+      "Artículo 59. Obligación de reponer."
     ]
   ],
   "legalizarse": [
@@ -61455,6 +61617,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-36",
       "Artículo 36. Contabilidad."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen administrativo, financiero y conta"
     ]
   ],
   "levantes": [
@@ -62287,6 +62455,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "lechones": [
@@ -62837,6 +63011,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "lema": [
@@ -65179,6 +65359,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "legitimarse": [
@@ -68711,6 +68897,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-22",
       "Artículo 22. Los agentes castellanos y leoneses de la c"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title2",
+      "art-9",
+      "Artículo 9. De las competencias en materia de Juventud "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-13",
+      "Artículo 13. Juventud y Empleo."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-14",
+      "Artículo 14. Juventud y Vivienda."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-15",
+      "Artículo 15. Juventud y Educación."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-18",
+      "Artículo 18. Juventud y Salud."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-20",
+      "Artículo 20. Juventud y Medio Ambiente."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-23",
+      "Artículo 23. Concepto de formación juvenil."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-56",
+      "Artículo 56. Definición."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "leonesa": [
@@ -68893,6 +69133,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-29",
       "Artículo 29. Fomento de la cooperación al desarrollo en"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "lesionare": [
@@ -71465,6 +71711,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-28",
       "Artículo 28. Comunidades castellanas y leonesas asentad"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos."
     ]
   ],
   "lease": [
@@ -71845,6 +72103,38 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "lerda": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "letux": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lecera": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lecinena": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

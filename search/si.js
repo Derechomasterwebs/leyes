@@ -36953,6 +36953,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-13",
       "Artículo 13. Dictámenes."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-32",
+      "Artículo 32. Desinfección, desparasitación y prácticas "
     ]
   ],
   "sindicato": [
@@ -46267,6 +46273,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. El Presidente."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos."
     ]
   ],
   "similares": [
@@ -60125,6 +60137,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsables de la percepción de las tasas."
     ]
   ],
   "silvicultura": [
@@ -77835,6 +77853,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36. Servicios de capacitación sociolaboral."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones en materia de transacciones c"
     ]
   ],
   "singularizada": [
@@ -81985,6 +82009,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-131",
       "Artículo 131. Financiación y ejecución del Programa."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title1",
+      "art-3",
+      "Artículo 3. Archivos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-11",
+      "Artículo 11. Integración en el Sistema de Archivos de C"
     ]
   ],
   "significa": [
@@ -87681,6 +87717,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sito": [
@@ -88601,6 +88643,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-29",
       "Artículo 29. De la publicidad de los resultados."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-23",
+      "Artículo 23. Los resultados."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-24",
+      "Artículo 24. Carácter oficial."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-25",
+      "Artículo 25. Difusión de resultados sintéticos."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de los resultados sintéticos y "
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-38",
+      "Artículo 38. Unidades estadísticas de las Consejerías."
     ]
   ],
   "simplificadas": [
@@ -89341,6 +89413,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "sincrona": [
@@ -91507,6 +91585,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-19",
       "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-18",
+      "Artículo 18. Juventud y Salud."
     ]
   ],
   "sincronizacion": [
@@ -93783,6 +93867,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Usos autorizables con carácter general."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "siguiera": [
@@ -94853,6 +94943,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "sistematizar": [
@@ -96123,6 +96219,96 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "silicatos": [
@@ -96855,6 +97041,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-11",
+      "Artículo 11. Evaluación de la planificación. Simulacros"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "sidere": [
@@ -99007,6 +99211,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-23",
       "Artículo 23. Planes acústicos de acción municipal. Obje"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-21",
+      "Artículo 21. Objeto de los planes acústicos municipales"
     ]
   ],
   "siniestrada": [
@@ -100087,6 +100297,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-50",
+      "Artículo 50. Condiciones de circulación."
     ]
   ],
   "situarlo": [
@@ -100113,6 +100329,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-25",
       "Artículo 25. Supuestos de elaboración."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de elaboración."
     ]
   ],
   "significan": [
@@ -100279,6 +100501,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-21",
+      "Artículo 21. Juventud y Medio Rural."
     ]
   ],
   "sistematizadas": [
@@ -102439,6 +102667,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "siniestrales": [
@@ -106187,6 +106421,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "singularizador": [
@@ -106216,6 +106456,50 @@ window.BOE_SEARCH_SHARDS["si"] = {
   "singra": [
     [
       "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sietamo": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sietemo": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sirma": [
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-8",
+      "Artículo 8. Componentes."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias."
+    ]
+  ],
+  "sijena": [
+    [
+      "BOE-A-2002-17491",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

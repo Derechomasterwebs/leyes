@@ -27317,6 +27317,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-57",
+      "Artículo 57. Responsabilidad de padres o tutores y empr"
     ]
   ],
   "empresarios": [
@@ -43681,6 +43687,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-5",
+      "Artículo 5. De los destinatarios."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "embriaguez": [
@@ -48479,6 +48497,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-48",
       "Artículo 48. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "emitan": [
@@ -56969,6 +56993,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-9",
+      "Artículo 9. Red general de vigilancia de la calidad del"
     ]
   ],
   "embargables": [
@@ -63733,6 +63763,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-122",
       "Artículo 122. Procedimientos de gestión coordinada."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-36",
+      "Artículo 36. Impugnación de las resoluciones de acceso "
     ]
   ],
   "emano": [
@@ -64789,6 +64825,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-20",
       "Artículo 20. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "emprestitos": [
@@ -71435,6 +71477,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales y planes específicos."
     ]
   ],
   "emitiera": [
@@ -72343,6 +72391,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-44",
       "Artículo 44. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos especiales de los menores protegi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-95",
+      "Artículo 95. Concepto y contenido del acogimiento resid"
     ]
   ],
   "emblemas": [
@@ -78809,6 +78869,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-106",
       "Artículo 106. Modificación del artículo 9 de la 25/2002"
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title3",
+      "art-9",
+      "Artículo 9. Prestación económica."
     ]
   ],
   "embargantes": [
@@ -79621,6 +79687,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos personales."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-5",
+      "Artículo 5. Constitución de la asociación."
     ]
   ],
   "emplazando": [
@@ -81601,6 +81679,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos."
     ]
   ],
   "emprendidas": [
@@ -82369,6 +82453,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de acción positiva para la promoci"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-18",
+      "Artículo 18. Juventud y Salud."
     ]
   ],
   "emigracion": [
@@ -85443,6 +85533,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación del artículo 29 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "emolumentos": [
@@ -86461,6 +86557,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-31",
+      "Artículo 31. Concepto."
     ]
   ],
   "embriones": [
@@ -86809,6 +86911,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title4",
+      "art-10",
+      "Artículo 10. Agencia de Migraciones de Cataluña."
     ]
   ],
   "emigraron": [
@@ -87145,6 +87253,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuotas tributarias."
     ]
   ],
   "embalsamamiento": [
@@ -91043,6 +91157,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Capacidad para otorgar la declaración."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-51",
+      "Artículo 51. Normas generales de procedimiento para la "
     ]
   ],
   "emues": [
@@ -91951,6 +92071,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-45",
+      "Artículo 45. Régimen disciplinario."
     ]
   ],
   "emission": [
@@ -93271,6 +93397,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-24",
+      "Artículo 24. Presas y escalas."
     ]
   ],
   "emulsibilidad": [
@@ -93547,6 +93679,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación del artículo 3 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-3",
+      "Artículo 3. Condición de regresado o regresada."
     ]
   ],
   "emanase": [
@@ -93755,6 +93893,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ]
+  ],
+  "embocaduras": [
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ]
 };

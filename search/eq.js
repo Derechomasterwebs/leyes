@@ -6049,6 +6049,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos del sistema universi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title7",
+      "art-131",
+      "Artículo 131. Entidades colaboradoras de carácter priva"
     ]
   ],
   "equidad": [
@@ -7401,6 +7407,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-187",
       "Artículo 187. Modificación de la disposición adicional "
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title3",
+      "art-9",
+      "Artículo 9. Prestación económica."
     ]
   ],
   "eqar": [
@@ -9141,6 +9153,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-18",
+      "Artículo 18. Impulso a la equiparación de los derechos "
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-19",
+      "Artículo 19. Equiparación en materia de vivienda públic"
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-20",
+      "Artículo 20. Equiparación fiscal y tributaria."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-21",
+      "Artículo 21. Equiparación a la función pública."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-22",
+      "Artículo 22. Equiparación al matrimonio."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
     ]
   ],
   "equivalentes": [
@@ -15839,6 +15887,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen de prestaciones sociales."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-19",
+      "Artículo 19. Equiparación en materia de vivienda públic"
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-21",
+      "Artículo 21. Equiparación a la función pública."
     ]
   ],
   "equipararse": [
@@ -18867,6 +18927,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-54",
       "Artículo 54. Especialidad de las zonas singulares."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "equitativos": [
@@ -19267,6 +19339,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-18",
       "Artículo 18. Equiparación fiscal y tributaria."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-20",
+      "Artículo 20. Equiparación fiscal y tributaria."
     ]
   ],
   "equiparados": [
@@ -19847,6 +19925,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-19",
       "Artículo 19. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-22",
+      "Artículo 22. Equiparación al matrimonio."
     ]
   ],
   "equiparen": [

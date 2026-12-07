@@ -10069,6 +10069,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
     ]
   ],
   "atender": [
@@ -18039,6 +18045,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-9",
       "Artículo 9. Adaptación del planeamiento al texto refund"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-19",
+      "Artículo 19. Espacios y lugares públicos de información"
     ]
   ],
   "atribuiran": [
@@ -18665,6 +18677,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "atribuira": [
@@ -26029,6 +26047,90 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistemas de control y medida."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-24",
+      "Artículo 24. Control de las actividades de transporte."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de Protección del Ambiente Atmosféri"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-29",
+      "Artículo 29. Otros instrumentos de gestión."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-32",
+      "Artículo 32. Planificación sectorial y protección integ"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-34",
+      "Artículo 34. Informe anual sobre el estado del ambiente"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-37",
+      "Artículo 37. Administración Pública de la Xunta de Gali"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-39",
+      "Artículo 39. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-42",
+      "Artículo 42. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-45",
+      "Artículo 45. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-46",
+      "Artículo 46. Medidas cautelares."
     ]
   ],
   "atestigua": [
@@ -44387,6 +44489,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-17",
       "Artículo 17. Delegaciones y apoderamientos."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-14",
+      "Artículo 14. Delegaciones y apoderamientos."
     ]
   ],
   "atendiere": [
@@ -45253,6 +45361,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-32",
+      "Artículo 32. Planificación sectorial y protección integ"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-37",
+      "Artículo 37. Administración Pública de la Xunta de Gali"
     ]
   ],
   "atenderlo": [
@@ -47153,6 +47285,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Coordinación interdepartamental."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "atraiga": [
@@ -47609,6 +47747,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-18",
       "Artículo 18. Inventario Forestal del Principado de Astu"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-34",
+      "Artículo 34. Consumo y comercio."
     ]
   ],
   "atendiendose": [
@@ -47719,6 +47869,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-176",
       "Artículo 176. Ejecución forzosa. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-145",
+      "Artículo 145. Graduación de las sanciones."
     ]
   ],
   "atributo": [
@@ -51787,6 +51943,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-44",
       "Artículo 44. Obligaciones de la ciudadanía en las actua"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "atenderla": [
@@ -53829,6 +53991,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-105",
       "Artículo 105. Supuestos de ejercicio de la guarda."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos especiales de los menores protegi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-85",
+      "Artículo 85. Ejercicio de la guarda como modalidad de p"
     ]
   ],
   "atanen": [
@@ -54695,6 +54869,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la instalación o actividad"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-12",
+      "Artículo 12. Mapa de cargas y niveles críticos de Galic"
     ]
   ],
   "atomos": [
@@ -57163,6 +57343,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspección y sanción."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "atravesarlos": [
@@ -57293,6 +57479,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-771",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen personal."
     ]
   ],
   "atendiendole": [
@@ -58693,6 +58885,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atomizacion": [
@@ -58785,6 +58983,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ]
+  ],
+  "atea": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

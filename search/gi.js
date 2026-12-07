@@ -3295,6 +3295,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-9",
       "Artículo 9. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title4",
+      "art-24",
+      "Artículo 24. Constitución y composición de las federaci"
     ]
   ],
   "giran": [

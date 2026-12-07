@@ -21147,6 +21147,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-33",
       "Artículo 33. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los consumidores"
     ]
   ],
   "veracidad": [
@@ -50583,6 +50589,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de las actividades turíst"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "vencimientos": [
@@ -58319,6 +58331,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Información asistencial."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-58",
+      "Artículo 58. Iniciación del procedimiento."
     ]
   ],
   "vencida": [
@@ -62769,6 +62787,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-46",
       "Artículo 46. Fomento de la igualdad en el ámbito de la "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas para favorecer la movilidad geográ"
     ]
   ],
   "verbal": [
@@ -72187,6 +72211,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciativa."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-14",
+      "Artículo 14. Titulares."
     ]
   ],
   "vertederos": [
@@ -75115,6 +75151,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonas de especial protección."
     ]
   ],
   "verdad": [
@@ -78067,6 +78109,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-172",
       "Artículo 172. Proyecto de Actuación."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-17",
+      "Artículo 17. El Plan de Estadística de las Illes Balear"
     ]
   ],
   "vecindario": [
@@ -88085,6 +88133,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-41",
+      "Artículo 41. Instalaciones acogidas al ámbito de aplica"
     ]
   ],
   "verazmente": [
@@ -93681,6 +93735,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Trazabilidad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de urgencia y procedimiento sumari"
     ]
   ],
   "verla": [
@@ -94095,6 +94155,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-34",
+      "Artículo 34. Certificados de aislamiento acústico."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
     ]
   ],
   "venideras": [
@@ -94479,6 +94551,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Análisis del riesgo."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de vectores y reservorios."
     ]
   ],
   "venciese": [
@@ -96559,6 +96637,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-74",
       "Artículo 74. Centros de ejecución penal."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la protección de la salud."
     ]
   ],
   "vertidas": [
@@ -96693,6 +96777,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "vedas": [
@@ -99317,6 +99407,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Inspección, vigilancia y control."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuación inspectora."
     ]
   ],
   "vease": [
@@ -102397,6 +102493,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-34",
       "Artículo 34. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-52",
+      "Artículo 52. Libro de Registro de Tratamientos."
     ]
   ],
   "vertebrado": [
@@ -106247,6 +106349,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-28",
       "Artículo 28. De los vedados de pesca."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-37",
+      "Artículo 37. Zonas de régimen especial."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-38",
+      "Artículo 38. Vedados de pesca."
     ]
   ],
   "venganza": [
@@ -106881,6 +106995,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-33",
       "Artículo 33. Principios fundamentales del sistema de va"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-16",
+      "Artículo 16. Especies objeto de pesca."
     ]
   ],
   "vertebral": [
@@ -107947,6 +108067,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vegadeo": [
@@ -108633,6 +108759,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes técnicos de gestión."
     ]
   ],
   "vecindarios": [
@@ -109027,6 +109159,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonas de especial protección."
     ]
   ],
   "veci": [
@@ -110253,6 +110391,38 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "vellida": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "veguillas": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vencillon": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vensillo": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

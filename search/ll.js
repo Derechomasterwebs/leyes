@@ -14401,6 +14401,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-66",
+      "Artículo 66. Plan de Caso."
     ]
   ],
   "llegasen": [
@@ -21845,6 +21851,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-27",
+      "Artículo 27. Los servicios operativos."
     ]
   ],
   "llamando": [
@@ -23483,6 +23501,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación para la igualdad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-36",
+      "Artículo 36. Carácter prioritario de la prevención."
     ]
   ],
   "llevare": [
@@ -27211,6 +27235,66 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "llubi": [
@@ -28981,6 +29065,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "llevandolas": [
@@ -30445,6 +30547,78 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "llimiana": [
@@ -30783,6 +30957,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "llevandolo": [
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ]
 };

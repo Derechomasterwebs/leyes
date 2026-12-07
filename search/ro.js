@@ -3725,6 +3725,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "rotulaciones": [
@@ -8137,6 +8143,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "rodadura": [
@@ -8331,6 +8343,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "rodante": [
@@ -9601,6 +9619,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-136",
       "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido de los planes acústicos municipa"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-52",
+      "Artículo 52. Control de ruidos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "rotulo": [
@@ -10595,6 +10637,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "rodeara": [
@@ -16770,6 +16818,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
   "rodenas": [
     [
       "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "robres": [
+    [
+      "BOE-A-2002-17491",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

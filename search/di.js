@@ -12015,6 +12015,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Proyectos de ampliación de puertos e insta"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-24",
+      "Artículo 24. Presas y escalas."
     ]
   ],
   "director": [
@@ -21451,6 +21457,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. Funcionamiento del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los consumidores"
     ]
   ],
   "directivos": [
@@ -85131,6 +85143,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "diferenciando": [
@@ -88307,6 +88325,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento, atención y apoyo."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title7",
+      "art-40",
+      "Artículo 40. Recursos."
     ]
   ],
   "disponga": [
@@ -90689,6 +90713,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-24",
       "Artículo 24. Acceso a documentos privados."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-52",
+      "Artículo 52. Intervención administrativa."
     ]
   ],
   "discriminadas": [
@@ -99889,6 +99919,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-11",
       "Artículo 11. Fomento del crecimiento compacto."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "discriminar": [
@@ -108089,6 +108125,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-32",
       "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
     ]
   ],
   "dividir": [
@@ -109203,6 +109257,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-46",
       "Artículo 46. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-21",
+      "Artículo 21. Declaración oficial de la enfermedad."
     ]
   ],
   "divorcio": [
@@ -120773,6 +120839,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-31",
       "Artículo 31. Derechos de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-6",
+      "Artículo 6. Idioma."
     ]
   ],
   "distribuira": [
@@ -128755,6 +128839,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-6",
+      "Artículo 6. Clases de archivos públicos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-20",
+      "Artículo 20. Archivos que integran el subsistema."
     ]
   ],
   "discrepen": [
@@ -138281,6 +138377,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-33",
       "Artículo 33. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-22",
+      "Artículo 22. Excepciones del secreto estadístico."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-11",
+      "Artículo 11. Datos no amparados por la aplicación del s"
     ]
   ],
   "diecinueve": [
@@ -142071,6 +142185,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-45",
       "Artículo 45. Junta Arbitral del Transporte de Navarra."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "diputacion": [
@@ -146359,6 +146479,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Disolución de la pareja de hecho."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title3",
+      "art-12",
+      "Artículo 12. Disolución."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-3",
+      "Artículo 3. Estatutos."
     ]
   ],
   "discurra": [
@@ -148315,6 +148447,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-19",
       "Artículo 19. Emisión de dictámenes."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos especiales de los menores protegi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de urgencia y procedimiento sumari"
     ]
   ],
   "dificulta": [
@@ -148847,6 +148991,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de corresponsabilidad y colaborac"
     ]
   ],
   "diari": [
@@ -150653,6 +150803,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-9",
       "Artículo 9. Función consultiva."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-16",
+      "Artículo 16. Comisión Calificadora de Documentos de Cas"
     ]
   ],
   "dictaminadoras": [
@@ -157573,6 +157735,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-28",
       "Artículo 28. Artesanía alimentaria."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-103",
+      "Artículo 103. Promoción, información y formación de los"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-104",
+      "Artículo 104. Valoración y selección de los solicitante"
     ]
   ],
   "diligencias": [
@@ -166285,6 +166459,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-16",
       "Artículo 16. Difusión de la investigación científica, d"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-18",
+      "Artículo 18. Notificación obligatoria."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes periódicos sobre la situación de "
     ]
   ],
   "diferidas": [
@@ -169229,6 +169415,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Área de interés arqueológico."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "diariamente": [
@@ -172165,6 +172357,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-26",
       "Artículo 26. Publicidad dirigida a menores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "distinguir": [
@@ -177105,6 +177303,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. De la difusión y publicidad."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de las estadísticas oficiales."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-13",
+      "Artículo 13. Difusión estadística."
     ]
   ],
   "distorsion": [
@@ -177421,6 +177631,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Principio de corresponsabilidad y colaborac"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de corresponsabilidad y colaborac"
     ]
   ],
   "dicto": [
@@ -185639,6 +185855,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "dispusiera": [
@@ -190857,6 +191079,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-36",
+      "Artículo 36. La evaluación."
     ]
   ],
   "disfunciones": [
@@ -195913,6 +196141,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-44",
+      "Artículo 44. Segunda actividad por disminución de aptit"
     ]
   ],
   "distribuyan": [
@@ -198719,6 +198953,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-19",
       "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y chapas, y su regist"
     ]
   ],
   "dineraria": [
@@ -205809,6 +206049,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-74",
       "Artículo 74. Disolución."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title4",
+      "art-31",
+      "Artículo 31. Modos de disolución."
     ]
   ],
   "diputadas": [
@@ -211137,6 +211383,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-40",
+      "Artículo 40. Promoción del asociacionismo y de la parti"
     ]
   ],
   "disciplinariamente": [
@@ -216619,6 +216871,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-134",
       "Artículo 134. Subvenciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al libre y pleno desarrollo de la "
     ]
   ],
   "disciplinarios": [
@@ -219907,6 +220165,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-75",
       "Artículo 75. Derechos de los profesionales de los centr"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-12",
+      "Artículo 12. Reserva de admisión."
     ]
   ],
   "distribuido": [
@@ -221407,6 +221671,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Ejercicio de la Participación."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title3",
+      "art-31",
+      "Artículo 31. Personal inspector."
     ]
   ],
   "disfrutarla": [
@@ -222743,6 +223013,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-114",
       "Artículo 114. Suelo urbano consolidado y no consolidado"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-37",
+      "Artículo 37. Zonas de régimen especial."
     ]
   ],
   "disponiendose": [
@@ -222805,6 +223081,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas generales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-61",
+      "Artículo 61. Archivo o continuación de las actuaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de urgencia y procedimiento sumari"
     ]
   ],
   "divisiones": [
@@ -229531,6 +229819,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Elaboración del Plan estratégico de juventu"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de ordenación de los recursos acuático"
     ]
   ],
   "difusora": [
@@ -232537,6 +232837,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-19",
       "Artículo 19. Disolución de la asociación."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title4",
+      "art-30",
+      "Artículo 30. Disolución."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-72",
+      "Artículo 72. De los órganos y disolución de los consejo"
     ]
   ],
   "distinguen": [
@@ -240587,6 +240899,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación parcial de la Ley 1/1986, de "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-26",
+      "Artículo 26. Mapas acústicos."
     ]
   ],
   "dictaminado": [
@@ -245331,6 +245649,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-10",
+      "Artículo 10. Difusión e información."
     ]
   ],
   "discrepara": [
@@ -248235,6 +248559,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Grado de implantación significativo en Anda"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-32",
+      "Artículo 32. Del sistema estadístico de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-29",
+      "Artículo 29. El sistema estadístico de las Illes Balear"
     ]
   ],
   "diga": [
@@ -248443,6 +248779,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-131",
       "Artículo 131. Sociedades cooperativas de trabajo asocia"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "digestion": [
@@ -256077,6 +256419,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-129",
       "Artículo 129. Usos industriales."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones generales de las empresas dist"
     ]
   ],
   "diferenciandose": [
@@ -259391,6 +259739,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "dificultan": [
@@ -259795,6 +260149,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Diseño, elaboración y difusión de campañas."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición de las actuaciones."
     ]
   ],
   "distinguirse": [
@@ -262473,6 +262833,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-35",
       "Artículo 35. Funciones de los Servicios Sociales especi"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
     ]
   ],
   "diplom": [
@@ -263845,6 +264211,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-23",
       "Artículo 23. Condiciones de acceso y visita."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "discutidos": [
@@ -266053,6 +266425,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-29-bis",
       "Artículo 29 bis. Establecimientos y actividades de inte"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "didactica": [
@@ -267193,6 +267571,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Ejercicio de la mediación."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "diplomaturas": [
@@ -268355,6 +268739,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-17",
       "Artículo 17. Bonificaciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-15",
+      "Artículo 15. Situación de alerta atmosférica."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-17",
+      "Artículo 17. Inventario de las fuentes de emisión."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-22",
+      "Artículo 22. Emisiones fugitivas y difusas en operacion"
     ]
   ],
   "divulgativos": [
@@ -268639,6 +269053,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones y programas."
     ]
   ],
   "discurso": [
@@ -270405,6 +270825,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de acción positiva en favor de la "
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones y programas."
     ]
   ],
   "disenadas": [
@@ -272007,6 +272433,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. El Plan Estratégico Plurianual Regional y C"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-20",
+      "Artículo 20. Concepto."
     ]
   ],
   "discapacitadas": [
@@ -272625,6 +273057,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "dirimirlo": [
@@ -272877,6 +273315,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-96",
       "Artículo 96. Excepciones al régimen general de protecci"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-38",
+      "Artículo 38. Contraprestaciones económicas."
     ]
   ],
   "difunda": [
@@ -273101,6 +273545,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-30",
       "Artículo 30. Liquidación y extinción."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho a la información sobre la calidad "
     ]
   ],
   "dismenorrea": [
@@ -274413,6 +274863,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-90",
       "Artículo 90. Organización de los centros de acogimiento"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-97",
+      "Artículo 97. Tipos, requisitos y características genera"
     ]
   ],
   "dinamizadoras": [
@@ -275191,6 +275647,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-16",
       "Artículo 16. Prohibición de recomendaciones sobre honor"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes especiales y planes específicos."
     ]
   ],
   "diversificar": [
@@ -278359,6 +278821,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
     ]
   ],
   "diferimiento": [
@@ -278759,6 +279233,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "disfrutada": [
@@ -278989,6 +279469,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-17",
       "Artículo 17. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-41",
+      "Artículo 41. Medidas de apoyo económico."
     ]
   ],
   "diferira": [
@@ -281419,6 +281905,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. La Red de Carreteras del Principado de Astu"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-16",
+      "Artículo 16. Especies objeto de pesca."
     ]
   ],
   "disa": [
@@ -282259,6 +282751,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-7",
+      "Artículo 7. Consumo y utilización de determinados produ"
     ]
   ],
   "diocesanos": [
@@ -283255,6 +283753,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-87",
       "Artículo 87. Prescripción de las infracciones y caducid"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripción y caducidad."
     ]
   ],
   "dih": [
@@ -286439,6 +286943,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-12",
+      "Artículo 12. Información a los ciudadanos."
     ]
   ],
   "discutan": [
@@ -288053,6 +288563,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-10",
+      "Artículo 10. Difusión e información."
     ]
   ],
   "distracciones": [
@@ -289597,6 +290113,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-24",
+      "Artículo 24. Características generales."
     ]
   ],
   "disfruto": [
@@ -291043,6 +291565,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "dispersantes": [
@@ -292073,6 +292619,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
     ]
   ],
   "diurnos": [
@@ -292199,6 +292751,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-63",
+      "Artículo 63. Personas responsables."
     ]
   ],
   "diferenciarlo": [
@@ -293495,6 +294053,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-11",
+      "Artículo 11. Compatibilización con aves."
     ]
   ],
   "die": [
@@ -293573,6 +294137,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-61",
       "Artículo 61. Distancias de explotaciones ganaderas porc"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "dicireg": [
@@ -294073,6 +294643,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-108",
+      "Artículo 108. Servicios de mediación."
     ]
   ],
   "diligenciara": [
@@ -294471,6 +295047,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-14",
       "Artículo 14. Tramitación de la proposición de Ley."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-44",
+      "Artículo 44. Segunda actividad por disminución de aptit"
     ]
   ],
   "dificultarle": [
@@ -295033,6 +295615,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-49",
+      "Artículo 49. Registro Oficial de Centros."
     ]
   ],
   "dilatados": [
@@ -295489,6 +296077,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal de los archivos públicos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title5",
+      "art-51",
+      "Artículo 51. Clasificación de las infracciones."
     ]
   ],
   "diligentes": [
@@ -297105,6 +297705,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-21",
+      "Artículo 21. Declaración oficial de la enfermedad."
     ]
   ],
   "diligenciando": [
@@ -304591,6 +305197,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-62",
       "Artículo 62. Documentos refundidos de planeamiento."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-52",
+      "Artículo 52. Libro de Registro de Tratamientos."
     ]
   ],
   "digitalizarlos": [
@@ -305235,6 +305847,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-26",
       "Artículo 26. Recursos contra resoluciones."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "discutirlas": [
@@ -305621,6 +306251,26 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ]
+  ],
+  "difusible": [
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-13",
+      "Artículo 13. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-14",
+      "Artículo 14. Detención, aislamiento y observación de lo"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-31",
+      "Artículo 31. Acceso a pastos de aprovechamiento común."
     ]
   ]
 };

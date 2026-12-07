@@ -47083,6 +47083,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-38",
+      "Artículo 38. Unidades estadísticas de las Consejerías."
     ]
   ],
   "formadas": [
@@ -50981,6 +50987,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-38",
       "Artículo 38. Supuestos de inadmisión de quejas y solici"
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "fomente": [
@@ -56018,6 +56030,66 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-13250",
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
@@ -66261,6 +66333,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-73",
       "Artículo 73. Créditos de compromiso."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-3",
+      "Artículo 3. Estatutos."
     ]
   ],
   "fotolito": [
@@ -67105,6 +67183,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-13",
       "Artículo 13. Ratificación de las actuaciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-81",
+      "Artículo 81. Documentación de la inspección."
     ]
   ],
   "forzoso": [
@@ -70247,6 +70331,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-15",
+      "Artículo 15. Acreditación."
     ]
   ],
   "formulase": [
@@ -76977,6 +77067,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-25",
       "Artículo 25. Participación de las universidades y otras"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-24",
+      "Artículo 24. La Red de Formación Juvenil de Castilla y "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-25",
+      "Artículo 25. Titulaciones en materia de formación juven"
     ]
   ],
   "fotogrametria": [
@@ -77955,6 +78057,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-9",
+      "Artículo 9. Red general de vigilancia de la calidad del"
     ]
   ],
   "fotovoltaicas": [
@@ -81285,6 +81393,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión, procedimiento de concesión y pago."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-16",
+      "Artículo 16. Juego patológico."
     ]
   ],
   "forrajes": [
@@ -83599,6 +83713,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-56",
       "Artículo 56. Objetivos generales del planeamiento urban"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-12",
+      "Artículo 12. Mapa de cargas y niveles críticos de Galic"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-15",
+      "Artículo 15. Situación de alerta atmosférica."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-22",
+      "Artículo 22. Emisiones fugitivas y difusas en operacion"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-53",
+      "Artículo 53. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-33",
+      "Artículo 33. Acciones complementarias en extinción de f"
     ]
   ],
   "foco": [
@@ -84153,6 +84309,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-38",
       "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-21",
+      "Artículo 21. Declaración oficial de la enfermedad."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-33",
+      "Artículo 33. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "fortaleciendo": [
@@ -85611,6 +85803,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gestión."
     ]
   ],
   "forestadas": [
@@ -86785,6 +86983,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "fonograficas": [
@@ -89989,6 +90193,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Zonas de repoblación marina."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title7",
+      "art-40",
+      "Artículo 40. Recursos."
     ]
   ],
   "formalizandose": [
@@ -93978,6 +94188,20 @@ window.BOE_SEARCH_SHARDS["fo"] = {
   "fonfria": [
     [
       "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "fombuena": [
+    [
+      "BOE-A-2002-17492",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

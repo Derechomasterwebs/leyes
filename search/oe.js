@@ -159,6 +159,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title9",
       "art-67",
       "Artículo 67. Plan Especial de la Red de Sendas y Camino"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "oepm": [

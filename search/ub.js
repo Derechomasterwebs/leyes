@@ -4425,6 +4425,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-33",
       "Artículo 33. Áreas de Interés Paisajístico."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "ubicaciones": [
@@ -9957,6 +9963,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "ubicara": [

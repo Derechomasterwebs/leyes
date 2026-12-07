@@ -35625,6 +35625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-46",
       "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-73",
+      "Artículo 73. Actuaciones complementarias."
     ]
   ],
   "manejo": [
@@ -45753,6 +45759,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
     ]
   ],
   "mantendran": [
@@ -61261,6 +61273,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-86",
+      "Artículo 86. Ejercicio, duración y objetivos."
     ]
   ],
   "mayoritario": [
@@ -62091,6 +62109,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title4",
+      "art-30",
+      "Artículo 30. Disolución."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-5",
+      "Artículo 5. Organizaciones de productores."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
     ]
   ],
   "mandatarios": [
@@ -74033,6 +74069,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-31",
       "Artículo 31. Determinaciones de las Directrices Regiona"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-19",
+      "Artículo 19. Espacios y lugares públicos de información"
     ]
   ],
   "magistrados": [
@@ -78811,6 +78853,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "madres": [
@@ -83527,6 +83581,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-32",
+      "Artículo 32. Convocatoria del proceso electoral."
     ]
   ],
   "mantenidos": [
@@ -94859,6 +94925,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "mandamientos": [
@@ -96335,6 +96407,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Planes Especiales Autonómicos."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "malas": [
@@ -101721,6 +101799,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Consumo y utilización de determinados prod"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-7",
+      "Artículo 7. Consumo y utilización de determinados produ"
     ]
   ],
   "magneticas": [
@@ -104155,6 +104239,60 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. De las personas adultas."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de atención a la infancia."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición de las actuaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-39",
+      "Artículo 39. Planificación regional y local."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title6",
+      "art-125",
+      "Artículo 125. Competencias de la Administración de la C"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title7",
+      "art-132",
+      "Artículo 132. Funciones de las entidades colaboradoras "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-16",
+      "Artículo 16. Juventud y Servicios Sociales."
     ]
   ],
   "maltratadas": [
@@ -105827,6 +105965,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "manipulados": [
@@ -117711,6 +117855,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-74",
       "Artículo 74. Circunstancias modificativas de la respons"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title5",
+      "art-44",
+      "Artículo 44. Infracciones administrativas de los obliga"
     ]
   ],
   "manuel": [
@@ -121155,6 +121305,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
     ]
   ],
   "mantuviera": [
@@ -121465,6 +121621,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-96",
       "Artículo 96. Naturaleza y contenido del Registro."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-32",
+      "Artículo 32. Convocatoria del proceso electoral."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho de sufragio."
     ]
   ],
   "matriculas": [
@@ -126219,6 +126387,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza jurídica y ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos generales."
     ]
   ],
   "manifestasen": [
@@ -128251,6 +128425,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Ejercicio de la participación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistemas de control y medida."
     ]
   ],
   "maestro": [
@@ -128991,6 +129171,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "maestros": [
@@ -131205,6 +131391,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de malos tratos."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "manipular": [
@@ -132097,6 +132289,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-57",
       "Artículo 57. Depósito de las muestras."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-40",
+      "Artículo 40. Responsabilidad por infracciones."
     ]
   ],
   "marquistas": [
@@ -134221,6 +134419,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-139",
       "Artículo 139. Destinatarios."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-39",
+      "Artículo 39. Efectos de la declaración de interés públi"
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-22",
+      "Artículo 22. Actividades mercantiles e industriales."
     ]
   ],
   "mantenerlas": [
@@ -137445,6 +137655,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-46",
+      "Artículo 46. Sistemas de alarma."
     ]
   ],
   "manuscritos": [
@@ -141895,6 +142111,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-34",
+      "Artículo 34. Consumo y comercio."
     ]
   ],
   "macroprudenciales": [
@@ -142825,6 +143053,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones en materia de transacciones c"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-62",
+      "Artículo 62. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "manipuladas": [
@@ -144215,6 +144461,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Socios."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios generales."
     ]
   ],
   "marea": [
@@ -146799,6 +147051,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-40",
       "Artículo 40. Cuidados sanitarios."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas de conservación y recuperación."
     ]
   ],
   "marcacion": [
@@ -147161,6 +147419,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones en materia de normalización, "
     ]
   ],
   "marchamadores": [
@@ -151303,6 +151567,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-85",
       "Artículo 85. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "manantial": [
@@ -152423,6 +152693,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "matea": [
@@ -154563,6 +154845,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-53",
       "Artículo 53. Inspección, vigilancia y control."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuación inspectora."
     ]
   ],
   "manipularse": [
@@ -155821,6 +156109,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-95",
       "Artículo 95. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "matematicos": [
@@ -155859,6 +156153,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-25",
+      "Artículo 25. Relación con los instrumentos de planeamie"
     ]
   ],
   "manzana": [
@@ -156563,6 +156863,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación del Decreto 60/2009, de 26 de "
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "mascotas": [
@@ -157915,6 +158221,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-34",
       "Artículo 34. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de la papeleta de votación"
     ]
   ],
   "materializada": [
@@ -161545,6 +161857,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "mansedumbre": [
@@ -163393,6 +163711,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-70",
       "Artículo 70. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "maderable": [
@@ -166451,6 +166775,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-56",
       "Artículo 56. Fines."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-30",
+      "Artículo 30. Municipios."
     ]
   ],
   "maltratos": [
@@ -169663,6 +169993,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y áreas de actuación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
     ]
   ],
   "marcharse": [
@@ -170325,6 +170661,46 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "marracos": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "manchones": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mainar": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "marmol": [
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
+    ]
+  ],
+  "masueco": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

@@ -17627,6 +17627,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-17",
       "Artículo 17. Imposibilidad de ocupar altos cargos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-47",
+      "Artículo 47. Comportamiento de los ciudadanos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-9",
+      "Artículo 9. Liquidación e ingreso."
     ]
   ],
   "tir": [
@@ -19067,6 +19085,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-19",
       "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-35",
+      "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-41",
+      "Artículo 41. Instalaciones acogidas al ámbito de aplica"
     ]
   ],
   "tiendan": [
@@ -19945,6 +19975,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-163",
       "Artículo 163. Contenido de los Proyectos de Actuación P"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-38",
+      "Artículo 38. Declaración de interés público."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas generales en materia de reducción d"
     ]
   ],
   "ticu": [
@@ -21939,6 +21981,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de los Ecosistemas Acuáticos y d"
     ]
   ],
   "titulizaciones": [
@@ -23179,6 +23227,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-30",
       "Artículo 30. Infracciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-62",
+      "Artículo 62. Clasificación de las infracciones."
     ]
   ],
   "titulizar": [
@@ -27351,6 +27405,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-39",
       "Artículo 39. Cálculo del valor del incentivo a la mejor"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones generales de las empresas dist"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title3",
+      "art-17",
+      "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title3",
+      "art-18",
+      "Artículo 18. Infracciones leves."
     ]
   ],
   "titulada": [
@@ -31293,6 +31365,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligación de registro."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "tinos": [
@@ -33563,6 +33641,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-98",
       "Artículo 98. Concepto de servicios locales."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "tiva": [
@@ -36115,6 +36199,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "tirantes": [
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
+    ]
+  ],
+  "tierz": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

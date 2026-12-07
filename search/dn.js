@@ -1177,6 +1177,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-12",
       "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
     ]
   ],
   "dnm": [

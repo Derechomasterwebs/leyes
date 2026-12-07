@@ -6279,6 +6279,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la protección de la salud."
     ]
   ],
   "ayude": [
@@ -7025,6 +7031,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
     ]
   ],
   "ayudantia": [
@@ -7433,6 +7445,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-47",
       "Artículo 47. De los ayunta mientos."
+    ]
+  ],
+  "ayerbe": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

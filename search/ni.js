@@ -7339,6 +7339,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-28",
       "Artículo 28. Obras de interés agrícola privado."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
     ]
   ],
   "niquel": [
@@ -9243,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "ninas": [
@@ -12655,6 +12667,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-39",
       "Artículo 39. Cálculo del valor del incentivo a la mejor"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones generales de las empresas dist"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title3",
+      "art-17",
+      "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title3",
+      "art-18",
+      "Artículo 18. Infracciones leves."
     ]
   ],
   "nicotinicos": [
@@ -15893,6 +15923,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-143",
       "Artículo 143. Sanciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y chapas, y su regist"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "nitarias": [

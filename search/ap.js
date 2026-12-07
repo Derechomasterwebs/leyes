@@ -16345,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-3",
       "Artículo 3. Dedicación exclusiva."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title8",
+      "art-44",
+      "Artículo 44. Creación."
     ]
   ],
   "aprecie": [
@@ -26035,6 +26041,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "apliquen": [
@@ -51551,6 +51563,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-34",
       "Artículo 34. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-56",
+      "Artículo 56. Responsabilidad."
     ]
   ],
   "aprecien": [
@@ -57507,6 +57525,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-80",
       "Artículo 80. Aplicación de derechos y obligaciones al p"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-42",
+      "Artículo 42. Segunda actividad. Ámbito y Naturaleza."
     ]
   ],
   "aportacion": [
@@ -85223,6 +85247,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. De la creación."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-30",
+      "Artículo 30. Los programas anuales de estadísticas."
     ]
   ],
   "aparecido": [
@@ -86399,6 +86429,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-65",
       "Artículo 65. Director General."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-14",
+      "Artículo 14. Delegaciones y apoderamientos."
     ]
   ],
   "aparejador": [
@@ -93421,6 +93457,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Planificación portuaria."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title3",
+      "art-32",
+      "Artículo 32. Formalización de actuaciones inspectoras."
     ]
   ],
   "aparentemente": [
@@ -93843,6 +93885,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-78",
       "Artículo 78. Infracciones por transacciones comerciales"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones en materia de transacciones c"
     ]
   ],
   "apatrida": [
@@ -98327,6 +98375,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-64",
       "Artículo 64. Los servicios de inspección turística."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-40",
+      "Artículo 40. Plazos de acceso a la documentación."
     ]
   ],
   "apartandose": [
@@ -105285,6 +105339,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de participación y asociación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos económicos y laborales."
     ]
   ],
   "aporofobia": [
@@ -108851,6 +108911,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes técnicos de gestión."
     ]
   ],
   "apeo": [
@@ -109811,6 +109877,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-60",
+      "Artículo 60. Comprobaciones iniciales e investigación p"
     ]
   ],
   "aplicandolo": [
@@ -112917,6 +112989,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-61",
       "Artículo 61. Del transporte y la comercialización de pi"
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "apelante": [
@@ -114591,6 +114669,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-48",
+      "Artículo 48. Concepto."
     ]
   ],
   "aprehendidos": [
@@ -118383,6 +118467,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-73",
       "Artículo 73. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
     ]
   ],
   "apropiacion": [
@@ -118793,6 +118883,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-156",
       "Artículo 156. Polígonos o unidades de actuación con apr"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-39",
+      "Artículo 39. Cotos de pesca."
     ]
   ],
   "aprovecharan": [
@@ -118909,6 +119005,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
     ]
   ],
   "aplicaria": [
@@ -121961,6 +122063,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones de la Ley 2/1993, de 29 de o"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-22",
+      "Artículo 22. Distancia entre pescadores."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-65",
+      "Artículo 65. Decomiso."
     ]
   ],
   "aproximar": [
@@ -123443,6 +123575,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "aprendiz": [
@@ -124039,6 +124177,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "apendices": [
@@ -126891,6 +127035,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-34",
       "Artículo 34. Protección Litoral."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
     ]
   ],
   "apostadas": [
@@ -127881,6 +128031,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-25",
       "Artículo 25. Acogida temporal de animales domésticos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-73",
+      "Artículo 73. Actuaciones complementarias."
     ]
   ],
   "aprovechan": [
@@ -128715,6 +128871,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-30",
+      "Artículo 30. Investigación y desarrollo científico y té"
     ]
   ],
   "aprehender": [
@@ -128811,6 +128973,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "apagadas": [
@@ -130661,6 +130829,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-31",
+      "Artículo 31. Publicaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "aplastar": [
@@ -132723,6 +132903,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades de intervención social del Terc"
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title8",
+      "art-45",
+      "Artículo 45. Organización."
     ]
   ],
   "apercibidos": [
@@ -134927,6 +135113,14 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "apueben": [
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ]
 };

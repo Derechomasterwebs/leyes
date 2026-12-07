@@ -52663,6 +52663,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Potencia de transformación."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "publiciten": [
@@ -53111,6 +53123,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-25",
       "Artículo 25. Publicidad."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-12",
+      "Artículo 12. Reserva de admisión."
     ]
   ],
   "publicandolas": [
@@ -57767,6 +57785,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "purisima": [
@@ -60015,6 +60039,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes técnicos de gestión."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonas de especial protección."
     ]
   ],
   "pub": [
@@ -60601,6 +60637,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "puron": [
@@ -60663,6 +60705,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "puendeluna": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pumareda": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

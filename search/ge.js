@@ -19207,6 +19207,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-100",
       "Artículo 100. Formas de gestión."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-21",
+      "Artículo 21. Principios de actuación."
     ]
   ],
   "gestionan": [
@@ -25779,6 +25785,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-13",
       "Artículo 13. Las Comisiones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-11",
+      "Artículo 11. Defensa."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-87",
+      "Artículo 87. De la guarda voluntaria."
     ]
   ],
   "gestionado": [
@@ -30209,6 +30227,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Colectivos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección."
     ]
   ],
   "generalizada": [
@@ -31413,6 +31437,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-72",
       "Artículo 72. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos básicos de los consumidores y usua"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de las administraciones local"
     ]
   ],
   "generada": [
@@ -33133,6 +33175,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas de acción positiva para la formaci"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la educación."
     ]
   ],
   "geotermicos": [
@@ -38949,6 +38997,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido de los planes acústicos municipa"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de emergencia interior o de autopro"
     ]
   ],
   "generadora": [
@@ -39377,6 +39437,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-89",
       "Artículo 89. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-57",
+      "Artículo 57. Sanciones."
     ]
   ],
   "gestiones": [
@@ -53489,6 +53561,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-43",
       "Artículo 43. Aparcamientos en playas semirrurales y rur"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas generales en materia de reducción d"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "generaria": [
@@ -54293,6 +54377,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y destinatarios."
     ]
   ],
   "geoportal": [
@@ -56181,6 +56271,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "geologicos": [
@@ -59051,6 +59147,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Vigilancia, control e inspección."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-12",
+      "Artículo 12. De la planificación transversal."
     ]
   ],
   "generaron": [
@@ -60611,6 +60713,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "geometricos": [
@@ -62519,6 +62627,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-48",
       "Artículo 48. Criterios para la calificación de las infr"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-39",
+      "Artículo 39. Calificación de las infracciones."
     ]
   ],
   "generalizaran": [
@@ -63379,6 +63493,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-68",
       "Artículo 68. De la acuicultura."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonas de especial protección."
     ]
   ],
   "gerontologica": [
@@ -67769,6 +67889,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "geoparques": [
@@ -72481,6 +72607,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-30",
+      "Artículo 30. Investigación y desarrollo científico y té"
     ]
   ],
   "geotecnia": [
@@ -73993,6 +74125,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-127",
       "Artículo 127. Gestión de los montes vecinales en mano c"
+    ]
+  ],
+  "georeferenciacion": [
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-20",
+      "Artículo 20. La obtención de datos."
+    ]
+  ],
+  "gelsa": [
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

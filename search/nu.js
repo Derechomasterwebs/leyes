@@ -6635,6 +6635,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas en materia de endeudamiento y finan"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-11",
+      "Artículo 11. Tratamiento de la información atmosférica."
     ]
   ],
   "numerica": [
@@ -16227,6 +16233,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-7",
       "Artículo 7. Receta veterinaria para animales de producc"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "numismatico": [
@@ -21179,6 +21191,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "nutricional": [
@@ -28635,6 +28653,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-15",
       "Artículo 15. Fondo económico."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de Protección del Ambiente Atmosféri"
     ]
   ],
   "nucleido": [
@@ -29017,6 +29041,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "nueno": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

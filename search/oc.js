@@ -23161,6 +23161,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-100",
       "Artículo 100. Fusión de organismos públicos."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-51",
+      "Artículo 51. Sanciones."
     ]
   ],
   "ocasionaron": [
@@ -32575,6 +32581,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-36",
       "Artículo 36. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ocuparen": [
@@ -32643,6 +32655,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-13",
       "Artículo 13. Composición del patronato."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-10",
+      "Artículo 10. Patronato."
     ]
   ],
   "ocupantes": [
@@ -38093,6 +38111,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-45",
+      "Artículo 45. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "ocasionara": [
@@ -38857,6 +38887,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-93",
+      "Artículo 93. Promoción, selección y formación de famili"
     ]
   ],
   "ocvv": [
@@ -42157,6 +42193,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Inscripción."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de Parejas de Hecho."
     ]
   ],
   "ocasionase": [
@@ -42651,6 +42693,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "ocupables": [

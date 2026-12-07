@@ -1399,6 +1399,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "zafra": [
@@ -1470,6 +1482,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
     ],
     [
       "BOE-A-2006-14318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9246",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
@@ -2213,6 +2231,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-98",
       "Artículo 98. Derecho de adquisición preferente."
+    ]
+  ],
+  "zaida": [
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

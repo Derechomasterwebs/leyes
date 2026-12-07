@@ -65891,6 +65891,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-124",
       "Artículo 124. Funciones."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-22",
+      "Artículo 22. Archivos centrales."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-23",
+      "Artículo 23. Archivos territoriales."
     ]
   ],
   "asesoria": [
@@ -77097,6 +77109,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2003-707",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza del Servicio Andaluz de"
     ]
   ],
   "asamblearios": [
@@ -85181,6 +85199,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-19",
       "Artículo 19. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-18",
+      "Artículo 18. El secretario o secretaria."
     ]
   ],
   "asegurables": [
@@ -89159,6 +89183,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-57",
       "Artículo 57. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "asta": [
@@ -97681,6 +97711,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-66",
       "Artículo 66. De la guarda rogada."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-87",
+      "Artículo 87. De la guarda voluntaria."
     ]
   ],
   "asegura": [
@@ -101945,6 +101981,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-28",
       "Artículo 28. Modificaciones del trazado por la realizac"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-44",
+      "Artículo 44. Criterios de actuación."
     ]
   ],
   "aseis": [
@@ -107353,6 +107395,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a indemnización por causa de muert"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-12",
+      "Artículo 12. Escalas, pasos y rejillas."
     ]
   ],
   "asemejarse": [
@@ -107439,6 +107487,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
     ]
   ],
   "asemeja": [
@@ -111261,6 +111315,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "asistiesen": [
@@ -113073,6 +113133,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas generales en materia de reducción d"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "aspiracion": [
@@ -113913,6 +113997,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-58",
       "Artículo 58. Agrupación de montes."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "asesoraran": [
@@ -115221,6 +115311,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-124",
       "Artículo 124. Usos para vivienda."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title7",
+      "art-53",
+      "Artículo 53. Consejo Asesor de Consumo del Principado d"
     ]
   ],
   "asturianos": [
@@ -120763,6 +120859,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "asfalticos": [
@@ -123673,6 +123775,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-34",
       "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "asge": [
@@ -123793,6 +123901,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Piezas de caza."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-10",
+      "Artículo 10. Control sanitario."
     ]
   ],
   "astacicultura": [
@@ -123893,6 +124007,22 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ]
+  ],
+  "asin": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "asegurarlos": [
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho al honor, a la intimidad y a la pr"
     ]
   ]
 };

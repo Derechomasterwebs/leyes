@@ -2315,6 +2315,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-45",
       "Artículo 45. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-13",
+      "Artículo 13. Incumplimiento del secreto estadístico."
     ]
   ],
   "vuelva": [
@@ -9171,6 +9177,66 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "vulnerada": [
@@ -10079,6 +10145,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-19",
+      "Artículo 19. Actividad publicitaria."
     ]
   ],
   "vuelvan": [
@@ -12357,6 +12429,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones: clasificación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-45",
+      "Artículo 45. Infracciones administrativas."
     ]
   ],
   "vuelto": [

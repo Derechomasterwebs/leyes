@@ -26107,6 +26107,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-37",
       "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos especiales de los menores protegi"
     ]
   ],
   "notaria": [
@@ -31203,6 +31209,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "normalmente": [
@@ -46801,6 +46819,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Incorporación y fusión."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-11",
+      "Artículo 11. Caudales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "notificarlo": [
@@ -47499,6 +47529,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-73",
       "Artículo 73. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title3",
+      "art-12",
+      "Artículo 12. Disolución."
     ]
   ],
   "normalizados": [
@@ -50909,6 +50945,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos del régimen concertado."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios materiales y personales."
     ]
   ],
   "notificados": [
@@ -52913,6 +52961,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "noches": [
@@ -63677,6 +63731,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-67",
+      "Artículo 67. Resolución."
     ]
   ],
   "nocivos": [
@@ -67927,6 +67987,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-54",
+      "Artículo 54. Cese en la situación de riesgo."
     ]
   ],
   "notarialmente": [
@@ -69571,6 +69637,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-36",
       "Artículo 36. Control de poblaciones de animales en el e"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "nocivas": [
@@ -70239,6 +70311,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones en materia de protección de l"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
     ]
   ],
   "novedad": [
@@ -71021,6 +71105,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-84",
       "Artículo 84. Enajenación de parcelas inedificables y fi"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-27",
+      "Artículo 27. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-6",
+      "Artículo 6. Idioma."
     ]
   ],
   "notificarselo": [
@@ -72101,6 +72197,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-25",
       "Artículo 25. Competencias."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-8",
+      "Artículo 8. De homogeneidad."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-36",
+      "Artículo 36. Unidades estadísticas de las Consejerías."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-21",
+      "Artículo 21. Metodología y normalización."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-38",
+      "Artículo 38. Unidades estadísticas de las Consejerías."
     ]
   ],
   "nodo": [
@@ -73471,6 +73603,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "novillas": [
@@ -74991,6 +75129,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Indicaciones relativas a las característica"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "nominado": [
@@ -75517,6 +75661,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-47",
+      "Artículo 47. Comportamiento de los ciudadanos."
     ]
   ],
   "novillos": [
@@ -77088,6 +77238,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
   "nonasp": [
     [
       "BOE-A-2003-8226",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "novales": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "nombrevilla": [
+    [
+      "BOE-A-2002-17492",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

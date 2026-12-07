@@ -12611,6 +12611,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-13",
       "Artículo 13. Deslindes y Delimitaciones."
+    ],
+    [
+      "BOE-A-2002-15459",
+      "title1",
+      "articulo-unico-libertad-de-ordenacion",
+      "Artículo único. Libertad de ordenación."
     ]
   ],
   "higiene": [
@@ -29489,6 +29495,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. De las declaraciones responsables."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "hicieran": [
@@ -36835,6 +36847,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-21",
       "Artículo 21. Gestión del agua."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "hidrologicas": [
@@ -41313,6 +41331,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las Directrices de Ordenac"
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "higienica": [
@@ -45783,6 +45819,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-47",
       "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "higienizarse": [
@@ -49479,6 +49521,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "hip": [
@@ -50385,6 +50433,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-70",
       "Artículo 70. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes técnicos de gestión."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-11",
+      "Artículo 11. Caudales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-29",
+      "Artículo 29. Repoblaciones."
     ]
   ],
   "hidrobombeo": [
@@ -50513,6 +50579,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-19",
+      "Artículo 19. Normativa anual de pesca."
     ]
   ],
   "hidrobiologico": [

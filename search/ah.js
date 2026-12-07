@@ -2322,5 +2322,13 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
     ]
+  ],
+  "ahigal": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
   ]
 };

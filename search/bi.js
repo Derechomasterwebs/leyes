@@ -23485,6 +23485,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-26",
       "Artículo 26. Combatir el acoso y favorecer la visibilid"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-17",
+      "Artículo 17. El Plan de Estadística de las Illes Balear"
     ]
   ],
   "bilateralmente": [
@@ -26967,6 +26973,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibición para uso reproductivo."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-40",
+      "Artículo 40. Composición."
     ]
   ],
   "biopsicosocial": [
@@ -29137,6 +29149,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
     ]
   ],
   "bioenergia": [
@@ -32515,6 +32533,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. Planificación hidrológica."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de vectores y reservorios."
     ]
   ],
   "bioticas": [
@@ -33931,6 +33955,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades y cuantía de las becas y ayudas"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-43",
+      "Artículo 43. Red de Instalaciones Juveniles de Castilla"
     ]
   ],
   "bisabuelo": [
@@ -34031,6 +34061,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "binario": [
@@ -34237,6 +34273,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "biera": [
@@ -36301,6 +36343,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-66",
       "Artículo 66. Creación de la categoría estatutaria de in"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bisabuela": [
@@ -36533,6 +36581,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "bigues": [
@@ -38277,6 +38337,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
+    ]
+  ],
+  "biel": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bispe": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bizien": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

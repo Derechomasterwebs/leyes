@@ -20863,6 +20863,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-45",
       "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-42",
+      "Artículo 42. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "sacrificio": [
@@ -21917,6 +21923,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-27",
       "Artículo 27. Animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "salado": [
@@ -40293,6 +40305,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto."
     ]
   ],
   "sancionaran": [
@@ -42455,6 +42473,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de la persona mediadora."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-30",
+      "Artículo 30. Ámbito penitenciario y judicial."
     ]
   ],
   "sanitario": [
@@ -45935,6 +45959,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "saldos": [
@@ -49083,6 +49113,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de derechos."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación."
     ]
   ],
   "satisfagan": [
@@ -52793,6 +52835,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-30",
+      "Artículo 30. Establecimientos y espectáculos públicos."
     ]
   ],
   "sabia": [
@@ -55175,6 +55229,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "salvoconductos": [
@@ -57439,6 +57523,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-58",
       "Artículo 58. Vacaciones retribuidas."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "sancione": [
@@ -64597,6 +64687,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sancionarla": [
@@ -65283,6 +65379,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-29",
       "Artículo 29. Zonas de protección acústica especial. Def"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
     ]
   ],
   "saca": [
@@ -66111,6 +66213,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-87",
+      "Artículo 87. De la guarda voluntaria."
     ]
   ],
   "salvamentos": [
@@ -68027,6 +68135,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "salvaguardas": [
@@ -68607,6 +68721,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-29",
+      "Artículo 29. Declaración."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-31",
+      "Artículo 31. Vigencia."
     ]
   ],
   "sandwich": [
@@ -69419,6 +69551,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-43",
       "Artículo 43. Condiciones del transporte, de los medios "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-20",
+      "Artículo 20. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-29",
+      "Artículo 29. Repoblaciones."
     ]
   ],
   "sanas": [
@@ -70179,6 +70323,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-45",
       "Artículo 45. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-39",
+      "Artículo 39. Declaración de explotaciones ganaderas cal"
     ]
   ],
   "satisfacen": [
@@ -71141,6 +71291,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-42",
       "Artículo 42. Fomento."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-18",
+      "Artículo 18. Instrumentos de planificación y gestión ac"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
     ]
   ],
   "sargento": [
@@ -73355,6 +73517,156 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-4",
+      "Artículo 4. Término municipal."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-6",
+      "Artículo 6. Idioma."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de corporación."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-10",
+      "Artículo 10. Autonomía municipal."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribución competencial."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-12",
+      "Artículo 12. Información a los ciudadanos."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-13",
+      "Artículo 13. Incorporación de medios técnicos en las re"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-16",
+      "Artículo 16. El Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-19",
+      "Artículo 19. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones del Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicios y actuaciones metropolitanas."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-22",
+      "Artículo 22. Patrimonio histórico-artístico de Santiago"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-23",
+      "Artículo 23. Territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-24",
+      "Artículo 24. Seguridad pública."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-25",
+      "Artículo 25. Transporte."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-26",
+      "Artículo 26. Turismo."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-27",
+      "Artículo 27. Relaciones entre el Consejo de la Capitali"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title4",
+      "art-28",
+      "Artículo 28. Financiación de la capitalidad."
     ]
   ],
   "salamanca": [
@@ -73681,6 +73993,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "satisfaciendose": [
@@ -77331,6 +77655,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-10",
+      "Artículo 10. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-18",
+      "Artículo 18. Tamaños, épocas y período de pesca."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-24",
+      "Artículo 24. Presas y escalas."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-25",
+      "Artículo 25. Pesca de salmónidos en aguas interiores."
     ]
   ],
   "salinizacion": [
@@ -79989,6 +80337,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "salsifies": [
@@ -80199,6 +80553,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "sayalonga": [
@@ -80509,6 +80875,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "saliendo": [
@@ -80623,6 +80995,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "sancedo": [
@@ -80947,6 +81325,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-28",
       "Artículo 28. Comercio."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "sacando": [
@@ -81353,6 +81737,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "sado": [
@@ -83279,6 +83669,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "salvanes": [
@@ -84139,6 +84535,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "salvacamas": [
@@ -84709,6 +85111,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-44",
       "Artículo 44. Transporte de piezas de pesca."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-21",
+      "Artículo 21. Tenencia y transporte."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "salmoneros": [
@@ -85365,6 +85779,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "sarea": [
@@ -85669,11 +86089,23 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "samper": [
     [
       "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23926",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -85701,6 +86133,70 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "santolaria": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "salillas": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "santed": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "saur": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "sastago": [
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "saucelle": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "saldeana": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "sayago": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

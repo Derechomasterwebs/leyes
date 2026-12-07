@@ -58875,6 +58875,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistemas de control y medida."
     ]
   ],
   "supondra": [
@@ -60253,6 +60259,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-64",
       "Artículo 64. Informe anual."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-38",
+      "Artículo 38. Autorización de técnicos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-120",
+      "Artículo 120. Marco general para su ejecución."
     ]
   ],
   "sustituya": [
@@ -72577,6 +72595,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-82",
       "Artículo 82. Autores."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-41",
+      "Artículo 41. Medidas de apoyo económico."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-40",
+      "Artículo 40. Plazos de acceso a la documentación."
     ]
   ],
   "superarse": [
@@ -75199,6 +75229,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-43",
       "Artículo 43. Selección de personal temporal."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-31",
+      "Artículo 31. Vigencia."
     ]
   ],
   "supervisada": [
@@ -89975,6 +90011,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-70",
       "Artículo 70. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía de los bienes duraderos."
     ]
   ],
   "suplidos": [
@@ -96549,6 +96591,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Acción de cesación o rectificación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de urgencia y procedimiento sumari"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-63",
+      "Artículo 63. Fase de evaluación."
     ]
   ],
   "sustituible": [
@@ -102511,6 +102565,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-27",
       "Artículo 27. Limitaciones al poder de disposición de vi"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-49",
+      "Artículo 49. Sanciones accesorias."
     ]
   ],
   "subsiste": [
@@ -107437,6 +107497,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-22",
       "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-114",
+      "Artículo 114. Criterios de actuación."
     ]
   ],
   "sustituira": [
@@ -117369,6 +117435,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. De las funciones y obligaciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
     ]
   ],
   "suplido": [
@@ -136269,6 +136341,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Del Ente Público de Servicios Tributarios "
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "subrogada": [
@@ -136601,6 +136679,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-209",
       "Artículo 209. Subrogación."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "suprimido": [
@@ -146559,6 +146643,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-19",
       "Artículo 19. Subsidiariedad."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "subsiguientes": [
@@ -148819,6 +148909,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso a establecimientos públicos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al libre y pleno desarrollo de la "
     ]
   ],
   "supramunicipales": [
@@ -149765,6 +149861,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-18",
       "Artículo 18. Adjunto o adjunta general."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-13",
+      "Artículo 13. El capítulo."
     ]
   ],
   "sumision": [
@@ -152017,6 +152119,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-13",
+      "Artículo 13. El capítulo."
     ]
   ],
   "subrogatoria": [
@@ -162695,6 +162803,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Administración electoral."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-105",
+      "Artículo 105. Acogimiento preadoptivo."
     ]
   ],
   "supraempresarial": [
@@ -165341,6 +165455,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-23",
       "Artículo 23. Voluntariado."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-19",
+      "Artículo 19. Criterios de actuación."
     ]
   ],
   "supervisora": [
@@ -167621,6 +167741,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title25",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "suministrarse": [
@@ -168235,6 +168361,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. Certificación y distintivos de calidad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y chapas, y su regist"
     ]
   ],
   "subyacentes": [
@@ -169675,6 +169807,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-45",
       "Artículo 45. Determinaciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-36",
+      "Artículo 36. Estudios acústicos."
     ]
   ],
   "superando": [
@@ -170181,6 +170319,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión, procedimiento de concesión y pago."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-45",
+      "Artículo 45. Infracciones administrativas."
     ]
   ],
   "superavit": [
@@ -170732,6 +170876,66 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-13250",
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
@@ -188515,6 +188719,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-108",
       "Artículo 108. Procedimientos de solución extrajudicial "
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-43",
+      "Artículo 43. El Consejo Canario de Asociaciones."
     ]
   ],
   "sustanciacion": [
@@ -194003,6 +194213,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-51",
       "Artículo 51. Actas de inspección."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title5",
+      "art-36",
+      "Artículo 36. Denegación de la inscripción."
     ]
   ],
   "sufragados": [
@@ -198669,6 +198885,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
     ]
   ],
   "subjetiva": [
@@ -203034,6 +203256,42 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title3",
+      "art-16",
+      "Artículo 16. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento del Consejo Re"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-16",
+      "Artículo 16. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title3",
+      "art-16",
+      "Artículo 16. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-16",
+      "Artículo 16. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-16",
+      "Artículo 16. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2002-23927",
       "title3",
       "art-16",
       "Artículo 16. Vicepresidentes."
@@ -213925,6 +214183,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-45",
       "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a los plazos de acceso."
     ]
   ],
   "sucesiones": [
@@ -223473,6 +223737,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39",
+      "Artículo 39. Escalas, grupos, subgrupos y categorías."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Funciones de las escalas y categorías "
     ]
   ],
   "subsanare": [
@@ -230395,6 +230671,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-51",
       "Artículo 51. Actas de inspección."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-52",
+      "Artículo 52. Control de ruidos."
     ]
   ],
   "sustanciar": [
@@ -234233,6 +234515,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de consumidor y usuario."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-16",
+      "Artículo 16. Forma de suministrar información."
     ]
   ],
   "suprima": [
@@ -242531,6 +242825,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
     ]
   ],
   "sumariales": [
@@ -244491,6 +244791,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-32",
+      "Artículo 32. Planificación sectorial y protección integ"
     ]
   ],
   "subregistro": [
@@ -251175,6 +251481,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title4",
+      "art-25",
+      "Artículo 25. Naturaleza."
     ]
   ],
   "subida": [
@@ -255017,6 +255329,90 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-18",
       "Artículo 18. Objetivos y Finalidad."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-13",
+      "Artículo 13. Subsistemas del Sistema de Archivos de Cas"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-17",
+      "Artículo 17. Sistema de Gestión de Documentos e integra"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-18",
+      "Artículo 18. Órgano coordinador del Subsistema."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-19",
+      "Artículo 19. Comisión de Acceso a los Documentos en los"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-20",
+      "Artículo 20. Archivos que integran el subsistema."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-21",
+      "Artículo 21. Archivos de oficina."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-22",
+      "Artículo 22. Archivos centrales."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-24",
+      "Artículo 24. Archivo de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-25",
+      "Artículo 25. Archivos Históricos Provinciales."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-26",
+      "Artículo 26. Archivos que integran el Subsistema."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-27",
+      "Artículo 27. Archivos que integran el Subsistema."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-28",
+      "Artículo 28. Entidades que integran los Subsistemas."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-31",
+      "Artículo 31. Archivos que integran el subsistema."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento de acceso."
     ]
   ],
   "suministrando": [
@@ -260315,6 +260711,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación de las redes insulares de museos"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-29",
+      "Artículo 29. El sistema estadístico de las Illes Balear"
     ]
   ],
   "sustentador": [
@@ -267315,6 +267717,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-52",
       "Artículo 52. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
     ]
   ],
   "sumamente": [
@@ -270825,6 +271233,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-77",
       "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "subalternas": [
@@ -271735,6 +272149,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-5",
+      "Artículo 5. Transparencia."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-20",
+      "Artículo 20. La obtención de datos."
     ]
   ],
   "subestacion": [
@@ -273161,6 +273587,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title8",
+      "art-137",
+      "Artículo 137. Registro de Atención y Protección a la In"
     ]
   ],
   "sublicencias": [
@@ -276181,6 +276613,42 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-73",
       "Artículo 73. Centros integrados y centros de referencia"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición del Sistema de Archivos de Cast"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-13",
+      "Artículo 13. Subsistemas del Sistema de Archivos de Cas"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-15",
+      "Artículo 15. Consejo de Archivos de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-28",
+      "Artículo 28. Entidades que integran los Subsistemas."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-36",
+      "Artículo 36. Impugnación de las resoluciones de acceso "
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-47",
+      "Artículo 47. Excepciones a los plazos."
     ]
   ],
   "surcos": [
@@ -279709,6 +280177,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-24",
+      "Artículo 24. Archivo de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-25",
+      "Artículo 25. Archivos Históricos Provinciales."
     ]
   ],
   "subacuaticos": [
@@ -282599,6 +283079,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-41",
       "Artículo 41. Registros de los productos."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de consumidor y usuario."
     ]
   ],
   "subinspeccion": [
@@ -283099,6 +283585,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación de la calidad del aire."
     ]
   ],
   "subastarse": [
@@ -287831,6 +288323,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-32",
       "Artículo 32. Determinaciones de las Directrices Sectori"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
     ]
   ],
   "subarrendador": [
@@ -287999,6 +288497,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-22",
       "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "subconsolidadas": [
@@ -291927,6 +292431,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de malos tratos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "substancial": [
@@ -293081,6 +293591,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "sujeciones": [
@@ -293577,6 +294105,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibiciones."
     ]
   ],
   "subastada": [
@@ -296281,6 +296815,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "supediten": [
@@ -299953,6 +300493,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "subalterna": [
@@ -300999,6 +301545,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-18",
       "Artículo 18. De los cotos intensivos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-39",
+      "Artículo 39. Cotos de pesca."
     ]
   ],
   "sucia": [
@@ -304557,6 +305109,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-20",
       "Artículo 20. Ejecución de obras de dragados."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-7",
+      "Artículo 7. Valores de la calidad del aire."
     ]
   ],
   "surmontada": [
@@ -306477,6 +307035,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-40",
       "Artículo 40. Vinos de Calidad Producidos en una Región "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de elaboración."
     ]
   ],
   "subapartados": [
@@ -309287,6 +309851,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "sumacarcer": [
@@ -310933,6 +311503,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-63",
       "Artículo 63. Extensión de responsabilidad."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-5",
+      "Artículo 5. Calidad del suministro eléctrico."
     ]
   ],
   "sucederia": [
@@ -316347,6 +316923,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-41",
       "Artículo 41. Promoción interna."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39",
+      "Artículo 39. Escalas, grupos, subgrupos y categorías."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Funciones de las escalas y categorías "
     ]
   ],
   "subsidiables": [
@@ -317879,6 +318467,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-93",
       "Artículo 93. Concepto."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "super": [
@@ -320205,6 +320799,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-36",
       "Artículo 36. Normas comunes."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "subprocesos": [
@@ -320835,6 +321435,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-12",
       "Artículo 12. Convenio."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-41",
+      "Artículo 41. Auxilio. Convenios con los municipios."
     ]
   ],
   "sulfitados": [
@@ -321257,6 +321863,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "suria": [
@@ -321457,6 +322069,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "subalt": [
@@ -322221,6 +322839,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones cometidas por personas ajenas"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-145",
+      "Artículo 145. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title5",
+      "art-44",
+      "Artículo 44. Tipificación de las infracciones cometidas"
     ]
   ],
   "suspense": [
@@ -325849,6 +326479,14 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-86",
       "Artículo 86. Prohibición de la doble sanción."
+    ]
+  ],
+  "sucaso": [
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento del Consejo Re"
     ]
   ]
 };

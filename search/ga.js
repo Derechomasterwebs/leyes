@@ -6519,6 +6519,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "garantizan": [
@@ -30825,6 +30831,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-88",
       "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "galenicas": [
@@ -34279,6 +34291,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-188",
       "Artículo 188."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "gallegas": [
@@ -36739,6 +36757,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "gananciales": [
@@ -39955,6 +39979,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-38",
       "Artículo 38. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-17",
+      "Artículo 17. El Plan de Estadística de las Illes Balear"
     ]
   ],
   "garantizaba": [
@@ -41397,6 +41427,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -44521,6 +44557,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "garcia": [
@@ -45429,6 +45471,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "galisancho": [
@@ -49551,6 +49599,38 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-133",
       "Artículo 133. Programas de Actuación."
+    ]
+  ],
+  "galve": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "galligo": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "gargallo": [
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "gamones": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

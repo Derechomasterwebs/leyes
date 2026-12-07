@@ -11527,6 +11527,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-78",
       "Artículo 78. Personas responsables."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "negarse": [
@@ -12626,6 +12632,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     ],
     [
       "BOE-A-2006-14318",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -25499,6 +25511,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras estadísticas."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-31",
+      "Artículo 31. Otras estadísticas no incluidas en el Plan"
     ]
   ],
   "negociadores": [
@@ -25683,6 +25701,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-2003-1416",
+      "title1",
+      "art-1",
+      "Artículo 1. Financiación."
     ]
   ],
   "negara": [
@@ -32307,6 +32331,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "negativas": [
@@ -35573,6 +35609,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-105",
       "Artículo 105. Estructura de la negociación colectiva."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-11",
+      "Artículo 11. Cláusulas generales."
     ]
   ],
   "neutralizacion": [
@@ -35749,6 +35791,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-49",
+      "Artículo 49. Objetivo de la actuación administrativa."
     ]
   ],
   "nes": [
@@ -37113,6 +37161,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title5",
+      "art-45",
+      "Artículo 45. Tipificación de las infracciones cometidas"
     ]
   ],
   "negado": [
@@ -39629,6 +39683,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas de promoción y uso de los biocarbu"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-39",
+      "Artículo 39. Efectos de la declaración de interés públi"
     ]
   ],
   "necesitase": [

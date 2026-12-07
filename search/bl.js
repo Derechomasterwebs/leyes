@@ -6768,5 +6768,13 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "blecua": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

@@ -18043,6 +18043,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Los planes de servicios."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes Territoriales."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de emergencia interior o de autopro"
     ]
   ],
   "eliminar": [
@@ -28849,6 +28861,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-43",
       "Artículo 43. Publicidad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "elegiran": [
@@ -29727,6 +29745,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Consejeros elegidos por el sector de Impos"
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-11",
+      "Artículo 11. Estructura y organización del Patronato."
     ]
   ],
   "electorales": [
@@ -39139,6 +39163,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "elabora": [
@@ -39897,6 +39927,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Planificación del espacio radioeléctrico."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes Territoriales."
     ]
   ],
   "elevada": [
@@ -60391,6 +60427,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Reserva de terrenos para la construcción de"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "eliminarse": [
@@ -61089,6 +61131,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Responsabilidad por las infracciones"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-14",
+      "Artículo 14. Explotaciones especiales."
     ]
   ],
   "electroliticos": [
@@ -62183,6 +62231,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Dirección del Instituto de la Mujer."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-65",
+      "Artículo 65. Comisiones de Valoración."
     ]
   ],
   "electrificado": [
@@ -65075,6 +65129,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-49",
+      "Artículo 49. Registro Oficial de Centros."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-55",
+      "Artículo 55. Control de sustancias y materias primas ut"
     ]
   ],
   "elprimer": [
@@ -65321,6 +65387,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad y difusión de las estadísticas "
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-14",
+      "Artículo 14. Explotaciones especiales."
     ]
   ],
   "electromovilidad": [
@@ -70337,6 +70409,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-46",
       "Artículo 46. Elaboración y aprobación de los presupuest"
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector."
     ]
   ],
   "elaborasen": [
@@ -71385,6 +71463,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "electivas": [
@@ -72293,6 +72377,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ]
+  ],
+  "elconsejo": [
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Comité Científico."
+    ]
+  ],
+  "elconvenio": [
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-19",
+      "Artículo 19. Régimen jurídico del personal."
+    ]
+  ],
+  "elechas": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

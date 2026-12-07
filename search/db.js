@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "title3",
       "art-32",
       "Artículo 32. Cuota líquida."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "dbo": [
@@ -73,6 +79,12 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "title4",
       "art-131",
       "Artículo 131. Áreas y zonas acústicas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ]
 };

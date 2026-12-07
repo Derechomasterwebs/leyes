@@ -9421,6 +9421,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-45",
       "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "luminica": [
@@ -12073,6 +12079,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-42",
+      "Artículo 42. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-35",
+      "Artículo 35. Definiciones."
     ]
   ],
   "lusitania": [
@@ -12631,6 +12649,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "luminarias": [
@@ -15041,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-16",
+      "Artículo 16. Juego patológico."
     ]
   ],
   "lucion": [
@@ -15411,6 +15441,38 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "luesia": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lupinen": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "luesma": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lumbrales": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

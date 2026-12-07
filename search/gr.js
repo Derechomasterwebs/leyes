@@ -21423,6 +21423,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-104",
       "Artículo 104. Reincidencia."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-47",
+      "Artículo 47. Comportamiento de los ciudadanos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-22",
+      "Artículo 22. Graduación de las sanciones."
     ]
   ],
   "graduaran": [
@@ -27483,6 +27495,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-66",
       "Artículo 66. Objeto, finalidad y conceptos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "gratuitas": [
@@ -37883,6 +37901,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-43",
       "Artículo 43. Sanciones."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title5",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title3",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "grabado": [
@@ -41299,6 +41329,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-19",
       "Artículo 19. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayudas y subvenciones."
     ]
   ],
   "gravosas": [
@@ -43019,6 +43055,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "granada": [
@@ -47747,6 +47789,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-46",
       "Artículo 46. Tramitación."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-55",
+      "Artículo 55. Proporcionalidad."
     ]
   ],
   "graderias": [
@@ -48511,6 +48559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "graduandolas": [
@@ -50603,6 +50657,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "graveras": [
@@ -59297,6 +59357,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "granate": [
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ]
 };

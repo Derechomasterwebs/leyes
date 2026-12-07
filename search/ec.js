@@ -12683,6 +12683,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gestión."
     ]
   ],
   "ecodiseno": [

@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-07T05:06:29.124018+00:00",
-  "totalNormas": 5380,
+  "actualizado": "2026-12-07T06:05:01.309107+00:00",
+  "totalNormas": 5430,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -715095,6 +715095,7187 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "28/2002"
+      ]
+    },
+    "BOE-A-2003-1495": {
+      "idBoe": "BOE-A-2003-1495",
+      "titulo": "Ley 29/2002, de 17 de diciembre, de Creación del Centro de Investigación y Tecnología Agroalimentaria de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021217",
+      "fechaPublicacion": "20030124",
+      "fechaActualizacionBoe": "20251218T200249Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/12/17/29",
+      "indiceScript": "leyes/BOE-A-2003-1495/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 5,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, naturaleza y régimen jurídico.",
+          "nota": "Se añade el apartado 4 por el art. 50 de la Ley 2/2016, de 28 de enero. Ref. BOE-A-2016-2408",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Se modifica la letra c) por el art. 43.2 de la Ley 26/2003, de 30 de diciembre. Ref. BOE-A-2004-2227",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Se modifican las letras f) y ñ) del apartado 1 por el art. 43.3 de la Ley 26/2003, de 30 de diciembre. Ref. BOE-A-2004-2227",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Consideración como organismo público de investigación.",
+          "nota": "Se modifica por el art. 43.4 de la Ley 26/2003, de 30 de diciembre. Ref. BOE-A-2004-2227",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organización.",
+          "nota": "Se modifica por el art. 1.1 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones del Consejo Rector.",
+          "nota": "Se añade la letra g) por el art. 1.2 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición y funcionamiento del Consejo Rector.",
+          "nota": "Se modifican las letras b) y j) del apartado 3 por el art. 62 de la Ley 3/2012, de 8 de marzo. Ref. BOE-A-2012-5203",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comisión Permanente.",
+          "nota": "Ref. BOE-A-2003-1495 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Director Gerente del Centro.",
+          "nota": "Se modifica por el art. 1.4 a 6 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones del Comité Científico.",
+          "nota": "Se modifica por el art. 1.7 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición del Comité Científico.",
+          "nota": "Se modifica por el art. 1.8 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Bienes que integran el patrimonio propio del Centro.",
+          "nota": "Ref. BOE-A-2003-1495 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Explotación de los derechos de propiedad industrial de titularidad del Centro.",
+          "nota": "Se modifica por el art. 1.6 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Enajenación de los derechos de propiedad industrial de titularidad del Centro.",
+          "nota": "Se modifica por el art. 1.6 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Bienes inmuebles adscritos al Centro.",
+          "nota": "Ref. BOE-A-2003-1495 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Coordinación con el patrimonio de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2003-1495 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen jurídico aplicable a los contratos.",
+          "nota": "Ref. BOE-A-2003-1495 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Personal.",
+          "nota": "Se modifica por el art. 1.9 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen jurídico del personal.",
+          "nota": "Se modifica por el art. 1.10 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Retribuciones del personal del Centro.",
+          "nota": "Se modifica por el art. 1.11 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-20-bis",
+          "titulo": "Artículo 20 bis. Personas en formación.",
+          "nota": "Se añade por el art. 1.12 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contrato-programa.",
+          "nota": "Se modifica por el art. 1.13 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Carrera profesional del personal investigador y técnico.",
+          "nota": "Se modifica por el art. 1.14 y 15 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Los créditos presupuestarios.",
+          "nota": "Se modifica por el art. 1.14 y 15 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Gestión económico-financiera.",
+          "nota": "Se modifica por el art. 1.15 de la Ley 6/2006, de 22 de junio. Ref. BOA-d-2006-90023",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "29/2002"
+      ]
+    },
+    "BOE-A-2003-1415": {
+      "idBoe": "BOE-A-2003-1415",
+      "titulo": "Ley 9/2002, de 14 de noviembre, de Impulso a la Localización Industrial de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021114",
+      "fechaPublicacion": "20030123",
+      "fechaActualizacionBoe": "20251218T200248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2002/11/14/9",
+      "indiceScript": "leyes/BOE-A-2003-1415/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Se deroga el apartado 3 por la disposición derogatoria única.2.a) de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de gran industria.",
+          "nota": "Se deroga por la disposición derogatoria única.2.a) de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Calificación de «Industria o Proyecto de Interés Prioritario para Extremadura».",
+          "nota": "Se modifica por la disposición final 1.1 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones para la obtención de la calificación.",
+          "nota": "Se deroga el apartado 1 y se modifica el apartado 2 por la por la disposición derogatoria única 2.a) y final 1.2 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de la calificación.",
+          "nota": "Se derogan los apartados 1, 2 y se modifica el apartado 3 por la por la disposición derogatoria única 2.a) y final 1.2 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento para la calificación.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.4 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Características de la calificación.",
+          "nota": "Se deroga el apartado 3 y se modifican los apartados 1 y 2 por la disposición derogatoria única 2.a) y final 1.2 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Beneficios que comporta la calificación.",
+          "nota": "Se modifica por la disposición final 1.6 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Beneficiarios de la expropiación.",
+          "nota": "Se deroga la letra b) por la disposición derogatoria única 2.a) de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Procedimiento expropiatorio.",
+          "nota": "Ref. BOE-A-2003-1415 (vigencia 2002-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Necesidad de estudios e informes preceptivos.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.7 de la Ley 8/2019, de 5 de abril. Ref. BOE-A-2019-7221#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2002"
+      ]
+    },
+    "BOE-A-2003-1416": {
+      "idBoe": "BOE-A-2003-1416",
+      "titulo": "Ley 10/2002, de 12 de diciembre, de Financiación de Inversiones Extraordinarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021212",
+      "fechaPublicacion": "20030123",
+      "fechaActualizacionBoe": "20251218T200248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021214",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2002/12/12/10",
+      "indiceScript": "leyes/BOE-A-2003-1416/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Financiación.",
+          "nota": "Ref. BOE-A-2003-1416 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Generación de los créditos.",
+          "nota": "Ref. BOE-A-2003-1416 (vigencia 2002-12-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2002"
+      ]
+    },
+    "BOE-A-2003-1266": {
+      "idBoe": "BOE-A-2003-1266",
+      "titulo": "Ley 8/2002, de 18 de diciembre, de protección del ambiente atmosférico de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021218",
+      "fechaPublicacion": "20030121",
+      "fechaActualizacionBoe": "20251218T200247Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030130",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2002/12/18/8",
+      "indiceScript": "leyes/BOE-A-2003-1266/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Líneas de actuación.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Criterios generales.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Valores de la calidad del aire.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Evaluación de la calidad del aire.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Red general de vigilancia de la calidad del aire de Galicia.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modelización de la calidad del aire ambiente.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tratamiento de la información atmosférica.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Mapa de cargas y niveles críticos de Galicia.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Zonas y aglomeraciones urbanas.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planes de saneamiento y mejora de la calidad del aire en zonas de atmósfera contaminada.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Situación de alerta atmosférica.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Planes de acción para el mantenimiento de la calidad del aire.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inventario de las fuentes de emisión.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones generales para los titulares de actividades potencialmente contaminantes.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Condiciones para la autorización de instalaciones industriales.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sistemas de control y medida.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sistema de control integrado de la contaminación.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Emisiones fugitivas y difusas en operaciones industriales.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Control de las emisiones urbanas no industriales.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Control de las actividades de transporte.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2003-1266 (vigencia 2003-01-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2002"
+      ]
+    },
+    "BOE-A-2003-912": {
+      "idBoe": "BOE-A-2003-912",
+      "titulo": "Ley 11/2002, de 2 de diciembre, de los Consumidores y Usuarios.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021202",
+      "fechaPublicacion": "20030115",
+      "fechaActualizacionBoe": "20251218T200246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2002/12/02/11",
+      "indiceScript": "leyes/BOE-A-2003-912/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 53,
+      "totalBloques": 7,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 53,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de consumidor y usuario.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos básicos de los consumidores y usuarios.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Irrenunciabilidad.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colectivos de especial protección.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de los productos, bienes y servicios.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Consumo y utilización de determinados productos, bienes y servicios.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Marco legal.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección de derechos.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Garantía de los bienes duraderos.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cláusulas generales.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reserva de admisión.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a la educación y formación.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actuaciones y programas.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Principios generales.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Información en materia de precios.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Información relativa a adquisición de viviendas de nueva construcción.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Información sobre reparación de daños.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actividad publicitaria.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Concepto.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Registro de oficinas de información al consumidor y usuario.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Organizaciones de consumidores y usuarios.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Registro.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derechos de las asociaciones de consumidores y usuarios.",
+          "nota": "Ref. BOE-A-2003-912 (vigencia 2003-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2002"
+      ]
+    },
+    "BOE-A-2003-915": {
+      "idBoe": "BOE-A-2003-915",
+      "titulo": "Ley Foral 31/2002, de 19 de noviembre, por la que se amplía el ámbito de aplicación del sistema de carrera profesional a otro personal sanitario del Departamento de Salud y de sus organismos autónomos.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021119",
+      "fechaPublicacion": "20030115",
+      "fechaActualizacionBoe": "20251218T200246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2002/11/19/31",
+      "indiceScript": "leyes/BOE-A-2003-915/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-915 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2003-915 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Efectos económicos.",
+          "nota": "Ref. BOE-A-2003-915 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comisiones de Evaluación.",
+          "nota": "Ref. BOE-A-2003-915 (vigencia 2002-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "31/2002"
+      ]
+    },
+    "BOE-A-2003-613": {
+      "idBoe": "BOE-A-2003-613",
+      "titulo": "Ley 7/2002, de 3 de diciembre, de protección contra la contaminación acústica.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021203",
+      "fechaPublicacion": "20030110",
+      "fechaActualizacionBoe": "20251218T200245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2002/12/03/7",
+      "indiceScript": "leyes/BOE-A-2003-613/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 63,
+      "totalBloques": 5,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 63,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias administrativas.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ordenanzas municipales.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios de la actuación pública.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Definiciones.",
+          "nota": "Se añade el apartado 5 por el art. 167 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medición y evaluación de ruidos.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medición de vibraciones.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Aparatos de medición.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Normas generales.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Niveles sonoros en el ambiente exterior.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Niveles sonoros en el ambiente interior.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Niveles de emisión sonora.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Niveles de vibraciones.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Objeto.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligatoriedad de la planificación acústica.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Instrumentos de planificación y gestión acústica.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Objeto.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contenido.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Objeto de los planes acústicos municipales.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Supuestos de elaboración.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Contenido de los planes acústicos municipales.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Relación con los instrumentos de planeamiento urbanístico.",
+          "nota": "Ref. BOE-A-2003-613 (vigencia 2002-12-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2002"
+      ]
+    },
+    "BOE-A-2003-616": {
+      "idBoe": "BOE-A-2003-616",
+      "titulo": "Ley 10/2002, de 12 de diciembre, de Protección de la Colombicultura y del Palomo Deportivo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021212",
+      "fechaPublicacion": "20030110",
+      "fechaActualizacionBoe": "20251218T200245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021214",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2002/12/12/10",
+      "indiceScript": "leyes/BOE-A-2003-616/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Identificación.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Propiedad.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Expedición de anillas y chapas, y su registro.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reanillado.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Palomares, centros de cría, entrenamiento y depósito.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Licencia federativa.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización de instalaciones.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Control sanitario.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Compatibilización con aves.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Delimitación de zonas de vuelo.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Interferencias y turnos de vuelo.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Entrega de palomos.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos de las competiciones y concursos.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Control de las competiciones y concursos.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Concepto.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Prescripción de las infracciones.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prescripción de las sanciones.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Concurrencia de responsabilidades.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Órganos competentes.",
+          "nota": "Ref. BOE-A-2003-616 (vigencia 2002-12-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2002"
+      ]
+    },
+    "BOE-A-2003-707": {
+      "idBoe": "BOE-A-2003-707",
+      "titulo": "Ley 4/2002, de 16 de diciembre, de Creación del Servicio Andaluz de Empleo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021216",
+      "fechaPublicacion": "20030111",
+      "fechaActualizacionBoe": "20251218T200245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2002/12/16/4",
+      "indiceScript": "leyes/BOE-A-2003-707/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 5,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y naturaleza del Servicio Andaluz de Empleo.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios de organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del Servicio Andaluz de Empleo.",
+          "nota": "Se modifica el apartado 5 y se añade el 6 por el art. 1 del Decreto-ley 5/2015, de 15 de septiembre. Ref. BOJA-b-2015-90546",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias del Consejo de Gobierno de la Junta de Andalucía.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Atribuciones de la Consejería competente en materia de empleo.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estructura de los órganos del Servicio Andaluz de Empleo.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Presidencia del Servicio Andaluz de Empleo.",
+          "nota": "Se modifica el párrafo primero por la disposición final 1.1 del Decreto-ley 9/2014, de 15 de julio. Ref. BOJA-b-2014-90347",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Consejo de Administración.",
+          "nota": "Se modifica el apartado 3 por el art. único.2 del Decreto-ley 4/2013, de 2 de abril. Ref. BOJA-b-2013-90006",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Dirección Gerencia.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Áreas funcionales.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las Direcciones Provinciales.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Las Comisiones Provinciales.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El Consejo Asesor.",
+          "nota": "Se modifican los apartados 2 y 4, párrafo primero por la disposición final 1.2 y 3 del Decreto-ley 9/2014, de 15 de julio. Ref. BOJA-b-2014-90347",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Recursos económicos.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Patrimonio.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Normativa de aplicación.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de recursos.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Servicios administrativos.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Recursos humanos del Servicio Andaluz de Empleo.",
+          "nota": "Ref. BOE-A-2003-707 (vigencia 2002-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2002"
+      ]
+    },
+    "BOE-A-2003-771": {
+      "idBoe": "BOE-A-2003-771",
+      "titulo": "Ley 5/2002, de 16 de diciembre, de Parejas de Hecho.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021216",
+      "fechaPublicacion": "20030113",
+      "fechaActualizacionBoe": "20251218T200245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2002/12/16/5",
+      "indiceScript": "leyes/BOE-A-2003-771/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acreditación.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro de Parejas de Hecho.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen personal.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de los menores.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Acogimiento familiar.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Libertad de pactos.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información e inscripción registral.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Disolución.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos en caso de fallecimiento de uno de los convivientes.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen por la normativa andaluza en Derecho Público.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Centros residenciales para personas mayores.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Rehabilitación de drogodependencias.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Información e intervención sanitaria.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Impulso a la equiparación de los derechos en la economía privada.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Equiparación en materia de vivienda pública en la Comunidad Autónoma de Andalucía.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Equiparación fiscal y tributaria.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Equiparación a la función pública.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Equiparación al matrimonio.",
+          "nota": "Ref. BOE-A-2003-771 (vigencia 2002-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2002"
+      ]
+    },
+    "BOE-A-2003-5700": {
+      "idBoe": "BOE-A-2003-5700",
+      "titulo": "Ley Foral 5/2003, de 14 de febrero, de creación del Colegio Oficial de Protésicos Dentales de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030214",
+      "fechaPublicacion": "20030321",
+      "fechaActualizacionBoe": "20251218T200242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2003/02/14/5",
+      "indiceScript": "leyes/BOE-A-2003-5700/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y Régimen Jurídico.",
+          "nota": "Ref. BOE-A-2003-5700 (vigencia 2003-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de Actuación.",
+          "nota": "Ref. BOE-A-2003-5700 (vigencia 2003-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos de colegiación.",
+          "nota": "Ref. BOE-A-2003-5700 (vigencia 2003-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ejercicio Profesional.",
+          "nota": "Ref. BOE-A-2003-5700 (vigencia 2003-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa Reguladora.",
+          "nota": "Ref. BOE-A-2003-5700 (vigencia 2003-02-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2003"
+      ]
+    },
+    "BOE-A-2003-6500": {
+      "idBoe": "BOE-A-2003-6500",
+      "titulo": "Ley 4/2003, de 28 de febrero, de Asociaciones de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030228",
+      "fechaPublicacion": "20030401",
+      "fechaActualizacionBoe": "20251218T200242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030401",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2003/02/28/4",
+      "indiceScript": "leyes/BOE-A-2003-6500/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 45,
+      "totalBloques": 6,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 45,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Constitución de la asociación.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estatutos.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Denominación.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Domicilio social.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Duración.",
+          "nota": "Se modifica por el art. 16.1 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Unión de asociaciones.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Responsabilidad frente a terceros.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Registro de asociados.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos de los asociados.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El derecho de voto.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Deberes de los asociados.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sanciones.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento disciplinario.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Órganos.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Convocatoria.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Impugnación de acuerdos.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencias y estructura.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Delegaciones.",
+          "nota": "Ref. BOE-A-2003-6500 (vigencia 2003-04-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2003"
+      ]
+    },
+    "BOE-A-2003-6600": {
+      "idBoe": "BOE-A-2003-6600",
+      "titulo": "Ley 7/2003, de 12 de marzo, de creación de la Comarca de la Comunidad de Teruel.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030312",
+      "fechaPublicacion": "20030402",
+      "fechaActualizacionBoe": "20251218T200242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030403",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2003/03/12/7",
+      "indiceScript": "leyes/BOE-A-2003-6600/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen Presupuestario y contable.",
+          "nota": "Ref. BOE-A-2003-6600 (vigencia 2003-04-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2003"
+      ]
+    },
+    "BOE-A-2002-25141": {
+      "idBoe": "BOE-A-2002-25141",
+      "titulo": "Ley 25/2002, de 25 de noviembre, de Medidas de apoyo al regreso de los catalanes emigrados y sus descendientes, y de segunda modificación de la Ley 18/1996.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021125",
+      "fechaPublicacion": "20021226",
+      "fechaActualizacionBoe": "20251218T194158Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021225",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2002/11/25/25",
+      "indiceScript": "leyes/BOE-A-2002-25141/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 4,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Principios y objeto.",
+          "nota": "Ref. BOE-A-2002-25141 (vigencia 2002-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Se modifica el apartado 2 por el art. 100 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547#a1-12.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condición de regresado o regresada.",
+          "nota": "Se modifica por el art. 101 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547#a1-13.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Adquisición y pérdida de la condición de regresado o regresada.",
+          "nota": "Se modifica por el art. 102 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547#a1-14.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Personas destinatarias.",
+          "nota": "Se deroga por el art. 103 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547#a1-15.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos.",
+          "nota": "Se modifica por el art. 104 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547#a1-16.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de las personas destinatarias.",
+          "nota": "Ref. BOE-A-2002-25141 (vigencia 2002-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actuaciones.",
+          "nota": "Se modifica por el art. 105 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547#a1-17.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prestación económica.",
+          "nota": "Se modifica el apartado 1 por el art. 52 de la Ley 3/2023, de 16 de marzo. Ref. BOE-A-2023-10344",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Agencia de Migraciones de Cataluña.",
+          "nota": "Se modifica el apartado 1 por la disposicion final 1.3 del Decreto-ley 25/2020, de 16 de junio. Ref. BOE-A-2020-8754#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Asesor del Plan de Ayuda al Regreso.",
+          "nota": "Ref. BOE-A-2002-25141 (vigencia 2002-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aprobación del plan de ayuda al regreso.",
+          "nota": "Ref. BOE-A-2002-25141 (vigencia 2002-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Confidencialidad de los datos.",
+          "nota": "Ref. BOE-A-2002-25141 (vigencia 2002-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Coordinación con las oficinas de organismos públicos catalanes en el exterior y los casales catalanes.",
+          "nota": "Ref. BOE-A-2002-25141 (vigencia 2002-12-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "25/2002",
+        "18/1996"
+      ]
+    },
+    "BOE-A-2002-24536": {
+      "idBoe": "BOE-A-2002-24536",
+      "titulo": "Ley 26/2002, de 26 de noviembre, de Creación de la Comarca de Cinco Villas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021126",
+      "fechaPublicacion": "20021217",
+      "fechaActualizacionBoe": "20251218T194155Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021130",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/11/26/26",
+      "indiceScript": "leyes/BOE-A-2002-24536/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-24536 (vigencia 2002-11-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "26/2002"
+      ]
+    },
+    "BOE-A-2002-24537": {
+      "idBoe": "BOE-A-2002-24537",
+      "titulo": "Ley 27/2002, de 26 de noviembre, de creación de la Comarca de Hoya de Huesca/Plana de Uesca.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021126",
+      "fechaPublicacion": "20021217",
+      "fechaActualizacionBoe": "20251218T194155Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021130",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/11/26/27",
+      "indiceScript": "leyes/BOE-A-2002-24537/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Redactado conforme a la corrección de errata publicada en BOA num. 145 de 13 de diciembre de 2002. Ref. BOA-d-2002-90262",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-24537 (vigencia 2002-11-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/2002"
+      ]
+    },
+    "BOE-A-2002-24540": {
+      "idBoe": "BOE-A-2002-24540",
+      "titulo": "Ley 19/2002, de 24 de octubre, de Archivos Públicos de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021024",
+      "fechaPublicacion": "20021217",
+      "fechaActualizacionBoe": "20251218T194155Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2002/10/24/19",
+      "indiceScript": "leyes/BOE-A-2002-24540/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 55,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 55,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Archivos.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Documentos integrantes de los archivos.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Archivos públicos.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de archivos públicos.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personal de los archivos públicos.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infraestructuras de los archivos públicos.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contratación de la gestión de archivos públicos.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Archivos privados.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Integración en el Sistema de Archivos de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Definición del Sistema de Archivos de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Subsistemas del Sistema de Archivos de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Órganos coordinadores.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Consejo de Archivos de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comisión Calificadora de Documentos de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sistema de Gestión de Documentos e integración en este de las entidades que integran el Subsistema de Archivos de los órganos del Gobierno y de la Administración de la Junta de Comunidades de Castilla-La Mancha.",
+          "nota": "Se modifica por el art.2 de la Ley 2/2025, de 11 de abril. Ref. BOE-A-2025-11442",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Órgano coordinador del Subsistema.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comisión de Acceso a los Documentos en los Archivos de la Junta de Comunidades.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Archivos que integran el subsistema.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Archivos de oficina.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Archivos centrales.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Archivos territoriales.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Archivo de Castilla-La Mancha.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Archivos Históricos Provinciales.",
+          "nota": "Ref. BOE-A-2002-24540 (vigencia 2002-11-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2002"
+      ]
+    },
+    "BOE-A-2002-24156": {
+      "idBoe": "BOE-A-2002-24156",
+      "titulo": "Ley 2/2002, de 11 de noviembre, de Gestión de Emergencias en Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021111",
+      "fechaPublicacion": "20021212",
+      "fechaActualizacionBoe": "20251218T194154Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021127",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2002/11/11/2",
+      "indiceScript": "leyes/BOE-A-2002-24156/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 5,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios de actuación.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deberes.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Atribuciones de carácter excepcional.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuaciones básicas.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Previsión.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prevención.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Planificación.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Evaluación de la planificación. Simulacros.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Planes Territoriales.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes especiales y planes específicos.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planes de emergencia interior o de autoprotección.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planes sectoriales.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Intervención.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Rehabilitación.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Relaciones entre las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La Administración de la Junta de Andalucía.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. El titular de la Consejería competente en materia de protección civil.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. La Delegación del Gobierno de la Junta de Andalucía en la Provincia.",
+          "nota": "Se modifica por el art. 3 del Decreto-ley 2/2023, de 11 de abril. Ref. BOJA-b-2023-90144",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. El Centro de Coordinación de Emergencias de Andalucía.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La Comisión de Protección Civil de Andalucía.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Entidades locales de ámbito supramunicipal.",
+          "nota": "Ref. BOE-A-2002-24156 (vigencia 2002-11-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2002"
+      ]
+    },
+    "BOE-A-2002-23926": {
+      "idBoe": "BOE-A-2002-23926",
+      "titulo": "Ley 24/2002, de 12 de noviembre, de Creación de la Comarca de Campo de Belchite.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021112",
+      "fechaPublicacion": "20021210",
+      "fechaActualizacionBoe": "20251218T194153Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/11/12/24",
+      "indiceScript": "leyes/BOE-A-2002-23926/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-23926 (vigencia 2002-11-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "24/2002"
+      ]
+    },
+    "BOE-A-2002-23927": {
+      "idBoe": "BOE-A-2002-23927",
+      "titulo": "Ley 25/2002, de 12 de noviembre, de Creación de la Comarca de la Litera/La Llitera.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021112",
+      "fechaPublicacion": "20021210",
+      "fechaActualizacionBoe": "20251218T194153Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/11/12/25",
+      "indiceScript": "leyes/BOE-A-2002-23927/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-23927 (vigencia 2002-11-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "25/2002"
+      ]
+    },
+    "BOE-A-2002-23344": {
+      "idBoe": "BOE-A-2002-23344",
+      "titulo": "Ley 9/2002, de 22 de octubre, de la Reserva Natural Integral de Muniellos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021022",
+      "fechaPublicacion": "20021130",
+      "fechaActualizacionBoe": "20251218T194152Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2002/10/22/9",
+      "indiceScript": "leyes/BOE-A-2002-23344/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Declaración y ámbito territorial.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ampliación.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plan Rector de Uso y Gestión.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos de gestión.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Previsiones presupuestarias.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acción pública.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2002-23344 (vigencia 2002-11-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2002"
+      ]
+    },
+    "BOE-A-2002-22651": {
+      "idBoe": "BOE-A-2002-22651",
+      "titulo": "Ley Foral 27/2002, de 28 de octubre, reguladora de Consultas Populares de ámbito local.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021028",
+      "fechaPublicacion": "20021121",
+      "fechaActualizacionBoe": "20251218T194150Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2002/10/28/27",
+      "indiceScript": "leyes/BOE-A-2002-22651/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asuntos objeto de la consulta popular local.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sufragio universal.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Periodos excluidos de la consulta.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Circunscripción electoral.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Iniciativa.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Verificación de los requisitos.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acuerdo de celebración.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tramitación de la autorización.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Convocatoria.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos de la Administración electoral.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Junta Electoral de Zona.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medios personales, materiales y económicos.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Titulares.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acreditación.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Determinación y reclamaciones.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formación de las Mesas electorales.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Campaña de información.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Espacios y lugares públicos de información.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Campaña institucional.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Papeletas, sobres y actas.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Características de la papeleta de votación.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Constitución de las mesas.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Votación y escrutinio.",
+          "nota": "Ref. BOE-A-2002-22651 (vigencia 2002-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/2002"
+      ]
+    },
+    "BOE-A-2002-21675": {
+      "idBoe": "BOE-A-2002-21675",
+      "titulo": "Ley 7/2002, de 18 de octubre, de Sanidad Animal de la Comunidad Autónoma de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021018",
+      "fechaPublicacion": "20021108",
+      "fechaActualizacionBoe": "20251218T194147Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2002/10/18/7",
+      "indiceScript": "leyes/BOE-A-2002-21675/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 75,
+      "totalBloques": 11,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 75,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Registro de Explotaciones Ganaderas.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de los titulares de explotaciones ganaderas.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objeto.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Componentes.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de los titulares de explotaciones ganaderas.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Documentación sanitaria.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Colaboración con los Servicios Veterinarios Oficiales.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Animales indocumentados.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Detención, aislamiento y observación de los animales indocumentados.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Transporte de animales.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización y medidas preventivas.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Definición.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Notificación obligatoria.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Visita, comprobación y actuaciones.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inmovilización y aislamiento.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Declaración oficial de la enfermedad.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Extinción oficial de la enfermedad.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Planes de alerta sanitaria.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Establecimiento de campañas de vacunación y tratamiento.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Regulación de vacunaciones y tratamientos voluntarios.",
+          "nota": "Ref. BOE-A-2002-21675 (vigencia 2002-11-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2002"
+      ]
+    },
+    "BOE-A-2002-20475": {
+      "idBoe": "BOE-A-2002-20475",
+      "titulo": "Ley 20/2002, de 7 de octubre, de creación de la Comarca del Bajo Cinca/Baix Cinca.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20021007",
+      "fechaPublicacion": "20021023",
+      "fechaActualizacionBoe": "20251218T194144Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021008",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/10/07/20",
+      "indiceScript": "leyes/BOE-A-2002-20475/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-26",
+          "titulo": "Artículo 26. Patrimonio.",
+          "nota": "Ref. BOE-A-2002-20475 (vigencia 2002-10-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/2002"
+      ]
+    },
+    "BOE-A-2002-20197": {
+      "idBoe": "BOE-A-2002-20197",
+      "titulo": "Ley 8/2002, de 26 de septiembre, de creación del Colegio de Educadoras y Educadores Sociales de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020926",
+      "fechaPublicacion": "20021018",
+      "fechaActualizacionBoe": "20251218T194143Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021009",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2002/09/26/8",
+      "indiceScript": "leyes/BOE-A-2002-20197/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2002-20197 (vigencia 2002-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2002-20197 (vigencia 2002-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2002-20197 (vigencia 2002-10-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2002-20197 (vigencia 2002-10-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2002"
+      ]
+    },
+    "BOE-A-2002-19489": {
+      "idBoe": "BOE-A-2002-19489",
+      "titulo": "Ley 19/2002, de 18 de septiembre, de creación, por segregación, del Colegio Profesional de Psicólogos de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020918",
+      "fechaPublicacion": "20021009",
+      "fechaActualizacionBoe": "20251218T194142Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020926",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/09/18/19",
+      "indiceScript": "leyes/BOE-A-2002-19489/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2002-19489 (vigencia 2002-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2002-19489 (vigencia 2002-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2002-19489 (vigencia 2002-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2002-19489 (vigencia 2002-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2002-19489 (vigencia 2002-09-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2002"
+      ]
+    },
+    "BOE-A-2002-19378": {
+      "idBoe": "BOE-A-2002-19378",
+      "titulo": "Ley 3/2002, de 20 de mayo, de Tarifa del Canon de Saneamiento.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020520",
+      "fechaPublicacion": "20021008",
+      "fechaActualizacionBoe": "20251218T194141Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020624",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2002/05/20/3",
+      "indiceScript": "leyes/BOE-A-2002-19378/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Se modifican los apartados b).1 y 2 por el art. 58 de la Ley 1/2017, de 9 de enero. Ref. BOE-A-2017-2229.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2002"
+      ]
+    },
+    "BOE-A-2002-19381": {
+      "idBoe": "BOE-A-2002-19381",
+      "titulo": "Ley 6/2002, de 25 de junio, de Estadística de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020625",
+      "fechaPublicacion": "20021008",
+      "fechaActualizacionBoe": "20251218T194136Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020729",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2002/06/25/6",
+      "indiceScript": "leyes/BOE-A-2002-19381/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Exclusiones.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividad estadística pública de interés de la Comunidad Autónoma de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores de la actividad estadística pública.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De interés público.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De transparencia.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De proporcionalidad y especialidad.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De homogeneidad.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Del rigor y corrección técnica.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Del respeto a la intimidad.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Publicidad de las estadísticas oficiales.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Carácter oficial de los resultados.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Difusión estadística.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Explotaciones especiales.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Del secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ámbito del secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comunicación entre las Unidades estadísticas.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comunicación con fines científicos.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La utilización de los datos amparados por el secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Los obligados a mantener el secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Incumplimiento del secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Excepciones del secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Conservación y custodia de la información.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derechos de acceso y rectificación.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Estadísticas de respuesta obligatoria.",
+          "nota": "Ref. BOE-A-2002-19381 (vigencia 2002-07-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2002"
+      ]
+    },
+    "BOE-A-2002-18534": {
+      "idBoe": "BOE-A-2002-18534",
+      "titulo": "Ley 6/2002, de 2 de agosto, de Estatuto de los ex Presidentes de la Generalitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020802",
+      "fechaPublicacion": "20020925",
+      "fechaActualizacionBoe": "20251218T194134Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020810",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2002/08/02/6",
+      "indiceScript": "leyes/BOE-A-2002-18534/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2002-18534 (vigencia 2002-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2002-18534 (vigencia 2002-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2002-18534 (vigencia 2002-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4",
+          "nota": "Se modifica por el art. 92 de la Ley 11/2002, de 23 de diciembre. Ref. BOE-A-2003-2213.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2002"
+      ]
+    },
+    "BOE-A-2002-18104": {
+      "idBoe": "BOE-A-2002-18104",
+      "titulo": "Ley 15/2002, de 11 de julio, sobre Drogodependencias y otros Trastornos Adictivos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020711",
+      "fechaPublicacion": "20020918",
+      "fechaActualizacionBoe": "20251218T194133Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020824",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2002/07/11/15",
+      "indiceScript": "leyes/BOE-A-2002-18104/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 67,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 67,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De los destinatarios.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas generales en materia de reducción de la demanda.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ámbitos prioritarios.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Limitaciones a la publicidad y promoción de tabaco.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Limitaciones a la venta y consumo de tabaco.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho preferente.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Control e inspección de otras sustancias.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medicamentos estupefacientes y psicotropos.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inhalables y colas.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Sustancias de abuso en el deporte.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Juego patológico.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Otros trastornos adictivos.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Objetivos generales.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Criterios de actuación.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actuaciones prioritarias.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derechos.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Deberes.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Garantías de los derechos.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Características generales.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Niveles asistenciales.",
+          "nota": "Ref. BOE-A-2002-18104 (vigencia 2002-08-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2002"
+      ]
+    },
+    "BOE-A-2002-17588": {
+      "idBoe": "BOE-A-2002-17588",
+      "titulo": "Ley 11/2002, de 14 de mayo, de Creación de la Comarca de Andorra-Sierra de Arcos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020514",
+      "fechaPublicacion": "20020910",
+      "fechaActualizacionBoe": "20251218T194132Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020518",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/05/14/11",
+      "indiceScript": "leyes/BOE-A-2002-17588/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente Comarcal.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-17588 (vigencia 2002-05-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2002"
+      ]
+    },
+    "BOE-A-2002-17491": {
+      "idBoe": "BOE-A-2002-17491",
+      "titulo": "Ley 17/2002, de 5 de julio, de Creación de la Comarca de los Monegros.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020705",
+      "fechaPublicacion": "20020906",
+      "fechaActualizacionBoe": "20251218T194127Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/07/05/17",
+      "indiceScript": "leyes/BOE-A-2002-17491/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-17491 (vigencia 2002-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2002"
+      ]
+    },
+    "BOE-A-2002-17492": {
+      "idBoe": "BOE-A-2002-17492",
+      "titulo": "Ley 18/2002, de 5 de julio, de Creación de la Comarca de Campo de Daroca.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020705",
+      "fechaPublicacion": "20020906",
+      "fechaActualizacionBoe": "20251218T194127Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/07/05/18",
+      "indiceScript": "leyes/BOE-A-2002-17492/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-17492 (vigencia 2002-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2002"
+      ]
+    },
+    "BOE-A-2002-16590": {
+      "idBoe": "BOE-A-2002-16590",
+      "titulo": "Ley 14/2002, de 25 de julio, de Promoción, Atención y Protección a la Infancia en Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020725",
+      "fechaPublicacion": "20020817",
+      "fechaActualizacionBoe": "20251218T194126Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020818",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2002/07/25/14",
+      "indiceScript": "leyes/BOE-A-2002-16590/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 150,
+      "totalBloques": 9,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 150,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y destinatarios.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modalidades de atención a la infancia.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principio de corresponsabilidad y colaboración.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prioridad presupuestaria.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planificación y programación de actuaciones.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Análisis de necesidades y seguimiento de actuaciones.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Garantía genérica.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Difusión e información.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Defensa.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Informes periódicos sobre la situación de la infancia en Castilla y León.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a la igualdad.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derecho a la identidad.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derecho a la vida y a la integridad física y psíquica.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho al libre y pleno desarrollo de la personalidad.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho a la educación.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derecho a la cultura y al ocio.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho a la integración social.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derecho a la protección de la salud.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derecho al honor, a la intimidad y a la propia imagen.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Derecho a la libertad ideológica y de creencias.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derecho a la información y a la libertad de expresión.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derechos económicos y laborales.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derecho a ser informado y oído.",
+          "nota": "Ref. BOE-A-2002-16590 (vigencia 2002-08-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2002"
+      ]
+    },
+    "BOE-A-2002-16627": {
+      "idBoe": "BOE-A-2002-16627",
+      "titulo": "Ley 5/2002, de 24 de julio, de Medidas Cautelares Urbanísticas en el ámbito del litoral, de sometimiento de los instrumentos de planificación territorial y urbanística a evaluación ambiental y de régimen urbanístico de los cementerios.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020724",
+      "fechaPublicacion": "20020819",
+      "fechaActualizacionBoe": "20251218T194126Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2002/07/24/5",
+      "indiceScript": "leyes/BOE-A-2002-16627/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Medidas cautelares en el ámbito del litoral.",
+          "nota": "Ref. BOE-A-2002-16627 (vigencia 2002-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sometimiento de los instrumentos de planeamiento a evaluación medioambiental.",
+          "nota": "Se deroga por la disposición derogatoria única.b) de la Ley autonómica 17/2006, de 11 de diciembre. Ref. BOE-A-2007-975.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen urbanístico de los cementerios.",
+          "nota": "Ref. BOE-A-2002-16627 (vigencia 2002-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2002"
+      ]
+    },
+    "BOE-A-2002-16661": {
+      "idBoe": "BOE-A-2002-16661",
+      "titulo": "Ley Foral 19/2002, de 21 de junio, reguladora de la educación de personas adultas.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020621",
+      "fechaPublicacion": "20020820",
+      "fechaActualizacionBoe": "20251218T194126Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020629",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2002/06/21/19",
+      "indiceScript": "leyes/BOE-A-2002-16661/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2002-16661 (vigencia 2002-06-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2002"
+      ]
+    },
+    "BOE-A-2002-15998": {
+      "idBoe": "BOE-A-2002-15998",
+      "titulo": "Ley 6/2002, de 18 de junio, sobre protección de los ecosistemas acuáticos y de regulación de la pesca en aguas continentales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020618",
+      "fechaPublicacion": "20020807",
+      "fechaActualizacionBoe": "20251218T194125Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20021001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2002/06/18/6",
+      "indiceScript": "leyes/BOE-A-2002-15998/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 65,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 65,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de la Ley.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acción de la Administración.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acción de pescar.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acción pública.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Consejo de los Ecosistemas Acuáticos y de la Pesca en Aguas Continentales del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios generales.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plan de ordenación de los recursos acuáticos continentales.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Planes técnicos de gestión.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Calidad de las aguas.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Caudales.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Escalas, pasos y rejillas.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obras y aprovechamientos.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Recuperación.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas de conservación y recuperación.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Especies objeto de pesca.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Capturas de ejemplares de especies catalogadas y de objeto de pesca tipo II.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Tamaños, épocas y período de pesca.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Normativa anual de pesca.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Comercialización.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Tenencia y transporte.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Distancia entre pescadores.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Canales de derivación.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Presas y escalas.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Pesca de salmónidos en aguas interiores.",
+          "nota": "Ref. BOE-A-2002-15998 (vigencia 2002-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2002"
+      ]
+    },
+    "BOE-A-2002-15546": {
+      "idBoe": "BOE-A-2002-15546",
+      "titulo": "Ley 13/2002, de 15 de julio, de Fundaciones de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020715",
+      "fechaPublicacion": "20020801",
+      "fechaActualizacionBoe": "20251218T194124Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020808",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2002/07/15/13",
+      "indiceScript": "leyes/BOE-A-2002-15546/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 8,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Normas reguladoras.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y beneficiarios.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personalidad jurídica.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Domicilio.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Capacidad para fundar.",
+          "nota": "Se modifica el apartado 2 y se añade el apartado 4 por el art. 15 de la Ley 4/2024, de 9 de mayo. Ref. BOE-A-2024-14546",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Formas de constitución.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Escritura de constitución y Estatutos.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Dotación.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Patronato.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estructura y organización del Patronato.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aceptación y renuncia de los cargos del Patronato.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Gastos del Patronato y gratuidad de los cargos en el mismo.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Delegaciones y apoderamientos.",
+          "nota": "Se modifica por el art. único de la Ley 12/2003, de 3 de octubre. Ref. BOE-A-2003-19370",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Sustitución, cese y suspensión de los patronos.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Responsabilidad de los patronos.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Administración y disposición del patrimonio.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Naturaleza de los bienes y derechos que forman el patrimonio.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 17/2008, de 23 de diciembre. Ref. BOE-A-2009-2394",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Enajenación y gravamen.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Herencias y donaciones.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios de actuación.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actividades mercantiles e industriales.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Financiación de las actividades.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen administrativo, financiero y contable. Auditorías.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Destino de rentas e ingresos.",
+          "nota": "Ref. BOE-A-2002-15546 (vigencia 2002-08-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2002"
+      ]
+    },
+    "BOE-A-2002-15890": {
+      "idBoe": "BOE-A-2002-15890",
+      "titulo": "Ley 22/2002, de 12 de julio, de Cofradías de Pescadores.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020712",
+      "fechaPublicacion": "20020806",
+      "fechaActualizacionBoe": "20251218T194124Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020813",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2002/07/12/22",
+      "indiceScript": "leyes/BOE-A-2002-15890/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 45,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 45,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Normas de aplicación.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estatutos.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organizaciones de productores.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Miembros.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acuerdos de colaboración.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos rectores.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La junta general.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones de la junta general.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El capítulo.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones del capítulo.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El patrón o patrona mayor.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones del patrón o patrona mayor.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Provisión de vacantes.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El secretario o secretaria.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones del secretario o secretaria.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. La comisión gestora.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derechos.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Obligaciones.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Responsabilidades.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Constitución y composición de las federaciones.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Naturaleza.",
+          "nota": "Ref. BOE-A-2002-15890 (vigencia 2002-08-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2002"
+      ]
+    },
+    "BOE-A-2002-15459": {
+      "idBoe": "BOE-A-2002-15459",
+      "titulo": "Ley 15/2002, de 27 de junio, por la que se deja libre de ordenación el aprovechamiento de los pastos en la Comunidad Autónoma de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020627",
+      "fechaPublicacion": "20020731",
+      "fechaActualizacionBoe": "20251218T194123Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/06/27/15",
+      "indiceScript": "leyes/BOE-A-2002-15459/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-libertad-de-ordenacion",
+          "titulo": "Artículo único. Libertad de ordenación.",
+          "nota": "Ref. BOE-A-2002-15459 (vigencia 2002-07-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2002"
+      ]
+    },
+    "BOE-A-2002-15544": {
+      "idBoe": "BOE-A-2002-15544",
+      "titulo": "Ley 11/2002, de 10 de julio, de Juventud de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020710",
+      "fechaPublicacion": "20020801",
+      "fechaActualizacionBoe": "20251218T194123Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020919",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2002/07/10/11",
+      "indiceScript": "leyes/BOE-A-2002-15544/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 89,
+      "totalBloques": 7,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 89,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios rectores.",
+          "nota": "Redactado el apartado b) conforme a la corrección de errores publicada en BOCL núm. 218, de 11 de noviembre de 2002. Ref. BOCL-h-2002-90257",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Planificación y programación de actuaciones.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Análisis de necesidades y seguimiento de actuaciones.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De la Consejería competente en materia de Juventud.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De la coordinación de acciones en materia de Juventud.",
+          "nota": "Se modifica por el art. 36.1 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Coordinación interdepartamental.",
+          "nota": "Se modifica por el art. 20 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órgano colegiado de carácter asesor en materia de juventud.",
+          "nota": "Se modifica por el art. 36.2 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De las competencias en materia de Juventud de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De las competencias en materia de Juventud de las Corporaciones Locales.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De las funciones transversales de la Consejería competente en materia de Juventud.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la planificación transversal.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Juventud y Empleo.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Juventud y Vivienda.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Juventud y Educación.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Juventud y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Juventud y Deporte.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Juventud y Salud.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Juventud y Consumo.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Juventud y Medio Ambiente.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Juventud y Medio Rural.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Juventud y Sociedad de la Información.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Concepto de formación juvenil.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La Red de Formación Juvenil de Castilla y León.",
+          "nota": "Redactado el apartado 6 conforme a la corrección de errores publicada en BOCL núm. 218, de 11 de noviembre de 2002. Ref. BOCL-h-2002-90257",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Titulaciones en materia de formación juvenil.",
+          "nota": "Ref. BOE-A-2002-15544 (vigencia 2002-09-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2002"
+      ]
+    },
+    "BOE-A-2002-15094": {
+      "idBoe": "BOE-A-2002-15094",
+      "titulo": "Ley 9/2002, de 10 de julio, para la declaración de proyectos regionales de infraestructuras de residuos de singular interés para la Comunidad.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020710",
+      "fechaPublicacion": "20020726",
+      "fechaActualizacionBoe": "20251218T194122Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020713",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2002/07/10/9",
+      "indiceScript": "leyes/BOE-A-2002-15094/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Se declara la inconstitucionalidad y nulidad de la reserva formal de ley para la aprobación del proyecto de especial interés regional que contiene el apartado 1 y las referencias contenidas en ambos párrafos del apartado 2 a la declaración por ley de proyectos regionales de infraestructuras de residuos, por Sentencia TC 129/2013, de 4 de junio. Ref. BOE-A-2013-7205.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2002"
+      ]
+    },
+    "BOE-A-2002-11487": {
+      "idBoe": "BOE-A-2002-11487",
+      "titulo": "Ley 3/2002, de 17 de mayo, de Estadística de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020517",
+      "fechaPublicacion": "20020613",
+      "fechaActualizacionBoe": "20251218T194116Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020529",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2002/05/17/3",
+      "indiceScript": "leyes/BOE-A-2002-11487/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 6,
+      "articulosConHistorial": 18,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividad estadística de interés autonómico.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetividad y corrección técnica.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transparencia.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Proporcionalidad.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido y ámbito del secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicación de datos.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Datos protegidos.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Utilización y acceso a los datos protegidos.",
+          "nota": "Se modifica el apartado 2 por la disposición final 19.1 de la Ley 6/2025, de 23 de julio. Ref. BOE-A-2025-22028",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Datos no amparados por la aplicación del secreto estadístico.",
+          "nota": "Se modifica el apartado d) por el art. único.1 de la Ley 5/2017, de 25 de julio. Ref. BOE-A-2017-10496",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligación de mantener el secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incumplimiento del secreto estadístico.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estadísticas de respuesta obligatoria.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Personas obligadas a suministrar información.",
+          "nota": "Se modifica el apartado 3 por el art. único.2 de la Ley 5/2017, de 25 de julio. Ref. BOE-A-2017-10496",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Forma de suministrar información.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Plan de Estadística de las Illes Balears.",
+          "nota": "Se añaden los apartados 4 y 5 por el art. único.3 y 4 de la Ley 5/2017, de 25 de julio. Ref. BOE-A-2017-10496",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Los programas anuales de estadística.",
+          "nota": "Se modifica por el art. único.2 de la Ley 1/2010, de 17 de mayo. Ref. BOE-A-2010-9423",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Otras estadísticas.",
+          "nota": "Se modifica por el art. único.3 de la Ley 1/2010, de 17 de mayo. Ref. BOE-A-2010-9423",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. La obtención de datos.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 de la Ley 5/2017, de 25 de julio. Ref. BOE-A-2017-10496",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Metodología y normalización.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Desagregación territorial.",
+          "nota": "Ref. BOE-A-2002-11487 (vigencia 2002-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Los resultados.",
+          "nota": "Se modifican los apartados 2.a) y b) por el art. único.6 y 7 de la Ley 5/2017, de 25 de julio. Ref. BOE-A-2017-10496",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Carácter oficial.",
+          "nota": "Se modifica por el art. único.4 de la Ley 1/2010, de 17 de mayo. Ref. BOE-A-2010-9423",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Difusión de resultados sintéticos.",
+          "nota": "Se modifica por el art. único.8 de la Ley 5/2017, de 25 de julio. Ref. BOE-A-2017-10496",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2002"
+      ]
+    },
+    "BOE-A-2002-12509": {
+      "idBoe": "BOE-A-2002-12509",
+      "titulo": "Ley 4/2002, de 4 de junio, de Tasas por Inspecciones y Controles Sanitarios de los Productos Pesqueros Destinados al Consumo Humano.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020604",
+      "fechaPublicacion": "20020626",
+      "fechaActualizacionBoe": "20251218T194116Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020614",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2002/06/04/4",
+      "indiceScript": "leyes/BOE-A-2002-12509/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Hecho imponible.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsables de la percepción de las tasas.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Devengo.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Lugar de realización del hecho imponible.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cuotas tributarias.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reglas relativas a la acumulación de cuotas.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Liquidación e ingreso.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones formales.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Infracciones y sanciones tributarias.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Exenciones y bonificaciones.",
+          "nota": "Ref. BOE-A-2002-12509 (vigencia 2002-06-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2002"
+      ]
+    },
+    "BOE-A-2002-10908": {
+      "idBoe": "BOE-A-2002-10908",
+      "titulo": "Ley 2/2002, de 25 de abril, de Protección de la Calidad del Suministro Eléctrico en Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020425",
+      "fechaPublicacion": "20020606",
+      "fechaActualizacionBoe": "20251218T194115Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020603",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2002/04/25/2",
+      "indiceScript": "leyes/BOE-A-2002-10908/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 3,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principio de nivel único de calidad mínima.",
+          "nota": "Se declara la inconstitucionalidad y nulidad por Sentencia del TC 4/2013, de 17 de enero. Ref. BOE-A-2013-1511",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de las actividades.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Calidad del suministro eléctrico.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medios materiales y personales.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos y obligaciones de los consumidores.",
+          "nota": "Se suspende la vigencia y aplicación de la letra a) del apartado 3 desde el 23 de julio de 2002 para las partes del proceso y desde el 3 de octubre de 2002 para los terceros, por providencia del TC de 17 de septiembre de 2002 que admite a trámite el recurso de inconstitucionalidad nº 4573-2002. Ref. BOE-A-2002-19040",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Continuidad del suministro.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones generales de las empresas distribuidoras.",
+          "nota": "Se añade el apartado 6 por el art. único.1 del Decreto-ley 1/2018, de 20 de noviembre. Ref. BOE-A-2019-1793",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Control de la calidad.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligación de información.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias de la Junta de Extremadura",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Medidas de carácter provisional.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Multas coercitivas.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Infracciones graves.",
+          "nota": "Se añaden las letras k) y l) por el art. único.2 del Decreto-ley 1/2018, de 20 de noviembre. Ref. BOE-A-2019-1793",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones leves.",
+          "nota": "Se modifica por el art. único.3 del Decreto-ley 1/2018, de 20 de noviembre. Ref. BOE-A-2019-1793",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Determinación de las sanciones.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencia para imponer sanciones.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prescripción.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derecho supletorio.",
+          "nota": "Ref. BOE-A-2002-10908 (vigencia 2002-06-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2002"
+      ]
+    },
+    "BOE-A-2002-13250": {
+      "idBoe": "BOE-A-2002-13250",
+      "titulo": "Ley 13/2002, de 10 de junio, de creación de la Comarca de la Ribera Baja del Ebro.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020610",
+      "fechaPublicacion": "20020705",
+      "fechaActualizacionBoe": "20251218T194115Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020618",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/06/10/13",
+      "indiceScript": "leyes/BOE-A-2002-13250/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros Comarcales.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente Comarcal.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2002-13250 (vigencia 2002-06-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2002"
+      ]
+    },
+    "BOE-A-2002-13251": {
+      "idBoe": "BOE-A-2002-13251",
+      "titulo": "Ley 14/2002, de 10 de junio, de creación del Colegio Profesional de Delineantes de Huesca.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020610",
+      "fechaPublicacion": "20020705",
+      "fechaActualizacionBoe": "20251218T194115Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020618",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2002/06/10/14",
+      "indiceScript": "leyes/BOE-A-2002-13251/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2002-13251 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2002-13251 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2002-13251 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2002-13251 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativas reguladora.",
+          "nota": "Ref. BOE-A-2002-13251 (vigencia 2002-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2002-13251 (vigencia 2002-06-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2002"
+      ]
+    },
+    "BOE-A-2002-18100": {
+      "idBoe": "BOE-A-2002-18100",
+      "titulo": "Ley 4/2002, de 25 de junio, del estatuto de la capitalidad de la ciudad de Santiago de Compostela.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020625",
+      "fechaPublicacion": "20020918",
+      "fechaActualizacionBoe": "20251218T194114Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020725",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2002/06/25/4",
+      "indiceScript": "leyes/BOE-A-2002-18100/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico especial y símbolos.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Término municipal.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Idioma.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios generales.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos de corporación.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Áreas de servicios.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autonomía municipal.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Atribución competencial.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Información a los ciudadanos.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incorporación de medios técnicos en las relaciones entre el Ayuntamiento de Santiago de Compostela y los ciudadanos.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cartas de servicios.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Colaboración y cooperación.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El Consejo de la Capitalidad.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Composición.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La Comisión Ejecutiva.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones del Consejo de la Capitalidad.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Servicios y actuaciones metropolitanas.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Patrimonio histórico-artístico de Santiago de Compostela.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Territorio y urbanismo.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Seguridad pública.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Transporte.",
+          "nota": "Ref. BOE-A-2002-18100 (vigencia 2002-07-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2002"
+      ]
+    },
+    "BOE-A-2002-9246": {
+      "idBoe": "BOE-A-2002-9246",
+      "titulo": "Ley 5/2002, de 11 de abril, de declaración del Parque Natural de Arribes del Duero (Salamanca-Zamora).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020411",
+      "fechaPublicacion": "20020514",
+      "fechaActualizacionBoe": "20251218T194113Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020427",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2002/04/11/5",
+      "indiceScript": "leyes/BOE-A-2002-9246/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2002-9246 (vigencia 2002-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2002-9246 (vigencia 2002-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2002-9246 (vigencia 2002-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2002-9246 (vigencia 2002-04-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2002"
+      ]
+    },
+    "BOE-A-2002-11820": {
+      "idBoe": "BOE-A-2002-11820",
+      "titulo": "Ley 4/2002, de 20 de mayo, de creación del Colegio Profesional de Protésicos Dentales de Santa Cruz de Tenerife.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20020520",
+      "fechaPublicacion": "20020618",
+      "fechaActualizacionBoe": "20251218T194112Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020604",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2002/05/20/4",
+      "indiceScript": "leyes/BOE-A-2002-11820/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2002-11820 (vigencia 2002-06-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2002-11820 (vigencia 2002-06-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2002-11820 (vigencia 2002-06-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2002-11820 (vigencia 2002-06-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2002"
       ]
     }
   }

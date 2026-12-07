@@ -16696,5 +16696,13 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "rubarcena": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
   ]
 };

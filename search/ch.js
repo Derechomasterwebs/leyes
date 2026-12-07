@@ -1117,6 +1117,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la Ley."
     ]
   ],
   "champinon": [
@@ -1369,6 +1375,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-80",
       "Artículo 80. Registro de Cooperativas, Empresas e Indus"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "chocolaterias": [
@@ -1469,6 +1499,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-17",
       "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y chapas, y su regist"
     ]
   ],
   "champinones": [
@@ -5600,6 +5636,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
   "chisten": [
     [
       "BOE-A-2003-5695",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "chimillas": [
+    [
+      "BOE-A-2002-24537",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

@@ -5489,6 +5489,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "omisiva": [

@@ -1329,6 +1329,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulares."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo."
     ]
   ],
   "yacente": [

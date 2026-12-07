@@ -11355,6 +11355,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-41",
+      "Artículo 41. Formación."
     ]
   ],
   "horarios": [
@@ -22279,6 +22285,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Censos municipales."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-8",
+      "Artículo 8. De homogeneidad."
     ]
   ],
   "hoteles": [
@@ -36495,6 +36507,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-33",
       "Artículo 33. Antiguos cantores."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "honradez": [
@@ -37339,6 +37357,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-24",
       "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
     ]
   ],
   "honorario": [
@@ -40675,6 +40699,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12-2",
       "Artículo 12. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones de la Consejería competente en m"
     ]
   ],
   "homologarse": [
@@ -43143,6 +43173,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-15",
+      "Artículo 15. Sustancias de abuso en el deporte."
     ]
   ],
   "horticola": [
@@ -44383,6 +44425,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
     ]
   ],
   "homogeneizados": [
@@ -45487,6 +45535,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Personal."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-20",
+      "Artículo 20. Retribuciones del personal del Centro."
     ]
   ],
   "hoy": [
@@ -46151,6 +46205,78 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "hosteleras": [
@@ -48707,6 +48833,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización."
     ]
   ],
   "honorificamente": [
@@ -49399,6 +49531,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos honoríficos y protocolarios."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "hoteleria": [
@@ -49909,6 +50047,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "hornacinas": [
@@ -50501,6 +50645,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-65",
       "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-15",
+      "Artículo 15. Juventud y Educación."
     ]
   ],
   "hostal": [
@@ -50559,6 +50709,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la protección de la salud."
+    ]
+  ],
+  "hospedadores": [
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de vectores y reservorios."
     ]
   ]
 };

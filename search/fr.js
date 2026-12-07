@@ -8975,6 +8975,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "francas": [
@@ -11597,6 +11603,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "fraccionadas": [
@@ -12767,6 +12785,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-63",
       "Artículo 63. Determinaciones relativas al uso comercial"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-71",
+      "Artículo 71. Seguimiento de la ejecución y revisión del"
     ]
   ],
   "francesa": [
@@ -14475,6 +14499,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "fronteriza": [
@@ -23545,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Infracciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "frustrar": [
@@ -25751,6 +25787,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-27",
       "Artículo 27. Taxímetro, módulo y piloto."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "fracaso": [
@@ -25957,6 +25999,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-85",
       "Artículo 85. Funciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "framework": [
@@ -27505,6 +27559,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "fruto": [
@@ -28185,6 +28245,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-40",
       "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "fracturacion": [
@@ -30747,6 +30813,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-130",
       "Artículo 130."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "fraccionadamente": [
@@ -31693,6 +31765,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-65",
       "Artículo 65. Normalización."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuotas tributarias."
     ]
   ],
   "franquista": [
@@ -33797,6 +33875,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "fracturar": [
@@ -33969,6 +34053,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-6",
+      "Artículo 6. Lugar de realización del hecho imponible."
     ]
   ],
   "fritas": [
@@ -34907,6 +34997,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "fragmentadas": [
@@ -36001,6 +36097,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "franqueses": [
@@ -36463,6 +36565,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-29",
+      "Artículo 29. Repoblaciones."
     ]
   ],
   "freza": [
@@ -36543,6 +36651,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-61",
       "Artículo 61. Frezaderos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-11",
+      "Artículo 11. Caudales."
     ]
   ],
   "frondosidades": [
@@ -36927,6 +37041,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-74",
       "Artículo 74. Calificación y graduación de las infraccio"
+    ]
+  ],
+  "frago": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

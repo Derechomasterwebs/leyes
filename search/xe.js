@@ -1131,6 +1131,18 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-15",
+      "Artículo 15. Juventud y Educación."
     ]
   ],
   "xenofobo": [

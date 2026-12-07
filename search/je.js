@@ -7391,6 +7391,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-139",
       "Artículo 139. Departamentos."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39",
+      "Artículo 39. Escalas, grupos, subgrupos y categorías."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Funciones de las escalas y categorías "
     ]
   ],
   "jergas": [
@@ -9209,6 +9221,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-25",
+      "Artículo 25. Niveles asistenciales."
     ]
   ],
   "jerarquizaran": [

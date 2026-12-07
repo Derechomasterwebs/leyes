@@ -23723,6 +23723,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
     ]
   ],
   "bancaria": [
@@ -30167,6 +30179,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-62",
+      "Artículo 62. Características del Pleno."
     ]
   ],
   "bancarias": [
@@ -41061,6 +41079,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title19",
       "art-72",
       "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-31",
+      "Artículo 31. Formación y educación ambiental."
     ]
   ],
   "barrio": [
@@ -44687,6 +44711,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de la Ley 6/1994, de 28 de ju"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "bateas": [
@@ -44983,6 +45013,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "balnearios": [
@@ -46008,6 +46044,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2002-17492",
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
@@ -48643,6 +48721,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-11",
+      "Artículo 11. Compatibilización con aves."
     ]
   ],
   "basar": [
@@ -50509,6 +50593,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "bajamar": [
@@ -50977,6 +51067,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-18",
       "Artículo 18. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-45",
+      "Artículo 45. Servicio público nocturno de limpieza y re"
     ]
   ],
   "bastare": [
@@ -53951,6 +54047,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-52",
       "Artículo 52. Observatorio sobre Drogas y adicción a las"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-37",
+      "Artículo 37. Sistema de Información."
     ]
   ],
   "barandillas": [
@@ -55015,6 +55117,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-15",
+      "Artículo 15. Principios generales."
     ]
   ],
   "banderolas": [
@@ -56919,6 +57027,72 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "bailes": [
@@ -57249,6 +57423,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "barbate": [
@@ -58931,6 +59111,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "baeza": [
@@ -59076,6 +59262,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
@@ -61333,6 +61525,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "balines": [
@@ -61395,6 +61593,62 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "banastas": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "banastars": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "baells": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "baldellou": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "balconchan": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "badules": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "barruecopardo": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

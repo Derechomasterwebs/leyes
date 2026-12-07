@@ -16359,6 +16359,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title3",
+      "art-11",
+      "Artículo 11. Información e inscripción registral."
     ]
   ],
   "ajustaren": [
@@ -16792,6 +16798,66 @@ window.BOE_SEARCH_SHARDS["aj"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-13250",
       "title3",
       "art-17",
       "Artículo 17. Comisión de Gobierno."
@@ -17399,6 +17465,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "ajustarara": [

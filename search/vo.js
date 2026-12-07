@@ -17361,6 +17361,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "voluntariedad": [
@@ -18095,6 +18101,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-74-quinquies",
       "Artículo 74 quinquies. Procedimiento de la pérdida de c"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-108",
+      "Artículo 108. Servicios de mediación."
     ]
   ],
   "volado": [
@@ -21189,6 +21201,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-58",
       "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-25",
+      "Artículo 25. Votación y escrutinio."
     ]
   ],
   "votara": [
@@ -21959,6 +21977,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-53",
       "Artículo 53. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-8",
+      "Artículo 8. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-25",
+      "Artículo 25. Votación y escrutinio."
     ]
   ],
   "volantes": [
@@ -25463,6 +25493,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-15",
+      "Artículo 15. Acreditación."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de la papeleta de votación"
     ]
   ],
   "voluntades": [
@@ -26125,6 +26167,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Registro de Voluntades Vitales Anticipadas "
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-7",
+      "Artículo 7. Formas de constitución."
     ]
   ],
   "volviesen": [
@@ -28501,6 +28549,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-22",
       "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "voltreg": [
@@ -28857,6 +28911,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-38",
       "Artículo 38. Condiciones generales de conducción y esta"
+    ]
+  ],
+  "voltimetros": [
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-10",
+      "Artículo 10. Control de la calidad."
     ]
   ]
 };

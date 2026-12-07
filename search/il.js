@@ -10387,6 +10387,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "ilmo": [

@@ -46357,6 +46357,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Estudio de necesidades y evaluación de actu"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title5",
+      "art-39",
+      "Artículo 39. Del Observatorio Regional sobre drogodepen"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis de necesidades y seguimiento de ac"
     ]
   ],
   "fiel": [
@@ -53369,6 +53381,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-8",
       "Artículo 8. Asamblea general."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-24",
+      "Artículo 24. Seguridad pública."
     ]
   ],
   "fijo": [
@@ -85689,6 +85707,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-48",
       "Artículo 48. Daños."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "financien": [
@@ -94353,6 +94377,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Relaciones con la Administración Autonómica"
+    ],
+    [
+      "BOE-A-2002-19489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "fijandose": [
@@ -94775,6 +94805,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-51",
       "Artículo 51. Declaración de incompatibilidad."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-20",
+      "Artículo 20. Retribuciones del personal del Centro."
     ]
   ],
   "finalizada": [
@@ -105825,6 +105861,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "fitogeneticos": [
@@ -107199,6 +107241,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-34",
       "Artículo 34. Régimen presupuestario y de control."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title7",
+      "art-56",
+      "Artículo 56. La financiación de la Administración Regio"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title7",
+      "art-57",
+      "Artículo 57. La financiación de la Administración Local"
     ]
   ],
   "fisionables": [
@@ -114351,6 +114405,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de explotación de los animales"
     ]
   ],
   "fideicomisaria": [
@@ -118525,6 +118591,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-69",
       "Artículo 69. Realización de la toma de muestras."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "fitotecnia": [
@@ -119361,6 +119433,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-48",
       "Artículo 48. Definición de las unidades (B)."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-12",
+      "Artículo 12. Mapa de cargas y niveles críticos de Galic"
     ]
   ],
   "financiarlo": [
@@ -119381,6 +119459,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-29",
       "Artículo 29. Contenido del Plan Asturiano de Estadístic"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
     ]
   ],
   "fiambreras": [
@@ -120631,6 +120715,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-30",
       "Artículo 30. Derecho de retracto."
+    ]
+  ],
+  "fidelisima": [
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ]
 };

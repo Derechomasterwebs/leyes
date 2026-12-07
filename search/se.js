@@ -6981,6 +6981,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-11",
       "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title6",
+      "art-126",
+      "Artículo 126. Competencias de las Entidades Locales."
     ]
   ],
   "sector": [
@@ -62271,6 +62277,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "sesgos": [
@@ -65793,6 +65811,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-81",
       "Artículo 81. Protección de la infancia y la juventud."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "senalen": [
@@ -69059,6 +69083,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-97",
       "Artículo 97. Difusión de publicidad y televenta en bloq"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "secretos": [
@@ -87013,6 +87043,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-43",
       "Artículo 43. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de los asociados."
     ]
   ],
   "separase": [
@@ -89029,6 +89065,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Señalización e informes."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-40",
+      "Artículo 40. Zonas de especial protección."
     ]
   ],
   "senalizada": [
@@ -89313,6 +89361,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-22",
       "Artículo 22. Señalización."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-36",
+      "Artículo 36. Zonas libres."
     ]
   ],
   "separadas": [
@@ -107827,6 +107881,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen de publicidad."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "senalamiento": [
@@ -121127,6 +121187,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Difusión de la información del sector públ"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-34",
+      "Artículo 34. Informe anual sobre el estado del ambiente"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-34",
+      "Artículo 34. Coordinación integrada de urgencias y emer"
     ]
   ],
   "separador": [
@@ -125045,6 +125117,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-23",
       "Artículo 23. Exclusividad."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "secretariado": [
@@ -127719,6 +127797,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-38",
+      "Artículo 38. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-39",
+      "Artículo 39. Cotos de pesca."
     ]
   ],
   "sendos": [
@@ -128057,6 +128147,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo Asesor de Ciencia y Tecnología."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-29",
+      "Artículo 29. Declaración."
     ]
   ],
   "seleccionaran": [
@@ -140787,6 +140889,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-42",
       "Artículo 42. Extinción y disolución de la germanía."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title4",
+      "art-32",
+      "Artículo 32. Liquidación."
     ]
   ],
   "sentenciar": [
@@ -143549,6 +143657,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-53",
       "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "semiconductores": [
@@ -144647,6 +144761,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-74-ter",
       "Artículo 74 ter. Suelos de procedencia."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "separaran": [
@@ -145745,6 +145865,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Resolución expresa."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho a la información sobre la calidad "
     ]
   ],
   "sensato": [
@@ -149139,6 +149265,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones del Plan de Ordenación del Litora"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-44",
+      "Artículo 44. Criterios de actuación."
     ]
   ],
   "semipresenciales": [
@@ -150351,6 +150483,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-76",
+      "Artículo 76. Criterios generales para la aplicación de "
     ]
   ],
   "sexting": [
@@ -151045,6 +151189,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-12",
       "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-11",
+      "Artículo 11. Cláusulas generales."
     ]
   ],
   "secuestros": [
@@ -151366,6 +151516,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2002-17492",
       "title3",
       "art-17",
       "Artículo 17. Comisión de Gobierno."
@@ -153005,6 +153197,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-31",
       "Artículo 31. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "semirremolque": [
@@ -156977,6 +157175,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-60",
       "Artículo 60. Frezaderos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "sedante": [
@@ -157335,6 +157539,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la Ley."
     ]
   ],
   "semen": [
@@ -157836,6 +158046,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
     ],
     [
       "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -158863,6 +159079,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Símbolo Internacional de Accesibilidad."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-16",
+      "Artículo 16. Determinación y reclamaciones."
     ]
   ],
   "secaderos": [
@@ -159669,6 +159891,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-20",
+      "Artículo 20. Juventud y Medio Ambiente."
     ]
   ],
   "seguiria": [
@@ -166419,6 +166659,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-92",
       "Artículo 92. Servicio de internamiento."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-119",
+      "Artículo 119. Criterios generales para la ejecución de "
     ]
   ],
   "sec": [
@@ -167357,6 +167603,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "sexenal": [
@@ -169851,6 +170109,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "senyora": [
@@ -170287,6 +170551,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-9",
+      "Artículo 9. Red general de vigilancia de la calidad del"
     ]
   ],
   "sectorializacion": [
@@ -174381,6 +174651,46 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ]
+  ],
+  "seanexpresamente": [
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Comité Científico."
+    ]
+  ],
+  "sesa": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "secretariaintervencion": [
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ]
+  ],
+  "senes": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sepulcro": [
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ]
 };

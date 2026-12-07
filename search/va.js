@@ -29409,6 +29409,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "vascuence": [
@@ -48349,6 +48355,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-42",
+      "Artículo 42. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "varie": [
@@ -49707,6 +49725,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-122",
+      "Artículo 122. Propuesta para la modificación de las med"
     ]
   ],
   "variedades": [
@@ -58123,6 +58147,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-24",
+      "Artículo 24. Establecimiento de campañas de vacunación "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-25",
+      "Artículo 25. Regulación de vacunaciones y tratamientos "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "varsovia": [
@@ -63791,6 +63839,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-24",
+      "Artículo 24. Establecimiento de campañas de vacunación "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-25",
+      "Artículo 25. Regulación de vacunaciones y tratamientos "
     ]
   ],
   "vaga": [
@@ -66765,6 +66825,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "vacas": [
@@ -72189,6 +72261,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Calidad."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-11",
+      "Artículo 11. Tratamiento de la información atmosférica."
     ]
   ],
   "vacunos": [
@@ -72746,6 +72824,86 @@ window.BOE_SEARCH_SHARDS["va"] = {
   "vallecillo": [
     [
       "BOE-A-2003-5181",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "vasta": [
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "valacloche": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valpalmas": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valdejasa": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valmadrid": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valdellou": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valdebueyes": [
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y ámbito territorial."
+    ]
+  ],
+  "vallina": [
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y ámbito territorial."
+    ]
+  ],
+  "valfarta": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valdehorna": [
+    [
+      "BOE-A-2002-17492",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

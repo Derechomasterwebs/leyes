@@ -3277,6 +3277,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Del Ente Público de Servicios Tributarios "
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director Gerente del Centro."
     ]
   ],
   "agrupar": [
@@ -13275,6 +13281,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-14",
       "Artículo 14. El Observatorio Catalán de la Movilidad."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de las estadísticas oficiales."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-23",
+      "Artículo 23. Los resultados."
     ]
   ],
   "agroalimentario": [
@@ -27245,6 +27263,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-53",
+      "Artículo 53. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-60",
+      "Artículo 60. Comprobaciones iniciales e investigación p"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de urgencia y procedimiento sumari"
     ]
   ],
   "agrupados": [
@@ -28533,6 +28581,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-53",
       "Artículo 53. Modelos de intervención y políticas públic"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas para favorecer la movilidad geográ"
     ]
   ],
   "agregadas": [
@@ -30153,6 +30207,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "agenda": [
@@ -39289,6 +39349,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Cooperación entre Administraciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación de la calidad del aire."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-9",
+      "Artículo 9. Red general de vigilancia de la calidad del"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-13",
+      "Artículo 13. Zonas y aglomeraciones urbanas."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-37",
+      "Artículo 37. Administración Pública de la Xunta de Gali"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-47",
+      "Artículo 47. Sanciones económicas."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "agregar": [
@@ -39857,6 +39959,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos."
     ]
   ],
   "agilizar": [
@@ -44537,6 +44645,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-20",
       "Artículo 20. Régimen jurídico-administrativo de los acu"
+    ],
+    [
+      "BOE-A-2003-707",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-66",
+      "Artículo 66. Recursos administrativos."
     ]
   ],
   "agruparan": [
@@ -48659,6 +48779,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
     ]
   ],
   "agilizarlos": [
@@ -53539,6 +53671,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "agricultoras": [
@@ -55091,6 +55229,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Obras de interés agrícola común."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-29",
+      "Artículo 29. Distancias."
     ]
   ],
   "agaete": [
@@ -56075,6 +56219,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "aglomerado": [
@@ -59173,6 +59323,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "aguardarse": [
@@ -61839,6 +61995,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "agostadas": [
@@ -63633,6 +63795,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-10",
+      "Artículo 10. Control sanitario."
     ]
   ],
   "aglutinada": [
@@ -64064,6 +64232,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
   "aguilon": [
     [
       "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aguaton": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aguero": [
+    [
+      "BOE-A-2002-24537",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

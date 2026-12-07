@@ -31375,6 +31375,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-238",
       "Artículo 238. Actuaciones en curso sin ajustarse a las "
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los productos, bienes y servi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-34",
+      "Artículo 34. Consumo y comercio."
     ]
   ],
   "implementar": [
@@ -33775,6 +33787,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-75",
       "Artículo 75. De los contratos de explotación de bienes "
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "implementados": [
@@ -35789,6 +35807,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión, procedimiento de concesión y pago."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-35",
+      "Artículo 35. Indicadores ambientales."
     ]
   ],
   "impidan": [
@@ -38477,6 +38501,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Carnet de cuidador y manipulador de animale"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "impartirse": [
@@ -39043,6 +39073,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-20",
       "Artículo 20. De las clases de centros."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "implementara": [
@@ -43067,6 +43103,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-46",
+      "Artículo 46. Los bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-48",
+      "Artículo 48. Los agentes de emergencia de empresa."
     ]
   ],
   "implican": [
@@ -52797,6 +52851,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Causas de destitución."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
     ]
   ],
   "impugnarla": [
@@ -61341,6 +61401,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-54",
       "Artículo 54. Control de los actos del Gobierno regional"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-61",
+      "Artículo 61. Archivo o continuación de las actuaciones."
     ]
   ],
   "imparcialidad": [
@@ -62901,6 +62967,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-36",
       "Artículo 36. Recursos contra sus actos."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-23",
+      "Artículo 23. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-29",
+      "Artículo 29. Documentación e impugnación de acuerdos."
     ]
   ],
   "imponerse": [
@@ -67283,6 +67361,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación del artículo 108 de la Ley de"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones."
     ]
   ],
   "imparta": [
@@ -70701,6 +70785,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-63",
       "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "impuestos": [
@@ -72181,6 +72271,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-61",
       "Artículo 61. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-12",
+      "Artículo 12. Control e inspección de otras sustancias."
     ]
   ],
   "impusiere": [
@@ -73423,6 +73519,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-20",
       "Artículo 20. Régimen jurídico-administrativo de los acu"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-23",
+      "Artículo 23. Impugnación de acuerdos."
     ]
   ],
   "imperativo": [
@@ -75403,6 +75505,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. De la difusión y publicidad."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de las estadísticas oficiales."
     ]
   ],
   "implicacion": [
@@ -84279,6 +84387,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title11",
+      "art-63",
+      "Artículo 63. Responsables."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title5",
+      "art-44",
+      "Artículo 44. Infracciones administrativas de los obliga"
     ]
   ],
   "imputadas": [
@@ -91219,6 +91339,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-87",
       "Artículo 87. Prescripción de infracción y sanción."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-52",
+      "Artículo 52. Restauración del medio e indemnización."
     ]
   ],
   "imposibilitada": [
@@ -100981,6 +101107,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de la papeleta de votación"
     ]
   ],
   "impresionados": [
@@ -108245,6 +108377,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-110",
       "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido de los planes acústicos municipa"
     ]
   ],
   "implicitas": [
@@ -111737,6 +111875,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas de acción positiva para la formaci"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-41",
+      "Artículo 41. Formación."
     ]
   ],
   "implicado": [
@@ -114401,6 +114545,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienes y derechos de dominio público."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentos de titularidad pública."
     ]
   ],
   "imputan": [
@@ -116911,6 +117061,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. De las funciones y obligaciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
     ]
   ],
   "impulsados": [
@@ -117267,6 +117423,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-29",
       "Artículo 29. La Comisión Interterritorial de Cooperació"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "implanten": [
@@ -117785,6 +117947,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Juego responsable."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53",
+      "Artículo 53. Normativa aplicable."
     ]
   ],
   "implicitos": [
@@ -118673,6 +118841,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "imdg": [
@@ -119785,6 +119959,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-26",
       "Artículo 26. De la educación y la formación no presenci"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "implementado": [
@@ -123065,6 +123245,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-20",
       "Artículo 20. Ayudas en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-73",
+      "Artículo 73. Actuaciones complementarias."
     ]
   ],
   "imprevistos": [
@@ -124559,6 +124745,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-33",
       "Artículo 33. Investigación sobre la violencia de género"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "imposibilitaren": [
@@ -125453,6 +125645,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-139",
       "Artículo 139. Sanciones."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-6",
+      "Artículo 6. De transparencia."
     ]
   ],
   "imperativos": [
@@ -125575,6 +125773,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones de la tenencia de animales."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de la Junta de Extremadura"
     ]
   ],
   "impidieren": [
@@ -127125,6 +127329,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-25",
       "Artículo 25. Información sobre los mecanismos de calida"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "implementaran": [
@@ -128633,6 +128843,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-31",
       "Artículo 31. Eficacia de las sanciones y pérdida de la "
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-16",
+      "Artículo 16. Planes de acción para el mantenimiento de "
     ]
   ],
   "impartia": [
@@ -128721,6 +128937,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Circunstancias impeditivas para la obtenci"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-87",
+      "Artículo 87. De la guarda voluntaria."
     ]
   ],
   "importadoras": [
@@ -131787,6 +132009,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-34",
       "Artículo 34. Modificación de la Ley 5/2000, de 25 de oc"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title5",
+      "art-50",
+      "Artículo 50. Prescripción de las sanciones."
     ]
   ],
   "imaaj": [
@@ -132431,6 +132659,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title14",
       "art-155",
       "Artículo 155. Actas de inspección."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-47",
+      "Artículo 47. Contenido y notificación."
     ]
   ],
   "impusiera": [
@@ -134659,6 +134893,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-77",
       "Artículo 77. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-74",
+      "Artículo 74. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title7",
+      "art-132",
+      "Artículo 132. Funciones de las entidades colaboradoras "
     ]
   ],
   "implementa": [
@@ -136411,6 +136657,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "impericia": [
@@ -139217,6 +139469,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "impugnaba": [
@@ -141045,6 +141303,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-19",
       "Artículo 19. Empresa Pública «Ciudad Deportiva de la Co"
+    ]
+  ],
+  "implementandolas": [
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-20",
+      "Artículo 20. Juventud y Medio Ambiente."
     ]
   ]
 };

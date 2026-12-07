@@ -3525,6 +3525,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-40",
       "Artículo 40. Tarifas."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "kilotoneladas": [

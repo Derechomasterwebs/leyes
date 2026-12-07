@@ -36863,6 +36863,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Reservas marinas."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "envase": [
@@ -44523,6 +44529,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-14",
+      "Artículo 14. Detención, aislamiento y observación de lo"
     ]
   ],
   "entienda": [
@@ -54691,6 +54703,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-13",
+      "Artículo 13. Zonas y aglomeraciones urbanas."
     ]
   ],
   "entregando": [
@@ -57387,6 +57405,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos individuales."
+    ],
+    [
+      "BOE-A-2003-915",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "encargarse": [
@@ -61437,6 +61461,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-42",
+      "Artículo 42. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "entregado": [
@@ -63135,6 +63165,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-29",
+      "Artículo 29. Declaración."
     ]
   ],
   "encomiendas": [
@@ -71907,6 +71943,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-44",
       "Artículo 44. Los Programas Anuales de Estadística."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-29",
+      "Artículo 29. El Plan de Estadística de la Comunidad Aut"
     ]
   ],
   "entrado": [
@@ -75813,6 +75855,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-28",
       "Artículo 28. Reglamento orgánico municipal y otras norm"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento."
     ]
   ],
   "energias": [
@@ -82047,6 +82095,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-34",
+      "Artículo 34. Consumo y comercio."
     ]
   ],
   "encuadrarse": [
@@ -82723,6 +82777,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-43",
+      "Artículo 43. Sanciones accesorias."
     ]
   ],
   "enumerados": [
@@ -86199,6 +86259,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias de los servicios soc"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-13",
+      "Artículo 13. Animales indocumentados."
     ]
   ],
   "enumeren": [
@@ -90617,6 +90683,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo Asesor de Ciencia y Tecnología."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
     ]
   ],
   "encargos": [
@@ -93377,6 +93449,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-50",
       "Artículo 50. Requisitos generales para el ingreso."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "entregarse": [
@@ -103691,6 +103775,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "entregarlos": [
@@ -104053,6 +104143,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-42",
       "Artículo 42. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentos de titularidad pública."
     ]
   ],
   "encontrasen": [
@@ -111739,6 +111835,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-48",
       "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "entrane": [
@@ -122765,6 +122867,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-46",
       "Artículo 46. Aprobación y modificación de los estatutos"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "enclavados": [
@@ -123861,6 +123969,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos económicos y laborales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-22",
+      "Artículo 22. Distancia entre pescadores."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "energeticas": [
@@ -132595,6 +132727,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-80",
       "Artículo 80. Otras infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-38",
+      "Artículo 38. Otras infracciones."
     ]
   ],
   "enfiteuticos": [
@@ -137439,6 +137577,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-103",
       "Artículo 103. Modificación de la tasa por las reproducc"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-14",
+      "Artículo 14. Titulares."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-12",
+      "Artículo 12. Información a los ciudadanos."
     ]
   ],
   "encuadrada": [
@@ -143845,6 +143995,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuerpo de Letrados."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "encuadran": [
@@ -144977,6 +145133,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-62",
+      "Artículo 62. Clasificación de las infracciones."
     ]
   ],
   "envolvente": [
@@ -149093,6 +149261,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-77",
       "Artículo 77. Régimen de presupuesto anual."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-53",
+      "Artículo 53. De los requisitos específicos de las forma"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-54",
+      "Artículo 54. De los requisitos específicos de las forma"
     ]
   ],
   "enriquece": [
@@ -149817,6 +149997,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-50",
       "Artículo 50. Reparación de daños."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto."
     ]
   ],
   "encuadernados": [
@@ -152011,6 +152197,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-30",
+      "Artículo 30. Establecimientos y espectáculos públicos."
     ]
   ],
   "enmarcaran": [
@@ -153007,6 +153199,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-83",
       "Artículo 83. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "endosados": [
@@ -154295,6 +154493,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-55",
       "Artículo 55. Reintegro del sobrecoste, sobreprecio o so"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-14",
+      "Artículo 14. Entrega de palomos."
     ]
   ],
   "encuesta": [
@@ -154693,6 +154897,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-130",
       "Artículo 130. Criterios de elaboración del Programa."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-9",
+      "Artículo 9. Datos protegidos."
     ]
   ],
   "enumerando": [
@@ -157777,6 +157987,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-80",
       "Artículo 80. Otras infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-38",
+      "Artículo 38. Otras infracciones."
     ]
   ],
   "enjuiciadores": [
@@ -158247,6 +158463,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-46",
       "Artículo 46. La prestación de servicios de protección d"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-115",
+      "Artículo 115. Actuaciones de apoyo post-medida y de seg"
     ]
   ],
   "enclaves": [
@@ -160781,6 +161003,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-57",
       "Artículo 57. Depósito de las muestras."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-40",
+      "Artículo 40. Responsabilidad por infracciones."
     ]
   ],
   "encaminen": [
@@ -163833,6 +164061,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-34",
+      "Artículo 34. Consumo y comercio."
     ]
   ],
   "enzootia": [
@@ -163975,6 +164227,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
     ]
   ],
   "enmascarar": [
@@ -168665,6 +168923,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-27",
       "Artículo 27. Actividad publicitaria."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-19",
+      "Artículo 19. Actividad publicitaria."
     ]
   ],
   "en16931": [
@@ -171637,6 +171901,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-17",
       "Artículo 17. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
     ]
   ],
   "entrasen": [
@@ -171931,6 +172201,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-77",
       "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "encubrirlos": [
@@ -176187,6 +176463,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "enm": [
@@ -181103,6 +181385,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibiciones."
     ]
   ],
   "enucleado": [
@@ -181253,6 +181541,22 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ensu": [
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-120",
+      "Artículo 120. Marco general para su ejecución."
+    ]
+  ],
+  "enfilados": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ]
 };

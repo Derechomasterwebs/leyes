@@ -3446,5 +3446,13 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "art-12",
       "Artículo 12. Declaración de utilidad pública."
     ]
+  ],
+  "ibieca": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

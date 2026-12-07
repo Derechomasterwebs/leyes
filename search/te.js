@@ -41387,6 +41387,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-12",
+      "Artículo 12. Información a los ciudadanos."
     ]
   ],
   "telematico": [
@@ -47021,6 +47087,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Potenciación de la investigación sobre la "
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-21",
+      "Artículo 21. Contrato-programa."
     ]
   ],
   "tematica": [
@@ -47731,6 +47803,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos derivados del reconocimiento como"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-17",
+      "Artículo 17. El Plan de Estadística de las Illes Balear"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-18",
+      "Artículo 18. Los programas anuales de estadística."
     ]
   ],
   "tenido": [
@@ -56969,6 +57053,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-36",
+      "Artículo 36. Participación ciudadana."
     ]
   ],
   "testigo": [
@@ -71525,6 +71615,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-22",
+      "Artículo 22. Juventud y Sociedad de la Información."
     ]
   ],
   "telematicamente": [
@@ -72915,6 +73011,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-20",
       "Artículo 20. Deberes del titular del coto."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tendranla": [
@@ -79369,6 +79471,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "terminadas": [
@@ -85127,6 +85235,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Investigación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
     ]
   ],
   "termica": [
@@ -89449,6 +89563,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "tervicies": [
@@ -89945,6 +90065,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Transporte de animales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "temperatura": [
@@ -99103,6 +99229,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-3",
+      "Artículo 3. Actividad estadística pública de interés de"
     ]
   ],
   "telegrafos": [
@@ -101387,6 +101519,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-37",
       "Artículo 37. Competencias."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de corporación."
     ]
   ],
   "teruel": [
@@ -101650,6 +101788,90 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17588",
       "title2",
       "art-8",
       "Artículo 8. Encomienda de gestión."
@@ -104545,6 +104767,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de gran establecimiento comercial"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-23",
+      "Artículo 23. Los resultados."
     ]
   ],
   "tensiones": [
@@ -109139,6 +109367,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "terapeutica": [
@@ -110589,6 +110823,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26-ter",
       "Artículo 26 ter. Terminales de apuestas en establecimie"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-40",
+      "Artículo 40. Locales al aire libre."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "terraplenes": [
@@ -111777,6 +112023,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-44",
+      "Artículo 44. Criterios de actuación."
     ]
   ],
   "tensionado": [
@@ -114315,6 +114567,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-82",
       "Artículo 82. Prueba."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-64",
+      "Artículo 64. Entrevistas y otras pruebas."
     ]
   ],
   "temporaneamente": [
@@ -115915,6 +116173,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-58",
       "Artículo 58. Propuesta de contratación."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones generales de las empresas dist"
     ]
   ],
   "terciarios": [
@@ -121379,6 +121643,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "termia": [
@@ -122565,6 +122847,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Acto fundacional mortis causa."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-7",
+      "Artículo 7. Formas de constitución."
     ]
   ],
   "tecnicismos": [
@@ -124513,6 +124801,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-79",
       "Artículo 79. Finalidad."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-43",
+      "Artículo 43. Permiso de pesca."
     ]
   ],
   "teniendola": [
@@ -125851,6 +126145,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-45",
       "Artículo 45. Finalidades de la gestión administrativa."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-32",
+      "Artículo 32. Funciones relacionadas con la gestión admi"
     ]
   ],
   "terminarla": [
@@ -128633,6 +128933,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-113",
       "Artículo 113. Subarriendo del aprovechamiento."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones y prohibiciones."
     ]
   ],
   "tenirlos": [
@@ -129167,6 +129473,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-22",
       "Artículo 22. Iniciativas de desarrollo local e innovaci"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-12",
+      "Artículo 12. Niveles sonoros en el ambiente exterior."
     ]
   ],
   "televisivos": [
@@ -131241,6 +131553,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-53",
       "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "tender": [
@@ -132379,6 +132697,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-293",
       "Artículo 293."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-7",
+      "Artículo 7. Formas de constitución."
     ]
   ],
   "terrenas": [
@@ -133505,6 +133829,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-26",
       "Artículo 26. Publicidad dirigida a menores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "teologia": [
@@ -136367,6 +136697,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "termosolar": [
@@ -138885,6 +139221,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-82",
       "Artículo 82. Presupuesto monetario."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-30",
+      "Artículo 30. Investigación y desarrollo científico y té"
     ]
   ],
   "tenimiento": [
@@ -140349,6 +140691,20 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tejedores": [
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-32",
+      "Artículo 32. Convocatoria del proceso electoral."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho de sufragio."
     ]
   ]
 };

@@ -5844,5 +5844,13 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
     ]
+  ],
+  "isuerre": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

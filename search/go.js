@@ -3163,6 +3163,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-35",
       "Artículo 35. Régimen tributario."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-46",
+      "Artículo 46. Los bomberos voluntarios."
     ]
   ],
   "gozar": [
@@ -11503,6 +11509,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las Directrices de Ordenac"
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-11820",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "gondola": [
@@ -13523,6 +13547,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "gonzalo": [

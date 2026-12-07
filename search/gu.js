@@ -1617,6 +1617,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-76",
       "Artículo 76. Cuantía de las sanciones de caza e inhabil"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
     ]
   ],
   "guias": [
@@ -15895,6 +15901,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-64",
       "Artículo 64. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-23",
+      "Artículo 23. Conservación y custodia de la información."
     ]
   ],
   "guiara": [
@@ -17827,6 +17839,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-12",
+      "Artículo 12. Carácter oficial de los resultados."
     ]
   ],
   "guardadas": [
@@ -20079,6 +20097,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-90",
       "Artículo 90. Protocolo Interdepartamental para la Preve"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "guardados": [
@@ -21281,6 +21305,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "guardagujas": [
@@ -22697,6 +22727,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones de manejo y mantenimiento de l"
+    ]
+  ],
+  "gurrea": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

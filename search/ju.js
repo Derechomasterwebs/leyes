@@ -60649,6 +60649,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-44",
+      "Artículo 44. Criterios de actuación."
     ]
   ],
   "juzgar": [
@@ -60909,6 +60915,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-44",
       "Artículo 44. Convocatorias."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "jurisprudencial": [
@@ -61627,6 +61639,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-26",
       "Artículo 26. Planes comarcales de aprovechamiento cineg"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-22",
+      "Artículo 22. Emisiones fugitivas y difusas en operacion"
     ]
   ],
   "juzguen": [
@@ -62187,6 +62205,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-70",
       "Artículo 70. Comunicación de riesgos."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director Gerente del Centro."
     ]
   ],
   "jurados": [
@@ -64363,6 +64387,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. De los horarios comerciales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
     ]
   ],
   "justos": [
@@ -69093,6 +69123,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-151",
       "Artículo 151. Hechos constitutivos de delito o falta."
+    ]
+  ],
+  "juncal": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "junquera": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

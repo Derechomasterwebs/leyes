@@ -53183,6 +53183,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-17",
       "Artículo 17. Modalidades de cesión y adjudicación."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-19",
+      "Artículo 19. Normativa anual de pesca."
     ]
   ],
   "culminara": [
@@ -59281,6 +59287,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-64",
       "Artículo 64. Comisión Ejecutiva y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-22",
+      "Artículo 22. Adopción de acuerdos."
     ]
   ],
   "cumpliran": [
@@ -78631,6 +78643,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Del Inventario General de Bienes y Derecho"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title6",
+      "art-51",
+      "Artículo 51. Creación y gestión del Registro de poblaci"
     ]
   ],
   "cualitativos": [
@@ -81587,6 +81605,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Privatización de entidades públicas."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-48",
+      "Artículo 48. Definición."
     ]
   ],
   "custodiados": [
@@ -84485,6 +84509,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
     ]
   ],
   "curador": [
@@ -89575,6 +89605,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones."
     ]
   ],
   "cursara": [
@@ -92111,6 +92147,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Pérdida de la condición de miembro del Con"
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-15",
+      "Artículo 15. Sustitución, cese y suspensión de los patr"
     ]
   ],
   "cumpliria": [
@@ -92553,6 +92595,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Zonas de esparcimiento."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "cuidara": [
@@ -96399,6 +96447,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-8",
+      "Artículo 8. Reglas relativas a la acumulación de cuotas"
     ]
   ],
   "curve": [
@@ -103605,6 +103659,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
     ]
   ],
   "cubriran": [
@@ -104417,6 +104477,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-71",
       "Artículo 71. Vacantes."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-9",
+      "Artículo 9. Red general de vigilancia de la calidad del"
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-15",
+      "Artículo 15. Sustitución, cese y suspensión de los patr"
     ]
   ],
   "cubre": [
@@ -105345,6 +105417,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-45",
       "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-46",
+      "Artículo 46. Plazos."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-23",
+      "Artículo 23. Conservación y custodia de la información."
     ]
   ],
   "curacion": [
@@ -105881,6 +105965,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-22",
+      "Artículo 22. Extinción oficial de la enfermedad."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cultiven": [
@@ -106483,6 +106579,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "cuenca": [
@@ -108245,6 +108347,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-55",
       "Artículo 55. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones."
     ]
   ],
   "culturas": [
@@ -108811,6 +108919,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-19",
       "Artículo 19. Turismo juvenil."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la integración social."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cuidando": [
@@ -112307,6 +112433,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "cuantificada": [
@@ -112561,6 +112693,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-41-bis",
       "Artículo 41 bis. Modelos selvícolas."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title7",
+      "art-41",
+      "Artículo 41. Presupuesto."
     ]
   ],
   "cuatrienal": [
@@ -113283,6 +113421,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-34",
       "Artículo 34. Régimen presupuestario y de control."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-5",
+      "Artículo 5. Plan Rector de Uso y Gestión."
     ]
   ],
   "cuadriciclos": [
@@ -115699,6 +115843,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Cesión y venta de animales."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-78",
+      "Artículo 78. Funciones de inspección."
     ]
   ],
   "curativos": [
@@ -117055,6 +117205,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-65",
       "Artículo 65. Conciliación y subsanación."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title3",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "cualitativamente": [
@@ -118079,6 +118235,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones de los que realizan actividad"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-6",
+      "Artículo 6. De transparencia."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-23",
+      "Artículo 23. Conservación y custodia de la información."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title5",
+      "art-45",
+      "Artículo 45. Infracciones administrativas de los que re"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-5",
+      "Artículo 5. Transparencia."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title5",
+      "art-45",
+      "Artículo 45. Tipificación de las infracciones cometidas"
     ]
   ],
   "cunicultura": [
@@ -118533,6 +118725,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-43",
       "Artículo 43. Supuestos de cierre provisional."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-58",
+      "Artículo 58. Iniciación del procedimiento."
     ]
   ],
   "cualificar": [
@@ -118843,6 +119041,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen de Incompatibilidades, Intereses, A"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos."
     ]
   ],
   "cursarla": [
@@ -119465,6 +119669,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-24",
       "Artículo 24. Programa de Accesibilidad."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title1",
+      "art-3",
+      "Artículo 3. Archivos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title5",
+      "art-51",
+      "Artículo 51. Clasificación de las infracciones."
     ]
   ],
   "cumplirlo": [
@@ -119689,6 +119905,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-45",
+      "Artículo 45. Multas coercitivas."
     ]
   ],
   "curiosidad": [
@@ -120368,6 +120590,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-6600",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -124125,6 +124353,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-25",
+      "Artículo 25. Votación y escrutinio."
     ]
   ],
   "culinarias": [
@@ -125007,6 +125241,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-14",
+      "Artículo 14. Detención, aislamiento y observación de lo"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-20",
+      "Artículo 20. Inmovilización y aislamiento."
     ]
   ],
   "cultivando": [
@@ -128373,6 +128619,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Documento de instrucciones previas: concept"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title7",
+      "art-127",
+      "Artículo 127. Corresponsabilidad administrativa."
     ]
   ],
   "cuadruplicado": [
@@ -130255,6 +130507,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibiciones."
     ]
   ],
   "cultivan": [
@@ -131077,6 +131335,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "cuestionara": [
@@ -131999,6 +132269,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title15",
       "art-15-2",
       "Artículo 15.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cualificadora": [
@@ -133013,6 +133289,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-115",
+      "Artículo 115. Actuaciones de apoyo post-medida y de seg"
     ]
   ],
   "cuidada": [
@@ -134184,6 +134466,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
@@ -135815,6 +136103,46 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cuidadosos": [
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "cubla": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cubel": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cuerlas": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cueto": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

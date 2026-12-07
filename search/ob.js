@@ -29539,6 +29539,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-25",
       "Artículo 25. Forma de suministrar la información."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-16",
+      "Artículo 16. Forma de suministrar información."
     ]
   ],
   "obstaculos": [
@@ -37479,6 +37485,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-35",
       "Artículo 35. Uso de vehículos motorizados."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-64",
+      "Artículo 64. Entrevistas y otras pruebas."
     ]
   ],
   "objetividad": [
@@ -49075,6 +49087,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-47",
       "Artículo 47. Liquidación y fiscalización de los presupu"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "obligarse": [
@@ -60583,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la protección de la salud."
     ]
   ],
   "obrase": [
@@ -61719,6 +61743,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-30",
       "Artículo 30. Transporte de animales potencialmente peli"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la Ley."
     ]
   ],
   "obstaculizada": [
@@ -64771,6 +64801,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-59",
+      "Artículo 59. Obligación de reponer."
     ]
   ],
   "obstaculicen": [
@@ -65145,6 +65181,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-51",
       "Artículo 51. Extinción y revocación de las autorizacion"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-91",
+      "Artículo 91. Criterios de aplicación del acogimiento fa"
     ]
   ],
   "obtuvo": [
@@ -65561,6 +65603,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Caducidad y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-19",
+      "Artículo 19. Espacios y lugares públicos de información"
     ]
   ],
   "obteniendo": [
@@ -69313,6 +69361,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-62",
       "Artículo 62. Titularidad y carácter patrimonial de los "
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "obligaran": [
@@ -69678,6 +69732,66 @@ window.BOE_SEARCH_SHARDS["ob"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-13250",
       "title2",
       "art-9",
       "Artículo 9. Ejercicio de las competencias."
@@ -71275,6 +71389,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Desarrollo de actividades privadas tras"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-15",
+      "Artículo 15. Acreditación."
     ]
   ],
   "objetivadas": [
@@ -73519,6 +73639,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-74",
+      "Artículo 74. Auxilio judicial y policial."
     ]
   ],
   "obstruir": [
@@ -74983,6 +75109,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "obtentores": [
@@ -75343,6 +75475,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas de acción positiva para la superac"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title5",
+      "art-39",
+      "Artículo 39. Del Observatorio Regional sobre drogodepen"
     ]
   ],
   "obteniendose": [
@@ -76143,6 +76281,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de caza."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "observandose": [
@@ -78069,6 +78213,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-20",
       "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-60",
+      "Artículo 60. De las entidades miembros."
     ]
   ],
   "obligatario": [
@@ -80085,6 +80235,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "obedeciendole": [

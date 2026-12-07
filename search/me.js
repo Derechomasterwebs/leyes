@@ -43435,6 +43435,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-52",
       "Artículo 52. Asociaciones profesionales y representativ"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-9",
+      "Artículo 9. Medición de vibraciones."
     ]
   ],
   "metodologicas": [
@@ -44103,6 +44109,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. De la difusión y publicidad."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. La Comisión Interdepartamental de Esta"
     ]
   ],
   "memorias": [
@@ -56195,6 +56213,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-9",
+      "Artículo 9. Red general de vigilancia de la calidad del"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "mesas": [
@@ -57631,6 +57661,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-17",
       "Artículo 17. Carta de servicios."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-18",
+      "Artículo 18. Tamaños, épocas y período de pesca."
     ]
   ],
   "metalica": [
@@ -59299,6 +59335,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "merindades": [
@@ -63623,6 +63665,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-76",
       "Artículo 76. Áreas y Entidades Metropolitanas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53",
+      "Artículo 53. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicios y actuaciones metropolitanas."
     ]
   ],
   "medicina": [
@@ -65405,6 +65459,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
     ]
   ],
   "meteorologica": [
@@ -66411,6 +66471,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-12",
+      "Artículo 12. Mapa de cargas y niveles críticos de Galic"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-15",
+      "Artículo 15. Situación de alerta atmosférica."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistemas de control y medida."
     ]
   ],
   "meteorologia": [
@@ -66845,6 +66929,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-59",
       "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-30",
+      "Artículo 30. Investigación y desarrollo científico y té"
     ]
   ],
   "medido": [
@@ -72181,6 +72271,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-21",
       "Artículo 21. Potestad de investigación."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-2",
+      "Artículo 2. Asuntos objeto de la consulta popular local"
     ]
   ],
   "meramente": [
@@ -78211,6 +78307,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-23",
       "Artículo 23. Obligación de inscripción para la adjudica"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-40",
+      "Artículo 40. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-86",
+      "Artículo 86. Sanciones."
     ]
   ],
   "mencionar": [
@@ -87805,6 +87913,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. De la homogeneidad."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-34",
+      "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title2",
+      "art-6",
+      "Artículo 6. De la coordinación de acciones en materia d"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "medias": [
@@ -89309,6 +89435,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 9/2000."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "mencione": [
@@ -98659,6 +98791,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-37",
+      "Artículo 37. Sistema de Información."
     ]
   ],
   "mejoraran": [
@@ -101675,6 +101813,66 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
     ]
   ],
   "medien": [
@@ -101995,6 +102193,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
     ]
   ],
   "mecanizacion": [
@@ -105113,6 +105317,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-19",
+      "Artículo 19. Criterios de actuación."
     ]
   ],
   "mediata": [
@@ -109519,6 +109729,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Zona de afección."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-42",
+      "Artículo 42. Trabajos con empleo de maquinaria."
     ]
   ],
   "metodologico": [
@@ -109845,6 +110061,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "mentol": [
@@ -110007,6 +110229,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-8",
+      "Artículo 8. Medición y evaluación de ruidos."
     ]
   ],
   "mensurable": [
@@ -111295,6 +111523,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-149",
       "Artículo 149. Evaluación de los centros y de los servic"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "metalicas": [
@@ -111489,6 +111723,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "metacrilatos": [
@@ -111523,6 +111763,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-28",
       "Artículo 28. Servicios de apoyo en el proceso del empre"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "metadatos": [
@@ -117279,6 +117525,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-39",
       "Artículo 39 (1)."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-6",
+      "Artículo 6. Proporcionalidad."
     ]
   ],
   "merceria": [
@@ -117535,6 +117787,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "metraje": [
@@ -117727,6 +117997,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-38",
       "Artículo 38. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-52",
+      "Artículo 52. Control de ruidos."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "mejoramiento": [
@@ -122077,6 +122359,60 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-48",
+      "Artículo 48. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-49",
+      "Artículo 49. Registro Oficial de Centros."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-50",
+      "Artículo 50. Ejercicio Clínico del Facultativo Veterina"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-51",
+      "Artículo 51. Prescripción de medicamentos veterinarios "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-53",
+      "Artículo 53. Controles oficiales."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title9",
+      "art-57",
+      "Artículo 57. Competencias de los Inspectores Veterinari"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title9",
+      "art-59",
+      "Artículo 59. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title11",
+      "art-63",
+      "Artículo 63. Responsables."
     ]
   ],
   "metabolica": [
@@ -125153,6 +125489,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-35",
       "Artículo 35. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición de las actuaciones."
     ]
   ],
   "mermadas": [
@@ -125455,6 +125797,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-102",
       "Artículo 102. Aprovechamiento de proyecto de edificació"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-34",
+      "Artículo 34. Certificados de aislamiento acústico."
     ]
   ],
   "medianera": [
@@ -127291,6 +127639,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "mendaz": [
@@ -129689,6 +130043,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-87",
       "Artículo 87. Fomento de la iniciativa social sin ánimo "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-16",
+      "Artículo 16. Juego patológico."
     ]
   ],
   "mentariamente": [
@@ -130533,6 +130893,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "medrar": [
@@ -131245,6 +131611,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "merucada": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ]
 };

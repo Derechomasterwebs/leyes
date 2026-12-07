@@ -6061,6 +6061,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-160",
       "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "aislantes": [
@@ -6285,6 +6291,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-58",
       "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones generales de las empresas dist"
     ]
   ],
   "airef": [
@@ -6469,6 +6481,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la actuación pública y de inf"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la actuación pública."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-8",
+      "Artículo 8. Medición y evaluación de ruidos."
     ]
   ],
   "aireacion": [
@@ -6585,6 +6609,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "aitat": [
@@ -6817,6 +6847,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-17",
       "Artículo 17. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "aislarlos": [
@@ -7613,6 +7649,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ]
+  ],
+  "aislandolos": [
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ]
 };

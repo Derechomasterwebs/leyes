@@ -4513,6 +4513,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-32",
       "Artículo 32. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title6",
+      "art-75",
+      "Artículo 75. De los precios y de las ayudas a jóvenes a"
     ]
   ],
   "oiran": [

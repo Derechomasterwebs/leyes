@@ -8641,6 +8641,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-43",
       "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "canon": [
@@ -24899,6 +24905,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-15",
+      "Artículo 15. Transporte de animales."
     ]
   ],
   "capaces": [
@@ -37173,6 +37185,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-73",
       "Artículo 73. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-21",
+      "Artículo 21. Contrato-programa."
     ]
   ],
   "caducados": [
@@ -48957,6 +48975,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "carnicas": [
@@ -49543,6 +49567,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-37",
+      "Artículo 37. Administración Pública de la Xunta de Gali"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "campo": [
@@ -52861,6 +52903,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "canas": [
@@ -53049,6 +53097,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "cancelaciones": [
@@ -56171,6 +56231,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-42",
+      "Artículo 42. Inaplicación de la excepción al derecho a "
     ]
   ],
   "cancelaran": [
@@ -61923,6 +61989,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-36",
+      "Artículo 36. Zonas libres."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "canceladas": [
@@ -70373,6 +70451,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Integrantes."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
     ]
   ],
   "carezcan": [
@@ -93505,6 +93589,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-49",
       "Artículo 49. Condiciones de sacrificio en explotaciones"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-18",
+      "Artículo 18. Relaciones entre las Administraciones Públ"
     ]
   ],
   "carpetas": [
@@ -110257,6 +110347,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-28",
       "Artículo 28. Comunidades castellanas y leonesas asentad"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos."
     ]
   ],
   "cauciones": [
@@ -113555,6 +113651,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas legitimadas."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios y objeto."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title4",
+      "art-10",
+      "Artículo 10. Agencia de Migraciones de Cataluña."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title4",
+      "art-14",
+      "Artículo 14. Coordinación con las oficinas de organismo"
     ]
   ],
   "catalanas": [
@@ -124757,6 +124877,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Centros Tecnológicos Regionales."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-20-bis",
+      "Artículo 20 bis. Personas en formación."
     ]
   ],
   "cancelado": [
@@ -126471,6 +126597,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-43",
       "Artículo 43. Espacio digital de participación."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones de las Corporaciones Locales en "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "calculos": [
@@ -138601,6 +138739,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "calidades": [
@@ -139005,6 +139149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-17",
+      "Artículo 17. Información relativa a adquisición de vivi"
     ]
   ],
   "caracterizarlos": [
@@ -140373,6 +140523,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-133",
       "Artículo 133. Delimitación."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-7",
+      "Artículo 7. Formas de constitución."
     ]
   ],
   "caracterizacion": [
@@ -141523,6 +141679,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Aplicación favorable a la información y dec"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-51",
+      "Artículo 51. Prescripción de medicamentos veterinarios "
     ]
   ],
   "causales": [
@@ -141929,6 +142091,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-80",
       "Artículo 80. Clasificación y calificación de las infrac"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-16",
+      "Artículo 16. Comisión Calificadora de Documentos de Cas"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "cancelar": [
@@ -143361,6 +143535,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones generales para la instalación "
+    ],
+    [
+      "BOE-A-2003-1415",
+      "title1",
+      "art-8",
+      "Artículo 8. Beneficios que comporta la calificación."
     ]
   ],
   "cableado": [
@@ -145923,6 +146103,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "calles": [
@@ -146813,6 +146999,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Señalización e informes."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido de los mapas acústicos."
     ]
   ],
   "cargaderos": [
@@ -152855,6 +153047,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-21",
       "Artículo 21. Instalaciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-43",
+      "Artículo 43. Red de Instalaciones Juveniles de Castilla"
     ]
   ],
   "carpinteria": [
@@ -152977,6 +153175,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "caritativas": [
@@ -155801,6 +156005,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-65",
       "Artículo 65. Normalización."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-43",
+      "Artículo 43. Homologación de los procedimientos de toma"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuotas tributarias."
     ]
   ],
   "carburantes": [
@@ -163025,6 +163241,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18-quater",
       "Artículo 18 quater. Registro de Comunicaciones de los S"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "caldera": [
@@ -167399,6 +167621,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-15",
+      "Artículo 15. Principios generales."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-59",
+      "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-6",
+      "Artículo 6. Idioma."
     ]
   ],
   "calificador": [
@@ -170363,6 +170603,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Caducidad y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-23",
+      "Artículo 23. Conservación y custodia de la información."
     ]
   ],
   "casados": [
@@ -179755,6 +180007,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-30",
       "Artículo 30. El Alcalde."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-19",
+      "Artículo 19. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-22",
+      "Artículo 22. Patrimonio histórico-artístico de Santiago"
     ]
   ],
   "cartografico": [
@@ -181787,6 +182057,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "canalicen": [
@@ -185919,6 +186201,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-37",
       "Artículo 37. Extinción de las licencias y autorizacione"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-104",
+      "Artículo 104. Valoración y selección de los solicitante"
     ]
   ],
   "cambiario": [
@@ -199751,6 +200039,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title8",
+      "art-45",
+      "Artículo 45. Organización."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "calculadas": [
@@ -202751,6 +203051,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-35",
       "Artículo 35. Prohibiciones de pescar por razón del luga"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "capitalistas": [
@@ -207109,6 +207415,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención."
     ]
   ],
   "carbonico": [
@@ -207867,6 +208185,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18-septies",
       "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-50",
+      "Artículo 50. Condiciones de circulación."
     ]
   ],
   "calcula": [
@@ -216545,6 +216869,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-20",
       "Artículo 20. Vigilancia y control de animales potencial"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "caramelos": [
@@ -216753,6 +217083,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-28",
       "Artículo 28. Comunidades castellanas y leonesas asentad"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "capacitar": [
@@ -217097,6 +217433,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de acción positiva para la promoci"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-78",
+      "Artículo 78. Medidas y actuaciones de apoyo a la famili"
     ]
   ],
   "cac": [
@@ -221873,6 +222215,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-21",
+      "Artículo 21. Tenencia y transporte."
     ]
   ],
   "canalizados": [
@@ -222495,6 +222843,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-40",
       "Artículo 40. Relaciones con el Tribunal de Cuentas."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-18",
+      "Artículo 18. Relaciones entre las Administraciones Públ"
     ]
   ],
   "cafeteria": [
@@ -224213,6 +224567,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "cancilleria": [
@@ -224869,6 +225229,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Suspensión de la aplicación de determinados"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "calorificos": [
@@ -228323,6 +228689,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-49",
       "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "cautividad": [
@@ -231591,6 +231969,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-48",
       "Artículo 48. Criterios para la calificación de las infr"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-39",
+      "Artículo 39. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones."
     ]
   ],
   "canalizan": [
@@ -232695,6 +233085,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Cesión de los terrenos desafectados."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "castor": [
@@ -232989,6 +233385,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-36",
       "Artículo 36. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones administrativas de protección."
     ]
   ],
   "canjes": [
@@ -233545,6 +233947,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-17",
+      "Artículo 17. Información e intervención sanitaria."
     ]
   ],
   "canjearse": [
@@ -237915,6 +238323,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-23",
       "Artículo 23. Modificación del título VIII del texto ref"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-39",
+      "Artículo 39. Calificación de las infracciones."
     ]
   ],
   "calzado": [
@@ -243321,6 +243735,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "capitalizaciones": [
@@ -245559,6 +245985,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-9",
+      "Artículo 9. Liquidación e ingreso."
     ]
   ],
   "cacen": [
@@ -246289,6 +246727,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "careciesen": [
@@ -248323,6 +248767,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-75",
       "Artículo 75. Amonestaciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "cambiados": [
@@ -251637,6 +252087,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones de la Consejería competente en m"
     ]
   ],
   "carruseles": [
@@ -256105,6 +256561,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuación de las Administraciones Públicas."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-30",
+      "Artículo 30. Emergencias no catastróficas."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "capacitada": [
@@ -256601,6 +257075,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-37",
       "Artículo 37. Usos complementarios."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cavidades": [
@@ -258249,6 +258729,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-25",
       "Artículo 25. Requisitos."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones de la Consejería competente en m"
     ]
   ],
   "cancho": [
@@ -262529,6 +263015,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-17",
+      "Artículo 17. Capturas de ejemplares de especies catalog"
     ]
   ],
   "calostro": [
@@ -264321,6 +264813,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "carcagente": [
@@ -264547,6 +265045,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-19",
       "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "caupi": [
@@ -264741,6 +265245,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "camponaraya": [
@@ -264763,6 +265273,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "castropol": [
@@ -265107,6 +265623,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-41",
+      "Artículo 41. Instalaciones acogidas al ámbito de aplica"
     ]
   ],
   "catolico": [
@@ -265127,6 +265649,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "camaraderia": [
@@ -265657,6 +266185,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "cales": [
@@ -266017,6 +266551,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "caias": [
@@ -267881,6 +268427,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-22",
       "Artículo 22. Los agentes castellanos y leoneses de la c"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title2",
+      "art-9",
+      "Artículo 9. De las competencias en materia de Juventud "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-13",
+      "Artículo 13. Juventud y Empleo."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-14",
+      "Artículo 14. Juventud y Vivienda."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-15",
+      "Artículo 15. Juventud y Educación."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-18",
+      "Artículo 18. Juventud y Salud."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-20",
+      "Artículo 20. Juventud y Medio Ambiente."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-23",
+      "Artículo 23. Concepto de formación juvenil."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-56",
+      "Artículo 56. Definición."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "capellanes": [
@@ -269865,6 +270465,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
     ]
   ],
   "calorimetria": [
@@ -270614,6 +271220,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
@@ -272021,6 +272633,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "canals": [
@@ -272970,6 +273588,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17491",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -274999,6 +275629,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-24",
       "Artículo 24. Entidades beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title4",
+      "art-14",
+      "Artículo 14. Coordinación con las oficinas de organismo"
     ]
   ],
   "caterin": [
@@ -275057,6 +275693,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-43",
       "Artículo 43. Prestaciones económicas o en especie."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición de las actuaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "callejones": [
@@ -275367,6 +276015,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-31",
+      "Artículo 31. Concepto."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "cazada": [
@@ -276903,6 +277563,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "cativa": [
@@ -280553,6 +281219,94 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "camarillas": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "camanas": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "castiliscar": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "casbas": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "castellonroi": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "calasanz": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "castillonroy": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "campell": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "camporrells": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "catalina": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "campijo": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

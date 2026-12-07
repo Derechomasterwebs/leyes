@@ -6043,6 +6043,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-104",
       "Artículo 104. Sanciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho a las relaciones familiares, inter"
     ]
   ],
   "bellas": [
@@ -13535,6 +13541,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "belico": [
@@ -14545,6 +14557,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Pensión de viudedad."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "benefician": [
@@ -18551,6 +18569,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-15",
       "Artículo 15. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de derechos."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-51",
+      "Artículo 51. Sanciones."
     ]
   ],
   "belleza": [
@@ -20313,6 +20343,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "beneficiaros": [
@@ -21977,6 +22013,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "betancuria": [
@@ -22304,6 +22346,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
     ],
     [
       "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
@@ -23305,6 +23353,88 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "belchite": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "bermellar": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

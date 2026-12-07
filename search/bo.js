@@ -13609,6 +13609,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-49",
+      "Artículo 49. Registro Oficial de Centros."
     ]
   ],
   "bocas": [
@@ -24731,6 +24737,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-36",
       "Artículo 36. Seguros."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39",
+      "Artículo 39. Escalas, grupos, subgrupos y categorías."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Funciones de las escalas y categorías "
     ]
   ],
   "bompus": [
@@ -25079,6 +25097,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "book": [
@@ -25711,6 +25735,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-34",
       "Artículo 34. Personal de empresa."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39",
+      "Artículo 39. Escalas, grupos, subgrupos y categorías."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Funciones de las escalas y categorías "
     ]
   ],
   "bomberas": [
@@ -25749,6 +25785,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-35",
       "Artículo 35. Actuación del personal de empresa."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Funciones de las escalas y categorías "
     ]
   ],
   "botica": [
@@ -26653,6 +26695,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ]
+  ],
+  "bouza": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

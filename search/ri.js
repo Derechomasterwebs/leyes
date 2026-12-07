@@ -847,6 +847,60 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los puertos de Canarias."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
     ]
   ],
   "rias": [
@@ -1757,6 +1811,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-145",
       "Artículo 145. Procedimiento sancionador y competencia."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "rios": [
@@ -6169,6 +6229,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-37",
       "Artículo 37. De los recursos turísticos naturales."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad estadís"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-9",
+      "Artículo 9. Del rigor y corrección técnica."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos económicos y laborales."
     ]
   ],
   "ritmo": [
@@ -12503,6 +12587,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación de profesionales."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-33",
+      "Artículo 33. Acciones complementarias en extinción de f"
     ]
   ],
   "riqueza": [
@@ -14277,6 +14367,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-28",
       "Artículo 28. De los vedados de pesca."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "rio": [
@@ -15507,6 +15603,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-28",
       "Artículo 28. Acuerdos voluntarios para la determinación"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones generales para los titulares "
     ]
   ],
   "rieles": [
@@ -16925,6 +17033,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-39",
+      "Artículo 39. Efectos de la declaración de interés públi"
     ]
   ],
   "rinv": [
@@ -22859,6 +22973,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title10",
+      "art-60",
+      "Artículo 60. Investigación, Experimentación y Especiali"
     ]
   ],
   "riojano": [
@@ -24317,6 +24437,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "ribatejada": [
@@ -25351,6 +25477,38 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-15",
       "Artículo 15. Disolución."
+    ]
+  ],
+  "rillo": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "riodeva": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "riglos": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ribero": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

@@ -4189,6 +4189,108 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones, servicios y actuaciones del S"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-19",
+      "Artículo 19. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-24",
+      "Artículo 24. Características generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-25",
+      "Artículo 25. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-27",
+      "Artículo 27. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-28",
+      "Artículo 28. De otros centros y servicios."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-29",
+      "Artículo 29. De los requisitos mínimos de los centros d"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-30",
+      "Artículo 30. Ámbito penitenciario y judicial."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title5",
+      "art-43",
+      "Artículo 43. Funciones del órgano de dirección del Plan"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title5",
+      "art-50",
+      "Artículo 50. Funciones de la iniciativa social."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-114",
+      "Artículo 114. Criterios de actuación."
     ]
   ],
   "droga": [
@@ -4789,6 +4891,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title6",
+      "art-53",
+      "Artículo 53. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title6",
+      "art-55",
+      "Artículo 55. Competencias de las Diputaciones."
     ]
   ],
   "drogadiccion": [
@@ -4875,6 +5007,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-49",
       "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title5",
+      "art-39",
+      "Artículo 39. Del Observatorio Regional sobre drogodepen"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "dragonera": [
@@ -5075,6 +5219,54 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-24",
+      "Artículo 24. Características generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-25",
+      "Artículo 25. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-27",
+      "Artículo 27. Definición de centros de asistencia e inte"
     ]
   ],
   "dramaturgia": [
@@ -5189,6 +5381,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-127",
       "Artículo 127. Condiciones de la autorización de extracc"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "driebes": [

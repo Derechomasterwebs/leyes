@@ -7241,6 +7241,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-28",
       "Artículo 28. Revocación."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición y pérdida de la condición de re"
     ]
   ],
   "pignoracion": [
@@ -10039,6 +10045,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-46",
       "Artículo 46. Iniciación y elaboración."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
     ]
   ],
   "pia": [
@@ -17607,6 +17619,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "pilar": [
@@ -19461,6 +19479,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-122-quater",
       "Artículo 122 quater. Del reconocimiento de las agrupaci"
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "pintoresca": [
@@ -23233,6 +23257,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-6",
+      "Artículo 6. Lugar de realización del hecho imponible."
     ]
   ],
   "pictografico": [
@@ -23589,6 +23619,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-20",
       "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "pistolas": [
@@ -25081,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-200",
       "Artículo 200. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "pinana": [
@@ -27351,6 +27393,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "pitillas": [
@@ -27707,6 +27755,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones y excepciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "pintar": [
@@ -28675,6 +28729,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pintos": [
@@ -28683,6 +28743,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-55",
+      "Artículo 55. Proporcionalidad."
     ]
   ],
   "piedrasluengas": [
@@ -28773,6 +28839,78 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-66",
       "Artículo 66."
+    ]
+  ],
+  "pintanos": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "piedratajada": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "piraces": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pianificacion": [
+    [
+      "BOE-A-2002-16590",
+      "title6",
+      "art-124",
+      "Artículo 124. Competencias de la Junta de Castilla y Le"
+    ]
+  ],
+  "pindio": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "piscardo": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ]
+  ],
+  "piscardera": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ]
+  ],
+  "piscatorio": [
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-44",
+      "Artículo 44. Permisos en zonas libres."
+    ]
+  ],
+  "piscatoria": [
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ]
 };

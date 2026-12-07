@@ -21333,6 +21333,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-26",
       "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-20",
+      "Artículo 20. Competencias."
     ]
   ],
   "rastrojeras": [
@@ -21617,6 +21623,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Deslindes y Delimitaciones."
+    ],
+    [
+      "BOE-A-2002-15459",
+      "title1",
+      "articulo-unico-libertad-de-ordenacion",
+      "Artículo único. Libertad de ordenación."
     ]
   ],
   "radiodifusion": [
@@ -28079,6 +28091,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-5",
+      "Artículo 5. Organizaciones de productores."
     ]
   ],
   "ratificase": [
@@ -30255,6 +30273,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-18",
       "Artículo 18. Reglamento de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a los plazos de acceso."
     ]
   ],
   "ratio": [
@@ -37221,6 +37245,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-18",
       "Artículo 18. Educación."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-15",
+      "Artículo 15. Juventud y Educación."
     ]
   ],
   "rapido": [
@@ -40473,6 +40503,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-60",
       "Artículo 60. Contenido."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title6",
+      "art-37",
+      "Artículo 37. Ámbito territorial."
     ]
   ],
   "radiotelevision": [
@@ -42186,6 +42222,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-13250",
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
@@ -50291,6 +50387,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-29",
       "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones generales de las empresas dist"
     ]
   ],
   "railes": [
@@ -51528,6 +51630,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2007-4944",
+      "title1",
+      "art-5",
+      "Artículo 5. Domicilio."
+    ],
+    [
+      "BOE-A-2002-15546",
       "title1",
       "art-5",
       "Artículo 5. Domicilio."
@@ -64439,6 +64547,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-105",
       "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-30",
+      "Artículo 30. Investigación y desarrollo científico y té"
     ]
   ],
   "radicacion": [
@@ -64595,6 +64709,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas para favorecer la movilidad geográ"
     ]
   ],
   "ranura": [
@@ -67061,6 +67181,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Características técnicas."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "radiancia": [
@@ -68804,6 +68930,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-13250",
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"

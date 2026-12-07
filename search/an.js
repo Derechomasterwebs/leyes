@@ -9523,6 +9523,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "anteriormente": [
@@ -27047,6 +27053,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-60",
       "Artículo 60. Registro Regional de Infractores."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-23",
+      "Artículo 23. Impugnación de acuerdos."
     ]
   ],
   "anuncio": [
@@ -37959,6 +37977,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-46",
+      "Artículo 46. Sistemas de alarma."
     ]
   ],
   "anualidades": [
@@ -53039,6 +53063,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-64",
       "Artículo 64. Comisión Ejecutiva y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-12",
+      "Artículo 12. Niveles sonoros en el ambiente exterior."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-13",
+      "Artículo 13. Niveles sonoros en el ambiente interior."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
     ]
   ],
   "anticipo": [
@@ -59245,6 +59287,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-100",
       "Artículo 100. Revisión del Programa de actuación."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-16",
+      "Artículo 16. Determinación y reclamaciones."
     ]
   ],
   "anadido": [
@@ -62035,6 +62083,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-44",
+      "Artículo 44. Restitución de cantidades percibidas indeb"
     ]
   ],
   "anunciarse": [
@@ -63095,6 +63149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-47",
       "Artículo 47. Tramitación y aprobación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "antecedente": [
@@ -64197,6 +64257,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-33",
       "Artículo 33. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos especiales de los menores protegi"
     ]
   ],
   "anualizado": [
@@ -68169,6 +68235,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-78",
       "Artículo 78. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-20",
+      "Artículo 20. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
     ]
   ],
   "anticonceptivos": [
@@ -71365,6 +71443,78 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "anularan": [
@@ -75755,6 +75905,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53",
+      "Artículo 53. Normativa aplicable."
     ]
   ],
   "anteiglesias": [
@@ -81547,6 +81703,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-24",
+      "Artículo 24. Establecimiento de campañas de vacunación "
     ]
   ],
   "anotado": [
@@ -83783,6 +83945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Acceso parcial."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title6",
+      "art-51",
+      "Artículo 51. Creación y gestión del Registro de poblaci"
     ]
   ],
   "analizados": [
@@ -89473,6 +89641,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "anulando": [
@@ -89831,6 +90005,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-105",
       "Artículo 105. Publicidad interactiva."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-63",
+      "Artículo 63. Personas responsables."
     ]
   ],
   "anexas": [
@@ -91269,6 +91449,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y chapas, y su regist"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "anadidas": [
@@ -93149,6 +93347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Control analítico."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-43",
+      "Artículo 43. Homologación de los procedimientos de toma"
     ]
   ],
   "antropologico": [
@@ -93783,6 +93987,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-29",
+      "Artículo 29. La Red de Información Juvenil de Castilla "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de las Corporaciones Locales en "
     ]
   ],
   "anilla": [
@@ -93929,6 +94151,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-41",
       "Artículo 41. Anillamiento y marcado de especies cinegét"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "anunciaran": [
@@ -95939,6 +96185,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-31",
       "Artículo 31. Régimen general del Ente Público."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de Parejas de Hecho."
     ]
   ],
   "andaluza": [
@@ -100061,6 +100313,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "anticiclicos": [
@@ -100601,6 +100859,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "anclaje": [
@@ -101373,6 +101637,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-65",
       "Artículo 65. Registro de cofradías de pescadores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-106",
+      "Artículo 106. Sistema de registro de solicitantes de ad"
     ]
   ],
   "anverso": [
@@ -103861,6 +104131,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-15",
       "Artículo 15. Prevención y atención sanitaria integral."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-18",
+      "Artículo 18. Juventud y Salud."
     ]
   ],
   "analitos": [
@@ -103951,6 +104227,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "anota": [
@@ -104805,6 +105087,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-45",
       "Artículo 45. Protección de la denominación."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "antepondra": [
@@ -105727,6 +106015,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión, recaudación e inspección del impu"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
     ]
   ],
   "antemortem": [
@@ -107029,6 +107323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-41",
       "Artículo 41. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-17",
+      "Artículo 17. El Plan de Estadística de las Illes Balear"
     ]
   ],
   "anexionarse": [
@@ -107107,6 +107407,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-74-bis",
       "Artículo 74 bis. Autorizaciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "anotan": [
@@ -107711,6 +108017,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Infracciones con abuso del cargo."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos."
     ]
   ],
   "analizan": [
@@ -110105,6 +110417,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-91",
       "Artículo 91. Nasas para anguila."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "anguilla": [
@@ -112223,6 +112541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Colaboración, asistencia, administración y"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "andrologica": [
@@ -112329,6 +112653,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-56",
       "Artículo 56. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización."
     ]
   ],
   "anabolizantes": [
@@ -112343,6 +112673,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-56",
       "Artículo 56. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-15",
+      "Artículo 15. Sustancias de abuso en el deporte."
     ]
   ],
   "antiinfecciosas": [
@@ -112357,6 +112699,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-56",
       "Artículo 56. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización."
     ]
   ],
   "antiinflamatorias": [
@@ -112371,6 +112719,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-56",
       "Artículo 56. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización."
     ]
   ],
   "anticompetitivos": [
@@ -114157,6 +114511,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de las competiciones y concurso"
     ]
   ],
   "anilladas": [
@@ -114231,6 +114591,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Niveles de vibraciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-15",
+      "Artículo 15. Niveles de vibraciones."
     ]
   ],
   "anteojeria": [
@@ -114338,6 +114704,38 @@ window.BOE_SEARCH_SHARDS["an"] = {
   "anadon": [
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "antiviento": [
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ]
+  ],
+  "angues": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "antillon": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "anento": [
+    [
+      "BOE-A-2002-17492",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

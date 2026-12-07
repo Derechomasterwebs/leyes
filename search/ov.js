@@ -1619,6 +1619,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de los Ecosistemas Acuáticos y d"
     ]
   ],
   "overa": [

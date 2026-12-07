@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["dq"] = {
       "title3",
       "art-20",
       "Artículo 20. Modificación de la Ley 1/1994, de 21 de fe"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "dqb1": [

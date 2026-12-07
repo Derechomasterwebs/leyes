@@ -698,5 +698,13 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-2",
       "Artículo 2. Finalidad del Fondo Complementario de Riesg"
     ]
+  ],
+  "fccv": [
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
+    ]
   ]
 };

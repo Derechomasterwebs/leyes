@@ -23657,6 +23657,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-7",
       "Artículo 7. Ejercicio de la función consultiva."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title9",
+      "art-57",
+      "Artículo 57. Competencias de los Inspectores Veterinari"
     ]
   ],
   "fundamentada": [
@@ -30273,6 +30279,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-37",
+      "Artículo 37. Sistema de Información."
     ]
   ],
   "futura": [
@@ -35775,6 +35787,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-36",
       "Artículo 36. Publicidad de tabaco en medios de comunica"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "fumadores": [
@@ -35903,6 +35921,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho preferente."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "fumar": [
@@ -40021,6 +40057,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-66",
       "Artículo 66. Asamblea de Concejales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-24",
+      "Artículo 24. La Comisión de Protección Civil de Andaluc"
     ]
   ],
   "fundacional": [
@@ -41363,6 +41411,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacidad para fundar."
     ]
   ],
   "funcionaria": [
@@ -49333,6 +49387,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Comienzo de las actividades."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "fundicion": [
@@ -51803,6 +51863,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "fundamentarlo": [
@@ -56215,6 +56281,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-30",
       "Artículo 30. Revocación de la autorización de los banco"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "futbol": [
@@ -59059,6 +59131,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "fumados": [
@@ -62653,6 +62731,60 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Constitución."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-17",
+      "Artículo 17. Sistema de Gestión de Documentos e integra"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-28",
+      "Artículo 28. Entidades que integran los Subsistemas."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas reguladoras."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-7",
+      "Artículo 7. Formas de constitución."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-9",
+      "Artículo 9. Dotación."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos del Patronato y gratuidad de los ca"
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-29",
+      "Artículo 29. Fusión."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title7",
+      "art-33",
+      "Artículo 33. Funciones de Protectorado."
     ]
   ],
   "fusione": [
@@ -66615,6 +66747,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-38",
       "Artículo 38. Concepto de situación de riesgo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto de riesgo."
     ]
   ],
   "fundacio": [
@@ -67807,6 +67945,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-33",
       "Artículo 33. Deducciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-15",
+      "Artículo 15. Situación de alerta atmosférica."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-17",
+      "Artículo 17. Inventario de las fuentes de emisión."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-22",
+      "Artículo 22. Emisiones fugitivas y difusas en operacion"
     ]
   ],
   "fusiles": [
@@ -68130,6 +68298,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
   "fuenferrada": [
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fuendetodos": [
+    [
+      "BOE-A-2002-23926",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

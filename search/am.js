@@ -15569,6 +15569,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-40",
       "Artículo 40. Supervisión administrativa."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-11",
+      "Artículo 11. Documentación sanitaria."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-13",
+      "Artículo 13. Animales indocumentados."
     ]
   ],
   "ampliaciones": [
@@ -18631,6 +18643,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Licencia Municipal de Ocupación."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido y ámbito del secreto estadístico."
     ]
   ],
   "ampliarse": [
@@ -29157,6 +29175,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. De la difusión y publicidad."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de las estadísticas oficiales."
     ]
   ],
   "ampararan": [
@@ -33305,6 +33329,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Relaciones de puestos de trabajo"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title5",
+      "art-45",
+      "Artículo 45. Tipificación de las infracciones cometidas"
     ]
   ],
   "amateur": [
@@ -37153,6 +37183,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-23",
+      "Artículo 23. Garantías de los derechos."
     ]
   ],
   "amistosos": [
@@ -39239,6 +39275,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-34",
       "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-18",
+      "Artículo 18. Relaciones entre las Administraciones Públ"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición de las actuaciones."
     ]
   ],
   "amoniaco": [
@@ -45071,6 +45119,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-41",
       "Artículo 41. Actuaciones en la vía pública."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
     ]
   ],
   "ampliandolas": [
@@ -45851,6 +45905,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-41",
+      "Artículo 41. Efectos acumulativos."
     ]
   ],
   "amueblada": [
@@ -46233,6 +46299,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-27",
       "Artículo 27. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos básicos de los consumidores y usua"
     ]
   ],
   "amarilla": [
@@ -47993,6 +48065,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Reducción del contenido del derecho de la "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-76",
+      "Artículo 76. Criterios generales para la aplicación de "
     ]
   ],
   "amasados": [

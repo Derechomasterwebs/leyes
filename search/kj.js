@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["kj"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "kjeldhal": [

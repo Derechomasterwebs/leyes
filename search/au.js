@@ -36689,6 +36689,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "aulas": [
@@ -37435,6 +37441,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "audiovisuales": [
@@ -39667,6 +39679,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "auxiliar": [
@@ -42477,6 +42495,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title1",
+      "art-4",
+      "Artículo 4. Documentos integrantes de los archivos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-46",
+      "Artículo 46. Plazos."
     ]
   ],
   "automaticamente": [
@@ -48423,6 +48453,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Control de rendimientos de las obras cinem"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "autobuses": [
@@ -53503,6 +53539,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-36",
       "Artículo 36. De los medios instrumentales."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligación de información."
     ]
   ],
   "aumentar": [
@@ -62225,6 +62267,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "audio": [
@@ -63529,6 +63577,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
     ]
   ],
   "autotaxis": [
@@ -65035,6 +65089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "autorizase": [
@@ -71135,6 +71195,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-92",
       "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "autorizan": [
@@ -75111,6 +75177,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Control interno de la gestión económica."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligación de información."
     ]
   ],
   "autorizando": [
@@ -81613,6 +81685,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones y prohibiciones."
     ]
   ],
   "autoseguimiento": [
@@ -84517,6 +84595,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Directrices en planes y proyectos educativo"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "autoaprendizaje": [
@@ -85435,6 +85519,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-39",
       "Artículo 39. Autocontratación."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-26",
+      "Artículo 26. Autocontratación."
     ]
   ],
   "autorregula": [
@@ -86291,6 +86381,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-73",
       "Artículo 73. Normas de Conducta."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "autoctonos": [
@@ -88405,6 +88501,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Actas."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "autoliquidado": [
@@ -92085,6 +92187,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "auricular": [
@@ -95581,6 +95689,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-69",
       "Artículo 69. Establecimientos elaboradores de autovacun"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-49",
+      "Artículo 49. Registro Oficial de Centros."
     ]
   ],
   "autologas": [
@@ -96057,6 +96171,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-8",
+      "Artículo 8. Componentes."
     ]
   ],
   "autentificar": [
@@ -98739,6 +98859,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-14",
+      "Artículo 14. Juventud y Vivienda."
     ]
   ],
   "autoproductor": [
@@ -99141,6 +99267,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-69",
       "Artículo 69. Calificación rústica."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-36",
+      "Artículo 36. Participación ciudadana."
     ]
   ],
   "automovilisticas": [
@@ -101407,6 +101539,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-38",
       "Artículo 38. Educación, formación e investigación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
     ]
   ],
   "autocuidados": [
@@ -102197,6 +102341,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-86",
       "Artículo 86. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-114",
+      "Artículo 114. Criterios de actuación."
     ]
   ],
   "autofinanciados": [
@@ -103213,6 +103363,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "august": [
@@ -103605,6 +103761,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-74",
       "Artículo 74. Revocación y suspensión del ejercicio de l"
+    ]
+  ],
+  "autoactiven": [
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-46",
+      "Artículo 46. Sistemas de alarma."
+    ]
+  ],
+  "aua": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

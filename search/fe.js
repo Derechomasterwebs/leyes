@@ -5045,6 +5045,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-35",
+      "Artículo 35. La investigación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-37",
+      "Artículo 37. Sistema de Información."
     ]
   ],
   "fermentacion": [
@@ -20837,6 +20855,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-30",
+      "Artículo 30. Establecimientos y espectáculos públicos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "feder": [
@@ -22839,6 +22869,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-109",
       "Artículo 109. Actividades náutico-recreativas de caráct"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title3",
+      "art-16",
+      "Artículo 16. Control de las competiciones y concursos."
     ]
   ],
   "fes": [
@@ -26057,6 +26099,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "federados": [
@@ -28371,6 +28419,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-40",
       "Artículo 40. Tarifas."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-10",
+      "Artículo 10. Convocatoria."
     ]
   ],
   "ferreas": [
@@ -37883,6 +37937,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "fernan": [
@@ -39337,6 +39397,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fec": [
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
+    ]
+  ],
+  "fermoselle": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

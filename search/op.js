@@ -3609,6 +3609,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-18-septies",
       "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "optimizacion": [
@@ -32549,6 +32555,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "optarse": [
@@ -35999,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-99",
       "Artículo 99. Duración por hora y día en la televisión."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "optico": [
@@ -46715,6 +46733,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-28",
+      "Artículo 28. Absorción de otras entidades."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-29",
+      "Artículo 29. Fusión."
     ]
   ],
   "optare": [
@@ -49525,6 +49555,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación pública."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto."
     ]
   ],
   "opiaceos": [
@@ -49599,6 +49635,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
     ]
   ],
   "optimiza": [
@@ -52031,6 +52073,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ]
+  ],
+  "operativizar": [
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-50",
+      "Artículo 50. Gestión."
     ]
   ]
 };

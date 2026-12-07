@@ -34747,6 +34747,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
     ]
   ],
   "habil": [
@@ -40879,6 +40939,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Generalidades."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen administrativo, financiero y conta"
     ]
   ],
   "haberle": [
@@ -45739,6 +45811,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Control sanitario."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "habitaciones": [
@@ -46311,6 +46389,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-15",
+      "Artículo 15. Centros residenciales para personas mayore"
     ]
   ],
   "haciendas": [
@@ -52157,6 +52241,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-74",
+      "Artículo 74. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-114",
+      "Artículo 114. Criterios de actuación."
     ]
   ],
   "habersela": [
@@ -53381,6 +53477,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-23",
       "Artículo 23. Publicación de los dictámenes."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "habrian": [
@@ -59389,6 +59491,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-13",
       "Artículo 13. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-17",
+      "Artículo 17. Información e intervención sanitaria."
     ]
   ],
   "habla": [
@@ -60625,6 +60733,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo de los Ecosistemas Acuáticos y d"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "habilitando": [
@@ -68593,6 +68713,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-45",
       "Artículo 45. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-6",
+      "Artículo 6. Miembros."
     ]
   ],
   "habitando": [
@@ -71655,6 +71781,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-104",
+      "Artículo 104. Valoración y selección de los solicitante"
     ]
   ],
   "habilitarla": [
@@ -73839,6 +73971,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-36",
       "Artículo 36. Canódromos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "hacinamiento": [
@@ -75249,6 +75387,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de ejercicio."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "haciendolas": [
@@ -76839,6 +76983,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-27",
       "Artículo 27. Incumplimientos de las entidades de contro"
+    ]
+  ],
+  "habares": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

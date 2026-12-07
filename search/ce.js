@@ -16669,6 +16669,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "censo": [
@@ -34519,6 +34531,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Nombramiento de los vocales del Consejo So"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-26",
+      "Artículo 26. Nombramiento y separación de sus miembros."
     ]
   ],
   "cerradas": [
@@ -35307,6 +35325,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "cerrado": [
@@ -41005,6 +41029,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Acuerdos de la asamblea general."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-25",
+      "Artículo 25. Votación y escrutinio."
     ]
   ],
   "celebrarlo": [
@@ -47705,6 +47735,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-30",
       "Artículo 30. Defensa de las infraestructuras ferroviari"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-46",
+      "Artículo 46. Personal de vigilancia e inspección."
     ]
   ],
   "certificada": [
@@ -51669,6 +51705,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-225",
       "Artículo 225. Competencias de la Intervención General c"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "centralizacion": [
@@ -56231,6 +56273,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-34",
+      "Artículo 34. Certificados de aislamiento acústico."
     ]
   ],
   "cerveza": [
@@ -57707,6 +57755,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "centralicen": [
@@ -59641,6 +59695,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-91",
       "Artículo 91. Cesiones gratuitas de uso de bienes inmueb"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-36",
+      "Artículo 36. Unidades estadísticas de las Consejerías."
     ]
   ],
   "cedan": [
@@ -64495,6 +64555,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-27",
       "Artículo 27. Participación de los sindicatos y organiza"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-4",
+      "Artículo 4. Análisis de necesidades y seguimiento de ac"
     ]
   ],
   "cesaran": [
@@ -68183,6 +68249,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Censos municipales."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones."
     ]
   ],
   "centrarse": [
@@ -68469,6 +68541,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-16",
       "Artículo 16. Penal del Fuerte Alfonso XII."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "cesan": [
@@ -68983,6 +69061,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Defensa de los derechos del menor."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-17",
+      "Artículo 17. Rehabilitación."
     ]
   ],
   "celulares": [
@@ -70247,6 +70331,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-28",
       "Artículo 28. Comunidades castellanas y leonesas asentad"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-73",
+      "Artículo 73. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-20",
+      "Artículo 20. Juventud y Medio Ambiente."
     ]
   ],
   "celebran": [
@@ -71797,6 +71893,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones de la Ley 1/1991, de 21 de f"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title6",
+      "art-51",
+      "Artículo 51. Creación y gestión del Registro de poblaci"
     ]
   ],
   "cercanas": [
@@ -72189,6 +72291,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Reglas para la información pública."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "centenario": [
@@ -73843,6 +73957,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "cervezas": [
@@ -75531,6 +75651,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-29",
       "Artículo 29. Adiestramiento de animales potencialmente "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias."
     ]
   ],
   "celestes": [
@@ -75785,6 +75911,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-42",
       "Artículo 42. Planes sectoriales y específicos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "cerrarse": [
@@ -76317,6 +76449,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Educación juvenil y formación para la parti"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "cercanos": [
@@ -76757,6 +76895,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-43",
       "Artículo 43. Aparcamientos en playas semirrurales y rur"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "cerramiento": [
@@ -77395,6 +77539,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-24",
       "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-34",
+      "Artículo 34. Certificados de aislamiento acústico."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
     ]
   ],
   "certificadoras": [
@@ -81821,6 +81977,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-36",
+      "Artículo 36. Zonas libres."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "centralizadamente": [
@@ -82677,6 +82857,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias en materia de promoción de la "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-35",
+      "Artículo 35. Definiciones."
     ]
   ],
   "cesantes": [
@@ -83041,6 +83227,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Identificación y censo de animales de comp"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciativa."
     ]
   ],
   "cerqueros": [
@@ -84917,6 +85109,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cerraran": [
@@ -86355,6 +86553,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-62",
       "Artículo 62. Entidades organizadoras."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización y medidas preventivas."
     ]
   ],
   "cebados": [
@@ -86993,6 +87197,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "cer": [
@@ -88187,6 +88397,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-26",
       "Artículo 26. Configuración."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-32",
+      "Artículo 32. Del sistema estadístico de la Comunidad Au"
     ]
   ],
   "centesimo": [
@@ -89877,6 +90093,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-33",
       "Artículo 33. La formación."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-23",
+      "Artículo 23. Concepto de formación juvenil."
     ]
   ],
   "cercenadas": [
@@ -95609,6 +95831,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "centilitro": [
@@ -95839,6 +96067,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cehegin": [
@@ -97301,6 +97535,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "centralita": [
@@ -97921,6 +98161,38 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cedrillas": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "celadas": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cerveruela": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cerezal": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

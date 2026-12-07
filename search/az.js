@@ -2513,6 +2513,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-33",
       "Artículo 33. Franqueo de obstáculos. Rejillas y otros d"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-24",
+      "Artículo 24. Presas y escalas."
     ]
   ],
   "azucarado": [
@@ -3960,6 +3966,22 @@ window.BOE_SEARCH_SHARDS["az"] = {
   "azaila": [
     [
       "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "azuara": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "azanuy": [
+    [
+      "BOE-A-2002-23927",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

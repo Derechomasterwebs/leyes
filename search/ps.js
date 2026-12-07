@@ -1641,6 +1641,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psicologica": [
@@ -2677,6 +2683,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "psiquica": [
@@ -3851,6 +3863,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2002-19489",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2002-19489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-19489",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2002-19489",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2002-19489",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "psicologico": [
@@ -9559,6 +9601,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-66",
       "Artículo 66. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-42",
+      "Artículo 42. Segunda actividad. Ámbito y Naturaleza."
     ]
   ],
   "psicofisicas": [
@@ -12963,6 +13011,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-24",
       "Artículo 24. Empleados públicos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-86",
+      "Artículo 86. Ejercicio, duración y objetivos."
     ]
   ],
   "psicopedagogia": [
@@ -13773,6 +13827,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2002-19489",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "psicofarmacos": [
@@ -14911,6 +14971,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-12",
+      "Artículo 12. Control e inspección de otras sustancias."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-13",
+      "Artículo 13. Medicamentos estupefacientes y psicotropos"
     ]
   ],
   "psitacidas": [
@@ -15831,6 +15909,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-47",
+      "Artículo 47. Autorización."
     ]
   ],
   "psilas": [
@@ -16097,6 +16181,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Ludotecas."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
     ]
   ],
   "psaac": [

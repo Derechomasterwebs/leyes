@@ -41699,6 +41699,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. De las funciones y obligaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-41",
+      "Artículo 41. Instalaciones acogidas al ámbito de aplica"
     ]
   ],
   "facilmente": [
@@ -53729,6 +53741,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de consumidor y usuario."
     ]
   ],
   "facilitadas": [
@@ -54391,6 +54409,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-36",
       "Artículo 36. Obligaciones generales de los operadores a"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-14",
+      "Artículo 14. Titulares."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuotas tributarias."
     ]
   ],
   "favorecera": [
@@ -59949,6 +59979,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-38",
       "Artículo 38. Ordenación de la fachada marítima de las p"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-34",
+      "Artículo 34. Certificados de aislamiento acústico."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "facial": [
@@ -73917,6 +73959,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición de las actuaciones."
     ]
   ],
   "falseando": [
@@ -75005,6 +75053,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-39",
       "Artículo 39. Formas de prestación de los servicios port"
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "farmacologicos": [
@@ -75505,6 +75559,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title11",
+      "art-63",
+      "Artículo 63. Responsables."
     ]
   ],
   "falseen": [
@@ -75907,6 +75967,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-97",
+      "Artículo 97. Tipos, requisitos y características genera"
     ]
   ],
   "facilitarlo": [
@@ -76361,6 +76427,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. De las excepciones al secreto estadístico."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-11",
+      "Artículo 11. Datos no amparados por la aplicación del s"
     ]
   ],
   "fair": [
@@ -85195,6 +85267,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-15",
       "Artículo 15. Prevención y atención sanitaria integral."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "fabrique": [
@@ -88049,6 +88133,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-96",
       "Artículo 96. Entidades prestadoras de servicios de aten"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-115",
+      "Artículo 115. Actuaciones de apoyo post-medida y de seg"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title7",
+      "art-132",
+      "Artículo 132. Funciones de las entidades colaboradoras "
     ]
   ],
   "fao": [
@@ -88191,6 +88287,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-18",
       "Artículo 18. Actuaciones en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "favorece": [
@@ -89301,6 +89403,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-15",
+      "Artículo 15. Sustancias de abuso en el deporte."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
     ]
   ],
   "favorecedora": [
@@ -89369,6 +89489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos generales."
     ]
   ],
   "facultar": [
@@ -89765,6 +89891,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias."
     ]
   ],
   "factoria": [
@@ -93675,6 +93807,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-28",
       "Artículo 28. Respeto a las decisiones adoptadas sobre l"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-119",
+      "Artículo 119. Criterios generales para la ejecución de "
     ]
   ],
   "facultando": [
@@ -93895,6 +94045,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "fallecieran": [
@@ -95041,6 +95203,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-61",
       "Artículo 61. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-43",
+      "Artículo 43. Sanciones accesorias."
     ]
   ],
   "farolas": [
@@ -100745,6 +100913,22 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. Obligaciones de las empresas turísticas."
+    ]
+  ],
+  "farlete": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fariza": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

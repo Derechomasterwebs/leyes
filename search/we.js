@@ -1179,6 +1179,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Medidas de prevención del juego problem"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de los resultados sintéticos y "
     ]
   ],
   "western": [

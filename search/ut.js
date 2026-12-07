@@ -8751,6 +8751,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-18",
       "Artículo 18. Actuación de la Administración de la Comun"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-120",
+      "Artículo 120. Marco general para su ejecución."
     ]
   ],
   "utilizan": [
@@ -16939,6 +16945,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-32",
+      "Artículo 32. Desinfección, desparasitación y prácticas "
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-33",
+      "Artículo 33. Acciones complementarias en extinción de f"
     ]
   ],
   "utilizo": [

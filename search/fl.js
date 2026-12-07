@@ -2047,6 +2047,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-27",
+      "Artículo 27. Embarcaciones y otros aparatos de flotació"
     ]
   ],
   "flote": [
@@ -10027,6 +10033,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-13",
       "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-17",
+      "Artículo 17. Información relativa a adquisición de vivi"
+    ],
+    [
+      "BOE-A-2002-13251",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fletamiento": [
@@ -12571,6 +12589,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-27",
+      "Artículo 27. Embarcaciones y otros aparatos de flotació"
     ]
   ],
   "fluido": [
@@ -17659,6 +17683,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-103",
       "Artículo 103. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
     ]
   ],
   "fletadoras": [

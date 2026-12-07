@@ -23411,6 +23411,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-33",
       "Artículo 33. Concertación del servicio en vía pública."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "evaporada": [
@@ -28023,6 +28029,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "evidencien": [
@@ -31807,6 +31819,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "evaluadoras": [
@@ -33871,6 +33889,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-29",
+      "Artículo 29. Otros instrumentos de gestión."
     ]
   ],
   "evitarlas": [
@@ -33997,6 +34021,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-28",
+      "Artículo 28. Conservación y custodia de la información "
     ]
   ],
   "evadir": [
@@ -35673,6 +35703,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho al juego, al ocio y a la cultura."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
     ]
   ],
   "evolucionen": [
@@ -35841,6 +35877,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación del artículo 3 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-3",
+      "Artículo 3. Condición de regresado o regresada."
     ]
   ],
   "evaluarlas": [
@@ -35855,6 +35897,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Identificación de amenazas y adopción de m"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistemas de control y medida."
     ]
   ],
   "evidenciados": [
@@ -36087,6 +36135,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "evitandose": [
@@ -36615,6 +36675,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-18",
       "Artículo 18. Documento de expresión anticipada de volun"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
     ]
   ],
   "evacua": [

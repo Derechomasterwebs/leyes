@@ -18211,6 +18211,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "almacen": [
@@ -24879,6 +24885,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-71",
       "Artículo 71. Resolución y formalización."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-87",
+      "Artículo 87. De la guarda voluntaria."
     ]
   ],
   "alegado": [
@@ -35833,6 +35845,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-76",
       "Artículo 76. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "alegar": [
@@ -61603,6 +61621,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "alojarlos": [
@@ -69891,6 +69915,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-36",
       "Artículo 36. Colaboración con la inspección de consumo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-29",
+      "Artículo 29. Finalidad y alcance general."
     ]
   ],
   "aliviar": [
@@ -76749,6 +76779,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-40",
       "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-101",
+      "Artículo 101. Criterios de aplicación."
     ]
   ],
   "alegasen": [
@@ -77041,6 +77077,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-25",
       "Artículo 25. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas para favorecer la movilidad geográ"
     ]
   ],
   "alava": [
@@ -86825,6 +86867,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Redes públicas de distribución."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "almacenada": [
@@ -90363,6 +90411,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22",
       "Artículo 22. Señalización."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-49",
+      "Artículo 49. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-64",
+      "Artículo 64. Entrevistas y otras pruebas."
     ]
   ],
   "alzadas": [
@@ -92059,6 +92119,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-21",
       "Artículo 21. Instalaciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-43",
+      "Artículo 43. Red de Instalaciones Juveniles de Castilla"
     ]
   ],
   "aljibes": [
@@ -92439,6 +92505,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. De la formación para la ocupación."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "almacenarse": [
@@ -92879,6 +92951,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-43",
       "Artículo 43. Prohibición de los productos no conformes."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación de datos."
     ]
   ],
   "alambiques": [
@@ -95061,6 +95139,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-42",
+      "Artículo 42. Características y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-83",
+      "Artículo 83. Infracciones leves."
     ]
   ],
   "allanase": [
@@ -95405,6 +95495,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "alimentaciones": [
@@ -97091,6 +97187,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "alimentarias": [
@@ -99615,6 +99717,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Eficacia de la declaración."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title4",
+      "art-17",
+      "Artículo 17. Información e intervención sanitaria."
     ]
   ],
   "alzarse": [
@@ -100143,6 +100251,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "alineamiento": [
@@ -108209,6 +108323,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "aluden": [
@@ -110641,6 +110761,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-43",
       "Artículo 43. Concesiones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alba": [
@@ -110697,6 +110823,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-21",
       "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alcanzare": [
@@ -111509,6 +111641,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-41",
+      "Artículo 41. Instalaciones acogidas al ámbito de aplica"
     ]
   ],
   "alcoholemia": [
@@ -112799,6 +112937,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "alacha": [
@@ -113461,6 +113605,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-30",
+      "Artículo 30. Introducción de especies alóctonas."
     ]
   ],
   "alfanumericas": [
@@ -115711,6 +115861,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Los Consejeros y Consejeras."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alzira": [
@@ -116235,6 +116391,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
     ]
   ],
   "aloctono": [
@@ -119877,6 +120039,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-11",
+      "Artículo 11. Caudales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-29",
+      "Artículo 29. Repoblaciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "alcanzarian": [
@@ -120291,6 +120471,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "albarracin": [
@@ -120535,6 +120721,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alfamen": [
@@ -121563,6 +121755,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-28",
+      "Artículo 28. El voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-46",
+      "Artículo 46. Los bomberos voluntarios."
     ]
   ],
   "altruistas": [
@@ -123259,6 +123463,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-621-4",
       "Artículo 621-4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-7",
+      "Artículo 7. Formas de constitución."
     ]
   ],
   "allana": [
@@ -123435,6 +123645,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alcolea": [
@@ -123503,6 +123719,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "algarrobo": [
@@ -123799,6 +124021,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
     ]
   ],
   "alholva": [
@@ -124009,6 +124237,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-43",
       "Artículo 43. Respeto a las prescripciones y medidas san"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "alcubierre": [
@@ -124017,6 +124251,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alcaniz": [
@@ -124093,6 +124333,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "almacellas": [
@@ -124991,6 +125237,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "alcaparrado": [
@@ -125641,6 +125893,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title5",
+      "art-46",
+      "Artículo 46. Cuantía de las sanciones."
     ]
   ],
   "alcazares": [
@@ -126417,6 +126675,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-31",
+      "Artículo 31. Concepto."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibiciones."
     ]
   ],
   "alcanzandose": [
@@ -127309,6 +127579,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "albolote": [
@@ -127383,6 +127659,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "almonaster": [
@@ -127443,6 +127725,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "almaceneros": [
@@ -129907,6 +130195,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-37",
       "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-41",
+      "Artículo 41. Instalaciones acogidas al ámbito de aplica"
     ]
   ],
   "alterativo": [
@@ -130233,6 +130527,172 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alpenes": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alobras": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "almohaja": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "albero": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alerre": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "almudebar": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alborton": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "almochuel": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alcampell": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alins": [
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alucinatorios": [
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-14",
+      "Artículo 14. Inhalables y colas."
+    ]
+  ],
+  "albalatillo": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "almolda": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "almuniente": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aldehuela": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "allanar": [
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a la información y a la libertad d"
+    ]
+  ],
+  "alevin": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-29",
+      "Artículo 29. Repoblaciones."
+    ]
+  ],
+  "alborge": [
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alforque": [
+    [
+      "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aldeadavila": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

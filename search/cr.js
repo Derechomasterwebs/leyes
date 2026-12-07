@@ -13917,6 +13917,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-34",
       "Artículo 34. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-11",
+      "Artículo 11. Tratamiento de la información atmosférica."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-12",
+      "Artículo 12. Mapa de cargas y niveles críticos de Galic"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-13",
+      "Artículo 13. Zonas y aglomeraciones urbanas."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones generales para los titulares "
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-37",
+      "Artículo 37. Administración Pública de la Xunta de Gali"
     ]
   ],
   "creadas": [
@@ -22907,6 +22943,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-32",
       "Artículo 32. Normas generales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la vida y a la integridad física"
     ]
   ],
   "creencias": [
@@ -30087,6 +30129,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
     ]
   ],
   "criminalidad": [
@@ -31234,6 +31282,72 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-80",
+      "Artículo 80. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2002-13250",
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
@@ -32983,6 +33097,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-23",
+      "Artículo 23. Los resultados."
     ]
   ],
   "creadores": [
@@ -34393,6 +34513,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "croquis": [
@@ -35187,6 +35313,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "criaderos": [
@@ -37901,6 +38033,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "criticamente": [
@@ -37993,6 +38131,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-38",
       "Artículo 38. Competencias básicas de las enseñanzas obl"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "crediticios": [
@@ -38453,6 +38597,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones, servicios y actuaciones del S"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "crece": [
@@ -40721,6 +40871,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-118",
       "Artículo 118. Cuotas de la tasa por controles sanitario"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-54",
+      "Artículo 54. Control de sustancias prohibidas."
     ]
   ],
   "criadores": [
@@ -42373,6 +42529,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-53",
       "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-48",
+      "Artículo 48. Situaciones de riesgo."
     ]
   ],
   "cronograma": [
@@ -42911,6 +43073,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-63",
+      "Artículo 63. Personas responsables."
     ]
   ],
   "cruceros": [
@@ -43469,6 +43637,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title9",
+      "art-57",
+      "Artículo 57. Competencias de los Inspectores Veterinari"
     ]
   ],
   "crowdfunding": [
@@ -44681,6 +44861,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-96",
       "Artículo 96. Protección de menores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "creencia": [
@@ -49519,6 +49705,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "cronificacion": [
@@ -49557,6 +49749,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-53",
+      "Artículo 53. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de urgencia y procedimiento sumari"
     ]
   ],
   "cristianofobia": [
@@ -50041,6 +50251,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-29",
+      "Artículo 29. Otros instrumentos de gestión."
     ]
   ],
   "creciendo": [
@@ -50565,6 +50781,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "crivillen": [
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

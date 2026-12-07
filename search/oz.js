@@ -229,6 +229,18 @@ window.BOE_SEARCH_SHARDS["oz"] = {
       "title4",
       "art-79-sexies",
       "Artículo 79 sexies. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-37",
+      "Artículo 37. Administración Pública de la Xunta de Gali"
     ]
   ],
   "ozonizacion": [

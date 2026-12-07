@@ -17527,6 +17527,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-8",
+      "Artículo 8. Acuerdo de celebración."
     ]
   ],
   "afectarse": [
@@ -17805,6 +17811,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-56",
       "Artículo 56. Afectación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho preferente."
     ]
   ],
   "afiliados": [
@@ -18629,6 +18641,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-38",
       "Artículo 38. Usos especiales."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones del capítulo."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-53",
+      "Artículo 53. De los requisitos específicos de las forma"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-54",
+      "Artículo 54. De los requisitos específicos de las forma"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-62",
+      "Artículo 62. Características del Pleno."
     ]
   ],
   "afectarles": [
@@ -18979,6 +19027,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de los miembros del Consejo S"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos básicos de los consumidores y usua"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "afronta": [
@@ -22617,6 +22677,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-50",
+      "Artículo 50. Valoración de la situación de riesgo."
     ]
   ],
   "afectividad": [
@@ -30919,6 +30985,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "afinidades": [

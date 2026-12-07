@@ -35321,6 +35321,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la integración social."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-15",
+      "Artículo 15. Juventud y Educación."
     ]
   ],
   "microfilmes": [
@@ -40979,6 +40997,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-12",
+      "Artículo 12. Escalas, pasos y rejillas."
     ]
   ],
   "minoria": [
@@ -53841,6 +53865,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Medición y evaluación de ruidos y vibracion"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-11",
+      "Artículo 11. Tratamiento de la información atmosférica."
     ]
   ],
   "microfragmentos": [
@@ -54101,6 +54131,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-56",
       "Artículo 56. La autorización sanitaria."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "mitiguen": [
@@ -54611,6 +54647,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-33",
       "Artículo 33. Actividades económicas."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-22",
+      "Artículo 22. Actividades mercantiles e industriales."
     ]
   ],
   "minimizaran": [
@@ -60551,6 +60593,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "mieles": [
@@ -64299,6 +64347,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-26",
       "Artículo 26. Autocontrol de las emisiones acústicas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "militarizacion": [
@@ -65332,6 +65386,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
     ],
     [
       "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
@@ -68157,6 +68217,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-8",
+      "Artículo 8. Componentes."
     ]
   ],
   "microrreserva": [
@@ -68421,6 +68487,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ]
+  ],
+  "mieza": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

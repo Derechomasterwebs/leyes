@@ -4938,5 +4938,13 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "jorcas": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

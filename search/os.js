@@ -7535,6 +7535,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "ostentaria": [
@@ -8893,6 +8899,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-78",
       "Artículo 78. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-62",
+      "Artículo 62. Características del Pleno."
     ]
   ],
   "ostentare": [

@@ -6615,6 +6615,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-66",
       "Artículo 66. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-86",
+      "Artículo 86. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-104",
+      "Artículo 104. Valoración y selección de los solicitante"
     ]
   ],
   "duradero": [
@@ -9575,6 +9587,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-62",
       "Artículo 62. Licencias."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía de los bienes duraderos."
     ]
   ],
   "dueno": [
@@ -12045,6 +12063,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-51",
       "Artículo 51. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-76",
+      "Artículo 76. Criterios generales para la aplicación de "
     ]
   ],
   "duodecima": [
@@ -13679,6 +13703,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-12",
       "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de derechos."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía de los bienes duraderos."
     ]
   ],
   "dudar": [
@@ -15037,6 +15073,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-79",
       "Artículo 79. Reglas generales en materia de decomisos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-10",
+      "Artículo 10. Calidad de las aguas."
     ]
   ],
   "duplicaran": [
@@ -16649,6 +16691,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía de los bienes duraderos."
     ]
   ],
   "duales": [
@@ -17023,6 +17071,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. De las demarcaciones hidrográficas en Galic"
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "dunares": [
@@ -18563,6 +18635,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-182",
       "Artículo 182. Funciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-20",
+      "Artículo 20. Sistemas de control y medida."
     ]
   ],
   "dualidad": [
@@ -18771,6 +18849,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-21",
       "Artículo 21. De la objetividad y corrección técnica."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetividad y corrección técnica."
     ]
   ],
   "duraste": [

@@ -28371,6 +28371,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title20",
       "art-75",
       "Artículo 75. Construcción de las infraestructuras."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-97",
+      "Artículo 97. Tipos, requisitos y características genera"
     ]
   ],
   "accidente": [
@@ -32593,6 +32599,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistema de control integrado de la contami"
     ]
   ],
   "actualizara": [
@@ -78427,6 +78445,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-105",
       "Artículo 105. Publicidad interactiva."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "activados": [
@@ -78801,6 +78825,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-43",
       "Artículo 43. Autoridades autonómicas de emergencias."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "academica": [
@@ -98411,6 +98441,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-61",
       "Artículo 61. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-76",
+      "Artículo 76. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-93",
+      "Artículo 93. Promoción, selección y formación de famili"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title6",
+      "art-125",
+      "Artículo 125. Competencias de la Administración de la C"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title6",
+      "art-126",
+      "Artículo 126. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title7",
+      "art-132",
+      "Artículo 132. Funciones de las entidades colaboradoras "
     ]
   ],
   "actuales": [
@@ -101875,6 +101935,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-27",
+      "Artículo 27. Los servicios operativos."
     ]
   ],
   "acumulada": [
@@ -107525,6 +107591,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-33",
       "Artículo 33. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title8",
+      "art-38",
+      "Artículo 38. Certificados de denominación."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-80",
+      "Artículo 80. Facultades de inspección."
     ]
   ],
   "acusar": [
@@ -110523,6 +110607,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-48-bis",
       "Artículo 48 bis. Prórroga de las concesiones otorgadas."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-104",
+      "Artículo 104. Valoración y selección de los solicitante"
     ]
   ],
   "accederse": [
@@ -141579,6 +141669,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-232",
       "Artículo 232. Licencia urbanística y suministro de elec"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de las actividades."
     ]
   ],
   "acabadas": [
@@ -143777,6 +143879,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-20",
       "Artículo 20. Oficinas de información al consumidor."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "acuda": [
@@ -145481,6 +145595,72 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-23",
       "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente Comarcal."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-29",
+      "Artículo 29. Fusión."
+    ],
+    [
+      "BOE-A-2002-13250",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente Comarcal."
     ]
   ],
   "acudira": [
@@ -146493,6 +146673,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-12",
       "Artículo 12. La Construcción."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-15",
+      "Artículo 15. Situación de alerta atmosférica."
     ]
   ],
   "acopio": [
@@ -162909,6 +163095,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-219",
       "Artículo 219. Objetivos e instrumentos"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los consumidores"
     ]
   ],
   "actualizaran": [
@@ -166137,6 +166329,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento disciplinario."
     ]
   ],
   "acusador": [
@@ -174223,6 +174421,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title4",
+      "art-24",
+      "Artículo 24. Constitución y composición de las federaci"
     ]
   ],
   "acaecidas": [
@@ -181559,6 +181763,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de ordenación de los recursos acuático"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes técnicos de gestión."
     ]
   ],
   "acondicionar": [
@@ -185997,6 +186219,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-5",
+      "Artículo 5. De los destinatarios."
     ]
   ],
   "acosada": [
@@ -190207,6 +190435,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. De las declaraciones responsables."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes de los asociados."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos generales."
     ]
   ],
   "aconsejaran": [
@@ -191115,6 +191355,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-63",
       "Artículo 63. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-99",
+      "Artículo 99. Procedimiento de ingreso en los centros."
     ]
   ],
   "acometer": [
@@ -194171,6 +194417,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-16",
       "Artículo 16. Estructura y composición."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "activaciones": [
@@ -196599,6 +196851,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-37",
       "Artículo 37. Número máximo de capturas por pescador."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-41",
+      "Artículo 41. Efectos acumulativos."
     ]
   ],
   "acuses": [
@@ -197927,6 +198185,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-22",
       "Artículo 22. Iniciativas de desarrollo local e innovaci"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-17",
+      "Artículo 17. Juventud y Deporte."
     ]
   ],
   "acepto": [
@@ -199945,6 +200215,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-101",
+      "Artículo 101. Criterios de aplicación."
     ]
   ],
   "acopiados": [
@@ -200385,6 +200661,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-78",
       "Artículo 78. Infracciones por transacciones comerciales"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones en materia de transacciones c"
     ]
   ],
   "acoplar": [
@@ -202049,6 +202331,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Aceptación y renuncia de los cargos del pa"
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title3",
+      "art-12",
+      "Artículo 12. Aceptación y renuncia de los cargos del Pa"
     ]
   ],
   "aceptante": [
@@ -203319,6 +203607,108 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la actuación pública."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-18",
+      "Artículo 18. Instrumentos de planificación y gestión ac"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de elaboración."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido de los planes acústicos municipa"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-25",
+      "Artículo 25. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-34",
+      "Artículo 34. Certificados de aislamiento acústico."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-36",
+      "Artículo 36. Estudios acústicos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-38",
+      "Artículo 38. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-42",
+      "Artículo 42. Trabajos con empleo de maquinaria."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "acusticos": [
@@ -204047,6 +204437,96 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la actuación pública."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-8",
+      "Artículo 8. Medición y evaluación de ruidos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-18",
+      "Artículo 18. Instrumentos de planificación y gestión ac"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-21",
+      "Artículo 21. Objeto de los planes acústicos municipales"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de elaboración."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido de los planes acústicos municipa"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-25",
+      "Artículo 25. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-26",
+      "Artículo 26. Mapas acústicos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido de los mapas acústicos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-36",
+      "Artículo 36. Estudios acústicos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-41",
+      "Artículo 41. Efectos acumulativos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53",
+      "Artículo 53. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "aclaratorio": [
@@ -204117,6 +204597,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title3",
+      "art-10",
+      "Artículo 10. Libertad de pactos."
     ]
   ],
   "aceptarlas": [
@@ -204545,6 +205031,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-140",
       "Artículo 140. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "acusadora": [
@@ -205943,6 +206435,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Medición y evaluación de ruidos y vibracion"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-9",
+      "Artículo 9. Medición de vibraciones."
     ]
   ],
   "aceleradas": [
@@ -207657,6 +208155,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-16",
       "Artículo 16. Difusión de la investigación científica, d"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-22",
+      "Artículo 22. Juventud y Sociedad de la Información."
     ]
   ],
   "acondiciona": [
@@ -208393,6 +208897,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-40",
       "Artículo 40. SEIB-112."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-46",
+      "Artículo 46. Sistemas de alarma."
     ]
   ],
   "acontecida": [
@@ -208511,6 +209021,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-27",
       "Artículo 27. Del régimen de autorización de grandes est"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento de acceso."
     ]
   ],
   "acompasar": [
@@ -209463,6 +209979,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimiento básico de intervención."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-16",
+      "Artículo 16. Intervención."
     ]
   ],
   "acuosos": [
@@ -209689,6 +210211,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-32",
       "Artículo 32. Usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-69",
+      "Artículo 69. Objetivos."
     ]
   ],
   "acordaron": [
@@ -209789,6 +210323,42 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-18",
+      "Artículo 18. Instrumentos de planificación y gestión ac"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-29",
+      "Artículo 29. Declaración."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-31",
+      "Artículo 31. Vigencia."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "actuandose": [
@@ -211997,6 +212567,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-10",
       "Artículo 10. Denominación."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
     ]
   ],
   "acuiferas": [
@@ -212773,6 +213349,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2002, de 20 de may"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "acabarse": [
@@ -214131,6 +214713,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de consumidores especialmente pr"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección."
     ]
   ],
   "aciertos": [
@@ -215329,6 +215917,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title2",
+      "art-9",
+      "Artículo 9. Acogimiento familiar."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-93",
+      "Artículo 93. Promoción, selección y formación de famili"
     ]
   ],
   "aceptarian": [
@@ -215851,6 +216451,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-77",
+      "Artículo 77. Concepto y contenido."
     ]
   ],
   "accionara": [
@@ -216195,6 +216801,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas de conservación y recuperación."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-21",
+      "Artículo 21. Tenencia y transporte."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones especiales."
     ]
   ],
   "acidificadas": [
@@ -219575,6 +220199,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación."
     ]
   ],
   "acontecio": [
@@ -223075,6 +223705,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
     ]
   ],
   "acca": [
@@ -223205,6 +223841,22 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-33",
       "Artículo 33. Provisiones técnicas, margen de solvencia,"
+    ]
+  ],
+  "acered": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aceiteros": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

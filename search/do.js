@@ -6473,6 +6473,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "documentos": [
@@ -24189,6 +24195,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-86",
+      "Artículo 86. Ejercicio, duración y objetivos."
     ]
   ],
   "domingos": [
@@ -24731,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-74",
       "Artículo 74. Calificación y graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "domingo": [
@@ -25099,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-39",
       "Artículo 39. Sustitución del Alcalde."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-10",
+      "Artículo 10. Convocatoria."
     ]
   ],
   "domiciliario": [
@@ -36363,6 +36387,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Investigación domiciliaria."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones en materia de normalización, "
     ]
   ],
   "domiciliada": [
@@ -38083,6 +38113,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-12",
       "Artículo 12. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title3",
+      "art-32",
+      "Artículo 32. Formalización de actuaciones inspectoras."
     ]
   ],
   "doloso": [
@@ -57061,6 +57097,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-41",
       "Artículo 41. Principios generales."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "documentandose": [
@@ -59603,6 +59645,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas de acción positiva para la concili"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-15",
+      "Artículo 15. Situación de alerta atmosférica."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-23",
+      "Artículo 23. Control de las emisiones urbanas no indust"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title7",
+      "art-45",
+      "Artículo 45. Infracciones administrativas."
     ]
   ],
   "donantes": [
@@ -61257,6 +61317,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a un alojamiento adecuado."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-28",
+      "Artículo 28. Funcionamiento."
     ]
   ],
   "dor": [
@@ -66135,6 +66201,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-13",
       "Artículo 13. Formación."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-21",
+      "Artículo 21. Contrato-programa."
     ]
   ],
   "dominios": [
@@ -68469,6 +68541,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "dossier": [
@@ -72303,6 +72381,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-36",
       "Artículo 36. Servicios de capacitación sociolaboral."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "dolphin": [

@@ -2981,6 +2981,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-29",
       "Artículo 29. Cría de especies autóctonas."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-21",
+      "Artículo 21. Tenencia y transporte."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-29",
+      "Artículo 29. Repoblaciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-32",
+      "Artículo 32. Autorización y registro."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "iconograficos": [
@@ -3025,6 +3049,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-74",
       "Artículo 74. Exenciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "ica": [
@@ -3451,6 +3481,38 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-68",
       "Artículo 68. De la acuicultura."
+    ]
+  ],
+  "ictiologico": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-31",
+      "Artículo 31. Concepto."
+    ]
+  ],
+  "ictiogenico": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-31",
+      "Artículo 31. Concepto."
+    ]
+  ],
+  "ictiogenicas": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibiciones."
+    ]
+  ],
+  "ictiologicas": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibiciones."
     ]
   ]
 };

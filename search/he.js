@@ -11353,6 +11353,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "hermanos": [
@@ -16393,6 +16399,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-304",
       "Artículo 304."
+    ],
+    [
+      "BOE-A-2003-771",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos en caso de fallecimiento de uno d"
     ]
   ],
   "hermanas": [
@@ -19443,6 +19455,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "hembra": [
@@ -19601,6 +19619,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hertzianas": [

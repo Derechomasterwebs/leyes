@@ -35,6 +35,18 @@ window.BOE_SEARCH_SHARDS["nb"] = {
       "title4",
       "art-40",
       "Artículo 40. Condiciones acústicas de la edificación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-32",
+      "Artículo 32. Disposiciones generales."
     ]
   ]
 };

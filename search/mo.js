@@ -21929,6 +21929,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "monitorizacion": [
@@ -34651,6 +34657,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los consumidores"
     ]
   ],
   "motivadora": [
@@ -46239,6 +46251,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-22",
+      "Artículo 22. Patrimonio histórico-artístico de Santiago"
     ]
   ],
   "montana": [
@@ -57961,6 +57979,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-33",
       "Artículo 33. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title7",
+      "art-80",
+      "Artículo 80. Facultades de inspección."
     ]
   ],
   "montadas": [
@@ -65437,6 +65461,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Usos autorizables."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-32",
+      "Artículo 32. Planificación sectorial y protección integ"
     ]
   ],
   "moldes": [
@@ -76215,6 +76245,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "monoparental": [
@@ -79749,6 +79785,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-83",
       "Artículo 83. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "mostrasen": [
@@ -80423,6 +80465,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title2",
+      "art-9",
+      "Artículo 9. El Director Gerente del Centro."
     ]
   ],
   "molestia": [
@@ -80623,6 +80671,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-56",
       "Artículo 56. Sanciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-9",
+      "Artículo 9. Medición de vibraciones."
     ]
   ],
   "molestias": [
@@ -85015,6 +85069,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-22",
       "Artículo 22. Funciones del Consejo Catalán de la Movili"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-10",
+      "Artículo 10. Modelización de la calidad del aire ambien"
     ]
   ],
   "motivaria": [
@@ -87083,6 +87143,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-59",
+      "Artículo 59. Circunstancias modificativas."
     ]
   ],
   "moluscos": [
@@ -93677,6 +93743,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-25",
       "Artículo 25. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-86",
+      "Artículo 86. Ejercicio, duración y objetivos."
     ]
   ],
   "monitorizada": [
@@ -94503,6 +94575,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-46",
       "Artículo 46. Las islas."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-21",
+      "Artículo 21. El titular de la Consejería competente en "
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-26",
+      "Artículo 26. Los municipios."
     ]
   ],
   "monarquia": [
@@ -95471,6 +95555,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-16",
       "Artículo 16. Conservación del germoplasma."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-22",
+      "Artículo 22. Patrimonio histórico-artístico de Santiago"
     ]
   ],
   "molestar": [
@@ -96709,6 +96799,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones del Plan de Ordenación del Litora"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "molinos": [
@@ -96849,6 +96945,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "modelaciones": [
@@ -99095,6 +99203,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-68",
       "Artículo 68. Destrucción de cadáveres y subproductos."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones y prohibiciones."
     ]
   ],
   "moteles": [
@@ -99539,6 +99653,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "modesta": [
@@ -99587,6 +99707,78 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "montagut": [
@@ -99947,6 +100139,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-50",
+      "Artículo 50. Condiciones de circulación."
     ]
   ],
   "moverlos": [
@@ -99983,6 +100187,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "mordidos": [
@@ -103561,6 +103771,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2002-18534",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "movilice": [
@@ -104617,6 +104833,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "motivantes": [
@@ -104893,6 +105115,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-18",
+      "Artículo 18. Notificación obligatoria."
     ]
   ],
   "modali": [
@@ -105083,6 +105311,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-20",
       "Artículo 20. Vigilancia y control de animales potencial"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "motobomba": [
@@ -105759,6 +105993,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "moscardon": [
@@ -105775,6 +106015,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "monteagudo": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "morillo": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "moneva": [
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "monegrillo": [
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mojadia": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "moralina": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

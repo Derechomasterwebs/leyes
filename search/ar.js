@@ -10611,6 +10611,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-70",
       "Artículo 70. Responsables."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-6",
+      "Artículo 6. Miembros."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-11",
+      "Artículo 11. La junta general."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-13",
+      "Artículo 13. El capítulo."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-17",
+      "Artículo 17. Provisión de vacantes."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-32",
+      "Artículo 32. Convocatoria del proceso electoral."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho de sufragio."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-34",
+      "Artículo 34. Censo electoral."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-35",
+      "Artículo 35. Elección."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo."
     ]
   ],
   "armas": [
@@ -27851,6 +27905,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios generales."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-30",
+      "Artículo 30. Municipios."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-36",
+      "Artículo 36. Impugnación de las resoluciones de acceso "
     ]
   ],
   "aras": [
@@ -37831,6 +37897,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-32",
       "Artículo 32. Cuerpos y Escalas de Administración Especi"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-30",
+      "Artículo 30. Municipios."
     ]
   ],
   "arrendatario": [
@@ -40475,6 +40547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-33",
       "Artículo 33. Distribución de los recursos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas para favorecer la movilidad geográ"
     ]
   ],
   "armonizadas": [
@@ -41895,6 +41973,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "armonizada": [
@@ -46107,6 +46197,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones relativas a la movilidad geográfi"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-10",
+      "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-20",
+      "Artículo 20. La obtención de datos."
     ]
   ],
   "arquitectura": [
@@ -61609,6 +61711,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-48",
       "Artículo 48. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title2",
+      "art-6",
+      "Artículo 6. De la coordinación de acciones en materia d"
     ]
   ],
   "articulo138": [
@@ -72167,6 +72275,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencias del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
     ]
   ],
   "armonico": [
@@ -72709,6 +72823,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al libre y pleno desarrollo de la "
     ]
   ],
   "arroje": [
@@ -73523,6 +73643,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "arrastren": [
@@ -74301,6 +74427,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
     ]
   ],
   "arborea": [
@@ -90593,6 +90725,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-130",
       "Artículo 130. Liquidación de derechos económicos por dí"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-24",
+      "Artículo 24. Presas y escalas."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "arrendar": [
@@ -93315,6 +93465,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho de sufragio."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-36",
+      "Artículo 36. Administración electoral."
     ]
   ],
   "aritmeticamente": [
@@ -100037,6 +100199,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-29",
       "Artículo 29. Control individual."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "artificio": [
@@ -100925,6 +101093,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-12",
+      "Artículo 12. Reserva de admisión."
     ]
   ],
   "archivisticas": [
@@ -101373,6 +101547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-28",
       "Artículo 28. Órganos del Sistema."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-15",
+      "Artículo 15. Consejo de Archivos de Castilla-La Mancha."
     ]
   ],
   "archivisticos": [
@@ -108973,6 +109153,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Archivero o archivera."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal de los archivos públicos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-22",
+      "Artículo 22. Archivos centrales."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-23",
+      "Artículo 23. Archivos territoriales."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-30",
+      "Artículo 30. Municipios."
     ]
   ],
   "arriesgados": [
@@ -109277,6 +109481,78 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "arnes": [
@@ -110853,6 +111129,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de estética."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "arrancara": [
@@ -112039,6 +112321,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "arriate": [
@@ -115641,6 +115929,72 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "argente": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ardisa": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "argavieso": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "arguis": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "arribes": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "arganin": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

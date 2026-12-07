@@ -697,6 +697,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-42",
       "Artículo 42. Subvenciones y donaciones."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacidad para fundar."
     ]
   ],
   "globales": [

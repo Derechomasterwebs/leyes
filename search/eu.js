@@ -2887,6 +2887,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-707",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Servicio Andaluz de Empleo."
     ]
   ],
   "europeos": [
@@ -10979,6 +10985,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "eug": [
@@ -11083,6 +11101,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-44",
       "Artículo 44. Protección ante el consumo."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-14",
+      "Artículo 14. Inhalables y colas."
     ]
   ],
   "euglobinas": [

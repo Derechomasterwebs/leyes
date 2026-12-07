@@ -45505,6 +45505,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes técnicos de gestión."
     ]
   ],
   "existira": [
@@ -83725,6 +83731,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-49",
       "Artículo 49. Arrendamientos de bienes inmuebles por la "
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "extremos": [
@@ -124883,6 +124895,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-104",
       "Artículo 104. Clases de personal."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title4",
+      "art-30",
+      "Artículo 30. Disolución."
     ]
   ],
   "expondra": [
@@ -143453,6 +143471,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-35",
       "Artículo 35. Espectáculos ecuestres."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "examinarse": [
@@ -157645,6 +157669,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-40",
       "Artículo 40. Efectos."
+    ],
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación."
     ]
   ],
   "expuestas": [
@@ -161827,6 +161857,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2003-1415",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de la calificación."
     ]
   ],
   "extrajudicialmente": [
@@ -163061,6 +163097,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Licencia de caza."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title7",
+      "art-35",
+      "Artículo 35. Procedimientos administrativos."
     ]
   ],
   "extingan": [
@@ -165711,6 +165753,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-114",
       "Artículo 114. Suelo urbano consolidado y no consolidado"
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title6",
+      "art-75",
+      "Artículo 75. De los precios y de las ayudas a jóvenes a"
     ]
   ],
   "extinguida": [
@@ -175259,6 +175307,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-20",
       "Artículo 20. De la revocación de actos nulos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-36",
+      "Artículo 36. Impugnación de las resoluciones de acceso "
     ]
   ],
   "extremaran": [
@@ -186551,6 +186605,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-87",
       "Artículo 87. Licencias."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de consumidor y usuario."
     ]
   ],
   "eximir": [
@@ -188130,6 +188190,66 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen Presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2002-13250",
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
@@ -191125,6 +191245,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title4",
+      "art-41",
+      "Artículo 41. Clasificación geográfica."
     ]
   ],
   "extendiendose": [
@@ -193471,6 +193597,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-9",
       "Artículo 9. Redes públicas de distribución."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "expropiado": [
@@ -198335,6 +198467,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-49",
       "Artículo 49. Catálogo Regional de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentos de titularidad pública."
     ]
   ],
   "excluiran": [
@@ -199559,6 +199697,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-22",
+      "Artículo 22. Distancia entre pescadores."
     ]
   ],
   "extraiga": [
@@ -205509,6 +205653,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-88",
       "Artículo 88. Permuta de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-29",
+      "Artículo 29. El Plan de Estadística de la Comunidad Aut"
     ]
   ],
   "exacciones": [
@@ -215777,6 +215927,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title25",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-16",
+      "Artículo 16. Determinación y reclamaciones."
     ]
   ],
   "expulsada": [
@@ -227163,6 +227319,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-61",
       "Artículo 61. Infracciones en el dominio público."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-109",
+      "Artículo 109. Criterios generales de actuación y normat"
     ]
   ],
   "extendida": [
@@ -227657,6 +227819,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-36",
       "Artículo 36. Dimensiones mínimas."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-48",
+      "Artículo 48. Receta veterinaria."
     ]
   ],
   "exigirlos": [
@@ -232787,6 +232955,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-278",
       "Artículo 278. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-63",
+      "Artículo 63. Fase de evaluación."
     ]
   ],
   "expropiatorias": [
@@ -235317,6 +235491,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "exotermica": [
@@ -238069,6 +238249,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de riesgos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-101",
+      "Artículo 101. Criterios de aplicación."
     ]
   ],
   "exceden": [
@@ -239229,6 +239415,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-59",
       "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "expidiesen": [
@@ -247449,6 +247641,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-25",
       "Artículo 25. Consultas populares."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-8",
+      "Artículo 8. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-10",
+      "Artículo 10. Convocatoria."
     ]
   ],
   "extemporaneas": [
@@ -248425,6 +248629,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-27",
       "Artículo 27. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-29",
+      "Artículo 29. Finalidad y alcance general."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-104",
+      "Artículo 104. Valoración y selección de los solicitante"
     ]
   ],
   "exponiendose": [
@@ -250467,6 +250683,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-138",
       "Artículo 138. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "excesivas": [
@@ -255747,6 +255975,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "eximirla": [
@@ -257309,6 +257549,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-202",
       "Artículo 202. Obtención de los terrenos mediante exprop"
+    ],
+    [
+      "BOE-A-2003-1415",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la calificación."
+    ],
+    [
+      "BOE-A-2003-1415",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento expropiatorio."
     ]
   ],
   "expropiar": [
@@ -258201,6 +258453,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-26",
       "Artículo 26. Responsable solidario."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "exigentes": [
@@ -261853,6 +262111,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Creación, ampliación y recuperación."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-14",
+      "Artículo 14. Recuperación."
     ]
   ],
   "exteriormente": [
@@ -263051,6 +263315,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de colección museográfica."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "extensivos": [
@@ -267589,6 +267859,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title2",
+      "art-7",
+      "Artículo 7. Formas de constitución."
     ]
   ],
   "expresarlos": [
@@ -268627,6 +268903,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-16",
       "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-7",
+      "Artículo 7. Palomares, centros de cría, entrenamiento y"
     ]
   ],
   "extorsion": [
@@ -269573,6 +269855,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras y aprovechamientos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "extrapolar": [
@@ -270125,6 +270419,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-47",
       "Artículo 47. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "exteriorice": [
@@ -270825,6 +271125,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsabilidad extracontractual frente a "
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre reparación de daños."
     ]
   ],
   "exonerarse": [
@@ -272267,6 +272573,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-23",
       "Artículo 23. Explotación."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title6",
+      "art-51",
+      "Artículo 51. Creación y gestión del Registro de poblaci"
     ]
   ],
   "explotaran": [
@@ -280565,6 +280877,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-84",
       "Artículo 84. Selección de acogedores."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-76",
+      "Artículo 76. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-91",
+      "Artículo 91. Criterios de aplicación del acogimiento fa"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "extrapresupuestaria": [
@@ -284869,6 +285199,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-43",
       "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "excreciones": [
@@ -285111,6 +285447,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "exoticas": [
@@ -288573,6 +288915,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-23",
       "Artículo 23. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-31",
+      "Artículo 31. Publicaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "exterminio": [
@@ -292237,6 +292591,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-35",
       "Artículo 35. Los inspectores de consumo."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title3",
+      "art-31",
+      "Artículo 31. Personal inspector."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "exhortacion": [
@@ -297403,6 +297769,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-15",
       "Artículo 15. Reunión inicial."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-68",
+      "Artículo 68. Notificación de la resolución."
     ]
   ],
   "expropiadora": [
@@ -297913,6 +298285,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación del artículo 3 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-3",
+      "Artículo 3. Condición de regresado o regresada."
     ]
   ],
   "exhumadas": [
@@ -299589,6 +299967,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-48",
       "Artículo 48. Medicamentos."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-13",
+      "Artículo 13. Medicamentos estupefacientes y psicotropos"
     ]
   ],
   "excepcionalismo": [
@@ -299841,6 +300225,14 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Enfermos terminales."
+    ]
+  ],
+  "extrapenitenciarios": [
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-30",
+      "Artículo 30. Ámbito penitenciario y judicial."
     ]
   ]
 };

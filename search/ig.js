@@ -4083,6 +4083,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "iguale": [
@@ -10203,6 +10209,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-82",
       "Artículo 82. Autores."
+    ]
+  ],
+  "igries": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

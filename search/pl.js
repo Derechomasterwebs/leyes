@@ -17505,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Asociación de usuarios."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "planteadas": [
@@ -20783,6 +20789,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "planteara": [
@@ -28497,6 +28509,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. La Comisión Interdepartamental de Esta"
     ]
   ],
   "plenas": [
@@ -29165,6 +29183,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-49",
       "Artículo 49. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "pluralismo": [
@@ -47061,6 +47085,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-30",
       "Artículo 30. Plan general de ordenación piscícola de La"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-41",
+      "Artículo 41. Formación."
     ]
   ],
   "plenario": [
@@ -51451,6 +51481,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Planificación de actividades."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-16",
+      "Artículo 16. Juventud y Servicios Sociales."
     ]
   ],
   "pluviales": [
@@ -52475,6 +52511,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Las fuentes de energía renovables y la pla"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-31",
+      "Artículo 31. Formación y educación ambiental."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-3",
+      "Artículo 3. Planificación y programación de actuaciones"
     ]
   ],
   "planificador": [
@@ -55773,6 +55821,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan anual de actividades."
+    ],
+    [
+      "BOE-A-2003-707",
+      "title2",
+      "art-9",
+      "Artículo 9. La Dirección Gerencia."
     ]
   ],
   "plenipotenciarios": [
@@ -57415,6 +57469,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ],
   "pleon": [
@@ -58967,6 +59027,78 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "plumas": [
@@ -61521,6 +61653,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivo y finalidad."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-8",
+      "Artículo 8. Acuerdo de celebración."
     ]
   ],
   "pluvio": [
@@ -64801,6 +64939,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "pluridimensional": [
@@ -65017,6 +65161,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "planetario": [
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación."
+    ]
+  ],
+  "plenaintegracion": [
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-100",
+      "Artículo 100. Contenido."
     ]
   ]
 };

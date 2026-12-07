@@ -391,6 +391,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-5700",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
     ]
   ],
   "odio": [

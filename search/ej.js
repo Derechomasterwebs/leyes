@@ -11777,6 +11777,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-22",
       "Artículo 22. De las atribuciones del Consejo de Gobiern"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes de saneamiento y mejora de la calid"
     ]
   ],
   "ejecuta": [
@@ -25917,6 +25923,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la educación y formación."
     ]
   ],
   "ejercerla": [
@@ -32431,6 +32443,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-22",
+      "Artículo 22. La Delegación del Gobierno de la Junta de "
     ]
   ],
   "ejecutoriedad": [
@@ -38305,6 +38323,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-16",
       "Artículo 16. Modalidades de intervención."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-65",
+      "Artículo 65. Comisiones de Valoración."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-13",
+      "Artículo 13. Juventud y Empleo."
     ]
   ],
   "ejecutase": [
@@ -43431,6 +43461,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-34",
       "Artículo 34. Facultades de la inspección."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al libre y pleno desarrollo de la "
     ]
   ],
   "ejercerlo": [
@@ -45101,6 +45137,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-125",
       "Artículo 125. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-43",
+      "Artículo 43. Sanciones accesorias."
     ]
   ],
   "ejercientes": [
@@ -46877,6 +46919,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-45",
       "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "ejercitasen": [
@@ -54393,6 +54453,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "ejer": [
@@ -54589,6 +54661,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-113",
       "Artículo 113. Investigación, desarrollo e innovación en"
+    ]
+  ],
+  "ejulve": [
+    [
+      "BOE-A-2002-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

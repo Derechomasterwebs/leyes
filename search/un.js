@@ -19139,6 +19139,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "unanimidad": [
@@ -39277,6 +39283,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-62",
       "Artículo 62. Reversión de terrenos e instalaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho a las relaciones familiares, inter"
     ]
   ],
   "unificadas": [
@@ -40899,6 +40911,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-13",
       "Artículo 13. Nombramiento de los Consejeros del Consejo"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-10",
+      "Artículo 10. Unión de asociaciones."
     ]
   ],
   "unificadora": [
@@ -44487,6 +44505,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-46",
       "Artículo 46. Aprobación y modificación de los estatutos"
+    ]
+  ],
+  "uncastillo": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "undues": [
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

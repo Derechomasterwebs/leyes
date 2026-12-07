@@ -8799,6 +8799,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-72",
       "Artículo 72. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title7",
+      "art-35",
+      "Artículo 35. Procedimientos administrativos."
     ]
   ],
   "tramos": [
@@ -56649,6 +56655,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-63",
       "Artículo 63. Caducidad del expediente."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-22",
+      "Artículo 22. Extinción oficial de la enfermedad."
     ]
   ],
   "transcurridos": [
@@ -58075,6 +58087,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-66",
       "Artículo 66. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title3",
+      "art-9",
+      "Artículo 9. Prestación económica."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
     ]
   ],
   "transmisibles": [
@@ -75425,6 +75449,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico especial y símbolos."
     ]
   ],
   "transitar": [
@@ -86739,6 +86769,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title6",
+      "art-39",
+      "Artículo 39. Colaboración y coordinación."
     ]
   ],
   "transcripcion": [
@@ -97853,6 +97889,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-52",
       "Artículo 52. Solicitantes."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-12",
+      "Artículo 12. Colaboración con los Servicios Veterinario"
     ]
   ],
   "tratados": [
@@ -99135,6 +99177,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "transfiera": [
@@ -102071,6 +102119,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-15-2",
       "Artículo 15. Recursos económicos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title4",
+      "art-46",
+      "Artículo 46. Transferencia de instalaciones juveniles."
     ]
   ],
   "transitorias": [
@@ -120637,6 +120691,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Clases y efectos de fusión."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-46",
+      "Artículo 46. Plazos."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "transformarlo": [
@@ -133447,6 +133513,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-5",
+      "Artículo 5. De los destinatarios."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "traductores": [
@@ -137301,6 +137379,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones a la venta y consumo de tabaco"
     ]
   ],
   "transmite": [
@@ -139833,6 +139917,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-51",
       "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación."
     ]
   ],
   "transfronterizo": [
@@ -140345,6 +140435,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "trasbordo": [
@@ -146671,6 +146767,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-47",
       "Artículo 47. Control de ruidos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-52",
+      "Artículo 52. Control de ruidos."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-13",
+      "Artículo 13. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-28",
+      "Artículo 28. Conservación y custodia de la información "
     ]
   ],
   "tramitador": [
@@ -149299,6 +149413,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos para acceder al cargo."
+    ],
+    [
+      "BOE-A-2003-707",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza del Servicio Andaluz de"
     ]
   ],
   "traspasada": [
@@ -149617,6 +149737,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2002-25141",
+      "title1",
+      "art-3",
+      "Artículo 3. Condición de regresado o regresada."
     ]
   ],
   "transmitidas": [
@@ -156281,6 +156407,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-45",
+      "Artículo 45. Servicio público nocturno de limpieza y re"
     ]
   ],
   "trajera": [
@@ -160287,6 +160419,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-12",
       "Artículo 12. Relaciones de los Senadores con las Cortes"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-64",
+      "Artículo 64. Sanciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-46",
+      "Artículo 46. Deber de comunicación y denuncia."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title9",
+      "art-145",
+      "Artículo 145. Graduación de las sanciones."
     ]
   ],
   "transforman": [
@@ -160433,6 +160583,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "transmitirlos": [
@@ -162277,6 +162433,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2003-707",
+      "title3",
+      "art-14",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "transcurrieran": [
@@ -167339,6 +167501,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-33",
       "Artículo 33. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-42",
+      "Artículo 42. Trabajos con empleo de maquinaria."
     ]
   ],
   "transcritas": [
@@ -167825,6 +167993,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de igualdad de oportunidades."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-86",
+      "Artículo 86. Ejercicio, duración y objetivos."
     ]
   ],
   "trb": [
@@ -173051,6 +173225,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Comunicación e Información."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-18",
+      "Artículo 18. Relaciones entre las Administraciones Públ"
     ]
   ],
   "trabado": [
@@ -173179,6 +173359,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-22",
+      "Artículo 22. Distancia entre pescadores."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "trabar": [
@@ -175091,6 +175283,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-93",
       "Artículo 93. Escisión."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title7",
+      "art-129",
+      "Artículo 129. Colaboración interadministrativa y traspa"
     ]
   ],
   "transcurrieron": [
@@ -177743,6 +177941,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-48",
       "Artículo 48. Condiciones de sacrificio de los animales "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "traduzca": [
@@ -180585,6 +180789,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-47",
       "Artículo 47. Obtención de imágenes en visita pública."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "trifasico": [
@@ -187127,6 +187337,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "trasformacion": [
@@ -188403,6 +188619,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Emisión de los certificados de conformidad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "troqueladas": [
@@ -189087,6 +189309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones en materia de normalización, "
     ]
   ],
   "trama": [
@@ -190817,6 +191045,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-73",
       "Artículo 73. Suspensión."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones en materia de protección de l"
     ]
   ],
   "transferibles": [
@@ -191245,6 +191479,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Ley de transferencias."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistema de control integrado de la contami"
     ]
   ],
   "transformara": [
@@ -201413,6 +201653,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-102",
       "Artículo 102. Menores con características, circunstanci"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-63",
+      "Artículo 63. Fase de evaluación."
     ]
   ],
   "trauma": [
@@ -202013,6 +202259,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "tratarles": [
@@ -202837,6 +203089,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "troposfera": [
@@ -203409,6 +203667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribución competencial."
     ]
   ],
   "transijan": [
@@ -207371,6 +207635,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tro": [
@@ -208281,6 +208551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Normas especiales para sistemas ferroviari"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "tranviarios": [
@@ -212921,6 +213197,38 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "transfiriendole": [
+    [
+      "BOE-A-2003-1495",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ]
+  ],
+  "tramacastiel": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "trasmiera": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "trabanca": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

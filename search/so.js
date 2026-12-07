@@ -19425,6 +19425,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos para la obtención de la licenci"
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title1",
+      "art-6",
+      "Artículo 6. Atribuciones de carácter excepcional."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-28",
+      "Artículo 28. El voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-31",
+      "Artículo 31. Colaboración e información."
     ]
   ],
   "solidos": [
@@ -34433,6 +34451,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-17",
       "Artículo 17. Modalidades de cesión y adjudicación."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title2",
+      "art-17",
+      "Artículo 17. Formación de las Mesas electorales."
     ]
   ],
   "solicitada": [
@@ -53719,6 +53743,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-43",
       "Artículo 43. Planes Técnicos de Caza."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "solidaridad": [
@@ -64735,6 +64765,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
     ]
   ],
   "someterla": [
@@ -71555,6 +71591,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-114",
       "Artículo 114. Auditoría de cuentas en las sociedades co"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "sobrepase": [
@@ -79957,6 +79999,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "solicitase": [
@@ -80909,6 +80957,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento y plazos."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "solar": [
@@ -84305,6 +84359,84 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-8",
+      "Artículo 8. Medición y evaluación de ruidos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-12",
+      "Artículo 12. Niveles sonoros en el ambiente exterior."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-13",
+      "Artículo 13. Niveles sonoros en el ambiente interior."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-16",
+      "Artículo 16. Objeto."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-21",
+      "Artículo 21. Objeto de los planes acústicos municipales"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-40",
+      "Artículo 40. Locales al aire libre."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-44",
+      "Artículo 44. Carga y descarga."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-45",
+      "Artículo 45. Servicio público nocturno de limpieza y re"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones."
     ]
   ],
   "soja": [
@@ -84891,6 +85023,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "solidarios": [
@@ -91751,6 +91889,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-96",
+      "Artículo 96. Criterios de aplicación del acogimiento re"
     ]
   ],
   "societario": [
@@ -93817,6 +93967,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-26",
+      "Artículo 26. Los municipios."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title3",
+      "art-36",
+      "Artículo 36. Los Servicios de Prevención y Extinción de"
     ]
   ],
   "sod": [
@@ -94157,6 +94319,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios sobre la implantación de titulaci"
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sobrepresiones": [
@@ -97595,6 +97763,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. El Instituto de Estadística de La Rioja."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "sobrevenir": [
@@ -98245,6 +98419,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "sol": [
@@ -98853,6 +99033,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-18",
+      "Artículo 18. Tamaños, épocas y período de pesca."
     ]
   ],
   "solemnidades": [
@@ -100163,6 +100355,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Ejercicio de la Participación."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title4",
+      "art-25",
+      "Artículo 25. Naturaleza."
     ]
   ],
   "sordociegas": [
@@ -102317,6 +102515,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-54",
       "Artículo 54. Órganos de la Generalidad competentes para"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53",
+      "Artículo 53. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title2",
+      "art-10",
+      "Artículo 10. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones generales de las empresas dist"
     ]
   ],
   "solapa": [
@@ -106745,6 +106967,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "socioeducativas": [
@@ -112747,6 +112975,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la actuación pública."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-26",
+      "Artículo 26. Mapas acústicos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido de los mapas acústicos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-35",
+      "Artículo 35. Condiciones generales."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-36",
+      "Artículo 36. Estudios acústicos."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-46",
+      "Artículo 46. Sistemas de alarma."
     ]
   ],
   "soportarlos": [
@@ -113201,6 +113477,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-12",
+      "Artículo 12. Niveles sonoros en el ambiente exterior."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-22",
+      "Artículo 22. Supuestos de elaboración."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-39",
+      "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-50",
+      "Artículo 50. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "socioculturales": [
@@ -113965,6 +114277,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
     ]
   ],
   "solados": [
@@ -115079,6 +115397,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-55",
       "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "someterlos": [
@@ -116109,6 +116433,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-27",
       "Artículo 27. Autorizaciones para el acondicionamiento, "
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-87",
+      "Artículo 87. De la guarda voluntaria."
     ]
   ],
   "sobreinjertado": [
@@ -116663,6 +116993,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-41",
       "Artículo 41. Declaración oficial de enfermedad."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-14",
+      "Artículo 14. Detención, aislamiento y observación de lo"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-20",
+      "Artículo 20. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-42",
+      "Artículo 42. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title9",
+      "art-57",
+      "Artículo 57. Competencias de los Inspectores Veterinari"
     ]
   ],
   "so2": [
@@ -117983,6 +118349,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-67",
       "Artículo 67. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-13",
+      "Artículo 13. Animales indocumentados."
     ]
   ],
   "sobreesfuerzos": [
@@ -118543,6 +118915,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-92",
       "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-64",
+      "Artículo 64. Ocupación de piezas."
     ]
   ],
   "solipedos": [
@@ -120103,6 +120481,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "sobreembalajes": [
@@ -120687,6 +121071,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "solubles": [
@@ -120845,6 +121235,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2002-19378",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "solicitaciones": [
@@ -122255,6 +122651,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-49",
       "Artículo 49. De la tutela de las personas mayores."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-19",
+      "Artículo 19. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "sometiera": [
@@ -124319,6 +124733,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-39",
       "Artículo 39. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "socorristas": [
@@ -124535,6 +124955,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-40",
       "Artículo 40. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "sobresale": [
@@ -124705,6 +125131,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-60",
       "Artículo 60. Tratamiento fiscal de las parejas estables"
+    ],
+    [
+      "BOE-A-2003-771",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos en caso de fallecimiento de uno d"
     ]
   ],
   "sobrinos": [
@@ -129067,6 +129499,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-23",
       "Artículo 23. Políticas sociales."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-16",
+      "Artículo 16. Juventud y Servicios Sociales."
     ]
   ],
   "sobrevivido": [
@@ -129739,6 +130177,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-46",
       "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la educación."
     ]
   ],
   "socioambientalmente": [
@@ -130429,6 +130873,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-83",
       "Artículo 83. Principios de actuación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "socioeductivas": [
@@ -131889,6 +132339,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "sotillos": [
@@ -132013,6 +132469,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-10",
+      "Artículo 10. Aparatos de medición."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "sonico": [
@@ -132135,6 +132603,46 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "sotonera": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "somo": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "sojerra": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "somoga": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "sobradillo": [
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

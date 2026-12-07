@@ -33739,6 +33739,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-107",
+      "Artículo 107. Apoyo post-adopción."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-115",
+      "Artículo 115. Actuaciones de apoyo post-medida y de seg"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title6",
+      "art-125",
+      "Artículo 125. Competencias de la Administración de la C"
     ]
   ],
   "porciones": [
@@ -49873,6 +49891,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-81",
       "Artículo 81. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los productos, bienes y servi"
     ]
   ],
   "posibilitando": [
@@ -52111,6 +52135,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-118",
       "Artículo 118. Coordinación interadministrativa."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-27",
+      "Artículo 27. Consulta de los resultados específicos."
     ]
   ],
   "portados": [
@@ -65070,6 +65100,66 @@ window.BOE_SEARCH_SHARDS["po"] = {
     ],
     [
       "BOE-A-2003-1494",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-24536",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-24537",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-23926",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-23927",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-20475",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-17588",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-17492",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2002-13250",
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
@@ -81163,6 +81253,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-129",
       "Artículo 129. Usos industriales."
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "porcentuales": [
@@ -82607,6 +82703,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-27",
       "Artículo 27. Del régimen de autorización de grandes est"
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "postor": [
@@ -90053,6 +90155,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-53",
       "Artículo 53. Inspección, vigilancia y control."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuación inspectora."
     ]
   ],
   "portugues": [
@@ -94071,6 +94179,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas de acción positiva en favor de la "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-26",
+      "Artículo 26. De la integración social."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
     ]
   ],
   "potencialmente": [
@@ -104841,6 +104967,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen urbanístico de los cementerios."
     ]
   ],
   "pocas": [
@@ -106681,6 +106813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
     ]
   ],
   "poblados": [
@@ -114929,6 +115067,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de la madre."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-5",
+      "Artículo 5. De los destinatarios."
     ]
   ],
   "pospondra": [
@@ -116225,6 +116369,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-16",
+      "Artículo 16. Juego patológico."
     ]
   ],
   "postcombustion": [
@@ -118489,6 +118639,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-13",
       "Artículo 13. Formación."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-20-bis",
+      "Artículo 20 bis. Personas en formación."
     ]
   ],
   "poseia": [
@@ -118921,6 +119077,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones leves."
     ]
   ],
   "poniendolas": [
@@ -119195,6 +119357,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Prevención y protección integral contra cu"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "ponerle": [
@@ -120973,6 +121141,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-40",
       "Artículo 40. Apertura de botiquines farmacéuticos."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "postergara": [
@@ -122101,6 +122275,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title6",
+      "art-51",
+      "Artículo 51. Creación y gestión del Registro de poblaci"
     ]
   ],
   "portarlas": [
@@ -124401,6 +124581,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones prioritarias."
     ]
   ],
   "pocos": [
@@ -124463,6 +124649,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "porteadora": [
@@ -124769,6 +124961,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-18",
       "Artículo 18. Promoción de actividades feriales en el se"
+    ],
+    [
+      "BOE-A-2002-9246",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "polilla": [
@@ -126947,6 +127145,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-31",
       "Artículo 31. Docencia y formación continuada."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-33",
+      "Artículo 33. La formación."
     ]
   ],
   "potenciadores": [
@@ -130837,6 +131041,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-24",
       "Artículo 24. Publicaciones y audiovisuales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-31",
+      "Artículo 31. Publicaciones."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "postproduccion": [
@@ -131567,6 +131783,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2002-17491",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "postulen": [
@@ -131839,6 +132061,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Plan rector de uso y gestión."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title5",
+      "art-119",
+      "Artículo 119. Criterios generales para la ejecución de "
     ]
   ],
   "pompas": [
@@ -132263,6 +132491,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-81",
       "Artículo 81. Protección de la infancia y la juventud."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-30",
+      "Artículo 30. Establecimientos y espectáculos públicos."
     ]
   ],
   "podcast": [
@@ -132459,6 +132693,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-56",
       "Artículo 56. Guarda jurado de caza."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "poseyesen": [
@@ -135937,6 +136177,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "polopos": [
@@ -136161,6 +136407,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-86",
+      "Artículo 86. Ejercicio, duración y objetivos."
     ]
   ],
   "pomos": [
@@ -138063,6 +138315,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Quejas."
+    ],
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "posologico": [
@@ -138843,6 +139101,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "poblarlas": [
@@ -138999,6 +139263,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "polvorientos": [
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "postvacunal": [
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-24",
+      "Artículo 24. Establecimiento de campañas de vacunación "
+    ]
+  ],
+  "polarizadas": [
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-26",
+      "Artículo 26. Métodos, instrumentos y artes permitidos."
     ]
   ]
 };

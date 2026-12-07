@@ -9961,6 +9961,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-8",
       "Artículo 8. Prioridades sociales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-15",
+      "Artículo 15. Juventud y Educación."
     ]
   ],
   "etilico": [
@@ -12523,6 +12535,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-77",
       "Artículo 77. Cooperativas de bienestar social."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la cultura y al ocio."
     ]
   ],
   "etnicidad": [
@@ -15347,6 +15365,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "etologia": [
@@ -15621,6 +15645,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del Parque."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title2",
+      "art-16",
+      "Artículo 16. Planes de acción para el mantenimiento de "
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title3",
+      "art-21",
+      "Artículo 21. Juventud y Medio Rural."
     ]
   ],
   "etcs": [
@@ -17297,6 +17333,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-30",
       "Artículo 30. Agrupaciones zoológicas de animales de fau"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de explotación de los animales"
     ]
   ],
   "etnografica": [

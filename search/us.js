@@ -2345,6 +2345,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-200",
       "Artículo 200. Avales de la Administración General."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los productos, bienes y servi"
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-7",
+      "Artículo 7. Denominación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-32",
+      "Artículo 32. Medios audiovisuales, de telecomunicacione"
     ]
   ],
   "uso": [
@@ -8253,6 +8271,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "usufructo": [
@@ -14977,6 +15001,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-36",
       "Artículo 36. Accesos."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-6",
+      "Artículo 6. Miembros."
     ]
   ],
   "usufructuarias": [
@@ -16737,6 +16767,22 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title12",
       "art-160",
       "Artículo 160. Infracciones muy graves."
+    ]
+  ],
+  "used": [
+    [
+      "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "usgo": [
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ]
 };

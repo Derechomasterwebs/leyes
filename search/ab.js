@@ -23255,6 +23255,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-101",
       "Artículo 101. Facultades de los órganos de representaci"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "abarca": [
@@ -32493,6 +32505,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de malos tratos."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos básicos de los consumidores y usua"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-11",
+      "Artículo 11. Cláusulas generales."
     ]
   ],
   "absolutos": [
@@ -46407,6 +46431,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Levantamiento de la confidencialidad en cu"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "abstendra": [
@@ -52767,6 +52803,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-8",
+      "Artículo 8. Continuidad del suministro."
     ]
   ],
   "abastezca": [
@@ -53407,6 +53449,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-24",
       "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-24",
+      "Artículo 24. Presas y escalas."
     ]
   ],
   "abonasen": [
@@ -53875,6 +53923,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
     ]
   ],
   "abastecimientos": [
@@ -54889,6 +54943,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Clases de ayudas."
+    ],
+    [
+      "BOE-A-2002-24156",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones básicas."
     ]
   ],
   "abogadas": [
@@ -56109,6 +56169,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-93",
       "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "abertura": [
@@ -57969,6 +58035,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-13",
+      "Artículo 13. Medicamentos estupefacientes y psicotropos"
     ]
   ],
   "abanico": [
@@ -59265,6 +59337,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-52",
       "Artículo 52. Objetivos de la política de suelos."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-28",
+      "Artículo 28. Absorción de otras entidades."
     ]
   ],
   "abandonaron": [
@@ -60105,6 +60183,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-50",
       "Artículo 50. Servicios complementarios de la enseñanza."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title10",
+      "art-60",
+      "Artículo 60. Investigación, Experimentación y Especiali"
     ]
   ],
   "abastecer": [
@@ -64185,6 +64269,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-81",
       "Artículo 81. Escenarios presupuestarios plurianuales."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title4",
+      "art-30",
+      "Artículo 30. Investigación y desarrollo científico y té"
     ]
   ],
   "abortos": [
@@ -64893,6 +64983,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Forma de ejercicio de la participación inst"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-39",
+      "Artículo 39. Planificación regional y local."
     ]
   ],
   "abundantemente": [
@@ -67039,6 +67135,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-93",
       "Artículo 93. Escisión."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "abonarseles": [
@@ -69527,6 +69629,22 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ababuj": [
+    [
+      "BOE-A-2003-6600",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "abraedo": [
+    [
+      "BOE-A-2002-23344",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y ámbito territorial."
     ]
   ]
 };

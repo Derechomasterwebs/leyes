@@ -20695,6 +20695,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. La Biblioteca de Navarra."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "educador": [
@@ -21015,6 +21021,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-115",
       "Artículo 115. Finalidades."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "educadores": [
@@ -21569,6 +21581,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-26",
       "Artículo 26. Programas de formación."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
     ]
   ],
   "ede": [
@@ -25019,6 +25055,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. Información contenida en el Mapa Agronómic"
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title3",
+      "art-40",
+      "Artículo 40. Composición."
     ]
   ],
   "edaficas": [
@@ -25563,6 +25605,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-6",
       "Artículo 6. Información y sensibilización social."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "edifact": [
@@ -26459,6 +26507,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "edic": [
@@ -27019,6 +27085,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-84",
       "Artículo 84. Selección de acogedores."
+    ],
+    [
+      "BOE-A-2002-20197",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "edulcorado": [

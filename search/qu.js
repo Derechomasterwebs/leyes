@@ -6621,6 +6621,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title11",
+      "art-64",
+      "Artículo 64. Indemnizaciones."
     ]
   ],
   "quedara": [
@@ -10453,6 +10459,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-53",
+      "Artículo 53. De los requisitos específicos de las forma"
     ]
   ],
   "quorum": [
@@ -17999,6 +18011,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Plan General Estratégico de Ciencia y Tecno"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes periódicos sobre la situación de "
     ]
   ],
   "quintos": [
@@ -30321,6 +30339,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-50",
       "Artículo 50. Sanciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-41",
+      "Artículo 41. Sanciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title8",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "quincena": [
@@ -31138,6 +31168,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
     ],
     [
       "BOE-A-2003-2102",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -35949,6 +35985,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-35",
       "Artículo 35. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title8",
+      "art-38",
+      "Artículo 38. Certificados de denominación."
     ]
   ],
   "quo": [
@@ -36319,6 +36361,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-42",
+      "Artículo 42. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "quebrantaren": [
@@ -37983,6 +38031,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsables de la percepción de las tasas."
     ]
   ],
   "quebrantase": [
@@ -38349,6 +38403,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-124",
       "Artículo 124. Usos para vivienda."
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "quina": [
@@ -39257,6 +39317,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "quicena": [
+    [
+      "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

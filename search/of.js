@@ -29121,6 +29121,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad de las estadísticas oficiales."
     ]
   ],
   "ofrecerla": [

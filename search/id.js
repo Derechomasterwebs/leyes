@@ -15327,6 +15327,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a la información y a la libertad de"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-33",
+      "Artículo 33. Publicidad."
     ]
   ],
   "identificarse": [
@@ -21035,6 +21041,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Del respeto a la intimidad."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title2",
+      "art-10",
+      "Artículo 10. Del respeto a la intimidad."
+    ],
+    [
+      "BOE-A-2002-15544",
+      "title5",
+      "art-70",
+      "Artículo 70. De las características de los consejos pro"
     ]
   ],
   "idae": [
@@ -32761,6 +32779,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la libertad ideológica, religiosa"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la libertad ideológica y de cree"
     ]
   ],
   "ideologia": [
@@ -33627,6 +33651,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title3",
+      "art-40",
+      "Artículo 40. Plazos de acceso a la documentación."
     ]
   ],
   "identificarlas": [
@@ -35115,6 +35145,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2003-613",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "identificaron": [
@@ -35815,6 +35851,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title3",
+      "art-17",
+      "Artículo 17. El Plan de Estadística de las Illes Balear"
     ]
   ],
   "identificadora": [

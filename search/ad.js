@@ -8215,6 +8215,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-38",
       "Artículo 38. Tramitación y discrepancias en afectacione"
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title3",
+      "art-16",
+      "Artículo 16. Coordinación con el patrimonio de la Comun"
     ]
   ],
   "administrativas": [
@@ -43445,6 +43451,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-29",
+      "Artículo 29. Repoblaciones."
     ]
   ],
   "adicion": [
@@ -54327,6 +54339,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-19",
       "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-3",
+      "Artículo 3. Estatutos."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title4",
+      "art-26",
+      "Artículo 26. Estatutos."
     ]
   ],
   "adquiridos": [
@@ -57919,6 +57943,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso común, prioritario y específico."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-80",
+      "Artículo 80. Criterios de aplicación."
     ]
   ],
   "adscritas": [
@@ -73731,6 +73761,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-31",
+      "Artículo 31. Liquidación."
     ]
   ],
   "adjudicacion": [
@@ -91959,6 +91995,66 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-5",
+      "Artículo 5. De los destinatarios."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas generales en materia de reducción d"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbitos prioritarios."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-17",
+      "Artículo 17. Otros trastornos adictivos."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-32",
+      "Artículo 32. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title5",
+      "art-39",
+      "Artículo 39. Del Observatorio Regional sobre drogodepen"
     ]
   ],
   "adquieren": [
@@ -101447,6 +101543,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-15",
       "Artículo 15. Arbitraje."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title2",
+      "art-28",
+      "Artículo 28. Arbitraje y sistemas de resolución extraju"
     ]
   ],
   "adecue": [
@@ -103803,6 +103905,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-63",
       "Artículo 63. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title5",
+      "art-61",
+      "Artículo 61. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "adscribir": [
@@ -111587,6 +111695,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-47",
       "Artículo 47. Las infracciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-52",
+      "Artículo 52. Libro de Registro de Tratamientos."
     ]
   ],
   "adaptan": [
@@ -112319,6 +112433,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-84",
       "Artículo 84. Enajenación de parcelas inedificables y fi"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-45",
+      "Artículo 45. Multas coercitivas."
     ]
   ],
   "adjudicatarias": [
@@ -125177,6 +125297,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-45",
       "Artículo 45. Información a los Consejeros Generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos."
     ]
   ],
   "admitieran": [
@@ -126557,6 +126683,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-49",
       "Artículo 49. Condiciones."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencias y estructura."
     ]
   ],
   "adjudicandose": [
@@ -133409,6 +133541,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-104",
+      "Artículo 104. Valoración y selección de los solicitante"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title8",
+      "art-137",
+      "Artículo 137. Registro de Atención y Protección a la In"
     ]
   ],
   "adecuen": [
@@ -137011,6 +137155,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento y plazos."
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "adjuntado": [
@@ -142025,6 +142175,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-40",
       "Artículo 40. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-17",
+      "Artículo 17. Otros trastornos adictivos."
     ]
   ],
   "adolezcan": [
@@ -157419,6 +157575,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-26-bis",
       "Artículo 26 bis. Locales de apuestas deportivas."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-19",
+      "Artículo 19. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-27",
+      "Artículo 27. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-30",
+      "Artículo 30. Ámbito penitenciario y judicial."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-31",
+      "Artículo 31. Ámbito laboral."
     ]
   ],
   "adictivo": [
@@ -157625,6 +157817,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-16",
+      "Artículo 16. Juego patológico."
     ]
   ],
   "adhesiva": [
@@ -157927,6 +158131,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-16",
+      "Artículo 16. Juego patológico."
     ]
   ],
   "adr": [
@@ -162749,6 +162959,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-76",
+      "Artículo 76. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2002-16661",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "adverbios": [
@@ -163771,6 +163999,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas generales en materia de reducción d"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación para la salud."
     ]
   ],
   "administrando": [
@@ -164433,6 +164673,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "adelantado": [
@@ -166683,6 +166929,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title8",
+      "art-137",
+      "Artículo 137. Registro de Atención y Protección a la In"
     ]
   ],
   "administrada": [
@@ -166889,6 +167141,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-47",
       "Artículo 47. Prestación económica única por daños y sec"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title8",
+      "art-52",
+      "Artículo 52. Libro de Registro de Tratamientos."
     ]
   ],
   "adeudara": [
@@ -167463,6 +167721,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-77",
       "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones por alteración, adulteración "
     ]
   ],
   "adop": [
@@ -172125,6 +172389,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-61",
       "Artículo 61. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2003-912",
+      "title4",
+      "art-43",
+      "Artículo 43. Sanciones accesorias."
     ]
   ],
   "admitirla": [
@@ -175139,6 +175409,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-102",
+      "Artículo 102. La actuación administrativa."
     ]
   ],
   "adventistas": [
@@ -180391,6 +180673,14 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Acuerdos de la asamblea general."
+    ]
+  ],
+  "administracionde": [
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-19",
+      "Artículo 19. Régimen jurídico del personal."
     ]
   ]
 };

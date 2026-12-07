@@ -33603,6 +33603,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Reanillado, pérdida de la anilla de nido o "
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
     ]
   ],
   "paulatina": [
@@ -49719,6 +49725,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-21",
+      "Artículo 21. Contrato-programa."
     ]
   ],
   "parientes": [
@@ -60189,6 +60201,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-7",
       "Artículo 7. Regulación de la convivencia."
+    ],
+    [
+      "BOE-A-2003-1495",
+      "title4",
+      "art-19",
+      "Artículo 19. Régimen jurídico del personal."
     ]
   ],
   "pactaran": [
@@ -64563,6 +64581,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2002-10908",
+      "title2",
+      "art-5",
+      "Artículo 5. Calidad del suministro eléctrico."
     ]
   ],
   "paliativos": [
@@ -72949,6 +72973,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Distribución entre las islas."
+    ],
+    [
+      "BOE-A-2002-11487",
+      "title6",
+      "art-51",
+      "Artículo 51. Creación y gestión del Registro de poblaci"
     ]
   ],
   "participando": [
@@ -102879,6 +102909,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-11",
+      "Artículo 11. La junta general."
     ]
   ],
   "parametro": [
@@ -110427,6 +110463,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-39",
       "Artículo 39. Autocontratación."
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-17",
+      "Artículo 17. Sistema de Gestión de Documentos e integra"
+    ],
+    [
+      "BOE-A-2002-24540",
+      "title2",
+      "art-28",
+      "Artículo 28. Entidades que integran los Subsistemas."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title5",
+      "art-26",
+      "Artículo 26. Autocontratación."
     ]
   ],
   "patriotica": [
@@ -118883,6 +118937,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Identificación de los animales de compañía"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title3",
+      "art-8",
+      "Artículo 8. Componentes."
     ]
   ],
   "padecen": [
@@ -127789,6 +127849,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos del personal de las empresas de"
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-16",
+      "Artículo 16. Juego patológico."
     ]
   ],
   "participasen": [
@@ -129029,6 +129095,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos."
     ]
   ],
   "padronal": [
@@ -130451,6 +130523,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección jurídica."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos generales."
     ]
   ],
   "padecido": [
@@ -131169,6 +131247,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-13",
+      "Artículo 13. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-14",
+      "Artículo 14. Detención, aislamiento y observación de lo"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-19",
+      "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-41",
+      "Artículo 41. Ordenación."
     ]
   ],
   "particularidad": [
@@ -140957,6 +141059,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title6",
+      "art-35",
+      "Artículo 35. Concepto."
     ]
   ],
   "paralisis": [
@@ -144179,6 +144287,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "palomillas": [
@@ -145279,6 +145393,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-79-sexies",
       "Artículo 79 sexies. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "pala": [
@@ -151323,6 +151443,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Certificaciones emitidas por Institutos de "
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones a la publicidad y promoción de"
     ]
   ],
   "paralelos": [
@@ -153523,6 +153649,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-1266",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho a la información sobre la calidad "
     ]
   ],
   "patines": [
@@ -155753,6 +155885,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-19",
       "Artículo 19. Permisos parentales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title2",
+      "art-10",
+      "Artículo 10. Difusión e información."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title3",
+      "art-38",
+      "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-78",
+      "Artículo 78. Medidas y actuaciones de apoyo a la famili"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-103",
+      "Artículo 103. Promoción, información y formación de los"
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title6",
+      "art-126",
+      "Artículo 126. Competencias de las Entidades Locales."
     ]
   ],
   "paut": [
@@ -158041,6 +158203,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-121",
       "Artículo 121. Espacios Naturales Protegidos."
+    ],
+    [
+      "BOE-A-2002-18100",
+      "title3",
+      "art-22",
+      "Artículo 22. Patrimonio histórico-artístico de Santiago"
     ]
   ],
   "parcelaciones": [
@@ -159797,6 +159965,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-41",
       "Artículo 41. Fusión."
+    ],
+    [
+      "BOE-A-2002-15546",
+      "title6",
+      "art-28",
+      "Artículo 28. Absorción de otras entidades."
     ]
   ],
   "patologica": [
@@ -161685,6 +161859,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-136",
       "Artículo 136. Sanciones."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "pauta": [
@@ -164363,6 +164543,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
     ]
   ],
   "pantera": [
@@ -165601,6 +165787,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-239",
       "Artículo 239. Ejecutoriedad del acuerdo de suspensión."
+    ],
+    [
+      "BOE-A-2002-19381",
+      "title5",
+      "art-50",
+      "Artículo 50. Prescripción de las sanciones."
     ]
   ],
   "patinetes": [
@@ -165941,6 +166133,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-87",
       "Artículo 87. Objeto de las ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title1",
+      "art-6",
+      "Artículo 6. Miembros."
     ]
   ],
   "panoramico": [
@@ -168011,6 +168209,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-63",
       "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2003-613",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Medidas preventivas y planes de mejora"
     ]
   ],
   "patentados": [
@@ -169757,6 +169961,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-57",
       "Artículo 57. Proceso electoral del Consejo Rector y la "
+    ],
+    [
+      "BOE-A-2002-22651",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de la papeleta de votación"
     ]
   ],
   "paperia": [
@@ -170201,6 +170411,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-10",
+      "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "pastar": [
@@ -172101,6 +172335,72 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-156",
       "Artículo 156. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos rectores."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-11",
+      "Artículo 11. La junta general."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones de la junta general."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-13",
+      "Artículo 13. El capítulo."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-15",
+      "Artículo 15. El patrón o patrona mayor."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones del patrón o patrona mayor."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-17",
+      "Artículo 17. Provisión de vacantes."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-18",
+      "Artículo 18. El secretario o secretaria."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones del secretario o secretaria."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-33",
+      "Artículo 33. Derecho de sufragio."
+    ],
+    [
+      "BOE-A-2002-15890",
+      "title5",
+      "art-35",
+      "Artículo 35. Elección."
     ]
   ],
   "paraciencias": [
@@ -172573,6 +172873,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Obras complementarias."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-20",
+      "Artículo 20. Inmovilización y aislamiento."
     ]
   ],
   "patogeno": [
@@ -172787,6 +173093,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-16",
       "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de vectores y reservorios."
     ]
   ],
   "pastores": [
@@ -173789,6 +174107,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Suspensión de la condición."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de vectores y reservorios."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "paramagnetica": [
@@ -174369,6 +174699,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2003-6500",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "patronazgo": [
@@ -175949,6 +176285,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2002-16590",
+      "title4",
+      "art-56",
+      "Artículo 56. Situaciones de desamparo."
     ]
   ],
   "palmar": [
@@ -177221,6 +177563,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-16",
       "Artículo 16. Sanidad, identificación y bienestar animal"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-13",
+      "Artículo 13. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title4",
+      "art-14",
+      "Artículo 14. Detención, aislamiento y observación de lo"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-18",
+      "Artículo 18. Notificación obligatoria."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-31",
+      "Artículo 31. Acceso a pastos de aprovechamiento común."
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title5",
+      "art-33",
+      "Artículo 33. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2002-21675",
+      "title9",
+      "art-57",
+      "Artículo 57. Competencias de los Inspectores Veterinari"
     ]
   ],
   "patronear": [
@@ -178041,6 +178419,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-51",
       "Artículo 51. Palomares industriales."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-7",
+      "Artículo 7. Palomares, centros de cría, entrenamiento y"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-11",
+      "Artículo 11. Compatibilización con aves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
     ]
   ],
   "pagarle": [
@@ -181571,6 +181979,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2002-16627",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "paramotores": [
@@ -181737,6 +182151,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de instalaciones."
     ]
   ],
   "palo": [
@@ -182109,6 +182535,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Pesca desde embarcación u otros sistemas d"
+    ],
+    [
+      "BOE-A-2002-15998",
+      "title3",
+      "art-27",
+      "Artículo 27. Embarcaciones y otros aparatos de flotació"
     ]
   ],
   "patos": [
@@ -185237,6 +185669,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-37",
       "Artículo 37. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-21",
+      "Artículo 21. Prescripción de las sanciones."
     ]
   ],
   "particularizadas": [
@@ -187087,6 +187525,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2002-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "paratiroideo": [
@@ -187225,6 +187669,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y chapas, y su regist"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-14",
+      "Artículo 14. Entrega de palomos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-17",
+      "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "patricova": [
@@ -188639,6 +189131,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-48",
       "Artículo 48. Medicamentos."
+    ],
+    [
+      "BOE-A-2002-18104",
+      "title2",
+      "art-13",
+      "Artículo 13. Medicamentos estupefacientes y psicotropos"
     ]
   ],
   "paternales": [
@@ -188955,6 +189453,78 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y chapas, y su regist"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-7",
+      "Artículo 7. Palomares, centros de cría, entrenamiento y"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencia federativa."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-11",
+      "Artículo 11. Compatibilización con aves."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-12",
+      "Artículo 12. Delimitación de zonas de vuelo."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-13",
+      "Artículo 13. Interferencias y turnos de vuelo."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title2",
+      "art-14",
+      "Artículo 14. Entrega de palomos."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-616",
+      "title4",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "pardave": [
@@ -189356,6 +189926,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
   "paniza": [
     [
       "BOE-A-2003-1812",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pancrudo": [
+    [
+      "BOE-A-2003-6600",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
